@@ -1,11 +1,13 @@
 # Internships and co-ops: Healthcare
 
-3,150 open, newest first (by the date the scraper first saw them), updated 2026-11-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,137 open, newest first (by the date the scraper first saw them), updated 2026-11-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Ascension | [Nursing Intern](https://jobs.ascension.org/us/en/job/18579) | Oshkosh, WI, US |  | 2026-11-28 |  |
+| ICF | [2027 Summer Intern, Human Capital and Learning (Remote from DC, MD or VA)](https://careers.icf.com/us/en/job/R2603317) · Summer 2027 | Richmond, Virginia, United States of America (remote) | $34,564 to $58,758 | 2026-11-28 | no visa sponsorship, US citizens/persons only |
 | Cigna | [Pharmacy Underwriting Summer Internship Program](https://jobs.thecignagroup.com/us/en/job/26009219) · Summer | Morris Plains, New Jersey, United States of America (hybrid) | $25/hour | 2026-11-26 |  |
 | Amgen | [Grad Intern - Global Medical Affairs Thoracic Oncology (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Grad-Intern---Global-Medical-Affairs-Thoracic-Oncology--Summer-2027-_R-261965) · Summer 2027 | United States - Remote | $35.34 to $41.20/hour | 2026-11-26 |  |
 | Ascension | [Respiratory Therapy Intern](https://jobs.ascension.org/us/en/job/36227) | Evansville, IN, US |  | 2026-11-26 |  |
@@ -89,7 +91,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern - Grad](https://jobs.cvshealth.com/us/en/job/R1113554) | 1127 N. BRIDGE STREET, Elkin, North Carolina,United States | $23.75 to $42/hour | 2026-11-25 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1114093) | 59 GEORGE ST., Charleston, South Carolina,United States | $20 to $23.75/hour | 2026-11-25 |  |
 | Green Tree School & Services | [School Psychology Intern](https://jobs.ashbyhq.com/Green-Tree-School-and-Services/31d6c613-ab6b-4a24-8ec3-2a7929f50e08) | Philadelphia, PA |  | 2026-11-25 | clearance |
-| Henry Ford Health | [Henry Ford Health Genesys Nurse Extern Program](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017056626-henry-ford-health-genesys-nurse-extern-program) | Grand Blanc, MI, us |  | 2026-11-25 |  |
 | ICF | [2027 Summer Intern, Program Operations (MD; VA)](https://careers.icf.com/us/en/job/R2603469) · Summer 2027 | Reston, Virginia, United States of America | $23/hour | 2026-11-25 | no visa sponsorship |
 | Munson Healthcare | [Medical Assistant Apprenticeship - Cedarwood Internal Medicine](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017076726-medical-assistant-apprenticeship-cedarwood-internal-medicine) | Traverse City, Michigan, us | $17.01 to $17.26/hour | 2026-11-25 |  |
 | Munson Healthcare | [Medical Assistant Apprenticeship - Empire Family Care](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017064326-medical-assistant-apprenticeship-empire-family-care) | Empire, Michigan, us | $17.01 to $17.26/hour | 2026-11-25 |  |
@@ -218,7 +219,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1110689) | 2600 ELIDA RD, Lima, Ohio,United States | $20 to $23.75/hour | 2026-11-20 |  |
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1109785) | 1127 N. BRIDGE STREET, Elkin, North Carolina,United States | $30 to $42/hour | 2026-11-20 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1110496) | 59 GEORGE ST., Charleston, South Carolina,United States | $20 to $23.75/hour | 2026-11-20 |  |
-| Henry Ford Health | [Nurse Extern - Acute Rehab](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990016968456-nurse-extern-acute-rehab) | Rochester, MI, us |  | 2026-11-20 |  |
 | Milliman | [Actuarial Intern - Spring 2027 - Philadelphia (Remote) Health](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=be45e890-9f5b-4fe4-852d-7841c4b5ef5f) · Spring 2027 | Berwyn, PA, USA (remote) | $21 to $46/hour | 2026-11-20 | no visa sponsorship |
 | UTMB Health | [Certified Nursing Assistant (CNA) Apprenticeship Program](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2607075&lang=en) | United States-Texas-Galveston; United States-Texas-League City, United | $15/hour | 2026-11-20 |  |
 | Ascension | [Nursing Intern](https://jobs.ascension.org/us/en/job/32262) | Franklin, WI, US |  | 2026-11-20 |  |
@@ -248,7 +248,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1058087) | 2115 TWENTY FIVE MILE RD., Shelby Township, Michigan,United States | $20 to $23.75/hour | 2026-11-20 |  |
 | CVS Health | [Pharmacy Intern - Grad](https://jobs.cvshealth.com/us/en/job/R1109723) | 1105 SOUTH MAIN STREET, Kernersville, North Carolina,United States | $23.75 to $42/hour | 2026-11-19 |  |
 | HealthCorps | [Teens Make Health Happen Marketing & Communications Internship](https://apply.workable.com/j/397BEF05E7) | Flagstaff, Arizona, United States |  | 2026-11-19 |  |
-| Henry Ford Health | [Henry Ford Health Genesys Nurse Extern Program](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990016961076-henry-ford-health-genesys-nurse-extern-program) | Grand Blanc, MI, us |  | 2026-11-19 |  |
 | CVS Health | [Pharmacy Intern - Grad](https://jobs.cvshealth.com/us/en/job/R1109441) | 3630 CENTRAL AVE., Hot Springs, Arkansas,United States | $23.75 to $42/hour | 2026-11-19 |  |
 | CVS Health | [Pharmacy Intern - Grad](https://jobs.cvshealth.com/us/en/job/R1109349) | 4001 PHOENIX AVE, Fort Smith, Arkansas,United States | $23.75 to $42/hour | 2026-11-19 |  |
 | CVS Health | [Pharmacy Intern - Grad](https://jobs.cvshealth.com/us/en/job/R1109356) | 2015 FAYETTEVILLE ROAD, Van Buren, Arkansas,United States | $23.75 to $42/hour | 2026-11-19 |  |
@@ -263,9 +262,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern - Grad](https://jobs.cvshealth.com/us/en/job/R1109071) | 920 N. MAIN ST., Madisonville, Kentucky,United States | $24.25 to $42/hour | 2026-11-19 |  |
 | CVS Health | [Pharmacy Intern - Grad](https://jobs.cvshealth.com/us/en/job/R1108653) | 918 N. HIGH ST., Worthington, Ohio,United States | $23.75 to $42/hour | 2026-11-19 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1043202) | 520 S. FEDERAL HWY., Boca Raton, Florida,United States | $20.50 to $24.25/hour | 2026-11-19 |  |
-| Henry Ford Health | [Nurse Extern - Orthopedics/General Surgery](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990016945646-nurse-extern-orthopedics-general-surgery) | Rochester, MI, us |  | 2026-11-19 |  |
-| Henry Ford Health | [Nurse Extern - Neuro/Stroke Unit](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990016945486-nurse-extern-neuro-stroke-unit) | Clinton Township, MI, us |  | 2026-11-19 |  |
-| Henry Ford Health | [Nurse Extern - LDRP](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990016943074-nurse-extern-ldrp) | Rochester, MI, us |  | 2026-11-19 |  |
 | Levittown Animal Hospital | [Veterinary Technician Student Externship/Preceptorship Program - Levittown Animal Hospital](https://boards.greenhouse.io/levittown/jobs/8950583002?gh_jid=8950583002) | Levittown, NY |  | 2026-11-19 |  |
 | Northwestern Memorial Healthcare | [Final Semester Student Nurse Intern Program (Part Time) – Lake Forest Hospital – Spring 2027](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000162330951-final-semester-student-nurse-intern-program-part-time-lake-forest-hospital-spring-2027) · Spring 2027 | Lake Forest, IL, us |  | 2026-11-19 |  |
 | UnitedHealth Group | [Optum Bank of Healthcare, Accounting Intern - Draper, UT](https://careers.unitedhealthgroup.com/job/draper/optum-bank-of-healthcare-accounting-intern-draper-ut/34088/103492333488) | Draper, Utah | $18 to $32/hour | 2026-11-19 |  |
@@ -323,7 +319,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1107461) | 3750 STATE AVENUE, Kansas City, Kansas,United States | $20.50 to $24.25/hour | 2026-11-18 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1107439) | 1914 SWIFT ST., North Kansas City, Missouri,United States | $20.50 to $24.25/hour | 2026-11-18 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1107712) | 801 LEFEVRE DR, Brookings, South Dakota,United States | $20 to $23.75/hour | 2026-11-18 |  |
-| Henry Ford Health | [Nurse Extern - Emergency Department - Contingent](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990016920226-nurse-extern-emergency-department-contingent) | West Bloomfield, MI, us |  | 2026-11-18 |  |
 | Henry Ford Health | [Nurse Extern - Med Surg Neuro - Contingent](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990016919636--nurse-extern-med-surg-neuro-contingent-) | West Bloomfield, MI, us |  | 2026-11-18 |  |
 | Henry Ford Health | [Respiratory Therapy Extern](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990016909347-respiratory-therapy-extern) | Detroit, MI, us |  | 2026-11-18 |  |
 | Henry Ford Health | [Social Worker Intern](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990016902456-social-worker-intern) | Jackson, MI, us |  | 2026-11-18 |  |
@@ -756,3 +751,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | University Health (San Antonio) | [Student Nurse Intern PRN](https://careers.universityhealth.com/job/san-antonio/student-nurse-intern-prn/43277/103227644624) | San Antonio, TX |  | 2026-11-14 |  |
 | University Health (San Antonio) | [Student Nurse Intern PRN](https://careers.universityhealth.com/job/san-antonio/student-nurse-intern-prn/43277/57577778832) | San Antonio, TX |  | 2026-11-14 |  |
 | University Health (San Antonio) | [Student Nurse Intern PRN](https://careers.universityhealth.com/job/san-antonio/student-nurse-intern-prn/43277/64871768128) | San Antonio, TX |  | 2026-11-14 |  |
+| University Health (San Antonio) | [Student Nurse Intern PRN](https://careers.universityhealth.com/job/san-antonio/student-nurse-intern-prn/43277/64871768320) | San Antonio, TX |  | 2026-11-14 |  |
+| University Health (San Antonio) | [Student Nurse Intern PRN](https://careers.universityhealth.com/job/san-antonio/student-nurse-intern-prn/43277/64871768560) | San Antonio, TX |  | 2026-11-14 |  |
+| Ascension | [Intern Imaging](https://jobs.ascension.org/us/en/job/30447) | Evansville, IN, US |  | 2026-11-13 |  |
+| Tri-County Therapy | [Therapy Center Internship](https://tct.bamboohr.com/careers/398) | Ladson, South Carolina, United States |  | 2026-11-13 |  |
+| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1103424) | 4166 S STAPLES ST, Corpus Christi, Texas,United States | $20 to $23.75/hour | 2026-11-13 |  |

@@ -1,6 +1,6 @@
 # Internships and co-ops: Education
 
-62 open, newest first (by the date the scraper first saw them), updated 2026-11-27.
+61 open, newest first (by the date the scraper first saw them), updated 2026-11-28.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -50,7 +50,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Seattle Sounders FC & Seattle Reign FC | [2027 Athletic Training Internship (Educational) - Sounders FC](https://job-boards.greenhouse.io/seattlesoundersfc/jobs/4741536005) · Spring 2027 | Renton, WA |  | 2026-11-04 |  |
 | Seattle Sounders FC & Seattle Reign FC | [2027 Performance Internship (Educational) - Sounders FC](https://job-boards.greenhouse.io/seattlesoundersfc/jobs/4741544005) | Renton, WA |  | 2026-11-04 | no visa sponsorship |
 | Clinton Foundation | [2027 Spring Education Programs Intern (onsite)](https://www.clintonfoundation.org/careers/apply/?gh_jid=8004025003) · Spring 2027 | Little Rock, Arkansas |  | 2026-11-04 |  |
-| AECOM | [High School Intern](https://jobs.smartrecruiters.com/AECOM2/744000150456899-high-school-intern) | Akron, OH, us |  | 2026-11-04 | no visa sponsorship |
 | Seattle Sounders FC & Seattle Reign FC | [2027 Athletic Training Student Intern (Educational Internship) - Seattle Reign FC](https://job-boards.greenhouse.io/seattlesoundersfc/jobs/4731415005) | Tukwila, WA |  | 2026-11-04 | no visa sponsorship |
 | World Wildlife Fund, Inc. | [WWF Legacy Library Intern](https://jobs.smartrecruiters.com/WorldWildlifeFundInc1/744000145825919-wwf-legacy-library-intern) | Washington D.C., us |  | 2026-11-04 | no visa sponsorship |
 | Advocates for Children - Interns and Volunteers | [Summer Law Student Intern Program in Education Advocacy](https://job-boards.greenhouse.io/afcvolunteers/jobs/5213859007) · Summer | New York, NY (hybrid) |  | 2026-11-04 |  |

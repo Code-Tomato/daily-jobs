@@ -1,6 +1,6 @@
 # New grad and entry level: Design and creative
 
-188 open, newest first (by the date the scraper first saw them), updated 2026-11-27.
+186 open, newest first (by the date the scraper first saw them), updated 2026-11-28.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -20,10 +20,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | TEGNA Inc. | [Sports Producer](https://boards.greenhouse.io/tegnainc/jobs/5304412007?gh_jid=5304412007) | KHOU-TV Houston |  | 2026-11-24 |  |
 | Texas State University | [Website & UX Specialist - Temporary](https://jobs.hr.txstate.edu/postings/59337) | Other - Remote, TX |  | 2026-11-24 |  |
 | Thinkingbox | [Junior Designer - Thinkingbox](https://jobs.lever.co/thinkingbox/2b99aa8b-428c-4b84-bc63-516882e0e27c) | New York City |  | 2026-11-24 |  |
-| Clera | [Founding Product Designer](https://jobs.ashbyhq.com/Clera/507a2662-aa91-4f75-899c-72c513308bb2) | San Francisco | $150,000 to $250,000 | 2026-11-24 |  |
 | Panasonic North America | [Technician I Visual Inspection, Nights, D-Shift (7PM-7AM)[Wed-Fri + Alt Sat]](https://careers.na.panasonic.com/careers-home/jobs/52342) | Sparks, Nevada |  | 2026-11-21 |  |
 | VSC Fire & Security | [Integrated Systems Designer l](https://job-boards.greenhouse.io/vscfiresecurityinc/jobs/5486824008) | Baltimore, Maryland, United States | $21 to $31/hour | 2026-11-21 |  |
-| Jobgether | [Performance Creative & Social Specialist](https://jobs.lever.co/jobgether/ffa1dc43-b510-464f-8c16-85ba2ec7985e) | US | $80,000 to $95,000 | 2026-11-20 |  |
 | Rapt Studio | [Designer (Interior Design/Architecture)](https://jobs.lever.co/RaptStudio/e638743f-f0a9-4731-8a88-565bce4e82d7) | Los Angeles, CA | $50,000 to $80,000 | 2026-11-20 |  |
 | ICF | [Junior Instructional Designer - Onsite Required](https://careers.icf.com/us/en/job/R2603833) | Vienna, Virginia, United States of America | $61,232 to $104,094 | 2026-11-20 | no visa sponsorship |
 | ICF | [Instructional Designer - Onsite Required](https://careers.icf.com/us/en/job/R2603835) | Vienna, Virginia, United States of America | $61,232 to $104,094 | 2026-11-20 | no visa sponsorship |
@@ -114,7 +112,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Benesch | [Railroad Grade Crossing – Designer](https://www.benesch.com/job-openings/5255944007?gh_jid=5255944007) | Remote | $36 to $40/hour | 2026-11-04 |  |
 | Atari | [Industrial Designer](https://job-boards.greenhouse.io/atariinc/jobs/5442825008) | Atari - US (Remote) |  | 2026-11-04 |  |
 | SeatGeek | [UX Design - New Grad](https://seatgeek.com/jobs/8248135?gh_jid=8248135) | New York, New York | $110,000 to $130,000 | 2026-11-04 |  |
-| Hachette Book Group | [Junior Designer, Artisan Books](https://jobs.gem.com/hachette-book-group/am9icG9zdDq4gNO5VDyVBFM9h0FQsnZv) | New York Office - 1290 Avenue of the Americas | $55,500 | 2026-11-04 |  |
+| Hachette Book Group | [Junior Designer, Artisan Books](https://jobs.gem.com/hachette-book-group/am9icG9zdDq4gNO5VDyVBFM9h0FQsnZv) | 1290 Avenue of the Americas | $55,500 | 2026-11-04 |  |
 | Reformation | [Ecommerce Producer](https://job-boards.greenhouse.io/reformation/jobs/8177590) | Los Angeles, CA | $75,000 | 2026-11-04 |  |
 | Atari | [Junior Generalist Engineer (Video Games)](https://job-boards.greenhouse.io/atariinc/jobs/5434070008) | Atari - US (Remote); Implicit Conversions | $65,000 to $85,000 | 2026-11-04 |  |
 | Careerswift | [Product Designer (UX/UI)](https://jobs.ashbyhq.com/careerswift.ai/48766185-a27a-4bac-8116-db060aaea5bb) | United States | $60,000 to $80,000 | 2026-11-04 |  |
@@ -181,9 +179,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Worley | [Piping Designer Level I](https://jobs.worley.com/careers/job/1133916402118) | Long Beach, CA, US; Monrovia, CA, US | $31.07 to $45.69/hour | 2026-10-20 |  |
 | Kiewit | [BIM Designer - Kiewit Industrial & Water Engineering](https://kiewitcareers.kiewit.com/job/Lenexa-BIM-Designer-Kiewit-Industrial-&-Water-Engineering-KS/1420673500/) | Lenexa, KS, US |  | 2026-10-20 |  |
 | Fox Corporation | [Freelance 'Digital 'Video Specialist](https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Freelance--Digital--Video-Specialist_R50034035) | Los Angeles, California, USA | $28.85 to $39.42/hour | 2026-10-20 |  |
+| DNOW | [Engineering Designer](https://distributionnow.wd5.myworkdayjobs.com/DNOW_Careers/job/US-CO-Denver-1422-Delgany-Street-Suite-100/Engineering-Designer_R08523) | US CO Denver 1422 Delgany Street, Suite 100 |  | 2026-10-20 |  |
 | Hyundai Motor America | [Hyundai Design Center - Interior Designer I](https://careers-americas.hyundai.com/hatci/job/Irvine-Hyundai-Design-Center-Interior-Designer-I-CA-92618/1381053500/) | Irvine, CA, US | $75,000 to $112,000 | 2026-10-20 |  |
 | Service Corporation International | [Memorial Designer](https://sci.wd5.myworkdayjobs.com/SCI/job/TX---Pflugerville/Memorial-Designer_Req167535) | TX - Pflugerville |  | 2026-10-20 |  |
-| DNOW | [Engineering Designer](https://distributionnow.wd5.myworkdayjobs.com/DNOW_Careers/job/US-CO-Denver-1422-Delgany-Street-Suite-100/Engineering-Designer_R08523) | US CO Denver 1422 Delgany Street, Suite 100 |  | 2026-10-20 |  |
 | xAI | [Data Visualization Engineer](https://job-boards.greenhouse.io/xai/jobs/5265194007) | Palo Alto, CA | $100,000 to $198,000 | 2026-10-20 | US citizens/persons only |
 | Formlabs | [Industrial Designer - Entry Level](https://careers.formlabs.com/job/8249032/apply/?gh_jid=8249032) | Boston, MA | $90,000 to $120,000 | 2026-10-20 |  |
 | Quanta Services | [Piping Designer](https://careers-quanta.icims.com/jobs/18961/piping-designer/job) | Huntersville, NC |  | 2026-10-20 |  |

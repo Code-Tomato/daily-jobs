@@ -1,11 +1,15 @@
 # Internships and co-ops: Business, consulting and operations
 
-2,301 open, newest first (by the date the scraper first saw them), updated 2026-11-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+2,267 open, newest first (by the date the scraper first saw them), updated 2026-11-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| LA Clippers | [2027 Business Operations Intern](https://www.nba.com/clippers/company/careers/openpositionlaclippers?gh_jid=4732385006) | Inglewood, CA (hybrid) | $20/hour | 2026-11-28 |  |
+| LA Clippers | [2027 Business Operations Intern - Sustainability](https://www.nba.com/clippers/company/careers/openpositionlaclippers?gh_jid=4732392006) | Inglewood, CA (hybrid) | $20/hour | 2026-11-28 |  |
+| New York City Ballet | [Winter / Spring Intern - Venue Operations](https://nycballet.bamboohr.com/careers/198) · Winter | New York, New York, United States |  | 2026-11-28 |  |
+| New York City Ballet | [Winter / Spring Intern - DHKT Production](https://nycballet.bamboohr.com/careers/199) · Winter | New York, New York, United States |  | 2026-11-28 |  |
 | AT&T | [Corporate Development Summer Associate](https://att.wd1.myworkdayjobs.com/ATTCollege/job/Dallas-Texas/Corporate-Development-Summer-Associate_R-119729) · Summer 2028 | Dallas, Texas | $130,700 to $196,100 | 2026-11-27 | no visa sponsorship |
 | Vital Lyfe | [Supply Chain Engineer Internship - Summer 2027](https://jobs.ashbyhq.com/vital-lyfe/0a604bb1-8230-45fa-8f65-5101e5774a8c) · Summer 2027 | Los Angeles - Greater Area |  | 2026-11-26 |  |
 | AECOM | [Consulting Services Intern](https://jobs.smartrecruiters.com/AECOM2/744000163765679-consulting-services-intern) | Chicago, IL, us |  | 2026-11-26 | no visa sponsorship |
@@ -57,7 +61,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | The Brand Guild | [Events Intern](https://thebrandguild.bamboohr.com/careers/272) | Washington, District of Columbia, United States |  | 2026-11-25 |  |
 | The Brand Guild | [Business Development Intern](https://thebrandguild.bamboohr.com/careers/274) | New York, New York, United States |  | 2026-11-25 |  |
 | Turner & Townsend | [Cost Management - Internship 2027](https://jobs.smartrecruiters.com/TurnerTownsend/744000163553979-cost-management-internship-2027) | San Francisco, California, us | $23 to $25/hour | 2026-11-25 |  |
-| Walmart Global Tech | [Corporate Intern - Government Relations Fellow](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-WASHINGTON-DC-GOVERNMENT-AFFAIRS-DC-WASHINGTON-Home-Office/XMLNAME--USA--Corporate-Intern_R-2717812-1) | (USA) WASHINGTON DC GOVERNMENT AFFAIRS DC WASHINGTON Home Office | $27 to $52/hour | 2026-11-25 |  |
 | Marsh McLennan | [Workforce and Rewards Executive Compensation Summer Intern - Dallas - College Program 2027](https://mmc.wd1.myworkdayjobs.com/MMC/job/Dallas---Main/Workforce-and-Rewards-Executive-Compensation-Summer-Intern---Dallas---College-Program-2027_R_373840-1) · Spring 2028 | Dallas - Main (hybrid) | $27/hour | 2026-11-24 | no visa sponsorship |
 | Pilot Company | [Program Intern, Dealer Strategy](https://jobs.smartrecruiters.com/PilotCompany/744000163383557-program-intern-dealer-strategy) | Knoxville, TN, us |  | 2026-11-24 |  |
 | Pilot Company | [Program Intern, Energy Settlements](https://jobs.smartrecruiters.com/PilotCompany/744000163379889-program-intern-energy-settlements) | Houston, TX, us |  | 2026-11-24 |  |
@@ -89,18 +92,15 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Spry Methods | [Corporate Intern](https://jobs.lever.co/sprymethods/5323bd64-c7c2-4833-a9aa-81a77b4c7a87) | McLean, VA |  | 2026-11-24 |  |
 | Stand Together | [KIP Spring 2027 - Ballot Measures Team Intern - Ballotpedia](https://jobs.lever.co/standtogether/6e28c502-9260-4128-b264-7f9a8e996c50) · Spring 2027 | Wisconsin |  | 2026-11-24 |  |
 | Stand Together | [KIP Spring 2027 - Law Team Intern - Ballotpedia](https://jobs.lever.co/standtogether/975d8f8c-468f-401f-b072-d2611541bd8c) · Spring 2027 | Wisconsin |  | 2026-11-24 |  |
-| Turner & Townsend | [Cost Management - Internship 2027](https://jobs.smartrecruiters.com/TurnerTownsend/744000163273344-cost-management-internship-2027) | San Francisco, California, us |  | 2026-11-24 |  |
 | Voltify | [Intern - Business Operations](https://voltify.breezy.hr/p/06cd64147ba3-intern-business-operations) | Cerritos, CA |  | 2026-11-24 |  |
 | Wabtec | [Spring 2027 Co-op - Operations](https://jobs.smartrecruiters.com/Wabtec/3743990017043986-spring-2027-co-op-operations) · Spring 2027 | Erie, PA, us | $16 to $27/hour | 2026-11-24 |  |
 | Waste Connections | [Operations (Hauling) Internship Summer 2027](https://wasteconnections.wd1.myworkdayjobs.com/Careers/job/3092-Groot-East/R-104323-Operations--Hauling--Internship-Summer-2027_R-105975) · Summer 2027 | 3092-Groot East |  | 2026-11-24 |  |
 | Cell Signaling Technology | [Business Development Internship](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731461006) | DANVERS, MA |  | 2026-11-24 | no visa sponsorship |
 | Cell Signaling Technology | [Environmental & Social Responsibility / Sustainability Internship](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731463006) | DANVERS, MA |  | 2026-11-24 | no visa sponsorship |
 | Blizzard Entertainment | [Blizzard 2027 Summer Internships - MBA](https://careers.blizzard.com/global/en/job/R028346) · Summer 2027 | Irvine, California, United States of America | $30 to $60/hour | 2026-11-24 |  |
-| Clera | [Operations Intern](https://jobs.ashbyhq.com/Clera/c9ae9435-2ca6-4222-a1de-7e20d44e974c) | Salt Lake City | $20 to $25/hour | 2026-11-24 | no visa sponsorship |
 | Clera | [Strategy & Operations Working Student](https://jobs.ashbyhq.com/Clera/7df8c7f6-2f6f-478d-99b5-aea148ea96ee) | San Francisco |  | 2026-11-24 | no visa sponsorship |
 | Clera | [Strategic Operations Intern](https://jobs.ashbyhq.com/Clera/2698b76b-078f-4531-a6e8-2d15f0e2e963) | New York |  | 2026-11-24 | no visa sponsorship |
 | EHS Support, LLC | [2027 Internship Program](https://ats.rippling.com/ehs-support-llc/jobs/cd63b93a-c5b8-48f5-8435-70fae7d4dac3) · Summer 2027 | Pittsburgh, PA |  | 2026-11-24 |  |
-| Kiewit | [Field/Office Engineer Internship - Northern California District (Summer 2027)](https://kiewitcareers.kiewit.com/job/Fairfield-FieldOffice-Engineer-Internship-Northern-California-District-%28Summer-2027%29-CA-94533/1429605500/) · Summer 2027 | San Francisco, CA, US | $21 to $25/hour | 2026-11-24 |  |
 | BroadFutures | [BroadFutures' DC Winter 2027 Internship Program](https://broadfutures.pinpointhq.com/en/postings/67068bb7-b650-4c4a-abbe-2a8ea12de025) · Winter 2027 | Washington, Washington DC |  | 2026-11-24 |  |
 | Franklin Electric | [Indirect Sourcing & Procurement Intern](https://franklin-electric.pinpointhq.com/en/postings/0cc0149c-92fc-4271-a822-4055068f3f9c) | Fort Wayne, Indiana |  | 2026-11-24 |  |
 | KPMG | [Advisory Intern, Risk Services - Grants Management / Multiple Locations Summer 2027](https://www.kpmguscareers.com/jobdetail/?jobId=139882) · Summer 2027 | Tallahassee, FL |  | 2026-11-24 | no visa sponsorship |
@@ -143,6 +143,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Southwest Research Institute | [STUDENT ASSISTANT-R&D - STUDENT ENGINEER - Unmanned Aerial Systems](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=11-00971) · Summer 2027 | San Antonio, Texas |  | 2026-11-21 | US citizens/persons only |
 | Stand Together | [KIP Spring 2027 - Communications & Operations Intern - James G. Martin Center for Academic Renewal](https://jobs.lever.co/standtogether/e1b0b0bd-764d-47d7-8355-85b6160c3580) · Spring 2027 | North Carolina (remote) |  | 2026-11-21 |  |
 | Sierra Space | [2027 Summer Internship - Rendezvous Proximity Operations (RPO)](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Rendezvous-Proximity-Operations--RPO-_R26585-1) · Summer 2027 | Centennial, CO | $31/hour | 2026-11-20 | US citizens/persons only |
+| Alaska Permanent Fund Corporation | [APFC External Partner Intern - BNY (Bank of New York Mellon) Office of the COO](https://apfc.bamboohr.com/careers/184) | Pittsburg, Pennsylvania, United States | $33.65/hour | 2026-11-20 | no visa sponsorship |
 | Arrive Logistics | [Logistics Internship (Summer 2027)](https://jobs.lever.co/arrivelogistics/05f13cd6-449e-4caa-a4c1-3955ab4e2d5c) · Summer 2027 | Tampa, FL |  | 2026-11-20 |  |
 | Arrive Logistics | [Logistics Internship (Summer 2027)](https://jobs.lever.co/arrivelogistics/93352800-5bd9-41a6-a838-b41c3eaca0c6) · Summer 2027 | Phoenix, AZ |  | 2026-11-20 |  |
 | Arrive Logistics | [Logistics Internship (Summer 2027)](https://jobs.lever.co/arrivelogistics/9da235e9-577b-4695-84bb-90d66b4d01c7) · Summer 2027 | Columbus, OH |  | 2026-11-20 |  |
@@ -152,22 +153,18 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | LLNL | [Procurement Analyst Undergraduate Intern - 2027](https://jobs.smartrecruiters.com/LLNL/3743990016986076-procurement-analyst-undergraduate-intern-2027) | Livermore, CA, us (hybrid) | $23.26 to $31.62/hour | 2026-11-20 | clearance |
 | LLNL | [Business Systems Analyst Undergraduate Intern - 2027](https://jobs.smartrecruiters.com/LLNL/3743990016984896-business-systems-analyst-undergraduate-intern-2027) | Livermore, CA, us (hybrid) | $23.26 to $31.62/hour | 2026-11-20 | clearance |
 | ServiceNow | [Corporate Strategy Manager Intern - MBA](https://jobs.smartrecruiters.com/ServiceNow/744000162629690-corporate-strategy-manager-intern-mba) | Santa Clara, CALIFORNIA, us | $57.70 to $73.97/hour | 2026-11-20 | no visa sponsorship |
-| Alaska Permanent Fund Corporation | [APFC External Partner Intern - BNY Office of the COO](https://apfc.bamboohr.com/careers/184) | Pittsburg, Pennsylvania, United States | $33.65/hour | 2026-11-20 | no visa sponsorship |
 | Bohler | [Landscape Architecture Intern](https://jobs.gem.com/bohler-/am9icG9zdDq68VWJ6sgXUCkqPCqlGcwk) | VA - Herndon |  | 2026-11-20 | no visa sponsorship, US citizens/persons only |
 | Bohler | [Landscape Architecture Intern](https://jobs.gem.com/bohler-/am9icG9zdDr3JqFBTdz_zUZsG8fKwd3j) | MD - Towson |  | 2026-11-20 | no visa sponsorship, US citizens/persons only |
 | Bohler | [Landscape Architecture Intern](https://jobs.gem.com/bohler-/am9icG9zdDqZzum0c-ldpulWQUXNoL6T) | NJ - Warren |  | 2026-11-20 | no visa sponsorship, US citizens/persons only |
 | Bohler | [Landscape Architecture Intern](https://jobs.gem.com/bohler-/am9icG9zdDp_-0HSKcrRCYF6zFEXgk5A) | PA - Chalfont |  | 2026-11-20 | no visa sponsorship, US citizens/persons only |
 | Daimler Truck North America | [Procurement and Supply Chain Intern - Stamping, Fabrication and Raw Material](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Portland-OR-US/Raw-Material-Purchasing-Intern_DT-20573) | Portland, OR US | $21 to $29/hour | 2026-11-20 |  |
 | Dutchie | [Collections Analyst Intern](https://job-boards.greenhouse.io/thedutchie/jobs/8922059002) | Remote | $18 to $25/hour | 2026-11-20 |  |
-| Expeditors | [Administrative Intern- Full Time](https://jobs.smartrecruiters.com/Expeditors/744000162592225-administrative-intern-full-time-) | Hawthorne, CA, us | $20/hour | 2026-11-20 | no visa sponsorship |
 | Humana | [Summer 2027 Graduate Internship - Capital Strategy & Planning](https://careers.humana.com/us/en/job/R-430498) · Summer 2027 | Arlington, Virginia, United States of America | $41,200 to $106,500 | 2026-11-20 | no visa sponsorship |
 | Pivotal | [Internship, Autonomy - Path Planning (Summer 2027)](https://jobs.lever.co/pivotal/092eb283-16ac-4f68-a6e9-b6a0a9564067) · Summer 2027 | Palo Alto, CA |  | 2026-11-20 |  |
 | SAX Advisory Group | [Administrative Internship (NYC On-Site January to April 2027)](https://job-boards.greenhouse.io/saxllp/jobs/4514516009) · Summer 2027 | New York, New York, United States | $20/hour | 2026-11-20 | no visa sponsorship |
 | Scout Space | [Operations Intern (Summer 2027)](https://job-boards.greenhouse.io/scoutspace/jobs/5489239008) · Summer 2027 | Reston, VA - Remote | $30/hour | 2026-11-20 | US citizens/persons only |
 | Southern Poverty Law Center | [Intern, State Community Organizer, Mississippi State Office (Summer 2027)](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8955345002) · Summer 2027 | Jackson, MS | $18.40/hour | 2026-11-20 |  |
-| Target | [Store Executive Intern (Store Leadership Intern) - Virginia (Starting Summer 2027) ​](https://target.wd5.myworkdayjobs.com/targetcareers/job/4521-S-Laburnum-Ave-RichmondVA-23231-2421/Store-Executive-Intern--Store-Leadership-Intern----Virginia--Starting-Summer-2027---_R0000447451) · Summer 2027 | 4521 S Laburnum Ave, Richmond,VA 23231-2421 | $24 to $29/hour | 2026-11-20 |  |
 | Texas Southern University | [Program Coordinator – Internships and Partnerships](https://jobs.tsu.edu/postings/12149) | Houston, TX | $55,038.89 to $70,174.59 | 2026-11-20 |  |
-| Veolia Environnement SA | [Back Office Sales Support Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000162568904-back-office-sales-support-intern) | Woodridge, IL, us |  | 2026-11-20 | no visa sponsorship |
 | Bosch | [Intern - Logistics (local to Lincolnton NC area)](https://jobs.smartrecruiters.com/BoschGroup/744000162379832-intern-logistics-local-to-lincolnton-nc-area-) | Lincolnton, NC, us |  | 2026-11-20 |  |
 | Chipotle | [Apprentice Facilities Manager](https://chipotle.wd5.myworkdayjobs.com/ChipotleCareers/job/0002---Colorado/Apprentice-Facilities-Manager_JR-2026-01488862) | 0002 - Colorado | $70,000 to $100,000 | 2026-11-20 |  |
 | KLA | [Marketing Analyst Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Marketing-Analyst-Intern_2642982-1) | Milpitas, CA | $25 to $28/hour | 2026-11-20 |  |
@@ -177,7 +174,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Technip Energies | [2027 Internship Program - Americas](https://hcxg.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16475) | Houston, Texas, United States |  | 2026-11-20 |  |
 | Texas Tech University | [Student Assistant - Ambassador (Fall 2026 & Spring 2027)](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5639&PageType=JobDetails&jobid=920517) · Fall 2026 | Lubbock, TX |  | 2026-11-20 |  |
 | TIAA | [2027 Early Talent Internship: Corporate Strategy & Planning](https://tiaa.wd1.myworkdayjobs.com/Search/job/New-York-NY-USA/XMLNAME-2027-Early-Talent-Internship--Corporate-Strategy---Planning_R261000129) | New York, NY, USA | $22 to $30/hour | 2026-11-20 |  |
-| Xcel Energy | [Distribution Planning Engineering Intern - MN](https://xcelenergy.wd1.myworkdayjobs.com/External/job/Maple-Grove-MN-55369/Distribution-Planning-Engineering-Intern---MN_JR115809-2) | Maple Grove, MN, 55369 (hybrid) | $21.20 to $24.60/hour | 2026-11-20 |  |
 | Zoox | [Process Improvement Intern (L) [Summer 2027]](https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f) · Summer 2027 | Foster City, CA |  | 2026-11-20 |  |
 | Formlabs | [Global Operations MBA Intern (Summer 2027)](https://careers.formlabs.com/job/8385550/apply/?gh_jid=8385550) · Summer 2027 | Somerville, MA |  | 2026-11-20 |  |
 | SIG | [Electricity + Natural Gas Analyst Internship: Summer 2027](https://careers.sig.com/careers-home/jobs/10945) · Summer 2027 | Bala Cynwyd (Greater Philadelphia), Pennsylvania |  | 2026-11-20 |  |
@@ -227,7 +223,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BorgWarner | [Supply Chain Intern](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Supply-Chain-Intern_R2026-3970) | Auburn Hills - Michigan - USA |  | 2026-11-17 |  |
 | Caterpillar | [2027 Summer Corporate Intern - Business Operations](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peoria-Illinois/XMLNAME-2027-Summer-Corporate-Intern---Business-Operations_R0000391405-1) · Summer 2027 | Peoria, Illinois | $22.50 to $40.25/hour | 2026-11-17 | no visa sponsorship |
 | Dow | [Local College Co-op - Consumer Solutions (Administration)](https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Auburn-MI-USA/Local-College-Co-op---Consumer-Solutions--Administration-_R2068017-1) | Auburn (MI, USA) |  | 2026-11-17 | no visa sponsorship |
-| Dow | [2026-2027 U.S. Operations Intern/Co-op – Fall Posting](https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Freeport-TX-USA/XMLNAME-2026-2027-US-Operations-Intern-Co-op---Fall-Posting_R2068310) · Fall | Freeport (TX, USA) | $21.92 to $39.57/hour | 2026-11-17 | no visa sponsorship |
 | Duetti | [2027 Summer Internship (MBA) - Product](https://jobs.lever.co/duetti/cbc1ad6f-ec3d-42d8-8a53-9cd2712787b2) · Summer 2027 | New York, NY | $109,000 to $111,360 | 2026-11-17 |  |
 | Formlabs | [Go-to-Market MBA Intern (Summer 2027)](https://careers.formlabs.com/job/8385574/apply/?gh_jid=8385574) · Summer 2027 | Somerville, MA |  | 2026-11-17 |  |
 | FWD.us | [External Affairs Intern (Winter 2026)](http://www.fwd.us/careers/?gh_jid=8393976) · Winter 2026 | Washington, D.C. | $21/hour | 2026-11-17 |  |
@@ -239,7 +234,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Nokia | [New Product Introduction (NPI) Specialist Summer Intern](https://jobs.nokia.com/en/sites/CX_1/job/41999) · Summer | United States |  | 2026-11-17 |  |
 | O-I | [Mold Maker Apprentice](https://jobs.smartrecruiters.com/O-I/744000161835203-mold-maker-apprentice) | Lapel, IN, us | $38.83/hour | 2026-11-17 |  |
 | Sierra Club | [Volunteer Coordinator Intern](https://jobs.lever.co/sierraclub/0155ab75-ac80-4273-8b7d-98272d9f9ceb) | Oakland, CA |  | 2026-11-17 |  |
-| Veolia Environnement SA | [Ion Exchange Operations Intern-SPSC](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000161910269-ion-exchange-operations-intern-spsc) | St. Peters, MO, us |  | 2026-11-17 |  |
 | Duetti | [2027 Summer Internship - Catalog Management](https://jobs.lever.co/duetti/2207fb69-ec03-4b89-a31b-41e98a6dc9bf) · Summer 2027 | New York, NY | $48,000 to $57,600 | 2026-11-17 |  |
 | Duetti | [2027 Summer Internship (MBA) - Catalog Management](https://jobs.lever.co/duetti/f1d90507-8448-4fc7-9e8c-feca03d6c35e) · Summer 2027 | New York, NY | $109,000 to $111,360 | 2026-11-17 |  |
 | TikTok | [Category Management Project Intern (TikTok Shop-US Operation-Beauty Fragrance) - 2026 Start](https://lifeattiktok.com/search/7697109013716338949) | New York, New York, United States of America |  | 2026-11-17 |  |
@@ -266,7 +260,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Daimler Truck North America | [Supply Chain Systems Digitalization Intern](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Portland-OR-US/Supply-Chain-Systems-Digitalization-Intern_DT-20680-1) | Portland, OR US | $21 to $29/hour | 2026-11-14 |  |
 | David Zwirner | [Events Intern](https://job-boards.greenhouse.io/davidzwirnergallery/jobs/5295078007) | New York, NY | $17/hour | 2026-11-14 |  |
 | David Zwirner | [Operations Intern](https://job-boards.greenhouse.io/davidzwirnergallery/jobs/5295163007) | New York, NY | $17/hour | 2026-11-14 |  |
-| Firestorm | [Business Development Intern](https://jobs.gem.com/firestorm/am9icG9zdDp3k9EPx-9FAebxebRn5mNx) | San Diego, CA |  | 2026-11-14 |  |
 | Intuitive Machines | [Satellite Mission Operations Intern – Altus](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=575641&lang=en_US) · Summer 2027 | Houston, TX, US |  | 2026-11-14 |  |
 | Intuitive Machines | [Lunar Lander Mission Operations Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=575643&lang=en_US) · Summer 2027 | Houston, TX, US |  | 2026-11-14 |  |
 | Intuitive Machines | [Logistics and Mechanisms Engineering Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=575644&lang=en_US) · Summer 2027 | Glen Burnie, MD, US |  | 2026-11-14 |  |
@@ -296,7 +289,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Accenture | [Client Transaction Services Summer Analyst - San Francisco - NAELFY27](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/San-Francisco-415-Mission-Street-Corp/Client-Transaction-Services-Summer-Analyst---San-Francisco---NAELFY27_R00371377) · Summer | San Francisco, 415 Mission Street, Corp | $23.13 to $64.23/hour | 2026-11-13 |  |
 | Accenture | [Client Transaction Services Summer Analyst - New York - NAELFY27](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/New-York-One-Manhattan-West-Corp/Client-Transaction-Services-Summer-Analyst---New-York---NAELFY27_R00371373) · Summer | New York, One Manhattan West, Corp | $23.13 to $64.23/hour | 2026-11-13 |  |
 | AECOM | [Planning Intern](https://jobs.smartrecruiters.com/AECOM2/744000161351210-planning-intern) · Summer 2027 | Philadelphia, PA, us |  | 2026-11-13 | no visa sponsorship |
-| AEP | [Business Intern - Spring 2027](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Corpus-Christi-TX/Business-Intern---Spring-2027_R21046) · Spring 2027 | Corpus Christi, TX |  | 2026-11-13 | no visa sponsorship |
 | Daimler Truck North America | [Project Analyst Intern](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Portland-OR-US/Project-Analyst-Intern_DT-20671) | Portland, OR US | $21 to $29/hour | 2026-11-13 |  |
 | East Texas A&M University | [Coordinator of Internship Operations](https://tamus.wd1.myworkdayjobs.com/ETAMU_External/job/Commerce-TX/Coordinator-of-Internship-Operations_R-098783-1) | Commerce, TX |  | 2026-11-13 |  |
 | Federal Reserve System | [2027 Summer Internship Program - ASO Professional Development Intern](https://rb.wd5.myworkdayjobs.com/FRS/job/Atlanta-GA/XMLNAME-2027-Summer-Internship-Program---ASO-Professional-Development-Intern_R-0000033893) · Summer 2027 | Atlanta, GA |  | 2026-11-13 | no visa sponsorship |
@@ -343,8 +335,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Bosch | [Sales Operations Intern](https://jobs.smartrecruiters.com/BoschGroup/744000160938210-sales-operations-intern) | Dallas, TX, us | $24 to $27/hour | 2026-11-11 |  |
 | Bosch | [Sales Operations Intern](https://jobs.smartrecruiters.com/BoschGroup/744000160939779-sales-operations-intern) | Watertown, MA, us | $26 to $29/hour | 2026-11-11 |  |
 | Coinbase | [Strategic Sourcing Intern](https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084) · Summer 2027 | Hybrid - New York, NY | $40/hour | 2026-11-11 |  |
-| Dow | [Local College Co-op: Core Legal Practices – Technology & Operations](https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Local-College-Co-op--Core-Legal-Practices---Technology---Operations_R2068713) | Midland (MI, USA) |  | 2026-11-11 | no visa sponsorship |
-| Dow | [Local College Co-op: Analytical Operations](https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Auburn-MI-USA/Local-College-Co-op--Analytical-Operations_R2066791) | Auburn (MI, USA) |  | 2026-11-11 | no visa sponsorship |
 | Entegris | [Production Planning Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Danbury-CT/Production-Planning-Intern_REQ-15837) · Summer 2027 | Danbury, CT | $20 to $30/hour | 2026-11-11 |  |
 | Ephemeris Net | [Business Operations Intern (Spring/Summer)](https://ats.rippling.com/ephemeris-net/jobs/1b9d5f06-0150-45a7-a2be-4657926f6597) · Spring | Oakland, CA | $70,400 | 2026-11-11 | no visa sponsorship, US citizens/persons only |
 | EquipmentShare | [Intern: Human Resources Rotational](https://www.equipmentshare.com/careers/openings/?gh_jid=8371968) | Columbia, MO (Headquarters) |  | 2026-11-11 |  |
@@ -373,7 +363,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Attain Sports | [Aberdeen IronBirds Event Operations Intern](https://job-boards.greenhouse.io/attainsports/jobs/5477527008) | Aberdeen, MD |  | 2026-11-10 |  |
 | CRB | [Process Utilities Engineer Intern (Summer 2027)](https://jobs.smartrecruiters.com/CRB/744000160721789-process-utilities-engineer-intern-summer-2027-) · Summer 2027 | Kansas City, MO, us |  | 2026-11-10 |  |
 | Degy Booking International, Inc. | [Entertainment Associate- Remote Intern Spring 2027](https://apply.workable.com/j/280293D7AF) · Spring 2027 | United States (remote) |  | 2026-11-10 |  |
-| Dow | [Local College Co-op: Michigan Operations OSS Administrative Support](https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Local-College-Co-op--Michigan-Operations-OSS-Administrative-Support_R2067967) | Midland (MI, USA) |  | 2026-11-10 | no visa sponsorship |
 | Expeditors | [Senior Intern](https://jobs.smartrecruiters.com/Expeditors/744000160732569-senior-intern) | Charlotte, NC, us |  | 2026-11-10 | no visa sponsorship |
 | GlobalFoundries | [Global Supply Chain & Sourcing Intern (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Global-Supply-Chain---Sourcing-Intern--Summer-2027-_JR-2604471) · Summer 2027 | USA - New York - Malta | $20 to $40/hour | 2026-11-10 |  |
 | KeyBank | [2027 KeyBank Corporate Real Estate Summer Internship - Cleveland, OH](https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Brooklyn-OH/XMLNAME-2027-KeyBank-Corporate-Real-Estate-Summer-Internship---Cleveland--OH_R-42994) · Summer | Brooklyn, OH | $23/hour | 2026-11-10 | no visa sponsorship |
@@ -401,7 +390,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Symbotic | [Intern- Buyer](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Buyer_R8448) · Summer 2027 | USA Wilmington, MA - HQ | $29 to $37.95/hour | 2026-11-10 |  |
 | Thrivent | [Talent Acquisition Operations Intern - Spring 2027](https://thrivent.wd5.myworkdayjobs.com/External/job/Remote-Minnesota-Minneapolis-Metro/Talent-Acquisition-Operations-Intern---Spring-2027_REQ-49003) · Spring 2027 | Remote-Minnesota-Minneapolis Metro | $23 to $26/hour | 2026-11-10 | no visa sponsorship |
 | Travelers | [Risk Control Intern](https://travelers.wd5.myworkdayjobs.com/External/job/NC---Charlotte/Risk-Control-Intern_R-53501) | NC - Charlotte | $25 to $26/hour | 2026-11-10 | no visa sponsorship |
-| Walmart Global Tech | [(USA) Corporate Intern](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Upstream-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Corporate-Intern_R-2697381) | (USA) Upstream Building AR Bentonville Home Office | $21 to $40/hour | 2026-11-10 |  |
 | Franklin Templeton | [Putnam Equity Externship - January 2027 Program](https://careers.franklintempleton.com/us/en/job/868893) | Boston, Massachusetts, United States of America |  | 2026-11-10 |  |
 | TikTok | [TTS-US Merchandising Strategy Operation Project Intern (TikTok Shop - US Operation) - 2026 Start](https://lifeattiktok.com/search/7705996661021329717) | Seattle, Washington, United States of America |  | 2026-11-10 |  |
 | Nationwide | [Summer 2027 State Product Analyst Intern - Personal Lines](https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Iowa---Des-Moines-1100-Locust-Street/Summer-2027-State-Product-Analyst-Intern---Personal-Lines_099794) · Summer 2027 | Iowa - Des Moines, 1100 Locust Street | $23 to $50/hour | 2026-11-09 |  |
@@ -427,7 +415,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Pinterest | [Strategy & Operations Intern 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8334878) | San Francisco, CA, US; Remote, CA, US |  | 2026-11-07 |  |
 | Pyramid Healthcare | [School Aide/Paraprofessional/ Student Assistant (Soaring Heights School)](https://job-boards.greenhouse.io/1pyra%29mid_health%26care/jobs/5464740008) | Clearfield, PA |  | 2026-11-07 |  |
 | Samsung Semiconductor | [Customer Experience Strategy & Transformation Intern](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Customer-Experience-Strategy---Transformation-Intern_R121929) | 6625 Excellence Way, Plano, TX, USA |  | 2026-11-07 | no visa sponsorship |
-| Walmart Global Tech | [Summer 2027 Global Supply Chain Internship](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-Global-Supply-Chain-Internship_R-2702474) · Summer 2027 | Bentonville, AR | $16 to $28/hour | 2026-11-07 |  |
 | The Shipyard | [Account Strategy Intern](https://apply.workable.com/j/12CE5D4CDB) | Columbus, Ohio, United States (hybrid) | $18/hour | 2026-11-07 | no visa sponsorship |
 | Monadnock Construction | [Internship Program - Summer 2027](https://apply.workable.com/j/615DBACD22) · Summer 2027 | Brooklyn, New York, United States | $25/hour | 2026-11-07 |  |
 | Kobalt Music | [Intern, Contract Administration](https://apply.workable.com/j/EC40D49498) | Nashville, Tennessee, United States |  | 2026-11-07 |  |
@@ -756,3 +743,16 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95213849-facebook-administrator-paid-internship) | Indianapolis, IN, us |  | 2026-11-05 |  |
 | ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95213773-facebook-administrator-paid-internship) | San Francisco, CA, us |  | 2026-11-05 |  |
 | ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95213754-facebook-administrator-paid-internship) | Austin, TX, us |  | 2026-11-05 |  |
+| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95208361-facebook-administrator-paid-internship) | San Jose, CA, us |  | 2026-11-05 |  |
+| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95208298-facebook-administrator-paid-internship) | San Jose, CA, us |  | 2026-11-05 |  |
+| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95208247-facebook-administrator-paid-internship) | Dallas, TX, us |  | 2026-11-05 |  |
+| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95208193-facebook-administrator-paid-internship) | San Diego, CA, us |  | 2026-11-05 |  |
+| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95208178-facebook-administrator-paid-internship) | San Antonio, TX, us |  | 2026-11-05 |  |
+| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95208135-facebook-administrator-paid-internship) | Phoenix, AZ, us |  | 2026-11-05 |  |
+| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95208006-facebook-administrator-paid-internship) | Philadelphia, PA, us |  | 2026-11-05 |  |
+| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95204236-facebook-administrator-paid-internship) | Houston, TX, us |  | 2026-11-05 |  |
+| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95203821-facebook-administrator-paid-internship) | Chicago, IL, us |  | 2026-11-05 |  |
+| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95203350-facebook-administrator-paid-internship) | Los Angeles, CA, us |  | 2026-11-05 |  |
+| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95203296-facebook-administrator-paid-internship) | New York, NY, us |  | 2026-11-05 |  |
+| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95082092-facebook-administrator-paid-internship) | Seattle, WA, us |  | 2026-11-05 |  |
+| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/94699597-facebook-administrator-paid-internship) | Stockton, CA, us |  | 2026-11-05 |  |

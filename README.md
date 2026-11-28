@@ -6,38 +6,38 @@ resume and finds the ones you actually qualify for. The companies are the career
 Greenhouse, Lever, Ashby, SmartRecruiters, Workable, BambooHR, Breezy, Rippling, Recruitee, Teamtailor, Pinpoint and Gem.
 
 <!-- stats -->
-**636,176 US job postings from 20,123 companies**, updated 2026-11-27 (2,322 first seen that day).
+**625,903 US job postings from 20,007 companies**, updated 2026-11-28 (3,246 first seen that day).
 
-- [Internships and co-ops](jobs/internships.md): 17,085 open, 1,195 new this week
-- [New grad and entry level](jobs/new-grad.md): 49,184 open, 4,403 new this week
+- [Internships and co-ops](jobs/internships.md): 16,811 open, 892 new this week
+- [New grad and entry level](jobs/new-grad.md): 48,438 open, 3,669 new this week
 
 <details><summary>Postings by field</summary>
 
 | Field | Postings |
 |---|---:|
-| Business, consulting and operations | 129,923 |
-| Healthcare | 98,367 |
-| Skilled trades, service and retail | 70,289 |
-| Sales, marketing and communications | 56,397 |
-| Software engineering | 50,790 |
-| Other | 47,621 |
-| Finance, accounting and banking | 36,432 |
-| Mechanical, aerospace and manufacturing | 26,692 |
-| Data, ML and AI | 25,980 |
-| Hardware, chips and embedded | 17,718 |
-| Civil, construction and environmental | 16,783 |
-| Product, program and project management | 14,630 |
-| HR, legal and policy | 13,969 |
-| Other engineering | 9,300 |
-| Education | 8,839 |
-| Science and research | 7,391 |
-| Design and creative | 5,055 |
+| Business, consulting and operations | 127,523 |
+| Healthcare | 97,002 |
+| Skilled trades, service and retail | 68,769 |
+| Sales, marketing and communications | 55,619 |
+| Software engineering | 50,109 |
+| Other | 46,849 |
+| Finance, accounting and banking | 36,177 |
+| Mechanical, aerospace and manufacturing | 26,324 |
+| Data, ML and AI | 25,698 |
+| Hardware, chips and embedded | 17,392 |
+| Civil, construction and environmental | 16,250 |
+| Product, program and project management | 14,337 |
+| HR, legal and policy | 13,768 |
+| Other engineering | 9,177 |
+| Education | 8,701 |
+| Science and research | 7,214 |
+| Design and creative | 4,994 |
 
 </details>
 
-998 companies are a curated list; 19,125 more were found on the job-board systems with open APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, BambooHR and others) and are checked daily (66 failed on their last check).
+998 companies are a curated list; 19,009 more were found on the job-board systems with open APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, BambooHR and others) and are checked daily (50 failed on their last check).
 
-Curated boards that failed or looked wrong on their last check (their older postings are kept): Albertsons, American Express, Autodesk, CVS Health, Calpine, Canva, Daimler Truck North America, Deloitte, Disney, Electronic Arts, Epic Systems, Fluence Energy, Fluor, GE Aerospace, GoodRx, Harman, JetZero, Kyndryl, Liberty Mutual, MD Anderson, Macquarie, Microsoft, NXP, Netflix, Nielsen, Occidental University Recruiting, Old Mission, Qorvo, SAP, Southwest Airlines, Synchrony, Thoughtworks, Two Sigma, Valaris.
+Curated boards that failed or looked wrong on their last check (their older postings are kept): Albertsons, American Express, Autodesk, CPS Energy, CVS Health, Calpine, Canva, Daimler Truck North America, Deloitte, Disney, Fluence Energy, Fluor, GE Aerospace, GoodRx, Harman, JetZero, KPMG, Kyndryl, MD Anderson, Microsoft, NXP, New York Life, Nielsen, Occidental University Recruiting, Old Mission, Qorvo, Republic Services, SAP, Southwest Airlines, Synchrony, Thoughtworks, Valaris.
 <!-- /stats -->
 
 ## Three ways to use it
