@@ -1,6 +1,6 @@
 # Internships and co-ops: Civil, construction and environmental
 
-755 open, newest first (by the date the scraper first saw them), updated 2026-11-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+753 open, newest first (by the date the scraper first saw them), updated 2026-11-29. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -140,13 +140,12 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | F.H. Paschen | [Construction Intern - Merrillville Summer 2027](https://apply.workable.com/j/6A4C7275BE) · Summer 2027 | Merrillville, Indiana, United States | $22 to $24/hour | 2026-11-06 |  |
 | F.H. Paschen | [Construction Intern - Raleigh Summer 2027](https://apply.workable.com/j/62DDA68671) · Summer 2027 | Raleigh, North Carolina, United States | $22 to $24/hour | 2026-11-06 |  |
 | F.H. Paschen | [Construction Intern - Tampa Summer 2027](https://apply.workable.com/j/F2312D633B) · Summer 2027 | Tampa, Florida, United States | $22 to $24/hour | 2026-11-06 |  |
-| PND Engineers | [2027 Summer Civil Engineering Intern](https://pndengineers1.bamboohr.com/careers/105) · Summer 2027 | Anchorage, Alaska, United States | $20/hour | 2026-11-05 |  |
 | Baker Hughes | [Field Engineering Intern- Summer 2027 Opportunities](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-TX-HOUSTON-11150-EQUITY-DRIVE/Field-Engineering-Intern--Summer-2027-Opportunities_R169856) · Summer 2027 | US-TX-HOUSTON-11150 EQUITY DRIVE | $22 to $44/hour | 2026-11-05 | no visa sponsorship |
+| PND Engineers | [2027 Summer Civil Engineering Intern](https://pndengineers1.bamboohr.com/careers/105) · Summer 2027 | Anchorage, Alaska, United States | $20/hour | 2026-11-05 |  |
 | Fox Corporation | [Spring 2027 FOX Corporation Internship - Planning, Design, and Construction - Los Angeles](https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Spring-2027-FOX-Corporation-Internship---Planning--Design--and-Construction---Los-Angeles_R50034252) · Spring 2027 | Los Angeles, California, USA | $20/hour | 2026-11-05 |  |
 | Fox Corporation | [Summer 2027 FOX Corporation Internship - Planning, Design, and Construction - Los Angeles](https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Summer-2027-FOX-Corporation-Internship---Planning--Design--and-Construction---Los-Angeles_R50034253) · Summer 2027 | Los Angeles, California, USA | $20/hour | 2026-11-05 |  |
 | Acds | [Technical Specialist - Coordination Construction Apprenticeship](https://jobs.lever.co/acds/70ac8fc3-fbc3-4f84-ae5b-4fd86f140727) | North Little Rock, AR |  | 2026-11-05 |  |
 | Scarsella Bros., Inc. | [Summer 2027 Project Intern](https://scarsellabros.bamboohr.com/careers/115) · Summer 2027 | Puyallup, Washington, United States |  | 2026-11-05 | no visa sponsorship |
-| JGM | [Ironworker Apprentices (Traveling)](https://jgmusa.bamboohr.com/careers/317) | Little Rock, Arkansas, United States | $22 to $120/hour | 2026-11-05 |  |
 | MCIS Inc | [Project Engineer Intern](https://mcis.bamboohr.com/careers/178) | Phoenix, Arizona, United States |  | 2026-11-05 |  |
 | Waters Construction | [Project Engineer Intern (Spring/Summer)](https://watersconst.bamboohr.com/careers/65) · Spring | Bridgeport, Connecticut, United States | $20/hour | 2026-11-05 |  |
 | USG Corporation | [Project Engineer – Co-op/Intern](https://careers.usg.com/jobs/8580468-project-engineer-co-op-intern) | Otsego, United States |  | 2026-11-05 | no visa sponsorship |
@@ -172,7 +171,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Owen Ames Kimball | [Construction Management Intern - Colorado](https://oakmi.bamboohr.com/careers/241) | Castle Rock, Colorado, United States | $18 to $22/hour | 2026-11-05 |  |
 | Powers & Sons Construction | [Project Engineer Internship](https://powersandsons.bamboohr.com/careers/91) · Summer 2027 | Indianapolis, Indiana, United States |  | 2026-11-05 |  |
 | Stanley Consultants | [Student Intern 2027 - Transportation Construction Services](https://jobs.lever.co/stanleygroup/80b7085e-c61f-4759-9b6f-6e183cafa871) | Salt Lake City, UT |  | 2026-11-05 |  |
-| PND Engineers | [2027 Summer Civil Engineering Intern](https://pndengineers1.bamboohr.com/careers/106) · Summer 2027 | Seattle, Washington, United States | $20/hour | 2026-11-05 |  |
 | PND Engineers | [2027 Summer Civil Engineering Intern](https://pndengineers1.bamboohr.com/careers/107) · Summer 2027 | Juneau, Alaska, United States | $20/hour | 2026-11-05 |  |
 | Brindley Engineering | [Structural Engineer Intern](https://jobs.lever.co/brindleyengineering/e12e21fa-6a0b-45f6-82e9-dbc7366e44de) | Lisle, IL | $18 to $28/hour | 2026-11-05 |  |
 | Spence Brothers | [Construction Intern](https://spencebrothers.bamboohr.com/careers/70) | Traverse City, Michigan, United States |  | 2026-11-05 |  |
@@ -702,6 +700,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Kiewit | [Field Engineer Intern - Power Market (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lenexa-Field-Engineer-Intern-Power-Market-%28Summer-2027%29-KS/1415759600/) · Summer 2027 | Jackson, MS, US | $20 to $25/hour | 2026-10-20 | no visa sponsorship |
 | Kiewit | [Field Engineer Intern - Heavy Civil - Central District (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lone-Tree-Field-Engineer-Intern-Heavy-Civil-Central-District-%28Summer-2027%29-CO-80112/1426596700/) · Summer 2027 | San Ygnacio, TX, US | $21 to $25/hour | 2026-10-20 |  |
 | Kiewit | [Survey Intern - Heavy Civil - Central District (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lone-Tree-Survey-Intern-Heavy-Civil-Central-District-%28Summer-2027%29-CO-80112/1426596900/) · Summer 2027 | Wichita, KS, US | $20 to $24/hour | 2026-10-20 | no visa sponsorship |
+| Primoris | [Field Engineer Intern](https://prim.wd108.myworkdayjobs.com/Primoris/job/Nationwide/Field-Engineer-Intern_JR102285) | Nationwide |  | 2026-10-20 |  |
 | AEP | [Civil/Structural Designer Intern - New Albany, OH](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/New-Albany-OH/Civil-Structural-Designer-Intern---New-Albany--OH_R19383) | New Albany, OH | $20 to $22/hour | 2026-10-20 |  |
 | AEP | [Civil/Structural Designer Intern - Roanoke, VA](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Roanoke-VA/Civil-Structural-Designer-Intern---Roanoke--VA_R19382) | Roanoke, VA |  | 2026-10-20 |  |
 | AEP | [Civil/Structural Designer Intern - Tulsa, OK](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Tulsa-OK/Civil-Structural-Designer-Intern---Tulsa--OK_R19381) | Tulsa, OK |  | 2026-10-20 |  |
@@ -710,7 +709,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Federal Reserve System | [Project Management /Engineering Construction Co-Op](https://rb.wd5.myworkdayjobs.com/FRS/job/Philadelphia-PA/Electrical-Engineer---Project-Management---Co-Op--hourly-non-benefit-_R-0000033755) | Philadelphia, PA | $23/hour | 2026-10-20 |  |
 | ONE Gas | [Summer 2027 Construction Management Intern](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/job/10154) · Summer 2027 | Overland Park, KS, United States |  | 2026-10-20 |  |
 | Lowe's | [Store Operations Corporate Construction - Undergrad Internship - Summer 2027](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mooresville-NC-SSC-1999/Store-Operations-Corporate-Facilities---Undergrad-Internship---Summer-2027_JR-02650834-1) · Summer 2027 | Mooresville, NC (SSC) 1999 |  | 2026-10-20 |  |
-| Primoris | [Field Engineer Intern](https://prim.wd108.myworkdayjobs.com/Primoris/job/Nationwide/Field-Engineer-Intern_JR102285) | Nationwide |  | 2026-10-20 |  |
 | Occidental University Recruiting | [Environmental Engineering Intern](https://oxy.wd5.myworkdayjobs.com/UniversityRelations/job/Environmental-Engineering-Intern_JR110519) |  |  | 2026-10-20 |  |
 | Kroger | [Summer 2027 Construction Project Engineer Intern](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/237552) · Summer 2027 | Glen Allen, VA, United States |  | 2026-10-20 |  |
 | Kroger | [Summer 2027 Construction Project Engineer Intern](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/237550) · Summer 2027 | Louisville, KY, United States |  | 2026-10-20 |  |
@@ -756,3 +754,5 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ByteDance | [Research Intern (SDN Traffic Intelligence & Control) - 2027 Start (PhD)](https://joinbytedance.com/search/7668118098724079877) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | ByteDance | [Research Intern (SDN Traffic Intelligence & Control) - 2026 Start (PhD)](https://joinbytedance.com/search/7537161497627281682) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | ByteDance | [Research Intern (SDN Traffic Intelligence & Control) - 2026 Start (PhD)](https://joinbytedance.com/search/7537161874254776583) | Seattle, Washington, United States of America |  | 2026-10-20 |  |
+| TikTok | [Campaign Traffic Strategy & Operations Project Intern (TikTok Shop - US Operation) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7642504238279674165) | Seattle, Washington, United States of America |  | 2026-10-20 |  |
+| Applied Materials | [2027 Spring Structural Dynamics Analyst Co-op - BS or MS (Gloucester, MA)](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Spring-Structural-Dynamics-Analyst-Co-op---BS-or-MS--Gloucester--MA-_R2629885) · Spring 2027 | Gloucester,MA | $31 to $41/hour | 2026-10-19 |  |

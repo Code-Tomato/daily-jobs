@@ -1,6 +1,6 @@
 # New grad and entry level: Education
 
-369 open, newest first (by the date the scraper first saw them), updated 2026-11-28.
+362 open, newest first (by the date the scraper first saw them), updated 2026-11-29.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -13,8 +13,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Western Camps, Inc. | [Experienced Horseback Rider - Wrangler / Trail Guide (Part-Time)](https://ats.rippling.com/western-camps-inc/jobs/3dc87de2-b203-4b36-860d-ac11a56d821d) | Sanger, CA | $16.90 to $18.50/hour | 2026-11-26 |  |
 | A Bright Beginning Childcare | [Floater Teacher](https://job-boards.greenhouse.io/abrightbeginnings/jobs/5308708007) | 216 E 90th Dr., Merrillville, IN 46410 |  | 2026-11-25 |  |
 | Texas A&M University | [Library Specialist I](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Library-Specialist-I_R-097432-1) | College Station, TX | $15.85/hour | 2026-11-25 |  |
-| Texas Health Resources | [Admissions Specialist – PRN - Admitting ER](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012698&lang=en) | Plano |  | 2026-11-25 |  |
-| Texas Health Resources | [Admissions Specialist - Breast Center - Full Time - Days](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012656&lang=en) | Dallas |  | 2026-11-25 |  |
 | Texas Tech University | [Academic Advisor](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=929004) | Lubbock, Texas, US | $16.39 to $26.25/hour | 2026-11-25 |  |
 | University of Texas at Austin | [Development Specialist, Cockrell School of Engineering](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/UT-MAIN-CAMPUS/Development-Specialist--Cockrell-School-of-Engineering_R_00049314) | UT MAIN CAMPUS |  | 2026-11-24 |  |
 | Apollo After School | [Part Time Substitute Educator](https://apollo-after-school.breezy.hr/p/8e86017412cf-part-time-substitute-educator) | Ventura, CA | $21/hour | 2026-11-24 |  |
@@ -29,7 +27,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Discovery Kidzone | [Full Time Preschool Teacher](https://discoverykidzone.bamboohr.com/careers/501) | West Haven, Utah, United States | $15 to $18/hour | 2026-11-21 |  |
 | Equip Health | [Admissions Specialist (PST)](https://jobs.ashbyhq.com/equip/c55be18a-6d8f-4895-8963-f807924482a2) | Remote - USA |  | 2026-11-21 |  |
 | Town Square Academy | [Floater](https://job-boards.greenhouse.io/townsquareacademy/jobs/5304031007) | 7597 Taylor Road Riverdale, GA 30274 |  | 2026-11-21 |  |
-| Texas Health Resources | [Admissions Specialist – Admitting ER](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26011794&lang=en) | Plano |  | 2026-11-20 |  |
 | The Vanguard School | [Junior High Science Teacher (Grades 7-8)](https://thevanguardschool.bamboohr.com/careers/270) | Colorado Springs, Colorado, United States | $48,000 | 2026-11-20 |  |
 | UTRGV | [EARLY CHILDHOOD SPECIALIST](https://careers.utrgv.edu/postings/53185) | Edinburg, Texas |  | 2026-11-20 |  |
 | Rady Children's Health San Diego | [Preschool Classroom Floater - Alexa's PLAYC](https://jobs.rchsd.org/job/murrieta/preschool-classroom-floater-alexa-s-playc/1717/103512519664) | Murrieta, California | $24.26 to $33.36/hour | 2026-11-20 |  |
@@ -41,9 +38,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | New Mexico Junior College | [Part-Time Adult Education Instructor](https://nmjc.bamboohr.com/careers/77) | Hobbs, New Mexico, United States |  | 2026-11-19 | no visa sponsorship |
 | AHRC NYC | [Maintenance Worker (School) - Queens](https://jobs.smartrecruiters.com/AHRCNYC1/744000162095349-maintenance-worker-school-queens) | Queens, New York, us | $39,500 | 2026-11-18 |  |
 | Magical Beginnings | [Infant Teacher - Paid Winter Break](https://jobs.lever.co/magicalbeginningslc/31c340f0-c55c-4835-b9c7-e8f6aed03ef3) | Groveland, MA |  | 2026-11-18 |  |
-| Texas Health Resources | [Admissions Specialist I](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012469&lang=en) | Arlington |  | 2026-11-18 |  |
 | Texas Health Resources | [Admissions Specialist I](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012455&lang=en) | Fort Worth |  | 2026-11-18 |  |
-| UTRGV | [STUDENT SUCCESS SPECIALIST](https://careers.utrgv.edu/postings/53161) | Edinburg, Texas |  | 2026-11-18 |  |
 | Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/6953dba657a0-after-school-educator) | Jersey City, NJ | $20/hour | 2026-11-17 |  |
 | Covista | [FNP Capstone Practicum/Intensive - Part-time Faculty](https://jobs.smartrecruiters.com/Covista/744000161835039-fnp-capstone-practicum-intensive-part-time-faculty) | Remote, REMOTE, us |  | 2026-11-17 |  |
 | LaAmistad | [Afterschool Classroom Teacher](https://laamistadinc.bamboohr.com/careers/499) | Atlanta, Georgia, United States |  | 2026-11-17 | no visa sponsorship |
@@ -72,7 +67,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Big Ideas Educational Services | [Afterschool PE Teacher - 3PM-6PM](https://bigideas.bamboohr.com/careers/148) | Miami-Gardens, Florida, United States |  | 2026-11-11 |  |
 | DREAM | [[Immediate Start] Recess Coach - Mott Haven Elementary and Middle School](https://jobs.lever.co/wearedream/6ef77656-9bef-492b-aee3-d62e7de5f562) | New York, NY - Multi-Site | $17.50 to $18/hour | 2026-11-11 |  |
 | Parker Core Knowledge | [Preschool Teacher](https://ckcs.bamboohr.com/careers/54) | Parker, Colorado, United States | $26.88/hour | 2026-11-10 |  |
-| CSC Generation | [Seasonal Chef Instructor (Sur La Table)](https://jobs.lever.co/cscgeneration-2/2d2a17a6-2c29-4543-9842-b16e42113dcd) | King of Prussia, PA |  | 2026-11-10 |  |
 | Discovery Kidzone | [Part Time Teacher — Tues/Thurs Childcare & Preschool (Entry Level)](https://discoverykidzone.bamboohr.com/careers/491) | Bozeman, Montana, United States |  | 2026-11-10 |  |
 | FLIPANY | [Per Diem Instructor](https://flipany.bamboohr.com/careers/294) | Belle Glade, Florida, United States |  | 2026-11-10 |  |
 | Texas Health Resources | [Admissions Specialist I - PRN](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012031&lang=en) | Denton |  | 2026-11-10 |  |
@@ -131,7 +125,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CAIRO | [Inclusion Classroom Aide - ELC](https://cairo.bamboohr.com/careers/324) | Portland, Oregon, United States | $23.16/hour | 2026-11-05 |  |
 | Township of Upper St Clair | [Group Exercise Instructor](https://townshipusc.bamboohr.com/careers/251) | Upper St. Clair, Pennsylvania, United States |  | 2026-11-05 |  |
 | Kitsap Community Resources | [Head Start Teacher](https://kitsap-community-resources.breezy.hr/p/50869b59f3fa-head-start-teacher) | Bremerton, WA | $21.03 to $23.37/hour | 2026-11-05 |  |
-| Khan Lab School | [Makerspace Manager](https://khanlabschool.bamboohr.com/careers/235) | Mountain View, California, United States | $85,000 to $100,000 | 2026-11-05 |  |
 | Aspire Early Learning Academy | [Full Time Teacher](https://aspireearlylearningacademy.bamboohr.com/careers/80) | Moncks Corner, South Carolina, United States |  | 2026-11-05 |  |
 | Rocketship Public Schools | [Dedicated Aid-Paraprofessional](https://jobs.lever.co/rocketship/20448d55-97c3-4850-a662-86fff6e4c314) | Washington, DC |  | 2026-11-05 |  |
 | Principia Education | [SAT & Test Prep Tutor (In-Person)](https://principiaeducation.bamboohr.com/careers/34) | McLean, Virginia, United States | $50 to $100/hour | 2026-11-05 |  |

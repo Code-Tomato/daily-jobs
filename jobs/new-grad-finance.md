@@ -1,11 +1,14 @@
 # New grad and entry level: Finance, accounting and banking
 
-2,677 open, newest first (by the date the scraper first saw them), updated 2026-11-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+2,670 open, newest first (by the date the scraper first saw them), updated 2026-11-29. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| JPMorgan Chase | [Relationship Banker- Basking Ridge, NJ, Middlesex Somerset Market](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811268) | Basking Ridge, NJ, United States |  | 2026-11-29 |  |
+| JPMorgan Chase | [Associate Relationship Banker- South Jordan The District - South Jordan, Ut](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812649) | South Jordan, UT, United States |  | 2026-11-29 |  |
+| Goldman Sachs | [Asset & Wealth Management, Client Solutions Group, Management & Strategy, Analyst - New York](https://higher.gs.com/roles/184674) | New York, NY, United States | $85,000 to $110,000 | 2026-11-29 |  |
 | City of New York | [Asset Management Program Planner](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119626-asset-management-program-planner) | Queens, NY, us |  | 2026-11-28 |  |
 | City of New York | [Auditor](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119366-auditor) | New York City, NY, us |  | 2026-11-28 |  |
 | TD Bank | [Associate Banker II - Cranston, RI](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Cranston-Rhode-Island/Associate-Banker-II---Cranston--RI_R_1524589) | Cranston, Rhode Island |  | 2026-11-28 |  |
@@ -127,6 +130,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | TD Bank | [Associate Banker II - Part Time 20hr - Ocala](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Ocala-Florida/Associate-Banker-II---Part-Time-20hr---Ocala_R_1517540) | Ocala, Florida | $22 to $27.75/hour | 2026-11-25 |  |
 | TD Bank | [Relationship Banker I/Pemberton](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Pemberton-New-Jersey/Relationship-Banker-I-Pemberton_R_1517382) | Pemberton, New Jersey | $22.50 to $29/hour | 2026-11-25 |  |
 | TD Bank | [Associate Banker II (30 Hours Weekly) Huntington Station](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Huntington-Station-New-York/Associate-Banker-II--30-Hours-Weekly--Huntington-Station_R_1524079) | Huntington Station, New York |  | 2026-11-25 |  |
+| United Community Action Partnership, Inc | [Tax Program Specialist - Hutchinson (#1126K)](https://unitedcapmn.bamboohr.com/careers/457) | Hutchinson, Minnesota, United States | $20.57 to $31.54/hour | 2026-11-25 |  |
 | Accenture | [Customer Service Associate - Group Insurance](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/San-Antonio-10931-Laureate-Drive-OPS/Customer-Service-Associate---Group-Insurance_R00374694) | San Antonio, 10931 Laureate Drive, OPS | $21.68 to $40.53/hour | 2026-11-25 |  |
 | AIG | [Claims Analyst, Bilingual](https://aig.wd1.myworkdayjobs.com/aig/job/IN-Jeffersonville/Claims-Adjuster--Bilingual_JR2602040) | IN-Jeffersonville |  | 2026-11-25 |  |
 | Ascension | [Payroll Processor](https://jobs.ascension.org/us/en/job/18905) | Indianapolis, IN, US |  | 2026-11-25 |  |
@@ -237,7 +241,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | U.S. Bank | [Financial Analyst](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Saint-Paul-MN/Financial-Analyst_2026-0036587) | Saint Paul, MN | $24.18 to $32.21/hour | 2026-11-25 |  |
 | U.S. Bank | [Wealth Connect Investment Special Assistant](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Tempe-AZ/Wealth-Connect-Investment-Special-Assistant_2026-0035909) | Tempe, AZ | $20 to $22.50/hour | 2026-11-25 |  |
 | United Community Action Partnership, Inc | [Tax Program Specialist - Marshall (#1126J)](https://unitedcapmn.bamboohr.com/careers/456) | Marshall, Minnesota, United States | $20.57 to $31.54/hour | 2026-11-25 |  |
-| United Community Action Partnership, Inc | [Tax Program Specialist - Hutchinson (#1126K)](https://unitedcapmn.bamboohr.com/careers/457) | Hutchinson, Minnesota, United States | $20.57 to $31.54/hour | 2026-11-25 |  |
 | Distro | [Payroll Specialist](https://jobs.lever.co/distro/ef3b25cd-86b3-4731-927b-a3ff0eb72db7) | Renton, Washington | $21 to $24.50/hour | 2026-11-25 |  |
 | Huntington Bank | [Customer Experience Banker - Water St. - Port Huron, MI](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Port-Huron-MI/Customer-Experience-Banker---Port-Huron--MI_R0077732) | Port Huron, MI |  | 2026-11-25 | no visa sponsorship |
 | Huntington Bank | [Customer Experience Banker Non NMLS - Richardson, TX](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Richardson-TX/Customer-Experience-Banker-Non-NMLS---Richardson--TX_R0078106) | Richardson, TX |  | 2026-11-25 | no visa sponsorship |
@@ -385,7 +388,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Allstate | [Licensed Insurance Sales Representative (Remote / Home-Based)](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/AL---Birmingham/Licensed-Insurance-Sales-Representative--Remote---Home-Based-_R37251) | AL - Birmingham (remote) | $20/hour | 2026-11-21 | no visa sponsorship |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: South Florida & Islands Market](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Miami/Merrill-Advisor-Development-Program---Financial-Advisor--South-Florida---Islands-Market_26043373-1) | Miami |  | 2026-11-21 |  |
 | BMO | [Analyst, Global Markets Corporate Banking](https://jobs.bmo.com/us/en/job/R260027631) | New York, New York, United States of America | $95,000 to $110,000 | 2026-11-21 |  |
-| Christus Health | [Financial Analyst I - Business Office](https://careers.christushealth.org/opportunity/financial-analyst-i-business-office-405493) | Irving, TX, US |  | 2026-11-21 |  |
 | Delaware Nation Industries | [Spectrum Manager - 303203](https://apply.workable.com/j/4569AF3A8E) | Wright-Patterson Air Force Base, Ohio, United States |  | 2026-11-21 | clearance |
 | Emerson (NI) | [Finance Operations Analyst](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013819) | Chanhassen, MN, United States | $60,000 to $80,000 | 2026-11-21 |  |
 | Fidelity Investments | [Associate Tax Analyst](https://wd1.myworkdaysite.com/recruiting/fmr/FidelityCareers/job/Boston-MA/Associate-Tax-Analyst_2137274) | Boston, MA | $55,000 to $105,000 | 2026-11-21 | no visa sponsorship |
@@ -754,5 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | TD Bank | [Associate Banker I - Hazlet (20 hrs.)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Hazlet-New-Jersey/Associate-Banker-I---Hazlet--20-hrs-_R_1519138) | Hazlet, New Jersey | $21.50 to $26.75/hour | 2026-11-18 |  |
 | TD Bank | [Associate Banker II - 20 hrs - Westborough, MA (Bay St)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Westborough-Massachusetts/Associate-Banker-II---20-hrs---Westborough--MA--Bay-St-_R_1522464) | Westborough, Massachusetts | $22 to $27.75/hour | 2026-11-18 |  |
 | TD Bank | [Associate Banker II (30 Hour) - Salem, NH](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Salem-New-Hampshire/Associate-Banker-II--30-Hour----Salem--NH_R_1522473) | Salem, New Hampshire | $22 to $27.75/hour | 2026-11-18 |  |
-| TD Bank | [Associate Banker II - Newton, MA](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Newton-Centre-Massachusetts/Associate-Banker-II---Newton--MA_R_1515749) | Newton Centre, Massachusetts | $23.75 to $31/hour | 2026-11-18 |  |
-| TD Bank | [Retail Banker I (20) Leland](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Leland-North-Carolina/Retail-Banker-I--20--Leland_R_1522299) | Leland, North Carolina | $22.50 to $29/hour | 2026-11-18 |  |

@@ -1,6 +1,6 @@
 # New grad and entry level: Product, program and project management
 
-278 open, newest first (by the date the scraper first saw them), updated 2026-11-28.
+276 open, newest first (by the date the scraper first saw them), updated 2026-11-29.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -90,7 +90,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Quanta Services | [Project Manager](https://careers-quanta.icims.com/jobs/19764/project-manager/job) | Puyallup, WA | $38 to $46/hour | 2026-11-05 |  |
 | Agate Software | [Project Manager - Glendale AZ [PJM-2026-10]](https://jobs.lever.co/agatesoftware/09bede4b-c2b7-4bcd-b58c-e89b0cf449d2) | Glendale, AZ (hybrid) |  | 2026-11-05 |  |
 | Distro | [Sidewalk Program Manager](https://jobs.lever.co/distro/12fb6cd7-57b9-456d-b65d-88bf853608f0) | Ithaca, New York |  | 2026-11-05 |  |
-| Cultivate Initiatives | [Community Beautification Program Manager](https://cultivateinitiatives.bamboohr.com/careers/139) | Portland, Oregon, United States | $64,000 to $68,000 | 2026-11-05 |  |
 | Double L Management | [Assistant Project Manager (Fireproofing)](https://doublel.bamboohr.com/careers/82) | Westerville, Ohio, United States |  | 2026-11-05 |  |
 | PMA Consultants | [Assistant Project Manager](https://jobs.lever.co/pmaconsultants/46af906e-a7da-47b0-a1ca-577937313264) | Springfield, MA (hybrid) |  | 2026-11-05 |  |
 | Hive | [Associate Product Manager, Deploy Models](https://jobs.lever.co/hive/d5b22ed0-fdd2-4be1-8e6c-b6d734c17986) | San Francisco | $90,000 to $120,000 | 2026-11-05 |  |
@@ -215,8 +214,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | UC Irvine | [Project Manager (Part-Time Limited)](https://jobs.uci.edu/careers-home/jobs/152952) | Orange, California |  | 2026-11-02 |  |
 | University of Texas at Austin | [Associate Project Manager](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/UT-MAIN-CAMPUS/Associate-Project-Manager_R_00049783) | UT MAIN CAMPUS |  | 2026-11-02 | no visa sponsorship |
 | Lenovo | [Associate Product Manager – Strategic Partnerships (New Grad)](https://jobs.lenovo.com/en_US/careers/JobDetail/Associate-Product-Manager-Strategic-Partnerships-New-Grad/82513) | United States of America, North Carolina, Morrisville |  | 2026-10-30 |  |
-| CommonSpirit Health (St. Luke's Health) | [Program Manager Community Spiritual Care](https://www.commonspirit.careers/job/phoenix/program-manager-community-spiritual-care/35300/102566335776) | PHOENIX, AZ |  | 2026-10-29 |  |
 | Primoris | [Substation Project Manager I - PTD Denton](https://prim.wd108.myworkdayjobs.com/Primoris/job/Denton-TX/Substation-Project-Manager-I_JR103032) | Denton, TX |  | 2026-10-29 |  |
+| CommonSpirit Health (St. Luke's Health) | [Program Manager Community Spiritual Care](https://www.commonspirit.careers/job/phoenix/program-manager-community-spiritual-care/35300/102566335776) | PHOENIX, AZ |  | 2026-10-29 |  |
 | T-Mobile | [Associate Product Manager - App](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Associate-Product-Manager---App_REQ373263-1) | Bellevue, Washington | $77,000 to $152,790 | 2026-10-29 |  |
 | TikTok | [Product Manager Graduate (TikTok LIVE - Platform Trust And Ecosystem) - 2027 Start](https://lifeattiktok.com/search/7680761598014015797) | San Jose, California, United States of America |  | 2026-10-26 |  |
 | Black & Veatch | [Project Manager - Water/Wastewater](https://careers.bv.com/job/Des-Moines-Project-Manager-WaterWastewater-IA/1450472833/) | Des Moines, IA, US |  | 2026-10-23 |  |
@@ -246,16 +245,15 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Black & Veatch | [Distribution Project Manager](https://careers.bv.com/job/Ann-Arbor-Distribution-Project-Manager-MI-48103/1423580433/) | Ann Arbor, MI, US |  | 2026-10-20 |  |
 | Black & Veatch | [Project Manager, Industrial Water](https://careers.bv.com/job/Overland-Park-Project-Manager%2C-Industrial-Water-KS-66062/1402034333/) | Orlando, FL, US |  | 2026-10-20 |  |
 | Black & Veatch | [Project Manager, Industrial Water](https://careers.bv.com/job/Greenwood-Village-Project-Manager%2C-Industrial-Water-CO-80110/1402035033/) | Greenwood Village, CO, US | $142,648 to $242,495 | 2026-10-20 |  |
+| Guidehouse | [Program Management SETA](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---MD-Bethesda/Program-Management-SETA_42728) | US - MD, Bethesda | $115,200 to $172,800 | 2026-10-20 | clearance |
 | Aptiv | [Product Manager ADAS](https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Boston-MA---USA/Product-Manager-ADAS_J000703323) | Boston, MA - USA |  | 2026-10-20 |  |
 | Invesco | [Associate Product Manager, Equities](https://invesco.wd1.myworkdayjobs.com/IVZ/job/New-York-New-York/Assoc-Product-Mgr-EM-Equities_R-15536) | New York, New York |  | 2026-10-20 |  |
 | Adobe | [2027 MBA University Graduate - Product Manager](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-MBA-University-Graduate---Product-Manager_R171900) | San Jose | $105,300 to $205,150 | 2026-10-20 |  |
 | HPE | [Internal Project Manager I](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bloomington-Minnesota-United-States-of-America/Internal-Project-Manager-I_1213447) | Bloomington, Minnesota, United States of America | $57,500 to $130,000 | 2026-10-20 |  |
 | HPE | [PLM Program Manager Graduate](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/PLM-Program-Manager-Graduate_1213445-1) | Spring, Texas, United States of America | $62,900 to $145,300 | 2026-10-20 |  |
-| Guidehouse | [Program Management SETA](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---MD-Bethesda/Program-Management-SETA_42728) | US - MD, Bethesda | $115,200 to $172,800 | 2026-10-20 | clearance |
 | SLB | [Project Manager](https://careers.slb.com/jobdescription.aspx?id=WDR00136807) | Midland, United States |  | 2026-10-20 | no visa sponsorship |
 | Kinder Morgan | [Engineer-Production CO2](https://careers.kindermorgan.com/careers-home/jobs/6168) | SNYDER, Texas |  | 2026-10-20 |  |
 | Siemens | [Commercial Project Management Development Program](https://jobs.siemens.com/en_US/externaljobs/JobDetail/521258) |  |  | 2026-10-20 | no visa sponsorship |
-| ICF | [Commercial Program Manager – Small Business Energy Savings](https://careers.icf.com/us/en/job/R2602830) | Atlanta, Georgia, United States of America | $98,614 to $167,644 | 2026-10-20 |  |
 | The Trade Desk | [Product Manager II](https://job-boards.greenhouse.io/thetradedesk/jobs/5204413007) | New York | $151,400 to $227,000 | 2026-10-20 |  |
 | Texas Children's Hospital | [Facilities Project Manager I](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/426250) | Houston, TX, United States |  | 2026-10-20 |  |
 | Veeva Systems | [Associate Product Manager - Vault CRM Suite](https://jobs.lever.co/veeva/551b6963-1d68-4952-8dce-99950b658c72) | California - Pleasanton | $60,000 to $120,000 | 2026-10-20 |  |
@@ -264,17 +262,17 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Stripe | [Product Manager: New Grad Accelerator](https://stripe.com/jobs/search?gh_jid=7737124) | San Francisco, New York City, Seattle |  | 2026-10-20 |  |
 | Electronic Arts | [Associate Game Product Manager - MTX and Events (Apex Legends)](https://jobs.ea.com/en_US/careers/JobDetail/Associate-Game-Product-Manager-MTX-and-Events-Apex-Legends/216014) | Los Angeles - Chatsworth, United States of America |  | 2026-10-20 |  |
 | Siemens Energy | [Jr Commercial Project Manager](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Jr-Commercial-Project-Manager/305027) | Orlando, Florida, United States |  | 2026-10-20 |  |
-| TikTok | [Listing Governance Program Manager Graduate (TikTok Shop - Governance & Experience) - 2027 Start](https://lifeattiktok.com/search/7693569931690182965) | Seattle, Washington, United States of America |  | 2026-10-20 |  |
 | TikTok | [GEO Content Product Manager Graduate (TikTok Local Services) - 2027 Start](https://lifeattiktok.com/search/7667573235673073925) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Content Governance Strategy Program Manager Graduate (TikTok Shop - Governance & Experience) - 2027 Start](https://lifeattiktok.com/search/7689566686433331461) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Product Manager, Video Moderation, Platform Responsibility](https://lifeattiktok.com/search/7688558723866151221) | San Jose, California, United States of America |  | 2026-10-20 |  |
+| TikTok | [Listing Governance Program Manager Graduate (TikTok Shop - Governance & Experience) - 2027 Start](https://lifeattiktok.com/search/7693569931690182965) | Seattle, Washington, United States of America |  | 2026-10-20 |  |
+| TikTok | [POI Content Product Manager Graduate (TikTok Local Services) - 2027 Start](https://lifeattiktok.com/search/7667573398700165429) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Project Manager Graduate (Linehaul Management) - 2027 Start - 2027 Start](https://lifeattiktok.com/search/7689252942457194805) | Seattle, Washington, United States of America |  | 2026-10-20 |  |
 | TikTok | [FBT Seller Growth Central Strategy Project Manager Graduate (FBT Seller Growth) - 2027 Start](https://lifeattiktok.com/search/7671401479379339573) | Seattle, Washington, United States of America |  | 2026-10-20 |  |
-| TikTok | [POI Content Product Manager Graduate (TikTok Local Services) - 2027 Start](https://lifeattiktok.com/search/7667573398700165429) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Product Manager Graduate (Sales and Operations Management Platform) - 2027 Start](https://lifeattiktok.com/search/7673331530758228229) | San Jose, California, United States of America |  | 2026-10-20 |  |
-| TikTok | [Product Manager Graduate (Scaled Growth ) - 2027 Start](https://lifeattiktok.com/search/7675439423287314693) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Product Manager Graduate (Signal and Identity Product) - 2027 Start](https://lifeattiktok.com/search/7673330687380490501) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Product Manager Graduate (Ads Interface Platform) - 2027 Start](https://lifeattiktok.com/search/7673194618236078341) | San Jose, California, United States of America |  | 2026-10-20 |  |
+| TikTok | [Product Manager Graduate (Scaled Growth ) - 2027 Start](https://lifeattiktok.com/search/7675439423287314693) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Product Manager Graduate (Ads Interface Platform) - 2027 Start](https://lifeattiktok.com/search/7673198824630077701) | Seattle, Washington, United States of America |  | 2026-10-20 |  |
 | TikTok | [Creative Product Operations Graduate (International Advertising - Creative and Brand Innovation) - 2027 Start](https://lifeattiktok.com/search/7673910154845014325) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Creative Product Manager Graduate (Creative and Brand Innovation) - 2027 Start](https://lifeattiktok.com/search/7673256057754290437) | San Jose, California, United States of America |  | 2026-10-20 |  |

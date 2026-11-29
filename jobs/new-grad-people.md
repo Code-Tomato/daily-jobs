@@ -1,11 +1,14 @@
 # New grad and entry level: HR, legal and policy
 
-539 open, newest first (by the date the scraper first saw them), updated 2026-11-28.
+536 open, newest first (by the date the scraper first saw them), updated 2026-11-29.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/8658971c-70c7-4280-a065-dbc49b01cf9c) | Powell, Wyoming (remote) |  | 2026-11-29 |  |
+| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/981d740f-3154-4772-ae80-efeb588abcf2) | La Vista, Nebraska (remote) |  | 2026-11-29 |  |
+| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/cab78548-d80c-4342-9ade-0bec263f9d7c) | North Little Rock, Arkansas (remote) |  | 2026-11-29 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/275921d0-769c-4611-8b86-661e928e6b6c) | Miami, Florida (remote) |  | 2026-11-28 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/e55e5cc7-c2c9-471c-858b-293ad109ae83) | Fayetteville, North Carolina (remote) |  | 2026-11-28 |  |
 | Walgreens | [Specialist License](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26336&siteid=5014&PageType=JobDetails&jobid=1981545) | Deerfield, IL |  | 2026-11-28 |  |
@@ -35,7 +38,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Bosch | [Junior Managers Program – HR – Corporate](https://jobs.smartrecruiters.com/BoschGroup/744000163280979-junior-managers-program-hr-corporate) | Farmington Hills, MI, us |  | 2026-11-24 |  |
 | Charles Schwab | [Talent Advisor - Early Talent Team](https://www.schwabjobs.com/job/westlake/talent-advisor-early-talent-team/33727/103691877408) | Westlake, Texas |  | 2026-11-24 |  |
 | Evolution | [Junior Legal Counsel](https://jobs.smartrecruiters.com/Evolution/744000163290099-junior-legal-counsel) | Southfield, MI, us |  | 2026-11-24 |  |
-| Ingram Content Group | [Forklift Operator - M-F $19.50/hr](https://jobs.smartrecruiters.com/IngramContentGroup1/744000163340829-forklift-operator-m-f-19-50-hr) | Roseburg, OR, us |  | 2026-11-24 |  |
 | Next Level Exchange | [Recruiter](https://nlh.hiring.com/o/recruiter-39) | Solon, OH, US |  | 2026-11-24 |  |
 | SpaceX | [Technical Recruiter (Cape Canaveral)](https://boards.greenhouse.io/spacex/jobs/8959015002?gh_jid=8959015002) | Cape Canaveral, FL |  | 2026-11-24 | US citizens/persons only |
 | The Lisinski Law Firm | [Immigration Attorney - California Court](https://ats.rippling.com/lisinski-law-firm/jobs/4eab12f7-7714-4703-8689-91d14feeb6e5) | Santa Ana, CA | $40 to $80/hour | 2026-11-24 |  |
@@ -66,15 +68,13 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Barnes & Thornburg LLP | [Intellectual Property Technical Specialist – Life Sciences](https://jobs.ashbyhq.com/barnes/ed982493-06f0-4aaf-a8f3-98e42243d508) | Ann Arbor |  | 2026-11-20 |  |
 | Christus Health | [Human Resources Shared Services Specialist I - HR Shared Services](https://careers.christushealth.org/opportunity/human-resources-shared-services-specialist-i-hr-shared-services-406735) | Irving, TX, US |  | 2026-11-20 |  |
 | Katalyst Space Technologies | [Junior Technical Recruiter](https://job-boards.greenhouse.io/katalyst/jobs/6204724004) | Broomfield, Colorado, United States | $60,000 to $90,000 | 2026-11-20 | US citizens/persons only |
-| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/a8b08048-18cb-4e3f-b524-2bfd1512afda) | Pueblo, Colorado (remote) |  | 2026-11-19 |  |
-| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/beebd7ca-812e-4663-8692-efdc4cc2df51) | Goffstown, New Hampshire (remote) |  | 2026-11-19 |  |
+| Overwatch Imaging | [Compliance Specialist](https://overwatchimaging.bamboohr.com/careers/94) | Hood River, Oregon, United States |  | 2026-11-19 |  |
 | YWCA Seattle King Snohomish | [Legal Advocate, Gender Based Violence Services](https://jobs.lever.co/ywcaworks/84f66a35-be30-4c4f-b877-1e7024572df4) | Everett, WA |  | 2026-11-19 |  |
 | EquipmentShare | [Recruiter](https://www.equipmentshare.com/careers/openings/?gh_jid=8398924) | Columbia, MO (Headquarters) |  | 2026-11-19 |  |
 | Job Mobz | [Sourcer / Talent Researcher (Remote, Contract)](https://jobs.smartrecruiters.com/JobMobz1/744000162363214-sourcer-talent-researcher-remote-contract-) | Austin, TX, us (remote) |  | 2026-11-19 |  |
 | Job Mobz | [Sourcer / Talent Researcher (Remote, Contract)](https://jobs.smartrecruiters.com/JobMobz1/744000162363749-sourcer-talent-researcher-remote-contract-) | Chicago, IL, us (remote) |  | 2026-11-19 |  |
 | Job Mobz | [Sourcer / Talent Researcher (Remote, Contract)](https://jobs.smartrecruiters.com/JobMobz1/744000162359994-sourcer-talent-researcher-remote-contract-) | Raleigh, NC, us (remote) |  | 2026-11-19 |  |
 | Morgan & Morgan, P.A. | [General Liability Pre Suit Attorney](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6265284004) | Irvine, California, United States | $100,000 to $125,000 | 2026-11-19 |  |
-| Overwatch Imaging | [Compliance Specialist](https://overwatchimaging.bamboohr.com/careers/94) | Hood River, Oregon, United States |  | 2026-11-19 |  |
 | Coker, Robb & Cannon, PC | [Family Law Attorney - Denton](https://cokerlegal.bamboohr.com/careers/140) | Denton, Texas, United States |  | 2026-11-18 |  |
 | Quintairos, Prieto, Wood & Boyer, P.A. | [Paralegal– Foreclosure / Default Servicing](https://ats.rippling.com/qpwblaw/jobs/80685070-7423-40cc-b1fb-abeae0260340) | FL |  | 2026-11-18 |  |
 | WM (Waste Management) | [Small Equipment Operator - Benefits Day One!](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355981) | Milwaukee, WI, United States | $23/hour | 2026-11-18 |  |
@@ -86,10 +86,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SpaceX | [HR Generalist](https://boards.greenhouse.io/spacex/jobs/8943821002?gh_jid=8943821002) | Hawthorne, CA (hybrid) | $72,000 to $90,000 | 2026-11-17 | US citizens/persons only |
 | Traba | [Talent Recruiter](https://jobs.ashbyhq.com/traba/049b03de-d773-4c35-b08b-4a5acf76578a) | New York City, NY |  | 2026-11-17 |  |
 | Match Group | [Remediation Specialist](https://jobs.lever.co/matchgroup/5d3aa533-3a5f-478e-9713-71b0b4f7cfe8) | New York, New York |  | 2026-11-17 |  |
+| W Harris GSC | [Grocery Store Warehouse Worker / Forklift Operator / Fort Myer Base / $23.11–$30.71/hr / Part-Time](https://wharrisgsc.bamboohr.com/careers/82) | Fort Myer, Virginia, United States | $23.11 to $30.71/hour | 2026-11-14 |  |
 | JND | [[Entry Level] HR Specialist - Compensation Analysis & Benchmarking (18601-1)](https://jnd-inc.breezy.hr/p/54f5064c91c1-entry-level-hr-specialist-compensation-analysis-benchmarking-18601-1) | Plano, TX |  | 2026-11-14 |  |
 | Next Level Exchange | [Junior Recruiter](https://nlh.hiring.com/o/junior-recruiter-5) | Plano, TX, US |  | 2026-11-14 |  |
 | OLIPOP | [Quality Manager, Vendor Compliance](https://job-boards.greenhouse.io/olipop/jobs/8203934003) | Remote |  | 2026-11-14 |  |
-| W Harris GSC | [Grocery Store Warehouse Worker / Forklift Operator / Fort Myer Base / $23.11–$30.71/hr / Part-Time](https://wharrisgsc.bamboohr.com/careers/82) | Fort Myer, Virginia, United States | $23.11 to $30.71/hour | 2026-11-14 |  |
 | WM (Waste Management) | [Heavy Equipment Operator Benefits Day 1, Stable Hours, 401K Match](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2351407) | Deweyville, TX, United States | $20 to $22/hour | 2026-11-14 |  |
 | MidPen Housing | [HR Generalist (Foster City)](https://job-boards.greenhouse.io/midpenhousing/jobs/4502721009) | Foster City, California | $95,000 to $105,000 | 2026-11-12 |  |
 | Pre-Doctoral in Economics Program (PREP) | [Research Professional – Stephane Bonhomme, Kirill Ponomarev, David Ritzwoller (Full-Time, Benefits Eligible)](https://job-boards.greenhouse.io/bfiprep/jobs/8201702003) | Chicago, IL | $59,000 to $62,000 | 2026-11-12 |  |
@@ -127,7 +127,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Nebius | [Data Center Technician (Early Talent)](https://careers.nebius.com/?gh_jid=5010079101) | Kansas City, Missouri, United States | $48,000 to $72,000 | 2026-11-06 |  |
 | Collective | [Seasonal Corporate Compliance Specialist](https://jobs.ashbyhq.com/collective/64dbfdb8-8dbb-4074-a3b1-14f932dc9812) | United States |  | 2026-11-06 |  |
 | JGM | [Jr. Talent Acquisition Specialist (Contract)](https://jgmusa.bamboohr.com/careers/344) | Coatesville, Pennsylvania, United States |  | 2026-11-06 |  |
-| MAU | [Talent Acquisition Specialist](https://mau.bamboohr.com/careers/2160) | Richmond, Virginia, United States |  | 2026-11-06 |  |
 | Morgan & Morgan, P.A. | [Seeking Paralegal New Grads!](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6250785004) | Fort Lauderdale, Florida, United States |  | 2026-11-06 |  |
 | Runway | [Commercial Counsel Fellowship](https://jobs.ashbyhq.com/runway-ml/f4aa3f24-a6ff-4168-97ef-7e9d140ee19e) | Hybrid |  | 2026-11-06 |  |
 | WM (Waste Management) | [Heavy Equipment Operator, Day Shift, Day 1 Benefits](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355610) | Charleston, SC, United States | $20 to $23/hour | 2026-11-06 |  |
@@ -146,7 +145,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Uintah County UT | [Deputy Attorney I](https://uintahut.bamboohr.com/careers/299) | Vernal, Utah, United States | $100,000 | 2026-11-05 |  |
 | Private Label Staff | [Recruiter](https://privatelabelstaff.bamboohr.com/careers/1953) | Jacksonville, Florida, United States (Remote) |  | 2026-11-05 |  |
 | Private Label Staff | [Recruiter](https://privatelabelstaff.bamboohr.com/careers/1956) | Florence, Kentucky, United States (Remote) |  | 2026-11-05 |  |
-| Rea Landscape Management | [HR Specialist](https://realandscape.bamboohr.com/careers/109) | Charleston, South Carolina, United States | $28 to $32/hour | 2026-11-05 |  |
 | FNS Customs Brokers, Inc. | [Trade Compliance Specialist I](https://job-boards.greenhouse.io/chb/jobs/4722839006) | Carson, CA | $60,000 to $80,000 | 2026-11-05 |  |
 | GFA, Inc. | [Bilingual HR Clerk](https://gfainc.bamboohr.com/careers/494) | Valley, Alabama, United States |  | 2026-11-05 |  |
 | Crewe Advisors | [HR Specialist](https://creweadvisors.bamboohr.com/careers/68) | Salt Lake City, Utah, United States |  | 2026-11-05 |  |
@@ -158,7 +156,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Private Label Staff | [Recruiter](https://privatelabelstaff.bamboohr.com/careers/1924) | Jacksonville, Florida, United States (Remote) |  | 2026-11-05 |  |
 | Cgsfederal | [Paralegal](https://jobs.lever.co/cgsfederal/c6613219-c0b0-4cc8-9c7b-13f0819d6b43) | Omaha, NE |  | 2026-11-05 | clearance |
 | Hunter Douglas | [Talent Acquisition Manager](https://jobs.hunterdouglas.com/division/hunterdouglas/job/7814372003?gh_jid=7814372003) | Atlanta, GA, United States |  | 2026-11-05 |  |
-| The United Solutions Group Inc. USG1 | [Junior Criminal Attorney](https://jobs.smartrecruiters.com/TheUnitedSolutionsGroupIncUSG1/744000136429250-junior-criminal-attorney-) | Allentown, PA, us |  | 2026-11-05 |  |
 | Hmbl Tech | [Technical Sourcer](https://jobs.lever.co/hmbl-tech/6f22b18e-b91f-437c-b479-1a8045e50447) | Remote |  | 2026-11-05 |  |
 | Coker, Robb & Cannon, PC | [Family Law Attorney - Denton](https://cokerlegal.bamboohr.com/careers/123) | Denton, Texas, United States |  | 2026-11-05 |  |
 | Cgsfederal | [Law Clerk/Attorney (LC/A) – Junior](https://jobs.lever.co/cgsfederal/c264dcf8-5961-4061-9170-68507538e8ce) | Washington, DC |  | 2026-11-05 |  |
@@ -492,6 +489,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | WM (Waste Management) | [Heavy Equipment Operator Benefits Day 1, Stable Hours, 401K Match](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2352783) | Waverly, VA, United States | $20.50/hour | 2026-10-21 |  |
 | WM (Waste Management) | [Heavy Equipment Operator Benefits Day 1, Stable Hours, 401K Match](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2349418) | King George, VA, United States | $21 to $24.75/hour | 2026-10-21 |  |
 | WM (Waste Management) | [Heavy Equipment Operator Benefits Day 1, Stable Hours, 401K Match](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2350899) | Erie, PA, United States | $20/hour | 2026-10-21 |  |
+| LyondellBasell | [HR Reporting Specialist](https://careers.lyondellbasell.com/job/Houston-HR-Reporting-Specialist-TX-77056/1435607900/) | Houston, TX, US |  | 2026-10-20 |  |
 | Bechtel | [27 New Grad / US / Human Resources](https://jobs.bechtel.com/us/en/job/297261) | United States | $70,008 to $84,012 | 2026-10-20 | no visa sponsorship |
 | Edwards Lifesciences | [First Shift Entry Level Machine Operator $19.50/hr](https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---Utah--Salt-Lake-City/First-Shift-Entry-Level-Machine-Operator--1950-hr_Req-51654) | USA - Utah – Salt Lake City | $19.50/hour | 2026-10-20 |  |
 | Edwards Lifesciences | [Second Shift Entry Level Machine Operator $21.45/hr](https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---Utah--Salt-Lake-City/Second-Shift-Entry-Level-Machine-Operator--2145-hr_Req-51655) | USA - Utah – Salt Lake City | $19.50/hour | 2026-10-20 |  |
@@ -501,7 +499,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | KLA | [Product Safety & Compliance Engineer](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Product-Safety---Compliance-Enigineer_2635508) | Ann Arbor, MI | $105,900 to $180,000 | 2026-10-20 |  |
 | Hyundai Motor America | [Counsel, Franchise Law & Dealer Relations](https://careers-americas.hyundai.com/hma/job/Fountain-Valley-Counsel%2C-Franchise-Law-&-Dealer-Relations-CA-92708/1335694800/) | Fountain Valley, CA, US | $139,400 to $188,600 | 2026-10-20 |  |
 | Ameriprise Financial | [Paralegal](https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Boston-Massachusetts/Paralegal_R26_4146) | Boston, Massachusetts | $56,100 to $98,600 | 2026-10-20 |  |
-| LyondellBasell | [HR Reporting Specialist](https://careers.lyondellbasell.com/job/Houston-HR-Reporting-Specialist-TX-77056/1435607900/) | Houston, TX, US |  | 2026-10-20 |  |
 | iHeartMedia | [WMZQ - part time talent needed](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/Washington-Rockville-DC/WMZQ---part-time-talent-needed_Req39128-3) | Washington (Rockville), DC |  | 2026-10-20 |  |
 | iHeartMedia | [Part-Time On Air Talent- Power 105.1](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Part-Time-On-Air-Talent--Power-1051_Req39012) | New York, NY (55th St) |  | 2026-10-20 |  |
 | iHeartMedia | [Z100 Part-Time Air Talent](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Z100-Part-Time-Air-Talent_Req38816-2) | New York, NY (55th St) |  | 2026-10-20 |  |
@@ -519,8 +516,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Freeform | [Technical Recruiter](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7825476003) | Los Angeles, CA | $85,000 | 2026-10-20 |  |
 | Carta | [Paralegal, Compliance](https://job-boards.greenhouse.io/carta/jobs/7801331003) | Hamilton, NJ; Seattle,WA; Sandy,UT | $53,635 to $74,955 | 2026-10-20 |  |
 | Etched | [Technical Recruiter (Entry Level)](https://jobs.ashbyhq.com/Etched/06398761-0950-4e5c-8590-26f485ba5509) | San Jose |  | 2026-10-20 |  |
-| ByteDance | [Organizational Effectiveness Graduate (RD Mid-Platform) - 2027 Start](https://joinbytedance.com/search/7688391015880083717) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | ByteDance | [Talent Acquisition Partner - TAC Early Career (AMS)](https://joinbytedance.com/search/7662521405750380853) | San Jose, California, United States of America |  | 2026-10-20 |  |
+| ByteDance | [Organizational Effectiveness Graduate (RD Mid-Platform) - 2027 Start](https://joinbytedance.com/search/7688391015880083717) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | ByteDance | [Talent Acquisition Specialist Graduate (Data) - 2027 Start](https://joinbytedance.com/search/7668507242945825077) | Seattle, Washington, United States of America |  | 2026-10-20 |  |
 | ByteDance | [Talent Acquisition Specialist Graduate (Data) - 2027 Start](https://joinbytedance.com/search/7668508118561868037) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Talent Acquisition Graduate (TikTok Shop) - 2027 Start](https://lifeattiktok.com/search/7667181366027749685) | Los Angeles, California, United States of America |  | 2026-10-20 |  |

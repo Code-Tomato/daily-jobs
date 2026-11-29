@@ -1,11 +1,14 @@
 # New grad and entry level: Design and creative
 
-186 open, newest first (by the date the scraper first saw them), updated 2026-11-28.
+187 open, newest first (by the date the scraper first saw them), updated 2026-11-29.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| CannonDesign | [Interior Designer - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8962298002) | Dallas, TX |  | 2026-11-29 |  |
+| Clera | [Founding Product Designer](https://jobs.ashbyhq.com/Clera/6febf09e-4703-487e-b994-477160f30d7d) | San Francisco | $150,000 to $250,000 | 2026-11-29 |  |
+| Delaware Nation Industries | [Video Teleconferencing (VTC) Technician - 302920](https://apply.workable.com/j/3CBF6DB7E0) | Aiken, South Carolina, United States |  | 2026-11-29 | clearance |
 | GuidePoint Security | [Instructional Designer](https://boards.greenhouse.io/guidepointsecurity/jobs/6271335004?gh_jid=6271335004) | Remote |  | 2026-11-26 |  |
 | Rapt Studio | [Designer (Interior Design/Architecture)](https://jobs.lever.co/RaptStudio/ef5ab49b-6757-42fe-98d6-a3a60a35a050) | New York, NY | $50,000 to $80,000 | 2026-11-26 |  |
 | Texas A&M University | [CEHD - Graphic Designer I](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/CEHD---Graphic-Designer-I_R-099151-1) | College Station, TX |  | 2026-11-25 |  |
@@ -30,7 +33,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | KLA | [Product UX/UI Designer](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Product-UX-UI-Designer_2642334-1) | Ann Arbor, MI | $105,900 to $180,000 | 2026-11-20 |  |
 | CentralReach | [Instructional Designer I](https://job-boards.greenhouse.io/centralreach/jobs/4511461009) | Fort Lauderdale, Florida, United States, Holmdel, New Jersey, United S | $65,000 to $80,000 | 2026-11-19 |  |
 | EOS | [Tier 2 Audio Visual Field Technician](https://eosits.com/company/careers/?gh_jid=8950481002) | Los Angeles, California, United States | $32 to $41/hour | 2026-11-19 |  |
-| RugsUSA | [Junior Graphic Designer](https://ats.rippling.com/rugsusa/jobs/efc4e656-fd84-4746-bd05-527f6e65844a) | NJ |  | 2026-11-19 |  |
+| RugsUSA | [Junior Graphic Designer](https://ats.rippling.com/rugsusa/jobs/efc4e656-fd84-4746-bd05-527f6e65844a) | New York, NY |  | 2026-11-19 |  |
 | RVi Planning + Landscape Architecture | [Landscape Designer (Bonita Springs, FL)](https://job-boards.greenhouse.io/rvi/jobs/5296320007) | Bonita Springs, Florida, United States | $64,000 to $75,000 | 2026-11-19 |  |
 | RVi Planning + Landscape Architecture | [Landscape Designer (Tampa, FL)](https://job-boards.greenhouse.io/rvi/jobs/5296334007) | Tampa, Florida, United States | $64,000 to $75,000 | 2026-11-19 |  |
 | BHG Financial | [Learning Experience Designer](https://jobs.lever.co/bhg-inc/afaa797d-58cc-4795-8222-08f2263e1b27) | Remote |  | 2026-11-19 | no visa sponsorship |
@@ -123,8 +126,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Careerswift | [Graphic Designer](https://jobs.ashbyhq.com/careerswift.ai/ba2c3b68-9252-4c65-9bd7-5a0033f60a95) | United States | $50,000 to $70,000 | 2026-11-04 |  |
 | The Quality Group | [Packaging Designer (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/4967676101) | Hamburg (hybrid) |  | 2026-11-04 |  |
 | The Quality Group GmbH | [Packaging Designer (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/4967675101) | Hamburg (hybrid) |  | 2026-11-04 |  |
-| The Quality Group | [Graphic Designer Pre-Press (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/4966371101) | Hamburg (hybrid) |  | 2026-11-04 |  |
-| The Quality Group GmbH | [Graphic Designer Pre-Press (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/4966370101) | Hamburg (hybrid) |  | 2026-11-04 |  |
 | Virtualitics, Inc | [Product Designer](https://jobs.lever.co/virtualitics/1a10e5a8-1127-4e6e-a7a0-56f800398d19) | Remote |  | 2026-11-04 |  |
 | Tecovas | [Junior Designer, Men's Footwear](https://job-boards.greenhouse.io/tecovas/jobs/8756968002) | Austin, TX |  | 2026-11-04 |  |
 | Abramson Labor Group | [Law and Motion Attorney](https://jobs.smartrecruiters.com/AbramsonLaborGroup/3743990014860606-law-and-motion-attorney) | Burbank, CA, us | $110,000 to $180,000 | 2026-11-04 |  |
@@ -153,6 +154,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SWA Group | [Entry-level Landscape Designer (1-2 years of experience)](https://swa-group.breezy.hr/p/d33352a30e9d-entry-level-landscape-designer-1-2-years-of-experience) | San Francisco, CA |  | 2026-11-04 |  |
 | McAdams | [Designer I](https://job-boards.greenhouse.io/mcadams/jobs/4702846007) | Raleigh, North Carolina, United States |  | 2026-11-04 |  |
 | Benesch | [Bridge Designer (EIT)](https://www.benesch.com/job-openings/4655359007?gh_jid=4655359007) | Fort Worth, TX |  | 2026-11-04 |  |
+| Palantir Technologies | [Product Designer, New Grad - US Government](https://jobs.lever.co/palantir/5f7a90e7-f927-47bf-90ed-52d17c58ae02) | New York, NY | $125,000 to $130,000 | 2026-11-04 | clearance |
 | Jobs for Humanity | [Online Producers](https://jobs.smartrecruiters.com/JobsForHumanity/744000016284635-online-producers) | Boston, Massachusetts, us | $15 to $16/hour | 2026-11-04 |  |
 | Palantir Technologies | [Product Designer, New Grad - US Government](https://jobs.lever.co/palantir/32295454-6629-4f47-b11e-bbd7f5d41acb) | Palo Alto, CA | $125,000 to $130,000 | 2026-11-04 | clearance |
 | Palantir Technologies | [Product Designer, New Grad - US Government](https://jobs.lever.co/palantir/25378ba0-db78-4c70-8174-a05ce514fc65) | Washington, D.C. | $125,000 to $130,000 | 2026-11-04 | clearance |
@@ -166,7 +168,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Collabera | [Jr. User Experience (UX) Designer](https://jobs.smartrecruiters.com/Collabera2/85576357-jr-user-experience-ux-designer) | New York, NY, us |  | 2026-11-04 |  |
 | Collabera | [Graphic Designer](https://jobs.smartrecruiters.com/Collabera2/80516538-graphic-designer) | Seattle, WA, us |  | 2026-11-04 |  |
 | Atria Group LLC | [User Interface Designer (Entry level)](https://jobs.smartrecruiters.com/AtriaGroupLLC/599787-user-interface-designer-entry-level-) | Dallas, TX, us |  | 2026-11-04 |  |
-| Palantir Technologies | [Product Designer, New Grad - US Government](https://jobs.lever.co/palantir/5f7a90e7-f927-47bf-90ed-52d17c58ae02) | New York, NY | $125,000 to $130,000 | 2026-11-04 | clearance |
 | Thorne | [Performance Creative & Social Specialist](https://thorne.pinpointhq.com/en/postings/b2cc0395-e902-4078-9a14-4876d6e25740) | Remote, South Carolina (Remote) |  | 2026-11-04 |  |
 | Panasonic North America | [Technician I Visual Inspection, Rotating Days / A-Shift / 7AM-7PM](https://careers.na.panasonic.com/careers-home/jobs/51993) | Sparks, Nevada |  | 2026-10-30 |  |
 | Garmin | [Product Designer 1](https://careers.garmin.com/careers-home/jobs/19863) | Olathe, Kansas |  | 2026-10-28 |  |

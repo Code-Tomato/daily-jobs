@@ -1,6 +1,6 @@
 # Internships and co-ops: Product, program and project management
 
-277 open, newest first (by the date the scraper first saw them), updated 2026-11-28.
+275 open, newest first (by the date the scraper first saw them), updated 2026-11-29.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -70,10 +70,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Bask Health | [Apprentice Product Manager](https://apply.workable.com/j/641A955226) | United States |  | 2026-11-12 |  |
 | Bask Health | [Product Management Intern](https://apply.workable.com/j/AAE5145A49) | United States |  | 2026-11-12 |  |
 | Bask Health | [Product Operations Intern](https://apply.workable.com/j/69C7B282BF) | United States |  | 2026-11-12 |  |
-| Microsoft | [Product Manager: Internship Opportunities](https://apply.careers.microsoft.com/careers/job/1970393556953113) · Summer 2027 | Redmond, WA, US | $5,690 to $12,250/month | 2026-11-12 |  |
 | Rubrik | [Product Management Intern (MSP), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8346967?gh_jid=8346967) · Summer 2027 | Palo Alto, CA |  | 2026-11-12 |  |
 | Insomniac Games | [Publishing Project Management Intern - Undergraduate](https://job-boards.greenhouse.io/insomniac/jobs/6226347004) | United States, Burbank, CA | $36.50/hour | 2026-11-12 | no visa sponsorship |
-| Ayar Labs | [Intern, Program Management Office (PMO)](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1cb04b3660421) | San Jose, CA, United States | $50 to $60/hour | 2026-11-11 |  |
 | MacDonald-Miller Facility Solutions | [Intern - Inland Northwest Project Management](https://apply.workable.com/j/2A7CA0C98E) · Summer 2027 | Pullman, Washington, United States | $26/hour | 2026-11-11 |  |
 | Businessolver - Invitation Only | [Product Manager Internship (Remote)](https://job-boards.greenhouse.io/businessolverinvitationonly/jobs/8375098) | remote | $23.40/hour | 2026-11-11 |  |
 | Rubrik | [Product Management Intern (RCV), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8350601?gh_jid=8350601) · Summer 2027 | Palo Alto, CA |  | 2026-11-11 |  |
@@ -182,8 +180,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Kinder Morgan | [2027 BOLT Intern - Project Management](https://careers.kindermorgan.com/careers-home/jobs/6149) | HOUSTON, Texas |  | 2026-10-27 |  |
 | Keysight | [IT Project Manager, Intern](https://jobs.keysight.com/careers-home/jobs/54824) | Colorado Springs, Colorado | $24.89 to $26.81/hour | 2026-10-27 |  |
 | TikTok | [Project Manager Intern (Linehaul Management) - 2027 Summer - 2027 Start](https://lifeattiktok.com/search/7699929433938970933) · Summer 2027 | Middlesex, New Jersey, United States of America |  | 2026-10-27 |  |
-| TikTok | [Product-Led-Growth Product Manager Project Intern (Product Lead Growth) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7655421207605889333) | San Jose, California, United States of America |  | 2026-10-22 |  |
 | TikTok | [Product Manager Project Intern (GMPT Sales and Operations Management Platform) - 2026 Start (BS/ MS)](https://lifeattiktok.com/search/7620569902743406901) | San Jose, California, United States of America |  | 2026-10-22 |  |
+| TikTok | [Product-Led-Growth Product Manager Project Intern (Product Lead Growth) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7655421207605889333) | San Jose, California, United States of America |  | 2026-10-22 |  |
 | Q2 | [2027 Summer Internship - Product Operations](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-Texas/XMLNAME-2027-Summer-Internship---Product-Operations_REQ-12904-1) · Summer 2027 | Austin, Texas |  | 2026-10-20 | no visa sponsorship |
 | NVIDIA | [Product Management MBA Intern, Data Center GPU - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Data-Center-GPU---Summer-2027_JR2025670-1) · Summer 2027 | US, CA, Santa Clara |  | 2026-10-20 |  |
 | NVIDIA | [Product Management MBA Intern, Laptop - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Laptop---Summer-2027_JR2025905) · Summer 2027 | US, CA, Santa Clara |  | 2026-10-20 |  |
@@ -249,37 +247,37 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ByteDance | [Product Management Project Intern (Global Payment) - 2027 Start](https://joinbytedance.com/search/7686394581777631541) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | ByteDance | [Project Management Project Intern (Real Estate & Facilities - AMS) - 2026 Start (BS/MS)](https://joinbytedance.com/search/7620892797440379189) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Video Moderation & Platform Responsibility Product Manager Project Intern (TikTok-Platform Responsibility-Feed](https://lifeattiktok.com/search/7697105572165519621) | San Jose, California, United States of America |  | 2026-10-20 |  |
-| TikTok | [Product Operations Intern (TikTok Shop Apps and API) - 2027 Summer (MBA)](https://lifeattiktok.com/search/7668820702623467781) · Summer 2027 | Seattle, Washington, United States of America |  | 2026-10-20 |  |
-| TikTok | [Product Operations Intern (TikTok Shop Apps and API) - 2027 Summer](https://lifeattiktok.com/search/7669705525866383621) · Summer 2027 | Seattle, Washington, United States of America |  | 2026-10-20 |  |
+| TikTok | [Product Operations Intern (TikTok Shop Apps and API) - 2027 Summer (MBA)](https://lifeattiktok.com/search/7669927344569764101) · Summer 2027 | Seattle, Washington, United States of America |  | 2026-10-20 |  |
 | TikTok | [Recommendation Product Manager Intern (TikTok-Product-Content Ecosystem)- 2027 Summer](https://lifeattiktok.com/search/7667874197682899205) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Product Manager Intern (PGC) - 2027 Summer](https://lifeattiktok.com/search/7673365416605010229) · Summer 2027 | Los Angeles, California, United States of America |  | 2026-10-20 |  |
-| TikTok | [Cross-border E-commerce Product Operations Intern (TikTok Shop - User & Promotion Growth Product ) - 2026 Star](https://lifeattiktok.com/search/7689010193607051525) | Seattle, Washington, United States of America |  | 2026-10-20 |  |
+| TikTok | [Product Operations Intern (TikTok Shop Apps and API) - 2027 Summer (MBA)](https://lifeattiktok.com/search/7668820702623467781) · Summer 2027 | Seattle, Washington, United States of America |  | 2026-10-20 |  |
 | TikTok | [Product Operations Project Intern (TikTok-Platform Responsibility-Teen Experiences) - 2026 Start](https://lifeattiktok.com/search/7677483498854205701) | San Jose, California, United States of America |  | 2026-10-20 |  |
+| TikTok | [Cross-border E-commerce Product Operations Intern (TikTok Shop - User & Promotion Growth Product ) - 2026 Star](https://lifeattiktok.com/search/7689010193607051525) | Seattle, Washington, United States of America |  | 2026-10-20 |  |
 | TikTok | [Strategy Product Manager Project Intern (TikTok-Platform Responsibility) - 2026 Start](https://lifeattiktok.com/search/7649673091993454853) | San Jose, California, United States of America |  | 2026-10-20 |  |
-| TikTok | [Product Operations Intern (PGC) - 2027 Summer](https://lifeattiktok.com/search/7673361736079329541) · Summer 2027 | Los Angeles, California, United States of America |  | 2026-10-20 |  |
-| TikTok | [Creative Product Operations Intern (International Advertising - Creative and Brand Innovation) - 2027 Summer -](https://lifeattiktok.com/search/7693727532178229509) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 |  |
+| TikTok | [Product Operations Intern (TikTok Shop Apps and API) - 2027 Summer](https://lifeattiktok.com/search/7669705525866383621) · Summer 2027 | Seattle, Washington, United States of America |  | 2026-10-20 |  |
 | TikTok | [Product Manager Intern (PGC) - 2027 Summer](https://lifeattiktok.com/search/7673365923163638069) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 |  |
-| TikTok | [Creative Product Manager Intern (International Advertising - Creative and Brand Innovation) - 2027 Summer - In](https://lifeattiktok.com/search/7693732178706974981) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Product Manager Intern (Content and Service Ads) - 2027 Summer (MBA)](https://lifeattiktok.com/search/7676283436713593093) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 |  |
+| TikTok | [Creative Product Manager Intern (International Advertising - Creative and Brand Innovation) - 2027 Summer - In](https://lifeattiktok.com/search/7693732178706974981) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 |  |
+| TikTok | [Product Operations Intern (PGC) - 2027 Summer](https://lifeattiktok.com/search/7673361736079329541) · Summer 2027 | Los Angeles, California, United States of America |  | 2026-10-20 |  |
+| TikTok | [Product Manager Intern (Ads Interface and Platform) - 2027 Summer](https://lifeattiktok.com/search/7672562486917286149) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Product Operations Intern (PGC) - 2027 Summer](https://lifeattiktok.com/search/7673354724523526453) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Open Platform Product Project Intern (TikTok-Product-Open Platform) - 2026 Start](https://lifeattiktok.com/search/7672345290048817413) | San Jose, California, United States of America |  | 2026-10-20 |  |
-| TikTok | [Product Manager Intern (Ads Interface and Platform) - 2027 Summer](https://lifeattiktok.com/search/7672562486917286149) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 |  |
+| TikTok | [Creative Product Operations Intern (International Advertising - Creative and Brand Innovation) - 2027 Summer -](https://lifeattiktok.com/search/7693727532178229509) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Product Manager Intern (Scaled Growth) - 2027 Summer](https://lifeattiktok.com/search/7673559305519794437) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Strategy Product Manager Intern (TikTok-Platform Responsibility) - 2027 Summer](https://lifeattiktok.com/search/7670420287191517493) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Product Manager Intern (Content and Services) - 2027 Summer](https://lifeattiktok.com/search/7673337777708550405) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Product Manager Intern (Signal and Identity Product) - 2027 Summer](https://lifeattiktok.com/search/7672554809555192117) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Product Manager Intern (Ads Interface and Platform) - 2027 Summer](https://lifeattiktok.com/search/7672569081632229685) · Summer 2027 | Seattle, Washington, United States of America |  | 2026-10-20 |  |
 | TikTok | [Project Manager Intern (Linehaul Management) - 2027 Summer](https://lifeattiktok.com/search/7677806275910617349) · Summer 2027 | Seattle, Washington, United States of America |  | 2026-10-20 |  |
-| TikTok | [Product Manager Vertical Search Ads Mandarin Speaking Project intern (Content and Service Ads) - 2026 Start (B](https://lifeattiktok.com/search/7655410730217048373) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Global Product Operations Manager Project Intern (Global Business Solutions) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7660641959426132277) · Fall 2026 | San Jose, California, United States of America |  | 2026-10-20 |  |
-| TikTok | [Product Manager Intern (Commerce Ads) - 2027 Summer](https://lifeattiktok.com/search/7672557943224961333) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 |  |
+| TikTok | [Product Manager Vertical Search Ads Mandarin Speaking Project intern (Content and Service Ads) - 2026 Start (B](https://lifeattiktok.com/search/7655410730217048373) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Product Manager Shop Ads Creative Project Intern (Ads Interface and Platform) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7644986569989032197) | San Jose, California, United States of America |  | 2026-10-20 |  |
+| TikTok | [Product Manager Intern (Commerce Ads) - 2027 Summer](https://lifeattiktok.com/search/7672557943224961333) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Methodology Product Operations Project Intern (TikTok Shop - US Operation) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7642122220927584565) | Los Angeles, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Product Manager Project Intern (Ads Interface and Platform) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7634027348048709941) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Product Management Project Intern (TikTok Shop- Operations) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7583141608302987525) | Seattle, Washington, United States of America |  | 2026-10-20 |  |
 | TikTok | [Product Management Project Intern (TikTok Shop- Operations) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7584522934515714357) | Los Angeles, California, United States of America |  | 2026-10-20 |  |
-| TikTok | [Marketing Program Management Project Intern (TikTok Shop- Operations) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7594646816516852021) | Los Angeles, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Business Program Manager Project Intern (GBS SMB) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7600207384746068277) | Austin, Texas, United States of America |  | 2026-10-20 |  |
-| TikTok | [Product Operations Intern (TikTok Shop Apps and API) - 2027 Summer (MBA)](https://lifeattiktok.com/search/7669927344569764101) · Summer 2027 | Seattle, Washington, United States of America |  | 2026-10-20 |  |
+| TikTok | [Marketing Program Management Project Intern (TikTok Shop- Operations) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7594646816516852021) | Los Angeles, California, United States of America |  | 2026-10-20 |  |
 | Blue Origin | [Summer 2027 Terawave Product Management Internship - MBA](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Kent-WA/Summer-2027-Terawave-Product-Management-Internship---MBA_R74200) · Summer 2027 | Kent, WA | $50/hour | 2026-10-19 | US citizens/persons only |
 | Texas Instruments | [Program Management Engineer Intern](https://careers.ti.com/en/sites/CX_1/job/25017539) | Dallas, TX, United States |  | 2026-10-19 | no visa sponsorship |

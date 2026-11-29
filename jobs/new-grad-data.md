@@ -1,11 +1,15 @@
 # New grad and entry level: Data, ML and AI
 
-1,510 open, newest first (by the date the scraper first saw them), updated 2026-11-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,501 open, newest first (by the date the scraper first saw them), updated 2026-11-29. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Jobs for Humanity | [Copy of Copy of Copy of Data Entry Clerk](https://jobs.smartrecruiters.com/JobsForHumanity/744000164134869-copy-of-copy-of-copy-of-data-entry-clerk) | San Diego, CA, us |  | 2026-11-29 |  |
+| Jobs for Humanity | [Copy of Copy of Data Entry Clerk](https://jobs.smartrecruiters.com/JobsForHumanity/744000164134829-copy-of-copy-of-data-entry-clerk) | Bridgeport, CT, us |  | 2026-11-29 |  |
+| Jobs for Humanity | [Copy of Data Entry Clerk](https://jobs.smartrecruiters.com/JobsForHumanity/744000164134789-copy-of-data-entry-clerk) | Louisville, KY, us |  | 2026-11-29 |  |
+| Jobs for Humanity | [Data Entry Clerk](https://jobs.smartrecruiters.com/JobsForHumanity/744000164134752-data-entry-clerk) | Huntsville, AL, us |  | 2026-11-29 |  |
 | Usasurveyjob | [Remote Data Entry Clerk - Part Time](https://jobs.lever.co/usasurveyjob/11686202-d3da-49fb-828c-011d04e8e583) | Huntington Beach, California (remote) |  | 2026-11-27 |  |
 | Usasurveyjob | [Remote Data Entry Clerk - Part Time](https://jobs.lever.co/usasurveyjob/33aacc97-357d-422d-91f7-b5edd495be01) | Fullerton, California (remote) |  | 2026-11-27 |  |
 | Usasurveyjob | [Remote Data Entry Clerk - Part Time](https://jobs.lever.co/usasurveyjob/6d71cdf1-8fd8-4612-8789-2c15c5931c01) | Corpus Christi, Texas (remote) |  | 2026-11-27 |  |
@@ -200,7 +204,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Vurvey Labs, Inc. | [Applied AI Specialist](https://ats.rippling.com/vurvey-labs-inc/jobs/a3f11794-6792-4b44-8fe7-a30d5c538aa5) | Cincinnati, OH |  | 2026-11-13 |  |
 | UTHealth Houston | [Epic Business Intelligence Applications Specialist I in Clinical Technology (Remote)](https://careers.uth.tmc.edu/us/en/job/260002G2) | Texas Medical Center-Houston, Texas, United States (remote) |  | 2026-11-12 |  |
 | Adobe | [2027 University Graduate - Data Scientist](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Data-Scientist_R173462) | San Jose | $90,000 to $164,250 | 2026-11-12 |  |
-| Experian | [Data Scientist, Fraud Risk Detection](https://jobs.smartrecruiters.com/Experian/744000161186552-data-scientist-fraud-risk-detection) | United States, UNITED STATES, us |  | 2026-11-12 |  |
 | VIDIZMO LLC | [Business Development Representative (BDR), AI Live Insight](https://vidizmo.bamboohr.com/careers/454) | Tysons, Virginia, United States (Remote) |  | 2026-11-12 |  |
 | Guidehouse | [Data Engineer](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---AL-Huntsville/Data-Engineer_46403) | US - AL, Huntsville |  | 2026-11-12 | clearance |
 | Guidehouse | [Neuroscience Research Scientist](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---MD-Baltimore/Neuroscience-Research-Scientist_46467) | US - MD, Baltimore | $65,000 to $108,000 | 2026-11-12 |  |
@@ -562,7 +565,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Artera 2 | [Associate AI Builder](https://jobs.lever.co/artera-2/eae88c70-fbf5-4525-890c-d3f9377418b0) | Seattle, Washington |  | 2026-11-05 | no visa sponsorship |
 | Freedman HealthCare | [Data Engineer 1](https://freedmanhealth.bamboohr.com/careers/74) | United States (Remote) |  | 2026-11-05 |  |
 | Peakhealth AI Inc | [AI Product Manager](https://ats.rippling.com/peakhealth-ai/jobs/65f2319e-f462-4358-9ff5-6b4e56041b90) | San Francisco, CA |  | 2026-11-05 |  |
-| Mint Source | [AI Visual Creator (Static Ads)](https://mintsource.bamboohr.com/careers/163) | Remote |  | 2026-11-05 |  |
 | Arootah | [Quantitative Researcher - Portfolio Management](https://jobs.lever.co/arootah/b754b2ba-52fd-4791-a6c4-54a926c25713) | Boston, MA |  | 2026-11-05 |  |
 | Cgsfederal | [HR Data Analytics & Reporting Specialist (HRDARS) – Junior](https://jobs.lever.co/cgsfederal/4bab3e18-7cf6-4d4f-aa11-56db4e83e7ed) | Washington, DC |  | 2026-11-05 |  |
 | Cgsfederal | [Analytics/Dashboarding Analyst (ADA) – Junior](https://jobs.lever.co/cgsfederal/3c087454-4d74-4a3a-afe6-e2b18ca0fbfb) | Washington, DC |  | 2026-11-05 |  |
@@ -754,5 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Bikky | [Data Analyst - Data Operations](https://jobs.gem.com/bikky/am9icG9zdDpzZP7kWfEFU_aadmielBxz) | New York City |  | 2026-11-04 |  |
 | Exiger | [AI Product Builder](https://www.exiger.com/careers/?gh_jid=6202657004) | McLean, Virginia, United States; Richmond, Virginia, United States |  | 2026-11-04 |  |
 | Featherless AI | [Founding Business Development Rep (AI Cloud US/CA)](https://jobs.ashbyhq.com/featherlessai/9b163fae-7470-469a-884d-f17061f168b5) | Remote (US & Canada) |  | 2026-11-04 |  |
-| Turner & Townsend | [Facility Asset Data Collection Specialist - ADC](https://jobs.smartrecruiters.com/TurnerTownsend/744000150467989-facility-asset-data-collection-specialist-adc) | Houston, TEXAS, us |  | 2026-11-04 |  |
-| Twin Health | [Product Analytics Associate Engineer](https://job-boards.greenhouse.io/twinhealth/jobs/6188602004) | Remote, USA | $110,000 to $120,000 | 2026-11-04 | no visa sponsorship |

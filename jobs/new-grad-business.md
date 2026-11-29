@@ -1,11 +1,15 @@
 # New grad and entry level: Business, consulting and operations
 
-10,457 open, newest first (by the date the scraper first saw them), updated 2026-11-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+10,379 open, newest first (by the date the scraper first saw them), updated 2026-11-29. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000164164349-restaurant-zone-manager) | Weslaco, TX, us |  | 2026-11-29 |  |
+| Deep Infra | [Business Operations Associate](https://jobs.gem.com/deep-infra/am9icG9zdDo86hdhvbRuVmYx-41jya5A) | Palo Alto, CA, USA |  | 2026-11-29 |  |
+| Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000164132491-restaurant-zone-manager) | Tallahassee, FL, us |  | 2026-11-29 |  |
+| selfpublishing.com | [Weekend & Events Sales Representative (Austin, TX - In Office)](https://ats.rippling.com/selfpublishingcom-careers/jobs/6b723e00-98a0-4f78-980b-76d7a71906a9) | West Lake Hills, TX | $35,000 | 2026-11-29 |  |
 | H-E-B | [San Antonio 12 (Highway 281/Loop 1604) Shelf Edge - Shelf Edge Specialist - Part time](https://careers.heb.com/careers-home/jobs/243855) | San Antonio, Texas |  | 2026-11-28 |  |
 | Texas Children's Hospital | [Unit Clerical Asst](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429200) | Katy, TX, United States |  | 2026-11-28 |  |
 | Activate Games | [Game Facilitator](https://activategames.bamboohr.com/careers/964) | Altamonte Springs, Florida, United States |  | 2026-11-28 |  |
@@ -40,6 +44,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000164081499-restaurant-manager) | Flagstaff, AZ, us |  | 2026-11-28 |  |
 | Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000164074040-restaurant-zone-manager) | East Brunswick, NJ, us |  | 2026-11-28 |  |
 | Silverado | [On-Call Front Desk Receptionist (AM)](https://job-boards.greenhouse.io/silverado/jobs/5310937007) | Austin, Texas | $15 to $18/hour | 2026-11-28 |  |
+| Support Services Group | [Real Time Analyst](https://ssg-texas.breezy.hr/p/d4d162bb0591-real-time-analyst) | Waco, TX |  | 2026-11-28 |  |
 | Topsort | [Legal Associate](https://job-boards.greenhouse.io/topsort/jobs/5495617008) | Somerville, Massachusetts, United States |  | 2026-11-28 |  |
 | Truist | [Fraud Specialist I](https://careers.truist.com/us/en/job/R0121380) | Wilson, North Carolina, USA |  | 2026-11-28 |  |
 | Truist | [Fraud Specialist I](https://careers.truist.com/us/en/job/R0121382) | Wilson, North Carolina, USA |  | 2026-11-28 |  |
@@ -48,8 +53,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Carvana | [Asset Protection & Safety Associate I - 1st Shift](https://www.carvana.com/careers/apply?gh_jid=8374909) | Tolleson, AZ | $17/hour | 2026-11-28 | no visa sponsorship |
 | Carvana | [Security Operation Center Associate - 1st Shift](https://www.carvana.com/careers/apply?gh_jid=8353693) | Tempe, AZ | $20 to $21/hour | 2026-11-28 | no visa sponsorship |
 | Baylor Scott & White Health | [Supply Chain Services Service Line Coordinator](https://jobs.bswhealth.com/us/en/job/26019200) | Marble Falls, Texas, United States |  | 2026-11-28 |  |
-| The Quality Group GmbH | [International Commercial Strategy Lead (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/4842202101) | Großbritannien, remote |  | 2026-11-28 |  |
+| MATS Research | [Compute Operations Specialist](https://ats.rippling.com/mats-research/jobs/62cbbd7e-123e-4019-bc45-e34cdb7dd6ef) | BERKELEY, CA | $100,000 to $130,000 | 2026-11-28 |  |
+| GatherUp | [Growth Account Executive - Santa Monica](https://job-boards.greenhouse.io/gatherup/jobs/4401384009) | Santa Monica, Ca |  | 2026-11-28 |  |
+| GatherUp | [Growth Account Executive - Walnut Creek](https://job-boards.greenhouse.io/gatherup/jobs/4245902009) | San Francisco Bay Area, California |  | 2026-11-28 |  |
 | The Quality Group GmbH | [International Commercial Strategy Lead (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/4842199101) | Niederlande, remote |  | 2026-11-28 |  |
+| The Quality Group GmbH | [International Commercial Strategy Lead (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/4842202101) | Großbritannien, remote |  | 2026-11-28 |  |
 | The Quality Group | [International Commercial Strategy Lead (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/4829673101) | Deutschland, remote |  | 2026-11-28 |  |
 | The Quality Group GmbH | [International Commercial Strategy Lead (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/4830202101) | Deutschland, remote; Hamburg (hybrid) |  | 2026-11-28 |  |
 | TeleSolv Consulting | [Protective Security Resource & Countermeasure Integration Analyst, Junior](https://telesolvconsulting.pinpointhq.com/en/postings/14ba89f6-a0f3-47e2-baa5-0b827f76c233) | Alexandria, Virginia |  | 2026-11-28 |  |
@@ -380,7 +388,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000163538019-restaurant-manager) | Colorado Springs, CO, us |  | 2026-11-25 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000163528389-restaurant-manager) | Orlando, FL, us |  | 2026-11-25 |  |
 | Raising Cane's | [Hourly Restaurant Manager (Shift Manager)](https://jobs.smartrecruiters.com/RaisingCanes/744000163517739-hourly-restaurant-manager-shift-manager-) | New Orleans, LA, us |  | 2026-11-25 |  |
-| Raising Cane's | [Hourly Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000163484920-hourly-restaurant-manager) | Nashville, TN, us |  | 2026-11-25 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000163470279-restaurant-manager) | Schererville, IN, us |  | 2026-11-25 |  |
 | Reformation | [Operations Associate, Temporary Part-Time - Williamsburg](https://job-boards.greenhouse.io/reformation/jobs/8413997) | Brooklyn, NY | $17 to $19/hour | 2026-11-25 |  |
 | Rippling | [Implementation Manager, Global Contractors](https://ats.rippling.com/rippling/jobs/9ec793a4-bf2c-47ae-b89b-2d45f0dcaac2) | Remote (United States) |  | 2026-11-25 |  |
@@ -413,8 +420,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | US Physical Therapy | [Front Office Coordinator](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017077506-front-office-coordinator) | Rockledge, FL, us |  | 2026-11-25 |  |
 | Vanguard | [Inbound Sales Consultant](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Scottsdale-AZ/Inbound-Sales-Consultant_184353) | Scottsdale, AZ (hybrid) |  | 2026-11-25 | no visa sponsorship |
 | Vast | [Buyer II, Indirect](https://boards.greenhouse.io/vast/jobs/4731813006?gh_jid=4731813006) | Long Beach, California, United States | $73,964 to $126,061.20 | 2026-11-25 |  |
-| Vast | [Inventory Coordinator, 1st shift](https://boards.greenhouse.io/vast/jobs/4731806006?gh_jid=4731806006) | Long Beach, California, United States | $21 to $36/hour | 2026-11-25 |  |
 | Vast | [Inventory Coordinator, 1st shift](https://boards.greenhouse.io/vast/jobs/4731810006?gh_jid=4731810006) | Long Beach, California, United States | $21 to $36/hour | 2026-11-25 |  |
+| Vast | [Inventory Coordinator, 1st shift](https://boards.greenhouse.io/vast/jobs/4731806006?gh_jid=4731806006) | Long Beach, California, United States | $21 to $36/hour | 2026-11-25 |  |
 | Vast | [Inventory Coordinator, 2nd shift](https://boards.greenhouse.io/vast/jobs/4731803006?gh_jid=4731803006) | Long Beach, California, United States | $21 to $36/hour | 2026-11-25 |  |
 | Verizon | [Retail Sales Associate](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/60-Square-Dr-Victor-New-York/Retail-Sales-Associate_R-1104352) | 60 Square Dr, Victor, New York | $16 to $21/hour | 2026-11-25 |  |
 | Verizon | [Retail Sales Associate](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/1244-US-HWY-31-N-Greenwood-Indiana/Retail-Sales-Associate_R-1104340-1) | 1244 US HWY 31 N, Greenwood, Indiana | $16 to $21/hour | 2026-11-25 |  |
@@ -471,7 +478,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Fivetran | [Account Executive, Commercial (Austin)](https://www.fivetran.com/careers/job?gh_jid=8215273003) | USA - Austin (dbt) | $100,000 to $120,000 | 2026-11-24 |  |
 | Fivetran | [Account Executive, Commercial (Oakland)](https://www.fivetran.com/careers/job?gh_jid=8215275003) | Oakland, California, United States; Oakland, California, United States | $100,000 to $120,000 | 2026-11-24 |  |
 | Kroger | [Cherry Picker/Replenisher](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/255902) | Phoenix, AZ, United States |  | 2026-11-24 |  |
-| Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000163342389-restaurant-zone-manager) | Edison, NJ, us |  | 2026-11-24 |  |
 | Raymond James | [Registered Practice Business Coordinator](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers/job/Eagle-Idaho---United-States/Registered-Practice-Business-Coordinator_R-0013991) | Eagle, Idaho - United States |  | 2026-11-24 |  |
 | Service Corporation International | [Field Operations Support Assistant (part-time)](https://sci.wd5.myworkdayjobs.com/SCI/job/CO---Boulder/Field-Operations-Support-Assistant--part-time-_Req168771-1) | CO - Boulder | $18.50/hour | 2026-11-24 |  |
 | Verizon | [Retail Sales Associate](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/4747-Wilson-AVE-SW-Grandville-Michigan/Retail-Sales-Associate_R-1104313) | 4747 Wilson AVE SW, Grandville, Michigan | $16 to $21/hour | 2026-11-24 |  |
@@ -683,17 +689,14 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Comstock | [Security Officer Mon-Tues 11pm-7am](https://job-boards.greenhouse.io/comstock/jobs/4513413009) | Charlotte, North Carolina |  | 2026-11-24 |  |
 | Terra Energy | [Administrative support / Front Office](https://ats.rippling.com/terra-energy/jobs/918626e9-f874-40b6-a228-c77ee62ed13a) | Miami, FL |  | 2026-11-24 |  |
 | Truist | [Fraud Specialist I](https://careers.truist.com/us/en/job/R0121821) | Charlotte, North Carolina, USA |  | 2026-11-24 |  |
-| Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000161394399-restaurant-zone-manager) | East Brunswick, NJ, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000161391819-restaurant-manager) | San Jose, CA, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000161390149-restaurant-manager) | Westmont, IL, us |  | 2026-11-24 |  |
-| Raising Cane's | [Restaurant Manager (Hourly Manager)](https://jobs.smartrecruiters.com/RaisingCanes/744000161346209-restaurant-manager-hourly-manager-) | Jackson Heights, NY, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000161324150-restaurant-zone-manager) | Dallas, TX, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000161213549-restaurant-manager) | Dallas, TX, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000161210949-restaurant-manager) | Maple Grove, MN, us |  | 2026-11-24 |  |
 | Kiewit | [Coordinator, Internal Communication](https://kiewitcareers.kiewit.com/job/Omaha-Coordinator%2C-Internal-Communication-NE-68046/1439607600/) | Omaha, NE, US |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000161182896-restaurant-manager) | Thornton, CO, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000161168401-restaurant-manager) | Peoria, AZ, us |  | 2026-11-24 |  |
-| Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000161164090-restaurant-zone-manager) | Walnut Creek, CA, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000161137629-restaurant-manager) | Sandy, UT, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000161135469-restaurant-zone-manager) | Covington, LA, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000161115730-restaurant-zone-manager) | Alexandria, LA, us |  | 2026-11-24 |  |
@@ -709,26 +712,20 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Raising Cane's | [Restaurant Manager (Hourly)](https://jobs.smartrecruiters.com/RaisingCanes/744000160953620-restaurant-manager-hourly-) | Las Vegas, NV, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160934787-restaurant-manager) | Midwest City, OK, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160933589-restaurant-zone-manager) | Katy, TX, us |  | 2026-11-24 |  |
-| Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160919472-restaurant-zone-manager) | Middleburg Heights, OH, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160898279-restaurant-manager) | Gahanna, OH, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160742929-restaurant-manager) | Kentwood, MI, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160730784-restaurant-zone-manager) | New Orleans, LA, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160728609-restaurant-manager) | Goodyear, AZ, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160727810-restaurant-manager) | Avondale, AZ, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160699229-restaurant-manager) | Houma, LA, us |  | 2026-11-24 |  |
-| Raising Cane's | [Restaurant Zone Manager - Hourly Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160685171-restaurant-zone-manager-hourly-manager-) | Plano, TX, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160662296-restaurant-manager) | Killeen, TX, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160662359-restaurant-manager) | Madison, MS, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160492829-restaurant-manager) | Tyler, TX, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160346717-restaurant-manager) | Brick, NJ, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160302969-restaurant-manager) | Springfield, IL, us |  | 2026-11-24 |  |
-| Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160298674-restaurant-manager) | Kokomo, IN, us |  | 2026-11-24 |  |
-| Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160299159-restaurant-zone-manager) | Avon, IN, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160296159-restaurant-manager) | Columbus, OH, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160261659-restaurant-manager) | Vernon Hills, IL, us |  | 2026-11-24 |  |
-| Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160245619-restaurant-zone-manager) | Kentwood, MI, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160234399-restaurant-zone-manager) | Myrtle Beach, SC, us |  | 2026-11-24 |  |
-| Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000160220890-restaurant-zone-manager) | Denham Springs, LA, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000159978869-restaurant-manager) | Albuquerque, NM, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000159948774-restaurant-zone-manager) | Champaign, IL, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000159936039-restaurant-zone-manager) | Laurel, MS, us |  | 2026-11-24 |  |
@@ -749,10 +746,13 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Raising Cane's | [Hourly Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000159655001-hourly-restaurant-manager) | Baton Rouge, LA, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000159536870-restaurant-zone-manager) | Colma, CA, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000159531752-restaurant-manager) | Walnut Creek, CA, us |  | 2026-11-24 |  |
-| Raising Cane's | [Restaurant Manager (Hourly Manager)](https://jobs.smartrecruiters.com/RaisingCanes/744000159512179-restaurant-manager-hourly-manager-) | Commack, NY, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000159508029-restaurant-manager) | Euless, TX, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000159491877-restaurant-zone-manager) | Willoughby, OH, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000159435339-restaurant-manager) | Ridgeland, MS, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000159424875-restaurant-manager) | Brandon, FL, us |  | 2026-11-24 |  |
-| Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000159427409-restaurant-zone-manager) | Tallahassee, FL, us |  | 2026-11-24 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000159425938-restaurant-manager) | Tallahassee, FL, us |  | 2026-11-24 |  |
+| Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000159417245-restaurant-manager) | Katy, TX, us |  | 2026-11-24 |  |
+| Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000159403099-restaurant-manager) | Natchitoches, LA, us |  | 2026-11-24 |  |
+| Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000159287379-restaurant-manager) | New York, NY, us |  | 2026-11-24 |  |
+| Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000159287229-restaurant-manager) | New York, NY, us |  | 2026-11-24 |  |
+| Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000159266329-restaurant-manager) | Oakland, CA, us |  | 2026-11-24 |  |

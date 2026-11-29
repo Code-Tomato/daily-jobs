@@ -1,6 +1,6 @@
 # Internships and co-ops: Healthcare
 
-3,137 open, newest first (by the date the scraper first saw them), updated 2026-11-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,112 open, newest first (by the date the scraper first saw them), updated 2026-11-29. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -91,19 +91,13 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern - Grad](https://jobs.cvshealth.com/us/en/job/R1113554) | 1127 N. BRIDGE STREET, Elkin, North Carolina,United States | $23.75 to $42/hour | 2026-11-25 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1114093) | 59 GEORGE ST., Charleston, South Carolina,United States | $20 to $23.75/hour | 2026-11-25 |  |
 | Green Tree School & Services | [School Psychology Intern](https://jobs.ashbyhq.com/Green-Tree-School-and-Services/31d6c613-ab6b-4a24-8ec3-2a7929f50e08) | Philadelphia, PA |  | 2026-11-25 | clearance |
-| ICF | [2027 Summer Intern, Program Operations (MD; VA)](https://careers.icf.com/us/en/job/R2603469) · Summer 2027 | Reston, Virginia, United States of America | $23/hour | 2026-11-25 | no visa sponsorship |
-| Munson Healthcare | [Medical Assistant Apprenticeship - Cedarwood Internal Medicine](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017076726-medical-assistant-apprenticeship-cedarwood-internal-medicine) | Traverse City, Michigan, us | $17.01 to $17.26/hour | 2026-11-25 |  |
 | Munson Healthcare | [Medical Assistant Apprenticeship - Empire Family Care](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017064326-medical-assistant-apprenticeship-empire-family-care) | Empire, Michigan, us | $17.01 to $17.26/hour | 2026-11-25 |  |
-| Munson Healthcare | [Medical Assistant Apprenticeship - Frankfort Medical Group](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017064285-medical-assistant-apprenticeship-frankfort-medical-group) | Frankfort, Michigan, us | $17.01 to $17.26/hour | 2026-11-25 |  |
-| Munson Healthcare | [Medical Assistant Apprenticeship - Prudenville Family Practice](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017064206-medical-assistant-apprenticeship-prudenville-family-practice) | Prudenville, Michigan, us | $17.01 to $17.26/hour | 2026-11-25 |  |
 | Munson Healthcare | [Medical Assistant Apprenticeship - Manistee Primary Care](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017064146-medical-assistant-apprenticeship-manistee-primary-care) | Manistee, Michigan, us | $17.01 to $17.26/hour | 2026-11-25 |  |
-| Munson Healthcare | [Medical Assistant Apprenticeship - Boyne Area Health Center](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017063926-medical-assistant-apprenticeship-boyne-area-health-center) | Boyne City, Michigan, us | $17.01 to $17.26/hour | 2026-11-25 |  |
 | The Lockwood Group, LLC | [Healthcare Communications Intern](https://job-boards.greenhouse.io/lockwood/jobs/5231381007) | Stamford, CT |  | 2026-11-25 |  |
 | Christus Health | [Nurse Intern UIW - Nursing Internship](https://careers.christushealth.org/opportunity/nurse-intern-uiw-nursing-internship-405718) | San Antonio, TX, US |  | 2026-11-24 |  |
 | Christus Health | [Nurse Intern UIW - Nursing Internship](https://careers.christushealth.org/opportunity/nurse-intern-uiw-nursing-internship-405719) | San Antonio, TX, US |  | 2026-11-24 |  |
 | Amgen | [Grad Intern - Global Medical Program Management (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Grad-Intern---Global-Medical-Program-Management--Summer-2027-_R-261947) · Summer 2027 | United States - Remote | $35.34 to $41.20/hour | 2026-11-24 |  |
 | Central Health (Travis County) | [Community Health Worker Apprentice](https://careers-centralhealth.icims.com/jobs/11482/community-health-worker-apprentice/job) | Austin, TX |  | 2026-11-24 |  |
-| Christus Health | [Nurse Extern II - Nursing Internship](https://careers.christushealth.org/opportunity/nurse-extern-ii-nursing-internship-406863) | San Antonio, TX, US |  | 2026-11-24 |  |
 | City of Hope | [Pharmacy Intern](https://www.cityofhopejobs.org/job/12628/pharmacy-intern-pharmacy-us-ca-duarte/) | Duarte, CA, US |  | 2026-11-24 |  |
 | CommonSpirit Health (St. Luke's Health) | [Patient Care Tech Apprenticeship](https://www.commonspirit.careers/job/colorado-springs/patient-care-tech-apprenticeship/35300/103216062224) | Colorado Springs, CO |  | 2026-11-24 |  |
 | CommonSpirit Health (St. Luke's Health) | [Patient Care Tech Apprenticeship](https://www.commonspirit.careers/job/colorado-springs/patient-care-tech-apprenticeship/35300/103216062304) | Colorado Springs, CO |  | 2026-11-24 |  |
@@ -133,9 +127,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1112372) | 5501 W. OAKLAND PARK BLVD., Lauderhill, Florida,United States | $20.50 to $24.25/hour | 2026-11-24 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1112377) | 520 S. FEDERAL HWY., Boca Raton, Florida,United States | $20.50 to $24.25/hour | 2026-11-24 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1112379) | 16550 NE 6TH AVE, Miami, Florida,United States | $20.50 to $24.25/hour | 2026-11-24 |  |
-| Munson Healthcare | [Medical Assistant Apprenticeship - Boyne Area Health Center](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017047576-medical-assistant-apprenticeship-boyne-area-health-center) | Boyne City, Michigan, us | $17.01 to $17.26/hour | 2026-11-24 |  |
-| Munson Healthcare | [Medical Assistant Apprenticeship - Cedarwood Internal Medicine](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017030222-medical-assistant-apprenticeship-cedarwood-internal-medicine) | Traverse City, Michigan, us | $17.01 to $17.26/hour | 2026-11-24 |  |
-| Munson Healthcare | [Medical Assistant Apprenticeship - Family Practice Clinic](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017030146-medical-assistant-apprenticeship-family-practice-clinic-) | Traverse City, Michigan, us | $17.01 to $17.26/hour | 2026-11-24 |  |
 | Samaritan Center | [Practicum/Internship Application Fall 2027](https://samaritanlancaster.bamboohr.com/careers/53) · Fall 2027 | Lancaster, Pennsylvania, United States |  | 2026-11-24 |  |
 | Texas Health Resources | [Computed Tomography (CT) Tech Apprentice](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26011857&lang=en) | Fort Worth |  | 2026-11-24 |  |
 | UTMB Health | [CMC Medication Aide Student Trainee - Halbert Unit](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2607164&lang=en) | United States-Texas-Burnet | $16.25/hour | 2026-11-24 | clearance |
@@ -323,7 +314,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Henry Ford Health | [Respiratory Therapy Extern](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990016909347-respiratory-therapy-extern) | Detroit, MI, us |  | 2026-11-18 |  |
 | Henry Ford Health | [Social Worker Intern](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990016902456-social-worker-intern) | Jackson, MI, us |  | 2026-11-18 |  |
 | Kaizo Health | [Paid Marketing Intern – Healthcare Outreach (Part-Time, Flexible Hours)](https://ats.rippling.com/kaizo-health/jobs/14216ae7-b167-4492-9d43-4fd912753835) | Rockville, MD |  | 2026-11-18 |  |
-| Munson Healthcare | [Medical Assistant Apprenticeship - Cedarwood Internal Medicine](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990016903596-medical-assistant-apprenticeship-cedarwood-internal-medicine) | Traverse City, Michigan, us | $17.01 to $17.26/hour | 2026-11-18 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105178) | 15395 NW 82ND AVE., Miami Lakes, Florida,United States | $20.50 to $24.25/hour | 2026-11-18 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105174) | 12080 SOUTH JOG RD., Boynton Beach, Florida,United States | $20 to $23.75/hour | 2026-11-18 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105225) | 28740 S DIXIE HWY, Homestead, Florida,United States | $20.50 to $24.25/hour | 2026-11-18 |  |
@@ -388,10 +378,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1106789) | 555 E. STATE ST., Athens, Ohio,United States | $20 to $23.75/hour | 2026-11-17 |  |
 | Galaxy | [2027 Environmental Health & Safety Engineer Intern-Afton Texas](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6262681004) | Afton, Texas |  | 2026-11-17 |  |
 | Marsh McLennan | [Marsh People and Investments Health and Benefits Summer Internship- Nashville- College Program 2027](https://mmc.wd1.myworkdayjobs.com/MMC/job/Nashville---West-End/Marsh-People-and-Investments-Health-and-Benefits-Summer-Internship--Nashville--College-Program-2027_R_371344) · Fall 2027 | Nashville - West End (hybrid) |  | 2026-11-17 | no visa sponsorship |
-| Munson Healthcare | [Medical Assistant Apprenticeship - Boyne Area Health Center](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990016892046-medical-assistant-apprenticeship-boyne-area-health-center) | Boyne City, Michigan, us | $17.01 to $17.26/hour | 2026-11-17 |  |
-| Munson Healthcare | [Medical Assistant Apprenticeship - Empire Family Care](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990016891806-medical-assistant-apprenticeship-empire-family-care) | Empire, Michigan, us | $17.01 to $17.26/hour | 2026-11-17 |  |
-| Munson Healthcare | [Medical Assistant Apprenticeship - Frankfort Medical Group](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990016891306-medical-assistant-apprenticeship-frankfort-medical-group) | Frankfort, Michigan, us | $17.01 to $17.26/hour | 2026-11-17 |  |
-| Munson Healthcare | [Medical Assistant Apprenticeship - Manistee Primary Care](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990016890306-medical-assistant-apprenticeship-manistee-primary-care) | Manistee, Michigan, us | $17.01 to $17.26/hour | 2026-11-17 |  |
 | Constellation Energy | [Summer 2027 Engineering Intern - Lusby, MD](https://jobs.constellationenergy.com/careers-home/jobs/138691) · Summer 2027 | Lusby, Maryland |  | 2026-11-16 |  |
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105770) | 2502 TRIMMIER RD., Killeen, Texas,United States | $30 to $42/hour | 2026-11-16 |  |
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105514) | 640 HURST STREET, Center, Texas,United States | $32.50 to $42/hour | 2026-11-16 |  |
@@ -756,3 +742,17 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Ascension | [Intern Imaging](https://jobs.ascension.org/us/en/job/30447) | Evansville, IN, US |  | 2026-11-13 |  |
 | Tri-County Therapy | [Therapy Center Internship](https://tct.bamboohr.com/careers/398) | Ladson, South Carolina, United States |  | 2026-11-13 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1103424) | 4166 S STAPLES ST, Corpus Christi, Texas,United States | $20 to $23.75/hour | 2026-11-13 |  |
+| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1103427) | 1400 24TH AVE NW, Norman, Oklahoma,United States | $20 to $23.75/hour | 2026-11-13 |  |
+| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1103416) | 7301 HILLSIDE RD., Amarillo, Texas,United States | $20 to $23.75/hour | 2026-11-13 |  |
+| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102777) | 3401 JOE BATTLE BLVD., El Paso, Texas,United States | $20 to $23.75/hour | 2026-11-13 |  |
+| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102947) | 1780 LEE TREVINO, El Paso, Texas,United States | $20 to $23.75/hour | 2026-11-13 |  |
+| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102780) | 150 WATERLOO COMMONS DR., Waterloo, Illinois,United States | $20 to $23.75/hour | 2026-11-13 |  |
+| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102722) | 10070 GRAVOIS RD., Affton, Missouri,United States | $20 to $23.75/hour | 2026-11-13 |  |
+| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102717) | 8650 BIG BEND BLVD., Webster Groves, Missouri,United States | $20 to $23.75/hour | 2026-11-13 |  |
+| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102735) | 60 HAMPTON VILLAGE PLAZA, St. Louis, Missouri,United States | $20 to $23.75/hour | 2026-11-13 |  |
+| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102727) | 5055 ARSENAL ST., St. Louis, Missouri,United States | $20 to $23.75/hour | 2026-11-13 |  |
+| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102775) | 5720 N. BELT WEST, Belleville, Illinois,United States | $20 to $23.75/hour | 2026-11-13 |  |
+| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102969) | 1550 SOUTH ST., Lincoln, Nebraska,United States | $20 to $23.75/hour | 2026-11-13 |  |
+| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1103129) | 10555 N ORACLE RD, Oro Valley, Arizona,United States | $21.25 to $25/hour | 2026-11-13 |  |
+| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1008040) | 1212 S. GREENFIELD RD., Mesa, Arizona,United States | $30 to $42/hour | 2026-11-13 |  |
+| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102954) | 201 S. CLINTON, Iowa City, Iowa,United States | $20 to $23.75/hour | 2026-11-13 |  |

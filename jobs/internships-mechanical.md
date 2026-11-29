@@ -1,11 +1,12 @@
 # Internships and co-ops: Mechanical, aerospace and manufacturing
 
-1,379 open, newest first (by the date the scraper first saw them), updated 2026-11-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,374 open, newest first (by the date the scraper first saw them), updated 2026-11-29. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Sorting Robotics | [Robotics Engineering Co-Op Internship](https://apply.workable.com/j/05B01A3981) | Los Angeles, California, United States | $25/hour | 2026-11-28 |  |
 | Blue Sky Plumbing & Heating | [HVAC Installation Apprentice](https://apply.workable.com/j/4A0817896B) | Wheat Ridge, Colorado, United States | $22 to $30/hour | 2026-11-26 |  |
 | Firestorm | [Aerospace Engineering Intern](https://jobs.gem.com/firestorm/am9icG9zdDq34Gmi0VhCUI9oRYF2VY7g) | San Diego, CA | $28 to $34/hour | 2026-11-26 | US citizens/persons only |
 | Firestorm | [Mechanical Engineering Intern](https://jobs.gem.com/firestorm/am9icG9zdDrWT320YdAoaMIVTtrwfFQn) | San Diego, CA | $28 to $34/hour | 2026-11-26 | US citizens/persons only |
@@ -57,7 +58,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BNSF Railway | [Signal Apprentice - Montana Division (04)](https://jobs.bnsf.com/us/en/job/96238) | Billings, MT, United States | $39.32 to $45.56/hour | 2026-11-21 |  |
 | CesiumAstro | [Summer 2027 - Mechanical Engineering Internship](https://jobs.lever.co/CesiumAstro/6bbaaee4-2d16-4fcf-89ba-f6791960a099) · Summer 2027 | El Segundo, CA |  | 2026-11-21 | US citizens/persons only |
 | Christian Brothers Automotive | [Automotive Apprentice / General Service Technician / Weekends Off / Bixby](https://jobs.smartrecruiters.com/ChristianBrothersAutomotive/744000162828089-automotive-apprentice-general-service-technician-weekends-off-bixby) | Bixby, Oklahoma, us |  | 2026-11-21 |  |
-| Flowserve | [Welding Apprentice-1](https://flowserve.wd1.myworkdayjobs.com/applied/job/Raleigh-North-Carolina-US/Welding-Apprentice-1_R-22158) | Raleigh, North Carolina US |  | 2026-11-21 |  |
 | FormFactor | [Intern, Mechanical Engineering](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Intern--Mechanical-Engineering_JR101451) | Livermore, CA | $25.80 to $33.86/hour | 2026-11-21 |  |
 | GlobalFoundries | [Contamination Free Manufacturing (CFM) Intern (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Contamination-Free-Manufacturing--CFM--Intern--Summer-2027-_JR-2604644) · Summer 2027 | USA - Vermont - Essex Junction | $20 to $40/hour | 2026-11-21 |  |
 | Lucid Motors | [Intern, ADAS Platform Tools, Summer 2027](https://lucidmotors.com/careers/search/5290796007?gh_jid=5290796007) · Summer 2027 | Newark, CA | $53 to $72/hour | 2026-11-21 |  |
@@ -170,7 +170,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | GM | [2027 Summer Intern - Automotive Technician](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Automotive-Technician_JR-202624129) · Summer 2027 | Milford, Michigan, United States of America |  | 2026-11-15 | no visa sponsorship |
 | Fluor | [Infrastructure Construction Intern](https://careers.fluor.com/careers/job/1099556940479) | Austin, US-TX, United States | $39,000 to $53,000 | 2026-11-15 |  |
 | Daimler Truck North America | [Manufacturing Engineering Intern - Thomas Built Bus](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/High-Point-NC-US/Manufacturing-Engineering-Intern---Thomas-Built-Bus_DT-20682) | High Point, NC US | $21 to $29/hour | 2026-11-14 |  |
-| Lennox | [HVAC Service Apprentice](https://globalcareers-lennox.icims.com/jobs/58023/hvac-service-apprentice/job) | Maryland Heights, MO | $33,000 to $41,000 | 2026-11-14 |  |
 | Pyrotek | [Engineering Intern - Summer 2027](https://jobs.smartrecruiters.com/Pyrotek3/744000161567609-engineering-intern-summer-2027) · Summer 2027 | Sanborn, NY, us | $22/hour | 2026-11-14 |  |
 | Reliable Robotics | [Flight Simulation Engineering Intern (Summer 2027)](https://jobs.ashbyhq.com/reliable-robotics/0cd44e07-169f-4664-bf31-cded94b93deb) · Summer 2027 | Mountain View, CA |  | 2026-11-14 |  |
 | Reliable Robotics | [Flight Control Law Intern (Summer 2027)](https://jobs.ashbyhq.com/reliable-robotics/5f247482-543f-4b65-8b22-7b4f3a31776c) · Summer 2027 | Mountain View, CA |  | 2026-11-14 |  |
@@ -617,7 +616,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Waymo | [2027 Summer Intern, MS/PhD, Depot Automation](https://careers.withwaymo.com/jobs?gh_jid=8350687) · Summer 2027 | San Francisco, California | $70 to $85/hour | 2026-11-05 |  |
 | McAfee Heating and Air Conditioning | [HVAC Installation Apprentice – Start Your Career in the HVAC Trade](https://job-boards.greenhouse.io/mcafee/jobs/5468649008) | Dayton, OH |  | 2026-11-05 |  |
 | Graepel North America | [Apprenticeship for Industrial Manufacturing Technician](https://graepelnorthamerica.bamboohr.com/careers/457) | Omaha, Nebraska, United States |  | 2026-11-05 |  |
-| Nomad GCS | [Manufacturing Engineering Intern](https://nomadgcs.bamboohr.com/careers/501) | Columbia Falls, Montana, United States |  | 2026-11-05 | no visa sponsorship, US citizens/persons only |
 | Morph | [Design Intern (Industrial / Mechanical)](https://job-boards.greenhouse.io/morph/jobs/4467371009) | New York City | $6,500/month | 2026-11-05 |  |
 | Sila Services | [HVAC Install Apprentice](https://jobs.lever.co/sila/a4796b23-5ba4-495e-9231-1c22e6c34ebd) | New Berlin, WI |  | 2026-11-05 |  |
 | Multiply Labs | [Mechanical Engineering Co-op/Intern (Spring 2027)](https://jobs.lever.co/multiplylabs/4a95d36f-6ea3-4044-a6ab-5c2c1d4997a5) · Spring 2027 | San Francisco | $5,000/month | 2026-11-05 |  |
@@ -756,3 +754,5 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Anduril Industries | [Winter 2027 Reliability Engineer Co-op](https://boards.greenhouse.io/andurilindustries/jobs/5257693007?gh_jid=5257693007) · Winter 2027 | Costa Mesa, California, United States | $40 to $48/hour | 2026-11-04 | US citizens/persons only |
 | Arc Boat Company | [Mechanical Engineering Intern - Powertrain](https://job-boards.greenhouse.io/arcboatcompany/jobs/5442958008) | Torrance, CA | $36/hour | 2026-11-04 |  |
 | Astroforge Io | [Asteroid Mining Intern](https://jobs.gem.com/astroforge-io/am9icG9zdDrvTZbDUoIv45zNrBL3mMjV) | Seal Beach | $30/hour | 2026-11-04 | US citizens/persons only |
+| ATOMS Careers page | [Manufacturing Intern](https://job-boards.greenhouse.io/cssmerge/jobs/8868918002) · Winter 2027 | San Francisco, CA | $50/hour | 2026-11-04 |  |
+| Atoms | [Manufacturing Intern](https://job-boards.greenhouse.io/atoms/jobs/8868917002) · Winter 2027 | San Francisco, CA | $50/hour | 2026-11-04 |  |

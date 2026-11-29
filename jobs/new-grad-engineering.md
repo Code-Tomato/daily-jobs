@@ -1,6 +1,6 @@
 # New grad and entry level: Other engineering
 
-421 open, newest first (by the date the scraper first saw them), updated 2026-11-28.
+416 open, newest first (by the date the scraper first saw them), updated 2026-11-29.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -15,8 +15,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | HPE | [Engineering Resolution Team Engineer Graduate](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Engineering-Resolution-Team-Engineer-Graduate_1216553-1) | Spring, Texas, United States of America | $53,600 to $107,400 | 2026-11-26 |  |
 | Intel | [Facilities Chemical/Gas System Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-New-Mexico-Albuquerque/Facilities-Chemical-Gas-System-Engineer_JR0289662) | US, New Mexico, Albuquerque | $89,010 to $125,660 | 2026-11-26 | no visa sponsorship |
 | Oak Ridge National Laboratory | [HPC Engineer (Early Career), System Acceptance and User Environment](https://jobs.ornl.gov/job/Oak-Ridge-HPC-Engineer-%28Early-Career%29%2C-System-Acceptance-and-User-Environment-TN-37830/1423991000/) | Oak Ridge, TN, US |  | 2026-11-26 |  |
-| City of New York | [Resident Engineer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017084096-resident-engineer) | New York City, NY, us |  | 2026-11-25 |  |
 | Cook Children's | [Building Utility Engineer I](https://cookchildrens.wd1.myworkdayjobs.com/Cook_Childrens_Careers/job/Fort-Worth-TX/Building-Utility-Engineer-I_JR-120452) | Fort Worth, TX |  | 2026-11-25 |  |
+| City of New York | [Resident Engineer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017084096-resident-engineer) | New York City, NY, us |  | 2026-11-25 |  |
 | Honda | [Engineer I (100133)](https://careers.honda.com/us/en/job/13517) | Santa Clarita, California, United States |  | 2026-11-25 |  |
 | Broadcom | [R&D Engineer IC Design 3](https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-CA-Irvine-Alton-Parkway-Bldg-2/R-D-Engineer-IC-Design-3_R027936) | USA-CA Irvine Alton Parkway Bldg 2 | $91,100 to $146,000 | 2026-11-25 |  |
 | Edwards Lifesciences | [Engineer I, Supplier Development](https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---California--Irvine/Engineer-I--Supplier-Development_Req-52212-1) | USA - California – Irvine | $59,000 to $81,000 | 2026-11-25 |  |
@@ -27,7 +27,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Relativity Space | [New Grad 2027 - Certification Engineer I](https://boards.greenhouse.io/relativity/jobs/8960850002?gh_jid=8960850002) | Long Beach, California, United States | $93,000 to $139,000 | 2026-11-25 |  |
 | Relativity Space | [New Grad 2027 - NDE Engineer I](https://boards.greenhouse.io/relativity/jobs/8960741002?gh_jid=8960741002) | Long Beach, California, United States | $90,000 to $136,000 | 2026-11-25 |  |
 | Zachry Group | [Engineer I I&C](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16635) | Stonington, CT, United States |  | 2026-11-25 |  |
-| Microsoft | [Technical Support Engineer](https://apply.careers.microsoft.com/careers/job/1970393557046190) | Irving, TX, US | $70,500 to $153,200 | 2026-11-25 | US citizens/persons only |
 | KLA | [Customer Engagement Applications Engineer - SFS applications](https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Customer-Engagement-Applications-Engineer---SFS-applications_2643103) | Austin, TX | $83,100 to $141,300 | 2026-11-24 |  |
 | KLA | [Customer Engagement Applications Engineer - SFS](https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Customer-Engagement-Applications-Engineer---SFS_2643109) | Austin, TX | $83,100 to $141,300 | 2026-11-24 |  |
 | KLA | [Customer Engagement Applications Engineer - eBeam Inspection](https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Customer-Engagement-Applications-Engineer---eBeam-Inspection_2643114) | Austin, TX | $83,100 to $141,300 | 2026-11-24 |  |
@@ -39,7 +38,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | KLA | [Customer Engagement Applications Engineer](https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Customer-Engagement-Applications-Engineer_2643016-1) | Austin, TX | $83,100 to $141,300 | 2026-11-24 |  |
 | KLA | [Customer Engagement Applications Engineer](https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Customer-Engagement-Applications-Engineer_2641474-1) | Austin, TX | $83,100 to $141,300 | 2026-11-24 |  |
 | KLA | [Customer Engagement Applications Engineer - Laserscan](https://kla.wd1.myworkdayjobs.com/Search/job/Hillsboro-OR/Customer-Engagement-Applications-Engineer---Laserscan_2643306-1) | Hillsboro, OR | $83,100 to $141,300 | 2026-11-24 |  |
-| Kodiak Gas Services | [Engineer, Entry](https://kodiakgas.wd12.myworkdayjobs.com/KodiakGasCareers/job/TX---The-Woodlands-Corporate-HQ/Engineer--Entry_JR3952) | TX - The Woodlands, Corporate HQ |  | 2026-11-24 |  |
 | Microchip | [Engineer I-Process](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/MA---Lawrence/Engineer-I-Process_R4995-26) | MA - Lawrence | $70,304 to $143,000 | 2026-11-24 | US citizens/persons only |
 | Microchip | [Engineer I- Applications](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/TX---Austin---Park-Centre/Engineer-I--Applications_R4993-26) | TX - Austin - Park Centre |  | 2026-11-24 |  |
 | SimpliSafe | [IS&T Engineer I](https://job-boards.greenhouse.io/simplisafe/jobs/8411385) | Richmond, VA | $59,000 to $78,000 | 2026-11-24 |  |
@@ -81,7 +79,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ERCOT | [Power System Engineer 1](https://ercot.wd1.myworkdayjobs.com/ercot_careers/job/Austin-TX/Power-System-Engineer-1_R2573-1) | Austin, TX (hybrid) |  | 2026-11-15 |  |
 | ERCOT | [Entry Level Power System Engineer](https://ercot.wd1.myworkdayjobs.com/ercot_careers/job/Austin-TX/Entry-Level-Power-System-Engineer_R2574-1) | Austin, TX (hybrid) |  | 2026-11-15 |  |
 | KLA | [Product Development Engineer](https://kla.wd1.myworkdayjobs.com/Search/job/Totowa-NJ/Product-Development-Engineer_2643126) | Totowa, NJ | $106,000 to $180,200 | 2026-11-15 |  |
-| Microsoft | [Technical Support Engineer (Windows Performance)](https://apply.careers.microsoft.com/careers/job/1970393557046189) | Irving, TX, US | $70,500 to $153,200 | 2026-11-14 | US citizens/persons only |
 | Re:Build Manufacturing | [Drone Pilot (part-time)](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4753924005) | Englewood, CO | $25 to $45/hour | 2026-11-14 | clearance |
 | Quest Defense Systems & Solutions, Inc. | [Model Based Definition Engineer- Sign on Bonus!](https://www.quest-defense.com/careers/life-at-quest-defense/current-opportunities/?gh_jid=5256792007) | Windsor Locks, CT | $70,000 to $80,000 | 2026-11-14 | US citizens/persons only, clearance |
 | Mechanical Solutions Inc. | [VDC Engineer / Vision](https://mechanicalsolutions.bamboohr.com/careers/181) | O'Fallon, Missouri, United States |  | 2026-11-13 |  |
@@ -248,7 +245,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | GlobalFoundries | [Building System Engineer (2027 New College Graduate)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Building-System-Engineer--2027-New-College-Graduate-_JR-2604713-1) | USA - Vermont - Essex Junction | $58,400 to $100,800 | 2026-10-30 |  |
 | Micron | [New College Grad - HBM PYE Product Development Failure Analysis Engineer](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---HBM-PYE-Product-Development-Failure-Analysis-Enginee_JR116583) | Boise, ID - Main Site |  | 2026-10-30 |  |
 | KLA | [Customer Engagement Applications Engineer - Southern California - SPTS Division](https://kla.wd1.myworkdayjobs.com/Search/job/VirtualRemote-USA/Customer-Engagement-Applications-Engineer---Southern-California---SPTS-Division_2643072) | Virtual/Remote USA | $102,000 to $173,400 | 2026-10-30 |  |
-| Cook Children's | [Utility Engineer](https://cookchildrens.wd1.myworkdayjobs.com/Cook_Childrens_Careers/job/Fort-Worth-TX/Utility-Engineer_JR-119959) | Fort Worth, TX |  | 2026-10-29 |  |
 | Blue Origin | [Engineer - Quality I (Machine Shops) - Early Career (2027 Starts) (Evergreen)](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/Engineer---Quality-I--Machine-Shops----Early-Career--2027-Starts---Evergreen-_R75095-1) | Huntsville, AL | $75,289 to $105,404.25 | 2026-10-29 | US citizens/persons only |
 | Micron | [New College Grad - Product Applications Engineer](https://micron.wd1.myworkdayjobs.com/External/job/Longmont-MAX--Office-CO/New-College-Grad---Product-Applications-Engineer_JR115693-1) | Longmont-MAX- Office, CO | $75,000 to $127,000 | 2026-10-29 |  |
 | Rocket Lab | [Harness Engineer I](https://job-boards.greenhouse.io/rocketlab/jobs/8055821003) | Long Beach, CA | $88,000 to $132,000 | 2026-10-29 | US citizens/persons only |
@@ -257,7 +253,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Tokyo Electron | [Field Service/Start-Up Engineer - CT](https://tel.wd3.myworkdayjobs.com/TEL-Careers/job/Fremont/Field-Service-Start-Up-Engineer---CT_R26-01986) | Fremont | $34.07 to $45.58/hour | 2026-10-28 |  |
 | Applied Materials | [Field Service Engineer](https://amat.wd1.myworkdayjobs.com/External/job/BoiseID/Customer-Engineer_R2632235) | Boise,ID | $31 to $42.40/hour | 2026-10-28 |  |
 | Constellation Energy | [Stationary Engineer I - Titans](https://jobs.constellationenergy.com/careers-home/jobs/140730) | Nashville, Tennessee | $37.21 to $41/hour | 2026-10-28 |  |
-| Siemens Energy | [Jr. Applications Engineer](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Jr-Applications-Engineer/305402) | Richland, Mississippi, United States |  | 2026-10-28 |  |
 | Cook Children's | [Utility Engineer](https://cookchildrens.wd1.myworkdayjobs.com/Cook_Childrens_Careers/job/Fort-Worth-TX/Utility-Engineer_JR-119958) | Fort Worth, TX |  | 2026-10-27 |  |
 | Lam Research | [Field Service Engineer 1](https://careers.lamresearch.com/careers/job/1099556623258) | CO,US |  | 2026-10-24 |  |
 | Lam Research | [Field Service Engineer 1](https://careers.lamresearch.com/careers/job/1099556623264) | VT,US |  | 2026-10-24 |  |
