@@ -1,11 +1,24 @@
 # Internships and co-ops: Data, ML and AI
 
-1,335 open, newest first (by the date the scraper first saw them), updated 2026-11-29. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,337 open, newest first (by the date the scraper first saw them), updated 2026-11-30. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Capital One | [Current Master's - Data Science Internship - Summer 2027](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Current-Master-s---Data-Science-Internship---Summer-2027_R244285-1) · Summer 2027 | McLean, VA |  | 2026-11-30 | no visa sponsorship |
+| Travelers | [Data Science Leadership Development Program (DSLDP) Intern](https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1) | CT - Hartford | $36 to $46/hour | 2026-11-30 |  |
+| Centene | [Marketing Analytics Undergraduate Summer Intern](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-IL/Marketing-Analytics-Undergraduate-Summer-Intern_1667808) · Summer | Remote-IL | $18 to $26/hour | 2026-11-30 | no visa sponsorship |
+| Micron | [Intern - Product Development AI](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871) | Boise, ID - Main Site |  | 2026-11-30 |  |
+| SAP IT Business Systeme | [SAP iXp Intern - Strategic AI Initiatives](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000163268054-sap-ixp-intern-strategic-ai-initiatives) | New York – Hudson Yards, New York, us |  | 2026-11-30 |  |
+| SAP IT Business Systeme | [SAP iXp Intern - AI Scientist](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000161297575-sap-ixp-intern-ai-scientist) | Palo Alto, CA, us |  | 2026-11-30 |  |
+| SAP IT Business Systeme | [SAP iXp Intern - Agentic AI Research PhD Associate](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000161291065-sap-ixp-intern-agentic-ai-research-phd-associate) | Palo Alto, CA, us |  | 2026-11-30 |  |
+| Acres Technology, Inc. | [Data Intern](https://ats.rippling.com/acres/jobs/4c4d71f6-c2d3-4184-a8e8-517b254af892) | Fayetteville, AR | $15/hour | 2026-11-30 |  |
+| HoYoverse | [Research Scientist Intern - Video Generation](https://jobs.ashbyhq.com/hoyoverse/432bf860-11c1-4a8f-92a1-b3773ac42280) | Mountain View | $50 to $80/hour | 2026-11-30 |  |
+| SAP IT Business Systeme | [SAP iXp Intern - Data Analytics](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000159206645-sap-ixp-intern-data-analytics) | Newtown Square, PA, us (hybrid) |  | 2026-11-30 |  |
+| Grimco | [Pricing Intern](https://jobs.smartrecruiters.com/Grimco/3743990015950846-pricing-intern) | Sunset Hills, MO, us |  | 2026-11-30 |  |
+| moss.inc | [Spring ’27 Intern – ML / Perception / Robotics](https://jobs.gem.com/moss-inc/am9icG9zdDqbIu-Bj_pR3QAv8YRyVo91) · Spring 2027 | San Francisco |  | 2026-11-30 |  |
+| Skyworks | [Modeling Engineer Summer/Fall Co-Op (June-Dec '27)](https://careers.skyworksinc.com/job/Irvine-Modeling-Engineer-SummerFall-Co-Op-%28June-Dec-'27%29-CA-92617/1454307200/) · Summer | Irvine, CA, US | $23 to $49/hour | 2026-11-30 |  |
 | Microsoft | [Research Intern - Machine Learning for Biology and Healthcare](https://apply.careers.microsoft.com/careers/job/1970393557097217) | Redmond, WA, US | $6,810 to $14,610/month | 2026-11-29 |  |
 | Laminar | [Laminar / Technical Intern](https://jobs.ashbyhq.com/laminar-jobs/b8bf92af-a213-4f50-a22c-4a2413c4ab87) | San Francisco (remote) |  | 2026-11-28 |  |
 | Hiverge Ltd | [Machine Learning Engineer Intern](https://jobs.ashbyhq.com/hiverge/ea6edea4-5216-4cdc-b368-909ba91c78a3) | Cambridge |  | 2026-11-27 |  |
@@ -55,7 +68,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Barclays | [Markets Quantitative Analyst Summer Internship Program 2028 New York](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Markets-Quantitative-Analyst-Summer-Internship-Program-2028-New-York_JR-0000139049) · Summer | New York, 745 7th Avenue | $110,000 | 2026-11-24 |  |
 | Black & Veatch | [Data Scientist Intern](https://careers.bv.com/job/Overland-Park-Data-Scientist-Intern-KS-66062/1459776133/) | Overland Park, KS, US |  | 2026-11-24 |  |
 | Capital Technology Group | [Summer Internship - Data Engineering and Data Science](https://boards.greenhouse.io/capitaltg/jobs/5307074007?gh_jid=5307074007) · Summer | Hybrid (Silver Spring, MD) | $800 to $900/week | 2026-11-24 |  |
-| Cigna | [Business Analytics Intern](https://jobs.thecignagroup.com/us/en/job/26012472) | Bloomfield, Connecticut, United States of America |  | 2026-11-24 |  |
 | FormFactor | [AI/ML Engineering Intern](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/AI-ML-Engineering-Intern_JR101434) | Livermore, CA | $25.80 to $33.86/hour | 2026-11-24 |  |
 | INFICON | [Research & Development Intern](https://jobs.smartrecruiters.com/INFICON2/744000163324703-research-development-intern) | East Syracuse, NY, us | $18 to $26/hour | 2026-11-24 |  |
 | INFICON | [Research & Development Intern](https://jobs.smartrecruiters.com/INFICON2/744000163324280-research-development-intern) | East Syracuse, NY, us | $18 to $26/hour | 2026-11-24 |  |
@@ -78,6 +90,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | AMD | [Spring/Summer 2027 Masters AI Rack & Cluster Thermal Engineering Co-Op](https://careers.amd.com/careers-home/jobs/89557) · Summer 2027 | Austin, Texas (hybrid) |  | 2026-11-24 | no visa sponsorship |
 | SAS Institute | [Summer 2027 - AI Governance & Policy Intern](https://careers-sas.icims.com/jobs/42783/summer-2027---ai-governance-%26-policy-intern/job) · Summer 2027 | Cary HQ, NC | $15 to $49/hour | 2026-11-24 |  |
 | Shorr Packaging | [Business Data Analyst Intern](https://jobs.gem.com/shorr-careers/am9icG9zdDp0tybwytZCvkVknZ_XsuEt) | Aurora, IL |  | 2026-11-24 |  |
+| Plains All American | [Intern, Operations Management System, Digital & AI Innovation](https://plains.wd1.myworkdayjobs.com/Plains/job/Houston-TX/Intern--Operations-Management-System--Digital---AI-Innovation_R0015266-1) | Houston, TX |  | 2026-11-21 | no visa sponsorship |
 | Allen Institute for AI | [Research Internship, Climate Modeling](https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052) · Summer 2027 | Seattle, WA | $94,320 to $140,000 | 2026-11-21 |  |
 | B.F. Saul Company | [Intern, Thematic Equities Research (Summer of 2027)](https://jobs.lever.co/bfsaul/ba71b8a2-95de-4176-b3d7-a9b9d72db230) · Summer | Bethesda, Maryland |  | 2026-11-21 |  |
 | Biohub | [AI Research Scientist Intern](https://job-boards.greenhouse.io/biohub/jobs/8400682) | New York, NY (Hybrid); Redwood City, CA (Hybrid) | $64.42 to $88.32/hour | 2026-11-21 | no visa sponsorship |
@@ -88,10 +101,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | GlobalFoundries | [AI-Enabled Device Modeling Intern (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-Enabled-Device-Modeling-Intern--Summer-2027-_JR-2604437) · Summer 2027 | USA - New York - Malta | $20 to $40/hour | 2026-11-21 |  |
 | Intuitive Surgical | [Data Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000162832659-data-engineering-intern) | Sunnyvale, CA, us |  | 2026-11-21 |  |
 | Lucid Motors | [Intern, AI/ML, Vehicle Infotainment, Summer 2027](https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007) · Summer 2027 | Newark, CA | $53 to $72/hour | 2026-11-21 |  |
-| Plains All American | [Intern, Operations Management System, Digital & AI Innovation](https://plains.wd1.myworkdayjobs.com/Plains/job/Houston-TX/Intern--Operations-Management-System--Digital---AI-Innovation_R0015266-1) | Houston, TX |  | 2026-11-21 | no visa sponsorship |
 | Resultant | [Data & Analytics Consultant Intern - Summer 2027 (Hybrid in Indianapolis)](https://jobs.smartrecruiters.com/Resultant/744000162782371-data-analytics-consultant-intern-summer-2027-hybrid-in-indianapolis-) · Summer 2027 | Indianapolis, IN, us (hybrid) |  | 2026-11-21 | no visa sponsorship |
 | SAS Institute | [Summer 2027 – Quantum Research & Development Intern (Master's)](https://careers-sas.icims.com/jobs/42752/summer-2027-%e2%80%93-quantum-research-%26-development-intern-%28master%27s%29/job) · Summer 2027 | Cary HQ, NC | $15 to $49/hour | 2026-11-21 |  |
-| State Street | [State Street Enterprise Risk Management - Quantitative Risk Internship - 2027 Summer Internship](https://careers.statestreet.com/global/en/job/R-801341) · Summer 2027 | Clifton, New Jersey, United States of America | $41,600 to $65,000 | 2026-11-21 |  |
 | T-Mobile | [Summer 2027 Data Analyst Internship](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Data-Analyst-Internship_REQ383587) · Summer 2027 | Bellevue, Washington | $27 to $50/hour | 2026-11-21 |  |
 | T-Mobile | [Summer 2027 Data Analyst Internship](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Data-Analyst-Internship_REQ383588) · Summer 2027 | Bellevue, Washington | $27 to $50/hour | 2026-11-21 |  |
 | Teradata | [Ai Engineering Intern](https://careers.teradata.com/jobs/220842/ai-engineering-intern) | San Diego, California, United States |  | 2026-11-21 |  |
@@ -213,7 +224,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Fanatics Collectibles | [Summer 2027 Internship - Manufacturing Planning & Analytics Intern](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507789009) · Summer 2027 | Sunnyvale, TX, United States |  | 2026-11-16 |  |
 | Siemens | [Energy Market Modeling & Optimization for Smart Grids Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/529582) | Princeton, New Jersey, United States of America |  | 2026-11-16 |  |
 | Octaura | [Intern, Data Engineering](https://job-boards.greenhouse.io/octaura/jobs/4662934007) | New York |  | 2026-11-16 |  |
-| Amgen | [Grad Intern – AI-Enabled Knowledge Graphs for Patient Journey Analytics (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Grad-Intern---Knowledge-Graph-Applications--Summer-2027-_R-260625) · Summer 2027 | United States - Remote | $35.34 to $41.20/hour | 2026-11-15 |  |
 | Micron | [Intern - AI Engineer Platform](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern----AI-Engineer-Platform_JR115934) | Boise, ID - Main Site |  | 2026-11-15 |  |
 | Allen Institute for AI | [Research Internship, AI for Neuroscience](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293636) · Summer 2027 | Seattle, WA | $94,320 to $140,000 | 2026-11-14 |  |
 | Ayar Labs | [Intern, Optical Packaging - Optical Validation & Statistical Analysis](https://ayarlabs.com/careers/?gnk=job&gni=8a78859fa1ccddd201a1d5f1ce793685) | San Jose, CA, United States | $50 to $60/hour | 2026-11-14 |  |
@@ -445,7 +455,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ACLU - Internships | [Spring 2027 Undergraduate Intern, Technology and Analytics Department- Educate Pod](https://job-boards.greenhouse.io/acluinternships/jobs/8919540002) · Spring 2027 | Remote/Hybrid- New York City |  | 2026-11-04 |  |
 | ATOMS Careers page | [AI Research Intern (BS/MS)](https://job-boards.greenhouse.io/cssmerge/jobs/8919606002) | Mountain View, CA | $70/hour | 2026-11-04 |  |
 | Atoms | [AI Research Intern (BS/MS)](https://job-boards.greenhouse.io/atoms/jobs/8919596002) | Mountain View, CA | $70/hour | 2026-11-04 |  |
-| EQT Corporation | [AI Intern](https://job-boards.greenhouse.io/eqtcorporation/jobs/5462562008) | Remote |  | 2026-11-04 |  |
 | SageSure | [Data Science Product Analyst Intern](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719503006) | Fairfield, California, United States |  | 2026-11-04 |  |
 | Saviynt | [Research Scientist Intern - PhD](https://jobs.lever.co/saviynt/183188c3-c043-4f91-b3f0-30ec4961f4c7) | Milpitas, California |  | 2026-11-04 |  |
 | AbbVie | [2027 Automation & Process Analytics Technology Co-Op (June - Dec)](https://jobs.smartrecruiters.com/AbbVie/3743990016414967-2027-automation-process-analytics-technology-co-op-june-dec-) | Worcester, MA, us |  | 2026-11-04 |  |
@@ -514,7 +523,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | QuEra Computing, Inc. | [Internship - Quantum Error Correction Research](https://job-boards.greenhouse.io/queracomputinginc/jobs/5435899008) | Boston, MA, USA |  | 2026-11-04 |  |
 | Expedition Technology | [Summer 2027 Internship in AI/Machine Learning and Computer Vision - Secret Clearance Required](https://jobs.gem.com/expedition-technology/am9icG9zdDob6QdRZVHr2ZC0KpV4uBQr) · Summer 2027 | Herndon, VA | $35/hour | 2026-11-04 | US citizens/persons only, clearance |
 | Red Ventures | [2027 Launch Program: Data Science Intern](https://www.redventures.com/careers/positions/open?gh_jid=8233284) · Winter 2027 | Charlotte, NC |  | 2026-11-04 | no visa sponsorship |
-| Brightstar.AI | [Applied AI Engineer Intern - Advancing Agent Quality](https://jobs.ashbyhq.com/brightstar-ai/a72ffc7e-38ba-4d7c-8d08-cac6b9974024) | Miami |  | 2026-11-04 |  |
 | Pramaana Labs | [Research Intern](https://jobs.ashbyhq.com/pramaana-labs/83f179da-9bc8-4146-b217-817b79e78fa0) | Palo Alto |  | 2026-11-04 |  |
 | Eastdil Secured | [2027 U.S. Summer Internship Program – M&A/Corporate Advisory](https://eastdilsecured.bamboohr.com/careers/175) · Summer | San Francisco, California, United States |  | 2026-11-04 | no visa sponsorship |
 | Expedition Technology | [Summer 2027 Internship in Digital Signal Processing & Machine Learning - Top Secret/SCI Clearance Required - R](https://jobs.gem.com/expedition-technology/am9icG9zdDoair7xTlrQy-15tKW6v7IO) · Summer 2027 | Herndon, VA | $35/hour | 2026-11-04 | US citizens/persons only, clearance |
@@ -643,6 +651,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SAP | [SAP iXp Intern - Data Analytics](https://jobs.sap.com/en/jobs/744000159206645/sap-ixp-intern-data-analytics/) | Newtown Square, Pennsylvania, US (hybrid) |  | 2026-11-03 |  |
 | Scripps Research | [INTERN RESEARCH STUDENT NP - SANNA LAB (COMPUTATIONAL)](https://recruiting2.ultipro.com/SCR1003TSRI/JobBoard/98759e7d-7ede-4c0b-ac7b-2c6293c7b522/OpportunityDetail?opportunityId=fa4ff9a1-2b72-48a3-bd73-0eac5707dccb) | San Diego, CA, USA |  | 2026-11-03 |  |
 | Voleon | [Research Intern](https://jobs.ashbyhq.com/voleon/e182a100-56cb-4949-9f33-3c26786b41d9) | Berkeley, CA | $15,000 | 2026-11-03 |  |
+| Molina Healthcare | [Healthcare Quality Analytics Internship (Michigan Health Plan) – Summer 2027 (Undergraduate)](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040141) · Summer 2027 | MI, United States |  | 2026-11-02 |  |
 | Lila Sciences | [Co-op, Agentic and Generative Protein Design](https://job-boards.greenhouse.io/lilasciences/jobs/4462613009) | Cambridge, MA USA; San Francisco, CA USA |  | 2026-11-02 |  |
 | Trace3 | [Workplace AI Intern](https://job-boards.greenhouse.io/trace3/jobs/8274799) | Detroit, MI | $18 to $26/hour | 2026-11-02 |  |
 | Federal Reserve System | [Undergraduate Intern – Research Focus](https://rb.wd5.myworkdayjobs.com/FRS/job/Minneapolis-MN/Undergraduate-Intern---Research-Focus_R-0000033978-1) · Summer 2027 | Minneapolis, MN | $23/hour | 2026-11-02 | no visa sponsorship, US citizens/persons only |
@@ -651,7 +660,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | GM | [2027 Summer Intern - Research and Development - Aftertreatment Catalysis](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Aftertreatment-Catalysis_JR-202622721) · Summer 2027 | Warren, Michigan, United States of America |  | 2026-11-02 | no visa sponsorship, US citizens/persons only |
 | Lila Sciences | [Co-Op, AI-Driven Equation Discovery](https://job-boards.greenhouse.io/lilasciences/jobs/4469152009) | Cambridge, MA USA; San Francisco, CA USA |  | 2026-11-02 |  |
 | Molina Healthcare | [Healthcare Quality Analytics Internship (Kentucky Health Plan) – Summer 2027 (Undergraduate)](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040139) · Summer 2027 | KY, United States |  | 2026-11-02 |  |
-| Molina Healthcare | [Healthcare Quality Analytics Internship (Michigan Health Plan) – Summer 2027 (Undergraduate)](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040141) · Summer 2027 | MI, United States |  | 2026-11-02 |  |
 | Salesforce | [AI Labs Summer Internship, Emerging Talent](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Summer-Internship--Emerging-Talent_JR366248) · Summer | California - San Francisco | $53 to $57/hour | 2026-11-02 |  |
 | Stripe | [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333074) · Winter 2027 | San Francisco, New York City, Seattle |  | 2026-11-02 |  |
 | Stripe | [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328662) · Winter 2027 | San Francisco, New York City, Seattle |  | 2026-11-02 |  |
@@ -674,7 +682,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | National Laboratory of the Rockies (NREL) | [Graduate Intern – Agentic SI-Driven Computational Synthesis of PGM-free Fuel Cell Catalysts](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern----Agentic-AI-Driven-Computational-Synthesis-of-PGM-free-Fuel-Cell-Catalysts_R14571) | Golden, CO (hybrid) | $44,500 to $71,200 | 2026-10-29 |  |
 | National Laboratory of the Rockies (NREL) | [Graduate Intern – Power Data Analysis for SI Data Centers](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Power-Data-Analysis-for-AI-Data-Centers_R14575) | Golden, CO | $44,500 to $71,200 | 2026-10-29 |  |
 | Travelers | [Business Insurance Underwriting Professional Development Program (BI UPDP) Internship](https://travelers.wd5.myworkdayjobs.com/External/job/TX---Houston/Business-Insurance-Underwriting-Professional-Development-Program--BI-UPDP--Internship_R-53494) | TX - Houston | $25 to $26/hour | 2026-10-29 | no visa sponsorship |
-| Molina Healthcare | [Healthcare Quality Analytics Internship (Massachusetts) – Summer 2027 (Undergraduate)](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040154) · Summer 2027 | United States |  | 2026-10-29 |  |
 | Microsoft | [Applied Scientist: Internship Opportunities, Turing](https://apply.careers.microsoft.com/careers/job/1970393557050150) | Redmond, WA, US | $5,690 to $12,250/month | 2026-10-29 |  |
 | Applied Materials | [Summer 2027 Business Intelligence Analyst Intern- Master's (Santa Clara, CA)](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Business-Intelligence-Analyst-Intern--Master-s--Santa-Clara--CA-_R2627411) · Summer 2027 | Santa Clara,CA |  | 2026-10-29 |  |
 | Applied Materials | [Summer 2027 Data Scientist Intern -Bachelor's (Austin, TX)](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Summer-2027-Data-Scientist-Intern--Bachelor-s--Austin--TX-_R2627409) · Summer 2027 | Austin,TX |  | 2026-10-29 |  |
@@ -703,7 +710,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Lila Sciences | [Co-Op, Robot Perception & State Estimation](https://job-boards.greenhouse.io/lilasciences/jobs/4467398009) | Cambridge, MA USA |  | 2026-10-27 |  |
 | Trace3 | [Innovation Research Intern](https://job-boards.greenhouse.io/trace3/jobs/8274770) | Remote | $18 to $27/hour | 2026-10-27 |  |
 | Allen Institute for AI | [Research Internship, Open Ecosystem](https://job-boards.greenhouse.io/thealleninstitute/jobs/8319350) · Summer 2027 | Seattle, WA | $94,320 to $140,000 | 2026-10-27 |  |
-| Amgen | [Grad Intern - Biostatistics (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Grad-Intern---Biostatistics--Summer-2027-_R-259820) · Summer 2027 | United States - Remote | $35.34 to $41.20/hour | 2026-10-27 |  |
 | Applied Materials | [2027 Computational Beamline / Plasma Scientist Summer Intern - MS or PhD (Gloucester, MA)](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Computational-Beamline---Plasma-Scientist-Summer-Intern---MS-or-PhD--Gloucester--MA-_R2630818) · Summer 2027 | Gloucester,MA | $41 to $50/hour | 2026-10-27 |  |
 | JPMorgan Chase | [2027 Machine Learning Center of Excellence (Quant AI) - Summer Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803936) · Summer | Palo Alto, CA, United States |  | 2026-10-27 |  |
 | Lila Sciences | [Co-Op, Reaction Prediction & Benchmarking](https://job-boards.greenhouse.io/lilasciences/jobs/4465064009) | Cambridge, MA USA; San Francisco, CA USA |  | 2026-10-27 |  |
@@ -713,7 +719,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Dell | [Services Data Science Graduate Intern](https://jobs.dell.com/en/sites/CX_1/job/301413) | TX, United States | $52.28 to $56.25/hour | 2026-10-25 |  |
 | Dell | [Services Analytics Graduate Intern](https://jobs.dell.com/en/sites/CX_1/job/301412) | TX, United States | $52.28 to $56.25/hour | 2026-10-25 |  |
 | Aflac | [2027 Global Investments (NY) Business & Analytics Intern](https://careers.aflac.com/job/New-York-City-2027-Global-Investments-%28NY%29-Business-&-Analytics-Intern-NY-10005/1443293800/) | New York City, NY, US | $20 to $30/hour | 2026-10-24 |  |
-| Navy Federal Credit Union | [Intern - Year Round (Data Analytics)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/33208) | Pensacola, FL, United States |  | 2026-10-24 |  |
 | DocuSign | [Agentic AI Engineer Intern](https://careers.docusign.com/careers-home/jobs/30587) | San Francisco, California | $34 to $44/hour | 2026-10-24 | no visa sponsorship |
 | Nike | [Converse AI Enablement Graduate Internship](https://nike.wd1.myworkdayjobs.com/nke/job/Boston-Massachusetts/Converse-AI-Enablement-Graduate-Internship_R-96256) · Spring 2028 | Boston, Massachusetts | $63,500 to $125,600 | 2026-10-24 |  |
 | Intel | [AI Hardware Engineering Intern](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-Hardware-Engineering-Intern_JR0287533) | US, California, Santa Clara (hybrid) | $100,598 to $100,602 | 2026-10-24 |  |
@@ -724,11 +729,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Intercontinental Exchange | [Summer Internship Program 2027 - Quantitative Engineer Intern](https://careers.ice.com/careers-home/jobs/14053) · Summer | Atlanta, Georgia |  | 2026-10-24 |  |
 | Microsoft | [Research Intern - Algorithms Group: Theory](https://apply.careers.microsoft.com/careers/job/1970393557045963) | Redmond, WA, US | $6,810 to $14,610/month | 2026-10-24 |  |
 | Waymo | [2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations](https://careers.withwaymo.com/jobs?gh_jid=8304574) · Summer 2027 | San Francisco, CA, USA | $70 to $85/hour | 2026-10-24 |  |
+| Insperity | [Rotational AI Intern](https://insperity.wd12.myworkdayjobs.com/NSP/job/Kingwood-TX/Rotational-AI-Intern_JR103460) | Kingwood, TX |  | 2026-10-23 |  |
+| Insperity | [Rotational Data Analytics Intern](https://insperity.wd12.myworkdayjobs.com/NSP/job/Kingwood-TX/Rotational-Data-Analytics-Intern_JR103458) | Kingwood, TX |  | 2026-10-23 |  |
 | CVS Health | [Innovation & Technology Internship - Tech Strategy Ops & Business Analytics Summer 2027 (Undergrad)](https://jobs.cvshealth.com/us/en/job/R1080789) · Summer 2027 | 151 Farmington Avenue, Hartford, Connecticut,United States (hybrid) | $35 to $38.50/hour | 2026-10-23 | no visa sponsorship |
 | Symbotic | [Co-op- Machine Learning Ops](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Co-op--Machine-Learning-Ops_R8327) | USA Wilmington, MA - HQ | $32 to $41.80/hour | 2026-10-23 |  |
 | Constellation Energy | [2027 Data & Digital Transformation Intern - Geysers](https://jobs.constellationenergy.com/careers-home/jobs/140352) | Middletown, California |  | 2026-10-23 |  |
-| Insperity | [Rotational AI Intern](https://insperity.wd12.myworkdayjobs.com/NSP/job/Kingwood-TX/Rotational-AI-Intern_JR103460) | Kingwood, TX |  | 2026-10-23 |  |
-| Insperity | [Rotational Data Analytics Intern](https://insperity.wd12.myworkdayjobs.com/NSP/job/Kingwood-TX/Rotational-Data-Analytics-Intern_JR103458) | Kingwood, TX |  | 2026-10-23 |  |
 | Siemens | [Machine Learning Engineering Intern - Summer 2027](https://jobs.siemens.com/en_US/externaljobs/JobDetail/526471) · Summer 2027 | Raleigh, North Carolina, United States of America |  | 2026-10-23 |  |
 | Siemens | [Agentic Analytics & Data US Intern - Summer 2027](https://jobs.siemens.com/en_US/externaljobs/JobDetail/526470) · Summer 2027 | Raleigh, North Carolina, United States of America |  | 2026-10-23 |  |
 | Waymo | [2027 Summer Intern, PhD, AI Foundations - Recipes](https://careers.withwaymo.com/jobs?gh_jid=8306841) · Summer 2027 | Mountain View, CA, USA | $85/hour | 2026-10-23 |  |
@@ -751,8 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | UPS | [Americas Region Business Analytics Summer 2027 Intern](https://www.jobs-ups.com/us/en/job/R26030513) · Summer 2027 | ATLANTA, Georgia, United States of America |  | 2026-10-21 |  |
 | UPS | [UPS Global Finance Summer 2027 Analytics Internship](https://www.jobs-ups.com/us/en/job/R26030589) · Summer 2027 | ATLANTA, Georgia, United States of America (hybrid) |  | 2026-10-21 |  |
 | Bechtel | [27 Intern / US / AI & Innovation](https://jobs.bechtel.com/us/en/job/297325) | Houston, Texas, United States | $22 to $32/hour | 2026-10-20 |  |
-| Adobe | [2027 Intern - Applied and Research Scientist/Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Applied-and-Research-Scientist-Engineer_R172064) | San Jose | $45 to $61/hour | 2026-10-20 |  |
-| National Laboratory of the Rockies (NREL) | [Graduate Intern – Connected Vehicle (V2X) Communications Modeling and Traffic Simulation](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Connected-Vehicle--V2X--Communications-Modeling-and-Traffic-Simulation_R14564) | Golden, CO | $44,500 to $71,200 | 2026-10-20 |  |
-| NVIDIA | [NVIDIA 2027 Internships: Deep Learning](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1) | US, CA, Santa Clara |  | 2026-10-20 |  |
-| NVIDIA | [NVIDIA 2027 Internships: Deep Learning Computer Architecture](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning-Computer-Architecture_JR2023491) | US, CA, Santa Clara |  | 2026-10-20 |  |
-| NVIDIA | [Differentiable Simulation Research Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Differentiable-Simulation-Research-Intern---Summer-2027_JR2027561) · Summer 2027 | US, CA, Santa Clara |  | 2026-10-20 |  |

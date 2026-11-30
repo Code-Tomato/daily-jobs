@@ -1,11 +1,15 @@
 # New grad and entry level: Science and research
 
-749 open, newest first (by the date the scraper first saw them), updated 2026-11-29.
+749 open, newest first (by the date the scraper first saw them), updated 2026-11-30.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Terrestrial Bio | [QC Analyst / Research Associate, Chromatography Focus](https://jobs.ashbyhq.com/terrestrialbio/c6a2e0c0-1049-4151-a1e2-aba86c2e26b9) | Woburn, MA | $60,000 to $75,000 | 2026-11-30 |  |
+| Syenex, Inc. | [Research Associate](https://ats.rippling.com/syenex/jobs/b427255e-9f9e-4fb2-8354-cf60474fe7b4) | Evanston, IL |  | 2026-11-30 |  |
+| CancerNavigator | [Research Associate](https://job-boards.greenhouse.io/cancernavigator/jobs/4464553009) | Remote, USA | $71,000 to $76,000 | 2026-11-30 |  |
+| Nivagen Pharmaceuticals | [Laboratory Technician - Analytical Method Development](https://job-boards.greenhouse.io/nivagenpharmaceuticals/jobs/4814554008) | Sacramento, CA 95834 |  | 2026-11-30 |  |
 | Curaleaf | [Production Technician- Lab](https://job-boards.greenhouse.io/curaleaf/jobs/8964136002) | Taneytown, MD | $17/hour | 2026-11-28 |  |
 | SGS | [Laboratory Technician, Jr](https://jobs.smartrecruiters.com/SGS/744000163921768-laboratory-technician-jr) | Point of Rocks, Wyoming, us |  | 2026-11-27 |  |
 | Arizona Liver Health | [Phase 1 Clinical Research Coordinator I](https://azliver.com/careers-all-open-positions/?gh_jid=5494731008) | Chandler, AZ | $25 to $30/hour | 2026-11-26 | no visa sponsorship, clearance |
@@ -172,7 +176,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Texas Health Resources | [Registered Nurse (RN II) - EP Lab](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26011530&lang=en) | Fort Worth |  | 2026-11-14 |  |
 | True Environmental | [Wetland Biologist](https://jobs.lever.co/true-environmental/058ceaf0-fdfe-4276-ac3c-a3a56a254852) | Baton Rouge, LA |  | 2026-11-14 |  |
 | Accredited Labs | [Calibration Technician - Lab (CTPM)](https://job-boards.greenhouse.io/accreditedlabs/jobs/4506097009) | Beavercreek, OH |  | 2026-11-13 |  |
-| BD | [Regional Lab Outreach Specialist PAC/NW (Northern CA, OR, WA)](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA---Oregon/Regional-Lab-Outreach-Specialist-PAC-NW--Northern-CA--OR--WA-_R-555439-1) | USA - Oregon | $83,100 to $133,000 | 2026-11-13 |  |
 | Christus Health | [Sleep Laboratory Trainee - Sleep Lab](https://careers.christushealth.org/opportunity/sleep-laboratory-trainee-sleep-lab-403259) | Santa Fe, NM, US |  | 2026-11-13 |  |
 | Eurofins | [Research Technician I](https://jobs.smartrecruiters.com/Eurofins/744000161375399-research-technician-i) | Lenexa, KS, us |  | 2026-11-13 |  |
 | Eurofins | [Bioanalytical Development Scientist - Viral Vectors](https://jobs.smartrecruiters.com/Eurofins/744000161300109-bioanalytical-development-scientist-viral-vectors) | Boston, MA, us |  | 2026-11-13 |  |
@@ -184,7 +187,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | McKesson | [Clinical Research Coordinator](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-CO-Denver/Clinical-Research-Coordinator_JR0155743-1) | USA, CO, Denver | $79,000 to $90,000 | 2026-11-12 |  |
 | SecureBio | [Associate Scientist (NGS)](https://jobs.ashbyhq.com/securebio/9c4610a9-5f70-4cbd-b99f-ada1727ca72f) | Cambridge | $105,000 to $135,000 | 2026-11-12 |  |
 | Sharp HealthCare | [Clinical Lab Scientist I - Sharp Tri-City - Night Shift - Full Time](https://sharp.wd1.myworkdayjobs.com/External/job/STCMC-Tri-City-MedicalCenter-Main-Campus---4002-Vista-Way/Clinical-Lab-Scientist-I---Sharp-Tri-City---Night-Shift---Full-Time_JR211901-1) | STCMC Tri-City Medical Center Main Campus - 4002 Vista Way | $43.98 to $63.78/hour | 2026-11-12 |  |
-| Sharp HealthCare | [Histo Tech - Lab - Copley - Variable Shifts - Per Diem](https://sharp.wd1.myworkdayjobs.com/External/job/San-Diego-CA/Histo-Tech---Lab---Copley---Variable-Shifts---Per-Diem_JR211932) | San Diego, CA | $38.80 to $56.06/hour | 2026-11-12 |  |
 | Tenet Healthcare | [Registered Nurse (RN) - Cath Lab](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603013910) | West Palm Beach, FL, United States |  | 2026-11-12 |  |
 | Cedars-Sinai | [Visiting Graduate Student (Academic Credit) - Simpkins Lab - Department of Neurology - Per Diem (On-site)](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21221) | Los Angeles, CA, United States |  | 2026-11-11 |  |
 | Raymond James | [Research Associate - Washington Policy (Virginia)](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers/job/VA---Arlington---1550-Crystal-Dr-Ste-505/Research-Associate_R-0013797) | VA - Arlington - 1550 Crystal Dr Ste 505 | $80,000 to $90,000 | 2026-11-11 |  |
@@ -223,7 +225,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Eurofins | [Associate Scientist: Stability and Batch Release](https://jobs.smartrecruiters.com/Eurofins/744000160228684-associate-scientist-stability-and-batch-release) | Columbia, MO, us |  | 2026-11-07 |  |
 | KeyBank | [Equity Research Associate - Industrials](https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Cleveland-OH/Equity-Research-Associate---Industrials_R-42953) | Cleveland, OH | $80,000 to $150,000 | 2026-11-07 |  |
 | Northwestern Memorial Healthcare | [Clinical Lab Assistant II-Full-time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000160307349-clinical-lab-assistant-ii-full-time-days) | Geneva, IL, us |  | 2026-11-07 |  |
-| Republic Services | [Chemical Treatment Operator I (Hazardous Waste & Chemistry)](https://jobs.republicservices.com/us/en/job/R-188116) | Lewisberry, Pennsylvania, United States of America |  | 2026-11-07 |  |
 | Texas Health Resources | [Registered Nurse, RN (PRN)- GI Lab](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26011885&lang=en) | Dallas |  | 2026-11-07 |  |
 | Thermo Fisher Scientific | [Scientist I, Analytical Research & Development](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Florence-South-Carolina-USA/Scientist-I--Analytical-Research---Development_R-01374410) | Florence, South Carolina, USA |  | 2026-11-07 | no visa sponsorship |
 | Middlebury College | [Faculty Development Graduate Research Assistant - Avineri (AY 26-27 C91271)](https://apply.workable.com/j/67208CF250) | Monterey, California, United States | $16.95/hour | 2026-11-07 |  |
@@ -584,14 +585,15 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CommonSpirit Health (St. Luke's Health) | [RN Cath Lab](https://www.commonspirit.careers/job/houston/rn-cath-lab/35300/102342909488) | HOUSTON, TX |  | 2026-10-24 |  |
 | CommonSpirit Health (St. Luke's Health) | [RN GI Lab](https://www.commonspirit.careers/job/longmont/rn-gi-lab/35300/102338567296) | Longmont, CO |  | 2026-10-24 |  |
 | T. Rowe Price | [Biotech Associate](https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Baltimore-MD/Biotech-Associate_84173-1) | Baltimore, MD | $130,000 to $180,000 | 2026-10-23 |  |
+| Core Laboratories | [Geologist I](https://corelab.wd12.myworkdayjobs.com/CLB/job/Houston-Texas/Geologist-I_R1525-1) | Houston, Texas |  | 2026-10-23 |  |
 | Guidehouse | [Biological Scientist](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---MD-Rockville/Biological-Scientist_45746) | US - MD, Rockville | $65,000 to $108,000 | 2026-10-23 |  |
 | Danaher | [Analytical Chemist I](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Golden-Colorado-United-States/Analytical-Chemist-I_R1320514) | Golden, Colorado, United States | $63,000 to $80,000 | 2026-10-23 |  |
-| Core Laboratories | [Geologist I](https://corelab.wd12.myworkdayjobs.com/CLB/job/Houston-Texas/Geologist-I_R1525-1) | Houston, Texas |  | 2026-10-23 |  |
 | Danaher | [Development Scientist I](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Chaska-Minnesota-United-States/Development-Scientist-I_R1318267-1) | Chaska, Minnesota, United States | $32 to $34.25/hour | 2026-10-21 |  |
 | Thermo Fisher Scientific | [Scientist I, Research & Development](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Florence-South-Carolina-USA/Scientist-I--Research---Development_R-01371184) | Florence, South Carolina, USA |  | 2026-10-21 |  |
 | Baylor Scott & White Health | [Multimodality Technologist with Cross Training to Cath Lab and IR](https://jobs.bswhealth.com/us/en/job/26003867) | Lakeway, Texas, United States |  | 2026-10-21 |  |
 | Cedars-Sinai | [HLA Technician I, HLA Lab - FT - Day](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21258) | Los Angeles, CA, United States |  | 2026-10-21 |  |
 | MD Anderson | [Medical Laboratory Scientist - PT20 hours - Thurs - Fri 7am - 5:30pm](https://jobs.mdanderson.org/search/jobdetails/medical-laboratory-scientist---pt20-hours---thurs---fri-7am---530pm/ee087c62-47df-4170-a8dd-acdea54348f2) | Missouri City, Texas, US |  | 2026-10-21 |  |
+| Cedars-Sinai | [Postdoctoral Scientist – Dyadic Research](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/15742) | Los Angeles, CA, United States |  | 2026-10-20 |  |
 | Baylor Scott & White Health | [Therapeutic Med Physicist](https://jobs.bswhealth.com/us/en/job/25002119) | Temple, Texas, United States |  | 2026-10-20 |  |
 | Tempus | [Lab Operations Associate I](https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/Lab-Operations-Associate-I_JR202500454) | Chicago | $20.25/hour | 2026-10-20 |  |
 | Morgan Stanley | [Equity Research – Associate, SMID Cap Biotech (New York)](https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Equity-Research---Associate--Biopharma--New-York-_JR045717-1) | New York, New York, United States of America | $150,000 to $200,000 | 2026-10-20 |  |
@@ -601,6 +603,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ZS Associates | [Market Research Associate Consultant](https://jobs.zs.com/careers-home/jobs/63318) | Evanston, Illinois |  | 2026-10-20 | no visa sponsorship |
 | IQVIA | [Clinical Research Associate, Sponsor Dedicated](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Overland-Park-KS-United-States-of-America/Clinical-Research-Associate--Sponsor-Dedicated_R1541497) | Overland Park, KS, United States of America | $71,900 to $189,000 | 2026-10-20 |  |
 | Alcon | [Associate Scientist, Analytical Chemistry](https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Durham--Emperor-Blvd/Associate-Scientist--Analytical-Chemistry_R-2026-48629-2) | Durham – Emperor Blvd |  | 2026-10-20 |  |
+| Core Laboratories | [Laboratory Technician I](https://corelab.wd12.myworkdayjobs.com/CLB/job/Broussard-Louisiana/Laboratory-Technician-I_R1193) | Broussard, Louisiana |  | 2026-10-20 |  |
 | Air Products | [Ph.D. Career Development Program – Chemical Engineer FY2027](https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/PhD-Career-Development-Program---Chemical-Engineer-FY2027_JR-2026-21952) | Allentown, Pennsylvania |  | 2026-10-20 |  |
 | IQVIA | [Associate Scientist, Flow Cytometry](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Valencia-CA-United-States-of-America/Associate-Scientist--Flow-Cytometry_R1545116) | Valencia, CA, United States of America | $41,400 to $86,100 | 2026-10-20 |  |
 | IQVIA | [Clinical Research Associate II - MedTech](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Washington-DC-United-States-of-America/Clinical-Research-Associate-II---MedTech_R1571271) | Washington, DC, United States of America | $90,200 to $150,400 | 2026-10-20 |  |
@@ -632,7 +635,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Baylor Scott & White Health | [Lab Tech 2](https://jobs.bswhealth.com/us/en/job/26015863) | Plano, Texas, United States |  | 2026-10-20 |  |
 | Prairie View A&M University | [Research Associate/Assistant Professor (Meat Science)](https://tamus.wd1.myworkdayjobs.com/PVAMU_External/job/Prairie-View-TX/Research-Associate-Assistant-Professor--Meat-Science-_R-093687-1) | Prairie View, TX |  | 2026-10-20 |  |
 | Texas A&M Engineering Experiment Station (TEES) | [Postdoctoral Researcher](https://tamus.wd1.myworkdayjobs.com/TEES_External/job/College-Station-TX/Postdoctoral-Researcher_R-097574-2) | College Station, TX |  | 2026-10-20 |  |
-| Core Laboratories | [Laboratory Technician I](https://corelab.wd12.myworkdayjobs.com/CLB/job/Broussard-Louisiana/Laboratory-Technician-I_R1193) | Broussard, Louisiana |  | 2026-10-20 |  |
 | Texas Health Resources | [Registered Nurse (RN)—Cardiac Cath Lab—Full Time Days](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26006525&lang=en) | Dallas |  | 2026-10-20 |  |
 | UT Southwestern | [Research Technician I, Internal Medicine](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=975922&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-10-20 |  |
 | CommonSpirit Health (St. Luke's Health) | [Cath Lab RN](https://www.commonspirit.careers/job/houston/cath-lab-rn/35300/102044928816) | HOUSTON, TX |  | 2026-10-20 |  |
@@ -643,7 +645,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Tenet Healthcare | [Laboratory Assistant II](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603025655) | Framingham, MA, United States |  | 2026-10-20 |  |
 | ZS Associates | [Market Research Associate Consultant](https://jobs.zs.com/careers-home/jobs/68224) | Indianapolis, Indiana |  | 2026-10-20 | no visa sponsorship |
 | CommonSpirit Health (St. Luke's Health) | [Flex Team II RN-Cath Lab](https://www.commonspirit.careers/job/houston/flex-team-ii-rn-cath-lab/35300/101921239504) | HOUSTON, TX |  | 2026-10-20 |  |
-| CommonSpirit Health (St. Luke's Health) | [Clinical Lab Scientist I](https://www.commonspirit.careers/job/oxnard/clinical-lab-scientist-i/35300/101875125248) | OXNARD, CA |  | 2026-10-20 |  |
 | CommonSpirit Health (St. Luke's Health) | [Clinical Lab Scientist I](https://www.commonspirit.careers/job/oxnard/clinical-lab-scientist-i/35300/101875125280) | OXNARD, CA |  | 2026-10-20 |  |
 | Texas Health Resources | [Registered Nurse (RN II) EP Lab](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26011034&lang=en) | Fort Worth |  | 2026-10-20 |  |
 | Tenet Healthcare | [Medical Lab Tech (MLT)](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603021392) | Phoenix, AZ, United States |  | 2026-10-20 |  |
@@ -720,7 +721,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Tenet Healthcare | [Cath Lab Tech](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603012730) | Glendale, AZ, United States |  | 2026-10-20 |  |
 | CommonSpirit Health (St. Luke's Health) | [Cath Lab Technologist II](https://www.commonspirit.careers/job/houston/cath-lab-technologist-ii/35300/95826012896) | HOUSTON, TX |  | 2026-10-20 |  |
 | CommonSpirit Health (St. Luke's Health) | [Cath Lab Technologist II](https://www.commonspirit.careers/job/houston/cath-lab-technologist-ii/35300/95736569488) | HOUSTON, TX |  | 2026-10-20 |  |
-| Cedars-Sinai | [Postdoctoral Scientist – Dyadic Research](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/15742) | Los Angeles, CA, United States |  | 2026-10-20 |  |
 | Christus Health | [Catheterization Laboratory Technician I - Cardiology Cath](https://careers.christushealth.org/opportunity/catheterization-laboratory-technician-i-cardiology-cath-355151) | Alexandria, LA, US |  | 2026-10-20 |  |
 | Scripps Research | [RESEARCH TECHNICIAN - SAEZ](https://recruiting2.ultipro.com/SCR1003TSRI/JobBoard/98759e7d-7ede-4c0b-ac7b-2c6293c7b522/OpportunityDetail?opportunityId=a7df3383-96e2-4361-b313-c44f2e525a45) | San Diego, CA, USA | $18.67 to $24/hour | 2026-10-20 |  |
 | UTRGV | [Graduate Research Assistant - College of Education and P-16 Integration AY 26-27](https://careers.utrgv.edu/postings/51210) | Rio Grande Valley, Texas |  | 2026-10-20 |  |

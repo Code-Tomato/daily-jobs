@@ -1,11 +1,19 @@
 # Internships and co-ops: Healthcare
 
-3,112 open, newest first (by the date the scraper first saw them), updated 2026-11-29. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,116 open, newest first (by the date the scraper first saw them), updated 2026-11-30. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Children's Health (Dallas) | [Patient Care Technician Apprentice](https://jobsearch.childrens.com/us/en/job/34167) | Dallas, TX, US |  | 2026-11-30 |  |
+| T and N Services and Solutions | [Practicums and Internships (Winter-Spring Term)](https://tandnservicesandsolutions.bamboohr.com/careers/57) · Winter | Washington, District of Columbia, United States |  | 2026-11-30 |  |
+| Crossroads Health | [Clinical Intern-Master's Level](https://job-boards.greenhouse.io/crossroadshealth/jobs/8786253002) | Mentor, Ohio |  | 2026-11-30 |  |
+| River's Edge Animal Hospital | [Veterinary Technician Student Externship/Preceptorship Program - River's Edge Animal Hospital](https://job-boards.greenhouse.io/riversedgeah/jobs/8691538002) | Rock Hill, SC |  | 2026-11-30 |  |
+| Meadowbrook Veterinary Clinic | [Veterinary Technician Student Externship/Preceptorship Program - Meadowbrook Veterinary Clinic - North](https://boards.greenhouse.io/meadowbrookvc/jobs/8580377002?gh_jid=8580377002) | Peoria, IL |  | 2026-11-30 |  |
+| Meadowbrook Veterinary Clinic | [Veterinary Technician Student Externship/Preceptorship Program - Meadowbrook Veterinary Clinic - South](https://boards.greenhouse.io/meadowbrookvc/jobs/8580381002?gh_jid=8580381002) | Peoria, IL |  | 2026-11-30 |  |
+| Meadowbrook Veterinary Clinic | [DVM Student Externship/Preceptorship Program — Meadowbrook Veterinary Clinic](https://boards.greenhouse.io/meadowbrookvc/jobs/7641483002?gh_jid=7641483002) | Peoria, IL | $250/week | 2026-11-30 |  |
+| Archer Veterinary Clinic | [DVM Student Externship/Preceptorship Program — Archer Veterinary Clinic (Sees Exotics)](https://boards.greenhouse.io/archer/jobs/4213164002?gh_jid=4213164002) | Lemont, IL | $250/week | 2026-11-30 |  |
 | Ascension | [Nursing Intern](https://jobs.ascension.org/us/en/job/18579) | Oshkosh, WI, US |  | 2026-11-28 |  |
 | ICF | [2027 Summer Intern, Human Capital and Learning (Remote from DC, MD or VA)](https://careers.icf.com/us/en/job/R2603317) · Summer 2027 | Richmond, Virginia, United States of America (remote) | $34,564 to $58,758 | 2026-11-28 | no visa sponsorship, US citizens/persons only |
 | Cigna | [Pharmacy Underwriting Summer Internship Program](https://jobs.thecignagroup.com/us/en/job/26009219) · Summer | Morris Plains, New Jersey, United States of America (hybrid) | $25/hour | 2026-11-26 |  |
@@ -339,8 +347,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Ascension | [Imaging Intern](https://jobs.ascension.org/us/en/job/1324191) | Wichita, KS, US |  | 2026-11-17 |  |
 | Bosch | [Research Intern: Multimodal Foundation Models for Healthcare](https://jobs.smartrecruiters.com/BoschGroup/744000161844052-research-intern-multimodal-foundation-models-for-healthcare) | Pittsburgh, PA, us |  | 2026-11-17 |  |
 | CommonSpirit Health (St. Luke's Health) | [Intern Respiratory Care](https://www.commonspirit.careers/job/lexington/intern-respiratory-care/35300/103399002000) | LEXINGTON, KY |  | 2026-11-17 |  |
-| CommonSpirit Health (St. Luke's Health) | [Intern Respiratory Care](https://www.commonspirit.careers/job/lexington/intern-respiratory-care/35300/103399002064) | LEXINGTON, KY |  | 2026-11-17 |  |
-| CommonSpirit Health (St. Luke's Health) | [Intern Respiratory Care](https://www.commonspirit.careers/job/lexington/intern-respiratory-care/35300/103399002128) | LEXINGTON, KY |  | 2026-11-17 |  |
 | Creative Spirit Counseling | [Clinical Intern](https://creativespiritcounseling.bamboohr.com/careers/37) | Fargo, North Dakota, United States |  | 2026-11-17 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1106251) | 501 UNIVERSITY BLVD., Round Rock, Texas,United States | $20 to $23.75/hour | 2026-11-17 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1106945) | 7608 NE ZAC LENTZ PKWY, Victoria, Texas,United States | $20 to $23.75/hour | 2026-11-17 |  |
@@ -750,9 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102722) | 10070 GRAVOIS RD., Affton, Missouri,United States | $20 to $23.75/hour | 2026-11-13 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102717) | 8650 BIG BEND BLVD., Webster Groves, Missouri,United States | $20 to $23.75/hour | 2026-11-13 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102735) | 60 HAMPTON VILLAGE PLAZA, St. Louis, Missouri,United States | $20 to $23.75/hour | 2026-11-13 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102727) | 5055 ARSENAL ST., St. Louis, Missouri,United States | $20 to $23.75/hour | 2026-11-13 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102775) | 5720 N. BELT WEST, Belleville, Illinois,United States | $20 to $23.75/hour | 2026-11-13 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102969) | 1550 SOUTH ST., Lincoln, Nebraska,United States | $20 to $23.75/hour | 2026-11-13 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1103129) | 10555 N ORACLE RD, Oro Valley, Arizona,United States | $21.25 to $25/hour | 2026-11-13 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1008040) | 1212 S. GREENFIELD RD., Mesa, Arizona,United States | $30 to $42/hour | 2026-11-13 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102954) | 201 S. CLINTON, Iowa City, Iowa,United States | $20 to $23.75/hour | 2026-11-13 |  |

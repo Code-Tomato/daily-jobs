@@ -1,11 +1,22 @@
 # Internships and co-ops: Mechanical, aerospace and manufacturing
 
-1,374 open, newest first (by the date the scraper first saw them), updated 2026-11-29. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,385 open, newest first (by the date the scraper first saw them), updated 2026-11-30. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Rockwell Automation | [Intern, Mechanical Design Engineer](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/East-Setauket-New-York-United-States/Summer-Intern--Mechanical-Engineer_R26-8671-1) | East Setauket, New York, United States | $20 to $32/hour | 2026-11-30 | no visa sponsorship |
+| GlobalFoundries | [Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604585) · Summer 2027 | USA - New York - Malta | $20 to $40/hour | 2026-11-30 |  |
+| Wisler Plumbing, Heating, Cooling & Electric | [HVAC Apprentice](https://wislerplumbingandair.recruitee.com/o/hvac-apprentice) | Rocky Mount, VA, US | $20 to $24/hour | 2026-11-30 |  |
+| Grimco | [Industrial Engineering Internship](https://jobs.smartrecruiters.com/Grimco/3743990016068946-industrial-engineering-internship) | Akron, OH, us |  | 2026-11-30 |  |
+| Grimco | [Industrial Engineering Internship](https://jobs.smartrecruiters.com/Grimco/3743990016068896-industrial-engineering-internship) | Owensville, MO, us |  | 2026-11-30 |  |
+| Mach Industries | [Summer 2027 Engineering Internship, Manufacturing](https://job-boards.greenhouse.io/machindustries/jobs/4429928009) · Summer 2027 | Huntington Beach, California, United States; Victorville, California,  | $30 to $55/hour | 2026-11-30 | no visa sponsorship, US citizens/persons only |
+| BETA Technologies Summer 2027 Internships | [Manufacturing & Production Internships - Summer 2027](https://job-boards.greenhouse.io/summer2027/jobs/4399956009) · Summer 2027 | South Burlington, Vermont, United States | $22 to $32/hour | 2026-11-30 |  |
+| Mach Industries | [Summer 2027 Engineering Internship, Aerospace](https://job-boards.greenhouse.io/machindustries/jobs/4420631009) · Summer 2027 | Huntington Beach, California, United States; Victorville, California,  | $30 to $55/hour | 2026-11-30 | no visa sponsorship, US citizens/persons only |
+| Mach Industries | [Summer 2027 Engineering Internship, Mechanical](https://job-boards.greenhouse.io/machindustries/jobs/4420611009) · Summer 2027 | Huntington Beach, California, United States; San Francisco, California | $30 to $55/hour | 2026-11-30 | no visa sponsorship, US citizens/persons only |
+| moss.inc | [Summer '27 Intern - Mechanical Engineering](https://jobs.gem.com/moss-inc/am9icG9zdDrutAGNKgesyGq7CDci11LW) · Summer 2027 | San Francisco |  | 2026-11-30 |  |
+| moss.inc | [Spring '27 Intern - Mechanical Engineering](https://jobs.gem.com/moss-inc/am9icG9zdDphi5wLRJoFfERtsAMnonE-) · Spring 2027 | San Francisco |  | 2026-11-30 |  |
 | Sorting Robotics | [Robotics Engineering Co-Op Internship](https://apply.workable.com/j/05B01A3981) | Los Angeles, California, United States | $25/hour | 2026-11-28 |  |
 | Blue Sky Plumbing & Heating | [HVAC Installation Apprentice](https://apply.workable.com/j/4A0817896B) | Wheat Ridge, Colorado, United States | $22 to $30/hour | 2026-11-26 |  |
 | Firestorm | [Aerospace Engineering Intern](https://jobs.gem.com/firestorm/am9icG9zdDq34Gmi0VhCUI9oRYF2VY7g) | San Diego, CA | $28 to $34/hour | 2026-11-26 | US citizens/persons only |
@@ -745,14 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SharkNinja | [Spring 2027: Mechanical Engineering Co-op, Shark (January to June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4718791006) · Spring 2027 | Needham, MA, United States | $30 to $36/hour | 2026-11-04 |  |
 | SharkNinja | [Summer 2027: Mechanical Engineering Intern, Shark (May to August)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4718812006) · Summer 2027 | Needham, MA, United States | $30 to $36/hour | 2026-11-04 |  |
 | Syska Hennessy Group | [Mechanical Engineering Summer Intern](https://job-boards.greenhouse.io/syskahennessy/jobs/8177728) · Summer | Hamilton, NJ | $22 to $27/hour | 2026-11-04 |  |
-| Wabtec | [Mechanical Engineer Intern - New Product Development](https://jobs.smartrecruiters.com/Wabtec/3743990016001927-mechanical-engineer-intern-new-product-development) | Oak Creek, WI, us | $17 to $25/hour | 2026-11-04 |  |
-| Wabtec | [Mechanical Engineer Intern - Production Operations](https://jobs.smartrecruiters.com/Wabtec/3743990016001786-mechanical-engineer-intern-production-operations) | Oak Creek, WI, us | $17 to $25/hour | 2026-11-04 |  |
-| AECOM | [Mechanical Engineering Intern – Hiring Event with AECOM – Atlanta, GA](https://jobs.smartrecruiters.com/AECOM2/744000154178117-mechanical-engineering-intern-hiring-event-with-aecom-atlanta-ga) · Summer 2027 | Atlanta, GA, us |  | 2026-11-04 | no visa sponsorship |
-| Studyfetch | [Robotics Intern, Learning Kits & Curriculum](https://ats.rippling.com/studyfetch/jobs/2ba84837-7cb6-4278-bd58-ad554ee0b8f5) | Beverly Hills, CA | $3,500/month | 2026-11-04 |  |
-| Anduril Industries | [2027 Reliability Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5257682007?gh_jid=5257682007) · Summer 2027 | Costa Mesa, California, United States | $28 to $40/hour | 2026-11-04 | US citizens/persons only |
-| Anduril Industries | [2027 Systems Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5257690007?gh_jid=5257690007) · Summer 2027 | Boston, Massachusetts, United States; Costa Mesa, California, United S | $32 to $48/hour | 2026-11-04 | US citizens/persons only |
-| Anduril Industries | [Winter 2027 Reliability Engineer Co-op](https://boards.greenhouse.io/andurilindustries/jobs/5257693007?gh_jid=5257693007) · Winter 2027 | Costa Mesa, California, United States | $40 to $48/hour | 2026-11-04 | US citizens/persons only |
-| Arc Boat Company | [Mechanical Engineering Intern - Powertrain](https://job-boards.greenhouse.io/arcboatcompany/jobs/5442958008) | Torrance, CA | $36/hour | 2026-11-04 |  |
-| Astroforge Io | [Asteroid Mining Intern](https://jobs.gem.com/astroforge-io/am9icG9zdDrvTZbDUoIv45zNrBL3mMjV) | Seal Beach | $30/hour | 2026-11-04 | US citizens/persons only |
-| ATOMS Careers page | [Manufacturing Intern](https://job-boards.greenhouse.io/cssmerge/jobs/8868918002) · Winter 2027 | San Francisco, CA | $50/hour | 2026-11-04 |  |
-| Atoms | [Manufacturing Intern](https://job-boards.greenhouse.io/atoms/jobs/8868917002) · Winter 2027 | San Francisco, CA | $50/hour | 2026-11-04 |  |

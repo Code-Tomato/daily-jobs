@@ -1,11 +1,14 @@
 # New grad and entry level: Design and creative
 
-187 open, newest first (by the date the scraper first saw them), updated 2026-11-29.
+188 open, newest first (by the date the scraper first saw them), updated 2026-11-30.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Hearst | [Audience Producer, Chron](https://job-boards.greenhouse.io/hearst/jobs/4469402009) | Houston, TX, United States |  | 2026-11-30 | no visa sponsorship |
+| Nivagen Pharmaceuticals | [Visual Inspection and Packing Operator (1st Shift Only) 6 am -2:30 pm](https://job-boards.greenhouse.io/nivagenpharmaceuticals/jobs/5190307008) | Sacramento, CA 95834 | $18 to $25/hour | 2026-11-30 |  |
+| Nivagen Pharmaceuticals | [Visual Inspection and Packing Operator 2nd Shift Only (2PM-10:30 PM)](https://job-boards.greenhouse.io/nivagenpharmaceuticals/jobs/5079007008) | Sacramento, CA 95834 | $22 to $28/hour | 2026-11-30 |  |
 | CannonDesign | [Interior Designer - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8962298002) | Dallas, TX |  | 2026-11-29 |  |
 | Clera | [Founding Product Designer](https://jobs.ashbyhq.com/Clera/6febf09e-4703-487e-b994-477160f30d7d) | San Francisco | $150,000 to $250,000 | 2026-11-29 |  |
 | Delaware Nation Industries | [Video Teleconferencing (VTC) Technician - 302920](https://apply.workable.com/j/3CBF6DB7E0) | Aiken, South Carolina, United States |  | 2026-11-29 | clearance |
@@ -23,7 +26,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | TEGNA Inc. | [Sports Producer](https://boards.greenhouse.io/tegnainc/jobs/5304412007?gh_jid=5304412007) | KHOU-TV Houston |  | 2026-11-24 |  |
 | Texas State University | [Website & UX Specialist - Temporary](https://jobs.hr.txstate.edu/postings/59337) | Other - Remote, TX |  | 2026-11-24 |  |
 | Thinkingbox | [Junior Designer - Thinkingbox](https://jobs.lever.co/thinkingbox/2b99aa8b-428c-4b84-bc63-516882e0e27c) | New York City |  | 2026-11-24 |  |
-| Panasonic North America | [Technician I Visual Inspection, Nights, D-Shift (7PM-7AM)[Wed-Fri + Alt Sat]](https://careers.na.panasonic.com/careers-home/jobs/52342) | Sparks, Nevada |  | 2026-11-21 |  |
 | VSC Fire & Security | [Integrated Systems Designer l](https://job-boards.greenhouse.io/vscfiresecurityinc/jobs/5486824008) | Baltimore, Maryland, United States | $21 to $31/hour | 2026-11-21 |  |
 | Rapt Studio | [Designer (Interior Design/Architecture)](https://jobs.lever.co/RaptStudio/e638743f-f0a9-4731-8a88-565bce4e82d7) | Los Angeles, CA | $50,000 to $80,000 | 2026-11-20 |  |
 | ICF | [Junior Instructional Designer - Onsite Required](https://careers.icf.com/us/en/job/R2603833) | Vienna, Virginia, United States of America | $61,232 to $104,094 | 2026-11-20 | no visa sponsorship |
@@ -179,7 +181,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Paramount | [Digital Producer, WJZ](https://careers.paramount.com/job/Baltimore-Digital-Producer%2C-WJZ-MD-21211/1386247100/) | Baltimore, MD, US | $35/hour | 2026-10-20 |  |
 | Worley | [Piping Designer Level I](https://jobs.worley.com/careers/job/1133916402118) | Long Beach, CA, US; Monrovia, CA, US | $31.07 to $45.69/hour | 2026-10-20 |  |
 | Kiewit | [BIM Designer - Kiewit Industrial & Water Engineering](https://kiewitcareers.kiewit.com/job/Lenexa-BIM-Designer-Kiewit-Industrial-&-Water-Engineering-KS/1420673500/) | Lenexa, KS, US |  | 2026-10-20 |  |
-| Fox Corporation | [Freelance 'Digital 'Video Specialist](https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Freelance--Digital--Video-Specialist_R50034035) | Los Angeles, California, USA | $28.85 to $39.42/hour | 2026-10-20 |  |
 | DNOW | [Engineering Designer](https://distributionnow.wd5.myworkdayjobs.com/DNOW_Careers/job/US-CO-Denver-1422-Delgany-Street-Suite-100/Engineering-Designer_R08523) | US CO Denver 1422 Delgany Street, Suite 100 |  | 2026-10-20 |  |
 | Hyundai Motor America | [Hyundai Design Center - Interior Designer I](https://careers-americas.hyundai.com/hatci/job/Irvine-Hyundai-Design-Center-Interior-Designer-I-CA-92618/1381053500/) | Irvine, CA, US | $75,000 to $112,000 | 2026-10-20 |  |
 | Service Corporation International | [Memorial Designer](https://sci.wd5.myworkdayjobs.com/SCI/job/TX---Pflugerville/Memorial-Designer_Req167535) | TX - Pflugerville |  | 2026-10-20 |  |

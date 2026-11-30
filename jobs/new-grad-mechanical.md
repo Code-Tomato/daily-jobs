@@ -1,15 +1,46 @@
 # New grad and entry level: Mechanical, aerospace and manufacturing
 
-1,544 open, newest first (by the date the scraper first saw them), updated 2026-11-29. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,571 open, newest first (by the date the scraper first saw them), updated 2026-11-30. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Kinder Morgan | [Maintenance Technician - Industrial/Petroleum Terminal](https://careers.kindermorgan.com/careers-home/jobs/7322) | NEWINGTON, Virginia | $41.95 to $49.66/hour | 2026-11-30 |  |
+| Elemental Brands | [Mechanical Designer I](https://jobs.smartrecruiters.com/ElementalLEDInc/3743990017120776-mechanical-designer-i) | Reno, NV, us |  | 2026-11-30 |  |
+| Moore Home Services | [Entry Level - HVAC Sales Design Technician](https://job-boards.greenhouse.io/moorehomeservices/jobs/5493623008) | Santa Rosa, CA | $120,000 to $300,000 | 2026-11-30 |  |
+| Terrestrial Bio | [Quality Engineer, Analytical Development & Quality Control - Mechanical Testing](https://jobs.ashbyhq.com/terrestrialbio/d1883659-3cac-4c6d-ad9b-edf2cdfef3f6) | Woburn, MA | $65,000 to $85,000 | 2026-11-30 |  |
+| Astroscale U.S. | [GNC Engineer](https://jobs.ashbyhq.com/astroscale-us/5d0cf8c2-70d4-4323-a32b-9c827099796f) | Denver Office |  | 2026-11-30 | US citizens/persons only |
+| Impact Housing | [Jr. Accountant ( Manufacturing/Construction Industry)](https://ihousing.bamboohr.com/careers/398) | Yorba Linda, California, United States | $73,000 to $80,000 | 2026-11-30 |  |
+| Mach Industries | [Propulsion Technician](https://job-boards.greenhouse.io/machindustries/jobs/4509020009) | Huntington Beach, California, United States | $26 to $38/hour | 2026-11-30 | no visa sponsorship, US citizens/persons only |
+| Mach Industries | [Propulsion Technician](https://job-boards.greenhouse.io/machindustries/jobs/4474536009) | Victorville, California, United States | $25 to $40/hour | 2026-11-30 | no visa sponsorship, US citizens/persons only |
+| Grimco | [Manufacturing Associate Level 1: Material Handler - 2nd Shift (3pm - 11pm)](https://jobs.smartrecruiters.com/Grimco/3743990016335725-manufacturing-associate-level-1-material-handler-2nd-shift-3pm-11pm-) | Manchester, NH, us | $20/hour | 2026-11-30 |  |
+| Mach Industries | [Mechanical Design Engineer, Avionics Integration](https://job-boards.greenhouse.io/machindustries/jobs/4455005009) | Huntington Beach, California, United States | $105,000 to $140,000 | 2026-11-30 | no visa sponsorship, US citizens/persons only |
+| Mach Industries | [Mechanical Design Engineer, Ground Systems](https://job-boards.greenhouse.io/machindustries/jobs/4455036009) | Huntington Beach, California, United States | $105,000 to $140,000 | 2026-11-30 | no visa sponsorship, US citizens/persons only |
+| Mach Industries | [Mechanical Design Engineer, Structures](https://job-boards.greenhouse.io/machindustries/jobs/4454978009) | Huntington Beach, California, United States | $105,000 to $140,000 | 2026-11-30 | no visa sponsorship, US citizens/persons only |
+| Mach Industries | [Soft Materials Technician](https://job-boards.greenhouse.io/machindustries/jobs/4419968009) | Huntington Beach, California, United States | $26 to $34/hour | 2026-11-30 | no visa sponsorship, US citizens/persons only |
+| Mach Industries | [May 2027 New Graduate Engineer, Flight Test & Ops](https://job-boards.greenhouse.io/machindustries/jobs/4402099009) · Summer 2027 | Huntington Beach, California, United States | $105,000 to $110,000 | 2026-11-30 | no visa sponsorship, US citizens/persons only |
+| Mach Industries | [May 2027 New Graduate Engineer, Mechanical](https://job-boards.greenhouse.io/machindustries/jobs/4401437009) · Summer 2027 | Huntington Beach, California, United States; San Francisco, California | $105,000 to $110,000 | 2026-11-30 | no visa sponsorship, US citizens/persons only |
+| Mach Industries | [May 2027 New Graduate Engineer, Propulsion](https://job-boards.greenhouse.io/machindustries/jobs/4402180009) · Summer 2027 | San Luis Obispo, California, United States | $115,000 to $130,000 | 2026-11-30 | no visa sponsorship, US citizens/persons only |
+| Mach Industries | [May 2027 New Graduate Engineer, Vehicle Performance](https://job-boards.greenhouse.io/machindustries/jobs/4402058009) · Summer 2027 | Huntington Beach, California, United States | $115,000 to $130,000 | 2026-11-30 | no visa sponsorship, US citizens/persons only |
+| Mach Industries | [May 2027 New Graduate Engineer, Manufacturing](https://job-boards.greenhouse.io/machindustries/jobs/4399963009) | Huntington Beach, California, United States | $105,000 to $110,000 | 2026-11-30 | no visa sponsorship, US citizens/persons only |
+| Mach Industries | [December 2026 New Graduate Engineer, Manufacturing](https://job-boards.greenhouse.io/machindustries/jobs/4393144009) | Huntington Beach, California, United States | $105,000 to $110,000 | 2026-11-30 | no visa sponsorship, US citizens/persons only |
+| Mach Industries | [December 2026 New Graduate Engineer, Mechanical](https://job-boards.greenhouse.io/machindustries/jobs/4393514009) | Huntington Beach, California, United States | $105,000 to $110,000 | 2026-11-30 | no visa sponsorship, US citizens/persons only |
+| Mach Industries | [Build Engineer, Avionics](https://job-boards.greenhouse.io/machindustries/jobs/4386311009) | Huntington Beach, California, United States | $105,000 to $180,000 | 2026-11-30 | no visa sponsorship, US citizens/persons only |
+| Mach Industries | [Composites Technician](https://job-boards.greenhouse.io/machindustries/jobs/4384671009) | Huntington Beach, California, United States | $30 to $48/hour | 2026-11-30 | no visa sponsorship, US citizens/persons only |
+| Mach Industries | [Propulsion Mechanical Design Engineer (Mid-Career)](https://job-boards.greenhouse.io/machindustries/jobs/4386857009) | San Luis Obispo, California, United States | $115,000 to $195,000 | 2026-11-30 | no visa sponsorship, US citizens/persons only |
+| Energy Project Solutions, LLC | [Mechanical Field Engineer](https://job-boards.greenhouse.io/energyprojectsolutionsllc/jobs/4371656009) | United States |  | 2026-11-30 |  |
+| Ballard Heating, Cooling, Electric & Plumbing | [Residential HVAC Tech](https://job-boards.greenhouse.io/ballardheatingcoolingelectricandplumbing/jobs/4245128009) | 2027 196th St SW Suite A101, Lynnwood, WA 98036 | $32 to $42/hour | 2026-11-30 |  |
+| USA Mechanical & Energy Services | [Commercial HVAC Technician](https://job-boards.greenhouse.io/usamechasp/jobs/4933804008) | Hartford, CT |  | 2026-11-30 |  |
+| USA Mechanical & Energy Services | [Commercial HVAC Technician](https://job-boards.greenhouse.io/usamechasp/jobs/4933815008) | Enfield, CT |  | 2026-11-30 |  |
+| USA Mechanical & Energy Services | [Commercial HVAC Technician](https://job-boards.greenhouse.io/usamechasp/jobs/4933806008) | East Granby, CT |  | 2026-11-30 |  |
+| USA Mechanical & Energy Services | [Commercial HVAC Technician](https://job-boards.greenhouse.io/usamechasp/jobs/4933810008) | New London, CT |  | 2026-11-30 |  |
+| USA Mechanical & Energy Services | [Commercial HVAC Technician](https://job-boards.greenhouse.io/usamechasp/jobs/4933811008) | Meriden, CT |  | 2026-11-30 |  |
+| USA Mechanical & Energy Services | [Commercial HVAC Technician](https://job-boards.greenhouse.io/usamechasp/jobs/4093867008) | Middletown, CT |  | 2026-11-30 |  |
 | Blue Origin | [Manufacturing Engineer – Structures and Mechanisms (Blue Ring)](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Huntsville-AL/Manufacturing-Engineer---Structures-and-Mechanisms--Blue-Ring-_R76456) | Huntsville, AL |  | 2026-11-28 | US citizens/persons only, clearance |
-| Carvana | [Entry-Level Automotive Detailer / Lot Attendant Post Production](https://www.carvana.com/careers/apply?gh_jid=8421219) | Rocklin, CA | $20/hour | 2026-11-28 | no visa sponsorship |
 | Carvana | [Entry-Level Automotive Detailer / Lot Attendant Post Production](https://www.carvana.com/careers/apply?gh_jid=8421249) | Syracuse, NY | $17/hour | 2026-11-28 | no visa sponsorship |
 | Carvana | [Entry-Level Automotive Detailer / Lot Attendant Post Production](https://www.carvana.com/careers/apply?gh_jid=8421224) | tracy, CA | $19/hour | 2026-11-28 | no visa sponsorship |
+| Carvana | [Entry-Level Automotive Detailer / Lot Attendant Post Production](https://www.carvana.com/careers/apply?gh_jid=8421219) | Rocklin, CA | $20/hour | 2026-11-28 | no visa sponsorship |
 | Carvana | [Entry-Level Automotive Parts Associate](https://www.carvana.com/careers/apply?gh_jid=8421246) | Delanco, NJ | $19/hour | 2026-11-28 | no visa sponsorship |
 | GlobalFoundries | [Advanced Manufacturing Equipment Engineer (2027 New College Graduate)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Advanced-Manufacturing-Equipment-Engineer--2027-New-College-Graduate-_JR-2604702) | USA - New York - Malta | $58,400 to $100,800 | 2026-11-28 |  |
 | National Vision | [Entry Level Manufacturing Associate - Day Shift - Mon-Fri](https://jobs.smartrecruiters.com/NationalVision1/744000164035369-entry-level-manufacturing-associate-day-shift-mon-fri) | Lawrenceville, GA, us |  | 2026-11-28 |  |
@@ -29,8 +60,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Carvana | [Entry-Level Automotive Detailer / Lot Attendant-2nd shift](https://www.carvana.com/careers/apply?gh_jid=8247245) | Concord, NC | $17/hour | 2026-11-28 | no visa sponsorship |
 | Carvana | [Entry-Level Automotive Parts Associate](https://www.carvana.com/careers/apply?gh_jid=8247504) | Bessemer, AL | $15/hour | 2026-11-28 | no visa sponsorship |
 | Carvana | [Entry-Level Automotive Detailer / Lot Attendant (2nd Shift)](https://www.carvana.com/careers/apply?gh_jid=8165203) | San Antonio, TX | $16/hour | 2026-11-28 | no visa sponsorship |
-| Carvana | [Entry-Level Automotive Detailer / Lot Attendant](https://www.carvana.com/careers/apply?gh_jid=8144847) | Tracy, CA | $19 to $20/hour | 2026-11-28 | no visa sponsorship |
 | Carvana | [Entry-Level Automotive Detailer / Lot Attendant](https://www.carvana.com/careers/apply?gh_jid=8144567) | Oklahoma City, OK | $15 to $16/hour | 2026-11-28 | no visa sponsorship |
+| Carvana | [Entry-Level Automotive Detailer / Lot Attendant](https://www.carvana.com/careers/apply?gh_jid=8144847) | Tracy, CA | $19 to $20/hour | 2026-11-28 | no visa sponsorship |
 | Carvana | [Entry-Level Automotive Parts Associate](https://www.carvana.com/careers/apply?gh_jid=7670146) | Chandler, AZ | $16 to $17/hour | 2026-11-28 | no visa sponsorship |
 | AEVEX | [Mechanical Engineer I](https://job-boards.greenhouse.io/aevexaerospace/jobs/5477740008) | Baltimore, Maryland, United States | $83,200 to $102,700 | 2026-11-26 | US citizens/persons only, clearance |
 | Axon | [Mechanical Design Engineer I (Hybrid)](https://job-boards.greenhouse.io/axon/jobs/8196965003) | Sterling, Virginia, United States (hybrid) | $90,000 to $144,000 | 2026-11-26 |  |
@@ -180,8 +211,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SpaceX | [New Graduate Engineer, Propulsion (Raptor)](https://boards.greenhouse.io/spacex/jobs/8957363002?gh_jid=8957363002) | Hawthorne, CA | $100,000 to $130,000 | 2026-11-21 | US citizens/persons only |
 | SpaceX | [Structures Technician (Composites)](https://boards.greenhouse.io/spacex/jobs/8955803002?gh_jid=8955803002) | Hawthorne, CA | $23 to $38/hour | 2026-11-21 | US citizens/persons only |
 | SpaceX | [Supplier Development Engineer, Mechanical (Starlink)](https://boards.greenhouse.io/spacex/jobs/8957263002?gh_jid=8957263002) | Bastrop, TX |  | 2026-11-21 | US citizens/persons only |
-| Carvana | [Entry-Level Automotive Detailer / Lot Attendant](https://www.carvana.com/careers/apply?gh_jid=8357251) | Orlando, FL | $16/hour | 2026-11-21 | no visa sponsorship |
 | Carvana | [Entry-Level Automotive Detailer / Lot Attendant](https://www.carvana.com/careers/apply?gh_jid=8356143) | Chesterfield, VA | $18/hour | 2026-11-21 | no visa sponsorship |
+| Carvana | [Entry-Level Automotive Detailer / Lot Attendant](https://www.carvana.com/careers/apply?gh_jid=8357251) | Orlando, FL | $16/hour | 2026-11-21 | no visa sponsorship |
 | Carvana | [Entry-Level Automotive Detailer / Lot Attendant](https://www.carvana.com/careers/apply?gh_jid=8351337) | Charlotte, NC | $17/hour | 2026-11-21 | no visa sponsorship |
 | Carvana | [Entry-Level Automotive Parts Associate](https://www.carvana.com/careers/apply?gh_jid=8346957) | Concord, NC | $17/hour | 2026-11-21 | no visa sponsorship |
 | Carvana | [Entry-Level Automotive Parts Associate](https://www.carvana.com/careers/apply?gh_jid=8315924) | Orlando, FL | $16/hour | 2026-11-21 | no visa sponsorship |
@@ -196,18 +227,18 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Carvana | [Automotive Rim Repair (2nd Shift) - Rocklin, CA](https://www.carvana.com/careers/apply?gh_jid=8403465) | Rocklin, CA |  | 2026-11-20 | no visa sponsorship |
 | Carvana | [Automotive Wheel Repair Technician (2nd Shift)](https://www.carvana.com/careers/apply?gh_jid=8403304) | Plainfield, IN |  | 2026-11-20 | no visa sponsorship |
 | Carvana | [Entry-Level Automotive Detailer / Lot Attendant](https://www.carvana.com/careers/apply?gh_jid=8403569) | Seattle, WA | $19/hour | 2026-11-20 | no visa sponsorship |
-| Carvana | [Entry-Level Automotive Detailer / Lot Attendant](https://www.carvana.com/careers/apply?gh_jid=8403580) | Tolleson, AZ | $16 to $17/hour | 2026-11-20 | no visa sponsorship |
 | Carvana | [Entry-Level Automotive Detailer / Lot Attendant](https://www.carvana.com/careers/apply?gh_jid=8403532) | Chandler, AZ | $16/hour | 2026-11-20 | no visa sponsorship |
+| Carvana | [Entry-Level Automotive Detailer / Lot Attendant](https://www.carvana.com/careers/apply?gh_jid=8403580) | Tolleson, AZ | $16 to $17/hour | 2026-11-20 | no visa sponsorship |
 | Carvana | [Entry-Level Automotive Detailer / Lot Attendant](https://www.carvana.com/careers/apply?gh_jid=8402842) | Syracuse, NY | $17 to $18/hour | 2026-11-20 | no visa sponsorship |
 | Carvana | [Entry-Level Automotive Detailer / Lot Attendant - 2nd shift](https://www.carvana.com/careers/apply?gh_jid=8403540) | Chandler, AZ | $16/hour | 2026-11-20 | no visa sponsorship |
 | Carvana | [Entry-Level Automotive Detailer / Lot Attendant - 2nd Shift](https://www.carvana.com/careers/apply?gh_jid=8403979) | Plainfield, IN | $17/hour | 2026-11-20 | no visa sponsorship |
-| Carvana | [Entry-Level Automotive Detailer / Lot Attendant (2nd Shift)](https://www.carvana.com/careers/apply?gh_jid=8403529) | Blue Mound, TX | $16 to $17/hour | 2026-11-20 | no visa sponsorship |
 | Carvana | [Entry-Level Automotive Detailer / Lot Attendant (2nd Shift)](https://www.carvana.com/careers/apply?gh_jid=8404050) | Akron, NY | $18/hour | 2026-11-20 | no visa sponsorship |
-| Carvana | [Entry-Level Automotive Detailer / Lot Attendant Post Production](https://www.carvana.com/careers/apply?gh_jid=8403527) | Plainfield, Indiana | $16 to $17/hour | 2026-11-20 | no visa sponsorship |
+| Carvana | [Entry-Level Automotive Detailer / Lot Attendant (2nd Shift)](https://www.carvana.com/careers/apply?gh_jid=8403529) | Blue Mound, TX | $16 to $17/hour | 2026-11-20 | no visa sponsorship |
+| Carvana | [Entry-Level Automotive Detailer / Lot Attendant Post Production](https://www.carvana.com/careers/apply?gh_jid=8403553) | Dallas, TX | $16/hour | 2026-11-20 | no visa sponsorship |
 | Carvana | [Entry-Level Automotive Detailer / Lot Attendant Post Production](https://www.carvana.com/careers/apply?gh_jid=8403503) | Hazelwood, MO | $16 to $17/hour | 2026-11-20 | no visa sponsorship |
 | Carvana | [Entry-Level Automotive Detailer / Lot Attendant Post Production](https://www.carvana.com/careers/apply?gh_jid=8403566) | San Antonio, TX | $15/hour | 2026-11-20 | no visa sponsorship |
 | Carvana | [Entry-Level Automotive Detailer / Lot Attendant Post Production](https://www.carvana.com/careers/apply?gh_jid=8403582) | Tolleson, AZ |  | 2026-11-20 | no visa sponsorship |
-| Carvana | [Entry-Level Automotive Detailer / Lot Attendant Post Production](https://www.carvana.com/careers/apply?gh_jid=8403553) | Dallas, TX | $16/hour | 2026-11-20 | no visa sponsorship |
+| Carvana | [Entry-Level Automotive Detailer / Lot Attendant Post Production](https://www.carvana.com/careers/apply?gh_jid=8403527) | Plainfield, Indiana | $16 to $17/hour | 2026-11-20 | no visa sponsorship |
 | Carvana | [Entry-Level Automotive Parts Associate - 2nd shift](https://www.carvana.com/careers/apply?gh_jid=8403596) | Rocklin, CA | $19 to $20/hour | 2026-11-20 | no visa sponsorship |
 | Champions Group Holdings | [HVAC Maintenance Technician](https://job-boards.greenhouse.io/championsgroupholdings/jobs/5490051008) | Denver, CO | $20 to $25/hour | 2026-11-20 |  |
 | Ford | [Vehicle Access System Engineering - Early Career Program, Advanced EV](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74636) | Allen Park, MI, United States |  | 2026-11-20 | no visa sponsorship |
@@ -233,7 +264,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Fifth Third Bank | [Aerospace & Defense Sponsor Coverage Analyst](https://fifththird.wd5.myworkdayjobs.com/53careers/job/Los-Angeles-CA/Aerospace---Defense-Sponsor-Coverage-Analyst_R75150) | Los Angeles, CA |  | 2026-11-20 |  |
 | Ford | [Quality Metallurgical Technician](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74234) | Sterling Heights, MI, United States | $72,480 to $162,120 | 2026-11-20 | no visa sponsorship |
 | McCarthy Bush | [Utility Trainee - Linwood Mining and Minerals Corporation](https://mcbcorp.bamboohr.com/careers/590) | Davenport, Iowa, United States | $22.26/hour | 2026-11-20 |  |
-| Panasonic North America | [Quality Engineer I](https://careers.na.panasonic.com/careers-home/jobs/53168) | De Soto, Kansas |  | 2026-11-20 |  |
 | Panasonic North America | [Quality Engineer I](https://careers.na.panasonic.com/careers-home/jobs/49011) | Irvine, California | $69,000 to $115,000 | 2026-11-20 |  |
 | Relativity Space | [New Grad 2027 - Materials & Processes Engineer I](https://boards.greenhouse.io/relativity/jobs/8948712002?gh_jid=8948712002) | Long Beach, California, United States |  | 2026-11-20 |  |
 | Toyota North America | [Business Analyst - Vehicle Configuration Management](https://toyota.wd503.myworkdayjobs.com/TMNA/job/Plano-Texas/Business-Analyst---Vehicle-Configuration-Management_10340014) | Plano, Texas |  | 2026-11-20 | no visa sponsorship |
@@ -434,7 +464,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | MKS Instruments | [Associate Manufacturing Engineer](https://mksinst.wd1.myworkdayjobs.com/MKSCareersAmericas/job/Broomfield-CO/Associate-Manufacturing-Engineer_R23451) | Broomfield, CO | $62,000 to $75,000 | 2026-11-11 | no visa sponsorship, US citizens/persons only |
 | NBCUniversal | [Associate Design Engineer](https://jobs.smartrecruiters.com/NBCUniversal3/744000160955954-associate-design-engineer) | New York, NEW YORK, us | $120,000 to $165,000 | 2026-11-11 |  |
 | Panasonic North America | [Systems Engineer I](https://careers.na.panasonic.com/careers-home/jobs/52704) | De Soto, Kansas |  | 2026-11-11 |  |
-| Panasonic North America | [Entry Level Tool and Die Specialist - Days C-Shift](https://careers.na.panasonic.com/careers-home/jobs/52604) | Sparks, Nevada |  | 2026-11-11 |  |
 | Panasonic North America | [Quality Engineering Technician I (Day shift)](https://careers.na.panasonic.com/careers-home/jobs/50860) | Sparks, Nevada |  | 2026-11-11 | no visa sponsorship |
 | Penumbra | [Calibration and Equipment Systems Engineer I](https://jobs.lever.co/penumbrainc/5602dc11-6706-465f-9cfd-b97bbcb496e6) | Alameda, CA |  | 2026-11-11 |  |
 | Plains All American | [Mechanical Technician I](https://plains.wd1.myworkdayjobs.com/Plains/job/Long-Beach-CA/Mechanical-Technician-I_R0015252) | Long Beach, CA | $37.48 to $49.23/hour | 2026-11-11 |  |
@@ -554,7 +583,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Entegris | [Manufacturing Technician I](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Decatur-TX/Manufacturing-Technician-I_REQ-15759) | Decatur, TX |  | 2026-11-05 |  |
 | Honda | [Market Quality Engineer](https://careers.honda.com/us/en/job/12733) | Raymond, Ohio, United States |  | 2026-11-05 |  |
 | Honda | [Mechanical Design Engineer](https://careers.honda.com/us/en/job/13262) | Raymond, Ohio, United States |  | 2026-11-05 |  |
-| Panasonic North America | [Manufacturing Engineer I](https://careers.na.panasonic.com/careers-home/jobs/50558) | Sparks, Nevada |  | 2026-11-05 |  |
 | SpaceX | [Integration Engineer, Heatshield (Starship)](https://boards.greenhouse.io/spacex/jobs/8931462002?gh_jid=8931462002) | Starbase, TX |  | 2026-11-05 | US citizens/persons only |
 | SpaceX | [Mechanical Engineer, Precision Machining (Starlink)](https://boards.greenhouse.io/spacex/jobs/8929257002?gh_jid=8929257002) | Woodinville, WA | $100,000 to $165,000 | 2026-11-05 | US citizens/persons only |
 | SpaceX | [New Graduate Engineer, Mechanical - '26/'27 (Starlink/Starmind)](https://boards.greenhouse.io/spacex/jobs/8930094002?gh_jid=8930094002) | Bastrop, TX |  | 2026-11-05 | US citizens/persons only |
@@ -728,31 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Egis Group | [Roadway Design Engineer - EIT](https://jobs.smartrecruiters.com/EgisGroup/744000155101814-roadway-design-engineer-eit) | Salina, KS, us |  | 2026-11-04 |  |
 | Anduril Industries | [2027 Early Career Quality Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5262324007?gh_jid=5262324007) | Ashville, Ohio, United States; Costa Mesa, California, United States;  | $90,000 to $112,000 | 2026-11-04 | US citizens/persons only |
 | Anduril Industries | [2027 Early Career Systems Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5262340007?gh_jid=5262340007) | Boston, Massachusetts, United States; Boulder, Colorado, United States | $100,000 to $130,000 | 2026-11-04 | US citizens/persons only |
-| Northwestern Memorial Healthcare | [Nuclear Med Tech Casual Rotating](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000154743629--nuclear-med-tech-casual-rotating) | Geneva, IL, us |  | 2026-11-04 |  |
-| queueinc | [Mechanical Engineer](https://jobs.ashbyhq.com/queueinc/43357196-2d43-45c9-bf67-b2f2c7960595) | HQ - Newark, CA |  | 2026-11-04 |  |
-| Burgess & Niple | [Bridge Inspection Engineer, EI/EIT](https://job-boards.greenhouse.io/burgessniple/jobs/4423944009) | Flagstaff, AZ; Phoenix, AZ |  | 2026-11-04 |  |
-| Burgess & Niple | [Bridge Inspection Engineer, EI/EIT](https://job-boards.greenhouse.io/burgessniple/jobs/4423926009) | Boise, ID; Portland, OR |  | 2026-11-04 |  |
-| Latitude AI | [Technical Vehicle Test Operator - Wittmann, AZ (Contract)](https://job-boards.greenhouse.io/latitude/jobs/8261184) | Wittmann, AZ |  | 2026-11-04 |  |
-| Westgate Resorts | [Trades I - HVAC](https://jobs.smartrecruiters.com/WestgateResorts/744000154140419-trades-i-hvac) | Gatlinburg, TN, us |  | 2026-11-04 |  |
-| Alamar Biosciences | [Manufacturing Associate I (Contract)](https://job-boards.greenhouse.io/alamarbiosciences/jobs/6218213004) | Fremont, California | $35 to $40/hour | 2026-11-04 |  |
-| Flexential Corp. | [Critical Facilities Engineer I](https://job-boards.greenhouse.io/flexentialcorp/jobs/4434535009) | OR - Portland Hillsboro 5 | $35 to $37/hour | 2026-11-04 |  |
-| Sonic Automotive | [Dealership Automotive Salesperson - Lute Riley Honda](https://jobs.smartrecruiters.com/SonicAutomotive/744000153764156-dealership-automotive-salesperson-lute-riley-honda) | Richardson, TEXAS, us |  | 2026-11-04 |  |
-| CaptiveAire | [Commercial HVAC Service Technician](https://www.captiveaire.com/Careers/Opening.asp?id=8868029002&gh_jid=8868029002) | Savannah, GA |  | 2026-11-04 |  |
-| Triumph Arcade | [Junior Mechanical Engineer](https://jobs.ashbyhq.com/triumph-arcade/bb9b85a2-d184-430f-9d58-44b36b86d22c) | United States / East Bay |  | 2026-11-04 |  |
-| Wabtec | [Remanufacturing Technician 2nd shift](https://jobs.smartrecruiters.com/Wabtec/3743990015888239-remanufacturing-technician-2nd-shift) | Kansas City, MO, us | $28.33/hour | 2026-11-04 | no visa sponsorship |
-| Pacifico Energy Group | [Rotational Mission Equipment Payload (MEP) Avionics Technician (AVI) (Contingent Upon Contract Award)](https://pacificoenergy.recruitee.com/o/rotational-mission-equipment-payload-mep-avionics-technician-avi-contingent-upon-contract-award) | Titusville, FL, US (Remote) |  | 2026-11-04 | clearance |
-| Relling | [Mechatronics Engineer - New Grad](https://jobs.ashbyhq.com/Relling/5f0c9337-ea45-45e2-9608-c53530d4d422) | San Francisco |  | 2026-11-04 |  |
-| AlxCrypto Holdings Inc. | [Robotics Engineer - FF Academy (4 Openings)](https://job-boards.greenhouse.io/alxcryptoholdingsinc/jobs/4426085009) | Los Angeles |  | 2026-11-04 |  |
-| Embraer | [Avionics Technician](https://embraer.breezy.hr/p/d9b8e6922704-avionics-technician) | Mesa, AZ |  | 2026-11-04 |  |
-| Fanatics Collectibles | [Press Helper - Night Shift](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4419053009) | Allen, TX, United States |  | 2026-11-04 |  |
-| CannonDesign | [Mechanical - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8856503002) | Buffalo, NY | $28.64 to $35.80/hour | 2026-11-04 |  |
-| CRABI Robotics | [Robotics GNC Engineer](https://jobs.gem.com/crabi-robotics-com/am9icG9zdDo2sE3Ggvh1h0hELB1qHYPy) | 1 Cabot Rd, Medford |  | 2026-11-04 | US citizens/persons only |
-| Eurofins | [Logistics & Team Support Specialist - External Manufacturing](https://jobs.smartrecruiters.com/Eurofins/744000152197654-logistics-team-support-specialist-external-manufacturing) | Boston, MA, us |  | 2026-11-04 |  |
-| Hydrite | [Reliability Engineer](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8236776) | Cottage Grove, WI |  | 2026-11-04 |  |
-| S3I Engineering | [Systems Engineer I](https://s3iengineering.bamboohr.com/careers/24) | Lexington Park, Maryland, United States | $90,000 to $130,000 | 2026-11-04 | clearance |
-| CannonDesign | [Mechanical - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8844837002) | Chicago, IL | $28.64 to $35.80/hour | 2026-11-04 |  |
-| Nemera | [Production Trainer](https://jobs.smartrecruiters.com/Nemera/744000151695630-production-trainer) | Vernon Hills, Illinois, us | $30/hour | 2026-11-04 |  |
-| Cowboy Space Corp. | [TCA Mechanical Design Engineer Level 1](https://jobs.ashbyhq.com/cowboyspace/18481288-902d-4ecf-872b-eb5fd900cfab) | Kent, Washington | $116,000 to $148,500 | 2026-11-04 | US citizens/persons only |
-| Domino's | [Delivery Driver - Provided Company Fleet Vehicle (04653) - 2950 Donnell Dr](https://jobs.smartrecruiters.com/Dominos/744000150688850-delivery-driver-provided-company-fleet-vehicle-04653-2950-donnell-dr) | Forestville, MD, us |  | 2026-11-04 |  |
-| Domino's | [Delivery Driver - Provided Company Fleet Vehicle (04644) - 9509 Livingston Rd](https://jobs.smartrecruiters.com/Dominos/744000150688949-delivery-driver-provided-company-fleet-vehicle-04644-9509-livingston-rd) | Fort Washington, MD, us |  | 2026-11-04 |  |
-| Striveworks | [Junior Quality Engineer](https://job-boards.greenhouse.io/striveworks/jobs/8001370003) | Austin, Texas, United States | $85,000 to $100,000 | 2026-11-04 | clearance |

@@ -1,11 +1,14 @@
 # Internships and co-ops: Education
 
-61 open, newest first (by the date the scraper first saw them), updated 2026-11-29.
+64 open, newest first (by the date the scraper first saw them), updated 2026-11-30.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Art of Problem Solving | [Computer Science Curriculum Intern](https://artofproblemsolving.com/careers/job/8199446003?gh_jid=8199446003) · Summer 2027 | San Diego, California, United States | $30/hour | 2026-11-30 | no visa sponsorship |
+| Art of Problem Solving | [Math Curriculum Intern](https://artofproblemsolving.com/careers/job/8199370003?gh_jid=8199370003) · Summer 2027 | San Diego, California, United States | $30/hour | 2026-11-30 | no visa sponsorship |
+| HOPKINS HOUSE-A CENTER FOR CHILDREN AND THEIR FAMILIES | [APPRENTICE TEACHER](https://hopkinshse.bamboohr.com/careers/68) | Franconia, Virginia, United States |  | 2026-11-30 |  |
 | Firestorm | [Curriculum Internship](https://jobs.gem.com/firestorm/am9icG9zdDqq7zt4nZbYlrlc3zt_7up4) | San Diego, CA | $28 to $34/hour | 2026-11-26 | US citizens/persons only, clearance |
 | Uncommon Schools | [5-12 Apprentice Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000163477069-5-12-apprentice-teacher) | Boston, Massachusetts, us | $60,000 | 2026-11-25 |  |
 | AECOM | [High School Water Intern](https://jobs.smartrecruiters.com/AECOM2/744000162558310-high-school-water-intern) | Denver, CO, us |  | 2026-11-20 | US citizens/persons only |

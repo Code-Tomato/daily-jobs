@@ -1,6 +1,6 @@
 # New grad and entry level: Product, program and project management
 
-276 open, newest first (by the date the scraper first saw them), updated 2026-11-29.
+275 open, newest first (by the date the scraper first saw them), updated 2026-11-30.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -17,7 +17,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Funnel Leasing | [Associate Product Manager](https://apply.workable.com/j/29F2E095A4) | United States | $85,000 to $105,000 | 2026-11-25 |  |
 | Telnyx | [Associate Technical Project Manager](https://job-boards.greenhouse.io/telnyx54/jobs/8040550003) | Remote |  | 2026-11-24 |  |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017021796-project-manager) | New York City, NY, us |  | 2026-11-21 |  |
-| Cigna | [Entry-Level Product Management Analyst - EviCore - Remote](https://jobs.thecignagroup.com/us/en/job/26013995) | Remote, US |  | 2026-11-21 |  |
 | DH Pace | [Entry level Project Manager](https://job-boards.greenhouse.io/dhpace/jobs/5490676008) | Olathe KS |  | 2026-11-21 |  |
 | DH Pace | [Project Manager - Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5490609008) | Dallas TX |  | 2026-11-21 |  |
 | Kikoff | [Associate Program Manager, Customer Experience](https://job-boards.greenhouse.io/kikoff/jobs/4517998009) | San Francisco | $103,000 to $155,000 | 2026-11-21 |  |

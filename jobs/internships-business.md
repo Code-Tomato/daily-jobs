@@ -1,11 +1,30 @@
 # Internships and co-ops: Business, consulting and operations
 
-2,254 open, newest first (by the date the scraper first saw them), updated 2026-11-29. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+2,254 open, newest first (by the date the scraper first saw them), updated 2026-11-30. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| TTUHSC | [Student Assistant](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5284&PageType=JobDetails&jobid=929186) | Lubbock, TX | $100,000 | 2026-11-30 |  |
+| Clera | [Strategy & Operations Working Student](https://jobs.ashbyhq.com/Clera/0dea0e77-d842-412e-a523-c3e70746d279) | San Francisco |  | 2026-11-30 | no visa sponsorship |
+| Clera | [Strategic Operations Intern](https://jobs.ashbyhq.com/Clera/68407d70-da9e-40fb-8cef-aef1555a19fb) | New York |  | 2026-11-30 |  |
+| Soltis Investment Advisors | [Plan Administrator Intern](https://ats.rippling.com/soltis-advisors/jobs/133c7be3-5aac-43de-8301-5a31b4bc3af5) | Lehi, UT |  | 2026-11-30 |  |
+| SAP IT Business Systeme | [SAP iXp Intern - Premium Engagements CS&D Northeast and Canada](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000163554839-sap-ixp-intern-premium-engagements-cs-d-northeast-and-canada) | Newtown Square, Pennsylvania, us |  | 2026-11-30 |  |
+| SAP IT Business Systeme | [SAP iXp Intern - Business Transformation](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000163520962-sap-ixp-intern-business-transformation) | Newtown Square, PA, us |  | 2026-11-30 |  |
+| elev8.io | [Marketing Coordinator Intern](https://elev8.bamboohr.com/careers/50) | Tampa, Florida, United States |  | 2026-11-30 |  |
+| National Cherry Blossom Festival | [Volunteer Outreach and Engagement Intern](https://nationalcherryblossomfestival.bamboohr.com/careers/26) | Washington, District of Columbia, United States |  | 2026-11-30 |  |
+| SAP IT Business Systeme | [SAP Concur iXp Intern - Data Strategy](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000159154348-sap-concur-ixp-intern-data-strategy) | Bellevue, Washington, us |  | 2026-11-30 |  |
+| Samet Corporation | [Summer 2027 Internship Program - Raleigh, NC](https://jobs.ashbyhq.com/samet-corporation/f3781f8f-4db9-4641-97bb-fdb6876cdf39) · Summer 2027 | Samet Raleigh |  | 2026-11-30 |  |
+| Grimco | [Supply Chain Intern](https://jobs.smartrecruiters.com/Grimco/3743990015951376-supply-chain-intern) | Sunset Hills, MO, us |  | 2026-11-30 |  |
+| Grimco | [Logistics Intern](https://jobs.smartrecruiters.com/Grimco/3743990015949913-logistics-intern) | Sunset Hills, MO, us |  | 2026-11-30 |  |
+| BETA Technologies Summer 2027 Internships | [Digital Operations Internships - Summer 2027](https://job-boards.greenhouse.io/summer2027/jobs/4399948009) · Summer 2027 | South Burlington, Vermont, United States | $22 to $32/hour | 2026-11-30 |  |
+| BETA Technologies Summer 2027 Internships | [Operations & Supply Chain Internships - Summer 2027](https://job-boards.greenhouse.io/summer2027/jobs/4399968009) · Summer 2027 | South Burlington, Vermont, United States | $22 to $32/hour | 2026-11-30 |  |
+| BETA Technologies Summer 2027 Internships | [Raleigh, North Carolina Based Internships - Summer 2027](https://job-boards.greenhouse.io/summer2027/jobs/4420926009) · Summer 2027 | Raleigh, North Carolina, United States | $22 to $32/hour | 2026-11-30 |  |
+| River's Edge Animal Hospital | [DVM Student Externship/Preceptorship Program — River's Edge Animal Hospital](https://job-boards.greenhouse.io/riversedgeah/jobs/8584824002) | Rock Hill, SC | $250/week | 2026-11-30 |  |
+| CFC Recycling | [CFC Recycling-Manager Internship](https://cfcrecycling.bamboohr.com/careers/126) | TULLAHOMA, Tennessee, United States |  | 2026-11-30 |  |
+| Morgan & Morgan, P.A. Summer Associates | [TAP Summer Associate (Summer 2027)](https://job-boards.greenhouse.io/morganmorgansummer/jobs/5708050004) · Summer 2027 | United States |  | 2026-11-30 |  |
+| Morgan & Morgan, P.A. Summer Associates | [Join the Summer Associate Mailing List](https://job-boards.greenhouse.io/morganmorgansummer/jobs/4755120004) · Summer | United States |  | 2026-11-30 |  |
 | Clera | [Operations Intern](https://jobs.ashbyhq.com/Clera/59c41b02-0ad1-4077-aa33-71bb33b38b84) | Salt Lake City | $20 to $25/hour | 2026-11-29 | no visa sponsorship |
 | LA Clippers | [2027 Business Operations Intern](https://www.nba.com/clippers/company/careers/openpositionlaclippers?gh_jid=4732385006) | Inglewood, CA (hybrid) | $20/hour | 2026-11-28 |  |
 | LA Clippers | [2027 Business Operations Intern - Sustainability](https://www.nba.com/clippers/company/careers/openpositionlaclippers?gh_jid=4732392006) | Inglewood, CA (hybrid) | $20/hour | 2026-11-28 |  |
@@ -189,8 +208,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Unbound Now | [Community Outreach and Administrative Internship](https://unboundnow.bamboohr.com/careers/198) | Bryan, Texas, United States |  | 2026-11-19 |  |
 | UnitedHealth Group | [Product & Business Development Program (PBDP) Internship - Draper, UT](https://careers.unitedhealthgroup.com/job/draper/product-and-business-development-program-pbdp-internship-draper-ut/34088/103471976672) | Draper, Utah | $18 to $32/hour | 2026-11-19 |  |
 | TikTok | [Gaming Event and Content Operations Project Intern (TikTok Product-Gaming) - 2026 Start](https://lifeattiktok.com/search/7709394450330339589) | Los Angeles, California, United States of America |  | 2026-11-19 |  |
-| Regions Financial | [2027 ETP Analyst- Technology, Operations, Digital, and Data. Regions 2026 Interns only](https://careers.regions.com/us/en/job/R105132) | Hoover, Alabama, United States of America | $67,852.95 to $87,060 | 2026-11-18 | no visa sponsorship |
-| Regions Financial | [2027 ETP Intern - Technology, Operations, Digital, and Data - Technology](https://careers.regions.com/us/en/job/R105425) | Hoover, Alabama, United States of America |  | 2026-11-18 | no visa sponsorship |
 | Ascendigo | [Summer Camp Operations Intern](https://ascendigo.bamboohr.com/careers/142) · Summer | Carbondale, Colorado, United States |  | 2026-11-18 |  |
 | Federal Reserve System | [2027 Summer Internship Program - Facilities Intern](https://rb.wd5.myworkdayjobs.com/FRS/job/Miami-FL/XMLNAME-2027-Summer-Internship-Program---Facilities-Intern_R-0000034087) · Summer 2027 | Miami, FL |  | 2026-11-18 | no visa sponsorship |
 | Kaiser Permanente | [Consulting Master's Intern](https://www.kaiserpermanentejobs.org/job/pleasanton/consulting-master-s-intern/641/103448377008) · Summer 2027 | Pleasanton, CA |  | 2026-11-18 |  |
@@ -207,8 +224,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Illumio | [Security and Compliance Analyst Intern](https://jobs.ashbyhq.com/illumio/8013747a-938c-41ef-9d5b-7b6188ae0b5c) | Sunnyvale, California - HQ |  | 2026-11-18 | no visa sponsorship |
 | JRM Construction Management, LLC | [Field Operations Intern - Summer 2027](https://job-boards.greenhouse.io/jrmconstructionmanagementllc/jobs/4730320006) · Summer 2027 | New York, NY | $28/hour | 2026-11-18 |  |
 | Prometheus Group | [Business Development Intern](https://prometheusgroup.bamboohr.com/careers/99) | Raleigh, North Carolina, United States |  | 2026-11-18 |  |
-| State Street | [State Street Product Team - Alternatives Business - 2027 Summer Internship](https://careers.statestreet.com/global/en/job/R-801222) · Summer 2027 | Boston, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-18 |  |
 | State Street | [State Street Product Office - Summer Internship 2027](https://careers.statestreet.com/global/en/job/R-801221) · Summer | Boston, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-18 |  |
+| State Street | [State Street Product Team - Alternatives Business - 2027 Summer Internship](https://careers.statestreet.com/global/en/job/R-801222) · Summer 2027 | Boston, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-18 |  |
 | University of Pikeville | [WS - Spring Term - INTERNSHIP – Mountain Top Media –News Media Assistant – IWS](https://upike.bamboohr.com/careers/623) · Spring | Pikeville, Kentucky, United States |  | 2026-11-18 |  |
 | K2 Space | [Supply Chain Internship - Summer 2027](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5436468008) · Summer 2027 | Los Angeles | $30 to $40/hour | 2026-11-18 | US citizens/persons only |
 | TikTok | [Scaled Growth Project Intern, Monetization Strategy & Operations - 2027 Start](https://lifeattiktok.com/search/7707356345427609909) | New York, New York, United States of America |  | 2026-11-18 |  |
@@ -739,20 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95213773-facebook-administrator-paid-internship) | San Francisco, CA, us |  | 2026-11-05 |  |
 | ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95213754-facebook-administrator-paid-internship) | Austin, TX, us |  | 2026-11-05 |  |
 | ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95208361-facebook-administrator-paid-internship) | San Jose, CA, us |  | 2026-11-05 |  |
-| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95208298-facebook-administrator-paid-internship) | San Jose, CA, us |  | 2026-11-05 |  |
-| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95208247-facebook-administrator-paid-internship) | Dallas, TX, us |  | 2026-11-05 |  |
-| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95208193-facebook-administrator-paid-internship) | San Diego, CA, us |  | 2026-11-05 |  |
-| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95208178-facebook-administrator-paid-internship) | San Antonio, TX, us |  | 2026-11-05 |  |
-| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95208135-facebook-administrator-paid-internship) | Phoenix, AZ, us |  | 2026-11-05 |  |
-| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95208006-facebook-administrator-paid-internship) | Philadelphia, PA, us |  | 2026-11-05 |  |
-| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95204236-facebook-administrator-paid-internship) | Houston, TX, us |  | 2026-11-05 |  |
-| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95203821-facebook-administrator-paid-internship) | Chicago, IL, us |  | 2026-11-05 |  |
-| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95203350-facebook-administrator-paid-internship) | Los Angeles, CA, us |  | 2026-11-05 |  |
-| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95203296-facebook-administrator-paid-internship) | New York, NY, us |  | 2026-11-05 |  |
-| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/95082092-facebook-administrator-paid-internship) | Seattle, WA, us |  | 2026-11-05 |  |
-| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/94699597-facebook-administrator-paid-internship) | Stockton, CA, us |  | 2026-11-05 |  |
-| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/94699579-facebook-administrator-paid-internship) | Lexington, KY, us |  | 2026-11-05 |  |
-| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/94699563-facebook-administrator-paid-internship) | Pittsburgh, PA, us |  | 2026-11-05 |  |
-| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/94699540-facebook-administrator-paid-internship) | Corpus Christi, TX, us |  | 2026-11-05 |  |
-| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/94699523-facebook-administrator-paid-internship) | Riverside, CA, us |  | 2026-11-05 |  |
-| ATIA Ltd | [Facebook Administrator - Paid Internship](https://jobs.smartrecruiters.com/ATIALtd/94699449-facebook-administrator-paid-internship) | St. Louis, MO, us |  | 2026-11-05 |  |

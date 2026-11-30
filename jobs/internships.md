@@ -1,25 +1,25 @@
 # Internships and co-ops
 
-Every open internship, co-op and apprenticeship in the data, newest first. Updated 2026-11-29: **16,714** open, **886** first seen in the last 7 days.
+Every open internship, co-op and apprenticeship in the data, newest first. Updated 2026-11-30: **16,762** open, **1,025** first seen in the last 7 days.
 
 | Field | Open | New this week |
 |---|---:|---:|
-| [Software engineering](internships-software.md) | 1,434 | 88 |
-| [Data, ML and AI](internships-data.md) | 1,335 | 72 |
-| [Hardware, chips and embedded](internships-hardware.md) | 914 | 39 |
-| [Mechanical, aerospace and manufacturing](internships-mechanical.md) | 1,374 | 45 |
-| [Civil, construction and environmental](internships-civil.md) | 753 | 17 |
+| [Software engineering](internships-software.md) | 1,435 | 103 |
+| [Data, ML and AI](internships-data.md) | 1,337 | 84 |
+| [Hardware, chips and embedded](internships-hardware.md) | 919 | 45 |
+| [Mechanical, aerospace and manufacturing](internships-mechanical.md) | 1,385 | 56 |
+| [Civil, construction and environmental](internships-civil.md) | 755 | 21 |
 | [Science and research](internships-science.md) | 130 | 6 |
-| [Healthcare](internships-healthcare.md) | 3,112 | 151 |
-| [Finance, accounting and banking](internships-finance.md) | 779 | 50 |
-| [Product, program and project management](internships-product.md) | 275 | 26 |
-| [Business, consulting and operations](internships-business.md) | 2,254 | 98 |
-| [Sales, marketing and communications](internships-sales.md) | 1,105 | 70 |
-| [Design and creative](internships-design.md) | 180 | 16 |
-| [HR, legal and policy](internships-people.md) | 499 | 33 |
-| [Education](internships-education.md) | 61 | 2 |
-| [Skilled trades, service and retail](internships-trades.md) | 589 | 37 |
-| [Other engineering](internships-engineering.md) | 456 | 21 |
-| [Other](internships-other.md) | 1,464 | 115 |
+| [Healthcare](internships-healthcare.md) | 3,116 | 159 |
+| [Finance, accounting and banking](internships-finance.md) | 768 | 53 |
+| [Product, program and project management](internships-product.md) | 273 | 26 |
+| [Business, consulting and operations](internships-business.md) | 2,254 | 117 |
+| [Sales, marketing and communications](internships-sales.md) | 1,124 | 98 |
+| [Design and creative](internships-design.md) | 181 | 18 |
+| [HR, legal and policy](internships-people.md) | 499 | 34 |
+| [Education](internships-education.md) | 64 | 5 |
+| [Skilled trades, service and retail](internships-trades.md) | 591 | 47 |
+| [Other engineering](internships-engineering.md) | 458 | 26 |
+| [Other](internships-other.md) | 1,473 | 127 |
 
 Back to the [README](../README.md).

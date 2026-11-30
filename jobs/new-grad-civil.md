@@ -1,11 +1,16 @@
 # New grad and entry level: Civil, construction and environmental
 
-802 open, newest first (by the date the scraper first saw them), updated 2026-11-29. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+806 open, newest first (by the date the scraper first saw them), updated 2026-11-30. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Energy Project Solutions, LLC | [Civil Field Engineer](https://job-boards.greenhouse.io/energyprojectsolutionsllc/jobs/4371712009) | United States |  | 2026-11-30 |  |
+| Energy Project Solutions, LLC | [Construction Manager](https://job-boards.greenhouse.io/energyprojectsolutionsllc/jobs/4340939009) | United States |  | 2026-11-30 |  |
+| Energy Project Solutions, LLC | [Pre Construction Project Manager - Power Generation](https://job-boards.greenhouse.io/energyprojectsolutionsllc/jobs/4340185009) | United States |  | 2026-11-30 |  |
+| Energy Project Solutions, LLC | [Commissioning Manager](https://job-boards.greenhouse.io/energyprojectsolutionsllc/jobs/4231089009) | United States |  | 2026-11-30 |  |
+| Energy Project Solutions, LLC | [Field Safety Manager](https://job-boards.greenhouse.io/energyprojectsolutionsllc/jobs/4231117009) | United States |  | 2026-11-30 |  |
 | City of New York | [Construction Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119161-construction-project-manager) | New York City, NY, us |  | 2026-11-28 |  |
 | City of New York | [Construction Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017103166-construction-project-manager) | New York City, NY, us |  | 2026-11-26 |  |
 | AECOM | [Civil Engineer I](https://jobs.smartrecruiters.com/AECOM2/744000163702569-civil-engineer-i) | Honolulu, HI, us |  | 2026-11-26 | no visa sponsorship |
@@ -120,10 +125,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Black & Veatch | [Graduate Engineer, Structural - Power - EDGE](https://careers.bv.com/job/Ann-Arbor-Graduate-Engineer%2C-Structural-Power-EDGE-MI-48103/1445370533/) | Ann Arbor, MI, US |  | 2026-11-12 |  |
 | Keeley Construction | [Estimator (Entry Level)](https://job-boards.greenhouse.io/keeleyconstruction/jobs/4753432005) | Dallas, Texas, United States; New Braunfels, Texas, United States |  | 2026-11-12 |  |
 | Kiewit | [Estimator - Kiewit Building Group](https://kiewitcareers.kiewit.com/job/Federal-Way-Estimator-Kiewit-Building-Group-WA-98001/1449830800/) | Federal Way, WA, US | $95,000 to $99,000 | 2026-11-12 |  |
-| SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938191002?gh_jid=8938191002) | College Station, TX |  | 2026-11-12 | US citizens/persons only |
+| SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938178002?gh_jid=8938178002) | Cape Canaveral, FL |  | 2026-11-12 | US citizens/persons only |
 | SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938131002?gh_jid=8938131002) | Starbase, TX |  | 2026-11-12 | US citizens/persons only |
 | SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938174002?gh_jid=8938174002) | Bastrop, TX |  | 2026-11-12 | US citizens/persons only |
-| SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938178002?gh_jid=8938178002) | Cape Canaveral, FL |  | 2026-11-12 | US citizens/persons only |
+| SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938191002?gh_jid=8938191002) | College Station, TX |  | 2026-11-12 | US citizens/persons only |
 | Zachry Group | [Engineer I Civil/Structural](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16439) | Downers Grove, IL, United States | $75,400 to $106,145 | 2026-11-12 | no visa sponsorship |
 | Houston Engineering, Inc. | [Engineer (EI) - Water Resources](https://jobs.smartrecruiters.com/HoustonEngineeringInc/744000091691783-engineer-ei-water-resources) | Alexandria, MN, us |  | 2026-11-12 | no visa sponsorship |
 | City of New York | [Administrative Construction Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016786686-administrative-construction-project-manager) | New York City, NY, us |  | 2026-11-11 |  |
@@ -704,7 +709,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ISG | [Graduate Engineer - Civil](https://isginc.pinpointhq.com/en/postings/b2c18fa2-b2e5-448c-87d9-70cbdec0f8f4) | Des Moines, Iowa |  | 2026-11-04 |  |
 | ISG | [Graduate Engineer - Civil](https://isginc.pinpointhq.com/en/postings/574485de-002b-45fc-882b-092fea985b59) | La Crosse, Wisconsin |  | 2026-11-04 |  |
 | ISG | [Graduate Engineer - Civil](https://isginc.pinpointhq.com/en/postings/f224e264-434a-48b0-8a24-5d52d46ab8d5) | Mankato, Minnesota |  | 2026-11-04 |  |
-| Magic, Inc | [Design & Pre-Construction Project Coordinator - Freelance, Remote](https://magic.pinpointhq.com/en/postings/e4dbd4dc-ca5b-4c53-ae26-d8943baf1f1e) | Taguig City, Metro Manila (Remote) | $7/hour | 2026-11-04 |  |
 | Trilon Group | [Field Civil Engineer](https://trilongroup.pinpointhq.com/en/postings/344b9942-6d23-49e6-8aa1-a5198b688c6a) | Salt Lake City, Utah |  | 2026-11-04 |  |
 | Trilon Group | [Transportation Project Engineer I/II](https://trilongroup.pinpointhq.com/en/postings/e4356d4d-9216-4685-aad0-8b673706c388) | St. Louis, Missouri |  | 2026-11-04 |  |
 | Trilon Group | [Construction Inspector](https://trilongroup.pinpointhq.com/en/postings/2674ae2b-2082-44bb-a796-25d23117d47f) | Blacksburg, Virginia |  | 2026-11-04 | no visa sponsorship |
@@ -752,7 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Black & Veatch | [Associate BESS Structural Engineer](https://careers.bv.com/job/Overland-Park-Associate-BESS-Structural-Engineer-KS-66062/1436852833/) | Greenwood Village, CO, US | $91,047 to $152,053 | 2026-10-20 |  |
 | Kiewit | [Surveyor - Kiewit Offshore Services (KOS)](https://kiewitcareers.kiewit.com/job/Ingleside-Surveyor-Kiewit-Offshore-Services-%28KOS%29-TX/1429828400/) | Ingleside, TX, US |  | 2026-10-20 |  |
 | Black & Veatch | [Associate Structural Engineer - Power Generation](https://careers.bv.com/job/Chicago-Associate-Structural-Engineer-Power-Generation-IL-60290/1446438933/) | Arlington, VA, US |  | 2026-10-20 |  |
-| Kiewit | [Entry Level Field Engineer - Kiewit Foundations Co. 2027](https://kiewitcareers.kiewit.com/job/Omaha-Entry-Level-Field-Engineer-Kiewit-Foundations-Co_-2027-NE-68046/1429338700/) | Point Pleasant, WV, US | $82,000 to $88,000 | 2026-10-20 |  |
-| Black & Veatch | [Civil Engineer - Water](https://careers.bv.com/job/Richmond-Civil-Engineer-Water-VA-23173/1395100533/) | Richmond, VA, US | $82,770 to $138,230 | 2026-10-20 |  |
-| Black & Veatch | [Graduate Engineer, Civil - Water (Southeast Region)](https://careers.bv.com/job/Atlanta-Graduate-Engineer%2C-Civil-Water-%28Southeast-Region%29-GA-30301/1436393833/) | Charleston, SC, US | $74,000 to $95,910.15 | 2026-10-20 |  |
-| Black & Veatch | [Graduate Engineer, Civil - Geotech](https://careers.bv.com/job/Ann-Arbor-Graduate-Engineer%2C-Civil-Geotech-MI-48103/1435068833/) | Overland Park, KS, US | $18.72 to $36.95/hour | 2026-10-20 |  |

@@ -1,11 +1,59 @@
 # New grad and entry level: Healthcare
 
-11,686 open, newest first (by the date the scraper first saw them), updated 2026-11-29. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+11,565 open, newest first (by the date the scraper first saw them), updated 2026-11-30. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| UnitedHealth Group | [Patient Service Representative](https://careers.unitedhealthgroup.com/job/boston/patient-service-representative/34088/103533780624) | Boston, Massachusetts (remote) | $16 to $29/hour | 2026-11-30 |  |
+| UnitedHealth Group | [Associate Patient Care Coordinator (Float)](https://careers.unitedhealthgroup.com/job/henderson/associate-patient-care-coordinator-float/34088/103986043344) | Henderson, Nevada | $16 to $29/hour | 2026-11-30 |  |
+| UnitedHealth Group | [Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/westminster/patient-care-coordinator/34088/103989764864) | Westminster, Colorado | $18 to $32/hour | 2026-11-30 |  |
+| BAYADA Home Health Care | [1:1 Registered Nurse (RN)](https://jobs.bayada.com/en/jobs?gh_jid=8964697002) | Teaneck, NJ 07666 / 40.891728381 / -74.011401406 | $35 to $45/hour | 2026-11-30 |  |
+| BAYADA Home Health Care | [1:1 Registered Nurse (RN)](https://jobs.bayada.com/en/jobs?gh_jid=8964698002) | North Bergen, NJ 07047 / 40.793765762 / -74.015926898 | $35 to $45/hour | 2026-11-30 |  |
+| BAYADA Home Health Care | [Full Time Pediatric School Nurse (RN)](https://jobs.bayada.com/en/jobs?gh_jid=8964703002) | Paterson, NJ 07501 / 40.914718224 / -74.16663899 | $40/hour | 2026-11-30 |  |
+| BAYADA Home Health Care | [Pediatric School Nurse (RN)](https://jobs.bayada.com/en/jobs?gh_jid=8964702002) | Englewood Cliffs, NJ 07632 / 40.882057892 / -73.954523631 | $45/hour | 2026-11-30 |  |
+| BAYADA Home Health Care | [Private Duty Registered Nurse (RN)](https://jobs.bayada.com/en/jobs?gh_jid=8964699002) | Saddle Brook, NJ 07663 / 40.902929473 / -74.095896724 | $35 to $45/hour | 2026-11-30 |  |
+| BAYADA Home Health Care | [Private Duty Registered Nurse (RN)](https://jobs.bayada.com/en/jobs?gh_jid=8964700002) | Secaucus, NJ 07094 / 40.786827315 / -74.065834688 | $35 to $45/hour | 2026-11-30 |  |
+| BAYADA Home Health Care | [STAT RN (Registered Nurse)](https://jobs.bayada.com/en/jobs?gh_jid=8964701002) | Jersey City, NJ 07302 / 40.7193013 / -74.042561829 | $35 to $55/hour | 2026-11-30 |  |
+| Centene | [Care Coordinator II](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Des-Moines---1080-Jordan-Creek-Pkwy-10918/Care-Coordinator-II_1678325) | Des Moines - 1080 Jordan Creek Pkwy (10918) | $17.84 to $28.02/hour | 2026-11-30 |  |
+| Otterbein SeniorLife | [Speech Therapist PRN](https://boards.greenhouse.io/otterbein/jobs/8218900003?gh_jid=8218900003) | Tipp City, Ohio |  | 2026-11-30 |  |
+| Veterinary Emergency Group (VEG) | [Emergency Credentialed Veterinary Technician- Seattle, WA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6272922004?gh_jid=6272922004) | Seattle, Washington, United States | $27 to $56/hour | 2026-11-30 |  |
+| One Medical | [Front Desk Receptionist (Chevy Chase)](http://www.onemedical.com/careers/all-departments/8417840?gh_jid=8417840) | Chevy Chase, MD | $21.50/hour | 2026-11-30 |  |
+| Advanced Rx Management | [Pharmacy Technician](https://advancedrx.bamboohr.com/careers/95) | Fort Lauderdale, Florida, United States |  | 2026-11-30 |  |
+| Center for Elders'​ Independence | [Clinic LVN](https://job-boards.greenhouse.io/centerforeldersindependence/jobs/4514639009) | San Leandro, CA | $36.20 to $54.30/hour | 2026-11-30 |  |
+| Center for Elders'​ Independence | [Clinic LVN](https://job-boards.greenhouse.io/centerforeldersindependence/jobs/4514651009) | Oakland, CA (Temescal) | $36.20 to $54.30/hour | 2026-11-30 |  |
+| NeuroPace | [Associate Therapy Consultant - Birmingham](https://www.neuropace.com/about-neuropace/neuropace-careers/?gh_jid=6265995004) | Birmingham, AL |  | 2026-11-30 |  |
+| NeuroPace | [Associate Therapy Consultant - Fresno](https://www.neuropace.com/about-neuropace/neuropace-careers/?gh_jid=6265854004) | Fresno, California |  | 2026-11-30 |  |
+| NeuroPace | [Associate Therapy Consultant - San Francisco Bay Area](https://www.neuropace.com/about-neuropace/neuropace-careers/?gh_jid=6255863004) | San Francisco, CA |  | 2026-11-30 |  |
+| Baylor Scott & White Health | [Patient Services Specialist 1 - OB/GYN (Killeen)](https://jobs.bswhealth.com/us/en/job/26020958) | Killeen, Texas, United States |  | 2026-11-30 |  |
+| Great Falls Hospital | [Infusion Clinical Technician](https://job-boards.greenhouse.io/greatfallshospital/jobs/4489310009) | Great Falls, Montana, United States |  | 2026-11-30 |  |
+| Great Falls Hospital | [Radiology Technologist - MRI](https://job-boards.greenhouse.io/greatfallshospital/jobs/4506003009) | Great Falls, Montana, United States |  | 2026-11-30 |  |
+| Great Falls Hospital | [Registered Nurse (RN) - Med/Surg - New Grads](https://job-boards.greenhouse.io/greatfallshospital/jobs/4482907009) | Great Falls, Montana, United States |  | 2026-11-30 |  |
+| Great Falls Hospital | [Registered Nurse (RN) - PCU - New Grads](https://job-boards.greenhouse.io/greatfallshospital/jobs/4483302009) | Great Falls, Montana, United States |  | 2026-11-30 |  |
+| NeuroPace | [Associate Therapy Consultant - Charleston](https://www.neuropace.com/about-neuropace/neuropace-careers/?gh_jid=6255858004) | Charleston, South Carolina |  | 2026-11-30 |  |
+| One Medical | [Clinical Administrative Assistant/Front Desk Coordinator (Downtown LA - Flex)](http://www.onemedical.com/careers/all-departments/8393977?gh_jid=8393977) | Los Angeles, California, United States | $22/hour | 2026-11-30 |  |
+| Great Falls Hospital | [Registered Nurse (RN) - PACU/Pre-Post Procedure **New Grads Accepted**](https://job-boards.greenhouse.io/greatfallshospital/jobs/4484986009) | Great Falls, Montana, United States |  | 2026-11-30 |  |
+| NeuroPace | [Associate Therapy Consultant - Chicago](https://www.neuropace.com/about-neuropace/neuropace-careers/?gh_jid=6255859004) | Chicago, IL |  | 2026-11-30 |  |
+| NeuroPace | [Associate Therapy Consultant - Virginia](https://www.neuropace.com/about-neuropace/neuropace-careers/?gh_jid=6251448004) | Richmond, VA |  | 2026-11-30 |  |
+| Meadowbrook Veterinary Clinic | [Veterinary Receptionist](https://boards.greenhouse.io/meadowbrookvc/jobs/8927201002?gh_jid=8927201002) | Peoria, IL | $17 to $20/hour | 2026-11-30 |  |
+| TTUHSC | [Medical Coder II - Auditor](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5283&PageType=JobDetails&jobid=927229) | Lubbock, Texas, US | $100,000 | 2026-11-30 |  |
+| South Texas Spine Hospital | [PRN Radiology Tech](https://job-boards.greenhouse.io/southtexasspinehospital/jobs/4472620009) | San Antonio, Texas, United States |  | 2026-11-30 |  |
+| Abaka AI | [Design Technologist](https://jobs.ashbyhq.com/abaka.ai/00d83132-c150-41aa-a334-4f12cef3eec5) | Mountain View HQ | $110,000 to $170,000 | 2026-11-30 |  |
+| Baylor Scott & White Health | [Patient Services Specialist 1 - Checkout & Scheduling Specialist](https://jobs.bswhealth.com/us/en/job/26012937) | Dallas, Texas, United States |  | 2026-11-30 |  |
+| Swinomish Indian Tribal Community | [Dental Assistant 1 Entry Level ( Fill-in)](https://swinomish.bamboohr.com/careers/66) | La Conner, Washington, United States |  | 2026-11-30 |  |
+| Center for Elders'​ Independence | [Primary Care Physician](https://job-boards.greenhouse.io/centerforeldersindependence/jobs/4424786009) | San Leandro, CA | $206,000 to $329,600 | 2026-11-30 |  |
+| Vaniam Group LLC | [Medical Writer, Scientific Intelligence](https://job-boards.greenhouse.io/vaniamgroupllc/jobs/4413113009) | United States | $70,000 to $85,000 | 2026-11-30 |  |
+| NeuroPace | [Associate Therapy Consultant - New York Metro](https://www.neuropace.com/about-neuropace/neuropace-careers/?gh_jid=6223605004) | New York, NY |  | 2026-11-30 |  |
+| Pharmacy First Health | [Pharmacist in Charge (New Grads)](https://jobs.ashbyhq.com/pharmacy1sthealth/83d24ff5-2d7f-4b39-9e3a-51557c6c3816) | Anamosa, IA | $65 to $68/hour | 2026-11-30 |  |
+| Lifedoc Health | [Optometrist](https://lifedochealth.bamboohr.com/careers/27) | Memphis, Tennessee, United States | $115,000 to $175,000 | 2026-11-30 |  |
+| Alteva RCM | [Healthcare Accounts Receivable Associate](https://job-boards.greenhouse.io/altevarcm/jobs/4419471009) | Queens, New York, United States | $50,000 to $65,000 | 2026-11-30 |  |
+| Center for Elders'​ Independence | [Speech and Language Pathologist](https://job-boards.greenhouse.io/centerforeldersindependence/jobs/4398214009) | Oakland (East Oakland), CA | $42.23 to $64.19/hour | 2026-11-30 |  |
+| Transformational Health Network, Inc. | [Clinical Pharmacist - Pain Management](https://job-boards.greenhouse.io/transformationalhealthnetworkinc/jobs/4233030009) | Jacksonville, NC |  | 2026-11-30 |  |
+| Southern Oregon Veterinary Specialty Center | [Veterinary Assistant & CVT](https://sovsc.bamboohr.com/careers/68) | Central Point, Oregon, United States |  | 2026-11-30 |  |
+| Achievement Center of LECOM Health | [Family Based Mental Health Worker](https://job-boards.greenhouse.io/achievementcenteroflecomhealth/jobs/4410966008) | 4950 W 23rd St, Erie, PA 16506 | $43,888 to $47,000 | 2026-11-30 |  |
+| Achievement Center of LECOM Health | [Family Based Mental Health Worker](https://job-boards.greenhouse.io/achievementcenteroflecomhealth/jobs/4424611008) | 305 N State St, Warren, PA 16365 | $43,888 to $47,000 | 2026-11-30 |  |
+| Baylor College of Medicine | [Physician Billing Specialist I](https://jobs.bcm.edu/job/Houston-Physician-Billing-Specialist-I-TX-77001/1454306800/) | Houston, TX | $32,355 to $38,065 | 2026-11-30 |  |
 | National Vision | [Remote Optometrist](https://jobs.smartrecruiters.com/NationalVision1/744000164168309-remote-optometrist-) | Atlanta, GA, us (remote) |  | 2026-11-29 |  |
 | Datavant | [Health Information Specialist I - (Corpus Christi, TX)](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5478396008) | Corpous Christi, Texas | $15/hour | 2026-11-29 | no visa sponsorship |
 | Datavant | [Health Information Specialist I- HCA](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5477410008) | Charlotte, NC | $15/hour | 2026-11-29 | no visa sponsorship |
@@ -41,14 +89,14 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BAYADA Home Health Care | [Licensed Practical Nurse- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8964328002) | Manchester, NH 03101 / 42.989803497 / -71.463907241 |  | 2026-11-28 |  |
 | BAYADA Home Health Care | [Licensed Practical Nurse, LPN - Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8964424002) | Littleton, CO 80120 / 39.598987031 / -105.00645002 | $40 to $50/hour | 2026-11-28 |  |
 | BAYADA Home Health Care | [Occupational Therapist- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8964085002) | Keene, NH 03431 / 42.939968156 / -72.28960856 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Occupational Therapist- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8964321002) | Milford, NH 03055 / 42.827967088 / -71.658180084 |  | 2026-11-28 |  |
 | BAYADA Home Health Care | [Occupational Therapist- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8964013002) | Montpelier, VT 05620 / 44.26107 / -72.579792 | $60 to $65/hour | 2026-11-28 |  |
 | BAYADA Home Health Care | [Occupational Therapist- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8964087002) | Concord, NH 03301 / 43.212389922 / -71.532271745 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Occupational Therapist- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8964321002) | Milford, NH 03055 / 42.827967088 / -71.658180084 |  | 2026-11-28 |  |
 | BAYADA Home Health Care | [Occupational Therapist - Home Health OT](https://jobs.bayada.com/en/jobs?gh_jid=8964384002) | Windsor, CO 80528 / 40.503271396 / -105.01603625 | $62 to $68/hour | 2026-11-28 |  |
 | BAYADA Home Health Care | [Occupational Therapist, OT, Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8964140002) | Wilmington, DE 19801 / 39.739922845 / -75.549925544 |  | 2026-11-28 |  |
 | BAYADA Home Health Care | [One on One Care - Home Health Aide - Home Care](https://jobs.bayada.com/en/jobs?gh_jid=8964352002) | Saint Cloud, FL 34770 / 28.256002 / -81.313746 | $16 to $18/hour | 2026-11-28 |  |
-| BAYADA Home Health Care | [Physical Therapist- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8964081002) | Concord, NH 03301 / 43.212389922 / -71.532271745 |  | 2026-11-28 |  |
 | BAYADA Home Health Care | [Physical Therapist- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8964108002) | Salem, NH 03079 / 42.783952458 / -71.218222165 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Physical Therapist- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8964081002) | Concord, NH 03301 / 43.212389922 / -71.532271745 |  | 2026-11-28 |  |
 | BAYADA Home Health Care | [Physical Therapist- New Grad PT - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8964318002) | Nashua, NH 03060 / 42.743827445 / -71.460572965 | $57 to $60/hour | 2026-11-28 |  |
 | BAYADA Home Health Care | [Physical Therapist- New Grad PT - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8964308002) | Rutland, VT 05701 / 43.614836735 / -72.967800087 | $57 to $59/hour | 2026-11-28 |  |
 | BAYADA Home Health Care | [Physical Therapist- New Grad PT - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8964317002) | Lebanon, NH 03766 / 43.644564769 / -72.247284894 | $57 to $60/hour | 2026-11-28 |  |
@@ -62,63 +110,63 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BAYADA Home Health Care | [Registered Nurse, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8964065002) | Brattleboro, VT 05301 / 42.848082734 / -72.590291589 | $62 to $65/hour | 2026-11-28 |  |
 | BAYADA Home Health Care | [Registered Nurse, RN, Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8964082002) | Akron, OH 44302 / 41.091280662 / -81.541314545 | $53 to $63/hour | 2026-11-28 |  |
 | BAYADA Home Health Care | [Registered Nurse - RN Home Visits](https://jobs.bayada.com/en/jobs?gh_jid=8964425002) | Denver, CO 80222 / 39.672486734 / -104.92707847 | $58 to $63/hour | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964001002) | Monroeville, PA 15140 / 40.404735565 / -79.777344056 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963993002) | Phoenixville, PA 19453 / 40.137647973 / -75.501668331 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963964002) | Mount Pocono, PA 18344 / 41.125641466 / -75.35915446 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963994002) | Downingtown, PA 19335 / 40.0204718 / -75.716078405 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963988002) | West Chester, PA 19380 / 39.987506116 / -75.593281249 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963963002) | Easton, PA 18040 / 40.726366641 / -75.224270497 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963990002) | Pottstown, PA 19464 / 40.255510881 / -75.629775003 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963961002) | Bethlehem, PA 18015 / 40.59830314 / -75.37521 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963971002) | Johnstown, PA 15901 / 40.325837263 / -78.914064758 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964017002) | Hanover, PA 17331 / 39.794579828 / -76.97871054 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963951002) | Clearfield, PA 16830 / 41.021143719 / -78.439951279 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963952002) | Huntingdon, PA 16652 / 40.494079474 / -78.007438197 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963953002) | Lewistown, PA 17044 / 40.598090846 / -77.575910608 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963954002) | State College, PA 16801 / 40.789969189 / -77.851974739 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963955002) | Altoona, PA 16602 / 40.505930855 / -78.389583364 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963956002) | Bedford, PA 15522 / 39.99754413 / -78.524634104 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963957002) | Lehighton, PA 18235 / 40.832336148 / -75.700239327 |  | 2026-11-28 |  |
 | BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963958002) | Allentown, PA 18101 / 40.601954329 / -75.47148775 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963999002) | Pittsburgh, PA 15122 / 40.366458436 / -79.893970758 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963989002) | Coatesville, PA 19320 / 39.986624424 / -75.826094756 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963961002) | Bethlehem, PA 18015 / 40.59830314 / -75.37521 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963963002) | Easton, PA 18040 / 40.726366641 / -75.224270497 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963964002) | Mount Pocono, PA 18344 / 41.125641466 / -75.35915446 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963971002) | Johnstown, PA 15901 / 40.325837263 / -78.914064758 |  | 2026-11-28 |  |
 | BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963972002) | Somerset, PA 15501 / 40.016720045 / -79.096319862 |  | 2026-11-28 |  |
 | BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963973002) | Blairsville, PA 15717 / 40.439079393 / -79.250074053 |  | 2026-11-28 |  |
 | BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963969002) | Indiana, PA 15701 / 40.622348628 / -79.162165964 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963957002) | Lehighton, PA 18235 / 40.832336148 / -75.700239327 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964000002) | Washington, PA 15301 / 40.174941685 / -80.252478506 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963956002) | Bedford, PA 15522 / 39.99754413 / -78.524634104 |  | 2026-11-28 |  |
 | BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963975002) | Wilkes Barre, PA 18705 / 41.268612161 / -75.84680887 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964003002) | Greensburg, PA 15601 / 40.29812233 / -79.539231844 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964046002) | Broomall, PA 19008 / 39.975111167 / -75.360412965 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964050002) | Upper Darby, PA 19082 / 39.958100973 / -75.267334197 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964002002) | Butler, PA 16001 / 40.878140513 / -79.918558936 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964047002) | Chester, PA 19013 / 39.850677829 / -75.375023292 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963955002) | Altoona, PA 16602 / 40.505930855 / -78.389583364 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963954002) | State College, PA 16801 / 40.789969189 / -77.851974739 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964045002) | Newtown Square, PA 19073 / 39.984567773 / -75.413511742 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964004002) | Williamsport, PA 17701 / 41.25302603 / -77.016057177 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964006002) | Bloomsburg, PA 17815 / 41.011485311 / -76.438290313 |  | 2026-11-28 |  |
 | BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963977002) | Scranton, PA 18501 / 41.408544 / -75.663059 |  | 2026-11-28 |  |
 | BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963976002) | Clarks Summit, PA 18411 / 41.487370958 / -75.706737131 |  | 2026-11-28 |  |
 | BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963982002) | Erie, PA 16501 / 42.127054399 / -80.084437358 |  | 2026-11-28 |  |
 | BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963983002) | Oil City, PA 16301 / 41.432348763 / -79.694791278 |  | 2026-11-28 |  |
 | BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963984002) | Meadville, PA 16335 / 41.636780096 / -80.152653294 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964027002) | Mount Joy, PA 17552 / 40.109704328 / -76.507836932 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963951002) | Clearfield, PA 16830 / 41.021143719 / -78.439951279 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964007002) | Lock Haven, PA 17745 / 41.153082519 / -77.434071388 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963952002) | Huntingdon, PA 16652 / 40.494079474 / -78.007438197 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964008002) | Selinsgrove, PA 17870 / 40.816197404 / -76.869520442 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963985002) | North East, PA 16428 / 42.201904502 / -79.834115054 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964010002) | Towanda, PA 18848 / 41.762552415 / -76.448686994 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964011002) | Lancaster, PA 17601 / 40.074127395 / -76.320888632 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963986002) | Girard, PA 16417 / 41.992383974 / -80.31359983 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963953002) | Lewistown, PA 17044 / 40.598090846 / -77.575910608 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964028002) | Columbia, PA 17512 / 40.039186494 / -76.486633521 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964012002) | York, PA 17315 / 40.004975273 / -76.847662796 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964014002) | Lebanon, PA 17042 / 40.319322582 / -76.424455279 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964015002) | Dallastown, PA 17313 / 39.901067711 / -76.646510191 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964016002) | Dover, PA 17315 / 40.004975273 / -76.847662796 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964017002) | Hanover, PA 17331 / 39.794579828 / -76.97871054 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964022002) | Spring Grove, PA 17362 / 39.860986649 / -76.866954424 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964023002) | Lititz, PA 17543 / 40.15208299 / -76.299548277 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964024002) | Ephrata, PA 17522 / 40.178995146 / -76.184466618 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964025002) | Manheim, PA 17545 / 40.169046934 / -76.408161737 |  | 2026-11-28 |  |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964026002) | Elizabethtown, PA 17022 / 40.155468389 / -76.605070169 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963988002) | West Chester, PA 19380 / 39.987506116 / -75.593281249 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963999002) | Pittsburgh, PA 15122 / 40.366458436 / -79.893970758 |  | 2026-11-28 |  |
 | BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964021002) | Seven Valleys, PA 17360 / 39.856226497 / -76.743703969 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964000002) | Washington, PA 15301 / 40.174941685 / -80.252478506 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964026002) | Elizabethtown, PA 17022 / 40.155468389 / -76.605070169 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964025002) | Manheim, PA 17545 / 40.169046934 / -76.408161737 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964001002) | Monroeville, PA 15140 / 40.404735565 / -79.777344056 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964003002) | Greensburg, PA 15601 / 40.29812233 / -79.539231844 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964002002) | Butler, PA 16001 / 40.878140513 / -79.918558936 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964024002) | Ephrata, PA 17522 / 40.178995146 / -76.184466618 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964023002) | Lititz, PA 17543 / 40.15208299 / -76.299548277 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964022002) | Spring Grove, PA 17362 / 39.860986649 / -76.866954424 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964004002) | Williamsport, PA 17701 / 41.25302603 / -77.016057177 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964006002) | Bloomsburg, PA 17815 / 41.011485311 / -76.438290313 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964016002) | Dover, PA 17315 / 40.004975273 / -76.847662796 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964015002) | Dallastown, PA 17313 / 39.901067711 / -76.646510191 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964007002) | Lock Haven, PA 17745 / 41.153082519 / -77.434071388 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964014002) | Lebanon, PA 17042 / 40.319322582 / -76.424455279 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964008002) | Selinsgrove, PA 17870 / 40.816197404 / -76.869520442 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964010002) | Towanda, PA 18848 / 41.762552415 / -76.448686994 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964012002) | York, PA 17315 / 40.004975273 / -76.847662796 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964011002) | Lancaster, PA 17601 / 40.074127395 / -76.320888632 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963985002) | North East, PA 16428 / 42.201904502 / -79.834115054 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963986002) | Girard, PA 16417 / 41.992383974 / -80.31359983 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963989002) | Coatesville, PA 19320 / 39.986624424 / -75.826094756 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964046002) | Broomall, PA 19008 / 39.975111167 / -75.360412965 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964050002) | Upper Darby, PA 19082 / 39.958100973 / -75.267334197 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964047002) | Chester, PA 19013 / 39.850677829 / -75.375023292 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963990002) | Pottstown, PA 19464 / 40.255510881 / -75.629775003 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964045002) | Newtown Square, PA 19073 / 39.984567773 / -75.413511742 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963993002) | Phoenixville, PA 19453 / 40.137647973 / -75.501668331 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964027002) | Mount Joy, PA 17552 / 40.109704328 / -76.507836932 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964028002) | Columbia, PA 17512 / 40.039186494 / -76.486633521 |  | 2026-11-28 |  |
 | BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8964018002) | Red Lion, PA 17356 / 39.906099872 / -76.603922325 |  | 2026-11-28 |  |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://jobs.bayada.com/en/jobs?gh_jid=8963994002) | Downingtown, PA 19335 / 40.0204718 / -75.716078405 |  | 2026-11-28 |  |
 | BAYADA Home Health Care | [Speech Language Pathologist, SLP - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8964382002) | Las Vegas, NV 89108 / 36.204622422 / -115.22597639 |  | 2026-11-28 |  |
 | BAYADA Home Health Care | [Weekend Admissions Registered Nurse, RN, Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8964080002) | Akron, OH 44303 / 41.101281015 / -81.539122566 | $53 to $63/hour | 2026-11-28 |  |
 | Baylor Scott & White Health | [RN Universal Bed Unit FT Nights](https://jobs.bswhealth.com/us/en/job/26002433) | Frisco, Texas, United States |  | 2026-11-28 |  |
@@ -219,8 +267,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Journey Nursing Services | [RN Delegator Full-Time Registered Nurse (RN)](https://journeynursingservices.bamboohr.com/careers/553) | Vancouver, Washington, United States |  | 2026-11-26 |  |
 | National Vision | [Remote Optometrist](https://jobs.smartrecruiters.com/NationalVision1/744000163775699-remote-optometrist-) | Stratford, CT, us (remote) |  | 2026-11-26 |  |
 | National Vision | [Remote Optometrist](https://jobs.smartrecruiters.com/NationalVision1/744000163775064-remote-optometrist-) | Roseville, MN, us (remote) |  | 2026-11-26 |  |
-| Sharp HealthCare | [Clinical Nurse – RN – PCU Oncology 5T – Sharp Chula Vista – Night Shift – Full Time - May be eligible for New ](https://sharp.wd1.myworkdayjobs.com/External/job/Chula-Vista-CA/Clinical-Nurse---RN---PCU-Oncology-5T---Sharp-Chula-Vista---Night-Shift---Full-Time---May-be-eligible-for-New-Hire-Relocation-Assistance_JR212164) | Chula Vista, CA | $64.21 to $93.76/hour | 2026-11-26 |  |
-| Sharp HealthCare | [Clinical Nurse – RN – PCU Oncology 5T – Sharp Cula Vista – Night Shift – Full Time - May be eligible for New H](https://sharp.wd1.myworkdayjobs.com/External/job/Chula-Vista-CA/Clinical-Nurse---RN---PCU-Oncology-5T---Sharp-Cula-Vista---Night-Shift---Full-Time---May-be-eligible-for-New-Hire-Relocation-Assistance_JR212163-1) | Chula Vista, CA | $64.21 to $93.76/hour | 2026-11-26 |  |
 | AbbVie | [Medical Writer, Encores](https://jobs.smartrecruiters.com/AbbVie/3743990017096186-medical-writer-encores) | Volo, IL, us |  | 2026-11-26 |  |
 | AdvisaCare | [Hospice Registered Nurse](https://apply.workable.com/j/3609437FE9) | Lansing, Michigan, United States |  | 2026-11-26 |  |
 | AIRE Ancient Baths | [Assistant Therapist Manager (Chicago)](https://careers.beaire.com/jobs/8795117-assistant-therapist-manager-chicago) | Chicago, United States | $72,000 | 2026-11-26 |  |
@@ -246,9 +292,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BAYADA Home Health Care | [LPN- Residency Program](https://jobs.bayada.com/en/jobs?gh_jid=8963101002) | Georgetown, DE 19947 / 38.682445612 / -75.371068797 | $27 to $40/hour | 2026-11-26 |  |
 | BAYADA Home Health Care | [New Graduate LPN - Nurse Residency](https://jobs.bayada.com/en/jobs?gh_jid=8963102002) | Milford, DE 19963 / 38.91386133 / -75.418776642 | $27 to $40/hour | 2026-11-26 |  |
 | BAYADA Home Health Care | [PRN Caregivers and C NA's for Days/Evenings/ Weekends](https://jobs.bayada.com/en/jobs?gh_jid=8963096002) | Columbia, SC 29210 / 34.04386675 / -81.105642603 | $14/hour | 2026-11-26 |  |
-| BAYADA Home Health Care | [Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8962979002) | Elmer, NJ 08318 / 39.562558446 / -75.157104457 | $55 to $62/hour | 2026-11-26 |  |
-| BAYADA Home Health Care | [Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8962980002) | Pennsville, NJ 08070 / 39.647841456 / -75.514013535 | $55 to $62/hour | 2026-11-26 |  |
 | BAYADA Home Health Care | [Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8962984002) | Woodstown, NJ 08098 / 39.648791454 / -75.326519489 | $55 to $62/hour | 2026-11-26 |  |
+| BAYADA Home Health Care | [Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8962980002) | Pennsville, NJ 08070 / 39.647841456 / -75.514013535 | $55 to $62/hour | 2026-11-26 |  |
+| BAYADA Home Health Care | [Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8962979002) | Elmer, NJ 08318 / 39.562558446 / -75.157104457 | $55 to $62/hour | 2026-11-26 |  |
 | BAYADA Home Health Care | [Registered Nurse - Residency Program](https://jobs.bayada.com/en/jobs?gh_jid=8872618002) | Dover, DE 19901 / 39.154775745 / -75.516464902 | $30 to $43/hour | 2026-11-26 |  |
 | BAYADA Home Health Care | [Registered Nurse - Residency Program](https://jobs.bayada.com/en/jobs?gh_jid=8963103002) | Seaford, DE 19973 / 38.647238704 / -75.604552297 | $30 to $43/hour | 2026-11-26 |  |
 | BAYADA Home Health Care | [Registered Nurse, (RN) - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8962535002) | Kinston, NC 28501 / 35.27099995 / -77.562265319 | $60 to $63/hour | 2026-11-26 |  |
@@ -286,13 +332,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CommonSpirit Health (St. Luke's Health) | [RN Medical Surgical](https://www.commonspirit.careers/job/bakersfield/rn-medical-surgical/35300/103778222704) | BAKERSFIELD, CA |  | 2026-11-26 |  |
 | CommonSpirit Health (St. Luke's Health) | [Medical Surgical Ortho Nurse](https://www.commonspirit.careers/job/chandler/medical-surgical-ortho-nurse/35300/103782019408) | CHANDLER, AZ |  | 2026-11-26 |  |
 | CommonSpirit Health (St. Luke's Health) | [Patient Access Representative](https://www.commonspirit.careers/job/chattanooga/patient-access-representative/35300/103778388624) | CHATTANOOGA, TN |  | 2026-11-26 |  |
-| CommonSpirit Health (St. Luke's Health) | [Patient Access Rep Clinic](https://www.commonspirit.careers/job/enumclaw/patient-access-rep-clinic/35300/102044661856) | ENUMCLAW, WA |  | 2026-11-26 |  |
 | CommonSpirit Health (St. Luke's Health) | [Emergency RN](https://www.commonspirit.careers/job/folsom/emergency-rn/35300/103782020752) | FOLSOM, CA |  | 2026-11-26 |  |
 | CommonSpirit Health (St. Luke's Health) | [Behavioral Health Counselor](https://www.commonspirit.careers/job/garden-city/behavioral-health-counselor/35300/103787071488) | Garden City, KS |  | 2026-11-26 |  |
 | CommonSpirit Health (St. Luke's Health) | [RN Emergency Services](https://www.commonspirit.careers/job/glendale/rn-emergency-services/35300/102523865024) | GLENDALE, CA |  | 2026-11-26 |  |
-| CommonSpirit Health (St. Luke's Health) | [Nurse Emergency](https://www.commonspirit.careers/job/henderson/nurse-emergency/35300/103791541024) | HENDERSON, NV |  | 2026-11-26 |  |
-| CommonSpirit Health (St. Luke's Health) | [Nurse Medical Surgical](https://www.commonspirit.careers/job/henderson/nurse-medical-surgical/35300/103791548096) | HENDERSON, NV |  | 2026-11-26 |  |
-| CommonSpirit Health (St. Luke's Health) | [Nurse Medical Surgical](https://www.commonspirit.careers/job/henderson/nurse-medical-surgical/35300/103791548288) | HENDERSON, NV |  | 2026-11-26 |  |
 | CommonSpirit Health (St. Luke's Health) | [Patient Reg Rep](https://www.commonspirit.careers/job/long-beach/patient-reg-rep/35300/103794839248) | LONG BEACH, CA |  | 2026-11-26 |  |
 | CommonSpirit Health (St. Luke's Health) | [Patient Registration Rep](https://www.commonspirit.careers/job/long-beach/patient-registration-rep/35300/103791573088) | LONG BEACH, CA |  | 2026-11-26 |  |
 | CommonSpirit Health (St. Luke's Health) | [RN Clinical Coordinator LDRP](https://www.commonspirit.careers/job/longmont/rn-clinical-coordinator-ldrp/35300/103782149520) | Longmont, CO |  | 2026-11-26 |  |
@@ -311,7 +353,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CommonSpirit Health (St. Luke's Health) | [RN Medical Surgical](https://www.commonspirit.careers/job/stockton/rn-medical-surgical/35300/103782054256) | STOCKTON, CA |  | 2026-11-26 |  |
 | CommonSpirit Health (St. Luke's Health) | [RN Medical Surgical](https://www.commonspirit.careers/job/stockton/rn-medical-surgical/35300/103782054336) | STOCKTON, CA |  | 2026-11-26 |  |
 | CommonSpirit Health (St. Luke's Health) | [RN Neuro Telemetry](https://www.commonspirit.careers/job/stockton/rn-neuro-telemetry/35300/103782054384) | STOCKTON, CA |  | 2026-11-26 |  |
-| CommonSpirit Health (St. Luke's Health) | [Patient Access Rep Clinic](https://www.commonspirit.careers/job/tacoma/patient-access-rep-clinic/35300/100836356496) | TACOMA, WA |  | 2026-11-26 |  |
 | Connections Wellness Group | [Advanced Practice Provider-1099](https://connectionswellness.bamboohr.com/careers/74) | Plano, Texas, United States |  | 2026-11-26 |  |
 | ConvenientMD | [New Grad - Family Nurse Practitioner (FNP) - Urgent Care](https://job-boards.greenhouse.io/convenientmd/jobs/5495011008) | Nashua, New Hampshire, United States |  | 2026-11-26 |  |
 | ConvenientMD | [New Grad - Family Nurse Practitioner (FNP) - Urgent Care](https://job-boards.greenhouse.io/convenientmd/jobs/5494997008) | Sturbridge, Massachusetts, United States | $55 to $60/hour | 2026-11-26 |  |
@@ -460,13 +501,13 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Veterinary Emergency Group (VEG) | [Emergency Credentialed Veterinary Technician - Pittsburgh, PA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6270983004?gh_jid=6270983004) | Pittsburgh, Pennsylvania, United States |  | 2026-11-26 |  |
 | Veterinary Emergency Group (VEG) | [Emergency Veterinarian - Charlotte, NC](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6262381004?gh_jid=6262381004) | Charlotte, North Carolina, United States |  | 2026-11-26 |  |
 | Veterinary Emergency Group (VEG) | [Emergency Veterinarian - Northern Liberties, PA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6271022004?gh_jid=6271022004) | Philadelphia, Pennsylvania, United States | $156,000 to $180,000 | 2026-11-26 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Veterinarian - Pittsburgh, PA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6270977004?gh_jid=6270977004) | Pittsburgh, Pennsylvania, United States |  | 2026-11-26 |  |
 | Veterinary Emergency Group (VEG) | [Emergency Veterinarian - Pittsburgh, PA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6270975004?gh_jid=6270975004) | Pittsburgh, Pennsylvania, United States |  | 2026-11-26 |  |
+| Veterinary Emergency Group (VEG) | [Emergency Veterinarian - Pittsburgh, PA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6270977004?gh_jid=6270977004) | Pittsburgh, Pennsylvania, United States |  | 2026-11-26 |  |
 | Veterinary Emergency Group (VEG) | [Emergency Veterinary Assistant - Millburn, NJ](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6271438004?gh_jid=6271438004) | Millburn, New Jersey, United States | $18.50 to $39/hour | 2026-11-26 |  |
 | Veterinary Emergency Group (VEG) | [Emergency Veterinary Assistant - Northern Liberties](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6271055004?gh_jid=6271055004) | Philadelphia, Pennsylvania, United States | $18.50 to $44/hour | 2026-11-26 |  |
 | Veterinary Emergency Group (VEG) | [Emergency Veterinary Assistant - Pittsburgh, PA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6271014004?gh_jid=6271014004) | Pittsburgh, Pennsylvania, United States |  | 2026-11-26 |  |
-| Veterinary Practice Partners | [Veterinary Assistant](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8961354002?gh_jid=8961354002) | Roseville, CA | $20 to $24/hour | 2026-11-26 |  |
 | Veterinary Practice Partners | [Veterinary Assistant](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8962909002?gh_jid=8962909002) | Arvada, CO | $22 to $24/hour | 2026-11-26 |  |
+| Veterinary Practice Partners | [Veterinary Assistant](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8961354002?gh_jid=8961354002) | Roseville, CA | $20 to $24/hour | 2026-11-26 |  |
 | Veterinary Practice Partners | [Veterinary Customer Service Representative](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8961343002?gh_jid=8961343002) | Kennewick, WA | $17.13 to $20.50/hour | 2026-11-26 |  |
 | Veterinary Practice Partners | [Veterinary Receptionist](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8962193002?gh_jid=8962193002) | Leesburg, VA | $17 to $24/hour | 2026-11-26 |  |
 | Veterinary Practice Partners | [Veterinary Technician](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8960529002?gh_jid=8960529002) | Pompano Beach, FL | $19 to $22/hour | 2026-11-26 |  |
@@ -503,7 +544,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Ascension | [Patient Care Technician Emergency Room](https://jobs.ascension.org/us/en/job/34386) | Oshkosh, WI, US |  | 2026-11-25 |  |
 | Centene | [LTSS Service Care Coordinator](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Lansing-Illinois60438/LTSS-Service-Care-Coordinator_1678076-1) | Lansing-Illinois(60438) (hybrid) | $22.94 to $38.79/hour | 2026-11-25 |  |
 | Christus Health | [Registered Nurse - Emergency Department](https://careers.christushealth.org/opportunity/registered-nurse-emergency-department-389132) | Tyler, TX, US |  | 2026-11-25 |  |
-| Loma Linda University Health | [Patient Navigator-LVN Cancer](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/17621) | Loma Linda, CA, United States |  | 2026-11-25 |  |
 | Loma Linda University Health | [Pharmacy Technician 1-Outpt](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18333) | Loma Linda, CA, United States |  | 2026-11-25 |  |
 | Northwestern Memorial Healthcare | [Physician Assistant or Acute Care Nurse Practitioner - Heart Failure Cardiology, Full-time, Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000163610086-physician-assistant-or-acute-care-nurse-practitioner-heart-failure-cardiology-full-time-days) | McHenry, IL, us |  | 2026-11-25 |  |
 | Northwestern Memorial Healthcare | [Physician Assistant or Acute Care Nurse Practitioner - Cardiology, Full-time, Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000163610129-physician-assistant-or-acute-care-nurse-practitioner-cardiology-full-time-days) | McHenry, IL, us |  | 2026-11-25 |  |
@@ -540,8 +580,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Audicus | [Audiologist - London, KY](https://jobs.gem.com/audicus/am9icG9zdDp32cNduSoZ3YOzNQMb9QZ6) | VA Clinics | $65 to $75/hour | 2026-11-25 |  |
 | Audicus | [Audiologist - Petoskey, MI](https://jobs.gem.com/audicus/am9icG9zdDpe88qFii8zlPlYgmas2E4m) | VA Clinics | $65 to $75/hour | 2026-11-25 |  |
 | BAYADA Home Health Care | [Certified Nursing Assistant - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8960207002) | Sierra Vista, AZ 85613 / 31.554166932 / -110.34842536 |  | 2026-11-25 |  |
-| BAYADA Home Health Care | [Certified Nursing Assistant - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8960206002) | Benson, AZ 85602 / 31.973393877 / -110.33062255 |  | 2026-11-25 |  |
 | BAYADA Home Health Care | [Certified Nursing Assistant - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8960202002) | Douglas, AZ 85607 / 31.35505019 / -109.54189374 |  | 2026-11-25 |  |
+| BAYADA Home Health Care | [Certified Nursing Assistant - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8960206002) | Benson, AZ 85602 / 31.973393877 / -110.33062255 |  | 2026-11-25 |  |
 | BAYADA Home Health Care | [HHA-Home Health Aide-Day Shifts](https://jobs.bayada.com/en/jobs?gh_jid=8960928002) | Stoughton, MA 02072 / 42.126838808 / -71.107159562 | $20/hour | 2026-11-25 |  |
 | BAYADA Home Health Care | [Home Care Assistant – HHA, CNA & Personal Care Aide](https://jobs.bayada.com/en/jobs?gh_jid=8961116002) | Wesley Chapel, FL 33543 / 28.19864987 / -82.308652706 | $17 to $19/hour | 2026-11-25 |  |
 | BAYADA Home Health Care | [Home Health Aide (HHA) / CNA / Caregiver – Now Hiring](https://jobs.bayada.com/en/jobs?gh_jid=8961112002) | Clearwater, FL 33755 / 27.980249614 / -82.780850947 | $17 to $19/hour | 2026-11-25 |  |
@@ -598,8 +638,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CityVet DVM | [Associate Veterinarian - Coppell - New Grad Opportunity!](https://job-boards.greenhouse.io/cityvetinc/jobs/4520737009) | Coppell, Texas, United States |  | 2026-11-25 |  |
 | CommonSpirit Health (St. Luke's Health) | [PATIENT REGISTRATION REP](https://www.commonspirit.careers/job/arroyo-grande/patient-registration-rep/35300/103738800160) | ARROYO GRANDE, CA |  | 2026-11-25 |  |
 | CommonSpirit Health (St. Luke's Health) | [RN Medical Surgical](https://www.commonspirit.careers/job/arroyo-grande/rn-medical-surgical/35300/103124412384) | ARROYO GRANDE, CA |  | 2026-11-25 |  |
-| CommonSpirit Health (St. Luke's Health) | [Patient Access Rep Clinic](https://www.commonspirit.careers/job/auburn/patient-access-rep-clinic/35300/103362415520) | AUBURN, WA |  | 2026-11-25 |  |
-| CommonSpirit Health (St. Luke's Health) | [Patient Access Rep Clinic](https://www.commonspirit.careers/job/bainbridge-island/patient-access-rep-clinic/35300/101764431776) | Bainbridge Island, WA |  | 2026-11-25 |  |
 | CommonSpirit Health (St. Luke's Health) | [Nutrition Assistant](https://www.commonspirit.careers/job/chattanooga/nutrition-assistant/35300/103738962912) | CHATTANOOGA, TN |  | 2026-11-25 |  |
 | CommonSpirit Health (St. Luke's Health) | [Emergency RN](https://www.commonspirit.careers/job/folsom/emergency-rn/35300/103738804960) | FOLSOM, CA |  | 2026-11-25 |  |
 | CommonSpirit Health (St. Luke's Health) | [Emergency RN](https://www.commonspirit.careers/job/folsom/emergency-rn/35300/103738804976) | FOLSOM, CA |  | 2026-11-25 |  |
@@ -610,6 +648,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CommonSpirit Health (St. Luke's Health) | [Patient Access Coordinator](https://www.commonspirit.careers/job/lakewood/patient-access-coordinator/35300/101413324656) | Lakewood, CO |  | 2026-11-25 |  |
 | CommonSpirit Health (St. Luke's Health) | [RN Clinical Coordinator](https://www.commonspirit.careers/job/lakewood/rn-clinical-coordinator/35300/103180957536) | Lakewood, CO |  | 2026-11-25 |  |
 | CommonSpirit Health (St. Luke's Health) | [Community Health RN](https://www.commonspirit.careers/job/little-falls/community-health-rn/35300/103744271632) | LITTLE FALLS, MN |  | 2026-11-25 |  |
+| CommonSpirit Health (St. Luke's Health) | [RN MedSurg](https://www.commonspirit.careers/job/long-beach/rn-medsurg/35300/103738799296) | LONG BEACH, CA |  | 2026-11-25 |  |
 | CommonSpirit Health (St. Luke's Health) | [RN Emergency Services](https://www.commonspirit.careers/job/los-angeles/rn-emergency-services/35300/98475923968) | LOS ANGELES, CA |  | 2026-11-25 |  |
 | CommonSpirit Health (St. Luke's Health) | [RN Telemetry 3](https://www.commonspirit.careers/job/los-angeles/rn-telemetry-3/35300/103743991968) | LOS ANGELES, CA |  | 2026-11-25 |  |
 | CommonSpirit Health (St. Luke's Health) | [RN Telemetry 3](https://www.commonspirit.careers/job/los-angeles/rn-telemetry-3/35300/103743992000) | LOS ANGELES, CA |  | 2026-11-25 |  |
@@ -623,7 +662,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CommonSpirit Health (St. Luke's Health) | [Medical Surgical RN](https://www.commonspirit.careers/job/sherwood/medical-surgical-rn/35300/103744270544) | SHERWOOD, AR |  | 2026-11-25 |  |
 | CommonSpirit Health (St. Luke's Health) | [Surgery RN](https://www.commonspirit.careers/job/sherwood/surgery-rn/35300/103744270576) | SHERWOOD, AR |  | 2026-11-25 |  |
 | CommonSpirit Health (St. Luke's Health) | [Patient Registration Representative](https://www.commonspirit.careers/job/stockton/patient-registration-representative/35300/103744007408) | STOCKTON, CA |  | 2026-11-25 |  |
-| CommonSpirit Health (St. Luke's Health) | [Patient Access Rep Clinic](https://www.commonspirit.careers/job/tacoma/patient-access-rep-clinic/35300/103094260512) | Tacoma, WA |  | 2026-11-25 |  |
 | CommonSpirit Health (St. Luke's Health) | [Virtual Pre-Admit RN](https://www.commonspirit.careers/job/tacoma/virtual-pre-admit-rn/35300/103758886816) | TACOMA, WA (remote) |  | 2026-11-25 |  |
 | CommonSpirit Health (St. Luke's Health) | [Virtual Pre-Admit RN](https://www.commonspirit.careers/job/tacoma/virtual-pre-admit-rn/35300/103758886848) | TACOMA, WA (remote) |  | 2026-11-25 |  |
 | CommonSpirit Health (St. Luke's Health) | [ER Hold RN](https://www.commonspirit.careers/job/the-woodlands/er-hold-rn/35300/103748769488) | THE WOODLANDS, TX |  | 2026-11-25 |  |
@@ -718,41 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | UnitedHealth Group | [Part Time Pharmacy Technician](https://careers.unitedhealthgroup.com/job/middleburg/part-time-pharmacy-technician/34088/103743463312) | Middleburg, Florida | $16 to $29/hour | 2026-11-25 |  |
 | UnitedHealth Group | [Occupational Therapist OT Part Time](https://careers.unitedhealthgroup.com/job/middlesboro/occupational-therapist-ot-part-time/34088/103735168960) | Middlesboro, Kentucky | $70,244 to $105,366 | 2026-11-25 |  |
 | UnitedHealth Group | [Rheumatology Nurse - LPN](https://careers.unitedhealthgroup.com/job/middletown/rheumatology-nurse-lpn/34088/103730623872) | Middletown, New York | $20 to $36/hour | 2026-11-25 |  |
-| UnitedHealth Group | [RN Case Manager - Belle Vernon Territory](https://careers.unitedhealthgroup.com/job/monongahela/rn-case-manager-belle-vernon-territory/34088/103735169152) | Monongahela, Pennsylvania | $36.27 to $54.21/hour | 2026-11-25 |  |
-| UnitedHealth Group | [Hospice RN Case Manager](https://careers.unitedhealthgroup.com/job/monroeville/hospice-rn-case-manager/34088/103730623616) | Monroeville, Pennsylvania | $79,600 to $119,400 | 2026-11-25 |  |
-| UnitedHealth Group | [Part Time ProHealth Associate Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/mukwonago/part-time-prohealth-associate-patient-care-coordinator/34088/103743463120) | Mukwonago, Wisconsin | $16 to $29/hour | 2026-11-25 |  |
-| UnitedHealth Group | [Licensed Practical Nurse](https://careers.unitedhealthgroup.com/job/pulaski/licensed-practical-nurse/34088/103730623472) | Pulaski, Virginia | $23.63 to $42.53/hour | 2026-11-25 |  |
-| UnitedHealth Group | [RN Hospice Clinical Manager](https://careers.unitedhealthgroup.com/job/rainbow-city/rn-hospice-clinical-manager/34088/103735169904) | Rainbow City, Alabama | $64,152 to $96,228 | 2026-11-25 |  |
-| UnitedHealth Group | [Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/rio-rancho/patient-care-coordinator/34088/103748845808) | Rio Rancho, New Mexico | $18 to $32/hour | 2026-11-25 |  |
-| UnitedHealth Group | [Registered Nurse - Roanoke](https://careers.unitedhealthgroup.com/job/roanoke/registered-nurse-roanoke/34088/103730623648) | Roanoke, Virginia | $34.46 to $62.03/hour | 2026-11-25 |  |
-| UnitedHealth Group | [RN Home Health Savannah GA FT](https://careers.unitedhealthgroup.com/job/savannah/rn-home-health-savannah-ga-ft/34088/103730623280) | Savannah, Georgia | $34.46 to $62.03/hour | 2026-11-25 |  |
-| UnitedHealth Group | [PT Physical Therapist Home Health](https://careers.unitedhealthgroup.com/job/spartanburg/pt-physical-therapist-home-health/34088/103735170464) | Spartanburg, South Carolina | $80,864 to $121,296 | 2026-11-25 |  |
-| UnitedHealth Group | [Per Diem RN - Kelsey Seybold Clinic: Stafford](https://careers.unitedhealthgroup.com/job/stafford/per-diem-rn-kelsey-seybold-clinic-stafford/34088/103752535312) | Stafford, Texas | $29 to $63/hour | 2026-11-25 |  |
-| UnitedHealth Group | [Associate Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/syosset/associate-patient-care-coordinator/34088/102645770368) | Syosset, New York | $16 to $29/hour | 2026-11-25 |  |
-| UnitedHealth Group | [Hospice Aide/ CNA](https://careers.unitedhealthgroup.com/job/wentzville/hospice-aide-cna/34088/92872091712) | Wentzville, Missouri | $14 to $27.69/hour | 2026-11-25 |  |
-| US Physical Therapy | [Briotix Health logo Certified Athletic Trainer - Industrial Injury Prevention (ATC, OT, PT) Full-Time](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017067095-briotix-health-logo-certified-athletic-trainer-industrial-injury-prevention-atc-ot-pt-full-time) | Columbia, South Carolina, us | $33 to $41/hour | 2026-11-25 |  |
-| UT Southwestern | [Behavioral Health Intake Registered Nurse - Texas Behavioral Health Center](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=990606&lang=en) | Texas-Dallas-4855 Harry Hines Blvd |  | 2026-11-25 |  |
-| UTMB Health | [Correctional Clinical Associate - Hobby Unit](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2606230&lang=en) | United States-Texas-Marlin; United States-Texas-Waco |  | 2026-11-25 | clearance |
-| UTMB Health | [Patient Registration Specialist I - RCO Registration, Clear Lake (Nights; Rotating Schedule)](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2607111&lang=en) | United States-Texas-Webster |  | 2026-11-25 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Credentialed Veterinary Technician - Ardmore, PA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6270203004?gh_jid=6270203004) | Ardmore, Pennsylvania, United States |  | 2026-11-25 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Credentialed Veterinary Technician - Brookfield, WI](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6270414004?gh_jid=6270414004) | Brookfield, Wisconsin, United States |  | 2026-11-25 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Credentialed Veterinary Technician - Clifton, NJ](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6270232004?gh_jid=6270232004) | Clifton, New Jersey, United States | $25 to $44/hour | 2026-11-25 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Credentialed Veterinary Technician - Overland Park, KS](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6264333004?gh_jid=6264333004) | Overland Park, Kansas, United States |  | 2026-11-25 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Credentialed Veterinary Technician - Santa Cruz, CA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6261724004?gh_jid=6261724004) | Santa Cruz, California, United States | $27 to $56/hour | 2026-11-25 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Credentialed Veterinary Technician - Willow Grove, PA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6270165004?gh_jid=6270165004) | Willow Grove, Pennsylvania, United States | $25 to $62/hour | 2026-11-25 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Veterinarian - Ardmore, PA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6270194004?gh_jid=6270194004) | Ardmore, Pennsylvania, United States |  | 2026-11-25 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Veterinarian - Ardmore, PA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6218043004?gh_jid=6218043004) | Ardmore, Pennsylvania, United States |  | 2026-11-25 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Veterinarian - Brookfield, WI](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6268461004?gh_jid=6268461004) | Brookfield, Wisconsin, United States |  | 2026-11-25 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Veterinarian - Schaumburg, IL](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6270641004?gh_jid=6270641004) | Schaumburg, Illinois, United States | $140,000 to $200,000 | 2026-11-25 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Veterinarian - Willow Grove, PA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6270133004?gh_jid=6270133004) | Willow Grove, Pennsylvania, United States |  | 2026-11-25 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Veterinary Assistant (Overnight) - Austin, TX (South Lamar)](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6270600004?gh_jid=6270600004) | Austin, Texas, United States |  | 2026-11-25 |  |
-| Veterinary Emergency Group (VEG) | [New ER Doctor (NERD) Program: Practicing Veterinarians - Bel Air, MD](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6269322004?gh_jid=6269322004) | United States | $100,000 to $140,000 | 2026-11-25 |  |
-| Veterinary Emergency Group (VEG) | [New ER Doctor (NERD) Program: Starts April 2027, Practicing Veterinarians](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6270497004?gh_jid=6270497004) | Maple Grove, Minnesota, United States | $100,000 | 2026-11-25 |  |
-| Veterinary Emergency Group (VEG) | [Veterinary Nursing Manager - H Street, Washington, D.C.](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6268849004?gh_jid=6268849004) | Washington, District of Columbia, United States |  | 2026-11-25 |  |
-| Veterinary Practice Partners | [Veterinary Assistant](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8959318002?gh_jid=8959318002) | Brooklyn, NY | $20 to $25/hour | 2026-11-25 |  |
-| Veterinary Practice Partners | [Veterinary Receptionist](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8960577002?gh_jid=8960577002) | Roseville, CA | $19 to $22/hour | 2026-11-25 |  |
-| WelbeHealth | [Caregiver](https://job-boards.greenhouse.io/welbehealth/jobs/8961302002) | Carson, CA, USA | $22 to $25/hour | 2026-11-25 |  |
-| Western Veterinary Partners | [Veterinary Assistant](https://job-boards.greenhouse.io/westernveterinarypartnersllc/jobs/4522860009) | Louisville, Kentucky, United States | $17 to $19/hour | 2026-11-25 |  |
-| Zarminali Pediatrics | [Part-Time Medical Assistant (MA)](https://zarminali.com/careers?gh_jid=5493813008) | Arvada, Colorado |  | 2026-11-25 |  |
-| Baylor Scott & White Health | [Certified Medical Assistant](https://jobs.bswhealth.com/us/en/job/26021222) | Waco, Texas, United States |  | 2026-11-25 |  |
-| CommonSpirit Health (St. Luke's Health) | [Charge Nurse Labor and Delivery](https://www.commonspirit.careers/job/santa-cruz/charge-nurse-labor-and-delivery/35300/103730233664) | SANTA CRUZ, CA |  | 2026-11-25 |  |
