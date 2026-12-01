@@ -1,25 +1,27 @@
 # New grad and entry level: Design and creative
 
-188 open, newest first (by the date the scraper first saw them), updated 2026-11-30.
+189 open, newest first (by the date the scraper first saw them), updated 2026-12-01.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Konrad | [UI/UX Designer](https://www.konrad.com/careers/job/8219881003?gh_jid=8219881003) | New York | $80,000 to $100,000 | 2026-12-01 |  |
+| Motorola Solutions | [Video Surveillance Technician](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Las-Vegas-NV-NV07/Video-Surveillance-Technician_R71068) | Las Vegas, NV (NV07) | $18.33/hour | 2026-12-01 | no visa sponsorship |
+| SpaceX | [Data Visualization Engineer](https://boards.greenhouse.io/spacex/jobs/8946222002?gh_jid=8946222002) | Palo Alto, CA | $100,000 to $198,000 | 2026-12-01 | US citizens/persons only |
+| TEGNA Inc. | [News Producer](https://boards.greenhouse.io/tegnainc/jobs/5302752007?gh_jid=5302752007) | KENS-TV San Antonio |  | 2026-12-01 |  |
+| Motive | [Junior Designer](https://wearemotive.com/joinus?gh_jid=4198502003) | Denver (hybrid) | $55,000 to $65,000 | 2026-12-01 |  |
 | Hearst | [Audience Producer, Chron](https://job-boards.greenhouse.io/hearst/jobs/4469402009) | Houston, TX, United States |  | 2026-11-30 | no visa sponsorship |
 | Nivagen Pharmaceuticals | [Visual Inspection and Packing Operator (1st Shift Only) 6 am -2:30 pm](https://job-boards.greenhouse.io/nivagenpharmaceuticals/jobs/5190307008) | Sacramento, CA 95834 | $18 to $25/hour | 2026-11-30 |  |
 | Nivagen Pharmaceuticals | [Visual Inspection and Packing Operator 2nd Shift Only (2PM-10:30 PM)](https://job-boards.greenhouse.io/nivagenpharmaceuticals/jobs/5079007008) | Sacramento, CA 95834 | $22 to $28/hour | 2026-11-30 |  |
 | CannonDesign | [Interior Designer - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8962298002) | Dallas, TX |  | 2026-11-29 |  |
 | Clera | [Founding Product Designer](https://jobs.ashbyhq.com/Clera/6febf09e-4703-487e-b994-477160f30d7d) | San Francisco | $150,000 to $250,000 | 2026-11-29 |  |
-| Delaware Nation Industries | [Video Teleconferencing (VTC) Technician - 302920](https://apply.workable.com/j/3CBF6DB7E0) | Aiken, South Carolina, United States |  | 2026-11-29 | clearance |
 | GuidePoint Security | [Instructional Designer](https://boards.greenhouse.io/guidepointsecurity/jobs/6271335004?gh_jid=6271335004) | Remote |  | 2026-11-26 |  |
 | Rapt Studio | [Designer (Interior Design/Architecture)](https://jobs.lever.co/RaptStudio/ef5ab49b-6757-42fe-98d6-a3a60a35a050) | New York, NY | $50,000 to $80,000 | 2026-11-26 |  |
 | Texas A&M University | [CEHD - Graphic Designer I](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/CEHD---Graphic-Designer-I_R-099151-1) | College Station, TX |  | 2026-11-25 |  |
 | AECOM | [Entry-Level Architecture Designer](https://jobs.smartrecruiters.com/AECOM2/744000163519669-entry-level-architecture-designer) | North Charleston, SC, us |  | 2026-11-25 | no visa sponsorship, US citizens/persons only |
 | Farmers District 40 | [Agent in Training](https://jobs.ashbyhq.com/farmersd40/dbfd6646-c837-4add-bf74-0f040cc8a1a9) | Ben Smith Agency - Culver City | $17 to $24/hour | 2026-11-25 |  |
 | Hadley Designs | [Junior Product Illustrator](https://apply.workable.com/j/75CB36F111) | United States (remote) |  | 2026-11-25 |  |
-| Chapter 2 | [Junior Designer - Newcastle](https://chapter2.teamtailor.com/jobs/8782718-junior-designer-newcastle) |  |  | 2026-11-24 |  |
-| Konrad | [UI/UX Designer](https://www.konrad.com/careers/job/8214196003?gh_jid=8214196003) | New York | $80,000 to $100,000 | 2026-11-24 |  |
 | Motorola Solutions | [UX Researcher](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Georgia-Remote-Work/UX-Researcher_R69427) | Georgia Remote Work | $90,000 to $100,000 | 2026-11-24 |  |
 | Olsson | [Controls Revit Designer – Data Center](https://job-boards.greenhouse.io/olsson/jobs/5489888008) | Dallas, TX; Denver, CO; Fort Worth, TX; Lincoln, NE; North Kansas City |  | 2026-11-24 |  |
 | TEGNA Inc. | [Producer](https://boards.greenhouse.io/tegnainc/jobs/5294878007?gh_jid=5294878007) | KUSA KTVD-TV Denver | $26.44 to $31.25/hour | 2026-11-24 |  |
@@ -43,7 +45,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ICF | [Substation Protection & Control Designer - Remote](https://careers.icf.com/us/en/job/R2603868) | Reston, Virginia, United States of America (remote) | $67,355 to $114,503 | 2026-11-18 | no visa sponsorship |
 | UMT - Internal | [Jr. Creative, Copy](https://job-boards.greenhouse.io/umt/jobs/8949124002) | Brooklyn, NY | $73,000 to $85,000 | 2026-11-18 |  |
 | Axiom Space | [User Interface Designer](https://axiomspace.wd5.myworkdayjobs.com/External_Career_Site/job/Houston/User-Interface-Designer_JR100920) | Houston |  | 2026-11-17 |  |
-| Google | [UX Researcher, Enterprise Platform, Google Ads](https://www.google.com/about/careers/applications/jobs/results/86277138008679110) | Seattle, WA, USA | $109,000 to $155,000 | 2026-11-17 |  |
 | Bohler | [Landscape Designer](https://jobs.gem.com/bohler-/am9icG9zdDrii6RfWSkIbRfbk5w7x6is) | NJ - Warren |  | 2026-11-17 | no visa sponsorship, US citizens/persons only |
 | Bohler | [Landscape Designer](https://jobs.gem.com/bohler-/am9icG9zdDpJF1yuLabQcf3boF59TogT) | PA - Chalfont |  | 2026-11-17 | no visa sponsorship, US citizens/persons only |
 | Siemens Energy | [Drafter / Designer](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Drafter-Designer/306748) | Richland, Mississippi, United States |  | 2026-11-17 |  |
@@ -92,7 +93,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Get Engaged Media | [Junior Graphic Designer](https://ats.rippling.com/get-engaged/jobs/fd80eaa5-e6f8-4905-ab00-bedbf52dd218) | Atlanta, GA |  | 2026-11-05 |  |
 | Buck Mason | [Junior Visual Manager (Nashville)](https://jobs.lever.co/buckmason/3fa14ed1-7622-4edf-8da3-516044f6b181) | Nashville, TN |  | 2026-11-05 |  |
 | Buck Mason | [Junior Visual Manager (Flatiron)](https://jobs.lever.co/buckmason/d82b3740-9138-4cdd-8c44-6148bc2bcc89) | New York, NY |  | 2026-11-05 |  |
-| Parnall Law | [Junior Graphic Designer](https://jobs.lever.co/parnalllaw/2216d3be-b35a-4d68-b203-4293fe0da153) | Albuquerque, NM | $16 to $17/hour | 2026-11-05 |  |
+| Parnall Law | [Junior Graphic Designer](https://jobs.lever.co/parnalllaw/2216d3be-b35a-4d68-b203-4293fe0da153) | Albuquerque, NM | $15 to $16/hour | 2026-11-05 |  |
 | Infinite Views LLC | [Real Estate Creative Specialist (Phoenix, AZ)](https://infiniteviewsllc.bamboohr.com/careers/42) | Tempe, Arizona, United States (remote) |  | 2026-11-05 |  |
 | Aerial Canvas | [Creative Specialist - Contractor (Sacramento)](https://aerialcanvas.bamboohr.com/careers/50) | Sacramento, California, United States |  | 2026-11-05 |  |
 | Fieldstone Architecture & Engineering | [Truss Designer I](https://fieldstoneae.bamboohr.com/careers/80) | Tampa, Florida, United States (Remote) |  | 2026-11-05 |  |
@@ -178,12 +179,12 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Electronic Arts | [Experience Designer - Madden Core](https://jobs.ea.com/en_US/careers/JobDetail/Experience-Designer-I/216492) | Orlando, United States of America |  | 2026-10-22 |  |
 | Cook Children's | [Registered Polysomnographic Tech (RPSGT)](https://cookchildrens.wd1.myworkdayjobs.com/Cook_Childrens_Careers/job/Fort-Worth-TX/Polysomnographic-Tech--RPSGT-_JR-119823) | Fort Worth, TX |  | 2026-10-20 |  |
 | Cook Children's | [Registered Polysomnographic Tech (RPSGT)](https://cookchildrens.wd1.myworkdayjobs.com/Cook_Childrens_Careers/job/Fort-Worth-TX/Polysomnographic-Tech--RPSGT-_JR-112297) | Fort Worth, TX |  | 2026-10-20 |  |
+| Hyundai Motor America | [Hyundai Design Center - Interior Designer I](https://careers-americas.hyundai.com/hatci/job/Irvine-Hyundai-Design-Center-Interior-Designer-I-CA-92618/1381053500/) | Irvine, CA, US | $75,000 to $112,000 | 2026-10-20 |  |
 | Paramount | [Digital Producer, WJZ](https://careers.paramount.com/job/Baltimore-Digital-Producer%2C-WJZ-MD-21211/1386247100/) | Baltimore, MD, US | $35/hour | 2026-10-20 |  |
 | Worley | [Piping Designer Level I](https://jobs.worley.com/careers/job/1133916402118) | Long Beach, CA, US; Monrovia, CA, US | $31.07 to $45.69/hour | 2026-10-20 |  |
 | Kiewit | [BIM Designer - Kiewit Industrial & Water Engineering](https://kiewitcareers.kiewit.com/job/Lenexa-BIM-Designer-Kiewit-Industrial-&-Water-Engineering-KS/1420673500/) | Lenexa, KS, US |  | 2026-10-20 |  |
-| DNOW | [Engineering Designer](https://distributionnow.wd5.myworkdayjobs.com/DNOW_Careers/job/US-CO-Denver-1422-Delgany-Street-Suite-100/Engineering-Designer_R08523) | US CO Denver 1422 Delgany Street, Suite 100 |  | 2026-10-20 |  |
-| Hyundai Motor America | [Hyundai Design Center - Interior Designer I](https://careers-americas.hyundai.com/hatci/job/Irvine-Hyundai-Design-Center-Interior-Designer-I-CA-92618/1381053500/) | Irvine, CA, US | $75,000 to $112,000 | 2026-10-20 |  |
 | Service Corporation International | [Memorial Designer](https://sci.wd5.myworkdayjobs.com/SCI/job/TX---Pflugerville/Memorial-Designer_Req167535) | TX - Pflugerville |  | 2026-10-20 |  |
+| DNOW | [Engineering Designer](https://distributionnow.wd5.myworkdayjobs.com/DNOW_Careers/job/US-CO-Denver-1422-Delgany-Street-Suite-100/Engineering-Designer_R08523) | US CO Denver 1422 Delgany Street, Suite 100 |  | 2026-10-20 |  |
 | xAI | [Data Visualization Engineer](https://job-boards.greenhouse.io/xai/jobs/5265194007) | Palo Alto, CA | $100,000 to $198,000 | 2026-10-20 | US citizens/persons only |
 | Formlabs | [Industrial Designer - Entry Level](https://careers.formlabs.com/job/8249032/apply/?gh_jid=8249032) | Boston, MA | $90,000 to $120,000 | 2026-10-20 |  |
 | Quanta Services | [Piping Designer](https://careers-quanta.icims.com/jobs/18961/piping-designer/job) | Huntersville, NC |  | 2026-10-20 |  |

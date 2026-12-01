@@ -1,11 +1,12 @@
 # Internships and co-ops: Science and research
 
-130 open, newest first (by the date the scraper first saw them), updated 2026-11-30.
+130 open, newest first (by the date the scraper first saw them), updated 2026-12-01.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Western Midstream | [Lab Experiments Intern](https://careers.westernmidstream.com/job/Billerica-Lab-Experiments-Intern-MA-01821/1454512400/) | The Woodlands, TX, US |  | 2026-12-01 |  |
 | Pacific Northwest National Laboratory | [PhD Intern - Electrochemical Recovery and Separation of Critical Minerals (Winter 2027)](https://careers.pnnl.gov/careers-home/jobs/14705) · Winter 2027 | Richland, Washington | $24.04 to $36.06/hour | 2026-11-26 | US citizens/persons only, clearance |
 | Dozee | [Intern - Clinical Research](https://jobs.lever.co/dozee/0e4a7863-9405-4e89-a961-acc4a94cf7bc) | Lake Jackson, Texas |  | 2026-11-25 |  |
 | Amgen | [Grad Intern – Genetic Medicines (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---Thousand-Oaks/Grad-Intern---Genetic-Medicines--Summer-2027-_R-261455) · Summer 2027 | US - California - Thousand Oaks | $35.34 to $41.20/hour | 2026-11-24 |  |
@@ -82,7 +83,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SGS | [Microbiology Intern (8 Month Contract)](https://jobs.smartrecruiters.com/SGS/744000153516116-microbiology-intern-8-month-contract-) | Fairfield, NJ, us | $17/hour | 2026-11-04 |  |
 | Flagship Pioneering Co-Op Program | [Metaphore: Antibody Discovery and Molecular Biology Co-Op](https://job-boards.greenhouse.io/fspco-op012325/jobs/8851766002) | Cambridge, MA USA | $25 to $35/hour | 2026-11-04 |  |
 | Kernal Biologics, Inc. | [Co-op, Synthetic Biology (mRNA Therapeutics)](https://job-boards.greenhouse.io/kernalbio/jobs/8008352003) | Boston, MA (Seaport) | $20 to $25/hour | 2026-11-04 |  |
-| Flagship Pioneering Co-Op Program | [Abiologics: In Vitro Pharmacology Co-Op](https://job-boards.greenhouse.io/fspco-op012325/jobs/8844496002) | Cambridge, MA USA | $25 to $35/hour | 2026-11-04 |  |
 | Flagship Pioneering Co-Op Program | [Flagship Labs 117: Generative Chemistry Co-Op](https://job-boards.greenhouse.io/fspco-op012325/jobs/8845062002) | Cambridge, MA USA | $25 to $35/hour | 2026-11-04 |  |
 | Ginkgo Bioworks Inc. | [Automation Scientist Graduate Intern, RAC Operations](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5249264007) | Boston, Massachusetts | $37,700 to $53,500 | 2026-11-04 |  |
 | Lydian | [Coatings Engineer/Scientist Co-op](https://jobs.ashbyhq.com/lydian/bc092b36-e885-41dd-b970-ae2c06f5e271) · Spring 2027 | Boston |  | 2026-11-04 |  |

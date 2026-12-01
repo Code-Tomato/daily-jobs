@@ -1,11 +1,29 @@
 # New grad and entry level: Data, ML and AI
 
-1,505 open, newest first (by the date the scraper first saw them), updated 2026-11-30. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,515 open, newest first (by the date the scraper first saw them), updated 2026-12-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Botrista | [Beverage Research and Development Mixologist - Chicago or New York](https://apply.workable.com/j/F79381CEC4) | New York, New York, United States |  | 2026-12-01 |  |
+| SpaceX | [AI Tutor, Design - Temporary](https://boards.greenhouse.io/spacex/jobs/8946340002?gh_jid=8946340002) | Remote, United States | $35 to $75/hour | 2026-12-01 | no visa sponsorship, US citizens/persons only |
+| Zoom | [AI Engineer](https://zoom.wd5.myworkdayjobs.com/Zoom/job/Seattle-WA/AI-Engineer_R19823-1) | Seattle (WA) | $137,700 to $275,400 | 2026-12-01 |  |
+| Comcast | [Machine Learning Engineer 1](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/Machine-Learning-Engineer-1_R445311) | NY - New York, 1407 Broadway Floor 12 | $110,529.63 to $165,794.45 | 2026-12-01 |  |
+| CommonSpirit Health (St. Luke's Health) | [Data Integrity Specialist](https://www.commonspirit.careers/job/centennial/data-integrity-specialist/35300/103266621600) | Centennial, CO |  | 2026-12-01 |  |
+| Fifth Third Bank | [Data Scientist, Decision Sciences Group (Graduate Program)](https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Data-Scientist--Decision-Sciences-Group--Graduate-Program-_R75599) | Cincinnati, OH |  | 2026-12-01 |  |
+| Giftogram | [AI Operations Specialist](https://job-boards.greenhouse.io/giftogram/jobs/4527070009) | Whippany, NJ |  | 2026-12-01 | no visa sponsorship |
+| JPMorgan Chase | [Analytics Solutions Associate - Data Curation](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812308) | Columbus, OH, United States |  | 2026-12-01 |  |
+| KLA | [Algorithm Development Engineer](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Algorithm-Development-Engineer_2643233) | Milpitas, CA |  | 2026-12-01 |  |
+| PayPal | [Data Scientist](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Chicago-Illinois-United-States-of-America/Data-Scientist_R0139171-1) | Chicago, Illinois, United States of America (hybrid) | $100,500 to $157,300 | 2026-12-01 |  |
+| Qualcomm | [Marketing AI Solution Specialist](https://careers.qualcomm.com/careers/job/446722395563) | San Diego, CA, US | $76,900 to $115,300 | 2026-12-01 | no visa sponsorship |
+| UnitedHealth Group | [Data Engineer - Python ,AWS, SQL - Remote](https://careers.unitedhealthgroup.com/job/eden-prairie/data-engineer-python-aws-sql-remote/34088/101124583216) | Eden Prairie, Minnesota (remote) | $72,800 to $130,000 | 2026-12-01 |  |
+| NPR | [Associate Product Manager, AI Network Initiatives](https://job-boards.greenhouse.io/nationalpublicradioinc/jobs/4752269005) | New York, New York, United States; Washington, District of Columbia, U (hybrid) | $96,531.14 to $109,216.12 | 2026-12-01 |  |
+| Southwest Research Institute | [ENGINEER - RESEARCH ENGINEER - Mechanical Engineer - Pilot Plants](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=01-01819) | San Antonio, Texas |  | 2026-12-01 | US citizens/persons only |
+| Southwest Research Institute | [ENGINEER - RESEARCH ENGINEER - Power Electronics/High Voltage](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=15-01711) | San Antonio, Texas |  | 2026-12-01 | US citizens/persons only |
+| Millennium | [Quantitative Analyst – Quant Analyst Program](https://mlp.eightfold.ai/careers/job/755959471860) | New York, New York, United States of America | $160,000 | 2026-12-01 |  |
+| TikTok | [Machine Learning Engineer Graduate (E-Commerce Supply Chain & Logistics - LLM/Agent) - 2027 Start (PhD)](https://lifeattiktok.com/search/7675842865566222597) | Seattle, Washington, United States of America |  | 2026-12-01 |  |
+| TikTok | [Data Scientist Graduate (TikTok Product) - 2027 Start (PhD)](https://lifeattiktok.com/search/7714180602812221701) | San Jose, California, United States of America |  | 2026-12-01 |  |
 | Together AI | [GTM Data Analytics Engineer](https://job-boards.greenhouse.io/togetherai/jobs/5309022007) | San Francisco (hybrid) |  | 2026-11-30 |  |
 | ELITEBRAIN | [Student Loan Servicing Specialist / Remote USA / AI Training](https://jobs.smartrecruiters.com/ELITEBRAIN/744000161151719-student-loan-servicing-specialist-remote-usa-ai-training) | Pembroke Pines, FL, us (remote) | $30 to $50/hour | 2026-11-30 |  |
 | SAP IT Business Systeme | [SAP NS2 AI Consultant Specialist](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000160297265-sap-ns2-ai-consultant-specialist) | Herndon, Virginia, us |  | 2026-11-30 | no visa sponsorship, US citizens/persons only, clearance |
@@ -58,7 +76,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ClickHouse | [Account Executive, AI Native](https://jobs.ashbyhq.com/clickhouse/d2d57fe8-0fe1-4436-b646-d361493e3b9b) | Austin |  | 2026-11-24 |  |
 | Jobgether | [Forensic Regulatory Data Analyst](https://jobs.lever.co/jobgether/0e472b95-90d0-451f-8a50-031bab408367) | US | $40,000 to $76,000 | 2026-11-24 | no visa sponsorship, US citizens/persons only |
 | Apple | [CV/ML Systems Integration Engineer](https://jobs.apple.com/en-us/details/200696418-3337/cv-ml-systems-integration-engineer) | Seattle |  | 2026-11-24 |  |
-| Clera | [Founding Engineer, AI and Geometry / CAD](https://jobs.ashbyhq.com/Clera/fe19209e-20bc-49c5-bb4c-04cbca8afbc6) | remote |  | 2026-11-24 | no visa sponsorship |
 | GlobalFoundries | [Corporate Application Engineer, Physical AI (2027 New College Graduate)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/Richardson/Corporate-Application-Engineer--Physical-AI--2027-New-College-Graduate-_JR-2605627) | Richardson | $86,000 to $148,000 | 2026-11-24 |  |
 | GM | [Entry-Level - Defense Lab Modeling and Simulation Researcher](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Entry-Level---Defense-Lab-Modeling-and-Simulation-Researcher_JR-202624677) | Warren, Michigan, United States of America |  | 2026-11-24 | no visa sponsorship, US citizens/persons only, clearance |
 | Jane Technologies | [Analytics Engineer](https://jobs.lever.co/iheartjane/c3ffd8fb-54fe-4693-8d7b-d024f2ad538f) | Santa Cruz, California |  | 2026-11-24 |  |
@@ -90,7 +107,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CommonSpirit Health (St. Luke's Health) | [Research Scientist I](https://www.commonspirit.careers/job/phoenix/research-scientist-i/35300/103528938528) | PHOENIX, AZ |  | 2026-11-20 |  |
 | Entegris | [Scientist I, Analytics & Metrology](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Scientist-I--Analytics---Metrology_REQ-16109) | Billerica, MA | $59,500 to $87,000 | 2026-11-20 |  |
 | Micron | [New College Grad - AI Innovation Research Engineer](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/New-College-Grad---AI-Innovation-Research-Engineer_JR108594) | San Jose, CA | $113,000 to $242,000 | 2026-11-20 |  |
-| Monster Energy | [Business Intelligence Analyst](https://job-boards.greenhouse.io/monsterenergy/jobs/4506656009) | USA - Corona, CA | $72,000 to $96,000 | 2026-11-20 |  |
 | Protiviti | [Legal Data Analyst](https://roberthalf.wd1.myworkdayjobs.com/ProtivitiNA/job/HOUSTON/Legal-Data-Analyst_JR-262306) | HOUSTON |  | 2026-11-20 |  |
 | SpaceX | [Process Engineer, AI Satellites (Starmind)](https://boards.greenhouse.io/spacex/jobs/8954083002?gh_jid=8954083002) | Bastrop, TX |  | 2026-11-20 | US citizens/persons only |
 | Deepgram | [People AI Operations Specialist](https://jobs.ashbyhq.com/Deepgram/dbf72159-6a8f-4825-ae7c-124cfda76de4) | USA - Remote |  | 2026-11-20 |  |
@@ -99,6 +115,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Keysight | [AI Productivity Specialist, Corporate Communications](https://jobs.keysight.com/careers-home/jobs/58059) | Santa Rosa, California (remote) | $58,000 to $115,000 | 2026-11-20 |  |
 | Scripps Research | [RESEARCH SCIENTIST - COMPUTATIONAL PEPTIDE CHEMISTRY](https://recruiting2.ultipro.com/SCR1003TSRI/JobBoard/5a2b5c2e-5e7c-43c7-a1c9-ea69e44b03f4/OpportunityDetail?opportunityId=3a9f5495-9a74-41d7-a3db-e19070fb822c) | San Diego, CA, USA | $77,000 to $100,000 | 2026-11-20 |  |
 | Shift Technology | [Data Scientist / Engineer (Healthcare Payment Integrity)](https://job-boards.greenhouse.io/shifttechnology/jobs/5843676003) | US - Remote | $90,000 to $100,000 | 2026-11-20 |  |
+| JPMorgan Chase | [Data Scientist Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810053) | Plano, TX, United States |  | 2026-11-19 |  |
 | Crisp Recruit | [Document Management and AI Assistant](https://job-boards.greenhouse.io/crisprecruit/jobs/5301689007) | Canton, MI |  | 2026-11-19 |  |
 | Usasurveyjob | [Part Time Data Entry Clerk - Remote](https://jobs.lever.co/usasurveyjob/03f35c7f-42cd-4a9a-8b61-69085f5cdca9) | Baton Rouge, Louisiana (remote) |  | 2026-11-19 |  |
 | Usasurveyjob | [Part Time Data Entry Clerk - Remote](https://jobs.lever.co/usasurveyjob/403d6608-2351-438f-974d-2c91a66c9605) | Springfield, Massachusetts (remote) |  | 2026-11-19 |  |
@@ -112,7 +129,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Equinox | [Analyst, Business Intelligence (Contract)](https://jobs.smartrecruiters.com/Equinox/744000162396829-analyst-business-intelligence-contract-) | New York, NY, us | $60 to $70/hour | 2026-11-19 |  |
 | Integra FEC | [Junior Data Scientist](https://job-boards.greenhouse.io/integra/jobs/5487065008) | Austin, Texas |  | 2026-11-19 | no visa sponsorship |
 | JND | [[Entry Level] Talent & Culture Analyst - HR Strategy, People Analytics & Employee Experience (18567-1)](https://jnd-inc.breezy.hr/p/644f48be89b8-entry-level-talent-culture-analyst-hr-strategy-people-analytics-employee-experience-18567-1) | Plano, TX |  | 2026-11-19 |  |
-| JPMorgan Chase | [Data Scientist Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810053) | Plano, TX, United States |  | 2026-11-19 |  |
 | Pavago | [Data Entry Specialist](https://apply.workable.com/j/7F06BCD0C2) | United States |  | 2026-11-19 |  |
 | Usasurveyjob | [Work at Home Data Entry - Part Time](https://jobs.lever.co/usasurveyjob/11cfdb25-586b-426f-a22d-f492b69fbe1f) | New Haven, Connecticut |  | 2026-11-19 |  |
 | Usasurveyjob | [Work at Home Data Entry - Part Time](https://jobs.lever.co/usasurveyjob/19dd8b77-e261-4868-81f6-6b3813dd1221) | Inglewood, California |  | 2026-11-19 |  |
@@ -130,6 +146,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/a5ec59e6-f0ee-42ab-96fe-743267b31540) | Arvada, Colorado |  | 2026-11-19 |  |
 | Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/c355388d-0251-45bf-8932-4eda79f939cf) | Orlando, Florida |  | 2026-11-19 |  |
 | Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/d298e2f3-ec01-4085-be28-25a615f9645f) | McAllen, Texas |  | 2026-11-19 |  |
+| ZS Associates | [Associate Consultant - Data Engineering](https://jobs.zs.com/careers-home/jobs/70093) | South San Francisco, California |  | 2026-11-18 | no visa sponsorship |
+| ZS Associates | [Associate Consultant - Financial Modeling](https://jobs.zs.com/careers-home/jobs/70203) | Evanston, Illinois |  | 2026-11-18 | no visa sponsorship |
 | Seagate | [Senior Engineer, Materials Science & Machine Learning (Early Career)](https://seagatecareers.com/job/Fremont-Senior-Engineer%2C-Materials-Science-&-Machine-Learning-%28Early-Career%29-CA-94536/1451764500/) | Fremont USA Research Center | $87,692 to $160,595 | 2026-11-18 |  |
 | AECOM | [Junior Fire Protection Engineer, Data Centers - Remote (U.S.)](https://jobs.smartrecruiters.com/AECOM2/744000162178019-junior-fire-protection-engineer-data-centers-remote-u-s-) | Arlington, VA, us (remote) |  | 2026-11-18 |  |
 | ATOMS Careers page | [AI Researcher - New Grad (BS/MS)](https://job-boards.greenhouse.io/cssmerge/jobs/8948844002) | San Francisco, CA | $170,000 | 2026-11-18 |  |
@@ -180,7 +198,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Usasurveyjob | [Work From Home Data Entry Clerk - Part Time](https://jobs.lever.co/usasurveyjob/a8ba81cb-9492-498f-a667-26dfd62b5442) | Modesto, California (remote) |  | 2026-11-18 |  |
 | Usasurveyjob | [Work From Home Data Entry Clerk - Part Time](https://jobs.lever.co/usasurveyjob/bdceb8e4-6851-45a9-b492-086c8fe02e59) | Antioch, California (remote) |  | 2026-11-18 |  |
 | Usasurveyjob | [Work From Home Data Entry Clerk - Part Time](https://jobs.lever.co/usasurveyjob/cda057c7-b2a3-447c-89ab-76c1ad93e3d4) | Sioux Falls, South Dakota (remote) |  | 2026-11-18 |  |
-| ZS Associates | [Associate Consultant - Financial Modeling](https://jobs.zs.com/careers-home/jobs/70203) | Evanston, Illinois |  | 2026-11-18 | no visa sponsorship |
 | CarGurus | [Associate Marketing Data Analyst](https://careers.cargurus.com/us/en/job/8195874?gh_jid=8195874) | Boston, Massachusetts, United States |  | 2026-11-18 |  |
 | KPMG | [Associate, AI Engineer](https://www.kpmguscareers.com/jobdetail/?jobId=140086) | Atlanta, GA |  | 2026-11-18 | no visa sponsorship |
 | TikTok | [Data Scientist Graduate (TikTok Product) - 2027 Start](https://lifeattiktok.com/search/7669654422861383941) | San Jose, California, United States of America |  | 2026-11-18 |  |
@@ -283,6 +300,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SpaceX | [Optical Test Engineer, AI Satellites (Starmind)](https://boards.greenhouse.io/spacex/jobs/8931042002?gh_jid=8931042002) | Bastrop, TX |  | 2026-11-09 | US citizens/persons only |
 | SpaceX | [Power Electronics Engineer, AI Satellites (Starmind)](https://boards.greenhouse.io/spacex/jobs/8931110002?gh_jid=8931110002) | Bastrop, TX |  | 2026-11-09 | US citizens/persons only |
 | CodersData LLC | [Data Analyst (Entry Level)](https://jobs.smartrecruiters.com/CodersDataLLC/743999709915430-data-analyst-entry-level-) | North Patchogue, NY, us |  | 2026-11-09 |  |
+| ZS Associates | [Associate Consultant - Commercial Analytics](https://jobs.zs.com/careers-home/jobs/69542) | Princeton, New Jersey |  | 2026-11-07 | no visa sponsorship |
 | NVIDIA | [Research Scientist, AI and Systems Security - PhD New College Grad 2026](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894) | US, MA, Westford |  | 2026-11-07 |  |
 | Intel | [Microarchitecture and Design Engineer - AI SoC](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/Microarchitecture-and-Design-Engineer---AI-SoC_JR0287996) | US, California, Santa Clara (hybrid) | $105,650 to $172,860 | 2026-11-07 |  |
 | Thermo Fisher Scientific | [Associate Research Scientist](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Collegeville-Pennsylvania-USA/Associate-Research-Scientist_R-01375204) | Collegeville, Pennsylvania, USA |  | 2026-11-07 | no visa sponsorship |
@@ -738,21 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Bitdeer Technologies Group | [2027 US AI Engineering – New College Graduate](https://bitdeer.breezy.hr/p/826249d5dbdc-2027-us-ai-engineering-new-college-graduate) | San Jose, CA |  | 2026-11-04 |  |
 | Petra Security | [Quantitative Researcher](https://jobs.ashbyhq.com/petra-security/0cdef9cc-124c-4317-9df3-8423dfe33b30) | San Francisco |  | 2026-11-04 |  |
 | Via | [Business Development Associate, AI Labs](https://job-boards.greenhouse.io/via/jobs/8882305002) | New York, New York |  | 2026-11-04 |  |
-| Via | [Partnerships Associate, AI Labs](https://job-boards.greenhouse.io/via/jobs/8882311002) | New York, New York |  | 2026-11-04 |  |
-| Askari Defense, Inc. | [Perception Engineer - Computer Vision](https://ats.rippling.com/askaridefense/jobs/7cab30db-fd93-414c-8c65-01f290bec390) | Atlanta, GA |  | 2026-11-04 | US citizens/persons only |
-| iFIT | [Junior AI Engineer](http://www.ifit.com/careers?gh_jid=4438032009) | Remote | $60,000 to $70,000 | 2026-11-04 | no visa sponsorship |
-| Adswerve, Inc | [Consultant, Analytics (Temp)](https://job-boards.greenhouse.io/adswerveinc/jobs/5257468007) | United States - Remote | $70,000 to $80,000 | 2026-11-04 |  |
-| Alpha Financial Markets Consulting | [Consultant - Data Engineering (Snowflake)](https://job-boards.greenhouse.io/alphafmcroles/jobs/8877591002) | United States |  | 2026-11-04 |  |
-| APTNEXUS | [Business Data Analyst](https://ats.rippling.com/aptnexus/jobs/93507859-bdba-4db5-8751-1fb321080dbc) | Washington, DC | $65,000 to $80,000 | 2026-11-04 | US citizens/persons only |
-| Maxinsights | [Embodied AI / VLA Research Engineer](https://jobs.ashbyhq.com/maxinsights/79cf8fc0-56fc-48ab-8732-f4d6eb53b0e8) | Santa Clara |  | 2026-11-04 |  |
-| Olsson | [Entry-Level Power Systems Studies Engineer - Data Centers](https://job-boards.greenhouse.io/olsson/jobs/5446995008) | Overland Park, KS |  | 2026-11-04 |  |
-| Palantir Technologies | [Data Engineer - Talent Acquisition Operations](https://jobs.lever.co/palantir/1b690123-1766-4e75-a0ef-0f58afa864b4) | New York, NY | $100,000 to $145,000 | 2026-11-04 |  |
-| Black Canyon Consulting | [Junior Data Scientist](https://job-boards.greenhouse.io/blackcanyonconsulting/jobs/8012994003) | Bethesda, MD |  | 2026-11-04 |  |
-| Options Technology | [Graduate Market Data Support Engineer](https://jobs.ashbyhq.com/options-it/19b313f7-75f8-4b95-a1e0-6933a62444e6) | Cambridge |  | 2026-11-04 |  |
-| ProSidian Consulting, LLC | [International Development Program/Project Data Analyst (PILAB011)](https://jobs.smartrecruiters.com/prosidianconsulting/744000153376929-international-development-program-project-data-analyst-pilab011-) | Washington, DC, us |  | 2026-11-04 |  |
-| Brain Co. | [Machine Learning Engineer, 2027 New Grad](https://jobs.ashbyhq.com/brainco/4c9f8f00-0caf-4927-80da-02a3e53cb0cd) · Spring 2027 | San Francisco Bay Area |  | 2026-11-04 |  |
-| Celonis | [Associate Value Engineer (AI-Driven Data Science & Analytics) - Orbit Program](https://job-boards.greenhouse.io/celonis/jobs/7885881003?gh_jid=7885881003) | Raleigh, US, North Carolina (hybrid) |  | 2026-11-04 | no visa sponsorship |
-| Celonis | [Associate Value Engineer (AI-Driven Data Science & Analytics) - Orbit Program](https://job-boards.greenhouse.io/celonis/jobs/7885816003?gh_jid=7885816003) | New York, US, New York (hybrid) | $90,000 to $95,000 | 2026-11-04 | no visa sponsorship |
-| Rox Data Corp | [AI-Native Account Executive](https://jobs.ashbyhq.com/Rox-Data-Corp/f74b7921-5dd2-4009-8246-4d5701b190a8) | San Francisco |  | 2026-11-04 |  |
-| Via | [Business Development Representative, AI Labs](https://job-boards.greenhouse.io/via/jobs/8843488002) | New York, New York |  | 2026-11-04 |  |
-| New York City Economic Development Corporation | [Associate, Strategic Analytics](https://job-boards.greenhouse.io/nycedc/jobs/4711735006) | New York, New York, United States | $80,000 to $82,000 | 2026-11-04 |  |

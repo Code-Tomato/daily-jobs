@@ -1,11 +1,22 @@
 # Internships and co-ops: Healthcare
 
-3,116 open, newest first (by the date the scraper first saw them), updated 2026-11-30. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,123 open, newest first (by the date the scraper first saw them), updated 2026-12-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Emerson (NI) | [Environmental, Health, and Safety Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013501) | Reno, NV, United States |  | 2026-12-01 |  |
+| Baton Rouge Primary Care Collaborative Inc | [Medical Assistant Intern](https://brpcc.bamboohr.com/careers/155) | Baton Rouge, Louisiana, United States |  | 2026-12-01 |  |
+| Cabarrus Rowan Community Health Centers | [Medical Assistant Apprenticeship Program](https://crchc.bamboohr.com/careers/634) | Salisbury, North Carolina, United States |  | 2026-12-01 |  |
+| Cabarrus Rowan Community Health Centers | [Medical Assistant Apprenticeship Program](https://crchc.bamboohr.com/careers/635) | Concord, North Carolina, United States |  | 2026-12-01 |  |
+| Christus Health | [Nurse Extern I - Acute MedSurgical B](https://careers.christushealth.org/opportunity/nurse-extern-i-acute-medsurgical-b-362526) | Sulphur Springs, TX, US |  | 2026-12-01 |  |
+| Continental Group Sector ContiTech | [CO-OP EHS (Environmental Health & Safety)](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000164348375-co-op-ehs-environmental-health-safety-) | Marysville, Ohio, us |  | 2026-12-01 |  |
+| Kittitas Valley Healthcare | [Clinic Medical Assistant Apprentice - Full Time (40 hours/week)](https://jobs.smartrecruiters.com/KittitasValleyHealthcare/744000164395754-clinic-medical-assistant-apprentice-full-time-40-hours-week-) | Ellensburg, WA, us | $20.16 to $30.56/hour | 2026-12-01 |  |
+| Munson Healthcare | [Medical Assistant Apprenticeship - Cedarwood Internal Medicine](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017135046-medical-assistant-apprenticeship-cedarwood-internal-medicine) | Traverse City, Michigan, us | $17.01 to $17.26/hour | 2026-12-01 |  |
+| UnitedHealth Group | [Clinical Remediation Nurse Intern](https://careers.unitedhealthgroup.com/job/eden-prairie/clinical-remediation-nurse-intern/34088/104002115696) | Eden Prairie, Minnesota | $18 to $24/hour | 2026-12-01 | no visa sponsorship |
+| UTMB Health | [Medication Aide Student Trainee - Skyview Unit](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2605478&lang=en) | United States-Texas-Rusk | $16.25/hour | 2026-12-01 | clearance |
+| Veterinary Emergency Group (VEG) | [Veterinary Technician Student Externship - Santa Clarita, CA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6274036004?gh_jid=6274036004) | Santa Clarita, California, United States |  | 2026-12-01 |  |
 | Children's Health (Dallas) | [Patient Care Technician Apprentice](https://jobsearch.childrens.com/us/en/job/34167) | Dallas, TX, US |  | 2026-11-30 |  |
 | T and N Services and Solutions | [Practicums and Internships (Winter-Spring Term)](https://tandnservicesandsolutions.bamboohr.com/careers/57) · Winter | Washington, District of Columbia, United States |  | 2026-11-30 |  |
 | Crossroads Health | [Clinical Intern-Master's Level](https://job-boards.greenhouse.io/crossroadshealth/jobs/8786253002) | Mentor, Ohio |  | 2026-11-30 |  |
@@ -218,7 +229,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1110689) | 2600 ELIDA RD, Lima, Ohio,United States | $20 to $23.75/hour | 2026-11-20 |  |
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1109785) | 1127 N. BRIDGE STREET, Elkin, North Carolina,United States | $30 to $42/hour | 2026-11-20 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1110496) | 59 GEORGE ST., Charleston, South Carolina,United States | $20 to $23.75/hour | 2026-11-20 |  |
-| Milliman | [Actuarial Intern - Spring 2027 - Philadelphia (Remote) Health](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=be45e890-9f5b-4fe4-852d-7841c4b5ef5f) · Spring 2027 | Berwyn, PA, USA (remote) | $21 to $46/hour | 2026-11-20 | no visa sponsorship |
 | UTMB Health | [Certified Nursing Assistant (CNA) Apprenticeship Program](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2607075&lang=en) | United States-Texas-Galveston; United States-Texas-League City, United | $15/hour | 2026-11-20 |  |
 | Ascension | [Nursing Intern](https://jobs.ascension.org/us/en/job/32262) | Franklin, WI, US |  | 2026-11-20 |  |
 | Ascension | [Youth Apprentice Certified Nursing Assistant](https://jobs.ascension.org/us/en/job/32261) | Franklin, WI, US |  | 2026-11-20 |  |
@@ -746,13 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | University Health (San Antonio) | [Student Nurse Intern PRN](https://careers.universityhealth.com/job/san-antonio/student-nurse-intern-prn/43277/64871768320) | San Antonio, TX |  | 2026-11-14 |  |
 | University Health (San Antonio) | [Student Nurse Intern PRN](https://careers.universityhealth.com/job/san-antonio/student-nurse-intern-prn/43277/64871768560) | San Antonio, TX |  | 2026-11-14 |  |
 | Ascension | [Intern Imaging](https://jobs.ascension.org/us/en/job/30447) | Evansville, IN, US |  | 2026-11-13 |  |
-| Tri-County Therapy | [Therapy Center Internship](https://tct.bamboohr.com/careers/398) | Ladson, South Carolina, United States |  | 2026-11-13 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1103424) | 4166 S STAPLES ST, Corpus Christi, Texas,United States | $20 to $23.75/hour | 2026-11-13 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1103427) | 1400 24TH AVE NW, Norman, Oklahoma,United States | $20 to $23.75/hour | 2026-11-13 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1103416) | 7301 HILLSIDE RD., Amarillo, Texas,United States | $20 to $23.75/hour | 2026-11-13 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102777) | 3401 JOE BATTLE BLVD., El Paso, Texas,United States | $20 to $23.75/hour | 2026-11-13 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102947) | 1780 LEE TREVINO, El Paso, Texas,United States | $20 to $23.75/hour | 2026-11-13 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102780) | 150 WATERLOO COMMONS DR., Waterloo, Illinois,United States | $20 to $23.75/hour | 2026-11-13 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102722) | 10070 GRAVOIS RD., Affton, Missouri,United States | $20 to $23.75/hour | 2026-11-13 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102717) | 8650 BIG BEND BLVD., Webster Groves, Missouri,United States | $20 to $23.75/hour | 2026-11-13 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1102735) | 60 HAMPTON VILLAGE PLAZA, St. Louis, Missouri,United States | $20 to $23.75/hour | 2026-11-13 |  |

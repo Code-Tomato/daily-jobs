@@ -1,11 +1,28 @@
 # Internships and co-ops: Skilled trades, service and retail
 
-591 open, newest first (by the date the scraper first saw them), updated 2026-11-30.
+593 open, newest first (by the date the scraper first saw them), updated 2026-12-01.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| CenterPoint Energy | [LCL702 Meter Specialist Apprentice](https://careers.centerpointenergy.com/job/Evansville-LCL702-Meter-Specialist-Apprentice-IN-47711/1454553900/) | Evansville, IN, US |  | 2026-12-01 |  |
+| Enbridge | [Field Metering Services (FMS) Apprentice UWUA Local G-555](https://enbridge.wd3.myworkdayjobs.com/enbridge_careers/job/Cleveland-OH-USA/Field-Metering-Services--FMS--Apprentice-UWUA-Local-G-555_73644-1) | Cleveland, OH, USA |  | 2026-12-01 |  |
+| Ericsson | [Networks CNS Intern](https://jobs.ericsson.com/careers/job/563121777071349) · Summer 2027 | Plano, TX, US |  | 2026-12-01 | no visa sponsorship |
+| GlobalFoundries | [Litho Maintenance Technician Apprenticeship Nights](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Litho-Maintenance-Technician-Apprenticeship-Nights_JR-2606581) | USA - New York - Malta | $36,200 to $59,200 | 2026-12-01 |  |
+| GlobalFoundries | [Maintenance Technician Apprenticeship-Day Shift](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Maintenance-Technician-Apprenticeship-Day-Shift_JR-2606422) | USA - New York - Malta | $36,200 to $59,200 | 2026-12-01 |  |
+| Kroger | [Summer 2027 Store Management/Leadership Essentials Intern - Houston, TX](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/257479) · Summer 2027 | Houston, TX, United States |  | 2026-12-01 |  |
+| Kroger | [Summer 2027 Store Management/Leadership Essentials Intern - Cincinnati, OH](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/257500) · Summer 2027 | Cincinnati, OH, United States |  | 2026-12-01 |  |
+| Kroger | [Summer 2027 Store Management/Leadership Essentials Intern - Dillons Stores](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/257695) · Summer 2027 | Hutchinson, KS, United States |  | 2026-12-01 |  |
+| Loenbro | [Apprentice Electrician](https://job-boards.greenhouse.io/loenbro/jobs/4527189009) | Thompson Falls, Montana, United States |  | 2026-12-01 |  |
+| Loenbro | [Apprentice Electrician](https://job-boards.greenhouse.io/loenbro/jobs/4517779009) | Douglas, GA |  | 2026-12-01 |  |
+| Mission Critical Group | [Electrician Apprentice](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017129136-electrician-apprentice) | Nampa, Idaho, us |  | 2026-12-01 |  |
+| RR Donnelley | [Digital Press Operator Apprentice 1st shift](https://jobs.smartrecruiters.com/RRDonnelley/744000164351195-digital-press-operator-apprentice-1st-shift) | Cudahy, WI, us | $20 to $26/hour | 2026-12-01 |  |
+| RR Donnelley | [Apprentice - Bindery](https://jobs.smartrecruiters.com/RRDonnelley/744000164341323-apprentice-bindery) | Pittsburgh, PA, us | $18/hour | 2026-12-01 |  |
+| STUDS | [Apprentice Piercer (Full Time)](https://job-boards.greenhouse.io/studsinc/jobs/6273853004) | 2855 Stevens Creek Blvd. Suite 1343 Santa Clara, CA 95050 | $19 to $24/hour | 2026-12-01 |  |
+| WM (Waste Management) | [Apprentice Driver - Residential](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356574) | Fort Walton Beach, FL, United States |  | 2026-12-01 |  |
+| Loenbro | [Apprentice Electrician](https://job-boards.greenhouse.io/loenbro/jobs/4503309009) | Centennial, CO | $20 to $33/hour | 2026-12-01 |  |
+| Entergy | [Relay Apprentice 4TH - Relay Technician](https://jobs.entergy.com/job/Scott-Relay-Apprentice-4TH-Relay-Technician-Loui/1454336400/) | Scott, Louisiana, United States |  | 2026-12-01 |  |
 | STUDS | [Apprentice Piercer (Full Time)](https://job-boards.greenhouse.io/studsinc/jobs/6273051004) | 346-B King Street Charleston, SC 29401 | $19 to $24/hour | 2026-11-30 |  |
 | USA Mechanical & Energy Services | [Sheet Metal Apprentice](https://job-boards.greenhouse.io/usamechasp/jobs/5466916008) | Manchester, CT |  | 2026-11-30 |  |
 | USA Mechanical & Energy Services | [Sheet Metal Apprentice](https://job-boards.greenhouse.io/usamechasp/jobs/5466920008) | Enfield, CT |  | 2026-11-30 |  |
@@ -22,8 +39,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | GlobalFoundries | [Pumps, Chiller, Scrubber Maintenance Technician Apprentice](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Pumps--Chiller--Scrubber-Maintenance-Technician-Apprentice_JR-2606118) | USA - New York - Malta | $36,200 to $59,200 | 2026-11-26 |  |
 | Guild Garage Group | [Garage Door - Install Technician/ Apprentice](https://job-boards.greenhouse.io/guildgaragegroup/jobs/4519345009) | Pelham, Alabama, United States | $17 to $19/hour | 2026-11-26 |  |
 | Harvard University | [Arboretum Apprentice](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017095884-arboretum-apprentice) | Boston, MA, us | $25.75/hour | 2026-11-26 | no visa sponsorship |
-| Kelso Building Services | [Apprentice Electrician - BAS Installations](https://kelsobuildingservices.com/careers/?gh_jid=5494721008) | Phoenix, AZ | $35/hour | 2026-11-26 |  |
-| Kelso Building Services | [Apprentice Electrician - BAS Installations](https://kelsobuildingservices.com/careers/?gh_jid=5494734008) | Salt Lake City, UT | $35/hour | 2026-11-26 |  |
 | D1A | [Integrated Production Apprentice](https://d1a.pinpointhq.com/en/postings/ea9e430a-0408-46a6-9361-06aa9b8c856b) | New York, New York |  | 2026-11-26 | no visa sponsorship |
 | D1A | [Integrated Production Apprentice](https://d1a.pinpointhq.com/en/postings/be031039-25c0-4e56-8a2f-2936668a37db) | Los Angeles, California |  | 2026-11-26 | no visa sponsorship |
 | Lunar Outpost | [Crew Systems Intern - Summer 2027](https://lunaroutpost.bamboohr.com/careers/419) · Summer 2027 | Golden, Colorado, United States |  | 2026-11-25 |  |
@@ -35,19 +50,17 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | M Booth | [Winter Intern, FAM (Food, Fitness and More)](https://job-boards.greenhouse.io/mbooth/jobs/8961327002) · Winter 2027 | New York, NY | $17/hour | 2026-11-25 |  |
 | Skilled Trades Partners | [Licensed/Apprentice - Sheetmetal Worker](https://skilled-trades-partners.breezy.hr/p/82ef705f5319-licensed-apprentice-sheetmetal-worker) | Fall River, MA | $20 to $40/hour | 2026-11-25 |  |
 | WM (Waste Management) | [Apprentice, Driver, Residential](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356328) | Rochester, NY, United States | $21.75/hour | 2026-11-25 |  |
-| WM (Waste Management) | [Apprentice Driver](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356410) | Hernando, FL, United States |  | 2026-11-25 |  |
 | Xcel Energy | [Gas Technician Apprentice - Hudson, WI](https://xcelenergy.wd1.myworkdayjobs.com/External/job/Hudson-WI-54016/Gas-Technician-Apprentice---Hudson--WI_JR117632-1) | Hudson, WI, 54016 | $31.52 to $52.53/hour | 2026-11-25 |  |
 | Yellowstone Local | [Apprentice Plumber](https://jobs.yellowstonelocal.com/o/apprentice-plumber-25) | Northbrook, IL, US | $20/hour | 2026-11-25 |  |
+| WM (Waste Management) | [Residential Driver Apprentice](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356349) | Naples, FL, United States | $20/hour | 2026-11-24 |  |
 | Fermilab | [Cryo Technician Apprentice](https://fermilab.wd5.myworkdayjobs.com/FermilabCareers/job/Batavia/Cryo-Technician-Apprenctice_R_010202) | Batavia | $23.90 to $29.15/hour | 2026-11-24 |  |
 | Veolia Environnement SA | [Assemblies Engineering intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163376109-assemblies-engineering-intern) | Minnetonka, MN, us | $20 to $25/hour | 2026-11-24 | no visa sponsorship |
 | AEP | [Lineman Intern](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Tulsa-OK/Lineman-Intern_R21098) | Tulsa, OK |  | 2026-11-24 |  |
 | Black & Veatch | [Engineering Technician Intern (Ann Arbor)](https://careers.bv.com/job/Ann-Arbor-Engineering-Technician-Intern-%28Ann-Arbor%29-MI-48103/1459815333/) | Ann Arbor, MI, US |  | 2026-11-24 |  |
-| Chipotle | [Apprentice Hourly](https://chipotle.wd5.myworkdayjobs.com/ChipotleCareers/job/2825---East-Meadow/Apprentice-Hourly_JR-2026-01496741) | 2825 - East Meadow | $21 to $23.36/hour | 2026-11-24 |  |
 | Entegris | [Set Up Technician Apprentice](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Rockrimmon-Colorado-Springs-CO/Set-Up-Technician-Apprentice_REQ-16139) | Rockrimmon, Colorado Springs, CO | $20 to $22/hour | 2026-11-24 |  |
 | Microchip | [Intern-Equipment Technician](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/OR---Gresham/Intern-Equipment-Technician_R4577-26) | OR - Gresham |  | 2026-11-24 | no visa sponsorship |
 | New Life Ranch | [Maintenance Apprentice](https://ats.rippling.com/new-life-ranch/jobs/649101b4-5925-46da-b39d-01792da8a417) | Colcord, OK |  | 2026-11-24 |  |
 | Voltify | [Intern - Technician](https://voltify.breezy.hr/p/0f61bc758f67-intern-technician) | Cerritos, CA |  | 2026-11-24 |  |
-| WM (Waste Management) | [Residential Driver Apprentice](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356349) | Naples, FL, United States | $20/hour | 2026-11-24 |  |
 | Xcel Energy | [Apprentice Lineman](https://xcelenergy.wd1.myworkdayjobs.com/External/job/White-Bear-Lake-MN-55110/Apprentice-Lineman_JR117747-1) | White Bear Lake, MN, 55110 | $37 to $67.27/hour | 2026-11-24 |  |
 | EquipmentShare | [Heavy Equipment Technician (Mechanic) Apprentice](https://www.equipmentshare.com/careers/openings/?gh_jid=8397114) | St. Louis, MO |  | 2026-11-24 |  |
 | National Housing Trust | [Food Pantry Youth Apprentice](https://nhtinc.bamboohr.com/careers/101) | Washington, District of Columbia, United States | $22.50/hour | 2026-11-24 |  |
@@ -56,15 +69,12 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | AEP | [Lineman Intern](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Chickasha-OK/Lineman-Intern_R21101) | Chickasha, OK |  | 2026-11-21 |  |
 | Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-188843) | Savannah, Georgia, United States of America |  | 2026-11-21 |  |
 | Acds | [CNC Fabricators - Intern and Apprenticeship](https://jobs.lever.co/acds/773de45d-ff76-49bc-821a-34009327a68f) | Bentonville, AR | $15/hour | 2026-11-21 |  |
-| AMD | [Spring/Summer 2027 Masters Server Power Management Engineering Co-Op](https://careers.amd.com/careers-home/jobs/89816) · Summer 2027 | Austin, Texas |  | 2026-11-21 | no visa sponsorship |
 | Continental Group Sector ContiTech | [Intern - Maintenance Technician](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000162802510-intern-maintenance-technician) | Norfolk, Nebraska, us |  | 2026-11-21 | no visa sponsorship |
 | Lighting Maintenance Inc | [Apprentice](https://lightingmaintenance.bamboohr.com/careers/390) | Harmans, Maryland, United States | $20 to $27/hour | 2026-11-21 |  |
 | Loenbro | [Apprentice Electrician](https://job-boards.greenhouse.io/loenbro/jobs/4517681009) | Huntsville, AL |  | 2026-11-21 |  |
 | Rockwell Automation | [Co-op, Process Standardization & Delivery Automation (LCS)](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Co-op--Process-Standardization---Delivery-Automation--LCS-_R26-5072-1) | Mayfield Heights, Ohio, United States |  | 2026-11-21 | no visa sponsorship |
 | The San Francisco Standard | [Food Reporter Intern](https://the-san-francisco-standard.breezy.hr/p/90936cf8bc07-food-reporter-intern) | San Francisco, CA |  | 2026-11-21 |  |
 | Xcel Energy | [Control Room Operator B - Apprentice](https://xcelenergy.wd1.myworkdayjobs.com/External/job/Hobbs-NM-88241/Control-Room-Operator-B---Apprentice_JR116660-1) | Hobbs, NM, 88241 | $31.33/hour | 2026-11-21 | clearance |
-| Service Corporation International | [Funeral Director Apprentice](https://sci.wd5.myworkdayjobs.com/SCI/job/KY---Louisville/Funeral-Director-Apprentice_Req169367) | KY - Louisville |  | 2026-11-21 |  |
-| UPS | [PT Mechanic Apprentice](https://www.jobs-ups.com/us/en/job/R26041956) | HODGKINS, Illinois, United States of America | $24.10/hour | 2026-11-21 |  |
 | Black & Veatch | [Engineering Technician Intern](https://careers.bv.com/job/Overland-Park-Engineering-Technician-Intern-KS-66062/1458571333/) | Overland Park, KS, US |  | 2026-11-21 |  |
 | Mom's Meals | [Continuous Improvement Intern](https://jobs.lever.co/momsmeals/387195a3-2584-4a0a-8b7a-1af4d9f1800f) | Conyers, GA |  | 2026-11-21 |  |
 | Service Corporation International | [Funeral Director Apprentice](https://sci.wd5.myworkdayjobs.com/SCI/job/NC---Cary/Funeral-Director-Apprentice_Req169276) | NC - Cary |  | 2026-11-21 |  |
@@ -103,15 +113,13 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | GITAI | [Startup Operator Apprentice, Intern / Co-op](https://job-boards.greenhouse.io/gitai/jobs/5377123008) | Los Angeles, California, United States | $22 to $25/hour | 2026-11-18 | no visa sponsorship, US citizens/persons only |
 | Anduril Industries | [2027 Industrial Equipment Maintenance Intern](https://boards.greenhouse.io/andurilindustries/jobs/5289632007?gh_jid=5289632007) · Summer 2027 | Ashville, Ohio, United States | $28 to $40/hour | 2026-11-17 | US citizens/persons only |
 | RR Donnelley | [Digital Press Operator Apprentice 3rd Shift](https://jobs.smartrecruiters.com/RRDonnelley/744000161908084-digital-press-operator-apprentice-3rd-shift) | Cudahy, WI, us | $20 to $26/hour | 2026-11-17 |  |
-| Loenbro | [Apprentice Electrician](https://job-boards.greenhouse.io/loenbro/jobs/4471783009) | Red Oak, TX |  | 2026-11-17 |  |
 | Entergy | [Apprentice 1st Step - 4th Step](https://jobs.entergy.com/job/Huntsville-Apprentice-1st-Step-4th-Step-Texa/1449440900/) | Huntsville, Texas, United States |  | 2026-11-17 |  |
 | STUDS | [Apprentice Piercer](https://job-boards.greenhouse.io/studsinc/jobs/6252252004) | 91 Newbury St Boston, MA 02116 | $19 to $24/hour | 2026-11-16 |  |
-| Chipotle | [Apprentice Hourly](https://chipotle.wd5.myworkdayjobs.com/ChipotleCareers/job/5247---Claremont/Apprentice-Hourly_JR-2026-01479764) | 5247 - Claremont |  | 2026-11-15 |  |
 | California Closets | [Installation Technician - Apprentice](https://jobs.smartrecruiters.com/CaliforniaClosets/744000161542879-installation-technician-apprentice) | Brisbane, CA, us | $30/hour | 2026-11-14 |  |
 | David Zwirner | [Bookstore/Publishing Intern](https://job-boards.greenhouse.io/davidzwirnergallery/jobs/5295136007) | New York, NY | $17/hour | 2026-11-14 |  |
 | STUDS | [Apprentice Piercer](https://job-boards.greenhouse.io/studsinc/jobs/6261092004) | 125 North Garden, # N125 Bloomington, MN. 55425 | $19 to $24/hour | 2026-11-14 |  |
 | Entergy | [Apprentice 1st Year - Journeyman Lineman](https://jobs.entergy.com/job/Port-Allen-Apprentice-1st-Year-Journeyman-Lineman-Loui/1450598000/) | Port Allen, Louisiana, United States |  | 2026-11-14 |  |
-| Intuitive Machines | [Assembly Integration & Test Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=575567&lang=en_US) · Summer 2027 | Houston, TX, US |  | 2026-11-13 |  |
+| Intuitive Machines | [Assembly Integration & Test Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=575567&lang=en_US) · Summer 2027 | Houston, TX, US |  | 2026-11-13 | no visa sponsorship |
 | Forbes Bros. Group of Companies | [Apprentice Lineman - Substation](https://job-boards.greenhouse.io/forbesbrosgroupofcompanies/jobs/4505113009) | Georgetown, SC | $22 to $48/hour | 2026-11-13 |  |
 | The Service Company | [Diesel Technician Apprentice](https://truckserviceco.bamboohr.com/careers/81) | Columbus, Ohio, United States |  | 2026-11-13 |  |
 | WM (Waste Management) | [Apprentice Driver - Home Daily, 401K, PTO](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355744) | Burnsville, MN, United States | $24.50/hour | 2026-11-13 |  |
@@ -140,7 +148,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Service Corporation International | [Funeral Director Apprentice](https://sci.wd5.myworkdayjobs.com/SCI/job/TX---Colleyville/Funeral-Director-Apprentice_Req168933) | TX - Colleyville |  | 2026-11-10 |  |
 | Suburban Enterprises | [Apprentice Electrician](https://suburbanenterprises.bamboohr.com/careers/348) | Appleton, Wisconsin, United States |  | 2026-11-10 |  |
 | Xcel Energy | [Plant Attendant Apprentice - French Island Plant - La Crosse, WI](https://xcelenergy.wd1.myworkdayjobs.com/External/job/La-Crosse-WI-54601/Plant-Attendant-Apprentice---French-Island-Plant---La-Crosse--WI_JR117599-1) | La Crosse, WI, 54601 | $28.05/hour | 2026-11-10 |  |
-| Loenbro | [Apprentice Electrician](https://job-boards.greenhouse.io/loenbro/jobs/4463297009) | Red Oak, TX |  | 2026-11-10 |  |
 | Skilled Trades of West Alabama | [Jumpstart - pre-apprenticeship (30)](https://skilledtradesofwestalabama.bamboohr.com/careers/72) | Tuscaloosa, Alabama, United States |  | 2026-11-10 |  |
 | Galaxy Service Partners | [Door Technician Apprentice](https://job-boards.greenhouse.io/galaxyservicepartners/jobs/4485731009) | Plover, WI | $22 to $28/hour | 2026-11-09 |  |
 | Galaxy Service Partners | [Door Technician Apprentice](https://job-boards.greenhouse.io/galaxyservicepartners/jobs/4485733009) | New Berlin, WI | $22 to $28/hour | 2026-11-09 |  |
@@ -259,7 +266,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Ces | [Apprentice Residential Electrician - Custom Homes](https://careers.in-charge-electric.com/en/postings/ef52fa2e-8213-41d1-8cbf-21dd9739d988) | Dripping Springs, Texas |  | 2026-11-05 |  |
 | Ces | [Apprentice Residential Electrician - Custom Homes](https://careers.in-charge-electric.com/en/postings/30ca9bb9-5dab-47fe-81a4-0669d9d6e838) | Schertz, Texas |  | 2026-11-05 |  |
 | Ces | [Apprentice Residential Electrician - Custom Homes](https://careers.in-charge-electric.com/en/postings/d253de44-2ac4-4061-88d1-08e434358c79) | Round Rock, Texas |  | 2026-11-05 |  |
-| Titan Electric | [Commercial Apprentice Electrician](https://jobs.lever.co/titanelectric-ga/b5ba89be-76db-42af-9b43-56f4cd36a936) | Dallas, Texas |  | 2026-11-05 |  |
 | Upchurch | [Apprentice Plumber](https://jobs.ashbyhq.com/upchurch/1bcc1fa6-244d-4452-abbf-786d4cdd647a) | Arlington, Texas |  | 2026-11-04 |  |
 | Streib Company | [Apprentice Electrician – Pre-Hire Candidate Pool](https://streib-company.breezy.hr/p/1c9378b02bc1-apprentice-electrician-pre-hire-candidate-pool) | St. Louis, MO |  | 2026-11-04 |  |
 | Avanath | [Maintenance Apprentice](https://job-boards.greenhouse.io/communitymanager/jobs/5284474007) | 16145 NW Spartan Way, Portland, OR 97229 | $22 to $24/hour | 2026-11-04 |  |
@@ -267,7 +273,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Rinvio | [Apprentice / Journeyman Electricians](https://rinvio.breezy.hr/p/ea7bc0182a91-apprentice-journeyman-electricians) | Midland/Odessa, TX | $27 to $40/hour | 2026-11-04 |  |
 | Service Corporation International | [Funeral Director Apprentice](https://sci.wd5.myworkdayjobs.com/SCI/job/KS---Kansas-City/Funeral-Director-Apprentice_Req168410) | KS - Kansas City |  | 2026-11-04 |  |
 | Tread Athletics | [Biomechanics Internship](https://tread-athletics.breezy.hr/p/91ad6bd77b55-biomechanics-internship) | Charlotte, NC (hybrid) |  | 2026-11-04 |  |
-| Loenbro | [Apprentice Electrician](https://job-boards.greenhouse.io/loenbro/jobs/4472673009) | Leander, TX |  | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer](https://job-boards.greenhouse.io/studsinc/jobs/6238114004) | One Garden State Plaza Parkway, Space # 2155 Paramus, NJ 07652 | $19 to $24/hour | 2026-11-04 |  |
 | ABF Security | [Installation Technician - Apprenticeship Opportunity!](https://ats.rippling.com/abf-security/jobs/aea74cb2-16a9-44db-bfce-66b2af83d79b) | Fenton, MO | $20 to $32/hour | 2026-11-04 |  |
 | Syngenta Group | [Maintenance Engineering Co-op](https://jobs.smartrecruiters.com/SyngentaGroup/744000157521798-maintenance-engineering-co-op) | St. Gabriel, LOUISIANA, us | $20 to $45/hour | 2026-11-04 |  |
@@ -316,9 +321,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Bill Howe Plumbing, Inc. | [Lining Apprentice](https://ats.rippling.com/bill-howe-careers/jobs/b9ef6161-c9fc-4b61-a16a-7e38dc817d53) | San Diego, CA |  | 2026-11-04 |  |
 | Anton Paar | [Apprenticeship - Working Trial 2027](https://jobs.smartrecruiters.com/AntonPaar1/744000148562099-apprenticeship-working-trial-2027) | Ashland - Virginia, VA, us |  | 2026-11-04 |  |
 | Fortis Fire & Safety | [Inspector Apprentice](https://job-boards.greenhouse.io/fortisfiresafety/jobs/4399473009) | Boynton Beach, FL |  | 2026-11-04 |  |
+| Hydrite | [Technical Service Intern - Food & Dairy](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8186648) · Summer 2027 | Lubbock, TX |  | 2026-11-04 |  |
 | Hydrite | [Technical Service Intern - Food & Dairy](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8186652) · Summer 2027 | Dodge City, KS |  | 2026-11-04 |  |
 | Hydrite | [Technical Service Intern - Food & Dairy](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8186685) · Summer 2027 | Boise, ID |  | 2026-11-04 |  |
-| Hydrite | [Technical Service Intern - Food & Dairy](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8186648) · Summer 2027 | Lubbock, TX |  | 2026-11-04 |  |
 | Syska Hennessy Group | [Plumbing Engineering Summer Intern](https://job-boards.greenhouse.io/syskahennessy/jobs/8175610) · Summer | Los Angeles, CA | $24 to $27/hour | 2026-11-04 |  |
 | Syska Hennessy Group | [Plumbing Engineering Summer Intern](https://job-boards.greenhouse.io/syskahennessy/jobs/8177422) · Summer | Chicago, IL | $23 to $27/hour | 2026-11-04 |  |
 | Murgado Automotive Group | [Apprentice / Express Technician - Audi Stuart!](https://jobs.lever.co/murgadoautomotive/02aad680-5d20-4a27-8f4b-f4e6d26fdf6e) | Stuart, FL | $18/hour | 2026-11-04 |  |
@@ -377,8 +382,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CS Erickson | [Electrician (Apprentice - All levels)](https://ats.rippling.com/cs-erickson-careers/jobs/6a7647c5-2c8b-4517-af22-d883529b2cba) | Commerce, TX |  | 2026-11-04 |  |
 | Westgate Resorts | [Bartender Apprentice](https://jobs.smartrecruiters.com/WestgateResorts/744000107610405-bartender-apprentice) | Las Vegas, NV, us |  | 2026-11-04 |  |
 | RE/SPEC Inc. | [Student Engineering Intern - Cavern Geomechanics](https://jobs.smartrecruiters.com/RESPECInc/744000107082695-student-engineering-intern-cavern-geomechanics) | Rapid City, SD, us |  | 2026-11-04 |  |
-| STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739940004) | Venice, CA | $18 to $24/hour | 2026-11-04 |  |
-| STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739920004) | Miami, FL | $18 to $24/hour | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739896004) | Austin, TX | $18 to $24/hour | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739901004) | Cambridge, MA | $18 to $24/hour | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739902004) | Canoga Park, CA | $18 to $24/hour | 2026-11-04 |  |
@@ -386,12 +389,14 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739912004) | Irvine, CA | $18 to $24/hour | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739914004) | Las Vegas, NV | $18 to $24/hour | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739915004) | Los Angeles, CA | $18 to $24/hour | 2026-11-04 |  |
+| STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739920004) | Miami, FL | $18 to $24/hour | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739921004) | Nashville, TN | $18 to $24/hour | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739924004) | New Orleans, LA | $18 to $24/hour | 2026-11-04 |  |
-| STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739930004) | Roseville, CA | $18 to $24/hour | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739932004) | Santa Clara, CA | $18 to $24/hour | 2026-11-04 |  |
+| STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739930004) | Roseville, CA | $18 to $24/hour | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739933004) | Seattle, WA | $18 to $24/hour | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739939004) | Tysons, VA | $18 to $24/hour | 2026-11-04 |  |
+| STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739940004) | Venice, CA | $18 to $24/hour | 2026-11-04 |  |
 | Jobs for Humanity | [AWS I2PA Pre-Apprenticeship - Bristol, PA](https://jobs.smartrecruiters.com/JobsForHumanity/744000098789015-aws-i2pa-pre-apprenticeship-bristol-pa) | Bristol, PENNSYLVANIA, us | $20/hour | 2026-11-04 |  |
 | Jobs for Humanity | [AWS I2PA Pre-Apprenticeship - Hamlet, NC](https://jobs.smartrecruiters.com/JobsForHumanity/744000098788975-aws-i2pa-pre-apprenticeship-hamlet-nc) | Hamlet, North Carolina, us | $20/hour | 2026-11-04 |  |
 | ABW Appliances | [Appliance Repair Apprentice](https://ats.rippling.com/abw-appliances/jobs/6972b05f-4b5d-4712-9bad-978da15cdc3d) | Silver Spring, MD | $19.20/hour | 2026-11-04 |  |
@@ -424,12 +429,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | WM (Waste Management) | [Driver Apprentice - Home Daily, 401K Match, PTO](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2351927) | St. Louis, MO, United States | $20/hour | 2026-10-30 |  |
 | Siemens | [Fire Alarm Systems Technician Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/527695) | Dallas - Texas - United States of America; Plano - Texas - United Stat | $22 to $24/hour | 2026-10-30 |  |
 | Entergy | [Apprentice 1st Step - Journeyman Lineman](https://jobs.entergy.com/job/Silsbee-Apprentice-1st-Step-Journeyman-Lineman-Texa/1444985200/) | Silsbee, Texas, United States |  | 2026-10-30 | no visa sponsorship |
-| WM (Waste Management) | [Apprentice Driver- Residential](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355308) | Port Charlotte, FL, United States | $18/hour | 2026-10-29 |  |
 | Fluor | [Technician I, Contracts Management - Summer Internship](https://careers.fluor.com/careers/job/1099556089994) · Summer | Houston, US-TX, United States | $43,000 to $66,000 | 2026-10-29 |  |
 | Entergy | [Apprentice](https://jobs.entergy.com/job/Hot-Springs-Apprentice-Arka/1444692200/) | Hot Springs, Arkansas, United States |  | 2026-10-29 | no visa sponsorship |
 | Entergy | [Apprentice](https://jobs.entergy.com/job/Little-Rock-Apprentice-Arka/1444699200/) | Little Rock, Arkansas, United States |  | 2026-10-29 | no visa sponsorship |
 | TikTok | [Food & Beverage Project Intern (TikTok Shop - US Operation) - 2026 Start](https://lifeattiktok.com/search/7701663223860070661) | Los Angeles, California, United States of America |  | 2026-10-29 |  |
-| WM (Waste Management) | [Apprentice, Driver](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355393) | Rochester, NH, United States |  | 2026-10-28 |  |
 | Constellation Energy | [Apprentice Plumber](https://jobs.constellationenergy.com/careers-home/jobs/140311) | Baltimore, Maryland | $20.41 to $27.22/hour | 2026-10-28 |  |
 | GlobalFoundries | [Technician Intern (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Technician-Intern--Summer-2027-_JR-2604633) · Summer 2027 | USA - Vermont - Essex Junction |  | 2026-10-28 |  |
 | Primoris | [UG Lineman Apprentice 1-8](https://prim.wd108.myworkdayjobs.com/Primoris/job/North-Carolina/UG-Lineman-Apprentice-1-8_JR103004) | North Carolina |  | 2026-10-27 |  |
@@ -476,6 +479,13 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Ericsson | [Networks EHS Intern](https://jobs.ericsson.com/careers/job/563121777071318) | Plano, TX, US |  | 2026-10-20 | no visa sponsorship |
 | Lowe's | [Store Optimization – MBA Internship – Summer 2027](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mooresville-NC-SSC-1999/Store-Optimization---Undergrad-Internship---Summer-2027_JR-02651672) · Summer 2027 | Mooresville, NC (SSC) 1999 |  | 2026-10-20 |  |
 | Service Corporation International | [Funeral Director Apprentice](https://sci.wd5.myworkdayjobs.com/SCI/job/NY---New-York/Funeral-Director-Apprentice_Req168143-1) | NY - New York | $30 to $35/hour | 2026-10-20 |  |
+| Chipotle | [Apprentice Hourly](https://chipotle.wd5.myworkdayjobs.com/ChipotleCareers/job/6185---Hutch/Apprentice-Hourly_JR-2026-01399828) | 6185 - Hutch |  | 2026-10-20 |  |
+| Chipotle | [Apprentice Hourly](https://chipotle.wd5.myworkdayjobs.com/ChipotleCareers/job/4547---North-Mankato/Apprentice-Hourly_JR-2026-01371117-1) | 4547 - North Mankato | $19.25 to $21.43/hour | 2026-10-20 |  |
+| Chipotle | [Apprentice Hourly](https://chipotle.wd5.myworkdayjobs.com/ChipotleCareers/job/5333---Lakeville-Heritage-Commons/Apprentice-Hourly_JR-2026-01364093) | 5333 - Lakeville Heritage Commons | $20.10 to $22.35/hour | 2026-10-20 |  |
+| Service Corporation International | [Funeral Director Apprentice](https://sci.wd5.myworkdayjobs.com/SCI/job/MI---Holland/Funeral-Director-Apprentice_Req167497) | MI - Holland |  | 2026-10-20 |  |
+| Service Corporation International | [Funeral Director Apprentice](https://sci.wd5.myworkdayjobs.com/SCI/job/TX---Carrollton/Funeral-Director-Apprentice_Req166735) | TX - Carrollton |  | 2026-10-20 |  |
+| Service Corporation International | [Funeral Director Apprentice](https://sci.wd5.myworkdayjobs.com/SCI/job/FL---Ormond-Beach/Funeral-Director-Apprentice_Req159252) | FL - Ormond Beach |  | 2026-10-20 |  |
+| Texas A&M AgriLife Research | [Non-Affiliated Student Technician](https://tamus.wd1.myworkdayjobs.com/AgriLife_Research_External/job/Dallas-TX/Non-Affiliated-Student-Technician_R-090173-1) | Dallas, TX |  | 2026-10-20 |  |
 | Fox Corporation | [Summer and Fall 2027 FOX Technology Internship Program - Live Sports Virtual Enhancement Operator](https://fox.wd1.myworkdayjobs.com/Domestic/job/USA---AZ---Tempe---2010-E-Centennial-Cir/Summer-and-Fall-2027-FOX-Technology-Internship-Program---Live-Sports-Virtual-Enhancement-Operator_R50033973) · Fall 2027 | USA - AZ - Tempe - 2010 E Centennial Cir (remote) | $20/hour | 2026-10-20 |  |
 | Flowserve | [Cryo Test Technician Apprentice](https://flowserve.wd1.myworkdayjobs.com/applied/job/Kingman-Arizona/Cryo-Test-Technician-Apprentice_R-21396) | Kingman, Arizona |  | 2026-10-20 |  |
 | ONEOK | [Field Mechanic Intern](https://oneok.wd1.myworkdayjobs.com/ONEOK/job/Watford-City-ND/Field-Mechanic-Intern_R8358-1) | Watford City, ND |  | 2026-10-20 |  |
@@ -519,21 +529,13 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | GlobalFoundries | [Maintenance Technician Apprenticeship](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Maintenance-Technician-Apprenticeship_JR-2602556-1) | USA - New York - Malta | $36,200 to $59,200 | 2026-10-20 |  |
 | GlobalFoundries | [Etch Maintenance Technician Apprentice (D Shift Nights)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Etch-Maintenance-Technician-Apprentice_JR-2605590) | USA - New York - Malta | $36,200 to $59,200 | 2026-10-20 |  |
 | Intel | [Facilities Technician Intern](https://intel.wd1.myworkdayjobs.com/External/job/US-New-Mexico-Albuquerque/Facilities-Technician-Intern_JR0286923) | US, New Mexico, Albuquerque | $62,098 to $62,102 | 2026-10-20 |  |
-| Chipotle | [Apprentice Hourly](https://chipotle.wd5.myworkdayjobs.com/ChipotleCareers/job/6185---Hutch/Apprentice-Hourly_JR-2026-01399828) | 6185 - Hutch |  | 2026-10-20 |  |
-| Chipotle | [Apprentice Hourly](https://chipotle.wd5.myworkdayjobs.com/ChipotleCareers/job/4547---North-Mankato/Apprentice-Hourly_JR-2026-01371117-1) | 4547 - North Mankato | $19.25 to $21.43/hour | 2026-10-20 |  |
-| Chipotle | [Apprentice Hourly](https://chipotle.wd5.myworkdayjobs.com/ChipotleCareers/job/5333---Lakeville-Heritage-Commons/Apprentice-Hourly_JR-2026-01364093) | 5333 - Lakeville Heritage Commons | $20.10 to $22.35/hour | 2026-10-20 |  |
 | Port Houston | [Apprentice Mechanic](https://porthouston.wd5.myworkdayjobs.com/External_Careers/job/La-Porte-TX/Apprentice-Mechanic_JR26_00125) | La Porte, TX |  | 2026-10-20 |  |
 | Port Houston | [Apprentice Crane Technician - Bayport](https://porthouston.wd5.myworkdayjobs.com/External_Careers/job/Seabrook-TX/Apprentice-Crane-Technician---Bayport_JR26_00173-1) | Seabrook, TX |  | 2026-10-20 |  |
 | Port Houston | [Apprentice Crane Technician - Bayport](https://porthouston.wd5.myworkdayjobs.com/External_Careers/job/Seabrook-TX/Apprentice-Crane-Technician---Bayport_JR26_00170-1) | Seabrook, TX |  | 2026-10-20 |  |
 | Port Houston | [Apprentice Crane Technician - Bayport](https://porthouston.wd5.myworkdayjobs.com/External_Careers/job/Seabrook-TX/Apprentice-Crane-Technician_JR26_00169-1) | Seabrook, TX |  | 2026-10-20 |  |
 | Port Houston | [Apprentice Crane Technician - Bayport](https://porthouston.wd5.myworkdayjobs.com/External_Careers/job/Seabrook-TX/Apprentice-Crane-Technician---Bayport_JR26_00171-1) | Seabrook, TX |  | 2026-10-20 |  |
 | Disney | [Retail Store Design Intern, Spring 2027](https://disney.wd5.myworkdayjobs.com/disneycareer/job/Kissimmee-FL-USA/Retail-Store-Design-Intern--Spring-2027_10160408-2) · Spring 2027 | Kissimmee, FL, USA | $23/hour | 2026-10-20 |  |
-| Service Corporation International | [Funeral Director Apprentice](https://sci.wd5.myworkdayjobs.com/SCI/job/MI---Holland/Funeral-Director-Apprentice_Req167497) | MI - Holland |  | 2026-10-20 |  |
-| Service Corporation International | [Funeral Director Apprentice](https://sci.wd5.myworkdayjobs.com/SCI/job/TX---Carrollton/Funeral-Director-Apprentice_Req166735) | TX - Carrollton |  | 2026-10-20 |  |
-| Service Corporation International | [Funeral Director Apprentice](https://sci.wd5.myworkdayjobs.com/SCI/job/FL---Ormond-Beach/Funeral-Director-Apprentice_Req159252) | FL - Ormond Beach |  | 2026-10-20 |  |
-| Texas A&M AgriLife Research | [Non-Affiliated Student Technician](https://tamus.wd1.myworkdayjobs.com/AgriLife_Research_External/job/Dallas-TX/Non-Affiliated-Student-Technician_R-090173-1) | Dallas, TX |  | 2026-10-20 |  |
 | Boston Scientific | [Cardiac Monitoring Technician - Apprenticeship](https://bostonscientific.eightfold.ai/careers/job/563602813819117) | Houston, TX, US |  | 2026-10-20 | no visa sponsorship |
-| Nintendo of America | [Intern - Retail Category Management](https://careers.nintendo.com/?gh_jid=4417163009) | Redmond, WA |  | 2026-10-20 | no visa sponsorship |
 | Waymo | [2027 Summer Intern, MS/PhD, Semantics](https://careers.withwaymo.com/jobs?gh_jid=8244128) · Summer 2027 | Mountain View, California, USA | $70 to $85/hour | 2026-10-20 |  |
 | Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-186208) | Bishopville, South Carolina, United States of America |  | 2026-10-20 |  |
 | Republic Services | [Diesel Technician Apprentice](https://jobs.republicservices.com/us/en/job/R-186235) | Ft Lauderdale, Florida, United States of America |  | 2026-10-20 |  |

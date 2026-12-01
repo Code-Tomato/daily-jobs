@@ -1,11 +1,18 @@
 # New grad and entry level: Product, program and project management
 
-275 open, newest first (by the date the scraper first saw them), updated 2026-11-30.
+278 open, newest first (by the date the scraper first saw them), updated 2026-12-01.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148646-project-manager) | New York City, NY, us |  | 2026-12-01 |  |
+| Vetcove | [Associate Product Manager](https://jobs.ashbyhq.com/Vetcove/326c20b9-b32d-4c2e-b142-52c2f031c903) | Remote | $70,000 | 2026-12-01 | no visa sponsorship |
+| Black & Veatch | [Project Manager - Water/Wastewater](https://careers.bv.com/job/Kansas-City-Project-Manager-WaterWastewater-MO-64101/1461959233/) | Kansas City, MO, US |  | 2026-12-01 |  |
+| PayPal | [Product Manager, Sales Technology](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Austin-Texas-United-States-of-America/Product-Manager--Sales-Technology_R0138555) | Austin, Texas, United States of America (hybrid) | $130,500 to $193,600 | 2026-12-01 | no visa sponsorship |
+| REXEL | [Project Manager](https://jobs.smartrecruiters.com/REXEL1/744000164329310-project-manager) | Sacramento, CA, us | $23 to $34/hour | 2026-12-01 |  |
+| Triumvirate Environmental | [Program Manager](https://job-boards.greenhouse.io/triumvirateenvironmental/jobs/4721288006) | Brighton, MI |  | 2026-12-01 | no visa sponsorship |
+| Quince | [Project Manager, Enterprise Merchandise](https://job-boards.greenhouse.io/quince/jobs/4780117008) | United States, Remote | $62,500 to $75,000 | 2026-12-01 |  |
 | City of New York | [Associate Project Manager - Technical Reviewer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119271-associate-project-manager-technical-reviewer) | Corona, NY, us |  | 2026-11-28 |  |
 | The Quality Group | [Category Product Lead (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5048588101) | Hamburg (hybrid) |  | 2026-11-26 |  |
 | The Quality Group GmbH | [Category Product Lead (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5048587101) | Hamburg (hybrid) |  | 2026-11-26 |  |
@@ -123,10 +130,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | AECOM | [Entry-Level Deputy Project Manager](https://jobs.smartrecruiters.com/AECOM2/744000157843708-entry-level-deputy-project-manager) | Philadelphia, PA, us |  | 2026-11-04 | no visa sponsorship |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464240008) | Olathe KS |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464229008) | Nashville TN |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464242008) | Omaha NE |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464243008) | Port St. Lucie FL |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464244008) | Atlanta GA |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464242008) | Omaha NE |  | 2026-11-04 |  |
 | ButterflyMX | [Implementation Project Manager (Hybrid)](https://jobs.ashbyhq.com/butterflymx/6da62dcb-ad9e-4de4-865a-14f80ec8d968) | NYC Headquarters (hybrid) | $75,000 to $85,000 | 2026-11-04 |  |
 | iCapital | [Product Manager - Analyst / Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8907186002) | Colorado Springs, Colorado, United States | $60,000 to $90,000 | 2026-11-04 |  |
 | Pleasant Valley Corporation | [Project Manager, Parking Lot Solutions](https://pleasant-valley-corporation.breezy.hr/p/ed5f415fafa0-project-manager-parking-lot-solutions) | Medina, OH |  | 2026-11-04 |  |
@@ -154,11 +161,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ARCO Companies | [Project Manager (New Grad 2026)](https://job-boards.greenhouse.io/arco/jobs/4434892009) | Fort Myers, FL, US |  | 2026-11-04 |  |
 | ARCO/Murray Construction Company | [Project Manager (New Grad 2026)](https://job-boards.greenhouse.io/amcc/jobs/4434957009) | Fort Myers, FL, US |  | 2026-11-04 |  |
 | Equus | [Program Manager, Supportive Services](https://jobs.smartrecruiters.com/Equus/744000153829979-program-manager-supportive-services-) | Providence, RI, us |  | 2026-11-04 |  |
-| impact.com | [Associate Product Manager (Contracting/Action Processing)](https://job-boards.greenhouse.io/impact/jobs/8871230002) | Seattle, WA | $85,000 to $95,000 | 2026-11-04 |  |
-| Rhoda AI | [Associate Engineering Product Manager- Robot Data Systems](https://jobs.ashbyhq.com/rhoda-ai/8646ec23-1900-409b-8d09-81d7e41fb5d7) | Sunnyvale, CA |  | 2026-11-04 |  |
 | ProSidian Consulting, LLC | [International Development Program/Project Manager (PILAB009)](https://jobs.smartrecruiters.com/prosidianconsulting/744000153376709-international-development-program-project-manager-pilab009-) | Washington, DC, us |  | 2026-11-04 |  |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990015852996-project-manager) | New York City, NY, us |  | 2026-11-04 |  |
-| Vetcove | [Associate Product Manager](https://jobs.ashbyhq.com/Vetcove/9dc89660-b474-479c-b3ee-51cd3d505d97) | Remote | $70,000 | 2026-11-04 | no visa sponsorship |
 | EliseAI | [Associate Product Manager / Housing](https://jobs.ashbyhq.com/EliseAI/f0c8d0af-8021-4a04-b0f9-de1baff48ee4) | New York City | $150,000 to $220,000 | 2026-11-04 |  |
 | AmeriPharma | [Product Manager I (On-site in Laguna Hills, CA)](https://ameripharma.bamboohr.com/careers/817) | Laguna Hills, California, United States |  | 2026-11-04 |  |
 | Garner Health | [Product Manager II](https://job-boards.greenhouse.io/garnerhealth/jobs/6200765004) | New York City, New York | $143,000 to $170,000 | 2026-11-04 | no visa sponsorship |
@@ -168,7 +172,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Watney | [Program Manager, Teleoperations](https://jobs.ashbyhq.com/watney/2fd3879c-4418-43ef-a8ca-831ab0ab948a) | San Francisco |  | 2026-11-04 |  |
 | Smartleaf | [Technical Product Manager](https://jobs.ashbyhq.com/smartleaf/f45b9ca9-55db-4c29-a8c5-2d4a9c704bd8) | Remote | $100,000 to $120,000 | 2026-11-04 | no visa sponsorship |
 | SunEnergy1 | [Assistant Project Manager – Scheduling](https://sunenergy1.breezy.hr/p/ee74fb6e3291-assistant-project-manager-scheduling) | Bethel, NC |  | 2026-11-04 |  |
-| IDMe University | [Associate Product Manager](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986694003) | Mountain View, CA |  | 2026-11-04 |  |
 | EliseAI | [Associate Product Manager / Housing](https://jobs.ashbyhq.com/EliseAI/85db5edc-d93e-4b7b-be46-3895046f1dab) | San Francisco | $150,000 to $220,000 | 2026-11-04 |  |
 | Eurofins | [Project Management Associate](https://jobs.smartrecruiters.com/Eurofins/744000146219840-project-management-associate) | Louisville, KY, us |  | 2026-11-04 |  |
 | Inizio Evoke | [Project Manager](https://www.inizioevoke.com/vacancy/inizioevoke/8159525?gh_jid=8159525) | New York, New York | $60,000 to $85,000 | 2026-11-04 |  |

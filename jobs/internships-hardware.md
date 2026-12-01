@@ -1,11 +1,21 @@
 # Internships and co-ops: Hardware, chips and embedded
 
-919 open, newest first (by the date the scraper first saw them), updated 2026-11-30. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+916 open, newest first (by the date the scraper first saw them), updated 2026-12-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Kiewit | [Substation Engineer Intern - Kiewit Power Engineering (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lenexa-Substation-Engineer-Intern-Kiewit-Power-Engineering-%28Summer-2027%29-KS/1426389700/) · Summer 2027 | Lenexa, KS, US |  | 2026-12-01 | no visa sponsorship |
+| AEP | [Electrical Engineering Intern - Summer 2027](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Electrical-Engineering-Intern---Columbus--OH-and-nearby-areas--Summer-2027_R20679) · Summer 2027 | Columbus, OH | $1,500/month | 2026-12-01 | no visa sponsorship |
+| Rambus | [System Validation Engineering Intern](https://careers-rambus.icims.com/jobs/23431/system-validation-engineering-intern/job) | San Jose, CA |  | 2026-12-01 |  |
+| Rockwell Automation | [Intern, Hardware Engineering (Power Motion)](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mequon-Wisconsin-United-States/PMB-Hardware-Engineering-Intern_R26-8346-2) | Mequon, Wisconsin, United States | $22 to $40/hour | 2026-12-01 | no visa sponsorship |
+| Trimble | [Firmware Engineering Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163) | US - OH, Dayton | $21.39 to $26.73/hour | 2026-12-01 |  |
+| Trimble | [Electrical Engineering Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Electrical-Engineering-Intern_R58162) | US - OH, Dayton | $21.39 to $26.73/hour | 2026-12-01 |  |
+| Worley | [Instrumentation and Controls Undergraduate Intern](https://jobs.worley.com/careers/job/1133916568049) | Monrovia, CA, US; Long Beach, CA, US | $25.49 to $37.49/hour | 2026-12-01 |  |
+| Ephemeris Net | [2027 Summer Electrical Engineering Internship](https://ats.rippling.com/ephemeris-net/jobs/84be7409-013d-4e4a-be1b-f76c781158f4) · Summer 2027 | Oakland, CA | $72,400 | 2026-12-01 |  |
+| Ephemeris Net | [2027 Summer Optical Engineering Internship](https://ats.rippling.com/ephemeris-net/jobs/9ec33054-2f9a-4093-adc2-d27a37ea6e96) · Summer 2027 | Oakland, CA | $72,400 | 2026-12-01 |  |
+| Impulse Space | [Avionics Test Engineering Intern (Summer 2027)](https://impulsespace.pinpointhq.com/en/postings/5d2a522e-a476-4245-b22a-23064642000e) · Summer 2027 | Redondo Beach, California |  | 2026-12-01 | US citizens/persons only |
 | CRW Engineering Group | [Electrical Engineering Intern](https://crwengineeringgroup.bamboohr.com/careers/98) · Summer 2027 | Anchorage, Alaska, United States |  | 2026-11-30 |  |
 | Wisler Plumbing, Heating, Cooling & Electric | [Electrical Install Apprentice](https://wislerplumbingandair.recruitee.com/o/electrical-install-apprentice) | Rocky Mount, VA, US |  | 2026-11-30 |  |
 | BETA Technologies Summer 2027 Internships | [Electrical, Battery & Propulsion Systems Internships - Summer 2027](https://job-boards.greenhouse.io/summer2027/jobs/4399919009) · Summer 2027 | South Burlington, Vermont, United States | $22 to $32/hour | 2026-11-30 |  |
@@ -58,11 +68,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Lucid Motors | [Power Electronics Control Engineer Intern, Summer 2027](https://lucidmotors.com/careers/search/5290949007?gh_jid=5290949007) · Summer 2027 | Newark, CA | $53 to $72/hour | 2026-11-21 |  |
 | Mission Critical Group | [2027 Summer Internship - Electrical Engineering](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990016997596-2027-summer-internship-electrical-engineering) · Summer 2027 | Harleysville, Pennsylvania, us |  | 2026-11-21 |  |
 | Morrison-Maierle | [Electrical Engineer Internship](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4516715009) | Bozeman, MT | $25 to $28/hour | 2026-11-21 |  |
+| Muon Space | [Harness Design Co-Op](https://job-boards.greenhouse.io/muonspace/jobs/5304452007) | San Jose, CA (hybrid) | $40 to $50/hour | 2026-11-21 | US citizens/persons only |
 | Nabors | [Intern - Controls Engineering (Performance Tools)](https://jobs.nabors.com/en/sites/nabors-careers/job/1002010) | Houston, TX, United States |  | 2026-11-21 |  |
 | Pacific Fusion | [Summer 2027 Controls Electrical Engineer Internship](https://job-boards.greenhouse.io/pacificfusion/jobs/4505719009) · Summer 2027 | San Leandro, CA | $30 to $48/hour | 2026-11-21 | US citizens/persons only |
 | Rockwell Automation | [Intern - Embedded Controls Engineering](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Orlando-Florida-United-States/Intern---Embedded-Controls-Engineering_R26-5043-2) | Orlando, Florida, United States | $22 to $32/hour | 2026-11-21 | no visa sponsorship |
 | ITAC | [Electrical Construction Intern](https://apply.workable.com/j/D7A3D2BE0F) | Chester, Virginia, United States |  | 2026-11-21 |  |
-| Sergeant's Electric | [Electrical Apprentice](https://job-boards.greenhouse.io/sergeantselectric/jobs/4251960009) | 1075 Innovation Ave, North Port, FL 34289 | $18 to $20/hour | 2026-11-21 |  |
 | Skyworks | [RF Application Summer/Fall Co-op](https://careers.skyworksinc.com/job/Woburn-RF-Application-SummerFall-Co-op-MA-01801/1452636200/) · Summer | Woburn, MA, US | $23 to $49/hour | 2026-11-21 |  |
 | Lam Research | [Summer 2027 - Process Engineering Intern - MS/PhD](https://careers.lamresearch.com/careers/job/1099557230250) · Summer 2027 | Albany, NY, US | $32 to $47/hour | 2026-11-20 |  |
 | Alcon | [2027 Summer/Fall Co-Op - Electrical Maintenance](https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Johns-Creek-Georgia/XMLNAME-2027-Spring-Summer-Co-Op---Electrical-Maintenance_R-2026-49820) · Summer 2027 | Johns Creek, Georgia |  | 2026-11-20 |  |
@@ -74,7 +84,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Samsung Research America Internship | [2027 Spring Intern, Memory Subsystem, SoC Architecture](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8949357002) · Spring 2027 | 665 Clyde Avenue, Mountain View, CA, USA | $44 to $63/hour | 2026-11-20 |  |
 | Scout Space | [Embedded Firmware Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/scoutspace/jobs/5489232008) · Summer 2027 | Reston, VA - Remote | $30/hour | 2026-11-20 | US citizens/persons only |
 | Texas Instruments | [Compute In-Memory System Engineer Intern](https://careers.ti.com/en/sites/CX_1/job/25016331) | Dallas, TX, United States |  | 2026-11-20 |  |
-| Texas Instruments | [Analog Design Eng Intern (GaN Device)](https://careers.ti.com/en/sites/CX_1/job/25020327) | Santa Clara, CA, United States |  | 2026-11-20 |  |
 | AEP | [Electrical Engineering Intern- Summer 2027](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Electrical-Engineering-Intern--Summer-2027_R20503) · Summer 2027 | Columbus, OH | $1,500/month | 2026-11-20 | no visa sponsorship |
 | Analog Devices | [Equipment Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Equipment-Engineering-Intern_R269551) | US, MA, Wilmington | $22 to $41/hour | 2026-11-20 |  |
 | Analog Devices | [Analog Design Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Analog-Design-Engineer-Intern_R269549) | US, CA, San Jose, Rio Robles | $22 to $41/hour | 2026-11-20 |  |
@@ -110,7 +119,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Black & Veatch | [Electrical Engineer Intern - Industrial Manufacturing](https://careers.bv.com/job/Atlanta-Electrical-Engineer-Intern-Industrial-Manufacturing-GA-30301/1457710433/) | Orlando, FL, US |  | 2026-11-18 |  |
 | Matic | [Electrical Design Engineer Intern](https://jobs.ashbyhq.com/MaticRobots/2f93fe19-0d71-4972-98da-8baf9d4ab05e) | Menlo Park, CA | $25 to $35/hour | 2026-11-18 |  |
 | OBR Cooling Towers, LLC | [Electrical Apprentice](https://ats.rippling.com/obr/jobs/107933a1-9bcc-4f55-822b-f4ba17ec940e) | Remote (Phoenix, Arizona, US) |  | 2026-11-18 |  |
-| Intuitive Machines | [Avionics Engineer – Test Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=575784&lang=en_US) · Summer 2027 | Houston, TX, US |  | 2026-11-17 |  |
+| Intuitive Machines | [Avionics Engineer – Test Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=575784&lang=en_US) · Summer 2027 | Houston, TX, US |  | 2026-11-17 | no visa sponsorship |
 | Dow | [Local College Co-op - Packaging & Specialty Plastics Corporate Affairs](https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Local-College-Co-op---Packaging---Specialty-Plastics-Corporate-Affairs_R2068948) | Midland (MI, USA) |  | 2026-11-17 | no visa sponsorship |
 | Entegris | [Process Engineering Co-Op](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Rockrimmon-Colorado-Springs-CO/Process-Engineering-Co-Op_REQ-14485) · Spring 2027 | Rockrimmon, Colorado Springs, CO | $20 to $30/hour | 2026-11-17 |  |
 | Forterra | [2027 Intern - Electrical Engineer](https://ats.rippling.com/forterra/jobs/bb7de11c-a4ea-4a91-ab98-8b4a36a37311) | Clarksburg, MD | $30 to $40/hour | 2026-11-17 |  |
@@ -159,8 +168,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Lightmatter | [Package Layout Automation Internship - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473740008?gh_jid=5473740008) · Summer 2027 | Mountain View, CA | $43 to $47/hour | 2026-11-12 |  |
 | Lightmatter | [Photonics Engineer Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5479605008?gh_jid=5479605008) · Summer 2027 | Boston, MA | $57 to $65/hour | 2026-11-12 |  |
 | Lightmatter | [Photonics Layout Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5479611008?gh_jid=5479611008) · Summer 2027 | Boston, MA | $40 to $45/hour | 2026-11-12 |  |
-| Loenbro | [Electrical Apprentice](https://job-boards.greenhouse.io/loenbro/jobs/4504178009) | Glenrock, WY |  | 2026-11-12 |  |
-| SharkNinja | [Spring 2027: Product Performance Test Engineer Co-op (January through June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726164006) · Spring 2027 | Needham, MA, United States | $28 to $34/hour | 2026-11-12 |  |
 | Ultragenyx Pharmaceutical | [Co-op, Process Engineer](https://job-boards.greenhouse.io/ultragenyxpharmaceutical/jobs/4753464005?gh_jid=4753464005) | Bedford, MA | $25 to $30/hour | 2026-11-12 |  |
 | NVIDIA | [Financial Analyst Intern, Hardware FP&A - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Financial-Analyst-Intern--Hardware-FP-A---Summer-2027_JR2029523-1) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-11 |  |
 | NBCUniversal | [NBC News Creative & Digital Design Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000161096049-nbc-news-creative-digital-design-internships-summer-2027) · Summer 2027 | New York, NY, us | $19/hour | 2026-11-11 | no visa sponsorship |
@@ -190,7 +197,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Marathon Petroleum | [Electrical Engineer I - Midstream Natural Gas & NGL Services (Intern to Full-Time Conversion)](https://mpc.wd1.myworkdayjobs.com/MPCCareers/job/Canonsburg-Pennsylvania/Electrical-Engineer-I---Midstream-Natural-Gas---NGL-Services--Intern-to-Full-Time-Conversion-_00024745) | Canonsburg, Pennsylvania |  | 2026-11-10 |  |
 | Microchip | [Intern - Device Engineer](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/CA---San-Jose---Fortune-Dr-Micrel-HDQ/Intern---Device-Engineer_R4398-26) | CA - San Jose - Fortune Dr (Micrel HDQ) | $19 to $30/hour | 2026-11-10 |  |
 | Micron | [Intern - Process Development Engineer, Dry Etch](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Process-Development-Engineer--Dry-Etch_JR107326) | Boise, ID - Main Site |  | 2026-11-10 |  |
-| NBCUniversal | [NBC 4 New York Marketing & Digital Design Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000160733409-nbc-4-new-york-marketing-digital-design-internships-summer-2027) · Summer 2027 | New York, NY, us | $19/hour | 2026-11-10 | no visa sponsorship |
 | Pivotal | [Internship, Electrical Engineering (Summer 2027)](https://jobs.lever.co/pivotal/442a0450-f911-4ac1-a112-03374217f7fb) · Summer 2027 | Palo Alto, CA |  | 2026-11-10 | US citizens/persons only |
 | Pivotal | [Internship, Flight Test Engineer (Summer 2027)](https://jobs.lever.co/pivotal/67927cb0-cf1a-4775-93be-61db3efe684b) · Summer 2027 | Palo Alto, CA |  | 2026-11-10 | US citizens/persons only |
 | Tri-M Group | [Lehigh Valley Electrical Apprentice](https://trimgroup.bamboohr.com/careers/510) | Lehigh Valley, Pennsylvania, United States |  | 2026-11-10 |  |
@@ -230,9 +236,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Seagate | [Hardware Engineering Design Summer Internship](https://seagatecareers.com/job/Shakopee-Hardware-Engineering-Design-Summer-Internship-MN/1447935400/) · Summer 2027 | Shakopee, United States | $25 to $31/hour | 2026-11-05 |  |
 | McAfee Heating and Air Conditioning | [Electricians & Electrical Apprentices – Explore Career Opportunities with McAfee](https://job-boards.greenhouse.io/mcafee/jobs/5468641008) | Dayton, OH |  | 2026-11-05 |  |
 | Diversified Automation | [Controls Engineering Co-Op](https://jobs.lever.co/diversified-automation/9506c50b-2859-4a78-a6b2-229b1366611d) | Louisville, KY |  | 2026-11-05 |  |
-| Diversified Automation | [Hardware Engineering Co-Op](https://jobs.lever.co/diversified-automation/7a1f1890-bc5d-4e5e-a510-7fe7f85660d3) | Louisville, KY |  | 2026-11-05 |  |
 | Morph | [Electrical Engineering Intern](https://job-boards.greenhouse.io/morph/jobs/4467369009) | New York City | $8,000/month | 2026-11-05 |  |
-| Woodard & Curran | [2027 Summer Internship - Electrical Engineering](https://jobs.lever.co/woodardcurran/d81ef1f3-e923-4be9-a86e-c0388ee5a2a6) · Summer 2027 | Bangor, ME |  | 2026-11-05 | no visa sponsorship |
+| Woodard & Curran | [2027 Summer Internship - Electrical Engineering](https://jobs.lever.co/woodardcurran/d81ef1f3-e923-4be9-a86e-c0388ee5a2a6) · Summer 2027 | Portland, ME |  | 2026-11-05 | no visa sponsorship |
 | Simbe Robotics | [Hardware / Mechanical Engineering Intern — Spring & Summer 2027](https://jobs.lever.co/SimbeRobotics/715377a7-1dc0-41b9-8146-ac2d2d752ca3) · Summer 2027 | San Francisco Bay Area |  | 2026-11-05 |  |
 | Tri-M Group | [Kennett Square Electrical Apprentice](https://trimgroup.bamboohr.com/careers/502) | Kennett Square, Pennsylvania, United States |  | 2026-11-05 |  |
 | BGE, Inc | [AUSTIN - Electrical Engineer-Power Systems, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5441465008) | 2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034 |  | 2026-11-05 |  |
@@ -249,7 +254,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Foth | [Mechanical Process Engineering Intern (Summer 2027)](https://jobs.lever.co/foth/9b9e654e-cca7-463f-b0c0-fab83c0acd81) · Summer 2027 | Green Bay, Wisconsin |  | 2026-11-05 |  |
 | Specter Aerospace | [PLC/Controls Engineer Co-Op - Spring 2027](https://specteraerospace.bamboohr.com/careers/123) · Spring 2027 | Peabody, Massachusetts, United States |  | 2026-11-05 | US citizens/persons only |
 | Thea Energy | [Test Engineering Intern - Spring 2027](https://jobs.lever.co/thea.energy/5912ba14-1003-4f4f-84f2-74f7155e49ad) · Spring 2027 | Kearny, NJ | $21 to $25/hour | 2026-11-05 |  |
-| Nexus Engineering Group | [Chemical Process Engineering Internship or Co-Op (Summer 2027)](https://jobs.lever.co/nexuse-group/803bdf77-0351-44ac-a61c-febd0c15f44b) · Summer 2027 | Cleveland, OH |  | 2026-11-05 | no visa sponsorship |
 | Nexus Engineering Group | [Electrical Engineering Internship or Co-Op (Fall 2027)](https://jobs.lever.co/nexuse-group/a30e0685-e8d2-457e-88a0-e47400768086) · Fall 2027 | Cleveland, OH |  | 2026-11-05 | no visa sponsorship |
 | Ace Electric | [Project Engineer College Intern - Electrical Construction (Summer 2027)](https://aceelectric.bamboohr.com/careers/997) · Summer 2027 | Valdosta, Georgia, United States |  | 2026-11-05 | no visa sponsorship |
 | Nexus Engineering Group | [Electrical/Substation Engineering Internship or Co-Op (Summer 2027)](https://jobs.lever.co/nexuse-group/9c859eeb-b251-4865-bc1a-a5737ef42620) · Summer 2027 | Maumee, OH |  | 2026-11-05 | no visa sponsorship |
@@ -268,7 +272,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Skyworks | [Test Engineering Intern](https://careers.skyworksinc.com/job/Richardson-Test-Engineering-Intern-TX-75080/1447897100/) | Richardson, US | $23 to $49/hour | 2026-11-05 | no visa sponsorship |
 | Skyworks | [RF Design Automation & Validation Summer/Fall Co-Op (June - Dec '27)](https://careers.skyworksinc.com/job/Andover-RF-Design-Automation-&-Validation-SummerFall-Co-Op-%28June-Dec-'27%29-MA-01810/1447657600/) · Fall 2027 | Andover, MA, US | $23 to $49/hour | 2026-11-05 |  |
 | LG Electronics | [Vanderbilt University x LG Electronics Summer Internship Program](https://job-boards.greenhouse.io/lgelectronics/jobs/5473012008) · Summer | Englewood Cliffs, NJ | $25 to $28/hour | 2026-11-04 |  |
-| Logiqal | [Quantum Hardware Intern](https://jobs.ashbyhq.com/logiqal/2734f991-1e21-4c77-bb41-211ffa88449d) | Princeton, NJ | $30 to $50/hour | 2026-11-04 |  |
 | Taara | [Optical PLL Research Intern](https://jobs.ashbyhq.com/taaraconnect/06d29a2a-9913-4c52-b1ba-9236ca086acb) | Sunnyvale, CA | $7,000 to $10,000/month | 2026-11-04 |  |
 | Ayar Labs | [Intern, Free-Space Optical Test Systems](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a19dd71c066bc3) | San Jose, CA, United States | $50 to $60/hour | 2026-11-04 |  |
 | Ayar Labs | [Intern, Module Validation](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a19e161a600702) | San Jose, CA, United States | $50 to $60/hour | 2026-11-04 |  |
@@ -291,7 +294,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Stratolaunch | [Manufacturing (Electrical) Engineering Intern Summer 2027](https://job-boards.greenhouse.io/stratolaunch/jobs/5467832008) · Summer 2027 | Mojave, California, United States | $33 to $38/hour | 2026-11-04 | US citizens/persons only |
 | Hut 8 | [Electrical Engineering Intern, Data Center Infrastructure](https://job-boards.greenhouse.io/hut8/jobs/5467197008) | Miami, FL |  | 2026-11-04 |  |
 | Cirrus Logic | [2027 Internship - Formal Verification Engineer](https://jobs.eu.lever.co/cirrus/533c9938-3d35-48a6-b08b-1dd1675d2bdf) · Fall 2026 | Austin, Texas |  | 2026-11-04 | no visa sponsorship |
-| Peak Energy | [Electrical Design Engineer Intern (Spring 2027)](https://peakenergy.com/get-in-touch/careers/jobs?job_id=5272533007&gh_jid=5272533007) · Spring 2027 | Burlingame, California | $30 to $35/hour | 2026-11-04 |  |
+| Peak Energy | [Electrical Design Engineer Intern (Spring 2027)](https://job-boards.greenhouse.io/peakenergy/jobs/5272533007) · Spring 2027 | Burlingame, California | $30 to $35/hour | 2026-11-04 |  |
 | AbbVie | [2027 Packaging Co-Op (July - Dec)](https://jobs.smartrecruiters.com/AbbVie/3743990016413614-2027-packaging-co-op-july-dec-) | North Chicago, IL, us |  | 2026-11-04 |  |
 | HP IQ | [Electrical Engineering Intern, Hardware (Summer 2027)](https://job-boards.greenhouse.io/hpiq/jobs/6116396004) · Summer 2027 | San Francisco, CA | $40 to $50/hour | 2026-11-04 |  |
 | Southwest Research Institute | [STUDENT ENGINEER - FPGA Technology - Warner Robins, GA](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=16-01573) · Summer 2027 | Warner Robins, Georgia |  | 2026-11-04 | US citizens/persons only |
@@ -301,7 +304,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | andrenam.com | [Test Engineer Intern (Summer 2027)](https://jobs.gem.com/andrenam/am9icG9zdDq62baqJ12XJ66FT1e5N6Fs) · Summer 2027 | Torrance | $30 to $40/hour | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | AbbVie | [2027 Validation Engineer Co-Op (July - Dec) (Undergraduate)](https://jobs.smartrecruiters.com/AbbVie/3743990016346156-2027-validation-engineer-co-op-july-dec-undergraduate-) | Worcester, MA, us |  | 2026-11-04 |  |
 | AbbVie | [2027 Validation Engineering Co-Op (Jan-July) (Undergraduate)](https://jobs.smartrecruiters.com/AbbVie/3743990016344666-2027-validation-engineering-co-op-jan-july-undergraduate-) | Worcester, MA, us |  | 2026-11-04 |  |
-| Peak Energy | [Systems Integration and Test Engineer Intern (Summer 2027)](https://peakenergy.com/get-in-touch/careers/jobs?job_id=5272567007&gh_jid=5272567007) · Summer 2027 | Burlingame, California | $35/hour | 2026-11-04 |  |
+| Peak Energy | [Systems Integration and Test Engineer Intern (Summer 2027)](https://job-boards.greenhouse.io/peakenergy/jobs/5272567007) · Summer 2027 | Burlingame, California | $35/hour | 2026-11-04 |  |
 | Ursa Major | [2027 Summer Combustion Devices Intern](https://ursamajor.com/careers/?gh_jid=4746887005) · Summer 2027 | Berthoud, Colorado | $30/hour | 2026-11-04 | US citizens/persons only |
 | Quantinuum | [Mechanical/Process Engineering Intern - 1087](https://jobs.eu.lever.co/quantinuum/8f05efc9-1bea-4bc0-87a3-c77485d7068e) | US Broomfield, CO |  | 2026-11-04 | US citizens/persons only |
 | QuEra Computing, Inc. | [Optical Engineer Co-Op](https://job-boards.greenhouse.io/queracomputinginc/jobs/5460294008) | Boston, MA, USA | $50 to $60/hour | 2026-11-04 |  |
@@ -337,14 +340,14 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CesiumAstro | [Summer 2027 – Power Electronics Internship](https://jobs.lever.co/CesiumAstro/9d308f2f-7a8a-4f04-b24e-bc6353875cfa) · Summer 2027 | El Segundo, CA |  | 2026-11-04 | US citizens/persons only |
 | Relling | [Controls Engineering Intern](https://jobs.ashbyhq.com/Relling/7bd1608d-00e2-432a-b2ff-99ce92c13cf3) | San Francisco |  | 2026-11-04 |  |
 | BGE Inc. Campus | [AUSTIN - Electrical Engineer-Power Systems, Internship](https://job-boards.greenhouse.io/bgeinccampus/jobs/5441464008) | 101 W Louis Henna Blvd, Suite 400, Austin, Texas 78728 |  | 2026-11-04 |  |
-| DLR Group | [Electrical Engineering Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5441194008) · Summer 2027 | Minneapolis, Minnesota, United States | $20 to $26/hour | 2026-11-04 | no visa sponsorship |
-| DLR Group | [Electrical Engineering Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5441808008) · Summer 2027 | Charlotte, North Carolina, United States |  | 2026-11-04 | no visa sponsorship |
-| DLR Group | [Electrical Engineering Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5441771008) · Summer 2027 | Orlando, Florida, United States |  | 2026-11-04 | no visa sponsorship |
-| DLR Group | [Electrical Engineering Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5441882008) · Summer 2027 | Washington, D.C. | $20 to $26/hour | 2026-11-04 | no visa sponsorship |
 | DLR Group | [Electrical Engineering Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5441346008) · Summer 2027 | Denver, Colorado, United States; Phoenix, Arizona, United States | $20 to $26/hour | 2026-11-04 | no visa sponsorship |
-| DLR Group | [Electrical Engineering Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5441288008) · Summer 2027 | Los Angeles, California, United States | $20 to $26/hour | 2026-11-04 | no visa sponsorship |
 | DLR Group | [Electrical Engineering Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5441041008) · Summer 2027 | Portland, Oregon, United States; Seattle, Washington, United States | $20 to $26/hour | 2026-11-04 | no visa sponsorship |
+| DLR Group | [Electrical Engineering Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5441194008) · Summer 2027 | Minneapolis, Minnesota, United States | $20 to $26/hour | 2026-11-04 | no visa sponsorship |
+| DLR Group | [Electrical Engineering Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5441288008) · Summer 2027 | Los Angeles, California, United States | $20 to $26/hour | 2026-11-04 | no visa sponsorship |
+| DLR Group | [Electrical Engineering Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5441771008) · Summer 2027 | Orlando, Florida, United States |  | 2026-11-04 | no visa sponsorship |
+| DLR Group | [Electrical Engineering Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5441808008) · Summer 2027 | Charlotte, North Carolina, United States |  | 2026-11-04 | no visa sponsorship |
 | DLR Group | [Electrical Engineering Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5441880008) · Summer 2027 | Cleveland, Ohio, United States |  | 2026-11-04 | no visa sponsorship |
+| DLR Group | [Electrical Engineering Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5441882008) · Summer 2027 | Washington, D.C. | $20 to $26/hour | 2026-11-04 | no visa sponsorship |
 | Solidigm | [Supply Chain & Procurement Intern for Integrated Circuits (ICs)](https://jobs.smartrecruiters.com/Solidigm/744000152988100-supply-chain-procurement-intern-for-integrated-circuits-ics-) | San Jose, CA, us |  | 2026-11-04 |  |
 | Nominal | [Instrumentation Engineer - Internship (Summer 2027)](https://jobs.gem.com/nominal/am9icG9zdDqMscPecAivFxues5tqmN3-) · Summer 2027 | New York, NY, Los Angeles, CA |  | 2026-11-04 | US citizens/persons only |
 | RH2 Engineering | [Electrical Engineering Internship - Summer 2027](https://rh2-engineering-inc.breezy.hr/p/677d8f4db4a1-electrical-engineering-internship-summer-2027) · Summer 2027 | Bellingham, WA | $31/hour | 2026-11-04 |  |
@@ -359,7 +362,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Keenfinity | [Embedded Firmware Engineer Co-Op](https://jobs.smartrecruiters.com/Keenfinity/744000151397189-embedded-firmware-engineer-co-op) | Fairport, NY, us | $24 to $27/hour | 2026-11-04 | no visa sponsorship |
 | Vital Lyfe | [Electrical Engineering Internship - Spring 2027](https://jobs.ashbyhq.com/vital-lyfe/784ef608-4307-4719-b83e-678a9d9f5590) · Spring 2027 | Los Angeles - Greater Area |  | 2026-11-04 |  |
 | Lunar Outpost | [Test Engineering Intern - Summer 2027](https://lunaroutpost.bamboohr.com/careers/399) · Summer 2027 | Golden, Colorado, United States |  | 2026-11-04 |  |
-| Quantinuum | [Mechanical Engineering Intern for Photonics Physics Package R&D - 996](https://jobs.eu.lever.co/quantinuum/d36cdf8b-3100-4e0f-9b8b-2177a62cd822) | US Broomfield, CO |  | 2026-11-04 |  |
 | Torus | [Power Electrical Engineer Intern (Summer 2027)](https://ats.rippling.com/torus/jobs/ee8aa54d-a03b-4ca5-a0c5-d301f7cd67d8) · Summer 2027 | Salt Lake City, UT | $22 to $28/hour | 2026-11-04 | no visa sponsorship |
 | Anduril Industries | [Winter 2027 Electrical Engineer Co-op](https://boards.greenhouse.io/andurilindustries/jobs/5236565007?gh_jid=5236565007) · Winter 2027 | Costa Mesa, California, United States; Quincy, Massachusetts, United S | $34 to $50/hour | 2026-11-04 | US citizens/persons only |
 | CesiumAstro | [Summer 2027 - Electrical Engineering Internship, Hardware](https://jobs.lever.co/CesiumAstro/ccb0f99f-0cc7-4517-8d1c-faeca53b5e5c) · Summer 2027 | Westminster, CO |  | 2026-11-04 | US citizens/persons only |
@@ -390,8 +392,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Loenbro | [Electrical Apprentice](https://job-boards.greenhouse.io/loenbro/jobs/4397930009) | New Mexico |  | 2026-11-04 |  |
 | RF-SMART | [Hardware Support Internship - Summer 2027](https://job-boards.greenhouse.io/rfsmart/jobs/5407220008) · Summer 2027 | Jacksonville, Florida, United States | $20/hour | 2026-11-04 | no visa sponsorship |
 | Syska Hennessy Group | [Electrical Engineering Summer Intern](https://job-boards.greenhouse.io/syskahennessy/jobs/8178057) · Summer | Tampa, FL | $22 to $28/hour | 2026-11-04 |  |
-| Syska Hennessy Group | [Electrical Engineer Summer Intern](https://job-boards.greenhouse.io/syskahennessy/jobs/8177987) · Summer | Charlotte, NC | $22 to $26/hour | 2026-11-04 |  |
 | Syska Hennessy Group | [Electrical Engineer Summer Intern](https://job-boards.greenhouse.io/syskahennessy/jobs/8177414) · Summer | Chicago, IL | $23 to $26/hour | 2026-11-04 |  |
+| Syska Hennessy Group | [Electrical Engineer Summer Intern](https://job-boards.greenhouse.io/syskahennessy/jobs/8177987) · Summer | Charlotte, NC | $22 to $26/hour | 2026-11-04 |  |
 | Syska Hennessy Group | [Electrical Engineer Summer Intern](https://job-boards.greenhouse.io/syskahennessy/jobs/8177291) · Summer | San Francisco, CA | $25 to $27/hour | 2026-11-04 |  |
 | Syska Hennessy Group | [Electrical Engineer Summer Intern](https://job-boards.greenhouse.io/syskahennessy/jobs/8177537) · Summer | Boston, MA | $24 to $28/hour | 2026-11-04 |  |
 | Fab2 | [Electrical Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/aec19ef8-2257-4295-abc2-87afd05224ae) · Summer | Austin | $108,000 | 2026-11-04 |  |
@@ -416,8 +418,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Gritt Robotics | [Robotics Planning & Controls Engineer Intern](https://jobs.ashbyhq.com/gritt/df9254b5-e323-411a-a36f-57bd24a3de56) | South San Francisco |  | 2026-11-04 |  |
 | General Matter | [Summer 2027 Internship - Electrical Engineering (Buildings)](https://job-boards.greenhouse.io/generalmatter/jobs/5376639008) · Summer 2027 | Los Angeles, CA | $30 to $40/hour | 2026-11-04 |  |
 | H3X Technologies | [Test Engineering Intern (Spring)](https://jobs.ashbyhq.com/h3x-technologies/be8855c5-f8c7-4f09-bd3f-04ecbcf4b42d) · Summer 2027 | Louisville, Colorado | $23 to $37/hour | 2026-11-04 |  |
-| Peak Energy | [Systems Integration and Test Engineer Intern (Winter/Spring - Jan 2027 Start)](https://peakenergy.com/get-in-touch/careers/jobs?job_id=5185852007&gh_jid=5185852007) · Winter 2027 | Burlingame, California | $35/hour | 2026-11-04 |  |
-| Peak Energy | [Test Engineer Intern, ESS (Winter/Spring - Jan 2027 Start)](https://peakenergy.com/get-in-touch/careers/jobs?job_id=5178781007&gh_jid=5178781007) · Spring 2027 | Burlingame, California | $35/hour | 2026-11-04 |  |
+| Peak Energy | [Systems Integration and Test Engineer Intern (Winter/Spring - Jan 2027 Start)](https://job-boards.greenhouse.io/peakenergy/jobs/5185852007) · Winter 2027 | Burlingame, California | $35/hour | 2026-11-04 |  |
+| Peak Energy | [Test Engineer Intern, ESS (Winter/Spring - Jan 2027 Start)](https://job-boards.greenhouse.io/peakenergy/jobs/5178781007) · Spring 2027 | Burlingame, California | $35/hour | 2026-11-04 |  |
 | Anduril Industries | [2027 Electrical Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5148101007?gh_jid=5148101007) · Summer 2027 | Atlanta, Georgia, United States; Boston, Massachusetts, United States; | $30 to $45/hour | 2026-11-04 | US citizens/persons only |
 | Human Computer Lab | [Intern - Controls Engineer](https://jobs.ashbyhq.com/human-computer-lab/3ceb956a-f231-4238-bb2e-365515b930a7) | San Francisco |  | 2026-11-04 |  |
 | Human Computer Lab | [Intern - Electrical Engineer](https://jobs.ashbyhq.com/human-computer-lab/004ff3a2-7e38-4959-8bd7-48489cbc78f4) | San Francisco |  | 2026-11-04 |  |
@@ -485,7 +487,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Analog Devices | [Embedded Systems Co-Op](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Embedded-Systems-Co-Op_R267689) | US, MA, Boston | $22 to $41/hour | 2026-10-27 |  |
 | Applied Materials | [2027 Summer Electrical Engineering Intern - BS or MS (Gloucester, MA)](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Electrical-Engineering-Intern---BS-or-MS--Gloucester--MA-_R2630812) · Summer 2027 | Gloucester,MA | $31 to $41/hour | 2026-10-27 |  |
 | Cisco | [Hardware Engineer PhD (Intern) - United States](https://careers.cisco.com/global/en/job/2024991) | San Jose, California, United States of America | $44,000 to $185,000 | 2026-10-27 |  |
-| Commonwealth Fusion Systems | [Intern - Microwave Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/79cd53ba-b864-4bcb-8421-60cf58f7df54) · Summer 2027 | Devens, MA |  | 2026-10-27 |  |
 | HPE | [Hardware Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Hardware-Engineering-Intern_1214067) | Sunnyvale, California, United States of America | $35 to $41/hour | 2026-10-27 |  |
 | Skyworks | [Physical Verification Intern](https://careers.skyworksinc.com/job/Greensboro-Physical-Verification-Intern-NC-27409/1443878500/) | Greensboro, US | $23 to $49/hour | 2026-10-27 | no visa sponsorship |
 | Skyworks | [Process Engineering Intern](https://careers.skyworksinc.com/job/Richardson-Process-Engineering-Intern-TX-75080/1443828100/) | Richardson, US | $23 to $49/hour | 2026-10-27 | no visa sponsorship |
@@ -664,8 +665,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Thermo Fisher Scientific | [Packaging Engineering Co-op](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Rochester-New-York-USA/Packaging-Engineering-Co-op_R-01366624) | Rochester, New York, USA | $18.50 to $28.75/hour | 2026-10-20 | no visa sponsorship |
 | Qorvo | [Electrical Design Engineering Intern](https://careers.qorvo.com/job/Richardson-Electrical-Design-Engineering-Intern-TX-75081/1433950600/) | Richardson, TX, US | $31 to $42/hour | 2026-10-20 | no visa sponsorship |
 | Qorvo | [Packaging Engineering Intern](https://careers.qorvo.com/job/Greensboro-Packaging-Engineering-Intern-NC-27409/1423602300/) | Greensboro, NC, US | $31 to $42/hour | 2026-10-20 | no visa sponsorship |
-| Alcon | [2027 Summer Optical & Vision Science Engineering Interns](https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Fort-Worth-Texas/XMLNAME-2027-Summer-Optical---Vision-Science-Engineering-Interns_R-2026-49481) · Summer 2027 | Fort Worth, Texas |  | 2026-10-20 | no visa sponsorship |
-| Alcon | [2027 Electrical & Computer Engineering Intern](https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Fort-Worth-Texas/XMLNAME-2027-Electrical---Computer-Engineering-Intern_R-2026-49479) · Summer 2027 | Fort Worth, Texas |  | 2026-10-20 | no visa sponsorship |
 | Qorvo | [Physical Verification Intern](https://careers.qorvo.com/job/Greensboro-Physical-Verification-Intern-NC-27409/1422901500/) | Greensboro, NC, US | $31 to $42/hour | 2026-10-20 | no visa sponsorship |
 | Qorvo | [Test Engineering Intern](https://careers.qorvo.com/job/Greensboro-Test-Engineering-Intern-NC-27409/1422393300/) | Greensboro, NC, US | $31 to $42/hour | 2026-10-20 | no visa sponsorship |
 | Qorvo | [Test Engineering Intern](https://careers.qorvo.com/job/Chelmsford-Test-Engineering-Intern-MA-1824/1432540700/) | Chelmsford, MA, US | $31 to $42/hour | 2026-10-20 | no visa sponsorship |
@@ -708,9 +707,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Nokia | [Optical Systems Group Co-op](https://jobs.nokia.com/en/sites/CX_1/job/41218) | United States |  | 2026-10-20 |  |
 | NXP | [Equipment Engineer Intern - Summer 2027](https://nxp.wd3.myworkdayjobs.com/careers/job/Chandler-Office/Equipment-Engineer-Intern---Summer-2027_R-10064584) · Summer 2027 | Chandler (Office) |  | 2026-10-20 |  |
 | Freeform | [Process Engineering Intern (Spring 2027)](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8013424003) · Spring 2027 | Los Angeles, CA (On-site) | $30 to $35/hour | 2026-10-20 |  |
-| Rivian | [Engineering Intern - Electronics Design (Spring 2027 Co-Op)](https://careers.rivian.com/careers-home/jobs/34040) · Spring 2027 | Palo Alto, California | $45 to $51/hour | 2026-10-20 | no visa sponsorship |
 | Constellation Energy | [Summer 2027 Technical Electrical Engineering Intern - Morris, IL (ASSOCIATE'S DEGREE ONLY)](https://jobs.constellationenergy.com/careers-home/jobs/139593) · Summer 2027 | Morris, Illinois |  | 2026-10-20 |  |
-| Muon Space | [Environmental Test Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/muonspace/jobs/5256286007) · Summer 2027 | San Jose, CA | $40 to $50/hour | 2026-10-20 | US citizens/persons only |
 | Cisco | [Hardware Engineer I (Co-op) - United States](https://careers.cisco.com/global/en/job/2025369) | San Jose, California, United States of America | $44,000 to $185,000 | 2026-10-20 |  |
 | Muon Space | [Electrical Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/muonspace/jobs/5255112007) · Summer 2027 | San Jose, CA | $40 to $50/hour | 2026-10-20 | US citizens/persons only |
 | NXP | [Photolithography Equipment Intern - Summer 2027](https://nxp.wd3.myworkdayjobs.com/careers/job/Chandler-Office/Photolithography-Equipment-Intern---Summer-2027_R-10064587) · Summer 2027 | Chandler (Office) |  | 2026-10-20 |  |
@@ -756,3 +753,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Astranis | [Hardware Test Intern (Winter 2027)](https://job-boards.greenhouse.io/astranis/jobs/4707012006) · Winter 2027 | San Francisco | $29/hour | 2026-10-20 | US citizens/persons only |
 | Keysight | [Semiconductor Systems Automation Intern](https://jobs.keysight.com/careers-home/jobs/54371) | Santa Rosa, California | $43.14 to $52.84/hour | 2026-10-20 | no visa sponsorship |
 | Keysight | [R&D Hardware Engineer, Intern](https://jobs.keysight.com/careers-home/jobs/54326) | Santa Rosa, California | $32.77 to $35.29/hour | 2026-10-20 | no visa sponsorship |
+| Keysight | [Semiconductor Process Engineering Intern](https://jobs.keysight.com/careers-home/jobs/54385) | Santa Rosa, California | $43.27 to $46.60/hour | 2026-10-20 | no visa sponsorship |
+| Qualcomm | [Embedded Engineering Internship - Summer 2027](https://careers.qualcomm.com/careers/job/446720737089) · Summer 2027 | San Diego, CA, US; Boxborough, MA, US; Santa Clara, CA, US | $17 to $98/hour | 2026-10-20 | no visa sponsorship |
+| Re:Build Manufacturing | [Automation & Controls Engineer Co-op/Intern](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4734540005) · Spring 2027 | Rochester, NY | $21 to $25/hour | 2026-10-20 |  |

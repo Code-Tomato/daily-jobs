@@ -1,11 +1,19 @@
 # New grad and entry level: Education
 
-362 open, newest first (by the date the scraper first saw them), updated 2026-11-30.
+369 open, newest first (by the date the scraper first saw them), updated 2026-12-01.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/aab8e0fb64d7-after-school-educator) | Weehawken, NJ | $21/hour | 2026-12-01 |  |
+| Capitol Language Services | [After-School Dance Instructor](https://capitollanguageservices.bamboohr.com/careers/71) | Washington, District of Columbia, United States | $85/hour | 2026-12-01 |  |
+| Capitol Language Services | [After-School Art Instructor](https://capitollanguageservices.bamboohr.com/careers/72) | Washington, District of Columbia, United States | $35/hour | 2026-12-01 |  |
+| Opportunity Development Centers Inc | [Youth Services Mentor-After School](https://odcinc.bamboohr.com/careers/594) | Marshfield, Wisconsin, United States | $17/hour | 2026-12-01 |  |
+| Texas Health Resources | [Admissions Specialist – PRN - Admitting ER](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012698&lang=en) | Plano |  | 2026-12-01 |  |
+| The Arc of the Capital Area | [Part Time Substitute Program Instructor (Temporary Role)](https://arcaustin.bamboohr.com/careers/72) | Austin, Texas, United States | $18.75 to $20.50/hour | 2026-12-01 |  |
+| The Vanguard School | [Junior High Math Teacher](https://thevanguardschool.bamboohr.com/careers/272) | Colorado Springs, Colorado, United States | $48,000 | 2026-12-01 |  |
+| Dundee Township Park District | [Dance Instructor](https://dtpd.bamboohr.com/careers/146) | Carpentersville, Illinois, United States |  | 2026-12-01 |  |
 | Transformational Health Network, Inc. | [Internal Medicine Core Faculty / Residency Program / Central Florida](https://job-boards.greenhouse.io/transformationalhealthnetworkinc/jobs/4390941009) | Lake City FL |  | 2026-11-30 |  |
 | Texas Children's Hospital | [Diabetes Educator II PT/PD](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/428998) | Houston, TX, United States |  | 2026-11-26 |  |
 | Apollo After School | [Substitute Educator (After care/ morning care)](https://apollo-after-school.breezy.hr/p/e87108ca12c6-substitute-educator-after-care-morning-care) | Beachwood, OH | $20/hour | 2026-11-26 |  |
@@ -17,6 +25,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Texas Tech University | [Academic Advisor](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=929004) | Lubbock, Texas, US | $16.39 to $26.25/hour | 2026-11-25 |  |
 | University of Texas at Austin | [Development Specialist, Cockrell School of Engineering](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/UT-MAIN-CAMPUS/Development-Specialist--Cockrell-School-of-Engineering_R_00049314) | UT MAIN CAMPUS |  | 2026-11-24 |  |
 | Apollo After School | [Part Time Substitute Educator](https://apollo-after-school.breezy.hr/p/8e86017412cf-part-time-substitute-educator) | Ventura, CA | $21/hour | 2026-11-24 |  |
+| Core One | [Special Security Support Technician: Security Education Training and Awareness](https://job-boards.greenhouse.io/coreone/jobs/8956692002) | Quantico, VA | $100,000 to $104,000 | 2026-11-24 | clearance |
 | Everstand | [Music Teacher - Strawbridge](https://job-boards.greenhouse.io/everstand/jobs/4510295009) | 3300 Gaither Rd, Baltimore, MD 21244 | $56,384 to $121,924 | 2026-11-24 |  |
 | Prep Academy Tutors | [Prep Academy Tutors of Boise Tutor Fellowship Program](https://prep-academy-tutors.breezy.hr/p/71b7fcc7adc6-prep-academy-tutors-of-boise-tutor-fellowship-program) · Spring 2027 | Boise, ID |  | 2026-11-24 |  |
 | Rocketship Public Schools | [Teacher Resident](https://jobs.lever.co/rocketship/538b6582-f419-461d-8d32-9a79cc20d23a) | Concord, CA |  | 2026-11-24 |  |
@@ -32,7 +41,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | UTRGV | [EARLY CHILDHOOD SPECIALIST](https://careers.utrgv.edu/postings/53185) | Edinburg, Texas |  | 2026-11-20 |  |
 | Rady Children's Health San Diego | [Preschool Classroom Floater - Alexa's PLAYC](https://jobs.rchsd.org/job/murrieta/preschool-classroom-floater-alexa-s-playc/1717/103512519664) | Murrieta, California | $24.26 to $33.36/hour | 2026-11-20 |  |
 | UCLA | [Graduate Advisor](https://jobs.ucla.edu/careers-home/jobs/12562) | Los Angeles, California |  | 2026-11-20 |  |
-| Parallel | [Speech-Language Pathologist – Indiana (26-27 School Year)](https://job-boards.greenhouse.io/parallellearning/jobs/4756344005) | United States | $52 to $66/hour | 2026-11-19 |  |
 | Alma del Mar Charter School | [English as a Second Language (ESL) Specialist Teacher](https://alma-del-mar-charter-school.breezy.hr/p/08bbad196e77-english-as-a-second-language-esl-specialist-teacher) | New Bedford, MA | $49,150 | 2026-11-19 |  |
 | Apollo After School | [After School Substitute Educator](https://apollo-after-school.breezy.hr/p/c26248f2d95c-after-school-substitute-educator) | Howard Beach, NY | $20 to $22/hour | 2026-11-19 |  |
 | KIPP | [High School Team Teacher](https://jobs.smartrecruiters.com/KIPP/744000162391109-high-school-team-teacher) | Columbus, OH, us |  | 2026-11-19 |  |
@@ -107,7 +115,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Amazing Athletes | [Sports Coach - Preschool](https://apply.workable.com/j/E0C6177539) | Arlington, Texas, United States | $50/hour | 2026-11-06 |  |
 | Domino's | [Delivery Driver(06615) - 1300 Gattis School Rd., Ste 700](https://jobs.smartrecruiters.com/Dominos/744000159757468-delivery-driver-06615-1300-gattis-school-rd-ste-700) | Round Rock, TX, us |  | 2026-11-05 |  |
 | Magical Beginnings | [Infant Toddler Teacher - Paid Winter Break](https://jobs.lever.co/magicalbeginningslc/628e7460-b2b5-4741-8d11-acc4e0c07695) | Plymouth, MA |  | 2026-11-05 |  |
-| Playbook | [Group Fitness Instructor (Contractor)](https://jobs.lever.co/playbook/85f430bd-9571-4f3b-b1c9-d86b56f5ef74) | Chicago, IL |  | 2026-11-05 |  |
 | Everspring Inc | [Admissions Advisor I](https://everspring-inc.breezy.hr/p/f9734859da9c-admissions-advisor-i) | Chicago, IL (hybrid) | $55,000 to $58,000 | 2026-11-05 |  |
 | Aspire Early Learning Academy | [Full Time Infant Teacher](https://aspireearlylearningacademy.bamboohr.com/careers/82) | Moncks Corner, South Carolina, United States |  | 2026-11-05 |  |
 | Capitol Language Services | [After School Dedicated Aid SY 26-27](https://capitollanguageservices.bamboohr.com/careers/68) | Washington, District of Columbia, United States | $21/hour | 2026-11-05 |  |
@@ -351,9 +358,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | YMCA of Greater Boston | [Group Exercise Instructor - Body Combat (certification required or equivalent experience)](https://ymcaboston.pinpointhq.com/en/postings/1d0f2e1d-e00b-4f54-a440-5d5cd181398b) | Woburn, MA |  | 2026-11-04 |  |
 | UTMB Health | [Federal Work Study Student, Dean of Graduate School](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2600926&lang=en) | United States-Texas-Galveston |  | 2026-11-02 |  |
 | United Airlines | [Ramp Training Instructor](https://careers.united.com/us/en/job/ORD00003574) | San Francisco, California, United States | $66,500 to $86,616 | 2026-10-20 | no visa sponsorship |
+| East Texas A&M University | [Adjunct Faculty - Music (Specific Positions)](https://tamus.wd1.myworkdayjobs.com/ETAMU_External/job/Commerce-TX/Adjunct-Faculty---Music--Specific-Positions-_R-084144) | Commerce, TX |  | 2026-10-20 |  |
 | KLA | [Technical Instructor (EBEAM)](https://kla.wd1.myworkdayjobs.com/Search/job/Phoenix-AZ/Technical-Instructor--EBEAM-_2639119) | Phoenix, AZ | $28.23 to $41/hour | 2026-10-20 |  |
 | KLA | [Technical Instructor (FAST)](https://kla.wd1.myworkdayjobs.com/Search/job/Phoenix-AZ/Technical-Instructor--FAST-_2639121) | Phoenix, AZ | $28.23 to $41/hour | 2026-10-20 |  |
-| East Texas A&M University | [Adjunct Faculty - Music (Specific Positions)](https://tamus.wd1.myworkdayjobs.com/ETAMU_External/job/Commerce-TX/Adjunct-Faculty---Music--Specific-Positions-_R-084144) | Commerce, TX |  | 2026-10-20 |  |
 | UT Dallas | [Part-time Lecturer - Archer Fellowship Program](https://jobs.utdallas.edu/postings/32971) | Washington, D.C. |  | 2026-10-20 |  |
 | Texas Children's Hospital | [Diabetes Educator II](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/427793) | Houston, TX, United States |  | 2026-10-20 |  |
 | ICF | [Library Technician](https://careers.icf.com/us/en/job/R2603422) | Bethesda, Maryland, United States of America | $50,605 to $86,028 | 2026-10-20 | clearance |

@@ -1,11 +1,15 @@
 # Internships and co-ops: Product, program and project management
 
-273 open, newest first (by the date the scraper first saw them), updated 2026-11-30.
+269 open, newest first (by the date the scraper first saw them), updated 2026-12-01.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| ARCO Companies | [Controls Project Management Intern (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4526755009) · Summer 2027 | Downers Grove, IL, US | $27 to $28/hour | 2026-12-01 |  |
+| Centene | [Business Operations/Project Management Summer 2027 Intern (Undergraduate)](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Business-Operations-Summer-2027-Intern--Undergraduate-_1660516) · Summer 2027 | Remote-MO | $21 to $26/hour | 2026-12-01 | no visa sponsorship |
+| Fessler and Bowman, Inc. | [Project Management Intern](https://jobs.lever.co/fesslerbowman/fe6736ae-776e-421f-9f6a-8bb5954b5c9a) | Knoxville, TN |  | 2026-12-01 |  |
+| Sony | [Intern, PX Project Management](https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/New-York/Intern--PX-Project-Management_JR-119965) | New York | $18/hour | 2026-12-01 |  |
 | R2 | [Product Operations Intern](https://r2.bamboohr.com/careers/204) | Remote |  | 2026-11-27 |  |
 | DocuSign | [Product Manager Intern](https://careers.docusign.com/careers-home/jobs/32541) | San Francisco, California | $38 to $44/hour | 2026-11-26 | no visa sponsorship |
 | DocuSign | [Product Manager Intern - Abuse Protection](https://careers.docusign.com/careers-home/jobs/32212) | San Francisco, California | $48 to $59/hour | 2026-11-26 | no visa sponsorship |
@@ -24,12 +28,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Veolia Environnement SA | [Project Management Office Co-Op](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163461905-project-management-office-co-op) | Boston, MA, us | $27/hour | 2026-11-25 |  |
 | Emergent Labs | [Doom Scroller Intern](https://job-boards.greenhouse.io/emergentlabsinc/jobs/4518530009) | Remote |  | 2026-11-24 |  |
 | First Resonance | [Product Management Intern (Summer 2027)](https://jobs.ashbyhq.com/first-resonance/56d901c8-ad63-4206-b5cb-b5691585b741) · Summer 2027 | Los Angeles | $30 to $35/hour | 2026-11-24 | US citizens/persons only |
-| Illumio | [Technical Product Management Intern](https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af) | Sunnyvale, California - HQ |  | 2026-11-24 | no visa sponsorship |
+| Illumio | [Technical Product Management Intern](https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af) · Winter 2026 | Sunnyvale, California - HQ |  | 2026-11-24 | no visa sponsorship |
 | Illumio | [Technical Program Manager Intern](https://jobs.ashbyhq.com/illumio/c7efc869-b5da-48ca-a6ce-defc15525a34) | Sunnyvale, California - HQ |  | 2026-11-24 | no visa sponsorship |
 | Illumio | [Product Manager Intern](https://jobs.ashbyhq.com/illumio/1dbbc51c-ede6-4067-98df-9e4d9d06f6d3) · Winter 2027 | Sunnyvale, California - HQ |  | 2026-11-24 | no visa sponsorship |
-| Illumio | [Product Design Intern](https://jobs.ashbyhq.com/illumio/a047eb49-ac58-46f7-9043-b226f74a5605) | Sunnyvale, California - HQ |  | 2026-11-24 | no visa sponsorship |
+| Illumio | [Product Design Intern](https://jobs.ashbyhq.com/illumio/a047eb49-ac58-46f7-9043-b226f74a5605) · Winter 2026 | Sunnyvale, California - HQ |  | 2026-11-24 | no visa sponsorship |
 | Illumio | [Product Management Intern, Solution Economics](https://jobs.ashbyhq.com/illumio/96759634-4161-4931-9cf3-5933035be101) | Sunnyvale, California - HQ |  | 2026-11-24 | no visa sponsorship |
-| Nuro | [Technical Program Manager, Systems Intern](https://nuro.ai/careersitem?gh_jid=8412577) | Mountain View, California (HQ) |  | 2026-11-24 |  |
 | Oceaneering | [2027 Project Management Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11960) | Hanover, MD, United States (hybrid) | $30/hour | 2026-11-24 |  |
 | Zebra Technologies | [2027 Summer Internship (US) - Product Management](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103660) · Summer 2027 | Lincolnshire, Illinois (hybrid) | $29 to $34/hour | 2026-11-24 | no visa sponsorship |
 | Quanta Services | [Intern - Assistant Project Manager (South Dakota Mines Career Fair)](https://careers-quanta.icims.com/jobs/18525/intern---assistant-project-manager-%28south-dakota-mines-career-fair%29/job) | Rapid City,, SD | $20/hour | 2026-11-21 |  |
@@ -91,16 +94,12 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Match Group | [Technical Program Management Intern](https://jobs.lever.co/matchgroup/107da1ee-5b8a-4a1b-9d75-5ba3d597116c) | Los Angeles, California (hybrid) |  | 2026-11-06 |  |
 | Collective Measures | [Project Management Intern - Marketing](https://collectivemeasures.bamboohr.com/careers/318) | Minneapolis, Minnesota, United States | $20/hour | 2026-11-06 |  |
 | Tenet Healthcare | [HR Project Management Intern – Summer 2027 – Onsite in Dallas, TX](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028283) · Summer 2027 | Dallas, TX, United States |  | 2026-11-06 |  |
-| Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/62DA4AD911) · Summer 2027 | New Brunswick, New Jersey, United States | $24 to $29/hour | 2026-11-06 |  |
-| Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/5BAF2265C4) · Summer 2027 | Hoboken, New Jersey, United States | $24 to $29/hour | 2026-11-06 |  |
-| Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/E4A4E1679D) · Summer 2027 | Lawrence Township, New Jersey, United States | $24 to $29/hour | 2026-11-06 |  |
 | EC Electric | [Assistant Project Manager Internship](https://apply.workable.com/j/46CB37C0AD) | Hermiston, Oregon, United States | $25/hour | 2026-11-06 |  |
 | AlphaX | [Apprenticeship Program Manager - New Jersey](https://apply.workable.com/j/0009616164) | United States |  | 2026-11-06 |  |
 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/86B54BB911) · Summer 2027 | Waterville, Maine, United States | $24 to $29/hour | 2026-11-06 |  |
 | AlphaX | [Apprenticeship Program Manager - Water Utilities](https://apply.workable.com/j/7CAD1759CD) | United States (remote) |  | 2026-11-06 |  |
 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/6B34A9A4E5) · Summer 2027 | Utica, New York, United States | $24 to $29/hour | 2026-11-06 |  |
 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/94C2A22520) · Summer 2027 | Williamstown, Massachusetts, United States | $24 to $29/hour | 2026-11-06 |  |
-| Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/0D937F42D8) · Summer 2027 | Raleigh, North Carolina, United States | $24 to $29/hour | 2026-11-06 |  |
 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/42F079276A) · Summer 2027 | Milford, Massachusetts, United States | $24 to $29/hour | 2026-11-06 |  |
 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/0B95C06E39) · Summer 2027 | New York, New York, United States | $24 to $29/hour | 2026-11-06 |  |
 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/B8B145E530) · Summer 2027 | Orono, Maine, United States | $24 to $29/hour | 2026-11-06 |  |
@@ -198,8 +197,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Travelers | [Product Management Development Program (PMDP) Intern](https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Product-Management-Development-Program--PMDP--Intern_R-52317) | CT - Hartford | $26 to $28/hour | 2026-10-20 | no visa sponsorship |
 | Danaher | [Product Management & Marketing Intern (Summer 2027 Intern)](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Logan-Utah-United-States/Product-Management---Marketing-Intern--Summer-2027-Intern-_R1317692) · Summer 2027 | Logan, Utah, United States |  | 2026-10-20 |  |
 | DocuSign | [Program Management Intern](https://careers.docusign.com/careers-home/jobs/30469) | Seattle, Washington | $38 to $40/hour | 2026-10-20 | no visa sponsorship |
-| Nintendo of America | [Intern - IT Project Manager](https://careers.nintendo.com/?gh_jid=4417316009) | Redmond, WA |  | 2026-10-20 | no visa sponsorship |
-| Nintendo of America | [Intern - Project Manager](https://careers.nintendo.com/?gh_jid=4417308009) | Redmond, WA |  | 2026-10-20 | no visa sponsorship |
 | Qorvo | [Product Management Intern](https://careers.qorvo.com/job/Greensboro-Product-Management-Intern-NC-27409/1421954200/) | Greensboro, NC, US | $31 to $42/hour | 2026-10-20 | no visa sponsorship |
 | Qorvo | [Product Management Intern](https://careers.qorvo.com/job/Greensboro-Product-Management-Intern-NC-27409/1421973000/) | Greensboro, NC, US | $31 to $42/hour | 2026-10-20 | no visa sponsorship |
 | Rivian | [Engineering Intern - Technical Program Management (Spring 2027 Co-op)](https://careers.rivian.com/careers-home/jobs/34505) · Spring 2027 | Palo Alto, California | $45 to $51/hour | 2026-10-20 | no visa sponsorship |
@@ -213,7 +210,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BNY | [2027 BNY Summer Internship Program - Product Management (Pittsburgh, PA)](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/82782) · Summer | Pittsburgh, PA, United States |  | 2026-10-20 | no visa sponsorship |
 | BNY | [2027 BNY Summer Internship Program - Product Management (Lake Mary, FL)](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/82784) · Summer | Lake Mary, FL, United States |  | 2026-10-20 | no visa sponsorship |
 | Garmin | [Project Manager Intern - Global Partnerships & Engineering Business Development](https://careers.garmin.com/careers-home/jobs/20134) · Summer 2027 | Olathe, Kansas |  | 2026-10-20 |  |
-| Epic Games | [Product Management Intern](https://epicgames.com/careers/jobs/6161289004?gh_jid=6161289004) | Cary,North Carolina,United States |  | 2026-10-20 |  |
 | Rivian | [Technical Product Management Intern - Product Management Product Development (Spring 2027 Co-Op)](https://careers.rivian.com/careers-home/jobs/33793) · Spring 2027 | Palo Alto, California | $33 to $51/hour | 2026-10-20 | no visa sponsorship |
 | Qualcomm | [Product Management Internship - Summer 2027](https://careers.qualcomm.com/careers/job/446720741706) · Summer 2027 | San Diego, CA, US | $17 to $98/hour | 2026-10-20 | no visa sponsorship |
 | Siemens | [Fire Alarm Systems Project Management Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/523160) · Summer 2027 | Kansas City, Kansas, United States of America |  | 2026-10-20 |  |
