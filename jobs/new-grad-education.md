@@ -1,11 +1,12 @@
 # New grad and entry level: Education
 
-369 open, newest first (by the date the scraper first saw them), updated 2026-12-01.
+369 open, newest first (by the date the scraper first saw them), updated 2026-12-02.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Green Tree School & Services | [Special Education Paraprofessional](https://jobs.ashbyhq.com/Green-Tree-School-and-Services/84c69e9c-0278-403b-a35b-921fb45ef262) | Philadelphia, PA |  | 2026-12-02 |  |
 | Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/aab8e0fb64d7-after-school-educator) | Weehawken, NJ | $21/hour | 2026-12-01 |  |
 | Capitol Language Services | [After-School Dance Instructor](https://capitollanguageservices.bamboohr.com/careers/71) | Washington, District of Columbia, United States | $85/hour | 2026-12-01 |  |
 | Capitol Language Services | [After-School Art Instructor](https://capitollanguageservices.bamboohr.com/careers/72) | Washington, District of Columbia, United States | $35/hour | 2026-12-01 |  |
@@ -17,7 +18,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Transformational Health Network, Inc. | [Internal Medicine Core Faculty / Residency Program / Central Florida](https://job-boards.greenhouse.io/transformationalhealthnetworkinc/jobs/4390941009) | Lake City FL |  | 2026-11-30 |  |
 | Texas Children's Hospital | [Diabetes Educator II PT/PD](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/428998) | Houston, TX, United States |  | 2026-11-26 |  |
 | Apollo After School | [Substitute Educator (After care/ morning care)](https://apollo-after-school.breezy.hr/p/e87108ca12c6-substitute-educator-after-care-morning-care) | Beachwood, OH | $20/hour | 2026-11-26 |  |
-| Avid4 Adventure | [Colorado Expedition Camp Instructor](https://jobs.ashbyhq.com/avid4/1287cd4c-297d-47d5-8899-8406bcbfa48a) | Colorado Expeditions |  | 2026-11-26 |  |
+| Avid4 Adventure | [Colorado Expedition Camp Instructor](https://jobs.ashbyhq.com/avid4/1287cd4c-297d-47d5-8899-8406bcbfa48a) | Colorado Expeditions | $612 to $734.40/week | 2026-11-26 |  |
 | Green Tree School & Services | [1:1 Support](https://jobs.ashbyhq.com/Green-Tree-School-and-Services/afac86cb-debe-4663-94cc-6d4acb9d45f9) | Philadelphia, PA |  | 2026-11-26 |  |
 | Western Camps, Inc. | [Experienced Horseback Rider - Wrangler / Trail Guide (Part-Time)](https://ats.rippling.com/western-camps-inc/jobs/3dc87de2-b203-4b36-860d-ac11a56d821d) | Sanger, CA | $16.90 to $18.50/hour | 2026-11-26 |  |
 | A Bright Beginning Childcare | [Floater Teacher](https://job-boards.greenhouse.io/abrightbeginnings/jobs/5308708007) | 216 E 90th Dr., Merrillville, IN 46410 |  | 2026-11-25 |  |
@@ -230,7 +231,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Apollo After School | [After School Educator (North- West Chicago)](https://apollo-after-school.breezy.hr/p/1387af086c01-after-school-educator-north-west-chicago) | Chicago, IL | $20/hour | 2026-11-04 |  |
 | Uncommon Schools | [Middle School ELA Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000158514785-middle-school-ela-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-04 |  |
 | Framework | [Virtual High Impact Tutor](https://framework.breezy.hr/p/c1fb4336e170-virtual-high-impact-tutor) | Ashburn, VA (remote) | $18 to $22/hour | 2026-11-04 |  |
-| East Harlem Tutorial Program | [Music Teacher (PreK - 7th Grade)](https://job-boards.greenhouse.io/eastharlemtutorialprogram/jobs/8324630) | New York, New York, United States |  | 2026-11-04 |  |
 | Red Rabbit | [Porter/Dishwasher In-School (No Weekends - No Nights), Northeast Philadelphia, PA](https://red-rabbit.breezy.hr/p/9a88d026b136-porter-dishwasher-in-school-no-weekends-no-nights-northeast-philadelphia-pa) | Philadelphia, PA | $16 to $18/hour | 2026-11-04 |  |
 | ECE Substitutes | [Child Care Substitute Teacher](https://ecesubstitutes.bamboohr.com/careers/989) | Wilmington, Delaware, United States | $50/hour | 2026-11-04 |  |
 | Uncommon Schools | [High School History Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000157366350-high-school-history-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-04 |  |

@@ -1,11 +1,13 @@
 # Internships and co-ops: Design and creative
 
-186 open, newest first (by the date the scraper first saw them), updated 2026-12-01.
+187 open, newest first (by the date the scraper first saw them), updated 2026-12-02.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Sony Music Global | [Summer 2027 Essential Worship/Music Publishing (Creative or Publishing Admin) Internship, Nashville, TN - Onsi](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966008002) · Summer 2027 | United States, Tennessee, Nashville |  | 2026-12-02 |  |
+| Mid Ohio Regional Planning Commission | [2027 Geographic Information System - Local Government Summer Intern](https://morpc.bamboohr.com/careers/77) · Summer 2027 | Columbus, Ohio, United States | $16 to $21/hour | 2026-12-02 |  |
 | iHeartMedia | [UX Design Intern](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/UX-Design-Intern_Req39730-2) | New York, NY (55th St) |  | 2026-12-01 |  |
 | iHeartMedia | [UX Research Team Intern](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/UX-Research-Team-Intern_Req39748-3) | New York, NY (55th St) |  | 2026-12-01 |  |
 | Microsoft | [UX Engineer: Intern Opportunities for University Students](https://apply.careers.microsoft.com/careers/job/1970393557078228) · Summer 2027 | Redmond, WA, US | $5,690 to $12,250/month | 2026-12-01 |  |
@@ -50,7 +52,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Fanatics Collectibles | [Summer 2027 Internship - Creative & Illustration Intern](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507814009) · Summer 2027 | Seattle, WA, United States | $27/hour | 2026-11-16 |  |
 | Fanatics Collectibles | [Summer 2027 Internship - Game Design Intern](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507816009) · Summer 2027 | Seattle, WA, United States | $27/hour | 2026-11-16 |  |
 | Nike | [NIKE, Inc. Product Graphics Design Internship](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/NIKE--Inc-Product-Graphics-Design-Internship_R-97437) · Spring 2027 | Beaverton, Oregon |  | 2026-11-15 |  |
-| Pacvue | [Graphic Design Intern](https://job-boards.greenhouse.io/pacvue/jobs/6261128004) | US Remote | $20/hour | 2026-11-14 |  |
 | tarte cosmetics | [Spring 2027 Creative - Print Internship](https://apply.workable.com/j/A05F4C2847) · Spring 2027 | New York, New York, United States | $21/hour | 2026-11-14 |  |
 | tarte cosmetics | [Spring 2027 Intern to Founder & CEO - Graphic Design](https://apply.workable.com/j/3B186F4B4A) · Spring 2027 | New York, New York, United States | $21/hour | 2026-11-14 |  |
 | Zoox | [Industrial Design Intern [Summer 2027]](https://jobs.lever.co/zoox/23867c45-d2df-4f87-86ff-244c864614cd) · Summer 2027 | Foster City, CA |  | 2026-11-14 |  |

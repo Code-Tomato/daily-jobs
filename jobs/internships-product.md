@@ -1,17 +1,22 @@
 # Internships and co-ops: Product, program and project management
 
-269 open, newest first (by the date the scraper first saw them), updated 2026-12-01.
+271 open, newest first (by the date the scraper first saw them), updated 2026-12-02.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Lennox | [Product Management Intern](https://globalcareers-lennox.icims.com/jobs/59838/product-management-intern/job) | Richardson, TX | $22.50 to $25/hour | 2026-12-02 |  |
+| Lenovo | [Product Management Intern - Summer 2027](https://jobs.lenovo.com/en_US/careers/JobDetail/Product-Management-Intern/84554) · Summer 2027 | United States of America, Illinois, Chicago |  | 2026-12-02 |  |
+| Microsoft | [Senior Program Manager, Intern Program Innovation](https://apply.careers.microsoft.com/careers/job/1970393557075895) | Redmond, WA, US | $116,900 to $222,600 | 2026-12-02 |  |
+| Rivian and Volkswagen Group Technologies | [Technical Program Management Intern (Summer 2027)](https://jobs.ashbyhq.com/rivianvw.tech/7dabfc30-b9b7-4227-a6f8-38f169f599aa) · Summer 2027 | Palo Alto, California |  | 2026-12-02 |  |
+| University of Pikeville | [WS - Spring Term - INTERNSHIP – Tech Installation Project Management & Estimation Assistant – IWS](https://upike.bamboohr.com/careers/635) · Spring | Pikeville, Kentucky, United States |  | 2026-12-02 |  |
 | ARCO Companies | [Controls Project Management Intern (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4526755009) · Summer 2027 | Downers Grove, IL, US | $27 to $28/hour | 2026-12-01 |  |
 | Centene | [Business Operations/Project Management Summer 2027 Intern (Undergraduate)](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Business-Operations-Summer-2027-Intern--Undergraduate-_1660516) · Summer 2027 | Remote-MO | $21 to $26/hour | 2026-12-01 | no visa sponsorship |
 | Fessler and Bowman, Inc. | [Project Management Intern](https://jobs.lever.co/fesslerbowman/fe6736ae-776e-421f-9f6a-8bb5954b5c9a) | Knoxville, TN |  | 2026-12-01 |  |
 | Sony | [Intern, PX Project Management](https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/New-York/Intern--PX-Project-Management_JR-119965) | New York | $18/hour | 2026-12-01 |  |
 | R2 | [Product Operations Intern](https://r2.bamboohr.com/careers/204) | Remote |  | 2026-11-27 |  |
-| DocuSign | [Product Manager Intern](https://careers.docusign.com/careers-home/jobs/32541) | San Francisco, California | $38 to $44/hour | 2026-11-26 | no visa sponsorship |
+| DocuSign | [Product Manager Intern - Innovation](https://careers.docusign.com/careers-home/jobs/32541) | San Francisco, California | $38 to $44/hour | 2026-11-26 | no visa sponsorship |
 | DocuSign | [Product Manager Intern - Abuse Protection](https://careers.docusign.com/careers-home/jobs/32212) | San Francisco, California | $48 to $59/hour | 2026-11-26 | no visa sponsorship |
 | Fortitude Re | [Program Management Office Intern](https://app.careerpuck.com/job-board/fortitudegroupholdingsllc/job/5308211007?gh_jid=5308211007) | Nashville |  | 2026-11-26 |  |
 | Jack Henry | [Change and Project Management Intern - Summer 2027](https://careers.jackhenry.com/job/springfield/change-and-project-management-intern-summer-2027/42859/103794299776) · Summer 2027 | Springfield, Missouri | $25/hour | 2026-11-26 | no visa sponsorship, US citizens/persons only |
@@ -53,8 +58,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Kinder Morgan | [2027 BOLT Intern – Engineering (Integrity-OSG)](https://careers.kindermorgan.com/careers-home/jobs/7190) | HOUSTON, Texas |  | 2026-11-20 |  |
 | NBCUniversal | [Program Management & Operations Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000162407819-program-management-operations-internships-summer-2027) · Summer 2027 | Universal City, CA, us | $19/hour | 2026-11-20 | no visa sponsorship |
 | Fessler and Bowman, Inc. | [Project Management Intern](https://jobs.lever.co/fesslerbowman/00717b14-94ba-4c86-8fa6-f7d639c163d9) | Grand Blanc, MI |  | 2026-11-19 |  |
-| Lucid Software | [Product Management Internship - Summer 2027](https://job-boards.greenhouse.io/lucidsoftware/jobs/6239818004) · Summer 2027 | Raleigh, NC |  | 2026-11-19 |  |
-| Lucid Software | [Product Management Internship - Summer 2027](https://job-boards.greenhouse.io/lucidsoftware/jobs/6239814004) · Summer 2027 | Salt Lake City, UT |  | 2026-11-19 |  |
 | Pyrotek | [Intern - Product Management](https://jobs.smartrecruiters.com/Pyrotek3/744000162385949-intern-product-management) | Spokane, WA, us | $22/hour | 2026-11-19 |  |
 | Amgen | [Undergrad Intern – R&D EOS / Global Program Management (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---R-D-EOS---Global-Program-Management--Summer-2027-_R-260924) · Summer 2027 | United States - Remote | $28.87/hour | 2026-11-18 |  |
 | Panasonic North America | [PMO Intern](https://careers.na.panasonic.com/careers-home/jobs/53001) | Sparks, Nevada |  | 2026-11-18 | no visa sponsorship |
@@ -75,7 +78,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Bask Health | [Product Operations Intern](https://apply.workable.com/j/69C7B282BF) | United States |  | 2026-11-12 |  |
 | Rubrik | [Product Management Intern (MSP), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8346967?gh_jid=8346967) · Summer 2027 | Palo Alto, CA |  | 2026-11-12 |  |
 | Insomniac Games | [Publishing Project Management Intern - Undergraduate](https://job-boards.greenhouse.io/insomniac/jobs/6226347004) | United States, Burbank, CA | $36.50/hour | 2026-11-12 | no visa sponsorship |
-| MacDonald-Miller Facility Solutions | [Intern - Inland Northwest Project Management](https://apply.workable.com/j/2A7CA0C98E) · Summer 2027 | Pullman, Washington, United States | $26/hour | 2026-11-11 |  |
 | Businessolver - Invitation Only | [Product Manager Internship (Remote)](https://job-boards.greenhouse.io/businessolverinvitationonly/jobs/8375098) | remote | $23.40/hour | 2026-11-11 |  |
 | Rubrik | [Product Management Intern (RCV), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8350601?gh_jid=8350601) · Summer 2027 | Palo Alto, CA |  | 2026-11-11 |  |
 | NVIDIA | [Product Management Space Compute MBA Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-Space-Compute-MBA-Intern---Summer-2027_JR2029628) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-10 |  |

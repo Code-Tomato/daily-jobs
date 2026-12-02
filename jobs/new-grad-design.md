@@ -1,6 +1,6 @@
 # New grad and entry level: Design and creative
 
-189 open, newest first (by the date the scraper first saw them), updated 2026-12-01.
+183 open, newest first (by the date the scraper first saw them), updated 2026-12-02.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -16,7 +16,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Nivagen Pharmaceuticals | [Visual Inspection and Packing Operator 2nd Shift Only (2PM-10:30 PM)](https://job-boards.greenhouse.io/nivagenpharmaceuticals/jobs/5079007008) | Sacramento, CA 95834 | $22 to $28/hour | 2026-11-30 |  |
 | CannonDesign | [Interior Designer - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8962298002) | Dallas, TX |  | 2026-11-29 |  |
 | Clera | [Founding Product Designer](https://jobs.ashbyhq.com/Clera/6febf09e-4703-487e-b994-477160f30d7d) | San Francisco | $150,000 to $250,000 | 2026-11-29 |  |
-| GuidePoint Security | [Instructional Designer](https://boards.greenhouse.io/guidepointsecurity/jobs/6271335004?gh_jid=6271335004) | Remote |  | 2026-11-26 |  |
 | Rapt Studio | [Designer (Interior Design/Architecture)](https://jobs.lever.co/RaptStudio/ef5ab49b-6757-42fe-98d6-a3a60a35a050) | New York, NY | $50,000 to $80,000 | 2026-11-26 |  |
 | Texas A&M University | [CEHD - Graphic Designer I](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/CEHD---Graphic-Designer-I_R-099151-1) | College Station, TX |  | 2026-11-25 |  |
 | AECOM | [Entry-Level Architecture Designer](https://jobs.smartrecruiters.com/AECOM2/744000163519669-entry-level-architecture-designer) | North Charleston, SC, us |  | 2026-11-25 | no visa sponsorship, US citizens/persons only |
@@ -28,7 +27,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | TEGNA Inc. | [Sports Producer](https://boards.greenhouse.io/tegnainc/jobs/5304412007?gh_jid=5304412007) | KHOU-TV Houston |  | 2026-11-24 |  |
 | Texas State University | [Website & UX Specialist - Temporary](https://jobs.hr.txstate.edu/postings/59337) | Other - Remote, TX |  | 2026-11-24 |  |
 | Thinkingbox | [Junior Designer - Thinkingbox](https://jobs.lever.co/thinkingbox/2b99aa8b-428c-4b84-bc63-516882e0e27c) | New York City |  | 2026-11-24 |  |
-| VSC Fire & Security | [Integrated Systems Designer l](https://job-boards.greenhouse.io/vscfiresecurityinc/jobs/5486824008) | Baltimore, Maryland, United States | $21 to $31/hour | 2026-11-21 |  |
+| VSC Fire & Security | [Integrated Systems Designer l](https://job-boards.greenhouse.io/vscfiresecurityinc/jobs/5486824008) | Baltimore, Maryland, United States | $28 to $38/hour | 2026-11-21 |  |
 | Rapt Studio | [Designer (Interior Design/Architecture)](https://jobs.lever.co/RaptStudio/e638743f-f0a9-4731-8a88-565bce4e82d7) | Los Angeles, CA | $50,000 to $80,000 | 2026-11-20 |  |
 | ICF | [Junior Instructional Designer - Onsite Required](https://careers.icf.com/us/en/job/R2603833) | Vienna, Virginia, United States of America | $61,232 to $104,094 | 2026-11-20 | no visa sponsorship |
 | ICF | [Instructional Designer - Onsite Required](https://careers.icf.com/us/en/job/R2603835) | Vienna, Virginia, United States of America | $61,232 to $104,094 | 2026-11-20 | no visa sponsorship |
@@ -40,7 +39,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | RugsUSA | [Junior Graphic Designer](https://ats.rippling.com/rugsusa/jobs/efc4e656-fd84-4746-bd05-527f6e65844a) | New York, NY |  | 2026-11-19 |  |
 | RVi Planning + Landscape Architecture | [Landscape Designer (Bonita Springs, FL)](https://job-boards.greenhouse.io/rvi/jobs/5296320007) | Bonita Springs, Florida, United States | $64,000 to $75,000 | 2026-11-19 |  |
 | RVi Planning + Landscape Architecture | [Landscape Designer (Tampa, FL)](https://job-boards.greenhouse.io/rvi/jobs/5296334007) | Tampa, Florida, United States | $64,000 to $75,000 | 2026-11-19 |  |
-| BHG Financial | [Learning Experience Designer](https://jobs.lever.co/bhg-inc/afaa797d-58cc-4795-8222-08f2263e1b27) | Remote |  | 2026-11-19 | no visa sponsorship |
 | NetEase Games | [User Researcher](https://job-boards.greenhouse.io/neteasegames/jobs/5299255007) | Bothell - Onsite; Irvine - Onsite; Mountain View-Onsite |  | 2026-11-18 |  |
 | ICF | [Substation Protection & Control Designer - Remote](https://careers.icf.com/us/en/job/R2603868) | Reston, Virginia, United States of America (remote) | $67,355 to $114,503 | 2026-11-18 | no visa sponsorship |
 | UMT - Internal | [Jr. Creative, Copy](https://job-boards.greenhouse.io/umt/jobs/8949124002) | Brooklyn, NY | $73,000 to $85,000 | 2026-11-18 |  |
@@ -60,7 +58,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Panasonic North America | [Technician I Visual Inspection, Rotating Days / C-Shift / 7AM-7PM](https://careers.na.panasonic.com/careers-home/jobs/51991) | Sparks, Nevada |  | 2026-11-11 |  |
 | The Quality Group | [D2C Promotion, Campaign & Hype Manager (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5032407101) | Deutschland, remote; Hamburg (hybrid) |  | 2026-11-11 |  |
 | The Quality Group GmbH | [D2C Promotion, Campaign & Hype Manager (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5023226101) | Deutschland, remote; Hamburg (hybrid) |  | 2026-11-11 |  |
-| Trilon Group | [Engineering Designer I](https://trilongroup.pinpointhq.com/en/postings/fd4c31a6-aac2-46f7-9abd-b46b3c2253e8) | Atlanta, Georgia | $65,000 to $80,000 | 2026-11-11 |  |
 | AccuWeather | [Weather Graphics Production Artist](https://job-boards.greenhouse.io/accuweather/jobs/8367396) | State College, PA |  | 2026-11-10 |  |
 | Online Labels Group | [Flexographic Press Operator](https://online-labels.breezy.hr/p/0a3c014235e6-flexographic-press-operator) | 12177 28th Street N St. Petersburg, FL |  | 2026-11-07 |  |
 | Online Labels Group | [Flexographic Press Operator](https://online-labels.breezy.hr/p/ce599aad1ae7-flexographic-press-operator) | 2001 E Lake Mary Blvd Sanford, FL |  | 2026-11-07 |  |
@@ -117,7 +114,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Sleeper | [UX Researcher I](https://jobs.ashbyhq.com/sleeper/168b7639-7759-4880-a94f-7de72607f538) | San Francisco | $75,000 to $95,000 | 2026-11-04 |  |
 | Benesch | [Railroad Grade Crossing – Designer](https://www.benesch.com/job-openings/5255944007?gh_jid=5255944007) | Remote | $36 to $40/hour | 2026-11-04 |  |
 | Atari | [Industrial Designer](https://job-boards.greenhouse.io/atariinc/jobs/5442825008) | Atari - US (Remote) |  | 2026-11-04 |  |
-| SeatGeek | [UX Design - New Grad](https://seatgeek.com/jobs/8248135?gh_jid=8248135) | New York, New York | $110,000 to $130,000 | 2026-11-04 |  |
 | Hachette Book Group | [Junior Designer, Artisan Books](https://jobs.gem.com/hachette-book-group/am9icG9zdDq4gNO5VDyVBFM9h0FQsnZv) | 1290 Avenue of the Americas | $55,500 | 2026-11-04 |  |
 | Reformation | [Ecommerce Producer](https://job-boards.greenhouse.io/reformation/jobs/8177590) | Los Angeles, CA | $75,000 | 2026-11-04 |  |
 | Atari | [Junior Generalist Engineer (Video Games)](https://job-boards.greenhouse.io/atariinc/jobs/5434070008) | Atari - US (Remote); Implicit Conversions | $65,000 to $85,000 | 2026-11-04 |  |
@@ -142,7 +138,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | PMG | [Graduate Leadership Program - Creative Motion Designer](https://job-boards.greenhouse.io/pmg/jobs/8594740002) | Dallas, Texas |  | 2026-11-04 |  |
 | PMG | [Graduate Leadership Program - Junior Designer](https://job-boards.greenhouse.io/pmg/jobs/8594731002) | Dallas, Texas |  | 2026-11-04 |  |
 | TEGNA Inc. | [News Producer](https://boards.greenhouse.io/tegnainc/jobs/5187933007?gh_jid=5187933007) | KHOU-TV Houston |  | 2026-11-04 |  |
-| Dorsia | [Designer](https://job-boards.greenhouse.io/dorsia/jobs/5173121007) | Miami, FL or New York City, NY | $70,000 to $90,000 | 2026-11-04 |  |
 | SWA Group | [Entry-Level Landscape Designer (1-3 years)](https://swa-group.breezy.hr/p/6da9365001fb-entry-level-landscape-designer-1-3-years) | Sausalito, CA |  | 2026-11-04 |  |
 | OpenArt AI | [Product UI/UX Designer - Junior Level](https://jobs.ashbyhq.com/openart/4cc44d51-f824-4d54-bbfa-25a1937bec2d) | San Francisco |  | 2026-11-04 |  |
 | Accenture Federal Services | [Data Visualization Specialist](https://boards.greenhouse.io/accenturefederalservices/jobs/4683855006?gh_jid=4683855006) | Suitland, MD |  | 2026-11-04 | clearance |
@@ -186,7 +181,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Service Corporation International | [Memorial Designer](https://sci.wd5.myworkdayjobs.com/SCI/job/TX---Pflugerville/Memorial-Designer_Req167535) | TX - Pflugerville |  | 2026-10-20 |  |
 | DNOW | [Engineering Designer](https://distributionnow.wd5.myworkdayjobs.com/DNOW_Careers/job/US-CO-Denver-1422-Delgany-Street-Suite-100/Engineering-Designer_R08523) | US CO Denver 1422 Delgany Street, Suite 100 |  | 2026-10-20 |  |
 | xAI | [Data Visualization Engineer](https://job-boards.greenhouse.io/xai/jobs/5265194007) | Palo Alto, CA | $100,000 to $198,000 | 2026-10-20 | US citizens/persons only |
-| Formlabs | [Industrial Designer - Entry Level](https://careers.formlabs.com/job/8249032/apply/?gh_jid=8249032) | Boston, MA | $90,000 to $120,000 | 2026-10-20 |  |
 | Quanta Services | [Piping Designer](https://careers-quanta.icims.com/jobs/18961/piping-designer/job) | Huntersville, NC |  | 2026-10-20 |  |
 | The New York Times | [Journalist, Graphics Intensive](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4728037005) | New York, NY | $82,414.80 | 2026-10-20 |  |
 | TikTok | [Product Designer Graduate (TikTok-Design) - 2027 Start](https://lifeattiktok.com/search/7667791791502821637) | San Jose, California, United States of America |  | 2026-10-20 |  |

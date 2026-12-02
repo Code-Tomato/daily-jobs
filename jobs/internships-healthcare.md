@@ -1,11 +1,23 @@
 # Internships and co-ops: Healthcare
 
-3,123 open, newest first (by the date the scraper first saw them), updated 2026-12-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,135 open, newest first (by the date the scraper first saw them), updated 2026-12-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Intuitive Surgical | [Clinical Development Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000164668609-clinical-development-engineering-intern) | Sunnyvale, CA, us |  | 2026-12-02 |  |
+| Intuitive Surgical | [Medical Imaging Intern](https://jobs.smartrecruiters.com/Intuitive/744000164668289-medical-imaging-intern) | Sunnyvale, CA, us |  | 2026-12-02 |  |
+| Baylor Scott & White Health | [Intern - Healthcare Finance](https://jobs.bswhealth.com/us/en/job/26021329) | Dallas, Texas, United States |  | 2026-12-02 |  |
+| Central Health (Travis County) | [Medical Assistant Apprentice (On Site, Austin, TX)](https://careers-centralhealth.icims.com/jobs/11403/medical-assistant-apprentice-%28on-site%2c-austin%2c-tx%29/job) | Austin, TX |  | 2026-12-02 |  |
+| CommonSpirit Health (St. Luke's Health) | [Summer Nurse Intern Grand Island](https://www.commonspirit.careers/job/grand-island/summer-nurse-intern-grand-island/35300/104035477664) · Summer 2028 | GRAND ISLAND, NE |  | 2026-12-02 |  |
+| CommonSpirit Health (St. Luke's Health) | [Summer Nurse Intern Kearney](https://www.commonspirit.careers/job/kearney/summer-nurse-intern-kearney/35300/104035477680) · Summer 2028 | KEARNEY, NE |  | 2026-12-02 |  |
+| CommonSpirit Health (St. Luke's Health) | [Summer Nurse Intern Lincoln](https://www.commonspirit.careers/job/lincoln/summer-nurse-intern-lincoln/35300/104035477584) · Summer 2028 | LINCOLN, NE |  | 2026-12-02 |  |
+| CommonSpirit Health (St. Luke's Health) | [Summer Nurse Intern Omaha](https://www.commonspirit.careers/job/omaha/summer-nurse-intern-omaha/35300/104035477568) · Summer 2028 | OMAHA, NE |  | 2026-12-02 |  |
+| Henry Ford Health | [Respiratory Therapy Extern](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017151646-respiratory-therapy-extern) | Southfield, MI, us |  | 2026-12-02 |  |
+| Munson Healthcare | [Medical Assistant Apprenticeship - Cedarwood Internal Medicine](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017157201-medical-assistant-apprenticeship-cedarwood-internal-medicine) | Traverse City, Michigan, us | $17.01 to $17.26/hour | 2026-12-02 |  |
+| Neptune Medical | [Clinical Development Engineering Co-op](https://job-boards.greenhouse.io/neptunemedical/jobs/4759752005) | Burlingame, California, United States | $38 to $45/hour | 2026-12-02 |  |
+| UTMB Health | [Pharmacy Intern - LEGACI Program - Inpatient and Specialty Pharmacies](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2606502&lang=en) | United States-Texas-Galveston; United States-Texas-Galveston |  | 2026-12-02 |  |
 | Emerson (NI) | [Environmental, Health, and Safety Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013501) | Reno, NV, United States |  | 2026-12-01 |  |
 | Baton Rouge Primary Care Collaborative Inc | [Medical Assistant Intern](https://brpcc.bamboohr.com/careers/155) | Baton Rouge, Louisiana, United States |  | 2026-12-01 |  |
 | Cabarrus Rowan Community Health Centers | [Medical Assistant Apprenticeship Program](https://crchc.bamboohr.com/careers/634) | Salisbury, North Carolina, United States |  | 2026-12-01 |  |
@@ -744,15 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104246) | 1610 NASA RD 1, Nassau Bay, Texas,United States | $20 to $23.75/hour | 2026-11-14 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104256) | 4026 N MACARTHUR BLVD, Warr Acres, Oklahoma,United States | $20 to $23.75/hour | 2026-11-14 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104098) | 12902 EAST 96TH STREET, NORTH, Owasso, Oklahoma,United States | $20 to $23.75/hour | 2026-11-14 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1099003) | 1393 BIG BEND RD., Ballwin, Missouri,United States | $20 to $23.75/hour | 2026-11-14 |  |
-| CVS Health | [Pharmacy Intern - Grad](https://jobs.cvshealth.com/us/en/job/R1104030) | 111 PIONEER TRL, Chaska, Minnesota,United States | $24.25 to $42/hour | 2026-11-14 |  |
-| Munson Healthcare | [Nurse Externship - Days](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990016848036-nurse-externship-days) · Summer 2027 | Traverse City, Michigan, us |  | 2026-11-14 |  |
-| Munson Healthcare | [Nurse Externship - Nights](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990016847956-nurse-externship-nights) · Summer 2027 | Traverse City, Michigan, us |  | 2026-11-14 |  |
-| Tenet Healthcare | [Pharmacist Intern](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2503017258) | Memphis, TN, United States |  | 2026-11-14 |  |
-| University Health (San Antonio) | [Student Nurse Intern PRN](https://careers.universityhealth.com/job/san-antonio/student-nurse-intern-prn/43277/103227644576) | San Antonio, TX |  | 2026-11-14 |  |
-| University Health (San Antonio) | [Student Nurse Intern PRN](https://careers.universityhealth.com/job/san-antonio/student-nurse-intern-prn/43277/103227644624) | San Antonio, TX |  | 2026-11-14 |  |
-| University Health (San Antonio) | [Student Nurse Intern PRN](https://careers.universityhealth.com/job/san-antonio/student-nurse-intern-prn/43277/57577778832) | San Antonio, TX |  | 2026-11-14 |  |
-| University Health (San Antonio) | [Student Nurse Intern PRN](https://careers.universityhealth.com/job/san-antonio/student-nurse-intern-prn/43277/64871768128) | San Antonio, TX |  | 2026-11-14 |  |
-| University Health (San Antonio) | [Student Nurse Intern PRN](https://careers.universityhealth.com/job/san-antonio/student-nurse-intern-prn/43277/64871768320) | San Antonio, TX |  | 2026-11-14 |  |
-| University Health (San Antonio) | [Student Nurse Intern PRN](https://careers.universityhealth.com/job/san-antonio/student-nurse-intern-prn/43277/64871768560) | San Antonio, TX |  | 2026-11-14 |  |
-| Ascension | [Intern Imaging](https://jobs.ascension.org/us/en/job/30447) | Evansville, IN, US |  | 2026-11-13 |  |

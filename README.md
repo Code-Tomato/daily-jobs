@@ -6,38 +6,38 @@ resume and finds the ones you actually qualify for. The companies are the career
 Greenhouse, Lever, Ashby, SmartRecruiters, Workable, BambooHR, Breezy, Rippling, Recruitee, Teamtailor, Pinpoint and Gem.
 
 <!-- stats -->
-**626,406 US job postings from 20,435 companies**, updated 2026-12-01 (14,620 first seen that day).
+**633,809 US job postings from 20,436 companies**, updated 2026-12-02 (14,074 first seen that day).
 
-- [Internships and co-ops](jobs/internships.md): 16,866 open, 944 new this week
-- [New grad and entry level](jobs/new-grad.md): 48,568 open, 3,973 new this week
+- [Internships and co-ops](jobs/internships.md): 16,955 open, 918 new this week
+- [New grad and entry level](jobs/new-grad.md): 49,227 open, 3,907 new this week
 
 <details><summary>Postings by field</summary>
 
 | Field | Postings |
 |---|---:|
-| Business, consulting and operations | 128,089 |
-| Healthcare | 96,752 |
-| Skilled trades, service and retail | 66,471 |
-| Sales, marketing and communications | 55,911 |
-| Software engineering | 50,467 |
-| Other | 47,402 |
-| Finance, accounting and banking | 35,857 |
-| Mechanical, aerospace and manufacturing | 26,547 |
-| Data, ML and AI | 26,147 |
-| Hardware, chips and embedded | 17,652 |
-| Civil, construction and environmental | 16,395 |
-| Product, program and project management | 14,384 |
-| HR, legal and policy | 13,837 |
-| Other engineering | 9,292 |
-| Education | 8,889 |
-| Science and research | 7,239 |
-| Design and creative | 5,075 |
+| Business, consulting and operations | 129,046 |
+| Healthcare | 97,909 |
+| Skilled trades, service and retail | 68,643 |
+| Sales, marketing and communications | 56,634 |
+| Software engineering | 50,841 |
+| Other | 47,872 |
+| Finance, accounting and banking | 36,152 |
+| Mechanical, aerospace and manufacturing | 26,737 |
+| Data, ML and AI | 26,393 |
+| Hardware, chips and embedded | 17,759 |
+| Civil, construction and environmental | 16,575 |
+| Product, program and project management | 14,523 |
+| HR, legal and policy | 13,921 |
+| Other engineering | 9,349 |
+| Education | 8,991 |
+| Science and research | 7,322 |
+| Design and creative | 5,142 |
 
 </details>
 
-1,029 companies are a curated list; 19,406 more were found on the job-board systems with open APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, BambooHR and others) and are checked daily (56 failed on their last check).
+1,029 companies are a curated list; 19,407 more were found on the job-board systems with open APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, BambooHR and others) and are checked daily (55 failed on their last check).
 
-Curated boards that failed or looked wrong on their last check (their older postings are kept): Albertsons, American Express, Ascension, Autodesk, CVS Health, Calpine, Canva, Cursor, Daimler Truck North America, Deloitte, Disney, Epic Systems, Fluence Energy, Fluor, GE Aerospace, GoodRx, Harman, Humana, JetZero, Kyndryl, MD Anderson, NXP, Nielsen, Occidental University Recruiting, Old Mission, Qorvo, SAP, Southwest Airlines, Synchrony, T-Mobile, Thoughtworks, Valaris, xAI.
+Curated boards that failed or looked wrong on their last check (their older postings are kept): AEP, AIG, AT&T, Abbott, Academy Sports + Outdoors, Accenture, Adobe, Air Liquide, Air Products, Airbus, Albemarle, Albertsons, Alcon, Allstate, Ally Financial, Altera, American Express, Ameriprise Financial, Amgen, Applied Materials, Argonne National Laboratory, Arrowstreet Capital, Ascension, Austin Community College, Autodesk, BD, Bank of America, Barclays, BlackRock, Blue Origin, Boston Dynamics, Broadcom, Broadridge, Brookhaven National Laboratory, CME Group, CNA Insurance, CVS Health, Calpine, Canva, Capital Group, Capital One, CarMax, Cardinal Health, Caterpillar, Cboe, Centene, Chipotle, Citi, Clear Channel Outdoor, Cohesity, Cook Children's, Corebridge Financial, Covestro, Cox Enterprises, Cursor, DNOW, Daimler Truck North America, Danaher, Deloitte, Deutsche Bank, Dexcom, Dick's Sporting Goods, Disney, Dow, ERCOT, Enbridge, Entegris, Equifax, Expedia Group, FICO, Fannie Mae, Federal Reserve System, Fermilab, Fidelity Investments, Fifth Third Bank, Flowserve, Fluence Energy, Fox Corporation, Fractal Analytics, GE Aerospace, GE HealthCare, GEICO, GM, Gap Inc., Gartner, Gilead Sciences, Global Payments, GlobalFoundries, GoodRx, Grubhub, Guardian Life, Guidehouse, HP Inc, HPE, Harman, Home Depot, Houston Methodist, Humana, Huntington Bank, Huntsman, Huron, IQVIA, Illumina, Ingram Micro, Insulet, Intel, Invesco, JetZero, John Hancock (Manulife), Johnson & Johnson, KLA, KeyBank, Kimberly-Clark, Kodiak Gas Services, Kyndryl, LPL Financial, Lowe's, Lumentum, M&T Bank, MD Anderson, MKS Instruments, MUFG Americas, Marathon Petroleum, Marsh McLennan, Marvell, Mastercard, McKesson, Medtronic, Methodist Health System, Microchip, Micron, Mizuho Americas, Morgan Stanley, Motorola Solutions, NVIDIA, NXP, Nationwide, Nielsen, Nike, Nordstrom, Northern Trust, Northwestern Mutual, ONEOK, Oaktree Capital Management, Occidental University Recruiting, Old Mission, Onto Innovation, PIMCO, PNC, PTC, PayPal, Petco, Plains All American, Polaris, Port Houston, Prairie View A&M University, Primoris, Proofpoint, Prudential, PwC, Qorvo, Quantiphi, RELX, RSM US, Rady Children's Health Orange County (CHOC), Raymond James, Repsol, ResMed, RingCentral, Rocket Companies, Rockwell Automation, SAP, SWBC, Sabre, SailPoint, Salesforce, Samsung Semiconductor, Santander US, Semtech, Service Corporation International, ServiceTitan, Sharp HealthCare, Shriners Children's, Snap, Sonos, Sony, Southwest Airlines, Stryker, Synchrony, T-Mobile, T. Rowe Price, TD Bank, TIAA, Target, Tarleton State University, Tempus, Texas A&M AgriLife Extension, Texas A&M AgriLife Research, Texas A&M Engineering Experiment Station (TEES), Texas A&M International University, Texas A&M University, Texas A&M University System Offices, Texas A&M University-Kingsville, Texas A&M University-San Antonio, Texas Capital, The Hartford, Thermo Fisher Scientific, Thomson Reuters, Thoughtworks, Thrivent, Tokyo Electron, TransUnion, Trimble, U.S. Bank, USAA, University of Chicago, University of Texas at Austin, Valaris, Verizon, Viavi Solutions, Visa, Vistra, Waste Connections, Wells Fargo, Westlake, Wood Mackenzie, Workday, Xcel Energy, Zendesk, Zillow, Zoom, athenahealth, bp, eBay, xAI.
 <!-- /stats -->
 
 ## Three ways to use it

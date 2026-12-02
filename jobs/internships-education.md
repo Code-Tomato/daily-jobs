@@ -1,6 +1,6 @@
 # Internships and co-ops: Education
 
-65 open, newest first (by the date the scraper first saw them), updated 2026-12-01.
+64 open, newest first (by the date the scraper first saw them), updated 2026-12-02.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -29,7 +29,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Strada Education Foundation | [Strada Education Foundation Internship: Employer Alignment/Institute for the Future of Work Intern](https://jobs.lever.co/stradaeducation/407e6cd0-5789-4366-9449-23461c5e77bb) | Washington, DC | $22.75 to $25/hour | 2026-11-05 |  |
 | Virginia Moca | [Education Internship Spring 2027](https://virginiamoca.bamboohr.com/careers/46) · Spring 2027 | Virginia Beach, Virginia, United States | $15/hour | 2026-11-05 |  |
 | Stand Together | [KIP Spring 2027 - North America Programs Intern - Foundation for Economic Education](https://jobs.lever.co/standtogether/181f25c2-aafc-43de-8f8e-242987eef1c6) · Spring 2027 | Washington, DC |  | 2026-11-05 |  |
-| Stand Together | [KIP Spring 2027 - Programs Outreach Intern - Foundation for Economic Education](https://jobs.lever.co/standtogether/b46a3ae5-18a1-40e3-ba75-a97fb42bf3dd) · Spring 2027 | Atlanta, Georgia |  | 2026-11-05 |  |
 | Stand Together | [KIP Spring 2027 - Training and Education Intern - Atlas Network](https://jobs.lever.co/standtogether/4544fd5a-2854-40db-9e4d-a3b7da8cad3a) · Spring 2027 | Arlington, Virginia |  | 2026-11-05 |  |
 | Safe Harbor | [Education Intern – Spring 2027 (Unpaid)](https://safeharborsc.bamboohr.com/careers/229) · Spring 2027 | Greenville, South Carolina, United States |  | 2026-11-05 |  |
 | The Paley Center for Media | [Peter Roth Internship 2027](https://paleycenter.bamboohr.com/careers/227) | New York, New York, United States | $17/hour | 2026-11-05 |  |
