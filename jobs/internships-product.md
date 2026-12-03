@@ -1,11 +1,16 @@
 # Internships and co-ops: Product, program and project management
 
-271 open, newest first (by the date the scraper first saw them), updated 2026-12-02.
+275 open, newest first (by the date the scraper first saw them), updated 2026-12-03.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| apexanalytix | [Project Management Intern](https://ats.rippling.com/apexanalytix-careers/jobs/a8bfeeca-64f4-4408-b37d-f0c251f6067e) | Greensboro, NC |  | 2026-12-03 |  |
+| Workato | [Intern, Product Management](https://www.workato.com/careers?gh_jid=8968192002#open-roles) | Palo Alto, California |  | 2026-12-03 |  |
+| Trimble | [Product Management Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295) | US - CO, Westminster | $22.69 to $34.04/hour | 2026-12-03 | no visa sponsorship |
+| Trimble | [Product Management Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296) | US - CO, Westminster | $22.69 to $34.04/hour | 2026-12-03 | no visa sponsorship |
+| Entrusted Contracting | [Project Manager Apprentice](https://jobs.gem.com/entrusted-contracting/am9icG9zdDpm_iLfx694lNfhnqkVosek) | West Palm Beach, FL, Jupiter, FL, Stuart, FL | $45,000 | 2026-12-03 |  |
 | Lennox | [Product Management Intern](https://globalcareers-lennox.icims.com/jobs/59838/product-management-intern/job) | Richardson, TX | $22.50 to $25/hour | 2026-12-02 |  |
 | Lenovo | [Product Management Intern - Summer 2027](https://jobs.lenovo.com/en_US/careers/JobDetail/Product-Management-Intern/84554) · Summer 2027 | United States of America, Illinois, Chicago |  | 2026-12-02 |  |
 | Microsoft | [Senior Program Manager, Intern Program Innovation](https://apply.careers.microsoft.com/careers/job/1970393557075895) | Redmond, WA, US | $116,900 to $222,600 | 2026-12-02 |  |
@@ -36,7 +41,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Illumio | [Technical Product Management Intern](https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af) · Winter 2026 | Sunnyvale, California - HQ |  | 2026-11-24 | no visa sponsorship |
 | Illumio | [Technical Program Manager Intern](https://jobs.ashbyhq.com/illumio/c7efc869-b5da-48ca-a6ce-defc15525a34) | Sunnyvale, California - HQ |  | 2026-11-24 | no visa sponsorship |
 | Illumio | [Product Manager Intern](https://jobs.ashbyhq.com/illumio/1dbbc51c-ede6-4067-98df-9e4d9d06f6d3) · Winter 2027 | Sunnyvale, California - HQ |  | 2026-11-24 | no visa sponsorship |
-| Illumio | [Product Design Intern](https://jobs.ashbyhq.com/illumio/a047eb49-ac58-46f7-9043-b226f74a5605) · Winter 2026 | Sunnyvale, California - HQ |  | 2026-11-24 | no visa sponsorship |
+| Illumio | [Product Design Intern](https://jobs.ashbyhq.com/illumio/a047eb49-ac58-46f7-9043-b226f74a5605) | Sunnyvale, California - HQ |  | 2026-11-24 | no visa sponsorship |
 | Illumio | [Product Management Intern, Solution Economics](https://jobs.ashbyhq.com/illumio/96759634-4161-4931-9cf3-5933035be101) | Sunnyvale, California - HQ |  | 2026-11-24 | no visa sponsorship |
 | Oceaneering | [2027 Project Management Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11960) | Hanover, MD, United States (hybrid) | $30/hour | 2026-11-24 |  |
 | Zebra Technologies | [2027 Summer Internship (US) - Product Management](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103660) · Summer 2027 | Lincolnshire, Illinois (hybrid) | $29 to $34/hour | 2026-11-24 | no visa sponsorship |
@@ -76,7 +81,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Bask Health | [Apprentice Product Manager](https://apply.workable.com/j/641A955226) | United States |  | 2026-11-12 |  |
 | Bask Health | [Product Management Intern](https://apply.workable.com/j/AAE5145A49) | United States |  | 2026-11-12 |  |
 | Bask Health | [Product Operations Intern](https://apply.workable.com/j/69C7B282BF) | United States |  | 2026-11-12 |  |
-| Rubrik | [Product Management Intern (MSP), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8346967?gh_jid=8346967) · Summer 2027 | Palo Alto, CA |  | 2026-11-12 |  |
 | Insomniac Games | [Publishing Project Management Intern - Undergraduate](https://job-boards.greenhouse.io/insomniac/jobs/6226347004) | United States, Burbank, CA | $36.50/hour | 2026-11-12 | no visa sponsorship |
 | Businessolver - Invitation Only | [Product Manager Internship (Remote)](https://job-boards.greenhouse.io/businessolverinvitationonly/jobs/8375098) | remote | $23.40/hour | 2026-11-11 |  |
 | Rubrik | [Product Management Intern (RCV), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8350601?gh_jid=8350601) · Summer 2027 | Palo Alto, CA |  | 2026-11-11 |  |

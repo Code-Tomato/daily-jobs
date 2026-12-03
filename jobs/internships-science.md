@@ -1,11 +1,16 @@
 # Internships and co-ops: Science and research
 
-135 open, newest first (by the date the scraper first saw them), updated 2026-12-02.
+137 open, newest first (by the date the scraper first saw them), updated 2026-12-03.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AbbVie | [2027 Genomic Medicine Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017201316-2027-genomic-medicine-intern-phd-) | North Chicago, IL, us |  | 2026-12-03 |  |
+| AbbVie | [2027 AIMS Biologics Analytical Research & Development Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017196804-2027-aims-biologics-analytical-research-development-intern) | North Chicago, IL, us |  | 2026-12-03 |  |
+| AbbVie | [2027 Clinical Pharmacology Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017185270-2027-clinical-pharmacology-intern-phd-) | North Chicago, IL, us |  | 2026-12-03 |  |
+| Cedars-Sinai | [Research Intern, Koltsova Lab](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22473) | Los Angeles, CA, United States |  | 2026-12-03 |  |
+| Trace3 | [Innovation Research & Development Lab Intern](https://job-boards.greenhouse.io/trace3/jobs/8306880) | Houston, TX | $18 to $27/hour | 2026-12-03 |  |
 | BioAgilytix | [Scientific Research Intern](https://jobs.lever.co/bioagilytix/15cf94be-093e-49a6-ad47-e5aea261829e) | San Diego, CA |  | 2026-12-02 |  |
 | BioAgilytix | [Scientific Research Intern](https://jobs.lever.co/bioagilytix/b4b50775-e027-48c5-8f4a-1a82e283ae47) | Boston, MA |  | 2026-12-02 |  |
 | Calico | [Intern, Vascular Cell Biology (BS)](https://www.calicolabs.com/careers/?gh_jid=8967933002) · Fall 2027 | South San Francisco, CA | $45 to $65/hour | 2026-12-02 |  |
@@ -75,7 +80,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | AbbVie | [2027 Formulation Sciences Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990016617271-2027-formulation-sciences-intern-phd-) | North Chicago, IL, us |  | 2026-11-04 |  |
 | AbbVie | [2027 Synthetic Chemistry Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990016617336-2027-synthetic-chemistry-intern-phd-) | North Chicago, IL, us |  | 2026-11-04 |  |
 | Tenet Healthcare | [Cath Lab Tech Extern](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603027812) | Rock Hill, SC, United States |  | 2026-11-04 |  |
-| Environmental Science Associates | [Intern - Florida Environmental Internship (Winter and Summer 2027)](https://job-boards.greenhouse.io/environmentalscienceassociates/jobs/5457591008) · Summer 2027 | Tampa, Florida, United States |  | 2026-11-04 |  |
 | Continental Group Sector ContiTech | [CO-OP Engineering Lab](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000158575235-co-op-engineering-lab) | Marysville, Ohio, us |  | 2026-11-04 |  |
 | Flagship Pioneering Co-Op Program | [Tilde Bio: Bioconjugation Chemistry Co-Op](https://job-boards.greenhouse.io/fspco-op012325/jobs/8919167002) | Cambridge, MA USA | $25 to $35/hour | 2026-11-04 |  |
 | AbbVie | [2027 PDS&T Bioassay Scientist Co-Op (June - Dec)](https://jobs.smartrecruiters.com/AbbVie/3743990016415816-2027-pds-t-bioassay-scientist-co-op-june-dec-) | Irvine, CA, us |  | 2026-11-04 |  |
@@ -127,11 +131,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Occidental University Recruiting | [Geology Intern](https://oxy.wd5.myworkdayjobs.com/UniversityRelations/job/Houston-Texas/Geology-Intern_JR110202) | Houston, Texas |  | 2026-10-20 |  |
 | Tenet Healthcare | [Laboratory Student Extern](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603025622) | Fort Mill, SC, United States |  | 2026-10-20 |  |
 | Scripps Research | [INTERN RESEARCH STUDENT NONPAID - SANNA LAB](https://recruiting2.ultipro.com/SCR1003TSRI/JobBoard/98759e7d-7ede-4c0b-ac7b-2c6293c7b522/OpportunityDetail?opportunityId=d0dae5fa-a3a8-4a63-bb87-2c11e7c61a89) | San Diego, CA, USA |  | 2026-10-20 |  |
-| Varda | [Formulation Science Internship - Summer 2027](https://job-boards.greenhouse.io/vardaspace/jobs/8005846003) · Summer 2027 | El Segundo, California, United States |  | 2026-10-20 | US citizens/persons only |
 | Ascension | [Cath Lab Tech Intern](https://jobs.ascension.org/us/en/job/2026-445061) | Racine, WI, US |  | 2026-10-20 |  |
 | Etched | [Lab Operations Intern](https://jobs.ashbyhq.com/Etched/7d400861-c124-475f-8cef-73b9fd5199cf) | San Jose |  | 2026-10-20 |  |
 | Southwest Research Institute | [STUDENT ASSISTANT-R&D - STUDENT ENGINEER - Laboratory Engineer](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=18-01640) · Fall 2026 | San Antonio, Texas |  | 2026-10-20 | US citizens/persons only |
-| Varda | [Biologics Formulation Research Internship - Spring 2027](https://job-boards.greenhouse.io/vardaspace/jobs/7824834003) · Spring 2027 | El Segundo, California, United States |  | 2026-10-20 | US citizens/persons only |
 | Tenet Healthcare | [Lab Student Extern - Float Pool](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2503025142) | West Palm Beach, FL, United States |  | 2026-10-20 |  |
 | La Jolla Institute for Immunology | [Immunology Intern](https://jobs.dayforcehcm.com/en-US/lji/CANDIDATEPORTAL/jobs/1583) | 9420 Athena Cir, La Jolla, CA 92037, USA |  | 2026-10-20 |  |
 | UTMB Health | [Student Assistant, Clinical Laboratory Sciences](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2506203&lang=en) | United States-Texas-Galveston |  | 2026-10-20 |  |

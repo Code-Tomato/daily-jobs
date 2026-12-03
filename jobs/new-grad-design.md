@@ -1,11 +1,14 @@
 # New grad and entry level: Design and creative
 
-183 open, newest first (by the date the scraper first saw them), updated 2026-12-02.
+187 open, newest first (by the date the scraper first saw them), updated 2026-12-03.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AECOM | [Entry-Level Transportation Designer](https://jobs.smartrecruiters.com/AECOM2/744000164928562-entry-level-transportation-designer) | New York, NY, us |  | 2026-12-03 | no visa sponsorship |
+| Chemistry | [Studio Designer](https://ats.rippling.com/chemistry-careers/jobs/711afdaa-2f72-4b75-bb95-3d00d1ea7a24) | Boston, MA |  | 2026-12-03 |  |
+| Intersection | [Production Designer](https://ats.rippling.com/intersection/jobs/c393129d-88a1-42c6-9975-6714cd21dd63) | New York, NY (hybrid) | $65,000 to $75,000 | 2026-12-03 |  |
 | Konrad | [UI/UX Designer](https://www.konrad.com/careers/job/8219881003?gh_jid=8219881003) | New York | $80,000 to $100,000 | 2026-12-01 |  |
 | Motorola Solutions | [Video Surveillance Technician](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Las-Vegas-NV-NV07/Video-Surveillance-Technician_R71068) | Las Vegas, NV (NV07) | $18.33/hour | 2026-12-01 | no visa sponsorship |
 | SpaceX | [Data Visualization Engineer](https://boards.greenhouse.io/spacex/jobs/8946222002?gh_jid=8946222002) | Palo Alto, CA | $100,000 to $198,000 | 2026-12-01 | US citizens/persons only |
@@ -43,6 +46,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ICF | [Substation Protection & Control Designer - Remote](https://careers.icf.com/us/en/job/R2603868) | Reston, Virginia, United States of America (remote) | $67,355 to $114,503 | 2026-11-18 | no visa sponsorship |
 | UMT - Internal | [Jr. Creative, Copy](https://job-boards.greenhouse.io/umt/jobs/8949124002) | Brooklyn, NY | $73,000 to $85,000 | 2026-11-18 |  |
 | Axiom Space | [User Interface Designer](https://axiomspace.wd5.myworkdayjobs.com/External_Career_Site/job/Houston/User-Interface-Designer_JR100920) | Houston |  | 2026-11-17 |  |
+| Burson | [Burson Summer 2027 HBSI (Creative, NY Hybrid)](https://www.bursonglobal.com/careers/jobs?gh_jid=5483189008) · Summer 2027 | New York, New York, United States (hybrid) | $15 to $19/hour | 2026-11-17 |  |
 | Bohler | [Landscape Designer](https://jobs.gem.com/bohler-/am9icG9zdDrii6RfWSkIbRfbk5w7x6is) | NJ - Warren |  | 2026-11-17 | no visa sponsorship, US citizens/persons only |
 | Bohler | [Landscape Designer](https://jobs.gem.com/bohler-/am9icG9zdDpJF1yuLabQcf3boF59TogT) | PA - Chalfont |  | 2026-11-17 | no visa sponsorship, US citizens/persons only |
 | Siemens Energy | [Drafter / Designer](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Drafter-Designer/306748) | Richland, Mississippi, United States |  | 2026-11-17 |  |

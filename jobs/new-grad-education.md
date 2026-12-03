@@ -1,11 +1,16 @@
 # New grad and entry level: Education
 
-369 open, newest first (by the date the scraper first saw them), updated 2026-12-02.
+372 open, newest first (by the date the scraper first saw them), updated 2026-12-03.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/5d2a009732a3-after-school-educator) | Mendham, NJ | $21/hour | 2026-12-03 |  |
+| Inspira Education | [DAT Tutor](https://job-boards.greenhouse.io/inspiraeducation/jobs/5499659008) | Remote, United States |  | 2026-12-03 |  |
+| Senior Resource Group, LLC | [Fitness Instructor - The Village at Sherman Oaks](https://jobs.smartrecruiters.com/SeniorResourceGroupLLC/744000164867530-fitness-instructor-the-village-at-sherman-oaks) | Los Angeles, CA, us |  | 2026-12-03 |  |
+| Texas Health Resources | [Admissions Specialist-Full-Time Night's](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012822&lang=en) | Fort Worth |  | 2026-12-03 |  |
+| Magical Beginnings | [Preschool Teacher- PAID WINTER BREAK](https://jobs.lever.co/magicalbeginningslc/77848195-778b-4d55-9630-84ce1421fedc) | Kingston, MA |  | 2026-12-03 |  |
 | Green Tree School & Services | [Special Education Paraprofessional](https://jobs.ashbyhq.com/Green-Tree-School-and-Services/84c69e9c-0278-403b-a35b-921fb45ef262) | Philadelphia, PA |  | 2026-12-02 |  |
 | Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/aab8e0fb64d7-after-school-educator) | Weehawken, NJ | $21/hour | 2026-12-01 |  |
 | Capitol Language Services | [After-School Dance Instructor](https://capitollanguageservices.bamboohr.com/careers/71) | Washington, District of Columbia, United States | $85/hour | 2026-12-01 |  |
@@ -71,7 +76,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CSC Generation | [Seasonal Chef Instructor (Sur La Table)](https://jobs.lever.co/cscgeneration-2/d02d9a5a-787c-4448-bf57-f16641e278d9) | Westlake, OH |  | 2026-11-12 |  |
 | Playbook | [Yoga Instructor (Contractor)](https://jobs.lever.co/playbook/4b273521-6abb-4e6f-b8e0-bd3038549477) | Redwood City, CA | $50 to $65/hour | 2026-11-12 |  |
 | Studyfetch | [Tutors](https://ats.rippling.com/studyfetch/jobs/f7a32366-8db5-4928-9c14-b60b5ddf2d65) | Beverly Hills, CA | $200 to $250/hour | 2026-11-12 |  |
-| BelovED Community & Empowerment Academy Charter Schools | [High School Math Support Teacher/ TA](https://apply.workable.com/j/BF8771DC17) | Jersey City, New Jersey, United States | $44,000 to $59,000 | 2026-11-12 |  |
+| BelovED Community & Empowerment Academy Charter Schools | [High School STEM Support Teacher/ TA](https://apply.workable.com/j/BF8771DC17) | Jersey City, New Jersey, United States | $44,000 to $59,000 | 2026-11-12 |  |
 | Frontier Schools | [Math Teacher](https://frontierschools.bamboohr.com/careers/240) | Kansas City, Missouri, United States |  | 2026-11-12 |  |
 | Brella | [Teacher - Pasadena](https://brella.breezy.hr/p/4ff105a72e15-teacher-pasadena) | Pasadena, CA |  | 2026-11-11 |  |
 | Big Ideas Educational Services | [Afterschool PE Teacher - 3PM-6PM](https://bigideas.bamboohr.com/careers/148) | Miami-Gardens, Florida, United States |  | 2026-11-11 |  |
@@ -159,7 +164,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | DREAM | [[Immediate Start] Recess Coach - East Harlem Elementary and Middle School](https://jobs.lever.co/wearedream/27b34abb-26da-4fa6-b786-0776224b93f7) | New York, NY - Multi-Site | $17.50 to $18/hour | 2026-11-05 |  |
 | Faith Life Church | [Music Teacher (part time)](https://faithlife.bamboohr.com/careers/130) | Powell, Ohio, United States |  | 2026-11-05 |  |
 | Lansing School District | [Everett Junior Varsity Girls Volleyball Coach](https://jobs.lever.co/lansingschools/9e2d80a5-77ce-494f-a3f4-19176734c1ac) | Lansing, MI |  | 2026-11-05 |  |
-| Magical Beginnings | [Toddler Preschool Teacher](https://jobs.lever.co/magicalbeginningslc/fb4caba1-34f6-4c81-8a09-22d502ec57ab) | Pembroke, MA |  | 2026-11-05 |  |
 | Yu Ming Charter School | [[2026-2027] School Custodian](https://yumingcharterschool.bamboohr.com/careers/251) | Oakland, California, United States | $23 to $28/hour | 2026-11-05 |  |
 | KidTown Learning Academy | [2026-2027 4K Teacher](https://kidtownlearningacademy.bamboohr.com/careers/38) | Milwaukee, Wisconsin, United States |  | 2026-11-05 |  |
 | Ilisagvik College | [Adjunct Instructor (CDL/HEO)](https://ilisagvik.bamboohr.com/careers/337) | Utqiaġvik, Alaska, United States |  | 2026-11-05 |  |
@@ -252,7 +256,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Apollo After School | [Part Time Substitute Educator](https://apollo-after-school.breezy.hr/p/7337b96b63d2-part-time-substitute-educator) | Alhambra, CA | $21/hour | 2026-11-04 |  |
 | Uncommon Schools | [High School Science Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000154675789-high-school-science-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-04 |  |
 | Stanford Medicine Children's Health | [Certified Diabetes Care and Education Specialist](https://jobs.smartrecruiters.com/StanfordMedicineChildrensHealth/3743990015978056-certified-diabetes-care-and-education-specialist) | PALO ALTO, CA, us | $49.06 to $61.33/hour | 2026-11-04 |  |
-| Tines | [Technical Support Engineer I](https://job-boards.greenhouse.io/tines/jobs/6220150004) | Boston, MA (Remote) | $85,000 to $95,000 | 2026-11-04 |  |
 | Unitek Learning | [Student Services Specialist](https://jobs.smartrecruiters.com/UnitekLearning/744000152498428-student-services-specialist) | Idaho Falls, ID, us |  | 2026-11-04 |  |
 | YMCA of Central Texas | [Specialty & Enrichment Instructor](https://ymca-of-central-texas.breezy.hr/p/57e1f742bcc3-specialty-enrichment-instructor) | Round Rock, TX | $15 to $19/hour | 2026-11-04 |  |
 | Apollo After School | [Part-Time Substitute Educator](https://apollo-after-school.breezy.hr/p/f525d8832968-part-time-substitute-educator) | Mendham, NJ | $21/hour | 2026-11-04 |  |

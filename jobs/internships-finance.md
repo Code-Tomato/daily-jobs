@@ -1,11 +1,28 @@
 # Internships and co-ops: Finance, accounting and banking
 
-781 open, newest first (by the date the scraper first saw them), updated 2026-12-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+785 open, newest first (by the date the scraper first saw them), updated 2026-12-03. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Castleton Commodities | [Commodities Trading Summer Analyst Internship Program (Summer 2028 Internship)](https://osv-cci.wd1.myworkdayjobs.com/CCICareers/job/Stamford-CT/Commodities-Trading-Summer-Analyst-Internship-Program--Summer-2028-Internship-_R1417) · Summer 2028 | Stamford, CT |  | 2026-12-03 |  |
+| Chubb | [Insurance Specialist - Internship (Summer 2027)](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/37382) · Summer 2027 | Johnston, IA, United States |  | 2026-12-03 |  |
+| Creative Spirit | [Summer 2027 Accounting Intern - Voya Financial](https://creative-spirit.breezy.hr/p/dace8fd25374-summer-2027-accounting-intern-voya-financial) · Summer 2027 | United States | $23 to $27/hour | 2026-12-03 |  |
+| Creative Spirit | [Summer 2027 Finance Intern - Voya Financial](https://creative-spirit.breezy.hr/p/98461e47e7e6-summer-2027-finance-intern-voya-financial) · Summer 2027 | United States | $23 to $27/hour | 2026-12-03 |  |
+| Creative Spirit | [Summer 2027 Technology Intern - Voya Financial](https://creative-spirit.breezy.hr/p/440ba3290e20-summer-2027-technology-intern-voya-financial) · Summer 2027 | United States | $25 to $30/hour | 2026-12-03 |  |
+| Creative Spirit | [Summer Student - Institutional Distribution - Voya](https://creative-spirit.breezy.hr/p/1752d7fb9ddf-summer-student-institutional-distribution-voya) · Summer | New York, NY | $23/hour | 2026-12-03 |  |
+| Creative Spirit | [Summer Student - Insurance Solutions - Voya](https://creative-spirit.breezy.hr/p/5c4a0356ccd7-summer-student-insurance-solutions-voya) · Summer | New York, NY | $23/hour | 2026-12-03 |  |
+| Creative Spirit | [Summer Student - Investment Risk Management - Voya](https://creative-spirit.breezy.hr/p/78ff8c5e6726-summer-student-investment-risk-management-voya) · Summer | New York, NY | $23/hour | 2026-12-03 |  |
+| Creative Spirit | [Summer Student - Multi Asset Strategies & Solutions - Voya](https://creative-spirit.breezy.hr/p/a43e6b6f1736-summer-student-multi-asset-strategies-solutions-voya) · Summer 2026 | New York, NY | $23/hour | 2026-12-03 |  |
+| Current Advisors | [Spring and Summer 2027 Internships](https://jobs.ashbyhq.com/current-advisors/13c59ad7-8e3c-45b0-b7b6-88c2711d9757) · Summer 2027 | Ithaca, NY |  | 2026-12-03 |  |
+| D.A. Davidson | [Class of 2028 Financial Sponsors Group, Investment Banking - Summer Analyst](https://jobs.lever.co/dadavidson/d1790372-e8cd-4d87-9570-8c20b95cd2ab) · Summer | New York, NY |  | 2026-12-03 |  |
+| Minitab | [Accounting (Accounts Receivables) Intern](https://job-boards.greenhouse.io/minitab/jobs/8200386003) | State College, Pennsylvania, United States |  | 2026-12-03 | no visa sponsorship |
+| Mom's Meals | [Finance Intern](https://jobs.lever.co/momsmeals/5152eb2f-0035-4519-9756-7c8edf946161) | Ankeny, IA |  | 2026-12-03 |  |
+| Nasdaq | [Market Intelligence Desk Intern - Capital Markets, 2027 Summer Internship](https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/USA---New-York-City---New-York/Market-Intelligence-Desk-Intern---Capital-Markets--2027-Summer-Internship_R0027331) · Summer 2027 | USA - New York City - New York |  | 2026-12-03 |  |
+| Tactile Medical | [Accounting Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4528752009) · Summer 2027 | Minneapolis, Minnesota (hybrid) | $24/hour | 2026-12-03 | no visa sponsorship |
+| Truist | [2027 Wholesale Summer Analyst Program: Client Coverage & Credit and Enterprise Payments (Return Intern)](https://careers.truist.com/us/en/job/R0122239) · Summer | Atlanta, Georgia, USA |  | 2026-12-03 |  |
+| KPMG | [Tax Intern / Greenville Winter 2028](https://www.kpmguscareers.com/jobdetail/?jobId=140155) · Winter 2028 | Greenville, SC |  | 2026-12-03 | no visa sponsorship |
 | Boston Scientific | [Finance & Accounting Emerging Leaders Program and Summer 2028 Finance Intern](https://bostonscientific.eightfold.ai/careers/job/563602813868922) · Summer 2028 | Maple Grove, MN, US; Marlboro, MA, US (hybrid) | $43,368 to $58,552 | 2026-12-02 | no visa sponsorship |
 | Protiviti | [Chicago Internal Audit and Financial Advisory Intern - 2027](https://roberthalf.wd1.myworkdayjobs.com/ProtivitiNA/job/CHICAGO/Chicago-Internal-Audit-and-Financial-Advisory-Intern---2027_JR-258795) | CHICAGO | $28 to $38/hour | 2026-12-02 | no visa sponsorship |
 | Amplify | [Summer 2027: Finance Intern](https://jobs.ashbyhq.com/amplify/57fd7a69-c4d7-49c1-83e8-27414ab7f853) · Summer 2027 | Remote - United States |  | 2026-12-02 |  |
@@ -33,7 +50,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Wells Fargo | [2028 Investment Banking Summer Internship – Early Careers (Chicago/DC)](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/WASHINGTON-DC/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Chicago-DC-_R-588594-1) · Summer | WASHINGTON DC |  | 2026-12-01 | no visa sponsorship |
 | Wells Fargo | [2028 Investment Banking Summer Internship – Early Careers](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577) · Summer | NEW YORK, NY |  | 2026-12-01 | no visa sponsorship |
 | Four Hands | [Digital Asset Management Intern](https://job-boards.greenhouse.io/fourhands/jobs/4526916009) · Spring 2027 | Austin, TX |  | 2026-12-01 |  |
-| iCapital | [Client Management, Wealth Managers - Summer 2027 Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8956525002) · Summer 2027 | New York, New York, United States |  | 2026-12-01 |  |
 | PNC | [Corporate & Institutional Banking Undergraduate Intern – Treasury Management](https://pnc.wd5.myworkdayjobs.com/External/job/AZ---Phoenix/Corporate---Institutional-Banking-Undergraduate-Intern---Treasury-Management_R243239-1) | AZ - Phoenix | $18 to $35/hour | 2026-12-01 | no visa sponsorship |
 | PNC | [Corporate & Institutional Banking Undergraduate Intern – Real Estate Banking](https://pnc.wd5.myworkdayjobs.com/External/job/DC---Washington-20006/Corporate---Institutional-Banking-Undergraduate-Intern---Real-Estate-Banking_R243236-1) | DC - Washington (20006) | $25.24 to $42.07/hour | 2026-12-01 | no visa sponsorship |
 | PNC | [Corporate & Institutional Banking Undergraduate Intern – Agency Finance](https://pnc.wd5.myworkdayjobs.com/External/job/TX---Dallas-75240/Corporate---Institutional-Banking-Undergraduate-Intern---Agency-Finance_R243233-1) | TX - Dallas (75240) |  | 2026-12-01 | no visa sponsorship |
@@ -84,7 +100,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Edward Jones | [Financial Advisor Branch Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26235&siteid=5374&PageType=JobDetails&jobid=1436977) | United States |  | 2026-11-24 |  |
 | GoFundMe | [Finance Intern, Summer 2027](https://job-boards.greenhouse.io/gofundme/jobs/8379980) · Summer 2027 | San Francisco, CA (hybrid) | $30/hour | 2026-11-24 |  |
 | Harrison Street | [Summer 2027 Accounting Intern](https://jobs.lever.co/harrisonst/270f8c23-2116-4be7-87d2-1c5d16be42e7) · Summer 2027 | Chicago, IL |  | 2026-11-24 |  |
-| iCapital | [Investment Due Diligence - Summer 2027 Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8959236002) · Summer 2027 | New York, New York, United States |  | 2026-11-24 |  |
 | iCapital | [Investment Strategy - Summer 2027 Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958529002) · Summer 2027 | New York, New York, United States |  | 2026-11-24 |  |
 | LLR Partners | [2027 LLR Diversity Collaborate - Summer 2028 Investment Team Internship](https://job-boards.greenhouse.io/llrpartnersjobs/jobs/4479187009) · Summer 2028 | Philadelphia |  | 2026-11-24 |  |
 | Pacific Northwest National Laboratory | [Undergraduate Business Student - Finance & Accounting Intern (Summer 2027)](https://careers.pnnl.gov/careers-home/jobs/14441) · Summer 2027 | Richland, Washington | $17.13 to $27.02/hour | 2026-11-24 | US citizens/persons only, clearance |
@@ -180,7 +195,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Alaska Permanent Fund Corporation | [APFC 2027 Summer Finance Internship](https://apfc.bamboohr.com/careers/182) · Summer 2027 | Juneau, Alaska, United States | $25 to $27/hour | 2026-11-14 |  |
 | Carlisle | [Corporate Tax Intern - CSL](https://jobs.smartrecruiters.com/Carlisle/3743990016853096-corporate-tax-intern-csl) | Scottsdale, Arizona, us | $22 to $23/hour | 2026-11-14 |  |
 | Clicklease | [Staff Accounting Intern](https://ats.rippling.com/clicklease/jobs/ffaea196-7c7d-415e-85c3-9d59e90c446a) | Draper, UT | $18/hour | 2026-11-14 |  |
-| David Zwirner | [Accounting Intern](https://job-boards.greenhouse.io/davidzwirnergallery/jobs/5295032007) | New York, NY | $17/hour | 2026-11-14 |  |
 | ESCO Group | [Accounting Intern](https://escogroup.bamboohr.com/careers/374) | Marion, Iowa, United States |  | 2026-11-14 |  |
 | Financial Technology Partners | [2028 Summer Analyst, Investment Banking (New York)](https://job-boards.greenhouse.io/financialtechnologypartners/jobs/8928899002) · Summer 2028 | New York | $110,000 | 2026-11-14 | no visa sponsorship |
 | Financial Technology Partners | [2028 Summer Analyst, Investment Banking (San Francisco)](https://job-boards.greenhouse.io/financialtechnologypartners/jobs/8929161002) · Summer 2028 | San Francisco | $110,000 | 2026-11-14 | no visa sponsorship |
@@ -227,7 +241,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | NBCUniversal | [Finance Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000160678499-finance-internships-summer-2027) · Summer 2027 | Miami, FL, us | $25/hour | 2026-11-10 | no visa sponsorship |
 | NBCUniversal | [Finance Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000160677969-finance-internships-summer-2027) · Summer 2027 | New York, NY, us | $25/hour | 2026-11-10 | no visa sponsorship |
 | NBCUniversal | [Finance Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000160677459-finance-internships-summer-2027) · Summer 2027 | Universal City, CA, us | $25/hour | 2026-11-10 | no visa sponsorship |
-| R.J. O'Neil | [Finance Intern](https://rjoneilcompany.bamboohr.com/careers/38) | Montgomery, Illinois, United States | $18/hour | 2026-11-09 |  |
 | Analog Devices | [Design Evaluation Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Design-Evaluation-Engineering-Intern_R267479) | US, CA, San Jose, Rio Robles | $25 to $46/hour | 2026-11-07 |  |
 | Entegris | [Internal Audit Co-Op](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Internal-Audit-Co-Op_REQ-14475) · Spring 2027 | Billerica, MA | $20 to $30/hour | 2026-11-07 |  |
 | GCM Grosvenor | [2027 Fund Accounting Summer Intern](https://job-boards.greenhouse.io/gcmgrosvenor/jobs/7989281003) · Summer | Chicago, Illinois, United States | $65,000 to $70,000 | 2026-11-07 | no visa sponsorship |
@@ -375,7 +388,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Retire SMART Holdings, Inc. | [Financial Advisor Intern - Summer 2027](https://retiresmart.bamboohr.com/careers/47) · Summer 2027 | Omaha, Nebraska, United States |  | 2026-11-04 |  |
 | Sage Home Loans Corporation | [2027 Summer Intern / Sage Home Loans](https://job-boards.greenhouse.io/sagehomeloanscorporation/jobs/8223283) · Summer 2027 | Charlotte, NC | $20 to $35/hour | 2026-11-04 |  |
 | Viking Global Investors | [Private Equity Investment Intern - Summer 2027](https://job-boards.greenhouse.io/vikingglobalinvestors/jobs/6203684004) · Summer 2027 | New York, NY | $250,000 | 2026-11-04 |  |
-| Capstone Investment Advisors | [Summer 2027 - Investment Internship NYC](https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8827973002) · Summer 2027 | New York, New York | $29 to $40/hour | 2026-11-04 |  |
 | Zuckerman Investment Group | [Wealth Manager - MBA Intern](https://ats.rippling.com/zuckerman-investment-group/jobs/1a985c49-4fa7-4dfc-8544-52ed47e4654a) · Summer 2027 | Chicago, IL |  | 2026-11-04 | no visa sponsorship |
 | EQT Corporation | [Commodities Trading Intern](https://job-boards.greenhouse.io/eqtcorporation/jobs/5422432008) | Remote |  | 2026-11-04 | US citizens/persons only |
 | EQT Corporation | [Commodities Trading Intern](https://job-boards.greenhouse.io/eqtcorporation/jobs/5421186008) | Remote |  | 2026-11-04 | US citizens/persons only |
@@ -385,7 +397,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | EQT Corporation | [Operations Accounting Intern](https://job-boards.greenhouse.io/eqtcorporation/jobs/5420577008) | Remote |  | 2026-11-04 |  |
 | Farmers Mutual Hail Insurance Company | [Crop Adjuster Intern (Nebraska)](https://job-boards.greenhouse.io/farmersmutualhailinsurancecompany/jobs/4404035009) · Summer 2027 | US-Remote |  | 2026-11-04 | no visa sponsorship |
 | National Information Solutions Cooperative (NISC) | [Intern - Customer Care & Billing Support (Energy)](https://job-boards.greenhouse.io/nisc/jobs/8193381) · Summer 2027 | Lake Saint Louis, MO |  | 2026-11-04 |  |
-| National Life Insurance Company | [Internal Audit Intern – Summer 2027](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4402221009) · Summer 2027 | Montpelier, VT | $19 to $28/hour | 2026-11-04 | no visa sponsorship |
 | Covista | [Internal Audit Intern](https://jobs.smartrecruiters.com/Covista/744000148802159-internal-audit-intern) | Chicago, IL, us |  | 2026-11-04 |  |
 | EQT Corporation | [Corporate Tax Intern](https://job-boards.greenhouse.io/eqtcorporation/jobs/5418000008) | Canonsburg, PA |  | 2026-11-04 |  |
 | Fireclay Partners | [Internship - Investment Banking Summer Associate (Summer 2027)](https://fireclay-partners.breezy.hr/p/b0cb24cbf7dd-internship-investment-banking-summer-associate-summer-2027) · Summer 2027 | Kansas City, MO |  | 2026-11-04 |  |
@@ -407,7 +418,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Winsupply | [Accounting Intern](https://jobs.smartrecruiters.com/Winsupply1/3743990015014837-accounting-intern) | Moraine, OH, us |  | 2026-11-04 |  |
 | ATA | [Intern Spring 2028](https://ats.rippling.com/ata/jobs/4938b470-7b58-4f97-a9e8-244f4ae54c7a) · Spring 2028 | Memphis, TN |  | 2026-11-04 |  |
 | ATA | [Intern](https://ats.rippling.com/ata/jobs/61303da4-67e4-4088-a424-ef92b2a4ef55) | Union City, TN |  | 2026-11-04 |  |
-| Compeer Financial | [Crop Insurance Intern](https://job-boards.greenhouse.io/compeerfinancial/jobs/5398257008) | WI-Fond du Lac | $19 to $22/hour | 2026-11-04 | no visa sponsorship |
 | D.A. Davidson | [Class of 2028 Equity Capital Markets Research Intern](https://jobs.lever.co/dadavidson/18eacdf7-ac6b-4111-a815-9d4afd5259e3) | New York, NY |  | 2026-11-04 |  |
 | Compeer Financial | [Intern Ag Lending](https://job-boards.greenhouse.io/compeerfinancial/jobs/5399937008) | IL-Sycamore | $19 to $20/hour | 2026-11-04 | no visa sponsorship |
 | Equal Ventures | [MBA VC Internship - Insurance](https://jobs.ashbyhq.com/equal-ventures/8ca5f603-3eb4-4af1-bac6-57c2d652de98) | New York City |  | 2026-11-04 |  |
@@ -429,7 +439,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Cottingham & Butler | [2027 Summer Claims Adjuster Internship](https://boards.greenhouse.io/cottinghambutlerinsuranceservicesinc/jobs/5290326008?gh_jid=5290326008) · Summer 2027 | Dubuque, Iowa, United States |  | 2026-11-04 |  |
 | Jencap | [2027 Summer Insurance Internship](https://job-boards.greenhouse.io/jencapinc/jobs/5198365007) · Summer 2027 | Atlanta, GA; Houston, TX; Red Bank, NJ; Worcester, MA |  | 2026-11-04 |  |
 | ATA | [Intern](https://ats.rippling.com/ata/jobs/3a22e4ae-7995-4890-a89f-b764bd03f41a) | Jackson, TN |  | 2026-11-04 |  |
-| Optiver Private | [Institutional Trader Intern (2027 Start - Chicago)](https://job-boards.greenhouse.io/optiverprivate/jobs/8402208002) | Chicago, Illinois, United States | $45,000 to $50,000 | 2026-11-04 |  |
 | Moneco Advisors | [Wealth Management Internship](https://job-boards.greenhouse.io/monecoadvisors/jobs/4307976009) | Fairfield, CT |  | 2026-11-04 |  |
 | Henry & Peters | [Accounting Internships - Summer 2028](https://henrypeters.bamboohr.com/careers/32) · Summer 2028 | Tyler, Texas, United States |  | 2026-11-04 | no visa sponsorship |
 | Lomography | [Sales & Marketing Intern - College Credit](https://lomography.recruitee.com/o/sales-marketing-intern-college-credit) | Brooklyn, NY, US |  | 2026-11-04 |  |
@@ -625,7 +634,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SIG | [Trading Operations Co-op with Drexel University](https://careers.sig.com/careers-home/jobs/11666) | Bala Cynwyd (Philadelphia Area), Pennsylvania |  | 2026-10-20 |  |
 | Deloitte | [Tax - Tax Intern - San Juan Accounting - Winter 2027](https://apply.deloitte.com/en_US/careers/JobDetail/Tax-Tax-Intern-San-Juan-Accounting-Winter-2027/371528) · Winter 2027 | San Juan, Puerto Rico, United States | $25 to $48/hour | 2026-10-20 |  |
 | Edward Jones | [Financial Advisor Branch Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26235&siteid=5374&PageType=JobDetails&jobid=1437070) | Clay Center, Kansas, United States |  | 2026-10-20 |  |
-| Zoox | [Contract Student Worker - Freeways Data Evaluation (20 hrs/wk)](https://jobs.lever.co/zoox/ad992e12-39da-4046-b766-45f928924575) | Foster City, CA | $30/hour | 2026-10-20 |  |
 | Deloitte | [Tax - Tax Intern - Japanese Services Group - Summer 2027, Winter 2028](https://apply.deloitte.com/en_US/careers/JobDetail/Tax-Tax-Intern-Japanese-Services-Group-Summer-2027-Winter-2028/371100) · Summer 2027 | Atlanta, Georgia, United States; Chicago, Illinois, United States; Dal | $25 to $48/hour | 2026-10-20 |  |
 | First American | [Commercial Title Underwriting Graduate Intern (Summer 2027)](https://careers.firstam.com/us/en/job/R059172) · Summer 2027 | Clayton, Missouri, United States of America |  | 2026-10-20 |  |
 | First American | [Commercial Title Underwriting Graduate Intern (Summer 2027)](https://careers.firstam.com/us/en/job/R059075) · Summer 2027 | Portland, Oregon, United States of America |  | 2026-10-20 |  |
@@ -722,8 +730,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BNY | [2027 BNY Summer Internship Program - Office of the CFO - Finance & Strategy (Pittsburgh, PA)](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/81260) · Summer | Pittsburgh, PA, United States |  | 2026-10-20 | no visa sponsorship |
 | BNY | [2027 BNY Summer Internship Program - Audit (Pittsburgh, PA)](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/81262) · Summer | Pittsburgh, PA, United States |  | 2026-10-20 | no visa sponsorship |
 | New York Life | [2027 Apogem Capital Summer Internship - Tax](https://careers.newyorklife.com/careers/job/43977195) · Summer | Remote, New York, United States | $30/hour | 2026-10-20 |  |
-| Zipline | [Accounting Intern (Summer 2027)](https://www.zipline.com/open-roles/7894364003?gh_jid=7894364003) · Summer 2027 | South San Francisco, California, USA | $34/hour | 2026-10-20 | no visa sponsorship |
-| Zipline | [Accounting Intern (Spring 2027)](https://www.zipline.com/open-roles/7893921003?gh_jid=7893921003) · Spring 2027 | South San Francisco, California, USA | $34/hour | 2026-10-20 | no visa sponsorship |
 | Intuit | [Summer 2027: MBA Product Marketing Intern, FinTech Lending](https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-marketing-intern-fintech-lending/27595/101313096000) · Summer 2027 | Mountain View, California | $29.50 to $56.50/hour | 2026-10-20 |  |
 | Deloitte | [Tax - Tax Intern - Accounting - Summer 2028](https://apply.deloitte.com/en_US/careers/JobDetail/Tax-Tax-Intern-Accounting-Summer-2028/362622) · Summer 2028 | Atlanta, Georgia, United States; Baltimore, Maryland, United States; B | $25 to $48/hour | 2026-10-20 |  |
 | Milliman | [Actuarial Intern - Summer 2027 Internship/Co-Op (May 2027 Start) - FRM, Life, LTS](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=9046020d-55da-4ba3-bbc2-549260724bb5) · Summer 2027 | Chicago, IL, USA; Chicago, IL, USA | $23 to $46/hour | 2026-10-20 |  |
@@ -744,15 +750,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Deloitte | [Consultative Offerings - Investment Banking Summer Analyst - Corporate Finance](https://apply.deloitte.com/en_US/careers/JobDetail/Consultative-Offerings-Investment-Banking-Summer-Analyst-Corporate-Finance/364072) · Summer 2029 | Charlotte, North Carolina, United States; Chicago, Illinois, United St | $25/hour | 2026-10-20 | no visa sponsorship |
 | SIG | [Tax Internship: Summer 2027](https://careers.sig.com/careers-home/jobs/10965) · Summer 2027 | Bala Cynwyd (Philadelphia Area), Pennsylvania |  | 2026-10-20 | no visa sponsorship |
 | Deloitte | [Consultative Offerings - Government & Public Services - Summer Scholar - Accounting and Finance](https://apply.deloitte.com/en_US/careers/JobDetail/Consultative-Offerings-Government-Public-Services-Summer-Scholar-Accounting-and-Finance/360265) · Summer 2028 | Sacramento, California, United States | $36/hour | 2026-10-20 | no visa sponsorship, clearance |
-| Garda Capital | [Trading Assistant Intern](https://job-boards.greenhouse.io/gardacp/jobs/4308947004) · Summer 2027 | Wayzata, Minnesota, United States | $30/hour | 2026-10-20 |  |
 | D. E. Shaw | [Proprietary Trading Intern (New York) – Summer 2027](https://www.deshaw.com/careers/Proprietary-Trading-Intern-New-York-Summer-2027-5731) · Summer 2027 | New York |  | 2026-10-20 |  |
 | ExxonMobil | [Students Seeking Internship/Co-op Opportunities in Trading](https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Students-Seeking-InternshipCo-op-Opportunities-in-Trading-TX-77389/1417886900/) | Spring, TX, US |  | 2026-10-20 |  |
 | Goldman Sachs | [2027 / Americas / Wilmington / Wealth Management, Tax and Trust Services / Summer Analyst](https://higher.gs.com/roles/155814) · Summer | DE, United States |  | 2026-10-20 |  |
 | Goldman Sachs | [2027 / Americas / New York City Area / Controllers / Summer Analyst](https://higher.gs.com/roles/164002) · Summer | New York, NY, United States |  | 2026-10-20 |  |
 | Goldman Sachs | [2027 / Americas / Dallas Metro Area / Controllers / Summer Analyst](https://higher.gs.com/roles/164003) · Summer | Dallas, TX, United States |  | 2026-10-20 |  |
 | Goldman Sachs | [2027 / Americas / Salt Lake City / Controllers / Summer Analyst](https://higher.gs.com/roles/164004) · Summer | Salt Lake City, UT, United States |  | 2026-10-20 |  |
-| Goldman Sachs | [2027 / Americas / New York City Area / Internal Audit, Technology Audit / Summer Analyst](https://higher.gs.com/roles/170695) · Summer | New York, NY, United States |  | 2026-10-20 |  |
-| Goldman Sachs | [2027 / Americas / Salt Lake City / Corporate Treasury / Summer Analyst](https://higher.gs.com/roles/170697) · Summer | Salt Lake City, UT, United States |  | 2026-10-20 |  |
-| Goldman Sachs | [2027 / Americas / Salt Lake City / Internal Audit, Technology Audit / Summer Analyst](https://higher.gs.com/roles/170698) · Summer | Salt Lake City, UT, United States |  | 2026-10-20 |  |
-| Goldman Sachs | [2027 / Americas / Dallas Metro Area / Tax / Summer Analyst](https://higher.gs.com/roles/170710) · Summer | Dallas, TX, United States |  | 2026-10-20 |  |
-| Goldman Sachs | [2027 / Americas / Dallas Metro Area / Internal Audit, Business Audit / Summer Analyst](https://higher.gs.com/roles/170721) · Summer | Dallas, TX, United States |  | 2026-10-20 |  |

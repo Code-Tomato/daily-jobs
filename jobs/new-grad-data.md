@@ -1,11 +1,24 @@
 # New grad and entry level: Data, ML and AI
 
-1,525 open, newest first (by the date the scraper first saw them), updated 2026-12-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,534 open, newest first (by the date the scraper first saw them), updated 2026-12-03. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| ABS (American Bureau of Shipping) | [Data Scientist](https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5091) | Houston, TX, United States |  | 2026-12-03 |  |
+| Air | [Data Engineer](https://job-boards.greenhouse.io/air/jobs/4531343009) | Pittsburgh, Pennsylvania, United States |  | 2026-12-03 | US citizens/persons only |
+| DataVisor | [Data Scientist (Entry Level) - LLMs for Fraud Detection](https://apply.workable.com/j/26662D53C4) | Mountain View, California, United States | $130,000 | 2026-12-03 |  |
+| DataVisor | [Data Scientist, Fraud Analytics](https://apply.workable.com/j/FC5ABB4A50) | Mountain View, California, United States | $120,000 to $170,000 | 2026-12-03 |  |
+| Gruve | [AI Vibe Coder](https://gruve.ai/careers/?gh_jid=5496454008) | USA (Remote) | $70,000 to $80,000 | 2026-12-03 | no visa sponsorship, US citizens/persons only |
+| Marcus Thomas, LLC | [Associate Data Engineer (Cleveland, OH / Hybrid)](https://ats.rippling.com/marcus-thomas-careers/jobs/59d4c6f9-0547-4c73-9832-2e467f01ff92) | Warrensville Heights, OH (hybrid) | $65,000 to $75,000 | 2026-12-03 | no visa sponsorship |
+| UnitedHealth Group | [Associate AI/ML Engineer](https://careers.unitedhealthgroup.com/job/minnetonka/associate-ai-ml-engineer/34088/102526430176) | Minnetonka, Minnesota | $77,000 to $137,600 | 2026-12-03 |  |
+| Wr | [Data Analyst - 2025958](https://jobs.lever.co/wr/1ac9b391-2c72-4d54-b00d-0ad90f4fa136) | Towson, MD |  | 2026-12-03 |  |
+| NPR | [Associate Product Manager, AI Network Initiatives](https://job-boards.greenhouse.io/nationalpublicradioinc/jobs/4752269005) | New York, New York, United States; Washington, District of Columbia, U (hybrid) | $96,531.14 to $109,216.12 | 2026-12-03 |  |
+| Lincoln Financial | [Associate Data Engineer, AI Data Products](https://jobs.lincolnfinancial.com/job/Radnor-Associate-Data-Engineer%2C-AI-Data-Products-PA/1433876400/) | Radnor, PA, US |  | 2026-12-03 |  |
+| TikTok | [Content Judgement Operations - Graduate (TikTok AI Data Service and Operations) - 2027 Start](https://lifeattiktok.com/search/7714604975856781573) | San Jose, California, United States of America |  | 2026-12-03 |  |
+| TikTok | [Partner Operations Manager - Graduate (TikTok AI Data Service and Operations) - 2027 Start](https://lifeattiktok.com/search/7714592492383684869) | San Jose, California, United States of America |  | 2026-12-03 |  |
+| TikTok | [AI Data Strategy Program Manager - Graduate (TikTok AI Data Service and Operations) - 2027 Start](https://lifeattiktok.com/search/7714311398222809397) | San Jose, California, United States of America |  | 2026-12-03 |  |
 | Clera | [Founding Engineer, AI and Geometry / CAD](https://jobs.ashbyhq.com/Clera/280efa84-8869-491a-8cb4-4badccbc3b42) | remote |  | 2026-12-02 | no visa sponsorship |
 | Deepgram | [SDET, Agentic AI (Desktop Apps)](https://jobs.ashbyhq.com/Deepgram/4a6b5eb2-4720-4ec8-8d7d-4ae0f7bbe2cc) | USA - Remote |  | 2026-12-02 |  |
 | DigitalOcean | [IT Internal Auditor, AI & Automation](https://www.digitalocean.com/careers/position/apply/?gh_jid=8433896) | Denver (hybrid) | $70,000 to $90,000 | 2026-12-02 |  |
@@ -19,7 +32,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Volga Partners | [AI Evaluators, T1 / Manufacturing SME / Engineers, Inventory Clerks, Supervisors](https://apply.workable.com/j/88C8D5687A) | United States (remote) |  | 2026-12-02 |  |
 | Volga Partners | [AI Evaluators, T1 / Real Estate SME - Real Estate Agent/Broker](https://apply.workable.com/j/28C08E26CA) | United States (remote) | $18 to $50/hour | 2026-12-02 |  |
 | Volga Partners | [Professional & Technical SME / AI Evaluator / T1](https://apply.workable.com/j/FA8B70CD06) | United States (remote) | $22 to $60/hour | 2026-12-02 |  |
-| Dscout | [Analyst - Data & AI](https://job-boards.greenhouse.io/dscout/jobs/4509416009) | Chicago, Illinois (remote) |  | 2026-12-02 |  |
+| Dscout | [Analyst - Data & AI](https://job-boards.greenhouse.io/dscout/jobs/4509416009) | Chicago, Illinois |  | 2026-12-02 |  |
 | Burgess & Niple | [Water/Wastewater Engineer, Early Career](https://job-boards.greenhouse.io/burgessniple/jobs/4388104009) | Columbus, OH |  | 2026-12-02 |  |
 | GOODWILL IND OF THE CHESAPEAKE INC | [Data Entry - NB](https://goodwill-ind-of-the-chesapeake-inc.breezy.hr/p/5cc6c11c7fd6-data-entry-nb) | Baltimore, MD | $20.54/hour | 2026-12-02 |  |
 | Goldman Sachs | [Asset & Wealth Management, Quantitative Investment Strategies, Liquid Alternatives, Analyst / Associate - New ](https://higher.gs.com/roles/186421) | New York, NY, United States | $100,000 to $180,000 | 2026-12-02 |  |
@@ -543,7 +556,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Landmarkbio | [Associate Scientist, Analytics](https://jobs.lever.co/landmarkbio/75301f3a-db07-4973-9a19-a26bc8cbc021) | Watertown, MA | $90,000 to $110,000 | 2026-11-05 |  |
 | Dnb | [Data Acquisition Manager (R-20049)](https://jobs.lever.co/dnb/2bb5469b-b88f-41db-beef-42effabe214e) | Austin - Texas - United States |  | 2026-11-05 |  |
 | Dnb | [Data Acquisition Manager (R-20050)](https://jobs.lever.co/dnb/851f0d35-65f2-4439-b570-4955fb2b7568) | Jacksonville - Florida - United States |  | 2026-11-05 |  |
-| Arizent | [Data & AI Engineer](https://jobs.ashbyhq.com/arizent/5f246f2b-8cd1-41ec-916c-9ed37a6b07a5) | NYC / Midtown Manhattan |  | 2026-11-05 |  |
 | Conner Strong & Buckelew | [Associate Consultant – Data Analytics Team](https://job-boards.greenhouse.io/connerstrongbuckelew/jobs/4425616009) | Camden, New Jersey, United States | $75,000 to $110,000 | 2026-11-05 | no visa sponsorship |
 | Artera | [Machine Learning Scientist, Computational Pathology](https://jobs.lever.co/artera/e69fa8b3-ecad-4f6a-b8b6-77d6542dfbe1) | Remote-US |  | 2026-11-05 |  |
 | PingWind | [Data Scientist I](https://jobs.lever.co/pingwind/6929b4ea-eb16-47be-b83d-8ea5a02a7864) | Remote |  | 2026-11-05 |  |
@@ -744,15 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Addepar | [AI Engineer - AI Platform](https://job-boards.greenhouse.io/addepar1/jobs/8906234002) | New York, NY |  | 2026-11-04 | no visa sponsorship |
 | Asklocala 1671530238 | [Analytics & Insights Manager](https://asklocala-1671530238.teamtailor.com/jobs/8626396-analytics-insights-manager) | Coral Gables, United States (remote) |  | 2026-11-04 |  |
 | Fuel Cycle | [Associate AI Engineer (Onsite in Los Angeles)](https://jobs.ashbyhq.com/Fuel-Cycle/0d24c1b6-e79b-4880-890f-a8ddb53b6d0d) | Los Angeles Office | $90,000 to $110,000 | 2026-11-04 |  |
-| Jobs for Humanity | [Full-time & Part-time Data Entry Specialist](https://jobs.smartrecruiters.com/JobsForHumanity/744000157758727-full-time-part-time-data-entry-specialist) | Philadelphia, PA, us |  | 2026-11-04 |  |
-| Safari AI | [AI Deployment Engineer/Manager](https://job-boards.greenhouse.io/safariai/jobs/5275469007) | United States (Remote) |  | 2026-11-04 | no visa sponsorship |
-| Addepar | [Product Manager - Early Career, AI Platform](https://job-boards.greenhouse.io/addepar1/jobs/8910404002) | New York, NY |  | 2026-11-04 | no visa sponsorship |
-| AMS | [Data Science Associate / Involved Media / NYC](https://ats.rippling.com/ams/jobs/26e20c0b-d1ba-4a4e-8a04-707855517f49) | Manhattan, NY | $70,000 to $80,000 | 2026-11-04 | no visa sponsorship |
-| Domino's | [Shift Manager(06748) - 7901 Research Forest Dr., 300](https://jobs.smartrecruiters.com/Dominos/744000157326768-shift-manager-06748-7901-research-forest-dr-300) | The Woodlands, TX, us |  | 2026-11-04 |  |
-| Domino's | [Shift Manager(09274) - 13764 Research Blvd](https://jobs.smartrecruiters.com/Dominos/744000157287564-shift-manager-09274-13764-research-blvd) | Austin, TX, us |  | 2026-11-04 |  |
-| Seven Research | [Seven Research Spring Camp - Graduate Student](https://job-boards.greenhouse.io/sevenresearch/jobs/5461904008) | New York, NY |  | 2026-11-04 |  |
-| City of New York | [Scanning Operator Coordinator, Bureau of Vital Statistics](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016296066-scanning-operator-coordinator-bureau-of-vital-statistics) | New York City, NY, us |  | 2026-11-04 |  |
-| Generate Biomedicines | [Scientist I, Computational Protein Design](https://generatebiomedicines.com/open-positions?gh_jid=4723323006) | Somerville, MA | $140,000 to $196,000 | 2026-11-04 |  |
-| Oxbridge Health | [Data Analyst](https://ats.rippling.com/oxbridge-health/jobs/312cf684-60fc-47d0-b1ac-3c2809b0ad39) | Norwalk, CT |  | 2026-11-04 |  |
-| Sia | [Generative AI Consultant](https://jobs.smartrecruiters.com/Sia/744000156855580-generative-ai-consultant-) | San Francisco, CA, us |  | 2026-11-04 |  |
-| Pindrop | [Research Scientist (Future)](https://job-boards.greenhouse.io/pindropsecurity/jobs/8303881) | US - Remote; US-Remote |  | 2026-11-04 |  |

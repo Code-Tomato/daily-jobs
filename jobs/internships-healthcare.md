@@ -1,11 +1,20 @@
 # Internships and co-ops: Healthcare
 
-3,135 open, newest first (by the date the scraper first saw them), updated 2026-12-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,144 open, newest first (by the date the scraper first saw them), updated 2026-12-03. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Blink Health | [Pharmacy Intern, Part-Time/ Onsite- Pittsburgh, Robinson Township](https://job-boards.greenhouse.io/blinkhealth/jobs/8969789002) | Pittsburgh, PA |  | 2026-12-03 |  |
+| CommonSpirit Health (St. Luke's Health) | [Pharmacist Intern](https://www.commonspirit.careers/job/los-angeles/pharmacist-intern/35300/104104897376) | LOS ANGELES, CA |  | 2026-12-03 |  |
+| Henry Ford Health | [Respiratory Therapy Extern - Respiratory EKG Services](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017182096-respiratory-therapy-extern-respiratory-ekg-services) | Jackson, MI, us |  | 2026-12-03 |  |
+| Munson Healthcare | [Licensed Pharmacy Intern](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017191416-licensed-pharmacy-intern) | Traverse City, Michigan, us |  | 2026-12-03 |  |
+| Munson Healthcare | [Medical Assistant Apprenticeship - Family Practice Clinic](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017183656-medical-assistant-apprenticeship-family-practice-clinic-) | Traverse City, Michigan, us | $17.01 to $17.26/hour | 2026-12-03 |  |
+| NuvoAir | [Clinical Operations Intern](https://jobs.lever.co/NuvoAir/6f7d4083-cce8-461e-8ddf-4b42981f8a29) | United States |  | 2026-12-03 |  |
+| HealthCorps | [Teens Make Health Happen Marketing & Communications Internship](https://apply.workable.com/j/1497997B99) · Spring 2027 | Wilmington, Delaware, United States |  | 2026-12-03 |  |
+| HealthCorps | [Teens Make Health Happen Marketing and Communication Internship](https://apply.workable.com/j/4E4DD3A240) | Tucson, Arizona, United States |  | 2026-12-03 |  |
+| Changing Lives at Home Mental Health Inc. | [Masters Level Graduate Student Intern - 2nd Year](https://clhmentalhealth.bamboohr.com/careers/35) | Baltimore, Maryland, United States |  | 2026-12-03 |  |
 | Intuitive Surgical | [Clinical Development Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000164668609-clinical-development-engineering-intern) | Sunnyvale, CA, us |  | 2026-12-02 |  |
 | Intuitive Surgical | [Medical Imaging Intern](https://jobs.smartrecruiters.com/Intuitive/744000164668289-medical-imaging-intern) | Sunnyvale, CA, us |  | 2026-12-02 |  |
 | Baylor Scott & White Health | [Intern - Healthcare Finance](https://jobs.bswhealth.com/us/en/job/26021329) | Dallas, Texas, United States |  | 2026-12-02 |  |
@@ -747,12 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104643) | 594 RIVER HWY, Mooresville, North Carolina,United States | $20 to $23.75/hour | 2026-11-15 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104648) | 1924 STATESVILLE BLVD., Salisbury, North Carolina,United States | $20 to $23.75/hour | 2026-11-15 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104652) | 310 VERNON ST., Denton, North Carolina,United States | $20 to $23.75/hour | 2026-11-15 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104434) | 3592 YADKINVILLE ROAD, Winston Salem, North Carolina,United States | $20 to $23.75/hour | 2026-11-15 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104437) | 606 COLISEUM DR., Winston Salem, North Carolina,United States | $20 to $23.75/hour | 2026-11-15 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104731) | 31 W. MAIN ST., Radford, Virginia,United States | $20 to $23.75/hour | 2026-11-15 |  |
-| Bask Health | [Patient Experience Intern](https://apply.workable.com/j/9C8D5A5288) | United States |  | 2026-11-14 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104264) | 4150 N. SHEPHERD, Houston, Texas,United States | $20 to $23.75/hour | 2026-11-14 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104237) | 3505 CENTER ST., Deer Park, Texas,United States | $20 to $23.75/hour | 2026-11-14 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104246) | 1610 NASA RD 1, Nassau Bay, Texas,United States | $20 to $23.75/hour | 2026-11-14 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104256) | 4026 N MACARTHUR BLVD, Warr Acres, Oklahoma,United States | $20 to $23.75/hour | 2026-11-14 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104098) | 12902 EAST 96TH STREET, NORTH, Owasso, Oklahoma,United States | $20 to $23.75/hour | 2026-11-14 |  |

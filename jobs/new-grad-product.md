@@ -1,11 +1,17 @@
 # New grad and entry level: Product, program and project management
 
-284 open, newest first (by the date the scraper first saw them), updated 2026-12-02.
+288 open, newest first (by the date the scraper first saw them), updated 2026-12-03.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of New York | [Bureau of Bridges-Associate Project Manager I](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017211276-bureau-of-bridges-associate-project-manager-i) | New York City, NY, us |  | 2026-12-03 |  |
+| City of New York | [Associate Project Manager - Technical Reviewer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017211036-associate-project-manager-technical-reviewer) | Corona, NY, us |  | 2026-12-03 |  |
+| Ford | [Product Manager](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73744) | Dearborn, MI, United States | $72,480 to $162,120 | 2026-12-03 | no visa sponsorship |
+| GeneDx | [Contract Data Product Operations Analyst](https://genedx.com/careers/openings?gh_jid=4760235005) | Remote |  | 2026-12-03 |  |
+| REXEL | [Project Manager](https://jobs.smartrecruiters.com/REXEL1/744000164817579-project-manager) | Sacramento, CA, us | $23 to $34/hour | 2026-12-03 |  |
+| Sharp HealthCare | [Product Manager I - Digital Marketing - Day Shift - Full Time](https://sharp.wd1.myworkdayjobs.com/External/job/Virtual/Product-Manager-I---Digital-Marketing---Day-Shift---Full-Time_JR211933) | Virtual (remote) | $55.31 to $79.92/hour | 2026-12-03 |  |
 | St. Joseph Center | [Licensed ICMS Program Manager - Care Campus](https://jobs.smartrecruiters.com/STJOSEPHCENTER/744000164671479-licensed-icms-program-manager-care-campus) | Los Angeles, CA, us |  | 2026-12-02 |  |
 | AMS | [Junior Product Manager](https://ats.rippling.com/ams/jobs/0b451b73-585e-4e60-a5ff-d88ffe90be46) | Pearl River, NY | $70,000 | 2026-12-02 | no visa sponsorship |
 | Black & Veatch | [Design Build Project Manager](https://careers.bv.com/job/Blue-Ash-Design-Build-Project-Manager-OH/1462319133/) | Blue Ash, OH, US |  | 2026-12-02 |  |
@@ -26,7 +32,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ICF | [Assistant Project Manager](https://careers.icf.com/us/en/job/R2603916) | Bethesda, Maryland, United States of America | $98,614 to $167,644 | 2026-11-26 | no visa sponsorship, US citizens/persons only |
 | JPMorgan Chase | [Retail Real Estate Project Manager II Design Operations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782831) | Columbus, OH, United States |  | 2026-11-26 |  |
 | Kikoff | [Product Operations Specialist](https://job-boards.greenhouse.io/kikoff/jobs/4524378009) | San Francisco | $103,000 to $122,000 | 2026-11-26 |  |
-| Twist Bioscience | [Project Manager, Custom Antibodies](https://job-boards.greenhouse.io/twistbioscience/jobs/8417833) | USA - Remote | $99,000 to $132,000 | 2026-11-26 |  |
 | Fin | [Associate Product Manager - Compliance](https://jobs.ashbyhq.com/fin/cfee7b88-324b-4244-8f06-f4d18d202f53) | New York, NY |  | 2026-11-25 |  |
 | Triumvirate Environmental | [Program Manager](https://job-boards.greenhouse.io/triumvirateenvironmental/jobs/4731723006) | Astoria, NY |  | 2026-11-25 | no visa sponsorship |
 | Funnel Leasing | [Associate Product Manager](https://apply.workable.com/j/29F2E095A4) | United States | $85,000 to $105,000 | 2026-11-25 |  |
@@ -69,7 +74,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Bask Health | [Junior Product Manager, Merchant Platform](https://apply.workable.com/j/1875AAC5C9) | United States |  | 2026-11-12 |  |
 | Guidepoint | [Market Research Project Manager](https://job-boards.greenhouse.io/guidepoint/jobs/8936173002) | New York, New York, United States (hybrid) | $70,000 to $74,000 | 2026-11-12 |  |
 | IXL Learning | [IXL Associate Product Manager](https://www.ixl.com/company/jobs?gh_jid=8936808002) | San Mateo, CA |  | 2026-11-12 |  |
-| Lightmatter | [Associate Operations Program Manager](https://boards.greenhouse.io/lightmatter/jobs/5472106008?gh_jid=5472106008) | Boston, MA; Mountain View, CA |  | 2026-11-12 |  |
+| Lightmatter | [Operations Program Manager (Supply Chain)](https://boards.greenhouse.io/lightmatter/jobs/5472106008?gh_jid=5472106008) | Boston, MA; Mountain View, CA |  | 2026-11-12 |  |
 | GE HealthCare | [Project Management Imaging Specialist, Western Massachusetts and Eastern New York](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Project-Management-Imaging-Specialist--Western-Massachusetts-and-New-England_R4049326-1) | Remote | $80,000 to $120,000 | 2026-11-11 | no visa sponsorship |
 | Northwestern Mutual | [Technical Program Manager II](https://northwesternmutual.wd5.myworkdayjobs.com/CORPORATE-CAREERS/job/Franklin-WI-Corporate/Technical-Program-Manager-II_JR-46308) | Franklin, WI Corporate | $89,360 to $134,040 | 2026-11-11 |  |
 | City of New York | [Program Manager (ACP Sponsor Engagement)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016786436-program-manager-acp-sponsor-engagement-) | New York City, NY, us |  | 2026-11-11 |  |
@@ -101,7 +106,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Black & Veatch | [APG EPC Project Manager](https://careers.bv.com/job/Las-Vegas-APG-EPC-Project-Manager-NV-89044/1454465333/) | Cary, NC, US | $146,530 to $249,100 | 2026-11-05 |  |
 | KLA | [Product Supportability Program Manager](https://kla.wd1.myworkdayjobs.com/Search/job/Phoenix-AZ/Product-Supportability-Program-Manager_2642335) | Phoenix, AZ | $109,000 to $185,300 | 2026-11-05 |  |
 | Quanta Services | [Project Manager](https://careers-quanta.icims.com/jobs/19764/project-manager/job) | Puyallup, WA | $38 to $46/hour | 2026-11-05 |  |
-| Agate Software | [Project Manager - Glendale AZ [PJM-2026-10]](https://jobs.lever.co/agatesoftware/09bede4b-c2b7-4bcd-b58c-e89b0cf449d2) | Glendale, AZ (hybrid) |  | 2026-11-05 |  |
 | Distro | [Sidewalk Program Manager](https://jobs.lever.co/distro/12fb6cd7-57b9-456d-b65d-88bf853608f0) | Ithaca, New York |  | 2026-11-05 |  |
 | Double L Management | [Assistant Project Manager (Fireproofing)](https://doublel.bamboohr.com/careers/82) | Westerville, Ohio, United States |  | 2026-11-05 |  |
 | PMA Consultants | [Assistant Project Manager](https://jobs.lever.co/pmaconsultants/46af906e-a7da-47b0-a1ca-577937313264) | Springfield, MA (hybrid) |  | 2026-11-05 |  |
@@ -120,6 +124,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Sears | [Management Trainee - Project Manager track](https://jobs.smartrecruiters.com/Sears2/99770351-management-trainee-project-manager-track) | Elk Grove Village, IL, us |  | 2026-11-05 |  |
 | Sears | [Management Trainee - Project Manager track](https://jobs.smartrecruiters.com/Sears2/99770327-management-trainee-project-manager-track) | Gaithersburg, MD, us |  | 2026-11-05 |  |
 | Stefanini | [Client Service Project Manager](https://jobs.smartrecruiters.com/Stefanini1/83955683-client-service-project-manager) | New York, NY, us |  | 2026-11-05 |  |
+| ButterflyMX | [Implementation Project Manager](https://jobs.ashbyhq.com/butterflymx/5c6f4760-d373-41d4-b803-ba9eb959f677) | US Remote | $70,000 to $82,000 | 2026-11-04 |  |
+| ButterflyMX | [Implementation Project Manager (Hybrid)](https://jobs.ashbyhq.com/butterflymx/6da62dcb-ad9e-4de4-865a-14f80ec8d968) | NYC Headquarters (hybrid) | $75,000 to $85,000 | 2026-11-04 |  |
 | Clasp Group | [Associate Product Manager, Clasp Talent](https://jobs.ashbyhq.com/clasp-group/4ec47cfb-34f0-4971-988e-0781c3b3f1d3) | Remote |  | 2026-11-04 | no visa sponsorship |
 | Netic | [Agent Product Manager](https://jobs.ashbyhq.com/netic/110ec0f2-63bf-4399-b2ed-44cf99b3727b) | San Francisco |  | 2026-11-04 |  |
 | CargoSprint | [Product Manager I](https://ats.rippling.com/cargosprint/jobs/e7e9e872-7e22-4a22-9826-130c55bbcb62) | Remote (United States) |  | 2026-11-04 |  |
@@ -136,16 +142,14 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016455616-project-manager) | New York City, NY, us |  | 2026-11-04 |  |
 | AECOM | [Entry-Level Deputy Project Manager](https://jobs.smartrecruiters.com/AECOM2/744000157843708-entry-level-deputy-project-manager) | Philadelphia, PA, us |  | 2026-11-04 | no visa sponsorship |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464240008) | Olathe KS |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464242008) | Omaha NE |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464229008) | Nashville TN |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464244008) | Atlanta GA |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464229008) | Nashville TN |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464242008) | Omaha NE |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464243008) | Port St. Lucie FL |  | 2026-11-04 |  |
-| ButterflyMX | [Implementation Project Manager (Hybrid)](https://jobs.ashbyhq.com/butterflymx/6da62dcb-ad9e-4de4-865a-14f80ec8d968) | NYC Headquarters (hybrid) | $75,000 to $85,000 | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464244008) | Atlanta GA |  | 2026-11-04 |  |
 | iCapital | [Product Manager - Analyst / Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8907186002) | Colorado Springs, Colorado, United States | $60,000 to $90,000 | 2026-11-04 |  |
 | Pleasant Valley Corporation | [Project Manager, Parking Lot Solutions](https://pleasant-valley-corporation.breezy.hr/p/ed5f415fafa0-project-manager-parking-lot-solutions) | Medina, OH |  | 2026-11-04 |  |
 | REI Engineers | [Project Manager- Building Enclosure](https://rei.bamboohr.com/careers/83) | Raleigh, North Carolina, United States |  | 2026-11-04 |  |
-| ButterflyMX | [Implementation Project Manager](https://jobs.ashbyhq.com/butterflymx/5c6f4760-d373-41d4-b803-ba9eb959f677) | US Remote | $70,000 to $82,000 | 2026-11-04 |  |
 | City of New York | [Project Manager (Environmental)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016254177-project-manager-environmental-) | New York City, NY, us |  | 2026-11-04 |  |
 | City of New York | [Project Manager (Environmental)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016253936-project-manager-environmental-) | New York City, NY, us |  | 2026-11-04 |  |
 | CodeHS, Inc. | [Associate Product Manager](https://ats.rippling.com/codehs/jobs/26051a07-467a-46e4-8ab3-da3019bc0199) | Chicago, IL | $90,000 to $110,000 | 2026-11-04 |  |
@@ -176,7 +180,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | AECOM | [Entry-Level Deputy Project Managers - Hiring Event with AECOM - Boston](https://jobs.smartrecruiters.com/AECOM2/744000150216610-entry-level-deputy-project-managers-hiring-event-with-aecom-boston) | Boston, MA, us |  | 2026-11-04 | no visa sponsorship |
 | HexArmor | [Technical Project Manager](https://job-boards.greenhouse.io/hexarmor/jobs/7994586003) | Grand Rapids, Michigan, United States |  | 2026-11-04 |  |
 | Canam | [Project Management Assistant](https://jobs.smartrecruiters.com/GroupeCanam/744000148851569-project-management-assistant) | Glendale, AZ, us (hybrid) |  | 2026-11-04 |  |
-| Watney | [Program Manager, Teleoperations](https://jobs.ashbyhq.com/watney/2fd3879c-4418-43ef-a8ca-831ab0ab948a) | San Francisco |  | 2026-11-04 |  |
+| Watney | [Program Manager - Teleoperations](https://jobs.ashbyhq.com/watney/2fd3879c-4418-43ef-a8ca-831ab0ab948a) | San Francisco |  | 2026-11-04 |  |
 | Smartleaf | [Technical Product Manager](https://jobs.ashbyhq.com/smartleaf/f45b9ca9-55db-4c29-a8c5-2d4a9c704bd8) | Remote | $100,000 to $120,000 | 2026-11-04 | no visa sponsorship |
 | SunEnergy1 | [Assistant Project Manager – Scheduling](https://sunenergy1.breezy.hr/p/ee74fb6e3291-assistant-project-manager-scheduling) | Bethel, NC |  | 2026-11-04 |  |
 | EliseAI | [Associate Product Manager / Housing](https://jobs.ashbyhq.com/EliseAI/85db5edc-d93e-4b7b-be46-3895046f1dab) | San Francisco | $150,000 to $220,000 | 2026-11-04 |  |
