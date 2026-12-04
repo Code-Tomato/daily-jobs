@@ -1,16 +1,19 @@
 # Internships and co-ops: Science and research
 
-137 open, newest first (by the date the scraper first saw them), updated 2026-12-03.
+139 open, newest first (by the date the scraper first saw them), updated 2026-12-04.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| National Laboratory of the Rockies (NREL) | [Post Undergraduate/Graduate (Year-Round) Intern – Molecular Biology](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Post-Undergraduate-Graduate--Year-Round--Intern---Molecular-Biology_R14633) | Golden, CO | $39,600 to $63,400 | 2026-12-04 |  |
+| Western Digital | [Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer](https://jobs.smartrecruiters.com/WesternDigital/744000165094193-summer-2027-intern-material-scientist-thin-film-processes-engineer) · Summer 2027 | Fremont, CA, us |  | 2026-12-04 |  |
+| Cell Signaling Technology | [Automation Internship](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731465006) | DANVERS, MA |  | 2026-12-04 |  |
 | AbbVie | [2027 Genomic Medicine Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017201316-2027-genomic-medicine-intern-phd-) | North Chicago, IL, us |  | 2026-12-03 |  |
 | AbbVie | [2027 AIMS Biologics Analytical Research & Development Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017196804-2027-aims-biologics-analytical-research-development-intern) | North Chicago, IL, us |  | 2026-12-03 |  |
 | AbbVie | [2027 Clinical Pharmacology Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017185270-2027-clinical-pharmacology-intern-phd-) | North Chicago, IL, us |  | 2026-12-03 |  |
 | Cedars-Sinai | [Research Intern, Koltsova Lab](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22473) | Los Angeles, CA, United States |  | 2026-12-03 |  |
-| Trace3 | [Innovation Research & Development Lab Intern](https://job-boards.greenhouse.io/trace3/jobs/8306880) | Houston, TX | $18 to $27/hour | 2026-12-03 |  |
+| Trace3 | [Innovation Research & Development Lab Intern](https://job-boards.greenhouse.io/trace3/jobs/8306880?gh_jid=8306880) | Houston, TX | $18 to $27/hour | 2026-12-03 |  |
 | BioAgilytix | [Scientific Research Intern](https://jobs.lever.co/bioagilytix/15cf94be-093e-49a6-ad47-e5aea261829e) | San Diego, CA |  | 2026-12-02 |  |
 | BioAgilytix | [Scientific Research Intern](https://jobs.lever.co/bioagilytix/b4b50775-e027-48c5-8f4a-1a82e283ae47) | Boston, MA |  | 2026-12-02 |  |
 | Calico | [Intern, Vascular Cell Biology (BS)](https://www.calicolabs.com/careers/?gh_jid=8967933002) · Fall 2027 | South San Francisco, CA | $45 to $65/hour | 2026-12-02 |  |
@@ -72,7 +75,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Profound Research | [Internship Clinical Research -Talent Community Graduates for 2027-2028 (Southern California)](https://jobs.lever.co/profoundresearch/76dc9e92-41e4-4257-9409-2141ca03e3ae) | Southern California |  | 2026-11-05 |  |
 | Porch Light Health | [Laboratory Internship](https://frontrangeclinic.bamboohr.com/careers/359) | Fort Collins, Colorado, United States |  | 2026-11-05 |  |
 | University of Pikeville | [WS - Spring Term INTERNSHIP - Biology Agricultural Research Technologist - FWS](https://upike.bamboohr.com/careers/564) · Spring | Pikeville, Kentucky, United States |  | 2026-11-05 |  |
-| ANS | [Lab Engineer (Intern)](https://jobs.lever.co/ans/6294ad3e-46e5-4196-86a8-3af24ade731f) · Fall 2025 | Oklahoma City, OK |  | 2026-11-05 |  |
 | University of Pikeville | [WS - NSF Biology Student Researcher - IWS](https://upike.bamboohr.com/careers/476) | Pikeville, Kentucky, United States | $10.50/hour | 2026-11-05 |  |
 | University of Pikeville | [WS - NSF Biology Student Researcher - IWS](https://upike.bamboohr.com/careers/477) | Pikeville, Kentucky, United States | $10.50/hour | 2026-11-05 |  |
 | ANS | [Lab Engineer (Intern)](https://jobs.lever.co/ans/f5eee747-4583-488f-8f60-daecd92943f0) · Fall 2025 | Columbus, OH |  | 2026-11-05 |  |

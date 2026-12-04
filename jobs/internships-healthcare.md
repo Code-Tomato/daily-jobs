@@ -1,11 +1,12 @@
 # Internships and co-ops: Healthcare
 
-3,144 open, newest first (by the date the scraper first saw them), updated 2026-12-03. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,144 open, newest first (by the date the scraper first saw them), updated 2026-12-04. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Cedars-Sinai | [Pharmacist Intern - Per Diem - Clinical Pharmacy](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22410) | Los Angeles, CA, United States |  | 2026-12-04 |  |
 | Blink Health | [Pharmacy Intern, Part-Time/ Onsite- Pittsburgh, Robinson Township](https://job-boards.greenhouse.io/blinkhealth/jobs/8969789002) | Pittsburgh, PA |  | 2026-12-03 |  |
 | CommonSpirit Health (St. Luke's Health) | [Pharmacist Intern](https://www.commonspirit.careers/job/los-angeles/pharmacist-intern/35300/104104897376) | LOS ANGELES, CA |  | 2026-12-03 |  |
 | Henry Ford Health | [Respiratory Therapy Extern - Respiratory EKG Services](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017182096-respiratory-therapy-extern-respiratory-ekg-services) | Jackson, MI, us |  | 2026-12-03 |  |
@@ -755,4 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104714) | 3610 MATTHEWS MINT HILL ROAD, Matthews, North Carolina,United States | $20 to $23.75/hour | 2026-11-15 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104643) | 594 RIVER HWY, Mooresville, North Carolina,United States | $20 to $23.75/hour | 2026-11-15 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104648) | 1924 STATESVILLE BLVD., Salisbury, North Carolina,United States | $20 to $23.75/hour | 2026-11-15 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104652) | 310 VERNON ST., Denton, North Carolina,United States | $20 to $23.75/hour | 2026-11-15 |  |

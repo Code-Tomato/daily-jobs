@@ -1,11 +1,16 @@
 # Internships and co-ops: HR, legal and policy
 
-519 open, newest first (by the date the scraper first saw them), updated 2026-12-03.
+522 open, newest first (by the date the scraper first saw them), updated 2026-12-04.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| JPMorgan Chase | [2027 Business Transformation Internship - Emerging Talent Summer Experience Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812061) · Summer | Columbus, OH, United States |  | 2026-12-04 |  |
+| Mission Critical Group | [Human Resources Intern (Summer 2027)](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017220006-human-resources-intern-summer-2027-) · Summer 2027 | Caldwell, Idaho, us |  | 2026-12-04 |  |
+| Teradata | [Legal Innovation and Automation Intern](https://careers.teradata.com/jobs/220669/legal-innovation-and-automation-intern) | San Diego, California, United States |  | 2026-12-04 |  |
+| Teradata | [HR Innovation and Automation Intern](https://careers.teradata.com/jobs/220670/hr-innovation-and-automation-intern) | San Diego, California, United States |  | 2026-12-04 |  |
+| Proofpoint | [HR Shared Services Intern](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Pittsburgh-PA/HR-Shared-Services-Intern_R15070) | Pittsburgh, PA |  | 2026-12-04 |  |
 | Barnes & Thornburg LLP | [2027 BT RISE Internship - Human Resources](https://jobs.ashbyhq.com/barnes/fe259ef2-8e4b-4d43-9c2f-b2fc147fbf3e) | Indianapolis |  | 2026-12-03 |  |
 | Create Music Group | [Business and Legal Affairs Intern](https://ats.rippling.com/createmusicgroup/jobs/1f81f6fa-7eeb-4bb4-8810-1c19f39aa782) · Spring 2027 | Remote (United States) |  | 2026-12-03 |  |
 | Creative Spirit | [Summer Student - Legal - Voya](https://creative-spirit.breezy.hr/p/6ee5c0e04982-summer-student-legal-voya) · Summer | United States | $27/hour | 2026-12-03 |  |
@@ -142,7 +147,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BorgWarner | [Human Resources Internship (Jan 2027 start)](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Intern-Undergrad-Admin_R2026-4467) | Auburn Hills - Michigan - USA |  | 2026-11-12 |  |
 | Bosch | [Human Resources Intern (Winter 2027)](https://jobs.smartrecruiters.com/BoschGroup/744000161100324-human-resources-intern-winter-2027-) · Winter 2027 | Londonderry, NH, us | $25 to $28/hour | 2026-11-12 |  |
 | Create Music Group | [M&A Legal Intern - Spring 2027](https://ats.rippling.com/createmusicgroup/jobs/afd4db07-0bec-48b2-9b50-661542e5bc54) · Spring 2027 | Remote (United States) |  | 2026-11-12 |  |
-| Playﬂy Sports | [Legal Intern (Spring)](https://www.playfly.com/careers?gh_jid=4503823009) · Spring | Berwyn, PA; New York, New York, United States |  | 2026-11-12 | no visa sponsorship |
+| Playﬂy Sports | [Legal Intern (Spring)](https://www.playfly.com/careers?gh_jid=4503823009) · Spring | Berwyn, PA |  | 2026-11-12 | no visa sponsorship |
 | Tricon Energy | [Legal and Compliance Intern - Summer 2027](https://triconenergy.bamboohr.com/careers/524) · Summer 2027 | Houston, Texas, United States |  | 2026-11-12 |  |
 | ByteDance | [Talent Acquisition Partner - Intern (Data) - 2027 Start](https://joinbytedance.com/search/7707041395269355829) | Seattle, Washington, United States of America |  | 2026-11-12 |  |
 | ByteDance | [Talent Acquisition Partner - Intern (Data) - 2027 Start](https://joinbytedance.com/search/7707038135587490053) | San Jose, California, United States of America |  | 2026-11-12 |  |
@@ -174,7 +179,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Walgren Counseling, PLLC | [Counseling Internship](https://walgrencounseling.bamboohr.com/careers/44) | Matthews, North Carolina, United States |  | 2026-11-09 |  |
 | Achieve Behavioral Health | [Compliance Intern](https://achievebh.bamboohr.com/careers/74) | Airmont, New York, United States |  | 2026-11-09 |  |
 | American Lumber | [Spring 2027 Instructional Design Intern](https://americanlumber.bamboohr.com/careers/129) · Spring 2027 | Bryan, Texas, United States |  | 2026-11-07 |  |
-| NineDot Energy | [Legal Intern](https://job-boards.greenhouse.io/ninedotholdingsinc/jobs/4751961005) | Brooklyn, NY (hybrid) | $25/hour | 2026-11-07 |  |
 | Law Offices of Sabrina Li | [Bilingual Legal Intern (Mandarin)](https://apply.workable.com/j/669E0B2C82) | Pasadena, California, United States |  | 2026-11-07 |  |
 | Kids in the Game | [People & Culture Recruitment & Hiring Internship](https://apply.workable.com/j/27BA3DEB60) · Fall 2026 | New York, New York, United States |  | 2026-11-07 |  |
 | Continental | [2027 Internship - Human Resources (Hoosier Racing Tire)](https://jobs.smartrecruiters.com/Continental/744000160211959-2027-internship-human-resources-hoosier-racing-tire-) · Summer 2027 | Plymouth, IN, us |  | 2026-11-06 |  |
@@ -188,15 +192,14 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | NVIDIA | [Human Resources Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Human-Resources-Intern---Summer-2027_JR2028740) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-05 |  |
 | ACLU Georgia | [Community Engagement Internship](https://acluga.bamboohr.com/careers/42) · Spring 2027 | Atlanta, Georgia, United States |  | 2026-11-05 |  |
 | IMA Financial Group | [Human Resources Intern - Summer 2027](https://imacorp.com/careers/openings/5275345007?gh_jid=5275345007) · Summer 2027 | Denver, CO; Wichita, KS |  | 2026-11-05 |  |
-| Stand Together | [KIP Spring 2027 - Government Affairs Intern - Georgia Public Policy Foundation](https://jobs.lever.co/standtogether/17f7deed-fe8b-4c21-bb1d-67158e8c3a4a) · Spring 2027 | Atlanta, Georgia |  | 2026-11-05 |  |
 | IMA Financial Group | [Enterprise Benefits Solutions Intern - Summer 2027](https://imacorp.com/careers/openings/5275235007?gh_jid=5275235007) · Summer 2027 | Denver, CO | $18 to $22/hour | 2026-11-05 |  |
 | NFTC | [Internship](https://nftcouncil.bamboohr.com/careers/41) · Spring 2027 | Washington, District of Columbia, United States |  | 2026-11-05 |  |
-| IMA Financial Group | [Employee Benefits Intern - Summer 2027](https://imacorp.com/careers/openings/5274449007?gh_jid=5274449007) · Summer 2027 | Pasadena, CA | $18 to $22/hour | 2026-11-05 |  |
 | IMA Financial Group | [Employee Benefits Intern - Summer 2027](https://imacorp.com/careers/openings/5274428007?gh_jid=5274428007) · Summer 2027 | Atlanta, GA |  | 2026-11-05 |  |
+| IMA Financial Group | [Employee Benefits Intern - Summer 2027](https://imacorp.com/careers/openings/5274449007?gh_jid=5274449007) · Summer 2027 | Pasadena, CA | $18 to $22/hour | 2026-11-05 |  |
 | IMA Financial Group | [Employee Benefits Private Equity M&A Intern - Summer 2027](https://imacorp.com/careers/openings/5274498007?gh_jid=5274498007) · Summer 2027 | Denver, CO | $18 to $22/hour | 2026-11-05 |  |
 | ACLU Georgia | [Voter Access Project Internship](https://acluga.bamboohr.com/careers/43) · Spring 2027 | Atlanta, Georgia, United States |  | 2026-11-05 |  |
-| IMA Financial Group | [Employee Benefits Intern - Summer 2027](https://imacorp.com/careers/openings/5275283007?gh_jid=5275283007) · Summer 2027 | Overland Park, KS |  | 2026-11-05 |  |
 | IMA Financial Group | [Employee Benefits Intern - Summer 2027](https://imacorp.com/careers/openings/5274464007?gh_jid=5274464007) · Summer 2027 | Harrison, NY (hybrid) | $18 to $22/hour | 2026-11-05 |  |
+| IMA Financial Group | [Employee Benefits Intern - Summer 2027](https://imacorp.com/careers/openings/5275283007?gh_jid=5275283007) · Summer 2027 | Overland Park, KS |  | 2026-11-05 |  |
 | Strada Education Foundation | [Strada Education Foundation Internship: Legal Intern](https://jobs.lever.co/stradaeducation/cf1023bd-5d9f-4caa-a6ed-270bd965eb25) | Indianapolis, Indiana | $22.75 to $25/hour | 2026-11-05 |  |
 | Strada Education Foundation | [Strada Education Foundation Internship: Policy Intern](https://jobs.lever.co/stradaeducation/a5d0b720-c67c-466d-829e-bd3cc72d1339) | Washington, DC | $22.75 to $25/hour | 2026-11-05 |  |
 | Alabama Ag Credit | [Skillbridge- Compliance Specialist Internship (DOW Partnership)](https://alabamaagcredit.bamboohr.com/careers/215) | Montgomery, Alabama, United States |  | 2026-11-05 |  |

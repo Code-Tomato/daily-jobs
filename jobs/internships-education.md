@@ -1,11 +1,12 @@
 # Internships and co-ops: Education
 
-64 open, newest first (by the date the scraper first saw them), updated 2026-12-03.
+65 open, newest first (by the date the scraper first saw them), updated 2026-12-04.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Alcon | [Summer 2027 Intern – Surgical Global Services, Educational Technology](https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Lake-Forest-California/Summer-2027-Intern---Surgical-Global-Services--Educational-Technology_R-2026-49895) · Summer 2027 | Lake Forest, California |  | 2026-12-04 | no visa sponsorship |
 | Seattle Sounders FC & Seattle Reign FC | [2027 Performance Internship (Educational) - Reign FC](https://job-boards.greenhouse.io/seattlesoundersfc/jobs/4759292005) | Tukwila, WA |  | 2026-12-01 | no visa sponsorship |
 | Art of Problem Solving | [Computer Science Curriculum Intern](https://artofproblemsolving.com/careers/job/8199446003?gh_jid=8199446003) · Summer 2027 | San Diego, California, United States | $30/hour | 2026-11-30 | no visa sponsorship |
 | Art of Problem Solving | [Math Curriculum Intern](https://artofproblemsolving.com/careers/job/8199370003?gh_jid=8199370003) · Summer 2027 | San Diego, California, United States | $30/hour | 2026-11-30 | no visa sponsorship |

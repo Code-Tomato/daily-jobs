@@ -1,11 +1,20 @@
 # New grad and entry level: Education
 
-372 open, newest first (by the date the scraper first saw them), updated 2026-12-03.
+374 open, newest first (by the date the scraper first saw them), updated 2026-12-04.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| UTRGV | [EARLY CHILDHOOD SPECIALIST](https://careers.utrgv.edu/postings/53289) | Edinburg, Texas |  | 2026-12-04 |  |
+| CompTech Computer Technologies | [Technical Order (TO) Librarian](https://job-boards.greenhouse.io/comptechcomputertechnologies/jobs/5501940008) | Warner Robins, GA |  | 2026-12-04 | clearance |
+| Southeast Alabama Regional Planning and Development Commission | [Teacher - Head Start](https://searpdc.bamboohr.com/careers/45) | Andalusia, Alabama, United States |  | 2026-12-04 |  |
+| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223838003) | Shallotte, North Carolina, United States | $14 to $144/hour | 2026-12-04 |  |
+| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223840003) | Southport, North Carolina, United States | $14 to $144/hour | 2026-12-04 |  |
+| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223834003) | Wilmington, North Carolina, United States | $14 to $144/hour | 2026-12-04 |  |
+| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223839003) | Leland, North Carolina, United States | $14 to $144/hour | 2026-12-04 |  |
+| BCRC | [Special Education Transition & Employment Specialist (Job Coach) for youth and adults](https://bcrc.bamboohr.com/careers/52) | Beaver, Pennsylvania, United States |  | 2026-12-04 |  |
+| Mission Bit | [Workshop Instructor](https://apply.workable.com/j/3F50E47925) | San Francisco, California, United States | $30/hour | 2026-12-04 |  |
 | Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/5d2a009732a3-after-school-educator) | Mendham, NJ | $21/hour | 2026-12-03 |  |
 | Inspira Education | [DAT Tutor](https://job-boards.greenhouse.io/inspiraeducation/jobs/5499659008) | Remote, United States |  | 2026-12-03 |  |
 | Senior Resource Group, LLC | [Fitness Instructor - The Village at Sherman Oaks](https://jobs.smartrecruiters.com/SeniorResourceGroupLLC/744000164867530-fitness-instructor-the-village-at-sherman-oaks) | Los Angeles, CA, us |  | 2026-12-03 |  |
@@ -203,7 +212,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Magical Beginnings | [Preschool Teacher - Paid Winter Break](https://jobs.lever.co/magicalbeginningslc/f379dbd3-8063-407d-8b8b-2e3175a3b030) | Beverly, MA |  | 2026-11-05 |  |
 | Khan Lab School | [Middle School General Application (Grades 6-8)](https://khanlabschool.bamboohr.com/careers/154) | Mountain View, California, United States | $85,000 to $114,000 | 2026-11-05 |  |
 | Khan Lab School | [Upper School General Application (Grades 9-12)](https://khanlabschool.bamboohr.com/careers/156) | Mountain View, California, United States | $85,000 to $114,000 | 2026-11-05 |  |
-| American Kids Sports Center | [Swim Instructor](https://ats.rippling.com/american-kids-sports-center/jobs/418c2631-739a-4758-9370-486d20ad37f5) | Bakersfield, CA |  | 2026-11-05 |  |
 | DREAM | [[General Interest] Elementary School Teacher](https://jobs.lever.co/wearedream/d2c861a2-4946-4cc2-a719-7e0c2a3d4dd9) | New York, NY - Multi-Site | $75,000 to $100,000 | 2026-11-05 |  |
 | Dev | [Trainee Driving Instructor](https://jobs.smartrecruiters.com/Dev2/743999880152097-trainee-driving-instructor) | Chatham, MA, us |  | 2026-11-05 |  |
 | Dev | [Trainee Driving Instructor](https://jobs.smartrecruiters.com/Dev2/743999880149663-trainee-driving-instructor) | Mansfield, TX, us |  | 2026-11-05 |  |
@@ -246,10 +254,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | LaAmistad | [Afterschool Instructor SY26-27](https://laamistadinc.bamboohr.com/careers/496) | Atlanta, Georgia, United States |  | 2026-11-04 | no visa sponsorship |
 | KIPP | [Paraprofessional](https://jobs.smartrecruiters.com/KIPP/744000155772116-paraprofessional-) | Baltimore, MD, us |  | 2026-11-04 |  |
 | Stanford Medicine Children's Health | [Certified Diabetes Care and Education Specialist](https://jobs.smartrecruiters.com/StanfordMedicineChildrensHealth/3743990016158706-certified-diabetes-care-and-education-specialist) | PALO ALTO, CA, us | $49.06 to $61.33/hour | 2026-11-04 |  |
-| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8034552003) | Leland, North Carolina, United States | $14 to $144/hour | 2026-11-04 |  |
-| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8034547003) | Shallotte, North Carolina, United States | $14 to $144/hour | 2026-11-04 |  |
-| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8034550003) | Southport, North Carolina, United States | $14 to $144/hour | 2026-11-04 |  |
-| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8034545003) | Wilmington, North Carolina, United States | $14 to $144/hour | 2026-11-04 |  |
 | The Wonderful Company | [GEAR-UP Tutor](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000155304022-gear-up-tutor) | Sanger, CA, us | $18/hour | 2026-11-04 |  |
 | Uncommon Schools | [5-12 Teacher - Middle, High School Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000155305354-5-12-teacher-middle-high-school-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-04 |  |
 | Uncommon Schools | [Middle School Math Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000155304859-middle-school-math-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-04 |  |
@@ -345,13 +349,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | YMCA of Greater Boston | [Group Exercise Instructor](https://ymcaboston.pinpointhq.com/en/postings/4a629cd1-d56d-4235-83d3-1fccacfc4ca8) | Charlestown, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Strength Classes](https://ymcaboston.pinpointhq.com/en/postings/f8378fcc-cd55-4627-9036-8510862f862f) | Brighton, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Yoga](https://ymcaboston.pinpointhq.com/en/postings/044fd6c2-e71a-43b9-9098-9c229d74edb7) | Brighton, MA |  | 2026-11-04 |  |
-| YMCA of Greater Boston | [Group Exercise Instructor](https://ymcaboston.pinpointhq.com/en/postings/48868a9c-443b-44e6-bad4-e5b06df5dccb) | Waltham, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Sports Instructor - Jr. Celtics Coach](https://ymcaboston.pinpointhq.com/en/postings/4555bd69-12d3-4cc4-8dd0-f1aab52aa5c8) | Boston, Massachusetts |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Spin](https://ymcaboston.pinpointhq.com/en/postings/8bf23c56-aaf9-4cad-b0e1-f55bca044b32) | East Boston, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Cycle](https://ymcaboston.pinpointhq.com/en/postings/38f1c2d2-b798-4f40-b924-cf131f592964) | Boston, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Les Mills BodyPump](https://ymcaboston.pinpointhq.com/en/postings/ed042f1f-df32-4923-829e-b2e702095d75) | Boston, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - REFORMER PILATES](https://ymcaboston.pinpointhq.com/en/postings/529798e6-d35c-4ec7-a5ba-3141f846ed7f) | Boston, MA |  | 2026-11-04 |  |
-| YMCA of Greater Boston | [Group Exercise Instructor - Cycle](https://ymcaboston.pinpointhq.com/en/postings/e2973bab-6b98-4171-ac2f-6691f59b2958) | Waltham, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Girl's Jr. Celtics Basketball Instructor](https://ymcaboston.pinpointhq.com/en/postings/b86d7c93-b84e-4ae0-8c33-8a6196d6ac18) | Hyde Park, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Pilates Reformer Instructor](https://ymcaboston.pinpointhq.com/en/postings/cc771597-616e-4f63-bf7c-5a7d23b7d7fb) | West Roxbury, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Tai Chi](https://ymcaboston.pinpointhq.com/en/postings/03eec98f-3a10-4a48-82da-055dd353be60) | West Roxbury, MA |  | 2026-11-04 |  |

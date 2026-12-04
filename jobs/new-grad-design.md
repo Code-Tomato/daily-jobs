@@ -1,11 +1,14 @@
 # New grad and entry level: Design and creative
 
-187 open, newest first (by the date the scraper first saw them), updated 2026-12-03.
+188 open, newest first (by the date the scraper first saw them), updated 2026-12-04.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| CompTech Computer Technologies | [Technical Illustrator, Jr.](https://job-boards.greenhouse.io/comptechcomputertechnologies/jobs/5501923008) | Warner Robins, GA |  | 2026-12-04 | clearance |
+| Macy's | [Manager, Visual Creative - Apparel](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/95151) | New York, NY, United States |  | 2026-12-04 |  |
+| University of Notre Dame | [Temporary / Graphic Designer](https://jobs.smartrecruiters.com/UniversityOfNotreDame/3743990017230196-temporary-graphic-designer) | Notre Dame, IN, us | $25/hour | 2026-12-04 |  |
 | AECOM | [Entry-Level Transportation Designer](https://jobs.smartrecruiters.com/AECOM2/744000164928562-entry-level-transportation-designer) | New York, NY, us |  | 2026-12-03 | no visa sponsorship |
 | Chemistry | [Studio Designer](https://ats.rippling.com/chemistry-careers/jobs/711afdaa-2f72-4b75-bb95-3d00d1ea7a24) | Boston, MA |  | 2026-12-03 |  |
 | Intersection | [Production Designer](https://ats.rippling.com/intersection/jobs/c393129d-88a1-42c6-9975-6714cd21dd63) | New York, NY (hybrid) | $65,000 to $75,000 | 2026-12-03 |  |
@@ -56,7 +59,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | McKinney | [Community Manager](https://job-boards.greenhouse.io/jobsmckinneycom/jobs/8384435) | Durham, NC (hybrid) | $65,000 to $90,000 | 2026-11-13 |  |
 | TheCoTeam, LLC | [Junior AV System Designer](https://thecoteam.pinpointhq.com/en/postings/8e723478-7a69-479f-98e6-ed3702221b4b) | Minnetonka, Minnesota | $60,000 to $80,000 | 2026-11-13 |  |
 | Thomson Reuters | [Producer, Video Podcasts (Level 1 Journalist, TEMP)](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Los-Angeles-California/Producer--Video-Podcasts--Level-1-Journalist--TEMP-_JREQ205213) | United States of America, Los Angeles, California | $39 to $70/hour | 2026-11-12 |  |
-| Primer | [Curriculum Designer - Pursuits (Contractor)](https://jobs.ashbyhq.com/primer/8eb475e8-4d7b-4663-abd7-d71abdc31c85) | Remote |  | 2026-11-12 |  |
 | Garmin | [Industrial Designer 1](https://careers.garmin.com/careers-home/jobs/22246) | Olathe, Kansas |  | 2026-11-11 |  |
 | Garmin | [Industrial Designer 1](https://careers.garmin.com/careers-home/jobs/22247) | Portland, Oregon |  | 2026-11-11 |  |
 | Panasonic North America | [Technician I Visual Inspection, Rotating Days / C-Shift / 7AM-7PM](https://careers.na.panasonic.com/careers-home/jobs/51991) | Sparks, Nevada |  | 2026-11-11 |  |
@@ -120,7 +122,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Atari | [Industrial Designer](https://job-boards.greenhouse.io/atariinc/jobs/5442825008) | Atari - US (Remote) |  | 2026-11-04 |  |
 | Hachette Book Group | [Junior Designer, Artisan Books](https://jobs.gem.com/hachette-book-group/am9icG9zdDq4gNO5VDyVBFM9h0FQsnZv) | 1290 Avenue of the Americas | $55,500 | 2026-11-04 |  |
 | Reformation | [Ecommerce Producer](https://job-boards.greenhouse.io/reformation/jobs/8177590) | Los Angeles, CA | $75,000 | 2026-11-04 |  |
-| Atari | [Junior Generalist Engineer (Video Games)](https://job-boards.greenhouse.io/atariinc/jobs/5434070008) | Atari - US (Remote); Implicit Conversions | $65,000 to $85,000 | 2026-11-04 |  |
 | Careerswift | [Product Designer (UX/UI)](https://jobs.ashbyhq.com/careerswift.ai/48766185-a27a-4bac-8116-db060aaea5bb) | United States | $60,000 to $80,000 | 2026-11-04 |  |
 | The Quality Group | [Graphic Designer (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/4976695101) | Deutschland, remote |  | 2026-11-04 |  |
 | The Quality Group GmbH | [Graphic Designer (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/4976694101) | Deutschland, remote |  | 2026-11-04 |  |

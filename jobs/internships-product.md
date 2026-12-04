@@ -1,13 +1,14 @@
 # Internships and co-ops: Product, program and project management
 
-275 open, newest first (by the date the scraper first saw them), updated 2026-12-03.
+273 open, newest first (by the date the scraper first saw them), updated 2026-12-04.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Esrtreit | [Project Management Office Intern](https://jobs.lever.co/esrtreit/f9b99c09-6bca-4e54-9033-30ca7dfd47c7) | New York, New York, United States | $22.50/hour | 2026-12-04 |  |
+| Lennox | [Product Management Intern](https://globalcareers-lennox.icims.com/jobs/59840/product-management-intern/job) | Columbia, SC | $22.50 to $25/hour | 2026-12-04 |  |
 | apexanalytix | [Project Management Intern](https://ats.rippling.com/apexanalytix-careers/jobs/a8bfeeca-64f4-4408-b37d-f0c251f6067e) | Greensboro, NC |  | 2026-12-03 |  |
-| Workato | [Intern, Product Management](https://www.workato.com/careers?gh_jid=8968192002#open-roles) | Palo Alto, California |  | 2026-12-03 |  |
 | Trimble | [Product Management Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295) | US - CO, Westminster | $22.69 to $34.04/hour | 2026-12-03 | no visa sponsorship |
 | Trimble | [Product Management Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296) | US - CO, Westminster | $22.69 to $34.04/hour | 2026-12-03 | no visa sponsorship |
 | Entrusted Contracting | [Project Manager Apprentice](https://jobs.gem.com/entrusted-contracting/am9icG9zdDpm_iLfx694lNfhnqkVosek) | West Palm Beach, FL, Jupiter, FL, Stuart, FL | $45,000 | 2026-12-03 |  |
@@ -145,10 +146,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | B&S Site Development | [Northern Virginia Internship Program - Summer 2027](https://job-boards.greenhouse.io/bssitedevelopment/jobs/4423294009) · Summer 2027 | Manassas, Virginia |  | 2026-11-04 |  |
 | B&S Site Development | [Southeast Internship Program - Summer 2027](https://job-boards.greenhouse.io/bssitedevelopment/jobs/4423295009) · Summer 2027 | Atlanta, Georgia |  | 2026-11-04 |  |
 | B&S Site Development | [Southern Virginia Internship Program - Summer 2027](https://job-boards.greenhouse.io/bssitedevelopment/jobs/4423287009) · Summer 2027 | Richmond, Virginia |  | 2026-11-04 |  |
-| Veeam Software | [Project Management Intern- Summer 2027](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4987731101) · Summer 2027 | Alpharetta, GA, USA (hybrid) | $20 to $25/hour | 2026-11-04 |  |
 | Bound | [Product Management Intern (Summer 2027)](https://ats.rippling.com/bound/jobs/40a62113-cdcc-4fad-a3e6-008597702316) · Summer 2027 | Ames, IA |  | 2026-11-04 |  |
 | Farmers Mutual Hail Insurance Company | [Product Owner Intern](https://job-boards.greenhouse.io/farmersmutualhailinsurancecompany/jobs/4404335009) · Summer 2027 | West Des Moines, IA |  | 2026-11-04 | no visa sponsorship |
-| Anduril Industries | [Winter 2027 Technical Program Management Co-op](https://boards.greenhouse.io/andurilindustries/jobs/5236571007?gh_jid=5236571007) · Winter 2027 | Washington, District of Columbia, United States | $28 to $45/hour | 2026-11-04 | US citizens/persons only |
 | Lunar Outpost | [Project Management Intern - Summer 2027](https://lunaroutpost.bamboohr.com/careers/389) · Summer 2027 | Golden, Colorado, United States |  | 2026-11-04 |  |
 | J Benton Construction | [Project Management Co-op: Summer 2027](https://jbenton.bamboohr.com/careers/265) · Summer 2027 | US Virgin Islands, Virgin Islands, United States |  | 2026-11-04 |  |
 | Barnhart Crane & Rigging | [Project Management Intern](https://barnhart-crane-rigging.breezy.hr/p/50e74bb6cc7a-project-management-intern) | United States |  | 2026-11-04 |  |
@@ -160,7 +159,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Fessler & Bowman Inc | [Project Management Intern](https://fesslerbowman.bamboohr.com/careers/922) | Knoxville, Tennessee, United States |  | 2026-11-04 |  |
 | Senior plc | [Program Manager Intern](https://jobs.smartrecruiters.com/SeniorPlc1/3743990014017976-program-manager-intern) | Burbank, California, us | $25/hour | 2026-11-04 | US citizens/persons only |
 | Fessler & Bowman Inc | [Project Management Intern](https://fesslerbowman.bamboohr.com/careers/898) | Smyrna, Tennessee, United States |  | 2026-11-04 |  |
-| Amca | [Program Management Internship, Business Operations (Summer 2027)](https://job-boards.greenhouse.io/amca/jobs/4253815009) · Summer 2027 | El Segundo, CA | $30 to $50/hour | 2026-11-04 | US citizens/persons only |
 | LightGuide, Inc. | [Product Innovation Co-op](https://ats.rippling.com/lightguide/jobs/1675cecb-fa30-4ea6-9946-7f8a4ac83408) | Wixom, MI |  | 2026-11-04 |  |
 | Creatify Lab Inc | [Product Manager Intern](https://jobs.ashbyhq.com/creatify/4da91083-999a-4bf8-b53d-92a179073af2) | Mountain View |  | 2026-11-04 |  |
 | Ignite Digital | [Project Management Analyst- Skillbridge Internship](https://ignite-digital.com/careers/job-listings/?gh_jid=4077476008) | Charleston, South Carolina, United States |  | 2026-11-04 | US citizens/persons only |
