@@ -1,11 +1,13 @@
 # New grad and entry level: Design and creative
 
-188 open, newest first (by the date the scraper first saw them), updated 2026-12-04.
+188 open, newest first (by the date the scraper first saw them), updated 2026-12-05.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Lam Research | [Technical Game Designer 1](https://careers.lamresearch.com/careers/job/1099557480223) | Fremont, CA, US | $84,000 to $136,500 | 2026-12-05 |  |
+| Sony Interactive Entertainment | [UX Designer, Payments and Commerce](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6237585004) | United States, San Diego, CA | $129,600 to $194,400 | 2026-12-05 |  |
 | CompTech Computer Technologies | [Technical Illustrator, Jr.](https://job-boards.greenhouse.io/comptechcomputertechnologies/jobs/5501923008) | Warner Robins, GA |  | 2026-12-04 | clearance |
 | Macy's | [Manager, Visual Creative - Apparel](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/95151) | New York, NY, United States |  | 2026-12-04 |  |
 | University of Notre Dame | [Temporary / Graphic Designer](https://jobs.smartrecruiters.com/UniversityOfNotreDame/3743990017230196-temporary-graphic-designer) | Notre Dame, IN, us | $25/hour | 2026-12-04 |  |
@@ -17,16 +19,15 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SpaceX | [Data Visualization Engineer](https://boards.greenhouse.io/spacex/jobs/8946222002?gh_jid=8946222002) | Palo Alto, CA | $100,000 to $198,000 | 2026-12-01 | US citizens/persons only |
 | TEGNA Inc. | [News Producer](https://boards.greenhouse.io/tegnainc/jobs/5302752007?gh_jid=5302752007) | KENS-TV San Antonio |  | 2026-12-01 |  |
 | Motive | [Junior Designer](https://wearemotive.com/joinus?gh_jid=4198502003) | Denver (hybrid) | $55,000 to $65,000 | 2026-12-01 |  |
-| Hearst | [Audience Producer, Chron](https://job-boards.greenhouse.io/hearst/jobs/4469402009) | Houston, TX, United States |  | 2026-11-30 | no visa sponsorship |
 | Nivagen Pharmaceuticals | [Visual Inspection and Packing Operator (1st Shift Only) 6 am -2:30 pm](https://job-boards.greenhouse.io/nivagenpharmaceuticals/jobs/5190307008) | Sacramento, CA 95834 | $18 to $25/hour | 2026-11-30 |  |
 | Nivagen Pharmaceuticals | [Visual Inspection and Packing Operator 2nd Shift Only (2PM-10:30 PM)](https://job-boards.greenhouse.io/nivagenpharmaceuticals/jobs/5079007008) | Sacramento, CA 95834 | $22 to $28/hour | 2026-11-30 |  |
 | CannonDesign | [Interior Designer - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8962298002) | Dallas, TX |  | 2026-11-29 |  |
 | Clera | [Founding Product Designer](https://jobs.ashbyhq.com/Clera/6febf09e-4703-487e-b994-477160f30d7d) | San Francisco | $150,000 to $250,000 | 2026-11-29 |  |
 | Rapt Studio | [Designer (Interior Design/Architecture)](https://jobs.lever.co/RaptStudio/ef5ab49b-6757-42fe-98d6-a3a60a35a050) | New York, NY | $50,000 to $80,000 | 2026-11-26 |  |
+| Hadley Designs | [Junior Product Illustrator](https://apply.workable.com/j/75CB36F111) | United States (remote) |  | 2026-11-25 |  |
 | Texas A&M University | [CEHD - Graphic Designer I](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/CEHD---Graphic-Designer-I_R-099151-1) | College Station, TX |  | 2026-11-25 |  |
 | AECOM | [Entry-Level Architecture Designer](https://jobs.smartrecruiters.com/AECOM2/744000163519669-entry-level-architecture-designer) | North Charleston, SC, us |  | 2026-11-25 | no visa sponsorship, US citizens/persons only |
 | Farmers District 40 | [Agent in Training](https://jobs.ashbyhq.com/farmersd40/dbfd6646-c837-4add-bf74-0f040cc8a1a9) | Ben Smith Agency - Culver City | $17 to $24/hour | 2026-11-25 |  |
-| Hadley Designs | [Junior Product Illustrator](https://apply.workable.com/j/75CB36F111) | United States (remote) |  | 2026-11-25 |  |
 | Motorola Solutions | [UX Researcher](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Georgia-Remote-Work/UX-Researcher_R69427) | Georgia Remote Work | $90,000 to $100,000 | 2026-11-24 |  |
 | Olsson | [Controls Revit Designer – Data Center](https://job-boards.greenhouse.io/olsson/jobs/5489888008) | Dallas, TX; Denver, CO; Fort Worth, TX; Lincoln, NE; North Kansas City |  | 2026-11-24 |  |
 | TEGNA Inc. | [Producer](https://boards.greenhouse.io/tegnainc/jobs/5294878007?gh_jid=5294878007) | KUSA KTVD-TV Denver | $26.44 to $31.25/hour | 2026-11-24 |  |
@@ -57,7 +58,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Bask Health | [Junior UX Designer](https://apply.workable.com/j/CE3B5E6259) | United States |  | 2026-11-14 |  |
 | Bask Health | [Junior UX Researcher](https://apply.workable.com/j/9D0E0B899C) | United States |  | 2026-11-14 |  |
 | McKinney | [Community Manager](https://job-boards.greenhouse.io/jobsmckinneycom/jobs/8384435) | Durham, NC (hybrid) | $65,000 to $90,000 | 2026-11-13 |  |
-| TheCoTeam, LLC | [Junior AV System Designer](https://thecoteam.pinpointhq.com/en/postings/8e723478-7a69-479f-98e6-ed3702221b4b) | Minnetonka, Minnesota | $60,000 to $80,000 | 2026-11-13 |  |
 | Thomson Reuters | [Producer, Video Podcasts (Level 1 Journalist, TEMP)](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Los-Angeles-California/Producer--Video-Podcasts--Level-1-Journalist--TEMP-_JREQ205213) | United States of America, Los Angeles, California | $39 to $70/hour | 2026-11-12 |  |
 | Garmin | [Industrial Designer 1](https://careers.garmin.com/careers-home/jobs/22246) | Olathe, Kansas |  | 2026-11-11 |  |
 | Garmin | [Industrial Designer 1](https://careers.garmin.com/careers-home/jobs/22247) | Portland, Oregon |  | 2026-11-11 |  |

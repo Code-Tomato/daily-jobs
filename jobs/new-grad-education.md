@@ -1,11 +1,20 @@
 # New grad and entry level: Education
 
-374 open, newest first (by the date the scraper first saw them), updated 2026-12-04.
+380 open, newest first (by the date the scraper first saw them), updated 2026-12-05.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Brella | [Preschool Teacher - Newport Beach](https://brella.breezy.hr/p/eaa5af8fe6b4-preschool-teacher-newport-beach) | Newport Beach, CA |  | 2026-12-05 |  |
+| Texas Children's Hospital | [Diabetes Educator II PT/PD](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429204) | Katy, TX, United States |  | 2026-12-05 |  |
+| Texas Health Resources | [Admissions Specialist-Full-Time Day's](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012995&lang=en) | Fort Worth |  | 2026-12-05 |  |
+| Uncommon Schools | [5-12 Teacher - Middle, High School Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000165329349-5-12-teacher-middle-high-school-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-12-05 |  |
+| Uncommon Schools | [High School Science Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000165329070-high-school-science-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-12-05 |  |
+| Uncommon Schools | [High School History Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000165327970-high-school-history-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-12-05 |  |
+| Uncommon Schools | [Middle School Math Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000165327830-middle-school-math-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-12-05 |  |
+| Uncommon Schools | [Middle School ELA Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000165328589-middle-school-ela-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-12-05 |  |
+| Providence Hall Charter School | [PE Teacher - Strength & Conditioning (Jr. High & High School)](https://providencehall.bamboohr.com/careers/342) | Herriman, Utah, United States |  | 2026-12-05 |  |
 | UTRGV | [EARLY CHILDHOOD SPECIALIST](https://careers.utrgv.edu/postings/53289) | Edinburg, Texas |  | 2026-12-04 |  |
 | CompTech Computer Technologies | [Technical Order (TO) Librarian](https://job-boards.greenhouse.io/comptechcomputertechnologies/jobs/5501940008) | Warner Robins, GA |  | 2026-12-04 | clearance |
 | Southeast Alabama Regional Planning and Development Commission | [Teacher - Head Start](https://searpdc.bamboohr.com/careers/45) | Andalusia, Alabama, United States |  | 2026-12-04 |  |
@@ -140,7 +149,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CSC Generation | [Seasonal Chef Instructor (Sur La Table)](https://jobs.lever.co/cscgeneration-2/ec5cb317-2456-40f6-97c1-a39ece7229ec) | Newport Beach, CA |  | 2026-11-05 |  |
 | Saginaw Intermediate School District | [Severe Cognitive Impairment Post-Secondary Teacher](https://sisd.bamboohr.com/careers/185) | Saginaw, Michigan, United States |  | 2026-11-05 |  |
 | Magical Beginnings | [Floating Teacher](https://jobs.lever.co/magicalbeginningslc/f3bfc66f-44b6-48f9-9d7a-f803dd9f5084) | Lynbrook, NY |  | 2026-11-05 |  |
-| Rocketship Public Schools | [Elementary Teacher](https://jobs.lever.co/rocketship/c5f06b68-b7fa-4913-a1c2-c5a89dd61b02) | Milwaukee, WI | $54,827 to $79,534 | 2026-11-05 |  |
 | Rocketship Public Schools | [Special Education Teacher](https://jobs.lever.co/rocketship/4153ec80-44a3-4040-aa61-7d87c2979077) | Milwaukee, WI |  | 2026-11-05 |  |
 | Rocketship Public Schools | [Special Education Teacher: Mod/Severe](https://jobs.lever.co/rocketship/369f35a6-0440-4f18-ad39-79187729853d) | Milwaukee, WI |  | 2026-11-05 |  |
 | Aspire Early Learning Academy | [Full Time Teacher](https://aspireearlylearningacademy.bamboohr.com/careers/76) | West Columbia, South Carolina, United States |  | 2026-11-05 |  |
@@ -209,7 +217,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | LanguageBird | [Online Russian Instructor (Remote)](https://languagebird.bamboohr.com/careers/42) | Los Angeles, California, United States (Remote) |  | 2026-11-05 | no visa sponsorship |
 | LanguageBird | [Online Hindi Instructor (Remote)](https://languagebird.bamboohr.com/careers/46) | Los Angeles, California, United States (Remote) |  | 2026-11-05 | no visa sponsorship |
 | LanguageBird | [Online Spanish Instructor (Remote)](https://languagebird.bamboohr.com/careers/43) | Los Angeles, California, United States (Remote) |  | 2026-11-05 | no visa sponsorship |
-| Magical Beginnings | [Preschool Teacher - Paid Winter Break](https://jobs.lever.co/magicalbeginningslc/f379dbd3-8063-407d-8b8b-2e3175a3b030) | Beverly, MA |  | 2026-11-05 |  |
 | Khan Lab School | [Middle School General Application (Grades 6-8)](https://khanlabschool.bamboohr.com/careers/154) | Mountain View, California, United States | $85,000 to $114,000 | 2026-11-05 |  |
 | Khan Lab School | [Upper School General Application (Grades 9-12)](https://khanlabschool.bamboohr.com/careers/156) | Mountain View, California, United States | $85,000 to $114,000 | 2026-11-05 |  |
 | DREAM | [[General Interest] Elementary School Teacher](https://jobs.lever.co/wearedream/d2c861a2-4946-4cc2-a719-7e0c2a3d4dd9) | New York, NY - Multi-Site | $75,000 to $100,000 | 2026-11-05 |  |
@@ -348,7 +355,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | YMCA of Greater Boston | [Group Exercise Instructor - Cycle](https://ymcaboston.pinpointhq.com/en/postings/eb3202c4-94e3-467d-9820-f46cbdd3e68a) | Charlestown, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor](https://ymcaboston.pinpointhq.com/en/postings/4a629cd1-d56d-4235-83d3-1fccacfc4ca8) | Charlestown, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Strength Classes](https://ymcaboston.pinpointhq.com/en/postings/f8378fcc-cd55-4627-9036-8510862f862f) | Brighton, MA |  | 2026-11-04 |  |
-| YMCA of Greater Boston | [Group Exercise Instructor - Yoga](https://ymcaboston.pinpointhq.com/en/postings/044fd6c2-e71a-43b9-9098-9c229d74edb7) | Brighton, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Sports Instructor - Jr. Celtics Coach](https://ymcaboston.pinpointhq.com/en/postings/4555bd69-12d3-4cc4-8dd0-f1aab52aa5c8) | Boston, Massachusetts |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Spin](https://ymcaboston.pinpointhq.com/en/postings/8bf23c56-aaf9-4cad-b0e1-f55bca044b32) | East Boston, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Cycle](https://ymcaboston.pinpointhq.com/en/postings/38f1c2d2-b798-4f40-b924-cf131f592964) | Boston, MA |  | 2026-11-04 |  |

@@ -1,11 +1,14 @@
 # Internships and co-ops: Product, program and project management
 
-273 open, newest first (by the date the scraper first saw them), updated 2026-12-04.
+273 open, newest first (by the date the scraper first saw them), updated 2026-12-05.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| iHeartMedia | [Digital Product Management Intern](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3) · Fall 2027 | New York, NY (55th St) |  | 2026-12-05 |  |
+| Tanium | [Product Management Intern – Summer 2027](https://job-boards.greenhouse.io/tanium/jobs/8181019) · Summer 2027 | Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Waln | $45 to $60/hour | 2026-12-05 |  |
+| Insulet | [Intern, Product Management: June - August 2027 (Hybrid)](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170) | US - Massachusetts (hybrid) | $25 to $34/hour | 2026-12-05 | no visa sponsorship |
 | Esrtreit | [Project Management Office Intern](https://jobs.lever.co/esrtreit/f9b99c09-6bca-4e54-9033-30ca7dfd47c7) | New York, New York, United States | $22.50/hour | 2026-12-04 |  |
 | Lennox | [Product Management Intern](https://globalcareers-lennox.icims.com/jobs/59840/product-management-intern/job) | Columbia, SC | $22.50 to $25/hour | 2026-12-04 |  |
 | apexanalytix | [Project Management Intern](https://ats.rippling.com/apexanalytix-careers/jobs/a8bfeeca-64f4-4408-b37d-f0c251f6067e) | Greensboro, NC |  | 2026-12-03 |  |
@@ -91,9 +94,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | NBCUniversal | [Streaming Platforms, Product Management Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000160661249-streaming-platforms-product-management-internships-summer-2027) · Summer 2027 | New York, NY, us | $30/hour | 2026-11-10 | no visa sponsorship |
 | NBCUniversal | [Program Management & Operations Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000160660549-program-management-operations-internships-summer-2027) · Summer 2027 | Stamford, CT, us | $19/hour | 2026-11-10 | no visa sponsorship |
 | NBCUniversal | [Program Management & Operations Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000160658984-program-management-operations-internships-summer-2027) · Summer 2027 | New York, NY, us | $30/hour | 2026-11-10 | no visa sponsorship |
-| Salesforce | [Summer 2027 Intern - Product Management](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659-1) · Summer 2027 | California - San Francisco | $54 to $61/hour | 2026-11-07 |  |
 | DocuSign | [Product Manager Intern](https://careers.docusign.com/careers-home/jobs/30625) | San Francisco, California |  | 2026-11-07 | no visa sponsorship |
-| First Global Management Services, Inc. | [Innovation Projects Intern](https://firstagency.com/position/?job=5287383007&gh_jid=5287383007) | FIRST - New York | $20 to $25/hour | 2026-11-07 |  |
 | Zoox | [MBA Program Manager Intern [Summer 2027]](https://jobs.lever.co/zoox/affbfa7d-30c5-4639-aa56-2ba138200bd8) · Summer 2027 | Foster City, CA |  | 2026-11-07 |  |
 | Kids in the Game | [Program Management Internship](https://apply.workable.com/j/800D84EB24) · Fall 2026 | New York, New York, United States |  | 2026-11-07 |  |
 | TikTok | [Product Operations Intern (SoundOn) - 2027 Start](https://lifeattiktok.com/search/7704784971953916213) | Los Angeles, California, United States of America |  | 2026-11-07 |  |
@@ -241,7 +242,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | American Express | [Campus Graduate Masters Summer Internship Program - 2027 Product Management, Global Commercial Services - New ](https://careers.americanexpress.com/en/sites/CX_1/job/26012558) · Summer | New York, NY, United States |  | 2026-10-20 | no visa sponsorship |
 | Zipline | [Marketing Operations & Project Management Intern (Summer 2027)](https://www.zipline.com/open-roles/7968933003?gh_jid=7968933003) · Summer 2027 | South San Francisco, California, USA | $34/hour | 2026-10-20 | no visa sponsorship |
 | DTCC | [Product Management Intern [2027 Internship Program]](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214410) · Spring 2028 | Jersey City, NJ, United States (hybrid) |  | 2026-10-20 | no visa sponsorship |
-| Databricks | [Product Management Intern (Summer 2027)](https://databricks.com/company/careers/open-positions/job?gh_jid=6883068002) · Summer 2027 | Bellevue, Washington; Mountain View, California; San Francisco, Califo | $51.50 to $56/hour | 2026-10-20 |  |
 | ByteDance | [Product Management Project Intern (Global Payment) - 2027 Start](https://joinbytedance.com/search/7686394581777631541) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | ByteDance | [Project Management Project Intern (Real Estate & Facilities - AMS) - 2026 Start (BS/MS)](https://joinbytedance.com/search/7620892797440379189) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | TikTok | [Video Moderation & Platform Responsibility Product Manager Project Intern (TikTok-Platform Responsibility-Feed](https://lifeattiktok.com/search/7697105572165519621) | San Jose, California, United States of America |  | 2026-10-20 |  |

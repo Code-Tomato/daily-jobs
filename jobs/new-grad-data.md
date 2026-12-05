@@ -1,16 +1,22 @@
 # New grad and entry level: Data, ML and AI
 
-1,548 open, newest first (by the date the scraper first saw them), updated 2026-12-04. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,549 open, newest first (by the date the scraper first saw them), updated 2026-12-05. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Atlassian | [AI Product Marketing Manager- MBA, 2027 Graduate U.S.](https://www.atlassian.com/company/careers/details/26004) | San Francisco - United States - San Francisco, California 94104 United |  | 2026-12-05 |  |
+| Hearst | [Data Journalist](https://job-boards.greenhouse.io/hearst/jobs/4533170009) | Washington, DC, United States | $87,500 to $100,000 | 2026-12-05 |  |
+| Huntington Bank | [Quantitative Risk Modeling Analyst](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Quantitative-Risk-Modeling-Analyst_R0077279) | Columbus, OH |  | 2026-12-05 | no visa sponsorship |
+| Protiviti | [Legal Advisory & AI Experienced Consultant](https://roberthalf.wd1.myworkdayjobs.com/ProtivitiNA/job/CHICAGO/Legal--Risk---Compliance---Legal-Advisory---AI-Consultant_JR-261870-1) | CHICAGO | $72,000 to $112,000 | 2026-12-05 |  |
+| Simeon Global Consulting | [Data Analytics Associate (Salesforce & Power Platform)](https://ats.rippling.com/simeon-global-consulting/jobs/7ffaa8ad-07f3-48ff-adb9-5e2e9a292946) | Tallahassee, FL (hybrid) |  | 2026-12-05 |  |
+| ZS Associates | [Decision Analytics Associate Consultant](https://jobs.zs.com/careers-home/jobs/91545) | Chicago, Illinois |  | 2026-12-05 | no visa sponsorship |
 | AbbVie | [Associate Data Engineer I](https://jobs.smartrecruiters.com/AbbVie/3743990017239256-associate-data-engineer-i) | Mettawa, IL, us |  | 2026-12-04 |  |
 | AbbVie | [Associate Data Engineer II](https://jobs.smartrecruiters.com/AbbVie/3743990017238816-associate-data-engineer-ii) | Mettawa, IL, us |  | 2026-12-04 |  |
 | 43North | [LeanSite AI - Customer Success Manager](https://jobs.gem.com/43north/am9icG9zdDrTUc2yekH6ERZ2t7XCs00Q) | Buffalo |  | 2026-12-04 |  |
-| Carvana | [Data Entry Specialist](https://www.carvana.com/careers/apply?gh_jid=8443527) | Hoffman Estates, IL | $18/hour | 2026-12-04 | no visa sponsorship |
 | Carvana | [Data Entry Specialist](https://www.carvana.com/careers/apply?gh_jid=8443568) | Greenfield, IN | $18/hour | 2026-12-04 | no visa sponsorship |
+| Carvana | [Data Entry Specialist](https://www.carvana.com/careers/apply?gh_jid=8443527) | Hoffman Estates, IL | $18/hour | 2026-12-04 | no visa sponsorship |
 | Celonis | [Associate AI Solution Consultant](https://job-boards.greenhouse.io/celonis/jobs/7885877003?gh_jid=7885877003) | Raleigh, US, North Carolina (hybrid) |  | 2026-12-04 | no visa sponsorship |
 | UnitedHealth Group | [Associate AI/ML Engineer - Hybrid in Eden prairie, MN](https://careers.unitedhealthgroup.com/job/eden-prairie/associate-ai-ml-engineer-hybrid-in-eden-prairie-mn/34088/99861949088) | Eden Prairie, Minnesota (hybrid) | $77,000 to $137,600 | 2026-12-04 |  |
 | Zoro | [Analytics Engineer I](https://www.zoro.com/careers/jobs?gh_jid=4733652006) | Chicago, Illinois, United States (hybrid) |  | 2026-12-04 |  |
@@ -97,7 +103,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Clera | [Research Engineer, AI Evals](https://jobs.ashbyhq.com/Clera/da39db6c-323b-487d-80bb-655eefd22d77) | Palo Alto | $180,000 to $350,000 | 2026-11-26 |  |
 | KLA | [Research Scientist](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Research-Scientist_2643918) | Ann Arbor, MI | $105,900 to $180,000 | 2026-11-26 |  |
 | Mercury Insurance | [Data Engineer I](https://careers-mercuryinsurance.icims.com/jobs/6826/data-engineer-i/job) | Remote, UNAVAILABLE | $76,064 to $161,815 | 2026-11-26 |  |
-| Teradata | [AI Engineer](https://careers.teradata.com/jobs/220940/ai-engineer) | San Diego, California, United States |  | 2026-11-26 |  |
 | Teradata | [AI Engineer](https://careers.teradata.com/jobs/220941/ai-engineer) | San Diego, California, United States |  | 2026-11-26 |  |
 | Teradata | [AI Engineer](https://careers.teradata.com/jobs/220942/ai-engineer) | San Diego, California, United States |  | 2026-11-26 |  |
 | United Airlines | [Associate Analyst - Operations Performance & Analytics](https://careers.united.com/us/en/job/WHQ00027108) | Chicago, Illinois, United States | $53,960 to $70,334 | 2026-11-26 | no visa sponsorship |
@@ -284,7 +289,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ZS Associates | [Associate Consultant, Scientific Data & AI](https://jobs.zs.com/careers-home/jobs/69590) | Boston, Massachusetts |  | 2026-11-12 | no visa sponsorship |
 | Salesforce | [AI Labs Rotational Fellowship, Emerging Talent](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643-1) | California - San Francisco | $114,400 to $147,000 | 2026-11-11 |  |
 | Google | [Electronics Hardware Lab Generalist, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/137886886671590086) | Goleta, CA, USA | $99,000 to $140,000 | 2026-11-11 |  |
-| Arizona Liver Health | [Research Data Entry/Scheduler (Bilingual)](https://azliver.com/careers-all-open-positions/?gh_jid=5478712008) | Tucson, AZ | $19 to $27/hour | 2026-11-11 |  |
 | Garmin | [Aviation Data Analyst](https://careers.garmin.com/careers-home/jobs/20451) | Chandler, Arizona |  | 2026-11-11 |  |
 | Morningstar | [Structured Finance Analytics, Methodology & AI Solutions, Analyst – New York](https://morningstar.wd5.myworkdayjobs.com/morningstar/job/New-York/Structured-Finance-Analytics--Methodology---AI-Solutions--Analyst---New-York_REQ-058936) | New York (hybrid) | $75,182 to $91,848.66 | 2026-11-11 |  |
 | Usasurveyjob | [Work at Home Data Entry Clerk - Part Time](https://jobs.lever.co/usasurveyjob/21a60de9-072a-49b2-87c7-abd1d7f93abe) | Hayward, California |  | 2026-11-11 |  |
@@ -752,7 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Online River | [Data Entry Agent](https://onlineriver.pinpointhq.com/en/postings/d10a9b11-2d83-4955-b874-5f46ec30164c) | New York (Remote) |  | 2026-11-05 |  |
 | Online River | [Data Entry Agent](https://onlineriver.pinpointhq.com/en/postings/ad0db571-5900-4334-979d-d60a26c23da3) | New York (Remote) |  | 2026-11-05 |  |
 | Online River | [Remote Data Entry Clerk](https://onlineriver.pinpointhq.com/en/postings/66cafaf4-bdbf-457f-86b7-c729ea5d1b75) | Los Angeles, California (Remote) |  | 2026-11-05 |  |
-| Spiralyze | [Junior Analytics Specialist](https://spiralyze.pinpointhq.com/en/postings/a4e7f622-74a9-48d7-ad50-9ad149c4a857) | Tbilisi, Georgia (Remote) |  | 2026-11-05 |  |
-| Spiralyze | [Junior Analytics Specialist](https://spiralyze.pinpointhq.com/en/postings/cd332ee6-6b08-4da7-bb2c-47a73aca796c) | Tbilisi, Georgia (Remote) |  | 2026-11-05 |  |
-| Spiralyze | [Junior Analytics Specialist](https://spiralyze.pinpointhq.com/en/postings/8b421525-958d-4ace-b46b-53cd43bd0dac) | Tbilisi, Georgia (Remote) |  | 2026-11-05 |  |
-| PayPal | [Data Scientist](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/San-Jose-California-United-States-of-America/Data-Scientist_R0137881) | San Jose, California, United States of America (hybrid) | $116,500 to $173,250 | 2026-11-04 |  |

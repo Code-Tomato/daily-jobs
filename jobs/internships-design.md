@@ -1,12 +1,13 @@
 # Internships and co-ops: Design and creative
 
-187 open, newest first (by the date the scraper first saw them), updated 2026-12-04.
+188 open, newest first (by the date the scraper first saw them), updated 2026-12-05.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
 | Hyundai Motor America | [UX Prototype Intern (Internship - Summer 2027)](https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-%28Internship-Summer-2027%29-CA-92618/1455403700/) · Summer 2027 | Irvine, CA, US | $30 to $36/hour | 2026-12-03 | no visa sponsorship |
+| SageSure | [UX Research Intern](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4728685006) | Jersey City, New Jersey, United States |  | 2026-12-03 |  |
 | Trimble | [Video Production Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Video-Production-Intern_R58174) | US - OH, Dayton | $18.51 to $27.79/hour | 2026-12-03 |  |
 | Sony Music Global | [Summer 2027 Essential Worship/Music Publishing (Creative or Publishing Admin) Internship, Nashville, TN - Onsi](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966008002) · Summer 2027 | United States, Tennessee, Nashville |  | 2026-12-02 |  |
 | Mid Ohio Regional Planning Commission | [2027 Geographic Information System - Local Government Summer Intern](https://morpc.bamboohr.com/careers/77) · Summer 2027 | Columbus, Ohio, United States | $16 to $21/hour | 2026-12-02 |  |

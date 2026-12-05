@@ -1,11 +1,18 @@
 # New grad and entry level: Product, program and project management
 
-288 open, newest first (by the date the scraper first saw them), updated 2026-12-04.
+294 open, newest first (by the date the scraper first saw them), updated 2026-12-05.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Bertelsmann | [Supply Chain Project Manager Trainee](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000165318804-supply-chain-project-manager-trainee) | Memphis, Tennessee (TN), us |  | 2026-12-05 |  |
+| Bosch | [Associate Product Manager](https://jobs.smartrecruiters.com/BoschGroup/744000165328699-associate-product-manager) | Farmington Hills, MI, us |  | 2026-12-05 |  |
+| Eurofins | [Project Management Specialist I](https://jobs.smartrecruiters.com/Eurofins/744000165327749-project-management-specialist-i) | Portage, MI, us |  | 2026-12-05 |  |
+| FourGen Holdings | [Low Voltage Assistant Project Manager](https://fourgen.bamboohr.com/careers/112) | Oak Brook, Illinois, United States |  | 2026-12-05 |  |
+| Hyperproof | [Product Manager II](https://hyperproof.io/job-listings/?gh_jid=4760696005) | United States (remote) | $142,000 to $189,000 | 2026-12-05 |  |
+| REXEL | [Switchgear Project Manager](https://jobs.smartrecruiters.com/REXEL1/744000165337819-switchgear-project-manager) | Anaheim, CA, us | $60,000 to $65,000 | 2026-12-05 |  |
+| Siemens | [Project Manager – Utility Development Program](https://jobs.siemens.com/en_US/externaljobs/JobDetail/528046) | Wendell, North Carolina, United States of America |  | 2026-12-05 |  |
 | City of New York | [Bureau of Bridges-Associate Project Manager I](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017241586-bureau-of-bridges-associate-project-manager-i) | New York City, NY, us |  | 2026-12-04 |  |
 | Positive Energy Solar | [Internal Hire - Commercial & Service Junior Project Manager](https://positiveenergysolar.bamboohr.com/careers/246) | Albuquerque , New Mexico, United States | $58,000 | 2026-12-04 |  |
 | Solari | [Project Manager](https://solari-inc.org/hiring?gh_jid=5316050007) | Denver, Colorado, United States, Remote; Oklahoma, USA; Tempe, Arizona | $63,175 to $76,000 | 2026-12-04 |  |
@@ -28,7 +35,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | PayPal | [Product Manager, Sales Technology](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Austin-Texas-United-States-of-America/Product-Manager--Sales-Technology_R0138555) | Austin, Texas, United States of America (hybrid) | $130,500 to $193,600 | 2026-12-01 | no visa sponsorship |
 | REXEL | [Project Manager](https://jobs.smartrecruiters.com/REXEL1/744000164329310-project-manager) | Sacramento, CA, us | $23 to $34/hour | 2026-12-01 |  |
 | Triumvirate Environmental | [Program Manager](https://job-boards.greenhouse.io/triumvirateenvironmental/jobs/4721288006) | Brighton, MI |  | 2026-12-01 | no visa sponsorship |
-| Quince | [Project Manager, Enterprise Merchandise](https://job-boards.greenhouse.io/quince/jobs/4780117008) | United States, Remote | $62,500 to $75,000 | 2026-12-01 |  |
 | City of New York | [Associate Project Manager - Technical Reviewer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119271-associate-project-manager-technical-reviewer) | Corona, NY, us |  | 2026-11-28 |  |
 | The Quality Group | [Category Product Lead (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5048588101) | Hamburg (hybrid) |  | 2026-11-26 |  |
 | The Quality Group GmbH | [Category Product Lead (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5048587101) | Hamburg (hybrid) |  | 2026-11-26 |  |
@@ -144,10 +150,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | AECOM | [Entry-Level Deputy Project Manager](https://jobs.smartrecruiters.com/AECOM2/744000157843708-entry-level-deputy-project-manager) | Philadelphia, PA, us |  | 2026-11-04 | no visa sponsorship |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464240008) | Olathe KS |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464242008) | Omaha NE |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464244008) | Atlanta GA |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464243008) | Port St. Lucie FL |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464229008) | Nashville TN |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464244008) | Atlanta GA |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464243008) | Port St. Lucie FL |  | 2026-11-04 |  |
 | iCapital | [Product Manager - Analyst / Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8907186002) | Colorado Springs, Colorado, United States | $60,000 to $90,000 | 2026-11-04 |  |
 | Pleasant Valley Corporation | [Project Manager, Parking Lot Solutions](https://pleasant-valley-corporation.breezy.hr/p/ed5f415fafa0-project-manager-parking-lot-solutions) | Medina, OH |  | 2026-11-04 |  |
 | REI Engineers | [Project Manager- Building Enclosure](https://rei.bamboohr.com/careers/83) | Raleigh, North Carolina, United States |  | 2026-11-04 |  |

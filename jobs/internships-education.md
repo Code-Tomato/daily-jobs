@@ -1,11 +1,14 @@
 # Internships and co-ops: Education
 
-65 open, newest first (by the date the scraper first saw them), updated 2026-12-04.
+68 open, newest first (by the date the scraper first saw them), updated 2026-12-05.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Uncommon Schools | [Apprentice Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000165332620-apprentice-teacher) | Rochester, New York, us | $45,000 | 2026-12-05 |  |
+| Uncommon Schools | [Apprentice Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000165332239-apprentice-teacher) | Newark, New Jersey, us | $59,000 | 2026-12-05 |  |
+| Uncommon Schools | [High School Apprentice Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000165329799-high-school-apprentice-teacher) | Brooklyn, New York, us | $60,000 | 2026-12-05 |  |
 | Alcon | [Summer 2027 Intern – Surgical Global Services, Educational Technology](https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Lake-Forest-California/Summer-2027-Intern---Surgical-Global-Services--Educational-Technology_R-2026-49895) · Summer 2027 | Lake Forest, California |  | 2026-12-04 | no visa sponsorship |
 | Seattle Sounders FC & Seattle Reign FC | [2027 Performance Internship (Educational) - Reign FC](https://job-boards.greenhouse.io/seattlesoundersfc/jobs/4759292005) | Tukwila, WA |  | 2026-12-01 | no visa sponsorship |
 | Art of Problem Solving | [Computer Science Curriculum Intern](https://artofproblemsolving.com/careers/job/8199446003?gh_jid=8199446003) · Summer 2027 | San Diego, California, United States | $30/hour | 2026-11-30 | no visa sponsorship |

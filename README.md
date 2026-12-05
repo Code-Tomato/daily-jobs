@@ -6,38 +6,38 @@ resume and finds the ones you actually qualify for. The companies are the career
 Greenhouse, Lever, Ashby, SmartRecruiters, Workable, BambooHR, Breezy, Rippling, Recruitee, Teamtailor, Pinpoint and Gem.
 
 <!-- stats -->
-**645,753 US job postings from 20,391 companies**, updated 2026-12-04 (11,882 first seen that day).
+**651,183 US job postings from 20,392 companies**, updated 2026-12-05 (10,641 first seen that day).
 
-- [Internships and co-ops](jobs/internships.md): 17,127 open, 1,108 new this week
-- [New grad and entry level](jobs/new-grad.md): 50,246 open, 4,940 new this week
+- [Internships and co-ops](jobs/internships.md): 17,204 open, 1,250 new this week
+- [New grad and entry level](jobs/new-grad.md): 50,766 open, 5,517 new this week
 
 <details><summary>Postings by field</summary>
 
 | Field | Postings |
 |---|---:|
-| Business, consulting and operations | 131,243 |
-| Healthcare | 100,624 |
-| Skilled trades, service and retail | 70,065 |
-| Sales, marketing and communications | 57,611 |
-| Software engineering | 51,518 |
-| Other | 48,134 |
-| Finance, accounting and banking | 36,765 |
-| Mechanical, aerospace and manufacturing | 27,162 |
-| Data, ML and AI | 26,773 |
-| Hardware, chips and embedded | 18,024 |
-| Civil, construction and environmental | 16,911 |
-| HR, legal and policy | 14,860 |
-| Product, program and project management | 14,784 |
-| Other engineering | 9,451 |
-| Education | 9,027 |
-| Science and research | 7,598 |
-| Design and creative | 5,203 |
+| Business, consulting and operations | 132,510 |
+| Healthcare | 101,574 |
+| Skilled trades, service and retail | 70,827 |
+| Sales, marketing and communications | 57,936 |
+| Software engineering | 51,780 |
+| Other | 48,585 |
+| Finance, accounting and banking | 37,009 |
+| Mechanical, aerospace and manufacturing | 27,363 |
+| Data, ML and AI | 26,933 |
+| Hardware, chips and embedded | 18,168 |
+| Civil, construction and environmental | 17,017 |
+| HR, legal and policy | 15,044 |
+| Product, program and project management | 14,924 |
+| Other engineering | 9,501 |
+| Education | 9,114 |
+| Science and research | 7,681 |
+| Design and creative | 5,217 |
 
 </details>
 
-1,028 companies are a curated list; 19,363 more were found on the job-board systems with open APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, BambooHR and others) and are checked daily (49 failed on their last check).
+1,028 companies are a curated list; 19,364 more were found on the job-board systems with open APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, BambooHR and others) and are checked daily (45 failed on their last check).
 
-Curated boards that failed or looked wrong on their last check (their older postings are kept): 7-Eleven, AEP, AIG, AT&T, Abbott, Academy Sports + Outdoors, Accenture, Adobe, Air Liquide, Air Products, Airbus, Albertsons, Allstate, Ally Financial, Altera, American Express, Ameriprise Financial, Amgen, Analog Devices, Applied Materials, Aptiv, Arrowstreet Capital, Ascension, Autodesk, Axiom Space, BD, Baker Hughes, Bank of America, Barclays, Bentley Systems, Blue Origin, BorgWarner, Boston Dynamics, Broadcom, Broadridge, CME Group, CNA Insurance, CVS Health, Cadence, Calpine, Canva, Capital Group, Capital One, Cardinal Health, Caterpillar, Centene, Chewy, Chipotle, Citi, Cohesity, Comcast, Cook Children's, Corebridge Financial, Covestro, Cox Enterprises, CrowdStrike, Cursor, DNOW, Daimler Truck North America, Danaher, Deloitte, Deutsche Bank, Dexcom, Dick's Sporting Goods, Disney, Dow, East Texas A&M University, Edwards Lifesciences, Elevance Health, Enbridge, Entegris, Equifax, Etsy, Expedia Group, F5, FICO, FIS, Federal Reserve System, Fidelity Investments, Fifth Third Bank, Flowserve, Fluence Energy, FormFactor, Fox Corporation, Fractal Analytics, GE Aerospace, GE HealthCare, GEICO, GM, Gap Inc., Gartner, Gilead Sciences, Global Payments, GlobalFoundries, GoodRx, Guardian Life, Guidehouse, HCSC, HP Inc, HPE, Harman, Home Depot, Houston Methodist, Humana, Huntington Bank, Huron, IQVIA, Ingram Micro, Insulet, Intel, Invesco, JetZero, John Hancock (Manulife), Johnson & Johnson, KLA, KeyBank, Kimberly-Clark, Kodiak Gas Services, Kyndryl, LPL Financial, Lowe's, Lumentum, M&T Bank, MD Anderson, MKS Instruments, MUFG Americas, Marathon Petroleum, Marsh McLennan, Marvell, MassMutual, McKesson, Medtronic, Methodist Health System, Microchip, Micron, Mizuho Americas, Morgan Stanley, Morningstar, Motorola Solutions, NVIDIA, NXP, Nationwide, Nielsen, Nike, Northern Trust, Northwestern Mutual, ONEOK, Occidental University Recruiting, Old Mission, Onto Innovation, PIMCO, PNC, PTC, Palo Alto Networks, PayPal, Plains All American, Polaris, Prairie View A&M University, Principal Financial Group, Protiviti, PwC, Q2, Qorvo, Quantiphi, RELX, RSM US, Rady Children's Health Orange County (CHOC), Raymond James, Repsol, Republic Services, ResMed, RingCentral, Rocket Companies, Rockwell Automation, S&P Global, SAP, SWBC, SailPoint, Salesforce, Samsung Semiconductor, Santander US, Securian Financial, Semtech, Service Corporation International, Sharp HealthCare, Shell, Shriners Children's, Sierra Space, Silicon Labs, Snap, Southwest Airlines, Stewart Information Services, Stryker, Symbotic, Synchrony, T-Mobile, T. Rowe Price, TC Energy, TD Bank, TIAA, Target, Tarleton State University, Tempus, Texas A&M AgriLife Extension, Texas A&M University, Texas A&M University-San Antonio, The Hartford, Thermo Fisher Scientific, Thomson Reuters, Thoughtworks, Thrivent, Tokyo Electron, Trafigura, TransUnion, Travelers, Trimble, U.S. Bank, USAA, Universal Music Group, University of Chicago, University of Texas at Austin, Unum, Valaris, Vanguard, Verizon, Viavi Solutions, Visa, Vistra, WEX, Waste Connections, Wells Fargo, Westlake, Wood Mackenzie, Workday, Xcel Energy, Zillow, athenahealth, bp, eBay, iHeartMedia, xAI.
+Curated boards that failed or looked wrong on their last check (their older postings are kept): 7-Eleven, AEP, AIG, AT&T, Abbott, Academy Sports + Outdoors, Accenture, Adobe, Air Liquide, Air Products, Airbus, Albertsons, Allegro MicroSystems, Allstate, Ally Financial, Altera, American Express, American Family Insurance, Ameriprise Financial, Amgen, Analog Devices, Applied Materials, Argonne National Laboratory, Ascension, Autodesk, BD, Bank of America, Barclays, Bentley Systems, Blue Origin, BorgWarner, Boston Dynamics, Broadcom, Broadridge, CME Group, CNA Insurance, CVS Health, Calpine, Canva, Capital Group, Cardinal Health, Caterpillar, Cboe, Centene, Chewy, Chipotle, Citi, Clear Channel Outdoor, Cohesity, Comcast, ConocoPhillips, Corebridge Financial, Covestro, Cox Enterprises, Cursor, DNOW, Daimler Truck North America, Danaher, Deloitte, Deutsche Bank, Dexcom, Dick's Sporting Goods, Disney, Dow, ERCOT, Edwards Lifesciences, Elevance Health, Enbridge, Entegris, Equifax, FICO, Federal Reserve System, Fermilab, Fidelity Investments, Fifth Third Bank, Flowserve, Fluence Energy, Fox Corporation, Fractal Analytics, GE Aerospace, GE HealthCare, GEICO, GM, Gap Inc., Gartner, Gilead Sciences, Global Payments, GlobalFoundries, GoodRx, Grubhub, Guardian Life, Guidehouse, HCSC, HP Inc, HPE, Harman, Home Depot, Humana, Huron, IQVIA, Intel, Invesco, Jain Global, JetZero, John Hancock (Manulife), Johnson & Johnson, KLA, KeyBank, Kyndryl, LPL Financial, Lowe's, M&T Bank, MD Anderson, MKS Instruments, MUFG Americas, Marathon Petroleum, Marsh McLennan, Marvell, Mazda North American Operations, McKesson, Medtronic, Methodist Health System, Microchip, Micron, Mizuho Americas, Morgan Stanley, Morningstar, Motorola Solutions, NVIDIA, NXP, Nationwide, Nielsen, Nike, Northern Trust, Northwestern Mutual, ONEOK, Occidental University Recruiting, Old Mission, Onto Innovation, PIMCO, PNC, PTC, Palo Alto Networks, PayPal, Plains All American, Prairie View A&M University, Principal Financial Group, PwC, Qorvo, Quantiphi, RELX, RSM US, Raymond James, Red Hat, Repsol, Republic Services, ResMed, Rockwell Automation, S&P Global, SAP, SWBC, Samsung Semiconductor, Santander US, Semtech, Service Corporation International, ServiceTitan, Shell, SiFive, Sierra Space, Snap, Sonos, Southwest Airlines, Stewart Information Services, Stryker, Synchrony, T-Mobile, T. Rowe Price, TC Energy, TD Bank, TIAA, Target, Tarleton State University, Tempus, Texas A&M AgriLife Extension, Texas A&M International University, Texas A&M University, Texas A&M University at Galveston, Texas A&M University-Kingsville, Texas A&M University-San Antonio, The Hartford, Thermo Fisher Scientific, Thomson Reuters, Thoughtworks, Thrivent, Tokyo Electron, Trafigura, TransUnion, Travelers, Trimble, U.S. Bank, UCAR / NCAR, USAA, Unity, Universal Music Group, University of Chicago, Unum, Valaris, Vanguard, Viavi Solutions, Visa, Vistra, WEX, Waste Connections, Wells Fargo, West Texas A&M University, Westlake, Williams, Wood Mackenzie, Workiva, Xcel Energy, Zillow, athenahealth, bp, eBay, xAI.
 <!-- /stats -->
 
 ## Three ways to use it

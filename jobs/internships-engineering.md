@@ -1,11 +1,18 @@
 # Internships and co-ops: Other engineering
 
-466 open, newest first (by the date the scraper first saw them), updated 2026-12-04.
+471 open, newest first (by the date the scraper first saw them), updated 2026-12-05.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Boston Scientific | [Design Assurance Engineer Intern](https://bostonscientific.eightfold.ai/careers/job/563602814053047) · Fall 2027 | Maple Grove, MN, US | $43,368 to $73,736 | 2026-12-05 | no visa sponsorship |
+| Pacific Northwest National Laboratory | [Master’s Intern - Marine Algal Cultivation and Domestic Fertilizer Development](https://careers.pnnl.gov/careers-home/jobs/15365) | Sequim, Washington | $20.87 to $31.30/hour | 2026-12-05 | US citizens/persons only, clearance |
+| Pacific Northwest National Laboratory | [Masters Intern - Chemical & Bio Processing](https://careers.pnnl.gov/careers-home/jobs/15398) | United States | $20.87 to $31.30/hour | 2026-12-05 | US citizens/persons only, clearance |
+| Rescale | [Intern - HPC Engineer, Services](https://jobs.ashbyhq.com/rescale/e9345800-2ed2-4871-a08a-69ef0470619a) · Spring 2027 | Remote (United States) |  | 2026-12-05 |  |
+| TerraPower LLC. | [Probabilistic Risk Assessment (PRA) Engineer Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535620009) | Bellevue, WA | $23.15 to $52.85/hour | 2026-12-05 |  |
+| Ultragenyx Pharmaceutical | [Co-op, Vector Engineering R&D](https://job-boards.greenhouse.io/ultragenyxpharmaceutical/jobs/4761055005?gh_jid=4761055005) | Somerville, MA |  | 2026-12-05 |  |
+| Nanopath | [Diagnostics R&D Engineering Co-op (Jan '27 Start)](https://nanopath.com/careers?gh_jid=4605529005) | Cambridge, MA |  | 2026-12-05 |  |
 | Simplehuman | [R&D Engineering Intern](https://simplehuman.bamboohr.com/careers/188) | Torrance, California, United States |  | 2026-12-04 |  |
 | GenScript | [Quality Control (QC) Intern](https://job-boards.greenhouse.io/genscript/jobs/5316104007) | Seattle, Washington, United States | $22 to $24/hour | 2026-12-04 |  |
 | Hyundai Motor America | [Engine Calibration Engineering Intern (Internship - Summer 2027)](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-Engine-Calibration-Engineering-Intern-%28Internship-Summer-2027%29-MI-48198/1455677100/) · Summer 2027 | Superior Charter Township, MI, US |  | 2026-12-04 | no visa sponsorship |
@@ -115,10 +122,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | NBCUniversal | [Media Tech: Product & Engineering Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000160653439-media-tech-product-engineering-internships-summer-2027) · Summer 2027 | Miami, FL, us | $43/hour | 2026-11-10 | no visa sponsorship |
 | NBCUniversal | [Media Tech: Product & Engineering Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000160652254-media-tech-product-engineering-internships-summer-2027) · Summer 2027 | Universal City, CA, us | $38 to $43/hour | 2026-11-10 | no visa sponsorship |
 | NBCUniversal | [Media Tech: Product & Engineering Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000160652809-media-tech-product-engineering-internships-summer-2027) · Summer 2027 | New York, NY, us | $38 to $43/hour | 2026-11-10 | no visa sponsorship |
-| Pinterest | [Product Design Intern (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8350814) | San Francisco, CA, US; Remote, US |  | 2026-11-10 |  |
 | PTC | [EDU Engineering Solutions Intern (Summer 2027)](https://ptc.wd1.myworkdayjobs.com/PTC/job/Boston-MA-USA/EDU-Engineering-Solutions-Intern--Summer-2027-_JR112949-1) · Summer 2027 | Boston, MA, USA | $28 to $36/hour | 2026-11-10 | no visa sponsorship |
-| Simpson Gumpertz & Heger | [Technical Intern, Fire Protection Engineering Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8863492002?gh_jid=8863492002) · Summer 2027 | Waltham, Massachusetts, United States | $30.25 to $38.25/hour | 2026-11-09 |  |
 | Simpson Gumpertz & Heger | [Technical Intern, Fire Protection Engineering Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8864358002?gh_jid=8864358002) · Summer 2027 | New York, New York, United States | $30.25 to $38.25/hour | 2026-11-09 |  |
+| Simpson Gumpertz & Heger | [Technical Intern, Fire Protection Engineering Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8863492002?gh_jid=8863492002) · Summer 2027 | Waltham, Massachusetts, United States | $30.25 to $38.25/hour | 2026-11-09 |  |
 | City and County of San Francisco | [San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Engineering Intern (L](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016714546-san-francisco-municipal-transportation-agency-student-intern-program-summer-2027-5381-engineering-intern-level-2-) · Summer 2027 | San Francisco, CA, us | $40.77/hour | 2026-11-07 |  |
 | RMF Engineering, Inc | [Intern/Co-Op - PA](https://apply.workable.com/j/BD5080C814) | York, Pennsylvania, United States |  | 2026-11-07 | no visa sponsorship |
 | TMEIC Corporation Americas | [Intern - Engineer (Spring2027) IS (ET26080)](https://apply.workable.com/j/532EE44DFB) · Spring 2027 | Roanoke, Virginia, United States |  | 2026-11-07 | no visa sponsorship |
@@ -230,7 +236,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | AECOM | [Highway Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000148531259-highway-engineering-intern) · Summer 2027 | Pittsburgh, PA, us |  | 2026-11-04 |  |
 | KPFF Consulting Engineers | [Bridge Engineering Intern](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990015161946-bridge-engineering-intern) | Boise, ID, us |  | 2026-11-04 |  |
 | AECOM | [Bridge Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000148309741-bridge-engineering-intern) · Summer 2027 | Omaha, NE, us |  | 2026-11-04 | no visa sponsorship |
-| AtriCure | [Engineering Co-op Spring 2027](https://job-boards.greenhouse.io/atricure/jobs/4397630009) · Spring 2027 | Mason, OH |  | 2026-11-04 |  |
 | Divergent | [Summer 2027 Engineering Intern](https://job-boards.greenhouse.io/divergent/jobs/5350151008) · Summer 2027 | Torrance, California, United States | $38 to $45/hour | 2026-11-04 |  |
 | Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5362903008) | Columbia, Maryland, United States | $20 to $30/hour | 2026-11-04 |  |
 | Hydrite | [Engineering Co-Op (Spring 2027)](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8173754) · Spring 2027 | Lubbock, TX |  | 2026-11-04 |  |

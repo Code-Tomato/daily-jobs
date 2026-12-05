@@ -1,11 +1,20 @@
 # Internships and co-ops: Healthcare
 
-3,144 open, newest first (by the date the scraper first saw them), updated 2026-12-04. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,149 open, newest first (by the date the scraper first saw them), updated 2026-12-05. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Unitek Learning | [Medical Assistant Career & Externship Coordinator](https://jobs.smartrecruiters.com/UnitekLearning/744000165345079-medical-assistant-career-externship-coordinator) | Hayward, CA, us | $32 to $36/hour | 2026-12-05 |  |
+| Brave Health | [Registered Clinical Social Work Intern (RCSWI) - Remote](https://jobs.ashbyhq.com/bravehealth/678a443a-dbc5-4462-94a7-40a533636c79) | Florida (Remote) |  | 2026-12-05 | no visa sponsorship |
+| Brave Health | [Registered Mental Health Counselor Intern (RMHCI) - Remote](https://jobs.ashbyhq.com/bravehealth/7bec6d19-16b9-44a6-a5f2-0adf13cbedfd) | Florida (Remote) |  | 2026-12-05 | no visa sponsorship |
+| Brave Health | [Registered Clinical Social Work Intern (RCSWI) - Remote - Spanish Speaking](https://jobs.ashbyhq.com/bravehealth/6229033b-4fbb-447f-90b6-7fc06afd4bea) | Florida (Remote) |  | 2026-12-05 | no visa sponsorship |
+| Brave Health | [Registered Mental Health Counselor Intern (RMHCI) - Remote - Spanish Speaking](https://jobs.ashbyhq.com/bravehealth/3c9132de-4b0d-4889-9bbe-5bcbfab2e37a) | Florida (Remote) |  | 2026-12-05 | no visa sponsorship |
+| Tactile Medical | [Patient Services Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4535008009) · Summer 2027 | Minneapolis, Minnesota (hybrid) | $24/hour | 2026-12-05 | no visa sponsorship |
+| UnitedHealth Group | [UnitedHealth Group Leadership Experience (ULE) Internship, MN](https://careers.unitedhealthgroup.com/job/eden-prairie/unitedhealth-group-leadership-experience-ule-internship-mn/34088/104190950736) | Eden Prairie, Minnesota | $77,000 to $132,000 | 2026-12-05 | no visa sponsorship |
+| Baylor College of Medicine | [Radiation Physics Doctoral Intern](https://jobs.bcm.edu/job/Houston-Radiation-Physics-Doctoral-Intern-TX-77001/1456070600/) | Houston, TX | $60,000 | 2026-12-05 |  |
+| TikTok | [BD Project Intern (TikTok Shop - Health Growth Accounts) - 2027 Start](https://lifeattiktok.com/search/7715249071558084869) | Seattle, Washington, United States of America |  | 2026-12-05 |  |
 | Cedars-Sinai | [Pharmacist Intern - Per Diem - Clinical Pharmacy](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22410) | Los Angeles, CA, United States |  | 2026-12-04 |  |
 | Blink Health | [Pharmacy Intern, Part-Time/ Onsite- Pittsburgh, Robinson Township](https://job-boards.greenhouse.io/blinkhealth/jobs/8969789002) | Pittsburgh, PA |  | 2026-12-03 |  |
 | CommonSpirit Health (St. Luke's Health) | [Pharmacist Intern](https://www.commonspirit.careers/job/los-angeles/pharmacist-intern/35300/104104897376) | LOS ANGELES, CA |  | 2026-12-03 |  |
@@ -747,12 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105805) | 701 E. REED AVE., Manitowoc, Wisconsin,United States | $30 to $42/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105201) | 5900 STATE RD 7, Lake Worth, Florida,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern - Grad](https://jobs.cvshealth.com/us/en/job/R1074370) | 825 S. CROWLEY RD.,, Crowley, Texas,United States | $23.75 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104735) | 1128 PARK AVE., NW, Norton, Virginia,United States | $20 to $23.75/hour | 2026-11-15 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104734) | 801 E. MAIN ST., Abingdon, Virginia,United States | $20 to $23.75/hour | 2026-11-15 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104429) | 2 CRESCENT DR. / PO BOX 1701, West Jefferson, North Carolina,United St | $20 to $23.75/hour | 2026-11-15 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104732) | 2940 CLINCH ST, Richlands, Virginia,United States | $20 to $23.75/hour | 2026-11-15 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104425) | 1320-6 WEST D STREET, North Wilkesboro, North Carolina,United States | $20 to $23.75/hour | 2026-11-15 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104715) | 1305 MATTHEWS TOWNSHIP PKWY, Matthews, North Carolina,United States | $20 to $23.75/hour | 2026-11-15 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104714) | 3610 MATTHEWS MINT HILL ROAD, Matthews, North Carolina,United States | $20 to $23.75/hour | 2026-11-15 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104643) | 594 RIVER HWY, Mooresville, North Carolina,United States | $20 to $23.75/hour | 2026-11-15 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104648) | 1924 STATESVILLE BLVD., Salisbury, North Carolina,United States | $20 to $23.75/hour | 2026-11-15 |  |
