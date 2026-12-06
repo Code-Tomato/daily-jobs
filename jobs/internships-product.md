@@ -1,11 +1,12 @@
 # Internships and co-ops: Product, program and project management
 
-273 open, newest first (by the date the scraper first saw them), updated 2026-12-05.
+269 open, newest first (by the date the scraper first saw them), updated 2026-12-06.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Sierra Space | [2027 Summer Internship - Program Management (Power & Precision Systems)](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Durham-NC/XMLNAME-2027-Summer-Internship---Program-Management--Power---Precision-Systems-_R26631-1) · Summer 2027 | Durham, NC | $29.75 to $38.50/hour | 2026-12-06 | US citizens/persons only |
 | iHeartMedia | [Digital Product Management Intern](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3) · Fall 2027 | New York, NY (55th St) |  | 2026-12-05 |  |
 | Tanium | [Product Management Intern – Summer 2027](https://job-boards.greenhouse.io/tanium/jobs/8181019) · Summer 2027 | Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Waln | $45 to $60/hour | 2026-12-05 |  |
 | Insulet | [Intern, Product Management: June - August 2027 (Hybrid)](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170) | US - Massachusetts (hybrid) | $25 to $34/hour | 2026-12-05 | no visa sponsorship |
@@ -24,7 +25,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Centene | [Business Operations/Project Management Summer 2027 Intern (Undergraduate)](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Business-Operations-Summer-2027-Intern--Undergraduate-_1660516) · Summer 2027 | Remote-MO | $21 to $26/hour | 2026-12-01 | no visa sponsorship |
 | Fessler and Bowman, Inc. | [Project Management Intern](https://jobs.lever.co/fesslerbowman/fe6736ae-776e-421f-9f6a-8bb5954b5c9a) | Knoxville, TN |  | 2026-12-01 |  |
 | Sony | [Intern, PX Project Management](https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/New-York/Intern--PX-Project-Management_JR-119965) | New York | $18/hour | 2026-12-01 |  |
-| R2 | [Product Operations Intern](https://r2.bamboohr.com/careers/204) | Remote |  | 2026-11-27 |  |
 | DocuSign | [Product Manager Intern - Innovation](https://careers.docusign.com/careers-home/jobs/32541) | San Francisco, California | $38 to $44/hour | 2026-11-26 | no visa sponsorship |
 | DocuSign | [Product Manager Intern - Abuse Protection](https://careers.docusign.com/careers-home/jobs/32212) | San Francisco, California | $48 to $59/hour | 2026-11-26 | no visa sponsorship |
 | Fortitude Re | [Program Management Office Intern](https://app.careerpuck.com/job-board/fortitudegroupholdingsllc/job/5308211007?gh_jid=5308211007) | Nashville |  | 2026-11-26 |  |
@@ -38,7 +38,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Siemens | [Building Automation Systems Project Management Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/530650) · Summer 2027 | Tyndall AFB, Florida, United States of America |  | 2026-11-25 |  |
 | Snowflake | [Product Management Intern (Summer 2027)](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf) · Summer 2027 | US-CA-Menlo Park |  | 2026-11-25 |  |
 | State Street | [Project Management Office Intern - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801462) | Irvine, California, United States of America | $41,600 to $65,000 | 2026-11-25 |  |
-| Turner & Townsend | [Project Management - Internship 2027](https://jobs.smartrecruiters.com/TurnerTownsend/744000163553890-project-management-internship-2027) | San Francisco, California, us | $23 to $25/hour | 2026-11-25 |  |
 | Veolia Environnement SA | [Project Management Office Co-Op](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163461905-project-management-office-co-op) | Boston, MA, us | $27/hour | 2026-11-25 |  |
 | Emergent Labs | [Doom Scroller Intern](https://job-boards.greenhouse.io/emergentlabsinc/jobs/4518530009) | Remote |  | 2026-11-24 |  |
 | First Resonance | [Product Management Intern (Summer 2027)](https://jobs.ashbyhq.com/first-resonance/56d901c8-ad63-4206-b5cb-b5691585b741) · Summer 2027 | Los Angeles | $30 to $35/hour | 2026-11-24 | US citizens/persons only |
@@ -67,7 +66,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Kinder Morgan | [2027 BOLT Intern – Engineering (Integrity-OSG)](https://careers.kindermorgan.com/careers-home/jobs/7190) | HOUSTON, Texas |  | 2026-11-20 |  |
 | NBCUniversal | [Program Management & Operations Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000162407819-program-management-operations-internships-summer-2027) · Summer 2027 | Universal City, CA, us | $19/hour | 2026-11-20 | no visa sponsorship |
 | Fessler and Bowman, Inc. | [Project Management Intern](https://jobs.lever.co/fesslerbowman/00717b14-94ba-4c86-8fa6-f7d639c163d9) | Grand Blanc, MI |  | 2026-11-19 |  |
-| Pyrotek | [Intern - Product Management](https://jobs.smartrecruiters.com/Pyrotek3/744000162385949-intern-product-management) | Spokane, WA, us | $22/hour | 2026-11-19 |  |
 | Amgen | [Undergrad Intern – R&D EOS / Global Program Management (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---R-D-EOS---Global-Program-Management--Summer-2027-_R-260924) · Summer 2027 | United States - Remote | $28.87/hour | 2026-11-18 |  |
 | Panasonic North America | [PMO Intern](https://careers.na.panasonic.com/careers-home/jobs/53001) | Sparks, Nevada |  | 2026-11-18 | no visa sponsorship |
 | RTI International | [Manager, Internships & Experiential Programs](https://careers.rti.org/careers-home/jobs/14230) | Durham, North Carolina | $125,000 to $150,000 | 2026-11-18 |  |
@@ -131,7 +129,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Franklin Electric | [Summer 2027 Project Management Intern](https://franklin-electric.pinpointhq.com/en/postings/dbd3aa29-6eb7-4f3a-a927-e65ba127499f) · Summer 2027 | Fort Wayne, Indiana |  | 2026-11-05 |  |
 | SharkNinja | [Spring 2027:Technical Project Management Co-op (January to June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721697006) · Spring 2027 | Needham, MA, United States |  | 2026-11-04 |  |
 | USAFacts | [Technical Product Manager Intern](https://job-boards.greenhouse.io/usafacts/jobs/4478253009) | Bellevue, WA (hybrid) | $33/hour | 2026-11-04 |  |
-| ParetoHealth | [Product Manager Summer Intern](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006) · Summer 2027 | Philadelphia, Pennsylvania, United States |  | 2026-11-04 | no visa sponsorship |
 | Teamworks | [Product Management MBA Intern](https://jobs.ashbyhq.com/teamworks/13cc2066-5dfe-45ec-8064-3d7a20d9fc06) | United States |  | 2026-11-04 | no visa sponsorship |
 | ARCO/Murray National Construction | [Controls Project Management Intern (Summer 2027)](https://job-boards.greenhouse.io/amn/jobs/4469761009) · Summer 2027 | Downers Grove, IL, US | $27 to $28/hour | 2026-11-04 |  |
 | Parallel Systems | [Product Management Intern](https://boards.greenhouse.io/parallel/jobs/5275719007?gh_jid=5275719007) | Los Angeles, CA |  | 2026-11-04 |  |
@@ -158,7 +155,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ARCO Companies | [Project Manager Intern (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4384586009) · Summer 2027 | Richmond Heights, MO, US |  | 2026-11-04 |  |
 | Appian Corporation | [Product Manager Intern](https://job-boards.greenhouse.io/appian/jobs/8041243) · Summer 2027 | McLean, Virginia | $50/hour | 2026-11-04 | no visa sponsorship |
 | Fessler & Bowman Inc | [Project Management Intern](https://fesslerbowman.bamboohr.com/careers/922) | Knoxville, Tennessee, United States |  | 2026-11-04 |  |
-| Senior plc | [Program Manager Intern](https://jobs.smartrecruiters.com/SeniorPlc1/3743990014017976-program-manager-intern) | Burbank, California, us | $25/hour | 2026-11-04 | US citizens/persons only |
 | Fessler & Bowman Inc | [Project Management Intern](https://fesslerbowman.bamboohr.com/careers/898) | Smyrna, Tennessee, United States |  | 2026-11-04 |  |
 | LightGuide, Inc. | [Product Innovation Co-op](https://ats.rippling.com/lightguide/jobs/1675cecb-fa30-4ea6-9946-7f8a4ac83408) | Wixom, MI |  | 2026-11-04 |  |
 | Creatify Lab Inc | [Product Manager Intern](https://jobs.ashbyhq.com/creatify/4da91083-999a-4bf8-b53d-92a179073af2) | Mountain View |  | 2026-11-04 |  |

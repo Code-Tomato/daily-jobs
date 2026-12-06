@@ -1,11 +1,12 @@
 # New grad and entry level: Finance, accounting and banking
 
-2,624 open, newest first (by the date the scraper first saw them), updated 2026-12-05. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+2,611 open, newest first (by the date the scraper first saw them), updated 2026-12-06. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Prosperity Bank | [Junior Mortgage Loan Officer (Full Time) - South Harvard, Tulsa](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=605636&lang=en_US) | Tulsa, OK, US |  | 2026-12-06 |  |
 | JPMorgan Chase | [Relationship Banker - Grove City - Grove City, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813244) | Grove City, OH, United States |  | 2026-12-05 |  |
 | JPMorgan Chase | [Relationship Banker - Pilot Butte Branch - Bend, OR](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814273) | Bend, OR, United States |  | 2026-12-05 |  |
 | Archer Lewis | [Tax Accountant](https://job-boards.greenhouse.io/archerlewisservicesllc/jobs/4534547009) | Archer Lewis - Everett, WA 98201 | $65,000 to $95,000 | 2026-12-05 | no visa sponsorship |
@@ -81,8 +82,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Worley | [Document Controller I](https://jobs.worley.com/careers/job/1133917273435) | Navi Mumbai, MH, IN; Kuala Lumpur, Federal Territory of Kuala Lumpur,  |  | 2026-12-04 |  |
 | AIR Communities | [Analyst, Portfolio Insights](https://jobs.smartrecruiters.com/AIRCommunities/744000165101270--analyst-portfolio-insights) | Chicago, IL, us | $85,000 to $95,000 | 2026-12-04 |  |
 | Black & Veatch | [Payroll Clerk - Kingston](https://careers.bv.com/BVCI/job/Harriman-Payroll-Clerk-Kingston-TN-37748/1463194633/) | Harriman, TN, US |  | 2026-12-04 |  |
-| Brex | [Analyst, Banking Operations (Domestic)](https://www.brex.com/careers/8971503002?gh_jid=8971503002) | Seattle, Washington, United States | $66,331 to $82,914 | 2026-12-04 |  |
 | Brex | [Analyst, Banking Operations (Domestic)](https://www.brex.com/careers/8971502002?gh_jid=8971502002) | San Francisco, California, United States | $66,331 to $82,914 | 2026-12-04 |  |
+| Brex | [Analyst, Banking Operations (Domestic)](https://www.brex.com/careers/8971503002?gh_jid=8971503002) | Seattle, Washington, United States | $66,331 to $82,914 | 2026-12-04 |  |
 | Freddie Mac | [Multifamily Asset Management Analyst](https://careers.freddiemac.com/us/en/job/JR17824) | McLean, Virginia, United States of America | $62,000 to $94,000 | 2026-12-04 |  |
 | Grant Thornton | [Finance Transformation Experienced Associate](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/116439) | Philadelphia, PA, United States | $92,000 to $111,090 | 2026-12-04 |  |
 | JND | [[Entry Level] Korean Bilingual Financial Analyst 1 - Monthly Forecasting, Closing & P&L Analysis (18631-1)](https://jnd-inc.breezy.hr/p/9e377e908c26-entry-level-korean-bilingual-financial-analyst-1-monthly-forecasting-closing-p-l-analysis-18631-1) | Plano, TX |  | 2026-12-04 |  |
@@ -106,11 +107,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SpaceX | [Accountant (LATAM)](https://boards.greenhouse.io/spacex/jobs/8971425002?gh_jid=8971425002) | Hawthorne, CA | $85,000 to $140,000 | 2026-12-04 | US citizens/persons only |
 | SpaceX | [Financial Analyst](https://boards.greenhouse.io/spacex/jobs/8969242002?gh_jid=8969242002) | San Francisco, CA | $95,000 to $155,000 | 2026-12-04 | US citizens/persons only |
 | Insperity | [Payroll Specialist I](https://insperity.wd12.myworkdayjobs.com/NSP/job/Dallas-TX/Payroll-Specialist-I_JR103321) | Dallas, TX |  | 2026-12-04 |  |
-| Paragon Insurance Holdings | [MGA Insurance Operations Support Analyst - Entry Level](https://paragoninsgroup.com/about-us/employment/?gh_jid=5297911007) | Remote |  | 2026-12-04 |  |
 | Bridgewater Associates | [Client Investment Research Analyst, Investor Relations Team](https://job-boards.greenhouse.io/bridgewater89/jobs/8937950002) | New York City | $130,000 to $260,000 | 2026-12-04 |  |
 | UC Irvine | [Project and Financial Analyst](https://jobs.uci.edu/careers-home/jobs/152088) | Irvine, California |  | 2026-12-04 |  |
 | Goldman Sachs | [Compliance, Asset Management Compliance, Analyst / Associate, Dallas](https://higher.gs.com/roles/190424) | Dallas, TX, United States |  | 2026-12-04 |  |
 | Cigna | [Life Insurance Account Analyst - CIGNA - Hybrid](https://jobs.thecignagroup.com/us/en/job/26009034) | Bloomfield, Connecticut, United States of America (hybrid) |  | 2026-12-03 |  |
+| Contrarian Thinking | [Sales Development Representative, Business Lending (Outbound)](https://contrarian-thinking.breezy.hr/p/6bbd4d81c9cb-sales-development-representative-business-lending-outbound) | Austin, TX | $60,000 to $97,500 | 2026-12-03 |  |
 | JPMorgan Chase | [Associate Relationship Banker - Denver metro, CO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813108) | Denver, CO, United States |  | 2026-12-03 |  |
 | Kiewit | [Finance Analyst 1 - Kiewit Offshore Services](https://kiewitcareers.kiewit.com/job/Ingleside-Finance-Analyst-1-Kiewit-Offshore-Services-TX/1427527900/) | Ingleside, TX, US |  | 2026-12-03 | no visa sponsorship |
 | Propelus | [Financial Planning Analyst (Hybrid - Jacksonville, FL, USA)](https://jobs.ashbyhq.com/propelus/5346433c-cc3e-4432-91f5-4d5ceb9b733e) | Hybrid - Jacksonville, FL |  | 2026-12-03 |  |
@@ -155,7 +156,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Regions Financial | [Relationship Banker II - Delray Beach Branch](https://careers.regions.com/us/en/job/R108016) | Delray Beach, Florida, United States of America | $48,426.21 to $57,918 | 2026-12-03 |  |
 | Regions Financial | [Relationship Banker I - Villages Financial Center](https://careers.regions.com/us/en/job/R108049) | The Villages, Florida, United States of America | $37,621.05 to $44,536 | 2026-12-03 |  |
 | Regions Financial | [Relationship Banker I - Alton](https://careers.regions.com/us/en/job/R108043) | Alton, Illinois, United States of America | $39,601.10 to $46,880 | 2026-12-03 |  |
-| UT Southwestern | [Financial Analyst I, Emergency Medicine](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=987522&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-12-03 |  |
 | VEGA Americas | [Accounts Payable](https://job-boards.greenhouse.io/vegaamericas/jobs/4733345006) | Mason, Ohio |  | 2026-12-03 |  |
 | AlphaX | [Tax CPA - High-Net-Worth, Trust & Estate Planning (Bergen County, NJ)](https://apply.workable.com/j/D3BEFD9A4A) | Paramus, New Jersey, United States |  | 2026-12-03 |  |
 | Lincoln Financial | [Short Term Disability Claims Specialist - 01/19/2027 Start Date](https://jobs.lincolnfinancial.com/job/Omaha-Short-Term-Disability-Claims-Specialist-01192027-Start-Date-NE-68046/1452186800/) | Omaha, NE, US | $23.13 to $31.93/hour | 2026-12-03 |  |
@@ -744,7 +744,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | U.S. Bank | [Fund Accountant (multiple levels)](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Tempe-AZ/Fund-Accountant--multiple-levels-_2026-0036053) | Tempe, AZ | $60,435 to $71,100 | 2026-11-21 | no visa sponsorship |
 | U.S. Bank | [Wealth Management Investment Consultant, Advisory Services](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Tempe-AZ/Wealth-Management-Investment-Consultant--Advisory-Services_2026-0028927) | Tempe, AZ | $63,990 to $78,210 | 2026-11-21 |  |
 | UnitedHealth Group | [Insurance Follow up Representative](https://careers.unitedhealthgroup.com/job/las-vegas/insurance-follow-up-representative/34088/103175592784) | Las Vegas, Nevada (remote) | $16 to $29/hour | 2026-11-21 |  |
-| Vericast | [Accountant I](https://jobs.smartrecruiters.com/Vericast/744000162821999-accountant-i) | San Antonio, TX, us | $55,000 to $60,000 | 2026-11-21 |  |
 | Eastman | [Cost Accountant](https://jobs.eastman.com/job/Kingsport-Cost-Accountant-TN-37660/1452626800/) | Kingsport, TN, US |  | 2026-11-21 |  |
 | Huntington Bank | [Customer Experience Banker - Pepper Pike, OH](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Pepper-Pike-OH/Customer-Experience-Banker---Pepper-Pike--OH_R0077973) | Pepper Pike, OH |  | 2026-11-20 | no visa sponsorship |
 | Huntington Bank | [Customer Experience Banker NMLS - Waco, Texas (Bagby)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Waco-TX/Customer-Experience-Banker-NMLS---Waco--Texas--Bagby-_R0077930) | Waco, TX |  | 2026-11-20 | no visa sponsorship |
@@ -756,3 +755,4 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Johnson & Johnson | [2027 Finance Leadership Development Program (FLDP) - Full Time – El Paso, TX / Juarez, MX](https://jj.wd5.myworkdayjobs.com/JJ/job/El-Paso-Texas-United-States-of-America/XMLNAME-2027-Finance-Leadership-Development-Program--FLDP----Full-Time---El-Paso--TX---Juarez--MX_R-093407) | El Paso, Texas, United States of America | $87,800 | 2026-11-20 |  |
 | JPMorgan Chase | [Relationship Banker- Brookline Area, MA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806327) | Brookline, MA, United States |  | 2026-11-20 |  |
 | JPMorgan Chase | [Relationship Banker - Hudson Square - New York, NY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810048) | New York, NY, United States |  | 2026-11-20 |  |
+| JPMorgan Chase | [Investment Phone Specialist - JPMorgan Wealth Management - Columbus, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810300) | Columbus, OH, United States |  | 2026-11-20 |  |

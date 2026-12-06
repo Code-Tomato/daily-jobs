@@ -1,11 +1,12 @@
 # Internships and co-ops: HR, legal and policy
 
-531 open, newest first (by the date the scraper first saw them), updated 2026-12-05.
+527 open, newest first (by the date the scraper first saw them), updated 2026-12-06.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Golden Hippo | [Legal Intern, Contracts - Spring 2027](https://www.golden-careers.com/jobs/4761087005?gh_jid=4761087005) · Spring 2027 | Remote | $18 to $20/hour | 2026-12-06 |  |
 | SLB | [DCN HR Intern](https://careers.slb.com/jobdescription.aspx?id=EF23125-en_US%201) · Summer 2027 | Houston, United States |  | 2026-12-05 |  |
 | Tactile Medical | [Human Resources Business Partner Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4532981009) · Summer 2027 | Minneapolis, Minnesota (hybrid) | $24/hour | 2026-12-05 | no visa sponsorship |
 | Xometry | [Recruiting Intern](https://job-boards.greenhouse.io/xometry/jobs/5317288007) | North Bethesda, MD | $20/hour | 2026-12-05 |  |
@@ -103,7 +104,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Mom's Meals | [Human Resources - Talent Acquisition Intern](https://jobs.lever.co/momsmeals/bb119578-f24c-4245-9437-55265d96adcb) | Ankeny, IA |  | 2026-11-21 |  |
 | Mom's Meals | [Human Resources - Total Rewards Intern](https://jobs.lever.co/momsmeals/4c23e842-eab0-4517-95e8-3fa8079a6657) | Ankeny, IA |  | 2026-11-21 |  |
 | Mom's Meals | [Regulatory, Compliance & Privacy Intern](https://jobs.lever.co/momsmeals/6a8eb87c-46e8-476a-8ef2-e7c1f76af513) | Ankeny, IA |  | 2026-11-21 |  |
-| Charles Schwab | [2027 SOX Compliance Intern](https://www.schwabjobs.com/job/lone-tree/2027-sox-compliance-intern/33727/100959818672) | Lone Tree, Colorado |  | 2026-11-20 |  |
 | Minitab | [Data Privacy Intern (Summer 2027)](https://job-boards.greenhouse.io/minitab/jobs/8200490003) · Summer 2027 | State College, Pennsylvania, United States |  | 2026-11-20 | no visa sponsorship |
 | Secretariat | [Intern, Human Resources](https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4514822009) | Atlanta, Georgia, United States |  | 2026-11-20 | no visa sponsorship |
 | Southern Poverty Law Center | [Intern, Human Resources (Summer 2027)](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8955457002) · Summer 2027 | Montgomery, Alabama; New Orleans, LA; Atlanta, GA; Miami, FL; Washingt | $18.40/hour | 2026-11-20 |  |
@@ -115,7 +115,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Heritage Holding | [Talent Acquisition Intern](https://jobs.ashbyhq.com/heritage-holding/1aceb5b1-c468-4777-9f71-4240278c65fa) | Boston, MA |  | 2026-11-19 |  |
 | Southern Poverty Law Center | [Intern, Federal Policy (Summer 2027)](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8950751002) · Summer 2027 | Washington, D.C. | $18.40/hour | 2026-11-19 |  |
 | Uplinq Inc | [HR Intern - ASU](https://ats.rippling.com/uplinq/jobs/118f8591-be02-495f-beb9-7ea49e6f1e34) | Scottsdale, AZ | $20 to $24/hour | 2026-11-19 |  |
-| Aalo Atomics | [Spring 2027 Licensing Engineering Intern - Austin, TX](https://ats.rippling.com/aalo-atomics/jobs/36131118-5880-4b44-8aba-3e29e225cb17) · Spring 2027 | Austin, TX |  | 2026-11-19 |  |
 | Austin Sunshine Camps | [Human Resources & Talent Acquisition Intern for Camp Programing (Winter/Spring)](https://ats.rippling.com/asc-careers/jobs/66f8e94f-447b-421f-8d2e-81841f0c1064) · Winter | Austin, TX | $15 to $16/hour | 2026-11-18 |  |
 | Minitab | [Legal Intern](https://job-boards.greenhouse.io/minitab/jobs/8200710003) | State College, Pennsylvania, United States |  | 2026-11-18 | no visa sponsorship |
 | Molina Healthcare | [Legal & Compliance Internship (Remote) – Summer 2027 (Undergraduate)](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040174) · Summer 2027 | United States (remote) |  | 2026-11-18 |  |
@@ -187,7 +186,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Travelers | [Legal Intern](https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Legal-Intern_R-53660) | CT - Hartford | $36 to $37/hour | 2026-11-09 | no visa sponsorship |
 | Walgren Counseling, PLLC | [Counseling Internship](https://walgrencounseling.bamboohr.com/careers/44) | Matthews, North Carolina, United States |  | 2026-11-09 |  |
 | Achieve Behavioral Health | [Compliance Intern](https://achievebh.bamboohr.com/careers/74) | Airmont, New York, United States |  | 2026-11-09 |  |
-| American Lumber | [Spring 2027 Instructional Design Intern](https://americanlumber.bamboohr.com/careers/129) · Spring 2027 | Bryan, Texas, United States |  | 2026-11-07 |  |
 | Law Offices of Sabrina Li | [Bilingual Legal Intern (Mandarin)](https://apply.workable.com/j/669E0B2C82) | Pasadena, California, United States |  | 2026-11-07 |  |
 | Kids in the Game | [People & Culture Recruitment & Hiring Internship](https://apply.workable.com/j/27BA3DEB60) · Fall 2026 | New York, New York, United States |  | 2026-11-07 |  |
 | Continental | [2027 Internship - Human Resources (Hoosier Racing Tire)](https://jobs.smartrecruiters.com/Continental/744000160211959-2027-internship-human-resources-hoosier-racing-tire-) · Summer 2027 | Plymouth, IN, us |  | 2026-11-06 |  |
@@ -364,10 +362,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Langan Engineering & Environmental Services | [Intern/Co-op – Environmental Permitting & Compliance (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393453009) · Summer 2027 | Houston, TX |  | 2026-11-04 |  |
 | Sierra Club | [Legal Intern](https://jobs.lever.co/sierraclub/1d928d1f-09d1-4a8e-85d3-7fe711636186) | Oakland, CA |  | 2026-11-04 |  |
 | IDMe University | [Summer Intern 2027 - General Program](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986697003) · Summer | Mountain View, CA |  | 2026-11-04 |  |
-| Pilot Company | [Program Intern, Legal](https://jobs.smartrecruiters.com/PilotCompany/744000147579819-program-intern-legal) | Houston, TX, us |  | 2026-11-04 |  |
 | STR | [Summer 2027 Internship Opportunities – Resume & Information Submission](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4710964006) · Summer 2027 | Woburn, MA; Arlington, VA; Melbourne, FL; San Diego, CA; Dayton, OH |  | 2026-11-04 | US citizens/persons only, clearance |
 | Dynamic Catholic | [Internship - Human Resources](https://jobs.lever.co/dynamiccatholic/72a06b1b-26df-431e-970b-f843e062d865) | Erlanger, Kentucky |  | 2026-11-04 |  |
-| DESRI | [Legal Intern (Summer 2027)](https://ats.rippling.com/desri-careers/jobs/90a69381-dec2-4ae8-90ec-f89f8f1c72be) · Summer 2027 | New York, NY | $10,000/month | 2026-11-04 |  |
 | Plaud | [Global Talent Acquisition （Intern / Contract）](https://jobs.ashbyhq.com/Plaud/3b0352aa-5404-4d8d-8b4e-44be079ad31e) | San Francisco | $30 to $40/hour | 2026-11-04 |  |
 | Youth Law Center | [2027 Summer Legal Intern / Law Clerk](https://ylc.bamboohr.com/careers/36) · Summer 2027 | San Francisco, California, United States (Remote) |  | 2026-11-04 |  |
 | The Boring Company | [Human Resources (HR) Internship](https://jobs.gem.com/the-boring-company/am9icG9zdDq6yi3tQ-Y9gVUxd2Yy_Gav) · Fall 2026 | Bastrop, TX |  | 2026-11-04 |  |

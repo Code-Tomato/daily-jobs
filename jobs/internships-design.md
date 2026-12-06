@@ -1,6 +1,6 @@
 # Internships and co-ops: Design and creative
 
-188 open, newest first (by the date the scraper first saw them), updated 2026-12-05.
+186 open, newest first (by the date the scraper first saw them), updated 2026-12-06.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -31,8 +31,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Ore Designs, Inc | [Graphic Design & Creative Internship (Paid, Part-Time)](https://oredesigns.bamboohr.com/careers/370) | Woods Cross, Utah, United States | $20 to $24/hour | 2026-11-25 |  |
 | Playﬂy Sports | [Graphic Design Intern](https://www.playfly.com/careers?gh_jid=4471204009) | Los Angeles, California, United States; New York, New York, United Sta | $18.42/hour | 2026-11-24 | no visa sponsorship |
 | Red Bull | [2027 Internship, Spring - Graphic Design](https://jobs.smartrecruiters.com/RedBull/744000163296309-2027-internship-spring-graphic-design) · Spring | Harrison, NJ, us |  | 2026-11-24 |  |
-| Ogilvy | [2027 Ogilvy Creative Summer Internship](https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005) · Summer | New York, New York | $20 to $25/hour | 2026-11-24 |  |
 | Ogilvy | [2027 Ogilvy Creative Summer Internship](https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005) · Summer | Chicago, United States | $20 to $25/hour | 2026-11-24 |  |
+| Ogilvy | [2027 Ogilvy Creative Summer Internship](https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005) · Summer | New York, New York | $20 to $25/hour | 2026-11-24 |  |
 | Trinidad Benham | [Intern - UI/UX Design Intern](https://trinidadbenham.pinpointhq.com/en/postings/ad797849-e0b7-402a-b3d5-816383ffcfe0) | Greenwood Village, Colorado (hybrid) |  | 2026-11-24 |  |
 | Feyen Zylstra | [Digital Media Intern (Video Focus)](https://fz.bamboohr.com/careers/259) · Summer 2027 | Grand Rapids, Michigan, United States |  | 2026-11-21 |  |
 | Meyocks | [Graphic Design Intern](https://meyocks.bamboohr.com/careers/75) | West Des Moines, Iowa, United States |  | 2026-11-21 |  |
@@ -122,7 +122,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | DLR Group | [Audiovisual Systems Design Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5441252008) · Summer 2027 | Cleveland, Ohio, United States; Los Angeles, California, United States | $20 to $26/hour | 2026-11-04 | no visa sponsorship |
 | SeatGeek | [UX Design - Internship](https://seatgeek.com/jobs/8248125?gh_jid=8248125) | New York, New York | $50/hour | 2026-11-04 |  |
 | National Life Insurance Company | [Graphic Design Intern – Summer 2027](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4404976009) · Summer 2027 | Addison, TX; Montpelier, VT | $19 to $28/hour | 2026-11-04 | no visa sponsorship |
-| Bound | [UX Design Intern (Summer 2027)](https://ats.rippling.com/bound/jobs/ef56b967-e64c-4b26-8a1b-a02753c27d04) · Summer 2027 | Ames, IA |  | 2026-11-04 |  |
 | Timmons Group | [Landscape Designer Internship - Summer 2027](https://jobs.smartrecruiters.com/TimmonsGroup1/744000148861879-landscape-designer-internship-summer-2027) · Summer 2027 | Charlottesville, VA, us | $25/hour | 2026-11-04 |  |
 | Timmons Group | [Landscape Designer Internship - Summer 2027](https://jobs.smartrecruiters.com/TimmonsGroup1/744000148861399-landscape-designer-internship-summer-2027) · Summer 2027 | Richmond, VA, us | $25/hour | 2026-11-04 |  |
 | Force Factor | [Summer 2027 Digital Graphic Design Intern](https://forcefactor.com/pages/job-openings?gh_jid=6165087004) · Summer 2027 | Boston, MA or Bentonville, AR |  | 2026-11-04 |  |
@@ -130,7 +129,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Human Computer Lab | [Intern - Industrial Designer](https://jobs.ashbyhq.com/human-computer-lab/9aa0a361-9807-404b-a87e-1460699a296d) | San Francisco |  | 2026-11-04 |  |
 | DMS International | [UI/UX Design Intern](https://dms-international.breezy.hr/p/01e49142535e-ui-ux-design-intern) | Silver Spring, MD |  | 2026-11-04 |  |
 | Rilla | [Product Designer, Internship](https://jobs.ashbyhq.com/rilla/c15fc0ad-6da3-4bab-9c64-f8288453b2ae) | New York City | $1,500/month | 2026-11-04 |  |
-| Elevation Church | [Elevation Church Creative Ministry Apprenticeship (Spring 2027)](https://elevation-church.breezy.hr/p/bc9ca484e5db-elevation-church-creative-ministry-apprenticeship-spring-2027) · Spring 2027 | Matthews, NC |  | 2026-11-04 |  |
 | Palantir Technologies | [Product Designer, Internship - US Government](https://jobs.lever.co/palantir/9db71277-3a9a-481b-a2a3-25c3125b0e8a) | Palo Alto, CA | $8,500/month | 2026-11-04 | clearance |
 | Claim Health | [Visual Design Intern](https://jobs.ashbyhq.com/claim-health/b0180c40-f6a2-4946-b272-d61e9655d6ca) | New York City |  | 2026-11-04 |  |
 | Newform | [Creative Production Intern](https://jobs.ashbyhq.com/newform/ae7b1b6e-2a72-4186-ae5f-bf25bd95e656) | New York City |  | 2026-11-04 |  |

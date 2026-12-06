@@ -1,6 +1,6 @@
 # New grad and entry level: Product, program and project management
 
-294 open, newest first (by the date the scraper first saw them), updated 2026-12-05.
+282 open, newest first (by the date the scraper first saw them), updated 2026-12-06.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -16,14 +16,12 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | City of New York | [Bureau of Bridges-Associate Project Manager I](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017241586-bureau-of-bridges-associate-project-manager-i) | New York City, NY, us |  | 2026-12-04 |  |
 | Positive Energy Solar | [Internal Hire - Commercial & Service Junior Project Manager](https://positiveenergysolar.bamboohr.com/careers/246) | Albuquerque , New Mexico, United States | $58,000 | 2026-12-04 |  |
 | Solari | [Project Manager](https://solari-inc.org/hiring?gh_jid=5316050007) | Denver, Colorado, United States, Remote; Oklahoma, USA; Tempe, Arizona | $63,175 to $76,000 | 2026-12-04 |  |
-| City of New York | [Bureau of Bridges-Associate Project Manager I](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017211276-bureau-of-bridges-associate-project-manager-i) | New York City, NY, us |  | 2026-12-03 |  |
 | City of New York | [Associate Project Manager - Technical Reviewer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017211036-associate-project-manager-technical-reviewer) | Corona, NY, us |  | 2026-12-03 |  |
 | Ford | [Product Manager](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73744) | Dearborn, MI, United States | $72,480 to $162,120 | 2026-12-03 | no visa sponsorship |
 | GeneDx | [Contract Data Product Operations Analyst](https://genedx.com/careers/openings?gh_jid=4760235005) | Remote |  | 2026-12-03 |  |
 | REXEL | [Project Manager](https://jobs.smartrecruiters.com/REXEL1/744000164817579-project-manager) | Sacramento, CA, us | $23 to $34/hour | 2026-12-03 |  |
 | Sharp HealthCare | [Product Manager I - Digital Marketing - Day Shift - Full Time](https://sharp.wd1.myworkdayjobs.com/External/job/Virtual/Product-Manager-I---Digital-Marketing---Day-Shift---Full-Time_JR211933) | Virtual (remote) | $55.31 to $79.92/hour | 2026-12-03 |  |
 | St. Joseph Center | [Licensed ICMS Program Manager - Care Campus](https://jobs.smartrecruiters.com/STJOSEPHCENTER/744000164671479-licensed-icms-program-manager-care-campus) | Los Angeles, CA, us |  | 2026-12-02 |  |
-| AMS | [Junior Product Manager](https://ats.rippling.com/ams/jobs/0b451b73-585e-4e60-a5ff-d88ffe90be46) | Pearl River, NY | $70,000 | 2026-12-02 | no visa sponsorship |
 | Black & Veatch | [Design Build Project Manager](https://careers.bv.com/job/Blue-Ash-Design-Build-Project-Manager-OH/1462319133/) | Blue Ash, OH, US |  | 2026-12-02 |  |
 | Illumia, LLC | [Product Manager, Higher Education](https://job-boards.greenhouse.io/illumiallc/jobs/4523501009) | Alpharetta, Georgia, United States, Scottsdale, Arizona, United States | $80,000 to $85,000 | 2026-12-02 |  |
 | Jobgether | [Facility Scheduler](https://jobs.lever.co/jobgether/921eebcf-528b-4c54-847f-aac9ccdbb86a) | US | $40,000 | 2026-12-02 |  |
@@ -33,9 +31,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Vetcove | [Associate Product Manager](https://jobs.ashbyhq.com/Vetcove/326c20b9-b32d-4c2e-b142-52c2f031c903) | Remote | $70,000 | 2026-12-01 | no visa sponsorship |
 | Black & Veatch | [Project Manager - Water/Wastewater](https://careers.bv.com/job/Kansas-City-Project-Manager-WaterWastewater-MO-64101/1461959233/) | Kansas City, MO, US |  | 2026-12-01 |  |
 | PayPal | [Product Manager, Sales Technology](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Austin-Texas-United-States-of-America/Product-Manager--Sales-Technology_R0138555) | Austin, Texas, United States of America (hybrid) | $130,500 to $193,600 | 2026-12-01 | no visa sponsorship |
-| REXEL | [Project Manager](https://jobs.smartrecruiters.com/REXEL1/744000164329310-project-manager) | Sacramento, CA, us | $23 to $34/hour | 2026-12-01 |  |
 | Triumvirate Environmental | [Program Manager](https://job-boards.greenhouse.io/triumvirateenvironmental/jobs/4721288006) | Brighton, MI |  | 2026-12-01 | no visa sponsorship |
-| City of New York | [Associate Project Manager - Technical Reviewer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119271-associate-project-manager-technical-reviewer) | Corona, NY, us |  | 2026-11-28 |  |
 | The Quality Group | [Category Product Lead (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5048588101) | Hamburg (hybrid) |  | 2026-11-26 |  |
 | The Quality Group GmbH | [Category Product Lead (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5048587101) | Hamburg (hybrid) |  | 2026-11-26 |  |
 | ICF | [Assistant Project Manager](https://careers.icf.com/us/en/job/R2603916) | Bethesda, Maryland, United States of America | $98,614 to $167,644 | 2026-11-26 | no visa sponsorship, US citizens/persons only |
@@ -58,7 +54,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Southwest Research Institute | [ASSOCIATE SPECIALIST - SPECIALIST - SIGINT Solutions Project Management](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=16-01576) | San Antonio, Texas |  | 2026-11-21 | US citizens/persons only |
 | City of New York | [Project Manager Modernization Program](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016990396-project-manager-modernization-program) | New York, NY, us |  | 2026-11-20 |  |
 | City of New York | [BOB - Associate Project Manager 3](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016990166-bob-associate-project-manager-3) | New York City, NY, us |  | 2026-11-20 | clearance |
-| City of New York | [Program Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016990136-program-manager) | Long Island City, NY, us |  | 2026-11-20 |  |
 | Curtin Maritime | [Associate Project Manager](https://curtinmaritime.bamboohr.com/careers/412) | Long Beach, California, United States |  | 2026-11-20 |  |
 | Datavant | [Risk Adjustment Coding Project Manager](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5489482008) | Remote - United States | $75,000 to $90,000 | 2026-11-20 | no visa sponsorship |
 | Eating Recovery Center | [Child and Adolescent Program Manager](https://job-boards.greenhouse.io/erc8585757pathlight53t353/jobs/4515615009) | IL-Northbrook | $66,000 to $77,900 | 2026-11-20 |  |
@@ -97,7 +92,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Pacific Health Group | [Enhanced Care Management Program Manager](https://apply.workable.com/j/AE8FFD20CE) | Nevada County, California, United States | $80,000 to $85,000 | 2026-11-07 |  |
 | V4C.ai | [Associate Project Manager](https://apply.workable.com/j/61FE66EF22) | Whiteville, North Carolina, United States (hybrid) |  | 2026-11-07 |  |
 | City of New York | [Project Manager, Flood Risk](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016686021-project-manager-flood-risk) | New York City, NY, us |  | 2026-11-06 |  |
-| City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016685706-project-manager) | New York City, NY, us |  | 2026-11-06 |  |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016685566-project-manager) | New York City, NY, us |  | 2026-11-06 |  |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016685556-project-manager) | New York City, NY, us |  | 2026-11-06 |  |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016685546-project-manager) | New York City, NY, us |  | 2026-11-06 |  |
@@ -135,13 +129,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ButterflyMX | [Implementation Project Manager (Hybrid)](https://jobs.ashbyhq.com/butterflymx/6da62dcb-ad9e-4de4-865a-14f80ec8d968) | NYC Headquarters (hybrid) | $75,000 to $85,000 | 2026-11-04 |  |
 | Clasp Group | [Associate Product Manager, Clasp Talent](https://jobs.ashbyhq.com/clasp-group/4ec47cfb-34f0-4971-988e-0781c3b3f1d3) | Remote |  | 2026-11-04 | no visa sponsorship |
 | Netic | [Agent Product Manager](https://jobs.ashbyhq.com/netic/110ec0f2-63bf-4399-b2ed-44cf99b3727b) | San Francisco |  | 2026-11-04 |  |
-| CargoSprint | [Product Manager I](https://ats.rippling.com/cargosprint/jobs/e7e9e872-7e22-4a22-9826-130c55bbcb62) | Remote (United States) |  | 2026-11-04 |  |
 | City of New York | [BOB- Associate Project Manager III](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016579376-bob-associate-project-manager-iii) | New York City, NY, us |  | 2026-11-04 |  |
 | North Wind Group | [Project Manager Assistant & Admin (ADMIN 1) 04257 NW Design](https://north-wind-group.breezy.hr/p/9a3ae16cd908-project-manager-assistant-admin-admin-1-04257-nw-design) | KNOXVILLE, TN |  | 2026-11-04 | clearance |
 | Rho | [Associate Product Manager](https://jobs.ashbyhq.com/rho/ff7900c4-1561-4bc3-8799-694ac6e62d1e) | NYC | $133,000 to $160,000 | 2026-11-04 |  |
 | City of New York | [ASSISTANT PROJECT MANAGER](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016542846-assistant-project-manager) | Valhalla, NY, us |  | 2026-11-04 |  |
 | City of New York | [ASSISTANT PROJECT MANAGER](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016542826-assistant-project-manager) | Valhalla, NY, us |  | 2026-11-04 |  |
-| Satterfield & Pontikes | [PSP Assistant Project Manager](https://satpon.bamboohr.com/careers/122) | Houston, Texas, United States |  | 2026-11-04 |  |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016488561-project-manager) | New York City, NY, us |  | 2026-11-04 | no visa sponsorship |
 | Indigo Research | [Program Manager](https://indigoresearch.teamtailor.com/jobs/8636709-program-manager) | San Francisco, United States; London, United Kingdom; Gurugram, India; |  | 2026-11-04 |  |
 | Pleasant Valley Corporation | [Associate Project Manager, Parking Lot Solutions](https://pleasant-valley-corporation.breezy.hr/p/aa9e01892321-associate-project-manager-parking-lot-solutions) | Medina, OH |  | 2026-11-04 |  |
@@ -162,13 +154,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CodeHS, Inc. | [Associate Product Manager](https://ats.rippling.com/codehs/jobs/26051a07-467a-46e4-8ab3-da3019bc0199) | Chicago, IL | $90,000 to $110,000 | 2026-11-04 |  |
 | Construction Resources | [Project Manager - Field Operations](https://job-boards.greenhouse.io/constructionresources/jobs/5455263008) | 196 Rio Circle, Decatur, GA, 30030 |  | 2026-11-04 |  |
 | City of New York | [Deputy Commissioner, Bureau of Water & Sewer Operations - Administrative Project Manager M7](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016140236-deputy-commissioner-bureau-of-water-sewer-operations-administrative-project-manager-m7) | Queens, NY, us |  | 2026-11-04 |  |
-| City of New York | [Environmental Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016139821-environmental-project-manager) | New York City, NY, us |  | 2026-11-04 |  |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016139926-project-manager) | New York City, NY, us |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | City of New York | [EV Program Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016040446-ev-program-manager) | Queens, NY, us |  | 2026-11-04 |  |
-| St. Joseph Center | [Licensed ICMS Program Manager - Care Campus](https://jobs.smartrecruiters.com/STJOSEPHCENTER/744000154770849-licensed-icms-program-manager-care-campus) | Los Angeles, CA, us (hybrid) |  | 2026-11-04 |  |
 | Verse | [Product Manager, Fleet Telemetry, Controls & Optimization](https://job-boards.greenhouse.io/verse/jobs/5448559008) | San Francisco, CA | $130,000 to $200,000 | 2026-11-04 |  |
 | Guidepoint | [Associate Project Manager](https://job-boards.greenhouse.io/guidepoint/jobs/8836428002) | Phoenix, Arizona, United States (hybrid) | $65,000 | 2026-11-04 |  |
-| City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990015947146-project-manager) | New York City, NY, us |  | 2026-11-04 |  |
 | IXL Learning | [Associate Product Manager, New Grad](https://www.ixl.com/company/jobs?gh_jid=8862211002) | San Mateo, CA |  | 2026-11-04 |  |
 | The Quality Group | [Product Owner (gn) – Product Data Flow](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/4999362101) | Hamburg (hybrid) |  | 2026-11-04 |  |
 | The Quality Group | [Product Owner (gn) - Product Data & Integration](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/4999359101) | Hamburg (hybrid) |  | 2026-11-04 |  |
@@ -180,7 +169,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ARCO/Murray Construction Company | [Project Manager (New Grad 2026)](https://job-boards.greenhouse.io/amcc/jobs/4434957009) | Fort Myers, FL, US |  | 2026-11-04 |  |
 | Equus | [Program Manager, Supportive Services](https://jobs.smartrecruiters.com/Equus/744000153829979-program-manager-supportive-services-) | Providence, RI, us |  | 2026-11-04 |  |
 | ProSidian Consulting, LLC | [International Development Program/Project Manager (PILAB009)](https://jobs.smartrecruiters.com/prosidianconsulting/744000153376709-international-development-program-project-manager-pilab009-) | Washington, DC, us |  | 2026-11-04 |  |
-| City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990015852996-project-manager) | New York City, NY, us |  | 2026-11-04 |  |
 | EliseAI | [Associate Product Manager / Housing](https://jobs.ashbyhq.com/EliseAI/f0c8d0af-8021-4a04-b0f9-de1baff48ee4) | New York City | $150,000 to $220,000 | 2026-11-04 |  |
 | AmeriPharma | [Product Manager I (On-site in Laguna Hills, CA)](https://ameripharma.bamboohr.com/careers/817) | Laguna Hills, California, United States |  | 2026-11-04 |  |
 | Garner Health | [Product Manager II](https://job-boards.greenhouse.io/garnerhealth/jobs/6200765004) | New York City, New York | $143,000 to $170,000 | 2026-11-04 | no visa sponsorship |

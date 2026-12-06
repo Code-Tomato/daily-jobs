@@ -1,11 +1,12 @@
 # Internships and co-ops: Sales, marketing and communications
 
-1,132 open, newest first (by the date the scraper first saw them), updated 2026-12-05. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,119 open, newest first (by the date the scraper first saw them), updated 2026-12-06. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Clera | [Sales Intern, Italian](https://jobs.ashbyhq.com/Clera/0ce6aef7-25db-4bac-805b-9dea4c6d64cc) | remote |  | 2026-12-06 | no visa sponsorship |
 | Corcentric | [Intern, Advisory](https://apply.workable.com/j/413CE225F9) | Philadelphia, Pennsylvania, United States | $20 to $22/hour | 2026-12-05 |  |
 | Front Row Group | [Internship Spring 2027 - Digital Marketing, Social + Content Creation](https://frontrowgroup.teamtailor.com/jobs/8845112-internship-spring-2027-digital-marketing-social-content-creation) · Spring 2027 | San Diego, United States |  | 2026-12-05 |  |
 | Global Strategy Group | [Spring 2027, Intern- Communications & Public Affairs](https://jobs.lever.co/globalstrategygroup/182e9e16-bf45-453c-b2d7-0b6afb917a4a) · Spring 2027 | Washington, DC (hybrid) | $20/hour | 2026-12-05 |  |
@@ -186,7 +187,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Red Bull | [2027 Internship, Spring - Corporate Partnerships](https://jobs.smartrecruiters.com/RedBull/744000163139839-2027-internship-spring-corporate-partnerships) · Spring | Harrison, NJ, us |  | 2026-11-24 |  |
 | Townsquare Media | [Sales Internship, Townsquare Media Group – Boise](https://careers.townsquaremedia.com/job-details/?gh_jid=8411624) | Boise, ID |  | 2026-11-24 |  |
 | UnitedHealth Group | [Marketing Intern - Eden Prairie, MN](https://careers.unitedhealthgroup.com/job/eden-prairie/marketing-intern-eden-prairie-mn/34088/103691380144) | Eden Prairie, Minnesota | $18 to $32/hour | 2026-11-24 | no visa sponsorship |
-| Veolia Environnement SA | [Field Service Representative -Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163272659-field-service-representative-intern) | Trevose, PA, us |  | 2026-11-24 |  |
 | VSC | [Remote: Public Relations Intern-to-hire for Tech Startups](https://vscconsulting.bamboohr.com/careers/34) | San Francisco, California, United States (Remote) |  | 2026-11-24 |  |
 | Waste Connections | [Sales Internship Summer 2027](https://wasteconnections.wd1.myworkdayjobs.com/Careers/job/3092-Groot-East/Sales-Internship-Summer-2027_R-105974) · Summer 2027 | 3092-Groot East |  | 2026-11-24 |  |
 | HPE | [Masters Tech Intern - Customer Experience & Business Process Innovation](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Masters-Tech-Intern---Customer-Experience---Business-Process-Innovation_1213078) | Spring, Texas, United States of America | $40 to $46/hour | 2026-11-24 |  |
@@ -208,7 +208,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Renewal by Andersen Metro & Midwest | [Sales and Marketing Intern](https://job-boards.greenhouse.io/mooreholdingsllc/jobs/4425657009) | Nashville, TN | $18/hour | 2026-11-21 |  |
 | Salesforce | [Summer 2027 Intern - Field Marketing, Missionforce](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Summer-2027-Intern---Field-Marketing--Missionforce_JR369144-1) · Summer 2027 | Virginia - Mclean | $31/hour | 2026-11-21 |  |
 | Trace3 | [Social Media Intern](https://job-boards.greenhouse.io/trace3/jobs/8274822?gh_jid=8274822) | Irvine, CA or Grand Rapids, MI | $19 to $24/hour | 2026-11-21 |  |
-| Wilshire Advisors LLC | [Internship: Client Solutions (Summer 2026)](https://jobs.smartrecruiters.com/WilshireAdvisorsLLC/744000162833879-internship-client-solutions-summer-2026-) · Summer 2026 | Santa Monica, CA, us |  | 2026-11-21 |  |
 | Mom's Meals | [Marketing Communications Intern](https://jobs.lever.co/momsmeals/c5ce94ba-f7a4-4fad-bb91-c0c97355d534) | Ankeny, IA |  | 2026-11-21 |  |
 | Stand Together | [KIP Spring 2027 - Digital Communications Intern - R Street Institute](https://jobs.lever.co/standtogether/e9825a41-6736-42dc-af11-13b2ae661010) · Spring 2027 | Washington, DC |  | 2026-11-21 |  |
 | Metova | [Part-Time Sales Development Intern (Business Prospecting)](https://apply.workable.com/j/A423D73B67) | Little Rock, Arkansas, United States |  | 2026-11-21 |  |
@@ -243,7 +242,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | FieldPulse | [Product Marketing Internship](https://ats.rippling.com/fieldpulse/jobs/cd9e1a34-f25d-45db-bc09-42303c20b648) | Dallas, TX |  | 2026-11-19 |  |
 | KBRA | [2027 Spring / Summer Marketing Summer Intern](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8948979002) · Spring 2027 | New York, New York | $26/hour | 2026-11-19 |  |
 | Privia Health | [Sales/Growth Development Intern (2027 Grads)](https://jobs.smartrecruiters.com/PriviaHealth/744000162401759-sales-growth-development-intern-2027-grads-) | Remote, US, us | $18/hour | 2026-11-19 |  |
-| Veolia Environnement SA | [Field Service Representative -Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000162338193-field-service-representative-intern) | Atlanta, GA, us |  | 2026-11-19 |  |
 | Uplinq Inc | [Customer Success Intern - ASU](https://ats.rippling.com/uplinq/jobs/5448299b-6606-4d09-b547-e2b3fdf99274) | Scottsdale, AZ | $20 to $24/hour | 2026-11-19 |  |
 | Uplinq Inc | [Sales Intern - ASU](https://ats.rippling.com/uplinq/jobs/d4480e6b-f7fd-46a0-baec-4fd9fd9ff678) | Scottsdale, AZ | $20 to $24/hour | 2026-11-19 |  |
 | Arm | [Intern Technical Writer](https://careers.arm.com/job/austin/intern-technical-writer/33099/103218662960) | Austin, Texas |  | 2026-11-18 |  |
@@ -275,7 +273,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Anduril Industries | [2027 Product Marketing Intern](https://boards.greenhouse.io/andurilindustries/jobs/5261735007?gh_jid=5261735007) · Summer 2027 | Costa Mesa, California, United States | $24 to $40/hour | 2026-11-17 | US citizens/persons only |
 | Bottomline | [Vendor Sales Intern](https://job-boards.greenhouse.io/bottomlinetechnologies/jobs/8678732002) | Portsmouth, NH |  | 2026-11-17 |  |
 | Caterpillar | [2027 Summer Corporate Intern - Marketing](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peoria-Illinois/XMLNAME-2027-Summer-Corporate-Intern---Marketing_R0000391407) · Summer 2027 | Peoria, Illinois | $22.50 to $40.25/hour | 2026-11-17 | no visa sponsorship |
-| Loram | [Technical Communications Intern](https://jobs.smartrecruiters.com/Loram1/3743990016885805-technical-communications-intern) | Hamel, MN, us |  | 2026-11-17 |  |
 | Marsh McLennan | [Sales Intern](https://mmc.wd1.myworkdayjobs.com/MMC/job/Philadelphia---15th/Sales-Intern_R_373022) | Philadelphia - 15th |  | 2026-11-17 |  |
 | NBCUniversal | [Universal Pictures Publicty & Marketing Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000161879532-universal-pictures-publicty-marketing-internships-summer-2027) · Summer 2027 | Universal City, CA, us | $19/hour | 2026-11-17 | no visa sponsorship |
 | NBCUniversal | [Focus Features Publicity & Marketing Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000161879639-focus-features-publicity-marketing-internships-summer-2027) · Summer 2027 | Universal City, CA, us | $19/hour | 2026-11-17 | no visa sponsorship |
@@ -606,7 +603,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ISlide | [Spring 2027 Digital Marketing Intern](https://islide.breezy.hr/p/d275f4eaa9ac-spring-2027-digital-marketing-intern) · Spring 2027 | Hyde Park, MA |  | 2026-11-04 |  |
 | ISlide | [Spring 2027 Footwear Product Marketing Intern](https://islide.breezy.hr/p/eca09a272ac5-spring-2027-footwear-product-marketing-intern) · Spring 2027 | Hyde Park, MA |  | 2026-11-04 |  |
 | ISlide | [Spring 2027 Marketing Content Production Intern](https://islide.breezy.hr/p/cd56a4296c70-spring-2027-marketing-content-production-intern) · Spring 2027 | Hyde Park, MA |  | 2026-11-04 |  |
-| ISlide | [Spring 2027 Marketing Design Intern](https://islide.breezy.hr/p/d6409ef7da8c-spring-2027-marketing-design-intern) · Spring 2027 | Hyde Park, MA |  | 2026-11-04 |  |
 | ISlide | [Spring 2027 Sales Intern](https://islide.breezy.hr/p/4b72c81b96b3-spring-2027-sales-intern) · Spring 2027 | Hyde Park, MA |  | 2026-11-04 |  |
 | ISlide | [Spring 2027 Sports Licensing Intern](https://islide.breezy.hr/p/f77c9b4cfb40-spring-2027-sports-licensing-intern) · Spring 2027 | Hyde Park, MA |  | 2026-11-04 |  |
 | A.N. Publishing | [International Editor (Internship)](https://jobs.smartrecruiters.com/ANPublishing1/744000159542249-international-editor-internship-) | New York, NY, us |  | 2026-11-04 |  |
@@ -635,25 +631,25 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Zus Health | [Customer Support Engineer Co-op](https://jobs.ashbyhq.com/zus-health/49ec343a-1d80-43d1-9f69-39e34f28b60f) | Boston, MA |  | 2026-11-04 |  |
 | DataMap | [Marketing Intern (Spring & Summer 2027)](https://datamap.breezy.hr/p/db8bda15e557-marketing-intern-spring-summer-2027) · Summer 2027 | Overland Park, KS | $10 to $15/hour | 2026-11-04 |  |
 | Storage Scholars | [Inbound Sales Specialist (Part Time Internship)](https://storage-scholars.breezy.hr/p/f0483a157223-inbound-sales-specialist-part-time-internship) | United States |  | 2026-11-04 |  |
-| Storage Scholars | [Inbound Sales Specialist (Part Time Internship)](https://storage-scholars.breezy.hr/p/80a9b0c195a1-inbound-sales-specialist-part-time-internship) | United States |  | 2026-11-04 |  |
-| Storage Scholars | [Inbound Sales Specialist (Part Time Internship)](https://storage-scholars.breezy.hr/p/48d4a8213448-inbound-sales-specialist-part-time-internship) | United States |  | 2026-11-04 |  |
-| Storage Scholars | [Inbound Sales Specialist (Part Time Internship)](https://storage-scholars.breezy.hr/p/7754f687dc85-inbound-sales-specialist-part-time-internship) | United States |  | 2026-11-04 |  |
-| Storage Scholars | [Inbound Sales Specialist (Part Time Internship)](https://storage-scholars.breezy.hr/p/0b9018261184-inbound-sales-specialist-part-time-internship) | United States |  | 2026-11-04 |  |
-| Storage Scholars | [Inbound Sales Specialist (Part Time Internship)](https://storage-scholars.breezy.hr/p/b4cf890fbd9b-inbound-sales-specialist-part-time-internship) | United States |  | 2026-11-04 |  |
-| Storage Scholars | [Inbound Sales Specialist (Part Time Internship)](https://storage-scholars.breezy.hr/p/382679c107a4-inbound-sales-specialist-part-time-internship) | United States |  | 2026-11-04 |  |
 | Storage Scholars | [Inbound Sales Specialist (Part Time Internship)](https://storage-scholars.breezy.hr/p/bec61070ac79-inbound-sales-specialist-part-time-internship) | United States |  | 2026-11-04 |  |
+| Storage Scholars | [Inbound Sales Specialist (Part Time Internship)](https://storage-scholars.breezy.hr/p/0b9018261184-inbound-sales-specialist-part-time-internship) | United States |  | 2026-11-04 |  |
 | Storage Scholars | [Inbound Sales Specialist (Part Time Internship)](https://storage-scholars.breezy.hr/p/c13a30ee48df-inbound-sales-specialist-part-time-internship) | United States |  | 2026-11-04 |  |
 | Storage Scholars | [Inbound Sales Specialist (Part Time Internship)](https://storage-scholars.breezy.hr/p/0a3af4226308-inbound-sales-specialist-part-time-internship) | United States |  | 2026-11-04 |  |
 | Storage Scholars | [Inbound Sales Specialist (Part Time Internship)](https://storage-scholars.breezy.hr/p/9172cf64d8d6-inbound-sales-specialist-part-time-internship) | United States |  | 2026-11-04 |  |
+| Storage Scholars | [Inbound Sales Specialist (Part Time Internship)](https://storage-scholars.breezy.hr/p/b4cf890fbd9b-inbound-sales-specialist-part-time-internship) | United States |  | 2026-11-04 |  |
+| Storage Scholars | [Inbound Sales Specialist (Part Time Internship)](https://storage-scholars.breezy.hr/p/382679c107a4-inbound-sales-specialist-part-time-internship) | United States |  | 2026-11-04 |  |
 | Storage Scholars | [Inbound Sales Specialist (Part Time Internship)](https://storage-scholars.breezy.hr/p/27c57b5bb2ff-inbound-sales-specialist-part-time-internship) | United States |  | 2026-11-04 |  |
-| Storage Scholars | [Inside Sales Representative (Part Time Internship)](https://storage-scholars.breezy.hr/p/deafe372664b-inside-sales-representative-part-time-internship) | United States |  | 2026-11-04 |  |
+| Storage Scholars | [Inbound Sales Specialist (Part Time Internship)](https://storage-scholars.breezy.hr/p/48d4a8213448-inbound-sales-specialist-part-time-internship) | United States |  | 2026-11-04 |  |
+| Storage Scholars | [Inbound Sales Specialist (Part Time Internship)](https://storage-scholars.breezy.hr/p/7754f687dc85-inbound-sales-specialist-part-time-internship) | United States |  | 2026-11-04 |  |
+| Storage Scholars | [Inbound Sales Specialist (Part Time Internship)](https://storage-scholars.breezy.hr/p/80a9b0c195a1-inbound-sales-specialist-part-time-internship) | United States |  | 2026-11-04 |  |
 | Storage Scholars | [Inside Sales Representative (Part Time Internship)](https://storage-scholars.breezy.hr/p/12e5361c2ee3-inside-sales-representative-part-time-internship) | United States |  | 2026-11-04 |  |
-| Storage Scholars | [Inside Sales Representative (Part Time Internship)](https://storage-scholars.breezy.hr/p/17e44e0b7935-inside-sales-representative-part-time-internship) | United States |  | 2026-11-04 |  |
 | Storage Scholars | [Inside Sales Representative (Part Time Internship)](https://storage-scholars.breezy.hr/p/24ab2f711096-inside-sales-representative-part-time-internship) | United States |  | 2026-11-04 |  |
 | Storage Scholars | [Inside Sales Representative (Part Time Internship)](https://storage-scholars.breezy.hr/p/a9975cf86c4e-inside-sales-representative-part-time-internship) | United States |  | 2026-11-04 |  |
-| Storage Scholars | [Inside Sales Representative (Part Time Internship)](https://storage-scholars.breezy.hr/p/a0faddc1557f-inside-sales-representative-part-time-internship) | United States |  | 2026-11-04 |  |
-| Storage Scholars | [Inside Sales Representative (Part Time Internship)](https://storage-scholars.breezy.hr/p/bd0668a591de-inside-sales-representative-part-time-internship) | United States |  | 2026-11-04 |  |
+| Storage Scholars | [Inside Sales Representative (Part Time Internship)](https://storage-scholars.breezy.hr/p/deafe372664b-inside-sales-representative-part-time-internship) | United States |  | 2026-11-04 |  |
 | Storage Scholars | [Inside Sales Representative (Part Time Internship)](https://storage-scholars.breezy.hr/p/90671a1f97cf-inside-sales-representative-part-time-internship) | United States |  | 2026-11-04 |  |
+| Storage Scholars | [Inside Sales Representative (Part Time Internship)](https://storage-scholars.breezy.hr/p/a0faddc1557f-inside-sales-representative-part-time-internship) | United States |  | 2026-11-04 |  |
+| Storage Scholars | [Inside Sales Representative (Part Time Internship)](https://storage-scholars.breezy.hr/p/17e44e0b7935-inside-sales-representative-part-time-internship) | United States |  | 2026-11-04 |  |
+| Storage Scholars | [Inside Sales Representative (Part Time Internship)](https://storage-scholars.breezy.hr/p/bd0668a591de-inside-sales-representative-part-time-internship) | United States |  | 2026-11-04 |  |
 | Storage Scholars | [Sales Representative Internship (Remote, select U.S. states)](https://storage-scholars.breezy.hr/p/3b8997a757b4-sales-representative-internship-remote-select-u-s-states) | United States (remote) |  | 2026-11-04 |  |
 | AECOM | [Environmental Intern - Remediation](https://jobs.smartrecruiters.com/AECOM2/744000158178435-environmental-intern-remediation) | Rocky Hill, CT, us |  | 2026-11-04 | no visa sponsorship |
 | Alaska Wildlife Conservation Center | [Social Media & Content Creation Internship](https://awcc.bamboohr.com/careers/92) · Summer 2027 | Girdwood, Alaska, United States | $15/hour | 2026-11-04 |  |
@@ -674,7 +670,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Syngenta Group | [Customer Experience Specialist Intern - Western USA](https://jobs.smartrecruiters.com/SyngentaGroup/744000157222489-customer-experience-specialist-intern-western-usa) | Fresno, CA, us | $20 to $45/hour | 2026-11-04 |  |
 | Cadence Solutions | [Growth Marketing Intern](https://job-boards.greenhouse.io/solutions/jobs/4723696006) | Remote | $7.25 to $19/hour | 2026-11-04 |  |
 | RR Donnelley | [Sales Intern](https://jobs.smartrecruiters.com/RRDonnelley/744000156873367-sales-intern) | Atlanta, GA, us | $18/hour | 2026-11-04 |  |
-| Type One Energy Group, Inc. | [Summer Internship - Marketing and Communications](https://ats.rippling.com/type-one-energy-group/jobs/387f53dc-6136-4a08-9ffd-445384787a0e) · Summer 2027 | Knoxville, TN | $25 to $30/hour | 2026-11-04 |  |
 | selfpublishing.com | [Sales Internship Program (Summer 2027) (Paid Internship)](https://ats.rippling.com/selfpublishingcom-careers/jobs/928712f0-ea55-4d60-97fd-662474bd5976) · Summer 2027 | West Lake Hills, TX |  | 2026-11-04 |  |
 | selfpublishing.com | [Social Media Internship Program (Summer 2027)](https://ats.rippling.com/selfpublishingcom-careers/jobs/99236fec-91f5-4373-9cbf-e74ac2464609) · Summer 2027 | West Lake Hills, TX |  | 2026-11-04 |  |
 | Amplify | [Summer 2027: Marketing Intern](https://jobs.ashbyhq.com/amplify/c99b2457-451b-4a7b-a874-e50b955288f5) · Summer 2027 | Remote - United States |  | 2026-11-04 |  |
@@ -743,7 +738,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Guild Garage Group | [Garage Door Sales/Technician Apprentice](https://job-boards.greenhouse.io/guildgaragegroup/jobs/4402163009) | A Plus - St George, UT | $20/hour | 2026-11-04 |  |
 | Ibotta | [Client Partnerships Intern](https://jobs.ashbyhq.com/ibotta/f15fb348-99de-441d-91c2-06d9b4c7f70c) · Summer 2027 | Hybrid - Denver |  | 2026-11-04 |  |
 | AccuWeather | [Digital Content & Engagement Intern – Forecasting and Communications](https://job-boards.greenhouse.io/accuweather/jobs/8189209) | State College, PA |  | 2026-11-04 |  |
-| Pilot Company | [Program Intern, Salesforce](https://jobs.smartrecruiters.com/PilotCompany/744000148574249-program-intern-salesforce) | Knoxville, TN, us |  | 2026-11-04 |  |
 | Agency Eight | [Marketing and Communications Intern](https://job-boards.greenhouse.io/agencyeight/jobs/4398058009) | New York City (hybrid) |  | 2026-11-04 |  |
 | AMOREPACIFIC US, INC | [Laneige Brand Marketing Intern](https://job-boards.greenhouse.io/amorepacificusinc/jobs/4158278009) | New York, NY | $18 to $21/hour | 2026-11-04 |  |
 | CLEAR Global | [Partnership Development Intern - MIIS](https://clear.bamboohr.com/careers/489) | Remote |  | 2026-11-04 |  |
@@ -756,3 +750,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Symphony Communication Services | [Intern, Customer Success](https://symphony.com/company/apply?gh_jid=8125850) | New York | $30/hour | 2026-11-04 |  |
 | Dynamic Catholic | [Internship - Email Marketing](https://jobs.lever.co/dynamiccatholic/09f21913-6fc3-461f-83d2-0e931f7e2495) | Erlanger, Kentucky |  | 2026-11-04 |  |
 | Dynamic Catholic | [Internship - Writer](https://jobs.lever.co/dynamiccatholic/e68a1cce-60c3-4820-a512-a2b4dc627484) | Erlanger, Kentucky |  | 2026-11-04 |  |
+| Hexagroup | [Marketing Intern](https://jobs.smartrecruiters.com/Hexagroup/744000146591538-marketing-intern) | Houston, TX, us |  | 2026-11-04 |  |
+| Hexagroup | [Marketing Copywriter Intern](https://jobs.smartrecruiters.com/Hexagroup/744000146587141-marketing-copywriter-intern) | Houston, TX, us |  | 2026-11-04 |  |
+| Legna Software | [Marketing Intern](https://legna-software.breezy.hr/p/d1006b70099a-marketing-intern) | WINSTON-SALEM, NC |  | 2026-11-04 |  |
+| Pensive | [Growth Intern (Fall 2026)](https://jobs.ashbyhq.com/pensive/d8c792b9-75dc-4793-9d51-fd7677c2a6e5) · Fall 2026 | San Francisco |  | 2026-11-04 |  |
+| OpenSesame | [Year-Round Internship - Partnerships Team](https://boards.greenhouse.io/opensesame/jobs/8166817?gh_jid=8166817) | Remote | $18/hour | 2026-11-04 |  |
+| Fizz | [Social Media Manager Intern](https://jobs.ashbyhq.com/fizz/dcd32312-ec3e-4eaa-b436-ae9724329a3a) | United States (remote) | $14 to $20/hour | 2026-11-04 |  |

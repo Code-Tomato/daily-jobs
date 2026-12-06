@@ -1,11 +1,12 @@
 # New grad and entry level: Education
 
-380 open, newest first (by the date the scraper first saw them), updated 2026-12-05.
+370 open, newest first (by the date the scraper first saw them), updated 2026-12-06.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Kent Companies | [High School - Entry Level Laborers and Carpenters](https://apply.workable.com/j/932BF5B57D) | Grand Rapids, Michigan, United States |  | 2026-12-06 |  |
 | Brella | [Preschool Teacher - Newport Beach](https://brella.breezy.hr/p/eaa5af8fe6b4-preschool-teacher-newport-beach) | Newport Beach, CA |  | 2026-12-05 |  |
 | Texas Children's Hospital | [Diabetes Educator II PT/PD](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429204) | Katy, TX, United States |  | 2026-12-05 |  |
 | Texas Health Resources | [Admissions Specialist-Full-Time Day's](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012995&lang=en) | Fort Worth |  | 2026-12-05 |  |
@@ -65,14 +66,13 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | UTRGV | [EARLY CHILDHOOD SPECIALIST](https://careers.utrgv.edu/postings/53185) | Edinburg, Texas |  | 2026-11-20 |  |
 | Rady Children's Health San Diego | [Preschool Classroom Floater - Alexa's PLAYC](https://jobs.rchsd.org/job/murrieta/preschool-classroom-floater-alexa-s-playc/1717/103512519664) | Murrieta, California | $24.26 to $33.36/hour | 2026-11-20 |  |
 | UCLA | [Graduate Advisor](https://jobs.ucla.edu/careers-home/jobs/12562) | Los Angeles, California |  | 2026-11-20 |  |
+| New Mexico Junior College | [Part-Time Adult Education Instructor in Hobbs PM (Revised)](https://nmjc.bamboohr.com/careers/77) | Hobbs, New Mexico, United States |  | 2026-11-19 | no visa sponsorship |
 | Alma del Mar Charter School | [English as a Second Language (ESL) Specialist Teacher](https://alma-del-mar-charter-school.breezy.hr/p/08bbad196e77-english-as-a-second-language-esl-specialist-teacher) | New Bedford, MA | $49,150 | 2026-11-19 |  |
 | Apollo After School | [After School Substitute Educator](https://apollo-after-school.breezy.hr/p/c26248f2d95c-after-school-substitute-educator) | Howard Beach, NY | $20 to $22/hour | 2026-11-19 |  |
 | KIPP | [High School Team Teacher](https://jobs.smartrecruiters.com/KIPP/744000162391109-high-school-team-teacher) | Columbus, OH, us |  | 2026-11-19 |  |
-| New Mexico Junior College | [Part-Time Adult Education Instructor](https://nmjc.bamboohr.com/careers/77) | Hobbs, New Mexico, United States |  | 2026-11-19 | no visa sponsorship |
 | AHRC NYC | [Maintenance Worker (School) - Queens](https://jobs.smartrecruiters.com/AHRCNYC1/744000162095349-maintenance-worker-school-queens) | Queens, New York, us | $39,500 | 2026-11-18 |  |
 | Magical Beginnings | [Infant Teacher - Paid Winter Break](https://jobs.lever.co/magicalbeginningslc/31c340f0-c55c-4835-b9c7-e8f6aed03ef3) | Groveland, MA |  | 2026-11-18 |  |
 | Texas Health Resources | [Admissions Specialist I](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012455&lang=en) | Fort Worth |  | 2026-11-18 |  |
-| Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/6953dba657a0-after-school-educator) | Jersey City, NJ | $20/hour | 2026-11-17 |  |
 | Covista | [FNP Capstone Practicum/Intensive - Part-time Faculty](https://jobs.smartrecruiters.com/Covista/744000161835039-fnp-capstone-practicum-intensive-part-time-faculty) | Remote, REMOTE, us |  | 2026-11-17 |  |
 | LaAmistad | [Afterschool Classroom Teacher](https://laamistadinc.bamboohr.com/careers/499) | Atlanta, Georgia, United States |  | 2026-11-17 | no visa sponsorship |
 | Magical Beginnings | [Toddler Teacher - Paid Winter Break](https://jobs.lever.co/magicalbeginningslc/e238f1c0-f156-45e6-a609-2dbfb3e7ee96) | South Peabody, MA |  | 2026-11-17 |  |
@@ -82,7 +82,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Revolution Prep | [Professional Remote Tutor - SAT/ACT English & Academics](https://ats.rippling.com/revolution-prep-careers/jobs/3cff3a52-623f-47c0-85da-a77544771ffc) | ME (remote) | $25 to $29/hour | 2026-11-14 |  |
 | Revolution Prep | [Professional Remote Tutor - SAT/ACT Math & Academics](https://ats.rippling.com/revolution-prep-careers/jobs/0403b681-ab7d-4bfa-8a42-93acf37436a2) | OH (remote) | $25 to $29/hour | 2026-11-14 |  |
 | Baylor Scott & White Health | [Certified Diabetes Educator I - RD](https://jobs.bswhealth.com/us/en/job/26020011) | Remote, United States |  | 2026-11-14 |  |
-| Sieda Community Action | [Early Head Start Teacher](https://sieda.bamboohr.com/careers/129) | Ottumwa, Iowa, United States | $17.94 to $21.08/hour | 2026-11-14 |  |
 | Texas Children's Hospital | [Childbirth Parenting Educator - PER DIEM, Saturday Sunday ONLY](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/428640) | Houston, TX, United States |  | 2026-11-13 |  |
 | Assessment Intervention Management | [Math Test Prep Tutor and/or English Test Prep Tutor](https://assessment-intervention-management.breezy.hr/p/672addd8fec2-math-test-prep-tutor-and-or-english-test-prep-tutor) | San Antonio, TX | $25 to $40/hour | 2026-11-13 | no visa sponsorship |
 | TTUHSC | [Asst/Assoc/Professor - Trauma/CC Surgery, Level 1 Trauma, Lubbock](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5281&PageType=JobDetails&jobid=927401) | Lubbock, Texas, US | $100,000 | 2026-11-13 |  |
@@ -99,7 +98,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Brella | [Teacher - Pasadena](https://brella.breezy.hr/p/4ff105a72e15-teacher-pasadena) | Pasadena, CA |  | 2026-11-11 |  |
 | Big Ideas Educational Services | [Afterschool PE Teacher - 3PM-6PM](https://bigideas.bamboohr.com/careers/148) | Miami-Gardens, Florida, United States |  | 2026-11-11 |  |
 | DREAM | [[Immediate Start] Recess Coach - Mott Haven Elementary and Middle School](https://jobs.lever.co/wearedream/6ef77656-9bef-492b-aee3-d62e7de5f562) | New York, NY - Multi-Site | $17.50 to $18/hour | 2026-11-11 |  |
-| Parker Core Knowledge | [Preschool Teacher](https://ckcs.bamboohr.com/careers/54) | Parker, Colorado, United States | $26.88/hour | 2026-11-10 |  |
 | FLIPANY | [Per Diem Instructor](https://flipany.bamboohr.com/careers/294) | Belle Glade, Florida, United States |  | 2026-11-10 |  |
 | Texas Health Resources | [Admissions Specialist I - PRN](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012031&lang=en) | Denton |  | 2026-11-10 |  |
 | Mansfield Hall | [Academic Coach](https://mansfieldhallaccount.bamboohr.com/careers/234) | Burlington, Vermont, United States | $22/hour | 2026-11-09 |  |
@@ -124,6 +122,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | YMCA of Greater Boston | [Group Exercise Instructor - Body Pump](https://ymcaboston.pinpointhq.com/en/postings/ed8d0925-16a1-498e-9db6-50abe319210f) | Brighton, MA |  | 2026-11-07 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Core Strength](https://ymcaboston.pinpointhq.com/en/postings/2137ca75-3a73-4517-a827-0ed866680229) | Brighton, MA |  | 2026-11-07 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Zumba](https://ymcaboston.pinpointhq.com/en/postings/1a86031d-c2ab-4499-95f7-0d67dee03818) | Woburn, MA |  | 2026-11-07 |  |
+| Mansfield Hall | [Academic Coach](https://mansfieldhallaccount.bamboohr.com/careers/233) | Madison, Wisconsin, United States | $22/hour | 2026-11-06 |  |
 | Naperville Public Library | [Facilities Maintenance Worker - Nichols Library](https://napervillepl.bamboohr.com/careers/282) | Naperville, Illinois, United States |  | 2026-11-06 |  |
 | Domino's | [Shift Manager(06615) - 1300 Gattis School Rd., Ste 700](https://jobs.smartrecruiters.com/Dominos/744000160106999-shift-manager-06615-1300-gattis-school-rd-ste-700) | Round Rock, TX, us |  | 2026-11-06 |  |
 | Domino's | [Delivery Driver(08783) - 4909 Gattis School Rd](https://jobs.smartrecruiters.com/Dominos/744000160052708-delivery-driver-08783-4909-gattis-school-rd) | Hutto, TX, us |  | 2026-11-06 |  |
@@ -132,7 +131,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Forbes Bros. Group of Companies | [New Grads - Line School](https://job-boards.greenhouse.io/forbesbrosgroupofcompanies/jobs/4480941009) | Stapleton, NE |  | 2026-11-06 |  |
 | Inspiroz | [School Technology Specialist - Washington, DC](https://apply.workable.com/j/C20523D75C) | Washington, District of Columbia, United States |  | 2026-11-06 |  |
 | Inspiroz | [School Technology Specialist - Washington, DC-NEED CONTRACTORS FOR 4 weeks](https://apply.workable.com/j/F45A23B1E9) | Washington, District of Columbia, United States |  | 2026-11-06 |  |
-| Mansfield Hall | [Academic Coach](https://mansfieldhallaccount.bamboohr.com/careers/233) | Madison, Wisconsin, United States | $22/hour | 2026-11-06 |  |
 | Inspiroz | [School Technology Specialist - NYC-NEED URGENT CONTRACTORS](https://apply.workable.com/j/E71D96C35F) | New York, New York, United States |  | 2026-11-06 |  |
 | Fluentbe.com | [English teacher for young learners / Lektor/ka języka angielskiego dla dzieci](https://apply.workable.com/j/B4AD3E73FD) | United States |  | 2026-11-06 |  |
 | Harlem Children's Zone | [Pre-K Learning Specialist (Special Education Teacher)](https://apply.workable.com/j/39335E83D2) | New York, New York, United States | $70,000 to $140,000 | 2026-11-06 |  |
@@ -248,26 +246,19 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/b81520edd15f-after-school-educator) | Washington, DC | $20/hour | 2026-11-04 |  |
 | Williamsburg Charter High School | [NYS Certified Special Education Teacher](https://williamsburgcharterhighschool.recruitee.com/o/nys-certified-special-education-teacher-2) | Brooklyn, NY, US | $68,000 to $90,000 | 2026-11-04 |  |
 | Apollo After School | [After School Educator (North- West Chicago)](https://apollo-after-school.breezy.hr/p/1387af086c01-after-school-educator-north-west-chicago) | Chicago, IL | $20/hour | 2026-11-04 |  |
-| Uncommon Schools | [Middle School ELA Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000158514785-middle-school-ela-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-04 |  |
 | Framework | [Virtual High Impact Tutor](https://framework.breezy.hr/p/c1fb4336e170-virtual-high-impact-tutor) | Ashburn, VA (remote) | $18 to $22/hour | 2026-11-04 |  |
 | Red Rabbit | [Porter/Dishwasher In-School (No Weekends - No Nights), Northeast Philadelphia, PA](https://red-rabbit.breezy.hr/p/9a88d026b136-porter-dishwasher-in-school-no-weekends-no-nights-northeast-philadelphia-pa) | Philadelphia, PA | $16 to $18/hour | 2026-11-04 |  |
 | ECE Substitutes | [Child Care Substitute Teacher](https://ecesubstitutes.bamboohr.com/careers/989) | Wilmington, Delaware, United States | $50/hour | 2026-11-04 |  |
-| Uncommon Schools | [High School History Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000157366350-high-school-history-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-04 |  |
 | Domino's | [Shift Manager(06615) - 1300 Gattis School Rd., Ste 700](https://jobs.smartrecruiters.com/Dominos/744000157021891-shift-manager-06615-1300-gattis-school-rd-ste-700) | Round Rock, TX, us |  | 2026-11-04 |  |
 | Domino's | [Delivery Driver(08783) - 4909 Gattis School Rd](https://jobs.smartrecruiters.com/Dominos/744000156965452-delivery-driver-08783-4909-gattis-school-rd) | Hutto, TX, us |  | 2026-11-04 |  |
 | Domino's | [Shift Manager(08783) - 4909 Gattis School Rd., Suite 110](https://jobs.smartrecruiters.com/Dominos/744000156946438-shift-manager-08783-4909-gattis-school-rd-suite-110) | Hutto, TX, us |  | 2026-11-04 |  |
 | Domino's | [Delivery Driver(06615) - 1300 Gattis School Rd., Ste 700](https://jobs.smartrecruiters.com/Dominos/744000156683650-delivery-driver-06615-1300-gattis-school-rd-ste-700) | Round Rock, TX, us |  | 2026-11-04 |  |
-| Comply | [Education Training Specialist](https://ats.rippling.com/complycareers/jobs/eb3582be-952e-4420-b0a8-db9cf627db7e) | Austin, TX | $49,500 to $57,200 | 2026-11-04 | no visa sponsorship |
+| Comply | [Education Training Specialist](https://ats.rippling.com/complycareers/jobs/eb3582be-952e-4420-b0a8-db9cf627db7e) | New York, NY | $49,500 to $57,200 | 2026-11-04 | no visa sponsorship |
 | LaAmistad | [Afterschool Instructor SY26-27](https://laamistadinc.bamboohr.com/careers/496) | Atlanta, Georgia, United States |  | 2026-11-04 | no visa sponsorship |
 | KIPP | [Paraprofessional](https://jobs.smartrecruiters.com/KIPP/744000155772116-paraprofessional-) | Baltimore, MD, us |  | 2026-11-04 |  |
 | Stanford Medicine Children's Health | [Certified Diabetes Care and Education Specialist](https://jobs.smartrecruiters.com/StanfordMedicineChildrensHealth/3743990016158706-certified-diabetes-care-and-education-specialist) | PALO ALTO, CA, us | $49.06 to $61.33/hour | 2026-11-04 |  |
 | The Wonderful Company | [GEAR-UP Tutor](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000155304022-gear-up-tutor) | Sanger, CA, us | $18/hour | 2026-11-04 |  |
-| Uncommon Schools | [5-12 Teacher - Middle, High School Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000155305354-5-12-teacher-middle-high-school-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-04 |  |
-| Uncommon Schools | [Middle School Math Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000155304859-middle-school-math-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-04 |  |
-| Apollo After School | [Part Time Substitute Educator](https://apollo-after-school.breezy.hr/p/7337b96b63d2-part-time-substitute-educator) | Alhambra, CA | $21/hour | 2026-11-04 |  |
-| Uncommon Schools | [High School Science Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000154675789-high-school-science-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-04 |  |
 | Stanford Medicine Children's Health | [Certified Diabetes Care and Education Specialist](https://jobs.smartrecruiters.com/StanfordMedicineChildrensHealth/3743990015978056-certified-diabetes-care-and-education-specialist) | PALO ALTO, CA, us | $49.06 to $61.33/hour | 2026-11-04 |  |
-| Unitek Learning | [Student Services Specialist](https://jobs.smartrecruiters.com/UnitekLearning/744000152498428-student-services-specialist) | Idaho Falls, ID, us |  | 2026-11-04 |  |
 | YMCA of Central Texas | [Specialty & Enrichment Instructor](https://ymca-of-central-texas.breezy.hr/p/57e1f742bcc3-specialty-enrichment-instructor) | Round Rock, TX | $15 to $19/hour | 2026-11-04 |  |
 | Apollo After School | [Part-Time Substitute Educator](https://apollo-after-school.breezy.hr/p/f525d8832968-part-time-substitute-educator) | Mendham, NJ | $21/hour | 2026-11-04 |  |
 | Red Rabbit | [Porter/Dishwasher, In School (No Nights / Weekends) - NYC](https://red-rabbit.breezy.hr/p/c12edcf99967-porter-dishwasher-in-school-no-nights-weekends-nyc) | NYC, NY | $17 to $19/hour | 2026-11-04 |  |
@@ -292,7 +283,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | KIPP | [KIPP - After School Program Instructor (Part Time) - 26-27 SY](https://jobs.smartrecruiters.com/KIPP/744000134040072-kipp-after-school-program-instructor-part-time-26-27-sy) | San Jose, CA, us | $20.92 to $24.84/hour | 2026-11-04 |  |
 | Prepory Coaching Group LLC | [Graduate College Admissions Coach (Part-Time)](https://ats.rippling.com/prepory/jobs/3034174e-2041-4058-b62d-61931c479edc) | Remote (Davie, Florida, US) | $25 to $35/hour | 2026-11-04 |  |
 | Wonderschool | [Part-Time Substitute Teacher (Up to $144 daily)](https://job-boards.greenhouse.io/wonderschool/jobs/7778218003) | North Carolina, USA | $14 to $144/hour | 2026-11-04 |  |
-| Catlin Gabel School | [School Bus Driver - On-Call/Trips](https://ats.rippling.com/catlin-gabel-school/jobs/7bd4c3ae-a72e-4edd-bd6e-798fba4f1e48) | Portland, OR | $28 to $32/hour | 2026-11-04 |  |
 | Svetness Personal Training | [Water Aerobics Instructor - Austin, TX](https://job-boards.greenhouse.io/svetness/jobs/5149154007) | Austin, TX |  | 2026-11-04 |  |
 | Prepory Coaching Group LLC | [College Admissions Coach (Remote, Part-Time)](https://ats.rippling.com/prepory/jobs/0721e34d-dab3-49cf-9f3f-510926803d9d) | Remote (United States) | $23.75 to $32.75/hour | 2026-11-04 |  |
 | Alpha Public Schools | [Academic Interventionist (26-27)](https://job-boards.greenhouse.io/alphapublicschools/jobs/7951876) | San Jose, California, United States | $23.18/hour | 2026-11-04 |  |

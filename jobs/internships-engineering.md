@@ -1,6 +1,6 @@
 # Internships and co-ops: Other engineering
 
-471 open, newest first (by the date the scraper first saw them), updated 2026-12-05.
+458 open, newest first (by the date the scraper first saw them), updated 2026-12-06.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -32,7 +32,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | WM (Waste Management) | [Engineering / Environmental Intern](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356282) | Nashville, TN, United States |  | 2026-12-02 |  |
 | Siemens | [Strategic Student Program: Simulation Engineering Internship (Spring 2027, SIM)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/520106) · Spring 2027 | Costa Mesa, California, United States of America |  | 2026-12-02 | no visa sponsorship |
 | Skyworks | [Component Engineering Summer/Fall Co-Op (June - Dec '27)](https://careers.skyworksinc.com/job/Irvine-Component-Engineering-SummerFall-Co-Op-%28June-Dec-'27%29-CA-92617/1454901000/) · Summer | Irvine, CA, US | $23 to $49/hour | 2026-12-02 |  |
-| AECOM | [Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000164322165-engineering-intern) | New York, NY, us |  | 2026-12-01 | no visa sponsorship |
 | Aptiv | [Engineering Intern](https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Warren-OH---USA/Engineering-Intern_J000705726) | Warren, OH - USA |  | 2026-12-01 |  |
 | Hyundai Motor America | [Chassis Engineering Design Intern (Internship - Summer 2027)](https://careers-americas.hyundai.com/hatci/job/Ann-Arbor-Chassis-Engineering-Design-Intern-%28Internship-Summer-2027%29-MI-48108/1454570200/) · Summer 2027 | Ann Arbor, MI, US |  | 2026-12-01 | no visa sponsorship |
 | Keysight | [Signal Monitoring & Signal Intelligence Internship](https://jobs.keysight.com/careers-home/jobs/59379) | Santa Rosa, California | $38.31 to $41.25/hour | 2026-12-01 | no visa sponsorship |
@@ -47,7 +46,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Home Depot | [Product & Engineering Co-Op](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Product---Engineering-Co-Op_Req199629) | STORE SUPPORT CENTER, ATLANTA - 9090 |  | 2026-11-26 |  |
 | Veolia Environnement SA | [Quality Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163761609-quality-intern) | Minnetonka, MN, us | $20 to $25/hour | 2026-11-26 | no visa sponsorship |
 | City of New York | [Concrete Enforcement Engineering Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017084406-concrete-enforcement-engineering-intern) | New York, NY, us | $17.50/hour | 2026-11-25 |  |
-| AECOM | [Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000163552819-engineering-intern) | Cleveland, OH, us |  | 2026-11-25 | US citizens/persons only |
 | Applied Materials | [2027 Summer Facilities & Reals Estate Technical Engineer Intern - Bachelors (Gloucester, MA)](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Facilities---Reals-Estate-Technical-Engineer-Intern---Bachelors--Gloucester--MA-_R2633688) · Summer 2027 | Gloucester,MA | $31 to $33/hour | 2026-11-25 |  |
 | Flowserve | [Engineering Co-op](https://flowserve.wd1.myworkdayjobs.com/applied/job/Corpus-Christi-Texas-US/Engineering-Co-op_R-21449) | Corpus Christi, Texas US |  | 2026-11-25 |  |
 | Seagate | [Physical Intelligence Engineering Intern - Summer 2027](https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453519900/) · Summer 2027 | Shakopee, United States | $27 to $45/hour | 2026-11-25 |  |
@@ -89,7 +87,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Constellation Energy | [2027 Engineering Intern - Morgan Energy Center](https://jobs.constellationenergy.com/careers-home/jobs/142919) | Decatur, Alabama |  | 2026-11-17 |  |
 | GlobalFoundries | [Tapeout Engineering Business Products & Engineering Intern (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Tapeout-Engineering-Business-Products---Engineering-Intern--Summer-2027-_JR-2604927) · Summer 2027 | USA - Texas - Austin | $20 to $40/hour | 2026-11-17 |  |
 | GlobalFoundries | [Tapeout Engineering Business Products & Engineering Intern (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Tapeout-Engineering-Business-Products---Engineering-Intern--Summer-2027-_JR-2604926) · Summer 2027 | USA - Texas - Austin | $20 to $40/hour | 2026-11-17 |  |
-| Longshot | [Engineering Internship - Evergreen](https://ats.rippling.com/longshot/jobs/4986c2b2-df4a-480a-9403-38612016e015) | Alameda, CA |  | 2026-11-17 | US citizens/persons only |
+| Longshot | [Engineering Internship](https://ats.rippling.com/longshot/jobs/4986c2b2-df4a-480a-9403-38612016e015) | Alameda, CA |  | 2026-11-17 | US citizens/persons only |
 | PTC | [Onshape Performance Engineering Intern (Summer 2027)](https://ptc.wd1.myworkdayjobs.com/PTC/job/Boston-MA-USA/Onshape-Performance-Engineering-Intern--Summer-2027-_JR112929) · Summer 2027 | Boston, MA, USA | $32 to $36/hour | 2026-11-17 | no visa sponsorship |
 | Reliable Robotics | [Displays Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/reliable-robotics/6112c488-7072-4ce3-8c0f-645faa0e7cf9) · Summer 2027 | Mountain View, CA |  | 2026-11-17 |  |
 | Activision | [Activision 2027 Summer Internships - Audio Engineering](https://careers.activision.com/us/en/job/R028105) · Summer 2027 | Middleton, Wisconsin, United States of America | $20 to $50/hour | 2026-11-15 |  |
@@ -128,7 +126,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | City and County of San Francisco | [San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Engineering Intern (L](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016714546-san-francisco-municipal-transportation-agency-student-intern-program-summer-2027-5381-engineering-intern-level-2-) · Summer 2027 | San Francisco, CA, us | $40.77/hour | 2026-11-07 |  |
 | RMF Engineering, Inc | [Intern/Co-Op - PA](https://apply.workable.com/j/BD5080C814) | York, Pennsylvania, United States |  | 2026-11-07 | no visa sponsorship |
 | TMEIC Corporation Americas | [Intern - Engineer (Spring2027) IS (ET26080)](https://apply.workable.com/j/532EE44DFB) · Spring 2027 | Roanoke, Virginia, United States |  | 2026-11-07 | no visa sponsorship |
-| TMEIC Corporation Americas | [Intern - Engineer (Spring 2027) EIS (ET26076)](https://apply.workable.com/j/68E556E5CA) · Spring 2027 | Houston, Texas, United States |  | 2026-11-07 | no visa sponsorship |
 | RMF Engineering, Inc | [Intern/Co-Op - SC](https://apply.workable.com/j/D46FEB915A) | Charleston, South Carolina, United States |  | 2026-11-07 | no visa sponsorship |
 | RMF Engineering, Inc | [Intern/Co-Op - Boston](https://apply.workable.com/j/0FC4507FED) | Boston, Massachusetts, United States |  | 2026-11-07 | no visa sponsorship |
 | Skyworks | [Engineering Intern](https://careers.skyworksinc.com/job/Richardson-Engineering-Intern-TX-75081/1448748300/) | Richardson, US | $23 to $49/hour | 2026-11-07 | no visa sponsorship |
@@ -139,7 +136,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Lumentum | [Internship - Field Application Engineer](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Field-Application-Engineer_20261644) | USA - CA - San Jose (Ridder) | $23.75 to $54.30/hour | 2026-11-06 |  |
 | Lumentum | [Internship - Field Application Engineer](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Field-Application-Engineer_20261645) | USA - CA - San Jose (Ridder) | $23.75 to $54.30/hour | 2026-11-06 |  |
 | Lumentum | [Internship - Field Application Engineer](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Field-Application-Engineer_20261646) | USA - CA - San Jose (Ridder) | $23.75 to $54.30/hour | 2026-11-06 |  |
-| Red Wing Shoe Company | [Engineering Internship - Summer 2027](https://jobs.smartrecruiters.com/RedWingShoeCompany/744000159976809-engineering-internship-summer-2027) · Summer 2027 | Red Wing, MN, us |  | 2026-11-06 |  |
 | Geoprobe Systems® | [Engineering Intern](https://apply.workable.com/j/540C0AE19A) | Salina, Kansas, United States |  | 2026-11-06 |  |
 | Geoprobe Systems® | [Pre-Engineering Intern (Summer 2027)](https://apply.workable.com/j/BDEBAD96C4) · Summer 2027 | Salina, Kansas, United States |  | 2026-11-06 |  |
 | Geoprobe Systems® | [Pre-Engineering Intern (Year-Round)](https://apply.workable.com/j/C6F7E74DFA) | Salina, Kansas, United States |  | 2026-11-06 |  |
@@ -179,8 +175,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Ruekert & Mielke, Inc | [Agricultural Engineering Student Intern (Summer 2027)](https://ruekertmielke.bamboohr.com/careers/310) · Summer 2027 | Madison, Wisconsin, United States |  | 2026-11-04 |  |
 | AbbVie | [2027 Drug Substance Engineering Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990016617146-2027-drug-substance-engineering-intern-phd-) | North Chicago, IL, us |  | 2026-11-04 |  |
 | AECOM | [Internship and Entry-Level Graduate Opportunities - California State University, Sacramento Fall 2026 Engineer](https://jobs.smartrecruiters.com/AECOM2/744000159662579-internship-and-entry-level-graduate-opportunities-california-state-university-sacramento-fall-2026-engineering-computer-science-career-fair) · Fall 2026 | Sacramento, CA, us |  | 2026-11-04 | no visa sponsorship |
-| AECOM | [Highway Engineering Intern - Hiring Event with AECOM - Arlington, VA](https://jobs.smartrecruiters.com/AECOM2/744000159540359-highway-engineering-intern-hiring-event-with-aecom-arlington-va) · Summer 2027 | Arlington, VA, us |  | 2026-11-04 | no visa sponsorship |
-| Silkline | [Intern (Summer '27)](https://jobs.gem.com/silkline/am9icG9zdDo1Sg1l4JPJBoD3Sx-ZJ47s) · Summer 2027 | Chicago, Seattle |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
+| Silkline | [Intern (Summer '27)](https://jobs.gem.com/silkline/am9icG9zdDo1Sg1l4JPJBoD3Sx-ZJ47s) · Summer 2027 | Seattle, Chicago |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | Commonwealth Fusion Systems | [Intern - R&D Multiphysics Simulation Intern - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568) · Summer 2027 | Somerville, MA |  | 2026-11-04 |  |
 | Wolfspeed | [Thin Films Engineering Intern](https://cree.wd108.myworkdayjobs.com/EXT/job/Marcy-New-York/Thin-Films-Engineering-Intern_26-1009) | Marcy, New York | $16.35 to $49.95/hour | 2026-11-04 |  |
 | STR | [5G SA O-RAN Test Bed Co-Op (Engineering Co-Op)](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4726405006) | Woburn, MA | $25.20 to $54/hour | 2026-11-04 | US citizens/persons only |
@@ -200,14 +195,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Barnhart Crane & Rigging | [Intern Engineer](https://barnhart-crane-rigging.breezy.hr/p/4229970744f7-intern-engineer) | Chesapeake, VA |  | 2026-11-04 |  |
 | Crystal Dynamics | [Gameplay Engineer Intern [Spring 2027]](https://job-boards.greenhouse.io/crystaldynamics/jobs/4746848005) · Spring 2027 | Remote/Flexible - United States | $22 to $25/hour | 2026-11-04 |  |
 | Brelle | [Engineering Internship / Co-Op](https://jobs.ashbyhq.com/brelle/74ad7e11-3927-4ddb-b10e-897d3b0cc12e) | Los Alamitos, CA |  | 2026-11-04 |  |
-| Type One Energy Group, Inc. | [Summer Internship - Fusion Engineering](https://ats.rippling.com/type-one-energy-group/jobs/9b2de22b-517c-4ca8-9f71-6b006a5c047a) · Summer 2027 | Knoxville, TN | $25 to $35/hour | 2026-11-04 |  |
-| Type One Energy Group, Inc. | [Summer Internship - Radio Frequency Engineer](https://ats.rippling.com/type-one-energy-group/jobs/7604bae0-8531-432e-82e5-3ce8ed4744f9) · Summer 2027 | Madison, WI | $25 to $30/hour | 2026-11-04 |  |
 | OneEthos | [R&D Intern (Fall 2026/Spring-Summer 2027)](https://job-boards.greenhouse.io/oneethos/jobs/4459193009) · Fall 2026 | United States - Remote |  | 2026-11-04 |  |
 | Anduril Industries | [2027 Low Observables Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5268752007?gh_jid=5268752007) · Summer 2027 | Costa Mesa, California, United States | $34 to $50/hour | 2026-11-04 | US citizens/persons only |
 | Orbital Operations | [Summer 2027 Internship - Engineering](https://job-boards.greenhouse.io/orbitaloperations/jobs/4375099009) · Summer 2027 | Long Beach, CA |  | 2026-11-04 |  |
-| AECOM | [Highway Engineering Intern - Hiring Event with AECOM - Arlington, VA](https://jobs.smartrecruiters.com/AECOM2/744000155897740-highway-engineering-intern-hiring-event-with-aecom-arlington-va) · Summer 2027 | Roanoke, VA, us |  | 2026-11-04 | no visa sponsorship |
 | City of New York | [Air Permitting Engineering Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016173386-air-permitting-engineering-intern) | Corona, NY, us |  | 2026-11-04 |  |
-| AECOM | [Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000155792709-engineering-intern) | Arlington, VA, us |  | 2026-11-04 | US citizens/persons only |
 | RE/SPEC Inc. | [Student Engineering Intern - Water/Wastewater](https://jobs.smartrecruiters.com/RESPECInc/744000155793299-student-engineering-intern-water-wastewater) | Denver, CO, us | $22 to $27/hour | 2026-11-04 |  |
 | RE/SPEC Inc. | [Student Engineering Intern - Water/Wastewater](https://jobs.smartrecruiters.com/RESPECInc/744000155793079-student-engineering-intern-water-wastewater) | Colorado Springs, CO, us | $22 to $27/hour | 2026-11-04 |  |
 | AECOM | [Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000155607469-engineering-intern) | Akron, OH, us |  | 2026-11-04 | US citizens/persons only |
@@ -220,12 +211,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | RH2 Engineering | [Engineering Internship - Summer 2027](https://rh2-engineering-inc.breezy.hr/p/78531988fdc1-engineering-internship-summer-2027) · Summer 2027 | Nampa, ID | $29/hour | 2026-11-04 |  |
 | RH2 Engineering | [Engineering Internship - Summer 2027](https://rh2-engineering-inc.breezy.hr/p/91d869193905-engineering-internship-summer-2027) · Summer 2027 | Bellingham, WA | $29/hour | 2026-11-04 |  |
 | RH2 Engineering | [Engineering Internship - Summer 2027](https://rh2-engineering-inc.breezy.hr/p/5385fcadb9d4-engineering-internship-summer-2027) · Summer 2027 | Bellevue, WA | $29/hour | 2026-11-04 |  |
-| RH2 Engineering | [Engineering Internship - Summer 2027](https://rh2-engineering-inc.breezy.hr/p/7013f961680d-engineering-internship-summer-2027) · Summer 2027 | Medford, OR | $29/hour | 2026-11-04 |  |
 | RH2 Engineering | [Engineering Internship - Summer 2027](https://rh2-engineering-inc.breezy.hr/p/dfafdcc8e78a-engineering-internship-summer-2027) · Summer 2027 | Bothell, WA | $29/hour | 2026-11-04 |  |
 | RH2 Engineering | [Engineering Internship - Summer 2027](https://rh2-engineering-inc.breezy.hr/p/41b93f41b9f1-engineering-internship-summer-2027) · Summer 2027 | East Wenatchee, WA | $29/hour | 2026-11-04 |  |
+| RH2 Engineering | [Engineering Internship - Summer 2027](https://rh2-engineering-inc.breezy.hr/p/7013f961680d-engineering-internship-summer-2027) · Summer 2027 | Medford, OR | $29/hour | 2026-11-04 |  |
 | Chess.com | [Engineering Internship](https://ats.rippling.com/chess/jobs/a3454ffa-c244-4d38-9357-45d895718899) | Remote |  | 2026-11-04 |  |
-| AECOM | [Fire Protection Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000151438259-fire-protection-engineering-intern) · Summer 2027 | Arlington, VA, us |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
-| AECOM | [Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000151127909-engineering-intern) · Summer 2027 | Philadelphia, PA, us (hybrid) |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5396224008) | Colorado Springs, Colorado, United States | $20 to $30/hour | 2026-11-04 |  |
 | Kaw Valley Engineering, Inc. | [Engineering Internship - MULTIPLE LOCATIONS](https://jobs.smartrecruiters.com/KawValleyEngineeringInc/744000150171149-engineering-internship-multiple-locations) | Junction City, Kansas, us |  | 2026-11-04 |  |
 | AECOM | [Highway Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000149932534-highway-engineering-intern-) · Summer 2027 | Morgantown, WV, us |  | 2026-11-04 |  |
@@ -241,15 +230,13 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Hydrite | [Engineering Co-Op (Spring 2027)](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8173754) · Spring 2027 | Lubbock, TX |  | 2026-11-04 |  |
 | AKS Internships | [2027 AKS Engineering, Surveying, & Inspection Internship Program](https://job-boards.greenhouse.io/aks-internships/jobs/4395453009) | Bend, Oregon, United States; Keizer, Oregon, United States; Kent; Kirk | $19 to $25/hour | 2026-11-04 |  |
 | Syngenta Group | [Engineering Internship with Seed Quality](https://jobs.smartrecruiters.com/SyngentaGroup/744000146751758-engineering-internship-with-seed-quality) | Nampa, Idaho, us | $20 to $45/hour | 2026-11-04 |  |
-| Ruekert & Mielke, Inc | [Water, Wastewater, & SCADA Engineering Student Intern (Summer 2027)](https://ruekertmielke.bamboohr.com/careers/305) · Summer 2027 | Racine, Wisconsin, United States |  | 2026-11-04 |  |
 | Barnhart Crane & Rigging | [Intern Engineer](https://barnhart-crane-rigging.breezy.hr/p/537e95799ee0-intern-engineer) · Summer 2027 | Memphis, TN |  | 2026-11-04 |  |
-| Avery Dennison | [RFID Applications Engineering Co-op - Summer 2027 (plus one semester)](https://jobs.smartrecruiters.com/AveryDennison/744000144153141-rfid-applications-engineering-co-op-summer-2027-plus-one-semester-) · Summer 2027 | Miamisburg, OH, us | $25.50 to $29/hour | 2026-11-04 | no visa sponsorship |
 | BGC Engineering | [Engineering & Geoscience Student – Internship - All US Locations](https://bgcengineering.bamboohr.com/careers/517) | Golden, Colorado, United States | $60,000 to $64,000 | 2026-11-04 |  |
 | H3X Technologies | [Electromagnetics Engineering Intern (Spring)](https://jobs.ashbyhq.com/h3x-technologies/930b8250-4c6d-4df0-a326-892fd594759a) · Summer 2027 | Louisville, Colorado | $23 to $37/hour | 2026-11-04 |  |
 | Wabtec | [Summer 2027 Engineering Internship](https://jobs.smartrecruiters.com/Wabtec/3743990014652807-summer-2027-engineering-internship) · Summer 2027 | Erie, PA, us | $19 to $33/hour | 2026-11-04 |  |
 | Tulip Interfaces | [Ecosystem Engineer Co-op](https://tulip.co/careers/job-posting/?gh_jid=7763800003) | Somerville, MA | $25 to $27/hour | 2026-11-04 |  |
 | Forus | [Engineering Intern (Spring/Summer '27)](https://jobs.ashbyhq.com/forus/82e10191-232e-4e8d-9c5e-cb82940cdfc7) · Summer 2027 | New York office |  | 2026-11-04 |  |
-| Massman Construction Co. | [Engineering Intern (Summer 2027)](https://jobs.gem.com/massman-construction-co-/am9icG9zdDpR7axievVsCFkO4ji924Lm) · Summer 2027 | Home Office, Mobile, AL, New Orleans, LA, Saint Louis, MO |  | 2026-11-04 |  |
+| Massman Construction Co. | [Engineering Intern (Summer 2027)](https://jobs.gem.com/massman-construction-co-/am9icG9zdDpR7axievVsCFkO4ji924Lm) · Summer 2027 | New Orleans, LA, Saint Louis, MO, Home Office, Mobile, AL |  | 2026-11-04 |  |
 | wardstone.space | [Engineering Intern](https://jobs.gem.com/wardstone-space/am9icG9zdDop-H0vnd48Rb4_OKiMST5z) | El Segundo |  | 2026-11-04 | US citizens/persons only |
 | Haast Autonomous | [Fall/Winter Engineering Co-op](https://jobs.ashbyhq.com/haastautonomous/be09930d-89aa-43f3-a29d-8470e06c747d) · Fall | Oregon |  | 2026-11-04 |  |
 | Haast Autonomous | [Spring/Summer Engineering Co-op](https://jobs.ashbyhq.com/haastautonomous/1e75b376-3278-4e23-a339-61b5be155763) · Spring | USA |  | 2026-11-04 |  |
@@ -262,14 +249,14 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | etc. | [Engineering Intern (Fall/Winter 2026)](https://ats.rippling.com/etc/jobs/75ad65e6-f504-4ae2-adf1-587e704b2bcc) · Winter 2026 | San Francisco, CA |  | 2026-11-04 |  |
 | Cluely | [Engineering Intern](https://jobs.ashbyhq.com/cluely/89809243-a79a-4a8f-a394-8e8b12743108) | San Francisco |  | 2026-11-04 |  |
 | Roam | [Engineering Intern](https://jobs.ashbyhq.com/tryroam/59b76a77-44e5-424b-a3d5-71edf091869c) | San Francisco | $150/hour | 2026-11-04 |  |
-| The Boring Company | [Engineering Internships - Summer 2027](https://jobs.gem.com/the-boring-company/am9icG9zdDoAx-YMxkuuT5mAbSe9_Kq6) · Summer 2027 | Bastrop, TX, Las Vegas, NV, Nashville, TN |  | 2026-11-04 |  |
+| The Boring Company | [Engineering Internships - Summer 2027](https://jobs.gem.com/the-boring-company/am9icG9zdDoAx-YMxkuuT5mAbSe9_Kq6) · Summer 2027 | Nashville, TN, Las Vegas, NV, Bastrop, TX |  | 2026-11-04 |  |
 | ProSidian Consulting, LLC | [Engineering Intern / Engineering [COC0099296]](https://jobs.smartrecruiters.com/prosidianconsulting/744000077435053-engineering-intern-engineering-coc0099296-) | Charlotte, NC, us |  | 2026-11-04 |  |
 | FFE Inc. | [Engineering Co-Op](https://job-boards.greenhouse.io/ffeinc/jobs/4826621007) | Cincinnati, Ohio |  | 2026-11-04 |  |
 | LightGuide, Inc. | [Application Engineering Co-Op](https://ats.rippling.com/lightguide/jobs/37069bc9-a6ba-4841-97fb-b7d743826af0) | Wixom, MI |  | 2026-11-04 |  |
 | Fuse | [Internship](https://jobs.ashbyhq.com/Fuse/ce9c7d6d-da98-421e-bceb-d8db2c798d61) | San Leandro, California |  | 2026-11-04 | US citizens/persons only |
 | Impulse Labs | [General Application – Engineering (Full-Time + Internships)](https://jobs.ashbyhq.com/impulse/0b03563e-e0b8-4774-b3da-5a072170614f) | San Francisco |  | 2026-11-04 |  |
 | Plix | [Internship](https://jobs.gem.com/plixai/am9icG9zdDp0WmQB-as3Sz2vzB-EpHzT) | San Mateo |  | 2026-11-04 |  |
-| The Boring Company | [Engineering Internships - Winter/Spring 2027](https://jobs.gem.com/the-boring-company/am9icG9zdDq2wWK0OlUBwTl6S2lg0Wp8) · Spring 2027 | Bastrop, TX, Las Vegas, NV, Nashville, TN |  | 2026-11-04 |  |
+| The Boring Company | [Engineering Internships - Winter/Spring 2027](https://jobs.gem.com/the-boring-company/am9icG9zdDq2wWK0OlUBwTl6S2lg0Wp8) · Spring 2027 | Las Vegas, NV, Bastrop, TX, Nashville, TN |  | 2026-11-04 |  |
 | Rackner | [Computer Science Internship](https://job-boards.greenhouse.io/rackner/jobs/4323518005) | College Park, Maryland |  | 2026-11-04 |  |
 | Boxtro LLP 123 | [Support Engineer Intern](https://boxtro.breezy.hr/p/56fa5756c564-support-engineer-intern) | San Francisco |  | 2026-11-04 |  |
 | Collabera | [Engineering Intern](https://jobs.smartrecruiters.com/Collabera2/82528810-engineering-intern) | Olathe, KS, us |  | 2026-11-04 | US citizens/persons only |

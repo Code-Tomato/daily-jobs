@@ -1,11 +1,17 @@
 # Internships and co-ops: Mechanical, aerospace and manufacturing
 
-1,426 open, newest first (by the date the scraper first saw them), updated 2026-12-05. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,411 open, newest first (by the date the scraper first saw them), updated 2026-12-06. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Sierra Space | [2027 Summer Internship - Flight Support Equipment](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Flight-Support-Equipment_R26635) · Summer 2027 | Louisville, CO | $29.75 to $38.50/hour | 2026-12-06 | US citizens/persons only |
+| Sierra Space | [2027 Summer Internship - Industrial Engineering](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Industrial-Engineering_R26633-1) · Summer 2027 | Louisville, CO | $27 to $38.50/hour | 2026-12-06 | US citizens/persons only |
+| Sierra Space | [2027 Summer Internship - Manufacturing Engineering (Solar, Subsystems, Ops)](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Broomfield-CO/XMLNAME-2027-Summer-Internship---Manufacturing-Engineering--Solar--Subsystems--Ops-_R26621-2) · Summer 2027 | Broomfield, CO | $29.75 to $38.50/hour | 2026-12-06 | US citizens/persons only |
+| Sierra Space | [2027 Summer Internship - Human Spaceflight](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Human-Spaceflight_R26616-1) · Summer 2027 | Louisville, CO | $29.75 to $38.50/hour | 2026-12-06 | US citizens/persons only |
+| Sierra Space | [2027 Summer Internship - Quality Engineering](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Broomfield-CO/XMLNAME-2027-Summer-Internship---Quality-Engineering_R26626-1) · Summer 2027 | Broomfield, CO | $29.75 to $38.50/hour | 2026-12-06 | US citizens/persons only |
+| Sierra Space | [2027 Summer Internship - Manufacturing](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Madison-WI/XMLNAME-2027-Summer-Internship---Manufacturing_R26630-1) · Summer 2027 | Madison, WI | $27.05 to $38.50/hour | 2026-12-06 | US citizens/persons only |
 | City of New York | [DESIGN ENGINEER INTERN](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267046-design-engineer-intern) | Queens, NY, us |  | 2026-12-05 |  |
 | City of New York | [DESIGN ENGINEER INTERN](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267026-design-engineer-intern) | Queens, NY, us |  | 2026-12-05 |  |
 | City of New York | [DESIGN ENGINEER INTERN](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017266986-design-engineer-intern) | Queens, NY, us |  | 2026-12-05 |  |
@@ -16,7 +22,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Flora Food Group | [Engineering Intern/Apprentice](https://www.florafoodgroup.com/careers/join-flora-food-group/8973243002?gh_jid=8973243002) | New Century, KS, US |  | 2026-12-05 |  |
 | Flora Food Group | [Engineering Intern/Apprentice](https://www.florafoodgroup.com/careers/join-flora-food-group/8973235002?gh_jid=8973235002) | New Century, KS, US |  | 2026-12-05 |  |
 | Gelber Group | [Infrastructure Internship (Part-Time School Year / 2027 Graduation)](https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006) | Chicago, IL | $25/hour | 2026-12-05 |  |
-| Howard Air | [HVAC Install Apprentice/Crew Member](https://job-boards.greenhouse.io/howardair/jobs/5503123008) | Phoenix, AZ | $70,000 to $80,000 | 2026-12-05 |  |
 | Neptune Medical | [Robotics Project Management Co-op](https://job-boards.greenhouse.io/neptunemedical/jobs/4761101005) | Burlingame, California, United States | $38 to $45/hour | 2026-12-05 |  |
 | Peak Energy | [Mechanical Design Intern (Summer 2027)](https://job-boards.greenhouse.io/peakenergy/jobs/5317339007) · Summer 2027 | Burlingame, California | $35/hour | 2026-12-05 |  |
 | Rivian and Volkswagen Group Technologies | [Mechanical Lab Engineering Intern (May/June - December 2027)](https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61) | Palo Alto, California |  | 2026-12-05 |  |
@@ -50,7 +55,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BNSF Railway | [Signal Apprentice - Denver, CO](https://jobs.bnsf.com/us/en/job/96320) | Denver, CO, United States | $39.32 to $45.56/hour | 2026-12-03 |  |
 | Smiths Group | [Customer Reliability Engineer Intern (PT)](https://jobs.smartrecruiters.com/SmithsGroup2/744000164946949-customer-reliability-engineer-intern-pt-) | Baton Rouge, LA, us |  | 2026-12-03 |  |
 | Toyota Research Institute | [Robotics Intern, Tactile Sensing](https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149) | Cambridge, MA | $40 to $63/hour | 2026-12-03 |  |
-| AbbVie | [2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017196926-2027-biocmc-chemistry-manufacturing-and-control-developability-intern) | North Chicago, IL, us |  | 2026-12-03 |  |
 | AECOM | [Mechanical Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000164877759-mechanical-engineering-intern-) · Summer 2027 | Hunt Valley, MD, us |  | 2026-12-03 |  |
 | Burgess & Niple | [Mechanical Engineering Intern](https://job-boards.greenhouse.io/burgessniple/jobs/4525774009) · Summer 2027 | Roanoke, VA |  | 2026-12-03 |  |
 | Cisco | [Systems Quality Engineer II (Co-op) - United States](https://careers.cisco.com/global/en/job/2026915) | Maynard, Massachusetts, United States of America | $44,000 to $185,000 | 2026-12-03 |  |
@@ -69,7 +73,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Sila Services | [HVAC Service Apprentice](https://jobs.lever.co/sila/da8b731c-bcee-47ef-be0e-130b78406ac0) | Stoneham, MA |  | 2026-12-03 |  |
 | Woolpert | [Aviation Design Intern (Summer 2027)](https://job-boards.greenhouse.io/woolpert/jobs/4423250009) · Summer 2027 | Indianapolis, IN | $23 to $27/hour | 2026-12-03 | no visa sponsorship |
 | Tiro | [Chemical Manufacturing Technician Apprenticeship (Level 3) - Safapac](https://tiro.pinpointhq.com/en/postings/d591a8d5-8d27-4d68-aaf3-bc15490bd2dd) | Cambridgeshire, Cambridgeshire |  | 2026-12-03 |  |
-| AbbVie | [2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017174936-2027-biocmc-chemistry-manufacturing-and-control-developability-intern) | North Chicago, IL, us |  | 2026-12-02 |  |
 | City of New York | [DESIGN ENGINEER INTERN](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017179177-design-engineer-intern) | Queens, NY, us |  | 2026-12-02 |  |
 | City of New York | [DESIGN ENGINEER INTERN](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017179686-design-engineer-intern) | Queens, NY, us |  | 2026-12-02 |  |
 | Intuitive Surgical | [Manufacturing & Label Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000164669499-manufacturing-label-engineering-intern) | Sunnyvale, CA, us |  | 2026-12-02 |  |
@@ -104,7 +107,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Trimble | [Mechanical Engineering Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Mechanical-Engineering-Intern_R58158) | US - OH, Dayton | $21.39 to $26.73/hour | 2026-12-01 |  |
 | Veolia Environnement SA | [Mechanical Engineer Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164380730-mechanical-engineer-intern) | Beaumont, TX, us | $20 to $25/hour | 2026-12-01 | no visa sponsorship |
 | Visa | [Systems Engineer Intern - Summer 2027, Austin, TX](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Systems-Engineer-Intern---Summer-2027--Austin--TX_REF091124W-1) · Summer 2027 | US - Austin, TX | $39 to $46/hour | 2026-12-01 | no visa sponsorship |
-| Wabtec | [Welding Intern](https://jobs.smartrecruiters.com/Wabtec/3743990017128376-welding-intern) | Duquesne, PA, us | $20/hour | 2026-12-01 |  |
 | Waymo | [2027 Summer Intern, PhD, Generative Sensor Simulation](https://careers.withwaymo.com/jobs?gh_jid=8414710) · Summer 2027 | Mountain View, California, United States | $85/hour | 2026-12-01 |  |
 | Waymo | [2027 Summer Intern, PhD, Research, Multimodal LLM](https://careers.withwaymo.com/jobs?gh_jid=8418200) · Summer 2027 | Mountain View, CA, USA | $85/hour | 2026-12-01 |  |
 | Olsson | [Mechanical Engineering Internship - Healthcare Facilities](https://job-boards.greenhouse.io/olsson/jobs/5394243008) | Omaha, NE |  | 2026-12-01 |  |
@@ -186,7 +188,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | LLNL | [Seaborg Institute Nuclear Science and Security Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990016985966-seaborg-institute-nuclear-science-and-security-undergraduate-intern-summer-2027) · Summer 2027 | Livermore, CA, us | $23.26 to $31.62/hour | 2026-11-20 | clearance |
 | LLNL | [Seaborg Institute Nuclear Science and Security Graduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990016985836-seaborg-institute-nuclear-science-and-security-graduate-intern-summer-2027) · Summer 2027 | Livermore, CA, us |  | 2026-11-20 | clearance |
 | LLNL | [Materials Engineering Division (MED): Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990016985026-materials-engineering-division-med-undergraduate-intern-summer-2027) · Summer 2027 | Livermore, CA, us | $23.26 to $31.62/hour | 2026-11-20 | clearance |
-| LLNL | [Laser and Experimental Systems Engineering Graduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990016985006-laser-and-experimental-systems-engineering-graduate-intern-summer-2027) · Summer 2027 | Livermore, CA, us |  | 2026-11-20 | clearance |
 | Sierra Space | [2027 Summer Internship - Materials Engineering](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Materials-Engineering_R26569-1) · Summer 2027 | Centennial, CO | $31/hour | 2026-11-20 | US citizens/persons only |
 | Sierra Space | [2027 Summer Internship - Mechanical Engineering](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Mechanical-Engineering_R26564) · Summer 2027 | Centennial, CO | $31/hour | 2026-11-20 | US citizens/persons only |
 | Sierra Space | [2027 Summer Internship - Propulsion Engineering](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Propulsion-Engineering_R26565) · Summer 2027 | Centennial, CO | $31/hour | 2026-11-20 | US citizens/persons only |
@@ -198,7 +199,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Entegris | [Manufacturing Engineering Co-Op](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Chaska-MN/Manufacturing-Engineering--Co-Op_REQ-14447-1) · Spring 2027 | Chaska, MN | $20 to $30/hour | 2026-11-20 |  |
 | HPE | [HPC Mechanical Engineer Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/HPC-Mechanical-Engineer-Intern_1213418) | Chippewa Falls, Wisconsin, United States of America | $35 to $41/hour | 2026-11-20 |  |
 | LLNL | [Materials and Chemistry Institute (MaCI) Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990016984526-materials-and-chemistry-institute-maci-undergraduate-intern-summer-2027) · Summer 2027 | Livermore, CA, us | $23.26 to $31.62/hour | 2026-11-20 | clearance |
-| LLNL | [Laser and Experimental Systems Engineering Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990016984046-laser-and-experimental-systems-engineering-undergraduate-intern-summer-2027) · Summer 2027 | Livermore, CA, us | $23.26 to $31.62/hour | 2026-11-20 | clearance |
 | LLNL | [Materials and Chemistry Institute (MaCI) Graduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990016983636-materials-and-chemistry-institute-maci-graduate-intern-summer-2027) · Summer 2027 | Livermore, CA, us |  | 2026-11-20 | clearance |
 | Lucid Motors | [Intern, ADAS Systems, Summer 2027](https://lucidmotors.com/careers/search/5290790007?gh_jid=5290790007) · Summer 2027 | Newark, CA | $53 to $72/hour | 2026-11-20 |  |
 | Neptune Medical | [Robotics Product Development Engineering Co-op](https://job-boards.greenhouse.io/neptunemedical/jobs/4756286005) | Burlingame, California, United States | $38 to $45/hour | 2026-11-20 |  |
@@ -222,7 +222,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Anduril Industries | [2027 Business Systems Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5300647007?gh_jid=5300647007) · Summer 2027 | Costa Mesa, California, United States | $28 to $45/hour | 2026-11-19 | US citizens/persons only |
 | DLR Group | [Mechanical Engineering Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5486642008) · Summer 2027 | Chicago, Illinois, United States | $20 to $26/hour | 2026-11-19 | no visa sponsorship |
 | Legend Biotech US | [Research & Development Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4755562005) | Somerset, New Jersey, United States |  | 2026-11-19 |  |
-| Mission Critical Group | [2027 Summer Internship - Mechanical Engineering](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990016936456-2027-summer-internship-mechanical-engineering) · Summer 2027 | Harleysville, Pennsylvania, us |  | 2026-11-19 |  |
 | Mission Critical Group | [2027 Summer Internship - Mechanical Engineering](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990016934722-2027-summer-internship-mechanical-engineering) · Summer 2027 | Brookston, Indiana, us |  | 2026-11-19 |  |
 | USG Corporation | [Reliability - PE Coop - Non mining - May](https://careers.usg.com/jobs/8764218-reliability-pe-coop-non-mining-may) | Fort Dodge, United States |  | 2026-11-19 | no visa sponsorship |
 | Galaxy | [2027 Digital Infrastructure Intern - NYC](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250002004) | New York | $55/hour | 2026-11-19 |  |
@@ -262,7 +261,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Toyota Research Institute | [Robotics Intern, World Models, Multimodal Sensing](https://jobs.lever.co/tri/c6569529-4b6b-4229-b2c9-f97467c26cd3) | Cambridge, MA | $40 to $63/hour | 2026-11-17 |  |
 | Olsson | [Student Internship - Construction Materials Testing](https://job-boards.greenhouse.io/olsson/jobs/5473398008) | Lincoln, NE |  | 2026-11-17 |  |
 | Olsson | [Student Internship - Construction Materials Testing](https://job-boards.greenhouse.io/olsson/jobs/5473405008) | La Vista, NE; Omaha, NE |  | 2026-11-17 |  |
-| AscendArc | [Mechanical Engineer Intern](https://jobs.gem.com/ascendarc/am9icG9zdDoH-OywgzUchRZ-ixtXUP11) · Summer 2027 | Portland Metro Area, OR | $30 to $40/hour | 2026-11-16 | US citizens/persons only |
 | Constellation Energy | [Summer 2027 Nuclear Engineering Intern - Kennett Square, PA](https://jobs.constellationenergy.com/careers-home/jobs/138698) · Summer 2027 | Kennett Square, Pennsylvania |  | 2026-11-16 |  |
 | GM | [2027 Manufacturing Intern - University of Buffalo](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Lockport-New-York-United-States-of-America/XMLNAME-2027-Manufacturing-Intern---University-of-Buffalo_JR-202623880-1) · Summer 2027 | Lockport, New York, United States of America | $23/hour | 2026-11-16 | no visa sponsorship |
 | Fanatics Collectibles | [Summer 2027 Internship - Industrial Engineering Intern](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507650009) · Summer 2027 | Sunnyvale, TX, United States |  | 2026-11-16 |  |
@@ -276,7 +274,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | GM | [2027 Summer Intern - Automotive Technician](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Automotive-Technician_JR-202624129) · Summer 2027 | Milford, Michigan, United States of America |  | 2026-11-15 | no visa sponsorship |
 | Fluor | [Infrastructure Construction Intern](https://careers.fluor.com/careers/job/1099556940479) | Austin, US-TX, United States | $39,000 to $53,000 | 2026-11-15 |  |
 | Daimler Truck North America | [Manufacturing Engineering Intern - Thomas Built Bus](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/High-Point-NC-US/Manufacturing-Engineering-Intern---Thomas-Built-Bus_DT-20682) | High Point, NC US | $21 to $29/hour | 2026-11-14 |  |
-| Pyrotek | [Engineering Intern - Summer 2027](https://jobs.smartrecruiters.com/Pyrotek3/744000161567609-engineering-intern-summer-2027) · Summer 2027 | Sanborn, NY, us | $22/hour | 2026-11-14 |  |
 | Reliable Robotics | [Flight Simulation Engineering Intern (Summer 2027)](https://jobs.ashbyhq.com/reliable-robotics/0cd44e07-169f-4664-bf31-cded94b93deb) · Summer 2027 | Mountain View, CA |  | 2026-11-14 |  |
 | Reliable Robotics | [Flight Control Law Intern (Summer 2027)](https://jobs.ashbyhq.com/reliable-robotics/5f247482-543f-4b65-8b22-7b4f3a31776c) · Summer 2027 | Mountain View, CA |  | 2026-11-14 |  |
 | Reliable Robotics | [Flight Guidance Intern (Summer 2027)](https://jobs.ashbyhq.com/reliable-robotics/3df94176-256f-49be-af9a-c9a8d1d1f5e4) · Summer 2027 | Mountain View, CA |  | 2026-11-14 |  |
@@ -299,7 +296,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Entegris | [Manufacturing Engineering Intern - Summer 2027](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Aurora-IL/Manufacturing-Engineering-Intern---Summer-2027_REQ-15835-1) · Summer 2027 | Aurora, IL | $20 to $30/hour | 2026-11-13 |  |
 | Intel | [SLT Mechanical Design Intern](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/SLT-Mechanical-Design-Intern_JR0286720) | US, Oregon, Hillsboro | $89,098 to $89,102 | 2026-11-13 |  |
 | Toyota Research Institute | [Robotics Intern, Prototyping and Research Operations](https://jobs.lever.co/tri/4f1efb39-385b-4ff9-8e82-1459a6b22628) | Cambridge, MA | $40 to $63/hour | 2026-11-13 |  |
-| Wabtec | [Transducer Manufacturing Engineering Co-Op](https://jobs.smartrecruiters.com/Wabtec/3743990016822316-transducer-manufacturing-engineering-co-op) | Waltham, MA, us | $24 to $26/hour | 2026-11-13 | US citizens/persons only |
 | Southwest Research Institute | [STUDENT ASSISTANT-R&D - STUDENT SCIENTIST - Materials Chemistry](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=18-01651) · Summer 2027 | San Antonio, Texas |  | 2026-11-13 | US citizens/persons only |
 | Punchcut | [Design Engineering Intern 2027](https://punchcut.bamboohr.com/careers/65) | San Francisco, California, United States (Remote) |  | 2026-11-13 |  |
 | Impulse Space | [Manufacturing Engineering Intern (Summer 2027)](https://impulsespace.pinpointhq.com/en/postings/db2664bb-d8ef-41fb-80d6-c19ac0215a34) · Summer 2027 | Redondo Beach, California |  | 2026-11-13 | US citizens/persons only |
@@ -334,7 +330,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Formlabs | [Print Process Intern (Summer 2027)](https://careers.formlabs.com/job/8201420/apply/?gh_jid=8201420) · Summer 2027 | Somerville, MA |  | 2026-11-11 |  |
 | Formlabs | [Manufacturing Engineering Intern (Summer 2027)](https://careers.formlabs.com/job/8186604/apply/?gh_jid=8186604) · Summer 2027 | Somerville, MA |  | 2026-11-11 |  |
 | Regent | [Systems Engineering Intern (Commercial) (Summer)](https://jobs.ashbyhq.com/REGENT/2b47c43c-79ad-499f-8570-61f9107ff32c) · Summer | North Kingstown, Rhode Island, USA |  | 2026-11-10 |  |
-| AECOM | [Mechanical Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000160640529-mechanical-engineering-intern) | Roanoke, VA, us |  | 2026-11-10 | no visa sponsorship |
 | CesiumAstro | [Summer 2027 - Mechanical Engineering Internship](https://jobs.lever.co/CesiumAstro/cfcdb403-c51a-430d-a1e2-4378178714d5) · Summer 2027 | Melbourne, FL |  | 2026-11-10 | US citizens/persons only |
 | Lennox | [HVAC Service Apprentice](https://globalcareers-lennox.icims.com/jobs/57768/hvac-service-apprentice/job) | Houston, TX | $33,000 to $41,000 | 2026-11-10 |  |
 | Pivotal | [Internship, Manufacturing Engineering (Summer 2027)](https://jobs.lever.co/pivotal/9aeda482-373d-4916-82a6-180748708ac2) · Summer 2027 | Palo Alto, CA |  | 2026-11-10 | US citizens/persons only |
@@ -756,3 +751,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Specter Aerospace | [Vehicle Design Co-Op - Spring 2027](https://specteraerospace.bamboohr.com/careers/116) · Spring 2027 | Boston, Massachusetts, United States |  | 2026-11-05 | US citizens/persons only |
 | Sila Services | [HVAC Install Apprentice](https://jobs.lever.co/sila/7f381801-a4f6-45e4-9517-0b085b229622) | Geneva, NY | $32,000 to $55,000 | 2026-11-05 |  |
 | Smiths Group | [Customer Reliability Engineer Intern (PT)](https://jobs.smartrecruiters.com/SmithsGroup2/744000135011634-customer-reliability-engineer-intern-pt-) | Port Arthur, TX, us |  | 2026-11-05 |  |
+| SoloPulse | [Systems Engineering Intern](https://jobs.lever.co/solopulseco/418b3949-3b21-48f9-b7a0-1c036ca0ba51) | Peachtree Corners, GA |  | 2026-11-05 |  |
+| GSM Services | [HVAC Service Technician/Apprentice (Residential) - Entry Level 8:00 am - 5:00 pm Tuesday - Saturday](https://ats.rippling.com/gsm-jobs/jobs/e2b6982c-2d31-4f07-88cf-f0757031569c) | Gastonia, NC |  | 2026-11-05 |  |
+| Hiller Plumbing, Heating, Cooling & Electrical | [HVAC Apprentice](https://jobs.lever.co/happyhiller/27d9ec38-e04a-4cc2-bf16-b4f8f1730b44) | Nashville, TN |  | 2026-11-05 |  |
+| Sila Services | [Installation Apprentice](https://jobs.lever.co/sila/082da1a8-73f5-4af3-b74a-e5c27c34a592) | Cortland, OH | $15 to $18/hour | 2026-11-05 |  |
+| GSM Services | [HVAC (Sheet Metal) Installer - Apprentice (Commercial)](https://ats.rippling.com/gsm-jobs/jobs/6d07e897-09fb-4f9c-8f11-4ae9f29b3b05) | Gastonia, NC |  | 2026-11-05 |  |

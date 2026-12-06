@@ -1,11 +1,12 @@
 # Internships and co-ops: Healthcare
 
-3,149 open, newest first (by the date the scraper first saw them), updated 2026-12-05. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,142 open, newest first (by the date the scraper first saw them), updated 2026-12-06. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Sierra Space | [2027 Summer Internship - Environmental Health & Safety (EHS)](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Environmental-Health---Safety--EHS-_R26629) · Summer 2027 | Louisville, CO | $27 to $38.50/hour | 2026-12-06 | US citizens/persons only |
 | Unitek Learning | [Medical Assistant Career & Externship Coordinator](https://jobs.smartrecruiters.com/UnitekLearning/744000165345079-medical-assistant-career-externship-coordinator) | Hayward, CA, us | $32 to $36/hour | 2026-12-05 |  |
 | Brave Health | [Registered Clinical Social Work Intern (RCSWI) - Remote](https://jobs.ashbyhq.com/bravehealth/678a443a-dbc5-4462-94a7-40a533636c79) | Florida (Remote) |  | 2026-12-05 | no visa sponsorship |
 | Brave Health | [Registered Mental Health Counselor Intern (RMHCI) - Remote](https://jobs.ashbyhq.com/bravehealth/7bec6d19-16b9-44a6-a5f2-0adf13cbedfd) | Florida (Remote) |  | 2026-12-05 | no visa sponsorship |
@@ -212,7 +213,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Constellation Energy | [Summer 2027 Site Engineering Intern - Lusby, MD](https://jobs.constellationenergy.com/careers-home/jobs/143843) · Summer 2027 | Lusby, Maryland |  | 2026-11-21 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1111001) | 5401 LEBANON, Frisco, Texas,United States | $20 to $23.75/hour | 2026-11-21 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1028217) | 6150 N BROADWAY, Chicago, Illinois,United States | $18.50 to $20.25/hour | 2026-11-21 |  |
-| Henry Ford Health | [Respiratory Therapy Extern](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017001006-respiratory-therapy-extern) | Southfield, MI, us |  | 2026-11-21 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105222) | 18290 COLLINS AVE., Sunny Isles Beach, Florida,United States | $20.50 to $24.25/hour | 2026-11-21 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105226) | 2500 SW 22ND ST, Miami, Florida,United States | $20.50 to $24.25/hour | 2026-11-21 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105173) | 650 NW 27TH AVE, Miami, Florida,United States | $20.50 to $24.25/hour | 2026-11-21 |  |
@@ -359,7 +359,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1107461) | 3750 STATE AVENUE, Kansas City, Kansas,United States | $20.50 to $24.25/hour | 2026-11-18 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1107439) | 1914 SWIFT ST., North Kansas City, Missouri,United States | $20.50 to $24.25/hour | 2026-11-18 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1107712) | 801 LEFEVRE DR, Brookings, South Dakota,United States | $20 to $23.75/hour | 2026-11-18 |  |
-| Henry Ford Health | [Nurse Extern - Med Surg Neuro - Contingent](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990016919636--nurse-extern-med-surg-neuro-contingent-) | West Bloomfield, MI, us |  | 2026-11-18 |  |
 | Henry Ford Health | [Respiratory Therapy Extern](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990016909347-respiratory-therapy-extern) | Detroit, MI, us |  | 2026-11-18 |  |
 | Henry Ford Health | [Social Worker Intern](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990016902456-social-worker-intern) | Jackson, MI, us |  | 2026-11-18 |  |
 | Kaizo Health | [Paid Marketing Intern – Healthcare Outreach (Part-Time, Flexible Hours)](https://ats.rippling.com/kaizo-health/jobs/14216ae7-b167-4492-9d43-4fd912753835) | Rockville, MD |  | 2026-11-18 |  |
@@ -756,3 +755,4 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105805) | 701 E. REED AVE., Manitowoc, Wisconsin,United States | $30 to $42/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105201) | 5900 STATE RD 7, Lake Worth, Florida,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern - Grad](https://jobs.cvshealth.com/us/en/job/R1074370) | 825 S. CROWLEY RD.,, Crowley, Texas,United States | $23.75 to $42/hour | 2026-11-16 |  |
+| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104735) | 1128 PARK AVE., NW, Norton, Virginia,United States | $20 to $23.75/hour | 2026-11-15 |  |

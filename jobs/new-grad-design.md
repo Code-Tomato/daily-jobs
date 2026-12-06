@@ -1,6 +1,6 @@
 # New grad and entry level: Design and creative
 
-188 open, newest first (by the date the scraper first saw them), updated 2026-12-05.
+181 open, newest first (by the date the scraper first saw them), updated 2026-12-06.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -22,7 +22,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Nivagen Pharmaceuticals | [Visual Inspection and Packing Operator (1st Shift Only) 6 am -2:30 pm](https://job-boards.greenhouse.io/nivagenpharmaceuticals/jobs/5190307008) | Sacramento, CA 95834 | $18 to $25/hour | 2026-11-30 |  |
 | Nivagen Pharmaceuticals | [Visual Inspection and Packing Operator 2nd Shift Only (2PM-10:30 PM)](https://job-boards.greenhouse.io/nivagenpharmaceuticals/jobs/5079007008) | Sacramento, CA 95834 | $22 to $28/hour | 2026-11-30 |  |
 | CannonDesign | [Interior Designer - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8962298002) | Dallas, TX |  | 2026-11-29 |  |
-| Clera | [Founding Product Designer](https://jobs.ashbyhq.com/Clera/6febf09e-4703-487e-b994-477160f30d7d) | San Francisco | $150,000 to $250,000 | 2026-11-29 |  |
 | Rapt Studio | [Designer (Interior Design/Architecture)](https://jobs.lever.co/RaptStudio/ef5ab49b-6757-42fe-98d6-a3a60a35a050) | New York, NY | $50,000 to $80,000 | 2026-11-26 |  |
 | Hadley Designs | [Junior Product Illustrator](https://apply.workable.com/j/75CB36F111) | United States (remote) |  | 2026-11-25 |  |
 | Texas A&M University | [CEHD - Graphic Designer I](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/CEHD---Graphic-Designer-I_R-099151-1) | College Station, TX |  | 2026-11-25 |  |
@@ -110,13 +109,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CannonDesign | [Interior Designer - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8906456002) | Chicago, IL | $23.53 to $26.46/hour | 2026-11-04 |  |
 | Storable | [Junior Graphic Designer](https://www.storable.com/about-us/culture/careers/?gh_jid=6229546004) | Seattle, WA (hybrid) | $70,000 to $100,000 | 2026-11-04 |  |
 | Bohler | [Landscape Designer](https://jobs.gem.com/bohler-/am9icG9zdDoekGRWIxwYxewww1kdDHyi) | FL - Orlando |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
-| Nor-Cal Controls ES, LLC | [Network Designer I](https://norcalcontrols.bamboohr.com/careers/216) | El Dorado Hills, California, United States | $94,600 to $115,000 | 2026-11-04 |  |
 | Bohler | [Landscape Designer](https://jobs.gem.com/bohler-/am9icG9zdDpSYhEaiEMAjFxFDuQ2oLrK) | FL - Boca Raton |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
-| Black & McDonald Limited | [Designer Level 1](https://black-mcdonald-limited.breezy.hr/p/c8c77d90276401-designer-level-1) | San Antonio, TX |  | 2026-11-04 |  |
 | Bohler | [Landscape Designer](https://jobs.gem.com/bohler-/am9icG9zdDqzDcvPGcNba8OiCBdY3ygQ) | NC - Raleigh |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | Nominal | [Product Designer - New Grad (Summer 2027)](https://jobs.gem.com/nominal/am9icG9zdDry9kV7vE_-FGiPtGinvtOT) · Summer 2027 | New York, NY, Los Angeles, CA, Austin, TX |  | 2026-11-04 | US citizens/persons only |
 | Embedding VC | [Product Designer](https://jobs.ashbyhq.com/embedding-vc/e5cc6c69-27a2-4fe1-992e-7246c1130515) | Mountain View, CA | $120,000 to $170,000 | 2026-11-04 |  |
-| Loudr Agency | [Junior Graphic Designer](https://ats.rippling.com/loudr-agency/jobs/62d14fea-231a-4052-825e-fa1001a759ce) | Denver, CO |  | 2026-11-04 |  |
 | Sleeper | [UX Researcher I](https://jobs.ashbyhq.com/sleeper/168b7639-7759-4880-a94f-7de72607f538) | San Francisco | $75,000 to $95,000 | 2026-11-04 |  |
 | Benesch | [Railroad Grade Crossing – Designer](https://www.benesch.com/job-openings/5255944007?gh_jid=5255944007) | Remote | $36 to $40/hour | 2026-11-04 |  |
 | Atari | [Industrial Designer](https://job-boards.greenhouse.io/atariinc/jobs/5442825008) | Atari - US (Remote) |  | 2026-11-04 |  |
@@ -126,14 +122,12 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | The Quality Group | [Graphic Designer (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/4976695101) | Deutschland, remote |  | 2026-11-04 |  |
 | The Quality Group GmbH | [Graphic Designer (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/4976694101) | Deutschland, remote |  | 2026-11-04 |  |
 | Bohler | [Landscape Designer](https://jobs.gem.com/bohler-/am9icG9zdDo6hAaPKfZX1wndY9JhqRFH) | VA - Herndon |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
-| Bohler | [Landscape Designer](https://jobs.gem.com/bohler-/am9icG9zdDqnHVJqChWyxuk6igDxJohR) | GA - Atlanta |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | Careerswift | [Graphic Designer](https://jobs.ashbyhq.com/careerswift.ai/ba2c3b68-9252-4c65-9bd7-5a0033f60a95) | United States | $50,000 to $70,000 | 2026-11-04 |  |
 | The Quality Group | [Packaging Designer (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/4967676101) | Hamburg (hybrid) |  | 2026-11-04 |  |
 | The Quality Group GmbH | [Packaging Designer (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/4967675101) | Hamburg (hybrid) |  | 2026-11-04 |  |
 | Virtualitics, Inc | [Product Designer](https://jobs.lever.co/virtualitics/1a10e5a8-1127-4e6e-a7a0-56f800398d19) | Remote |  | 2026-11-04 |  |
 | Tecovas | [Junior Designer, Men's Footwear](https://job-boards.greenhouse.io/tecovas/jobs/8756968002) | Austin, TX |  | 2026-11-04 |  |
 | Abramson Labor Group | [Law and Motion Attorney](https://jobs.smartrecruiters.com/AbramsonLaborGroup/3743990014860606-law-and-motion-attorney) | Burbank, CA, us | $110,000 to $180,000 | 2026-11-04 |  |
-| Guardian Fire Services | [Fire Sprinkler Designer](https://rcm-fire.breezy.hr/p/b8d124aefc5f-fire-sprinkler-designer) | Gilbert, AZ | $80,000 to $130,000 | 2026-11-04 |  |
 | Patriot Growth Insurance Services, LLC | [Commercial Lines Producer](https://job-boards.greenhouse.io/patriotgrowthinsuranceservicesllc/jobs/4370621009) | Waterloo, IA | $55,000 to $260,000 | 2026-11-04 |  |
 | Life.Church | [Motion Designer](https://jobs.lever.co/life/8855c924-5777-45b7-8bf5-dba9c7511c52) | Edmond, OK |  | 2026-11-04 |  |
 | CannonDesign | [Designer - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8652909002) | St. Louis, MO |  | 2026-11-04 |  |
@@ -152,7 +146,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Christ Fellowship | [Audio Visual Technician](https://job-boards.greenhouse.io/christfellowship/jobs/8446553002) | Palm Beach Gardens, FL |  | 2026-11-04 |  |
 | TEGNA Inc. | [Producer](https://boards.greenhouse.io/tegnainc/jobs/5063009007?gh_jid=5063009007) | WXIA WATL-TV Atlanta |  | 2026-11-04 |  |
 | SWA Group | [Landscape Designer (1-3 Years of Professional Experience)](https://swa-group.breezy.hr/p/f58dabb8e28c-landscape-designer-1-3-years-of-professional-experience) | Houston, TX |  | 2026-11-04 |  |
-| Abramson Labor Group | [Law and Motion Attorney](https://jobs.smartrecruiters.com/AbramsonLaborGroup/3743990010201246-law-and-motion-attorney) | Burbank, CA, us | $110,000 to $180,000 | 2026-11-04 |  |
 | Abramson Labor Group | [Law and Motion Attorney](https://jobs.smartrecruiters.com/AbramsonLaborGroup/3743990009184786-law-and-motion-attorney) | Burbank, CA, us | $110,000 to $180,000 | 2026-11-04 |  |
 | SWA Group | [Entry-level Landscape Designer (1-2 years of experience)](https://swa-group.breezy.hr/p/d33352a30e9d-entry-level-landscape-designer-1-2-years-of-experience) | San Francisco, CA |  | 2026-11-04 |  |
 | McAdams | [Designer I](https://job-boards.greenhouse.io/mcadams/jobs/4702846007) | Raleigh, North Carolina, United States |  | 2026-11-04 |  |

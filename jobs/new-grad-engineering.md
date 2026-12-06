@@ -1,11 +1,15 @@
 # New grad and entry level: Other engineering
 
-444 open, newest first (by the date the scraper first saw them), updated 2026-12-05.
+444 open, newest first (by the date the scraper first saw them), updated 2026-12-06.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Clera | [Founding Engineer](https://jobs.ashbyhq.com/Clera/3b55bfba-8373-46c5-972f-1f90abe9015f) | San Francisco | $150,000 to $250,000 | 2026-12-06 | no visa sponsorship |
+| LaBella Associates | [Entry Level Distribution Engineer](https://apply.workable.com/j/CAC3CB7A42) | Rochester, New York, United States | $65,000 to $70,000 | 2026-12-06 |  |
+| Microchip | [Engineer I - Corporate Applications](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Engineer-I---Corporate-Applications_R4509-26) | AZ - Chandler |  | 2026-12-06 |  |
+| Microchip | [Engineer I- Reliability](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Engineer-I--Reliability_R4708-26) | AZ - Chandler |  | 2026-12-06 |  |
 | Bosch-HomeComfort | [Sustaining & VAVE Engineer I](https://jobs.smartrecruiters.com/Bosch-HomeComfort/744000165287265-sustaining-vave-engineer-i) | Wichita, KS, us |  | 2026-12-05 |  |
 | Eyebot | [Junior Vision Engineer](https://jobs.ashbyhq.com/eyebot/77547a64-219f-4ed1-8aad-461021514cdc) | Boston | $90,000 to $120,000 | 2026-12-05 |  |
 | Relativity Space | [NDE Trainee](https://boards.greenhouse.io/relativity/jobs/8950745002?gh_jid=8950745002) | Long Beach, California, United States | $20.21 to $30.31/hour | 2026-12-05 |  |
@@ -85,9 +89,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Lam Research | [Field Service Engineer 1](https://careers.lamresearch.com/careers/job/1099555380633) | Chandler, AZ, US |  | 2026-11-21 |  |
 | Microchip | [Engineer I - Design](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/NY---Hauppauge/Engineer-I---Design_R4658-26) | NY - Hauppauge | $70,304 to $143,000 | 2026-11-21 |  |
 | Micron | [New College Grad - ENGINEER, TD IE OPS](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---ENGINEER--TD-IE-OPS_JR117346) | Boise, ID - Main Site |  | 2026-11-21 |  |
-| SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945874002?gh_jid=8945874002) | Washington, DC | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
-| SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8941647002?gh_jid=8941647002) | Palo Alto, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945916002?gh_jid=8945916002) | Hawthorne, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
+| SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8941647002?gh_jid=8941647002) | Palo Alto, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
+| SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945874002?gh_jid=8945874002) | Washington, DC | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | UPS | [Aircraft Engineer Level 1](https://www.jobs-ups.com/us/en/job/R26042826) | LOUISVILLE, Kentucky, United States of America |  | 2026-11-21 | no visa sponsorship |
 | Equinox | [Help Desk Engineer](https://jobs.smartrecruiters.com/Equinox/744000162609569-help-desk-engineer) | New York, NY, us | $70,000 to $75,000 | 2026-11-20 |  |
 | Qualcomm | [Test Support Engineers (QGOV)](https://careers.qualcomm.com/careers/job/446722225089) | San Diego, CA, US | $35.10 to $52.60/hour | 2026-11-20 | clearance |
@@ -202,10 +206,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Continental Group Sector ContiTech | [Product and Process Industrialization Junior Engineer - Hydraulic Hose](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000155772859-product-and-process-industrialization-junior-engineer-hydraulic-hose-) | Fairlawn, Ohio, us |  | 2026-11-04 | no visa sponsorship |
 | AECOM | [Fire Protection Engineer I](https://jobs.smartrecruiters.com/AECOM2/744000155573658-fire-protection-engineer-i) | Roanoke, VA, us |  | 2026-11-04 | no visa sponsorship |
 | Resource Environmental Solutions LLC | [Engineer I](https://job-boards.greenhouse.io/res/jobs/5436300008) | Orlando, Florida, United States |  | 2026-11-04 |  |
-| Northwestern Memorial Healthcare | [Power Plant Stationary Engineer Full Time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000154741951-power-plant-stationary-engineer-full-time-days) | Palos Heights, IL, us |  | 2026-11-04 |  |
-| Northwestern Memorial Healthcare | [Power Plant Stationary Engineer Full Time Evenings](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000154741689-power-plant-stationary-engineer-full-time-evenings) | Palos Heights, IL, us |  | 2026-11-04 |  |
-| Atec, Inc. | [Drafter I (Project Based)](https://atec-inc.breezy.hr/p/9882891ee26c-drafter-i-project-based) | Sealy, TX |  | 2026-11-04 |  |
-| City of New York | [Engineer-In-Charge](https://jobs.smartrecruiters.com/CityOfNewYork/3743990015820476-engineer-in-charge) | New York City, NY, us |  | 2026-11-04 | no visa sponsorship |
+| Atec, Inc. | [Drafter I](https://atec-inc.breezy.hr/p/9882891ee26c-drafter-i) | Sealy, TX |  | 2026-11-04 |  |
 | LG Energy Solution Arizona | [Engineer I, Production](https://job-boards.greenhouse.io/lgenergyaz/jobs/5441943008) | Queen Creek, Arizona |  | 2026-11-04 |  |
 | GuidePoint Security | [Vulnerability Management Engineer (ServiceNow) - Mid-Atlantic region (Remote)](https://boards.greenhouse.io/guidepointsecurity/jobs/6212201004?gh_jid=6212201004) | Remote |  | 2026-11-04 | no visa sponsorship |
 | Westgate Resorts | [Engineering Tech I](https://jobs.smartrecruiters.com/WestgateResorts/744000152697620-engineering-tech-i) | Kissimmee, FL, us |  | 2026-11-04 |  |
@@ -230,8 +231,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Olsson | [Entry-Level Bridge Engineer](https://job-boards.greenhouse.io/olsson/jobs/5381192008) | Overland Park, KS |  | 2026-11-04 |  |
 | Vailexa | [Junior Linux System Engineer](https://job-boards.greenhouse.io/vailexa/jobs/4343768009) | Boise, Idaho |  | 2026-11-04 |  |
 | Bitmovin | [Computer Science Graduate (Engineering/CX/Solutions)](https://bitmovin.com/careers/8660599002?gh_jid=8660599002) | Denver | $45,000 to $55,000 | 2026-11-04 |  |
-| Massman Construction Co. | [New Grad Engineer (December 2026 - May 2027 Graduates)](https://jobs.gem.com/massman-construction-co-/am9icG9zdDpZmZPkoGzE5Mxy7puXNZ7x) | Home Office, Mobile, AL, New Orleans, LA, Saint Louis, MO |  | 2026-11-04 |  |
-| Westgate Resorts | [Engineering Tech I](https://jobs.smartrecruiters.com/WestgateResorts/744000136506360-engineering-tech-i) | Kissimmee, FL, us | $17/hour | 2026-11-04 |  |
+| Massman Construction Co. | [New Grad Engineer (December 2026 - May 2027 Graduates)](https://jobs.gem.com/massman-construction-co-/am9icG9zdDpZmZPkoGzE5Mxy7puXNZ7x) | New Orleans, LA, Saint Louis, MO, Home Office, Mobile, AL |  | 2026-11-04 |  |
 | Designed Conveyor Systems | [Controls Commissioning Engineer](https://job-boards.greenhouse.io/designedconveyorsystems/jobs/7776491003) | Franklin, TN or Remote |  | 2026-11-04 |  |
 | Sunsrce | [Hydraulic Engineer I](https://jobs.lever.co/sunsrce/6ca6a899-ab2e-4d67-9707-71d492c471ca) | Northborough, MA 01532 |  | 2026-11-04 |  |
 | LG Energy Solution Arizona | [Engineer I, Production](https://job-boards.greenhouse.io/lgenergyaz/jobs/5285782008) | Queen Creek, Arizona |  | 2026-11-04 |  |

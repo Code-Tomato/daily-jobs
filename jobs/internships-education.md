@@ -1,6 +1,6 @@
 # Internships and co-ops: Education
 
-68 open, newest first (by the date the scraper first saw them), updated 2026-12-05.
+64 open, newest first (by the date the scraper first saw them), updated 2026-12-06.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -47,13 +47,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Motorola Solutions | [Global Education Intern (Summer 2027 Internship)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Global-Education-Intern--Summer-2027-Internship-_R70403) · Summer 2027 | Chicago, IL |  | 2026-11-04 |  |
 | UCAR / NCAR | [2027 CISL Outreach, Development & Education Intern (CODE)](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-CISL-Outreach--Development---Education-Intern--CODE-_REQ-2026-229-1) · Summer 2027 | Boulder, CO | $28.32/hour | 2026-11-04 | no visa sponsorship |
 | REXEL | [High School Co-op](https://jobs.smartrecruiters.com/REXEL1/744000159204609-high-school-co-op) | East Providence, RI, us | $16.50/hour | 2026-11-04 |  |
-| Uncommon Schools | [High School Apprentice Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000159246487-high-school-apprentice-teacher) | Brooklyn, New York, us | $60,000 | 2026-11-04 |  |
 | Anduril Industries | [2027 Library Science Intern](https://boards.greenhouse.io/andurilindustries/jobs/5278662007?gh_jid=5278662007) · Summer 2027 | Santa Ana, California, United States | $24 to $40/hour | 2026-11-04 | US citizens/persons only |
-| Uncommon Schools | [Apprentice Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000156887509-apprentice-teacher) | Rochester, New York, us | $45,000 | 2026-11-04 |  |
 | Seaway Valley Prevention Council | [Prevention Intern](https://svpc.bamboohr.com/careers/83) | Ogdensburg, New York, United States |  | 2026-11-04 |  |
 | LLNL | [Predictive Science Academic Alliance Program IV Student Intern (PSAAP IV)](https://jobs.smartrecruiters.com/LLNL/3743990016225626-predictive-science-academic-alliance-program-iv-student-intern-psaap-iv-) | Livermore, CA, us |  | 2026-11-04 | clearance |
 | Alaska Wildlife Conservation Center | [Naturalist- Internship](https://awcc.bamboohr.com/careers/89) | Girdwood, Alaska, United States |  | 2026-11-04 |  |
-| Uncommon Schools | [Apprentice Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000155314910-apprentice-teacher) | Newark, New Jersey, us | $59,000 | 2026-11-04 |  |
 | Seattle Sounders FC & Seattle Reign FC | [2027 Athletic Training Internship (Educational) - Sounders FC](https://job-boards.greenhouse.io/seattlesoundersfc/jobs/4741536005) · Spring 2027 | Renton, WA |  | 2026-11-04 |  |
 | Seattle Sounders FC & Seattle Reign FC | [2027 Performance Internship (Educational) - Sounders FC](https://job-boards.greenhouse.io/seattlesoundersfc/jobs/4741544005) | Renton, WA |  | 2026-11-04 | no visa sponsorship |
 | Clinton Foundation | [2027 Spring Education Programs Intern (onsite)](https://www.clintonfoundation.org/careers/apply/?gh_jid=8004025003) · Spring 2027 | Little Rock, Arkansas |  | 2026-11-04 |  |
@@ -62,7 +59,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Advocates for Children - Interns and Volunteers | [Summer Law Student Intern Program in Education Advocacy](https://job-boards.greenhouse.io/afcvolunteers/jobs/5213859007) · Summer | New York, NY (hybrid) |  | 2026-11-04 |  |
 | Essex District Attorney's Office | [Law School Internship](https://ecdao.bamboohr.com/careers/33) | Salem, Massachusetts, United States |  | 2026-11-04 |  |
 | Potomac Institute for Policy Studies | [Potomac Institute Internship Program (Spring Semester Due Date: November 10, 2026)](https://potomacinstitute.bamboohr.com/careers/31) · Spring | Arlington, Virginia, United States |  | 2026-11-04 | US citizens/persons only |
-| The Wonderful Company | [Wonderful College Scholar Summer Internship, CSR Preschool](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000106143724-wonderful-college-scholar-summer-internship-csr-preschool) · Summer | Lost Hills, CA, us | $18.50/hour | 2026-11-04 |  |
 | The Menta Education Group | [Teacher Internship -Paid](https://jobs.lever.co/menta/aaea5987-985d-44ed-b83c-bf5625ae007f) | Phoenix, AZ - South of Airport |  | 2026-11-04 |  |
 | The Aparecio Foundation, NFP | [Volunteer / Intern High School Mentor Liaison](https://jobs.smartrecruiters.com/TheAparecioFoundationNFP/743999659123361-volunteer-intern-high-school-mentor-liaison) | Chicago, IL, us |  | 2026-11-04 |  |
 | The Aparecio Foundation, NFP | [Arts & Culture Curriculum Intern/Volunteer](https://jobs.smartrecruiters.com/TheAparecioFoundationNFP/86096847-arts-culture-curriculum-intern-volunteer) | Chicago, IL, us |  | 2026-11-04 |  |

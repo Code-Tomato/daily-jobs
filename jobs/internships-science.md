@@ -1,6 +1,6 @@
 # Internships and co-ops: Science and research
 
-142 open, newest first (by the date the scraper first saw them), updated 2026-12-05.
+135 open, newest first (by the date the scraper first saw them), updated 2026-12-06.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -14,7 +14,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Western Digital | [Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer](https://jobs.smartrecruiters.com/WesternDigital/744000165094193-summer-2027-intern-material-scientist-thin-film-processes-engineer) · Summer 2027 | Fremont, CA, us |  | 2026-12-04 |  |
 | Cell Signaling Technology | [Automation Internship](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731465006) | DANVERS, MA |  | 2026-12-04 |  |
 | AbbVie | [2027 Genomic Medicine Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017201316-2027-genomic-medicine-intern-phd-) | North Chicago, IL, us |  | 2026-12-03 |  |
-| AbbVie | [2027 AIMS Biologics Analytical Research & Development Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017196804-2027-aims-biologics-analytical-research-development-intern) | North Chicago, IL, us |  | 2026-12-03 |  |
 | AbbVie | [2027 Clinical Pharmacology Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017185270-2027-clinical-pharmacology-intern-phd-) | North Chicago, IL, us |  | 2026-12-03 |  |
 | Cedars-Sinai | [Research Intern, Koltsova Lab](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22473) | Los Angeles, CA, United States |  | 2026-12-03 |  |
 | Trace3 | [Innovation Research & Development Lab Intern](https://job-boards.greenhouse.io/trace3/jobs/8306880?gh_jid=8306880) | Houston, TX | $18 to $27/hour | 2026-12-03 |  |
@@ -32,19 +31,16 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Flagship Pioneering Co-Op Program | [Flagship Pioneering: Formulations Research Associate Co-Op](https://job-boards.greenhouse.io/fspco-op012325/jobs/8948210002) | Cambridge, MA USA | $25 to $35/hour | 2026-11-24 |  |
 | Cell Signaling Technology | [Lab Internship](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4730880006) | DANVERS, MA |  | 2026-11-24 | no visa sponsorship |
 | Capable Labs | [Chemistry Intern](https://jobs.ashbyhq.com/Capable/845ee46b-33f0-45fe-abcd-aee369f512b1) | San Francisco |  | 2026-11-21 |  |
-| AbbVie | [2027 Clinical Pharmacology Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990016996766-2027-clinical-pharmacology-intern-phd-) | North Chicago, IL, us |  | 2026-11-21 |  |
 | JPMorgan Chase | [2027 Applied Research Associate - Summer Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809359) · Summer | New York, NY, United States |  | 2026-11-21 |  |
 | NVIDIA | [Technical Marketing Engineering Intern, Digital Biology and Scientific Computing - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--Digital-Biology-and-Scientific-Computing---Summer-2027_JR2029793) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-21 |  |
 | Focused | [Working Student – Laser Lab & Cleanroom Operations (f/m/d)](https://jobs.ashbyhq.com/focused/5795f547-b39c-43ef-81cc-9e8301821b56) | Darmstadt, DE |  | 2026-11-20 |  |
 | Amgen | [Grad Intern – Biophysical Assay Technology Development (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Grad-Intern---Biophysical-Assay-Technology-Development--Summer-2027-_R-261996) · Summer 2027 | US - California - South San Francisco | $35.34 to $41.20/hour | 2026-11-20 |  |
 | Analog Devices | [Biomedical Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Biomedical-Engineering-Intern_R267570) · Summer 2027 | US, MA, Wilmington | $22 to $41/hour | 2026-11-20 |  |
-| Eurofins | [Laboratory Technician, Intern](https://jobs.smartrecruiters.com/Eurofins/744000162590669-laboratory-technician-intern) | San Diego, CA, us | $20/hour | 2026-11-20 |  |
 | Nike | [NIKE Inc. Nike Sports Research Lab, Innovation, Researcher Graduate Internship](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/NIKE-Inc-Nike-Sports-Research-Lab--Innovation--Researcher-Graduate-Internship_R-97644) | Beaverton, Oregon |  | 2026-11-20 |  |
 | Stand Together | [KIP Spring 2027 - Education Entrepreneurship Lab Intern - Foundation for Economic Education](https://jobs.lever.co/standtogether/86ebdcec-ebf6-4a32-96bb-9a0ee0f75bbe) · Spring 2027 | Georgia |  | 2026-11-20 |  |
 | EFI Foundation | [Research Intern or Research Fellow, Spring 2027](https://efifoundation.bamboohr.com/careers/43) · Spring 2027 | Washington, District of Columbia, United States (hybrid) | $20 to $27/hour | 2026-11-19 |  |
 | Cresilon, Inc. | [Summer Biotechnology Internship 2027](https://apply.workable.com/j/744A9866BA) · Summer | Brooklyn, New York, United States | $30/hour | 2026-11-18 |  |
 | Amgen | [Grad Intern – Lead Discovery Lab (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Grad-Intern---Lead-Discovery-Lab--Summer-2027-_R-261941) · Summer 2027 | US - California - South San Francisco | $35.34 to $41.20/hour | 2026-11-18 |  |
-| Eurofins | [Biochemistry Intern](https://jobs.smartrecruiters.com/Eurofins/744000161568740-biochemistry-intern) | Lancaster, PA, us |  | 2026-11-14 |  |
 | Intuitive Surgical | [Clinical Research Intern](https://jobs.smartrecruiters.com/Intuitive/744000161532709-clinical-research-intern) | Sunnyvale, CA, us |  | 2026-11-14 |  |
 | National Laboratory of the Rockies (NREL) | [Undergraduate/Graduate Internship – Biochemistry/Molecular Biology/Fermentation](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergraduate-Graduate-Internship---Biochemistry-Molecular-Biology-Fermentation_R14619) | Golden, CO | $39,600 to $63,400 | 2026-11-14 |  |
 | Entegris | [Research Associate Intern - Summer 2027](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Aurora-IL/Research-Associate-Intern---Summer-2027_REQ-15864) · Summer 2027 | Aurora, IL | $20 to $30/hour | 2026-11-13 |  |
@@ -56,8 +52,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Entegris | [Organic Scientist Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Organic-Scientist-Intern_REQ-15872) · Summer 2027 | Billerica, MA | $20 to $30/hour | 2026-11-11 |  |
 | Entegris | [Metrology Scientist Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Metrology-Scientist-Intern_REQ-15874) · Summer 2027 | Billerica, MA | $20 to $30/hour | 2026-11-11 |  |
 | Entegris | [Analytical/Metrology Scientist Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Analytical-Metrology-Scientist-Intern_REQ-15873) · Summer 2027 | Billerica, MA | $20 to $30/hour | 2026-11-11 |  |
-| Veolia Environnement SA | [R&D Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000160935124-r-d-intern) | Trevose, PA, us |  | 2026-11-11 |  |
-| Veolia Environnement SA | [R&D Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000160934782-r-d-intern) | Trevose, PA, us |  | 2026-11-11 |  |
 | University of Pikeville | [WS - STEM Undergraduate Research Fellowship (SURF) Level 3 & 4 - IWS](https://upike.bamboohr.com/careers/606) | Pikeville, Kentucky, United States | $10.50/hour | 2026-11-11 |  |
 | Amgen | [Grad Intern - Pathology Lab](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Grad-Intern---Pathology-Lab_R-260467) | US - California - South San Francisco | $35.34 to $41.20/hour | 2026-11-10 |  |
 | Panasonic North America | [Intern – Ranken Lab Technician](https://careers.na.panasonic.com/careers-home/jobs/52334) | Bridgeton, Missouri |  | 2026-11-10 |  |
@@ -92,7 +86,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | AbbVie | [2027 Biologics Analytical Development Co-Op (July-Dec)](https://jobs.smartrecruiters.com/AbbVie/3743990016415256-2027-biologics-analytical-development-co-op-july-dec-) | Waltham, MA, us |  | 2026-11-04 |  |
 | BillionToOne | [Research Associate Intern](https://job-boards.greenhouse.io/billiontoone/jobs/4747865005) · Fall 2027 | Menlo Park, CA | $25/hour | 2026-11-04 |  |
 | Syngenta Group | [Digital Genomics Prediction Intern](https://jobs.smartrecruiters.com/SyngentaGroup/744000156883109-digital-genomics-prediction-intern) | Durham, North Carolina, us | $20 to $45/hour | 2026-11-04 |  |
-| AECOM | [Intern Geologist](https://jobs.smartrecruiters.com/AECOM2/744000155857249-intern-geologist) | Arlington, VA, us |  | 2026-11-04 | US citizens/persons only |
 | Flagship Pioneering Co-Op Program | [Apriori Bio, Inc.: Translational Immunology Co-Op](https://job-boards.greenhouse.io/fspco-op012325/jobs/8882282002) | Cambridge, MA USA | $25 to $35/hour | 2026-11-04 |  |
 | SGS | [Microbiology Intern (8 Month Contract)](https://jobs.smartrecruiters.com/SGS/744000153516116-microbiology-intern-8-month-contract-) | Fairfield, NJ, us | $17/hour | 2026-11-04 |  |
 | Flagship Pioneering Co-Op Program | [Metaphore: Antibody Discovery and Molecular Biology Co-Op](https://job-boards.greenhouse.io/fspco-op012325/jobs/8851766002) | Cambridge, MA USA | $25 to $35/hour | 2026-11-04 |  |
