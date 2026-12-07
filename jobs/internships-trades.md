@@ -1,11 +1,24 @@
 # Internships and co-ops: Skilled trades, service and retail
 
-611 open, newest first (by the date the scraper first saw them), updated 2026-12-06.
+617 open, newest first (by the date the scraper first saw them), updated 2026-12-07.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Backbone Fiber | [Apprentice Install Technician](https://backbonefiber.bamboohr.com/careers/47) | Berthoud, Colorado, United States |  | 2026-12-07 |  |
+| FSS Technologies | [Apprentice Inspector (Fire Alarm & Sprinkler)](https://fsstechnologies.bamboohr.com/careers/224) | Waukegan, Illinois, United States (Remote) | $20 to $25/hour | 2026-12-07 |  |
+| FSS Technologies | [Apprentice Inspector (Fire Alarm & Sprinkler)](https://fsstechnologies.bamboohr.com/careers/225) | Lake Zurich, Illinois, United States (Remote) | $20 to $25/hour | 2026-12-07 |  |
+| FSS Technologies | [Apprentice Inspector (Fire Alarm & Sprinkler)](https://fsstechnologies.bamboohr.com/careers/226) | Arlington Heights, Illinois, United States | $20 to $25/hour | 2026-12-07 |  |
+| FSS Technologies | [Apprentice Inspector (Fire Alarm & Sprinkler)](https://fsstechnologies.bamboohr.com/careers/210) | Ypsilanti, Michigan, United States | $20 to $25/hour | 2026-12-07 |  |
+| FSS Technologies | [Apprentice Inspector (Fire Alarm & Sprinkler)](https://fsstechnologies.bamboohr.com/careers/222) | Canton, Michigan, United States (Remote) | $20 to $25/hour | 2026-12-07 |  |
+| FSS Technologies | [Apprentice Inspector (Fire Alarm & Sprinkler)](https://fsstechnologies.bamboohr.com/careers/223) | Detroit, Michigan, United States (Remote) | $20 to $25/hour | 2026-12-07 |  |
+| FSS Technologies | [Apprentice Inspector (Fire Alarm & Sprinkler)](https://fsstechnologies.bamboohr.com/careers/227) | White Bear Lake, Minnesota, United States | $20 to $25/hour | 2026-12-07 |  |
+| FSS Technologies | [Apprentice Inspector (Fire Alarm & Sprinkler)](https://fsstechnologies.bamboohr.com/careers/228) | Brainerd, Minnesota, United States (Remote) | $20 to $25/hour | 2026-12-07 |  |
+| FSS Technologies | [Apprentice Fire Sprinkler Technician](https://fsstechnologies.bamboohr.com/careers/201) | Ypsilanti, Michigan, United States | $18 to $23/hour | 2026-12-07 |  |
+| FSS Technologies | [Apprentice Fire Radio Technician](https://fsstechnologies.bamboohr.com/careers/208) | Arlington Heights, Illinois, United States | $18 to $22/hour | 2026-12-07 |  |
+| FSS Technologies | [Apprentice - Install Technician - Fire Systems](https://fsstechnologies.bamboohr.com/careers/209) | Mishawaka, Indiana, United States | $18 to $25/hour | 2026-12-07 |  |
+| FSS Technologies | [Apprentice Fire Sprinkler Technician](https://fsstechnologies.bamboohr.com/careers/213) | Dell Rapids, South Dakota, United States | $18 to $23/hour | 2026-12-07 |  |
 | Chipotle | [Apprentice Hourly](https://chipotle.wd5.myworkdayjobs.com/ChipotleCareers/job/3393---Oakleaf/Apprentice-Hourly_JR-2026-01515726) | 3393 - Oakleaf |  | 2026-12-06 |  |
 | Chipotle | [Apprentice](https://chipotle.wd5.myworkdayjobs.com/ChipotleCareers/job/2010---Kingston/Apprentice_JR-2026-01515427) | 2010 - Kingston | $20.10 to $22.35/hour | 2026-12-06 |  |
 | Black & Veatch | [Engineering Technician Intern](https://careers.bv.com/job/Overland-Park-Engineering-Technician-Intern-KS-66062/1434063933/) | Greenwood Village, CO, US | $14.16 to $31.02/hour | 2026-12-05 |  |
@@ -85,7 +98,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | AEP | [Lineman Intern](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Chickasha-OK/Lineman-Intern_R21443) | Chickasha, OK |  | 2026-11-25 |  |
 | Kroger | [Spring 2027 Corporate Food Technology Intern](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/256220) · Spring 2027 | Cincinnati, OH, United States |  | 2026-11-25 |  |
 | M Booth | [Winter Intern, FAM (Food, Fitness and More)](https://job-boards.greenhouse.io/mbooth/jobs/8961327002) · Winter 2027 | New York, NY | $17/hour | 2026-11-25 |  |
-| Skilled Trades Partners | [Licensed/Apprentice - Sheetmetal Worker](https://skilled-trades-partners.breezy.hr/p/82ef705f5319-licensed-apprentice-sheetmetal-worker) | Fall River, MA | $20 to $40/hour | 2026-11-25 |  |
 | WM (Waste Management) | [Apprentice, Driver, Residential](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356328) | Rochester, NY, United States | $21.75/hour | 2026-11-25 |  |
 | Xcel Energy | [Gas Technician Apprentice - Hudson, WI](https://xcelenergy.wd1.myworkdayjobs.com/External/job/Hudson-WI-54016/Gas-Technician-Apprentice---Hudson--WI_JR117632-1) | Hudson, WI, 54016 | $31.52 to $52.53/hour | 2026-11-25 |  |
 | Yellowstone Local | [Apprentice Plumber](https://jobs.yellowstonelocal.com/o/apprentice-plumber-25) | Northbrook, IL, US | $20/hour | 2026-11-25 |  |
@@ -165,7 +177,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Intel | [Facilities Water Treatment Technician Intern](https://intel.wd1.myworkdayjobs.com/External/job/US-New-Mexico-Albuquerque/Facilities-Water-Treatment-Technician-Intern_JR0287403) | US, New Mexico, Albuquerque | $62,098 to $62,102 | 2026-11-11 |  |
 | PNE | [Apprentice Electrician](https://pneco.bamboohr.com/careers/395) | Vancouver, Washington, United States |  | 2026-11-11 |  |
 | Renesas | [Intern- Equipment Maintenance Technician](https://jobs.smartrecruiters.com/RenesasElectronics/744000160961609-intern-equipment-maintenance-technician) | Palm Bay, Florida, us |  | 2026-11-11 | US citizens/persons only |
-| SoGood Plumbing, Heating, & Air | [Plumber's Apprentice](https://southerngoodman.bamboohr.com/careers/38) | Powhatan, Virginia, United States |  | 2026-11-11 |  |
 | University of Chicago | [Apprentice Electrician](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Apprentice-Electrician_JR35615) | Chicago, IL | $30.45/hour | 2026-11-11 |  |
 | Entergy | [Apprentice 1st Year - Journeyman Lineman 1](https://jobs.entergy.com/job/Broussard-Apprentice-1st-Year-Journeyman-Lineman-1-Loui/1449372100/) | Broussard, Louisiana, United States |  | 2026-11-11 |  |
 | Palmetto Propane | [Propane Service Technician Apprentice - Moncks Corner](https://palmettopropane.bamboohr.com/careers/243) | Moncks Corner, South Carolina, United States |  | 2026-11-10 |  |
@@ -214,15 +225,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Entergy | [Substation Apprentice](https://jobs.entergy.com/job/Flora-Substation-Apprentice-Miss/1448184900/) | Flora, Mississippi, United States |  | 2026-11-06 | no visa sponsorship |
 | Skyworks | [Product Development - Assembly and Tuning Summer/Fall Co-Op (June-Dec '27)](https://careers.skyworksinc.com/job/Newbury-Park-Product-Development-Assembly-and-Tuning-SummerFall-Co-Op-%28June-Dec-'27%29-CA-91320/1448446300/) · Summer | Newbury Park, CA, US | $23 to $49/hour | 2026-11-06 |  |
 | JGM | [Shop Apprentice- multiple openings](https://jgmusa.bamboohr.com/careers/336) | Sinking Spring, Pennsylvania, United States | $20 to $150/hour | 2026-11-05 |  |
-| PNE | [Apprentice Electrician](https://pneco.bamboohr.com/careers/382) | Longview, Washington, United States |  | 2026-11-05 |  |
 | Sonic Automotive | [Powersports Apprentice Technician - Team Mancuso Powersports North](https://jobs.smartrecruiters.com/SonicAutomotive/744000159742824-powersports-apprentice-technician-team-mancuso-powersports-north) | Houston, TX, us | $20/hour | 2026-11-05 |  |
 | Yellowstone Local | [Apprentice Electrician](https://jobs.yellowstonelocal.com/o/apprentice-electrician-237) | Murray, UT, US | $25 to $40/hour | 2026-11-05 |  |
-| Seaside Plumbing | [Plumbing Apprentice](https://seasideplumbing.bamboohr.com/careers/302) | Bishopville, Maryland, United States | $18 to $20/hour | 2026-11-05 |  |
 | Super Service Today | [Apprentice Plumber](https://superservicetoday.bamboohr.com/careers/106) | Danvers, Massachusetts, United States |  | 2026-11-05 |  |
 | Sugar Hollow Solar | [SHS Apprenticeship Application for Enrollment](https://sugarhollowsolar.bamboohr.com/careers/51) | Asheville, North Carolina, United States |  | 2026-11-05 |  |
-| Skilled Trades Partners | [Industrial Licensed and Apprentice Pipefitters](https://skilled-trades-partners.breezy.hr/p/122022e9e837-industrial-licensed-and-apprentice-pipefitters) | Gloucester, MA | $50/hour | 2026-11-05 |  |
 | Midwestern Mechanical | [Plumbing Apprentice - 1st & 2nd Year](https://mwmech.bamboohr.com/careers/174) | Sioux City, Iowa, United States |  | 2026-11-05 |  |
-| Bandera Electric Cooperative | [Electric Distribution System Operator Apprentice](https://banderaelectric.bamboohr.com/careers/208) | Boerne, Texas, United States |  | 2026-11-05 |  |
 | GSM Services | [RoofSHIELD Service Technician- Apprentice (Commercial)](https://ats.rippling.com/gsm-jobs/jobs/ce9da87a-0d63-40a7-894f-2329338ae281) | Gastonia, NC |  | 2026-11-05 |  |
 | Sila Services | [Apprentice Plumber](https://jobs.lever.co/sila/f8597002-835f-4293-b59e-a0f77cf1df90) | Rocky Mount, VA | $16 to $18/hour | 2026-11-05 |  |
 | RT Services | [Plumbing Apprentice/Technician](https://rtservices.bamboohr.com/careers/43) | Williamsport, Maryland, United States |  | 2026-11-05 |  |
@@ -606,7 +613,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Entergy | [Substation Apprentice - Technician](https://jobs.entergy.com/job/Scott-Substation-Apprentice-Technician-Loui/1425171600/) | Scott, Louisiana, United States |  | 2026-10-20 | no visa sponsorship |
 | Entergy | [Substation Apprentice 3rd Yr - T](https://jobs.entergy.com/job/Beaumont-Substation-Apprentice-3rd-Yr-T-Texa/1430551400/) | Beaumont, Texas, United States |  | 2026-10-20 |  |
 | Impulse Space | [Information Technology Intern, Service Delivery (Summer 2027)](https://impulsespace.pinpointhq.com/en/postings/6ca1131c-5fc0-4f79-ade9-245d225f0f8e) · Summer 2027 | Redondo Beach, California |  | 2026-10-20 | US citizens/persons only |
-| Skyworks | [Assembly/Tuning Co-Op (Winter/Spring 2027)](https://careers.skyworksinc.com/job/San-Jose-AssemblyTuning-Co-Op-%28WinterSpring-2027%29-CA-95134/1419262500/) · Spring 2027 | San Jose, CA, US | $23 to $49/hour | 2026-10-20 |  |
 | Skyworks | [Product Development Assembly/Tuning Co-Op (Summer/Fall 2027)](https://careers.skyworksinc.com/job/San-Jose-Product-Development-AssemblyTuning-Co-Op-%28SummerFall-2027%29-CA-95134/1420023100/) · Fall 2027 | San Jose, CA, US | $23 to $49/hour | 2026-10-20 |  |
 | Micron | [Intern - Fab Equipment Maintenance Technician](https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/Intern---Fab-Equipment-Maintenance-Technician_JR114722) · Summer 2027 | Manassas, VA - Fab 6 | $24.45/hour | 2026-10-19 |  |
 | Micron | [Intern- Technician, Process](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/Intern--Technician--Process_JR112005) · Summer 2027 | Boise, ID - ID1 |  | 2026-10-19 |  |

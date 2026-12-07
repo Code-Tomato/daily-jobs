@@ -1,11 +1,16 @@
 # New grad and entry level: Design and creative
 
-181 open, newest first (by the date the scraper first saw them), updated 2026-12-06.
+184 open, newest first (by the date the scraper first saw them), updated 2026-12-07.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Clera | [Founding Product Designer](https://jobs.ashbyhq.com/Clera/ba583aa3-aad9-4878-b25d-799b673f5b2d) | San Francisco | $150,000 to $250,000 | 2026-12-07 |  |
+| Quarks Tech | [Junior Creative Motion Designer (Part-time)](https://jobs.ashbyhq.com/quarks-tech/e59ce78f-5223-46b3-9749-670a8652fec9) | Remote |  | 2026-12-07 |  |
+| Snappy Kraken | [Junior Web Designer](https://ats.rippling.com/snappy-kraken-careers/jobs/505e01a7-11e1-46b0-b540-c2147a944754) | Remote (United States) | $45,000 to $50,000 | 2026-12-07 |  |
+| Aspen Custom Electronics, Inc. | [Audio Visual Technician](https://ats.rippling.com/aspen-custom-electronics-inc/jobs/5304e548-0e2d-4f01-99d3-69dff4693e9f) | Remote (Oklahoma City, Oklahoma, US) |  | 2026-12-07 |  |
+| Saronic | [3D Generalist / Visualization Designer](https://jobs.ashbyhq.com/saronic/0783226b-e1bf-4723-a1e5-6d6317f65546) | Austin, TX |  | 2026-12-07 | US citizens/persons only |
 | Lam Research | [Technical Game Designer 1](https://careers.lamresearch.com/careers/job/1099557480223) | Fremont, CA, US | $84,000 to $136,500 | 2026-12-05 |  |
 | Sony Interactive Entertainment | [UX Designer, Payments and Commerce](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6237585004) | United States, San Diego, CA | $129,600 to $194,400 | 2026-12-05 |  |
 | CompTech Computer Technologies | [Technical Illustrator, Jr.](https://job-boards.greenhouse.io/comptechcomputertechnologies/jobs/5501923008) | Warner Robins, GA |  | 2026-12-04 | clearance |
@@ -24,6 +29,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CannonDesign | [Interior Designer - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8962298002) | Dallas, TX |  | 2026-11-29 |  |
 | Rapt Studio | [Designer (Interior Design/Architecture)](https://jobs.lever.co/RaptStudio/ef5ab49b-6757-42fe-98d6-a3a60a35a050) | New York, NY | $50,000 to $80,000 | 2026-11-26 |  |
 | Hadley Designs | [Junior Product Illustrator](https://apply.workable.com/j/75CB36F111) | United States (remote) |  | 2026-11-25 |  |
+| Ore Designs, Inc | [Jr. Graphic Designer](https://oredesigns.bamboohr.com/careers/370) | Woods Cross, Utah, United States | $20 to $24/hour | 2026-11-25 |  |
 | Texas A&M University | [CEHD - Graphic Designer I](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/CEHD---Graphic-Designer-I_R-099151-1) | College Station, TX |  | 2026-11-25 |  |
 | AECOM | [Entry-Level Architecture Designer](https://jobs.smartrecruiters.com/AECOM2/744000163519669-entry-level-architecture-designer) | North Charleston, SC, us |  | 2026-11-25 | no visa sponsorship, US citizens/persons only |
 | Farmers District 40 | [Agent in Training](https://jobs.ashbyhq.com/farmersd40/dbfd6646-c837-4add-bf74-0f040cc8a1a9) | Ben Smith Agency - Culver City | $17 to $24/hour | 2026-11-25 |  |
@@ -69,7 +75,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | OHM Advisors | [Plumbing Designer](https://apply.workable.com/j/879A49B21C) | St. Petersburg, Florida, United States |  | 2026-11-07 |  |
 | RTM Business Group | [Junior Producer](https://apply.workable.com/j/C95C318714) | Georgia, United States (hybrid) | $50,000 to $70,000 | 2026-11-07 |  |
 | F. Schumacher & Co. | [Junior Graphic Designer](https://job-boards.greenhouse.io/fschumacherco/jobs/5474520008) | New York, NY | $55,000 to $60,000 | 2026-11-06 |  |
-| Saronic Technologies | [3D Generalist / Visualization Designer](https://jobs.ashbyhq.com/saronic/0783226b-e1bf-4723-a1e5-6d6317f65546) | Austin, TX |  | 2026-11-06 | US citizens/persons only |
 | ConsumerAffairs | [Video Producer](https://apply.workable.com/j/45BACC36FD) | Tulsa, Oklahoma, United States |  | 2026-11-06 |  |
 | JCC Greater Boston | [Photographer, Camp Kaleidoscope, Summer Day Camp](https://apply.workable.com/j/6E3AF45FD6) | Newton, Massachusetts, United States | $18/hour | 2026-11-06 |  |
 | JCC Greater Boston | [Videographer, Camp Kaleidoscope, Summer Day Camp](https://apply.workable.com/j/28EEDAEC3D) | Newton, Massachusetts, United States | $20/hour | 2026-11-06 |  |
@@ -80,7 +85,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Hive | [UI / UX Designer](https://jobs.lever.co/hive/b0c66b0f-6f18-443c-818a-8633c356163e) | San Francisco | $60,000 to $100,000 | 2026-11-05 |  |
 | NewSpring Church | [KidSpring Designer-Illustrator](https://newspring.bamboohr.com/careers/97) | Anderson, South Carolina, United States |  | 2026-11-05 |  |
 | EBizCharge | [Graphic Designer I](https://ats.rippling.com/ebizcharge/jobs/7413e1ae-6d98-4a26-b478-e1bc2f67ba82) | Irvine, CA |  | 2026-11-05 |  |
-| Elyon International | [Producer Services Specialist-Remote](https://elyoninternational.bamboohr.com/careers/1085) | Portland, Oregon, United States (Remote) |  | 2026-11-05 |  |
 | WRJ Design Associates, LTD | [Interior Designer (Salt Lake City)](https://wrjdesign.bamboohr.com/careers/123) | Salt Lake City, Utah, United States |  | 2026-11-05 |  |
 | WRJ Design Associates, LTD | [Interior Designer (Jackson Hole)](https://wrjdesign.bamboohr.com/careers/124) | Jackson, Wyoming, United States |  | 2026-11-05 |  |
 | TheLab | [Freelance Designer](https://thelabnyc.bamboohr.com/careers/249) | NY, New York, United States |  | 2026-11-05 |  |
@@ -98,7 +102,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Parnall Law | [Junior Graphic Designer](https://jobs.lever.co/parnalllaw/2216d3be-b35a-4d68-b203-4293fe0da153) | Albuquerque, NM | $15 to $16/hour | 2026-11-05 |  |
 | Infinite Views LLC | [Real Estate Creative Specialist (Phoenix, AZ)](https://infiniteviewsllc.bamboohr.com/careers/42) | Tempe, Arizona, United States (remote) |  | 2026-11-05 |  |
 | Aerial Canvas | [Creative Specialist - Contractor (Sacramento)](https://aerialcanvas.bamboohr.com/careers/50) | Sacramento, California, United States |  | 2026-11-05 |  |
-| Fieldstone Architecture & Engineering | [Truss Designer I](https://fieldstoneae.bamboohr.com/careers/80) | Tampa, Florida, United States (Remote) |  | 2026-11-05 |  |
 | Jobs for Lebanon | [Freelance Graphic Designer](https://jobs.smartrecruiters.com/JobsForLebanon/743999930230516-freelance-graphic-designer) | Remote, OR, us |  | 2026-11-05 |  |
 | Stoss | [Landscape Designer - Boston, MA & Los Angeles, CA](https://stoss-inc.breezy.hr/p/d4fcbdb5b7ec-landscape-designer-boston-ma-los-angeles-ca) | Boston, MA |  | 2026-11-05 |  |
 | The Evoke Agency | [JR Videographer](https://theevokeagency.bamboohr.com/careers/66) | Madison, Wisconsin, United States |  | 2026-11-05 |  |

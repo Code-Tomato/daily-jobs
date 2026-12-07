@@ -1,25 +1,25 @@
 # New grad and entry level
 
-New grad programs, rotational programs and entry-level roles (titled junior, associate, level I, or asking for at most one year of experience), newest first. Updated 2026-12-06: **49,961** open, **5,653** first seen in the last 7 days.
+New grad programs, rotational programs and entry-level roles (titled junior, associate, level I, or asking for at most one year of experience), newest first. Updated 2026-12-07: **49,707** open, **5,443** first seen in the last 7 days.
 
 | Field | Open | New this week |
 |---|---:|---:|
-| [Software engineering](new-grad-software.md) | 1,635 | 143 |
-| [Data, ML and AI](new-grad-data.md) | 1,537 | 78 |
-| [Hardware, chips and embedded](new-grad-hardware.md) | 1,099 | 108 |
-| [Mechanical, aerospace and manufacturing](new-grad-mechanical.md) | 1,607 | 188 |
-| [Civil, construction and environmental](new-grad-civil.md) | 823 | 65 |
-| [Science and research](new-grad-science.md) | 762 | 90 |
-| [Healthcare](new-grad-healthcare.md) | 12,344 | 1,639 |
-| [Finance, accounting and banking](new-grad-finance.md) | 2,611 | 349 |
-| [Product, program and project management](new-grad-product.md) | 282 | 26 |
-| [Business, consulting and operations](new-grad-business.md) | 10,848 | 1,259 |
-| [Sales, marketing and communications](new-grad-sales.md) | 2,531 | 314 |
-| [Design and creative](new-grad-design.md) | 181 | 15 |
-| [HR, legal and policy](new-grad-people.md) | 550 | 66 |
-| [Education](new-grad-education.md) | 370 | 34 |
-| [Skilled trades, service and retail](new-grad-trades.md) | 5,194 | 808 |
-| [Other engineering](new-grad-engineering.md) | 444 | 45 |
-| [Other](new-grad-other.md) | 7,143 | 426 |
+| [Software engineering](new-grad-software.md) | 1,624 | 127 |
+| [Data, ML and AI](new-grad-data.md) | 1,537 | 72 |
+| [Hardware, chips and embedded](new-grad-hardware.md) | 1,094 | 97 |
+| [Mechanical, aerospace and manufacturing](new-grad-mechanical.md) | 1,595 | 165 |
+| [Civil, construction and environmental](new-grad-civil.md) | 817 | 58 |
+| [Science and research](new-grad-science.md) | 765 | 89 |
+| [Healthcare](new-grad-healthcare.md) | 12,304 | 1,612 |
+| [Finance, accounting and banking](new-grad-finance.md) | 2,618 | 345 |
+| [Product, program and project management](new-grad-product.md) | 281 | 27 |
+| [Business, consulting and operations](new-grad-business.md) | 10,740 | 1,207 |
+| [Sales, marketing and communications](new-grad-sales.md) | 2,527 | 304 |
+| [Design and creative](new-grad-design.md) | 184 | 18 |
+| [HR, legal and policy](new-grad-people.md) | 545 | 67 |
+| [Education](new-grad-education.md) | 371 | 37 |
+| [Skilled trades, service and retail](new-grad-trades.md) | 5,143 | 757 |
+| [Other engineering](new-grad-engineering.md) | 441 | 42 |
+| [Other](new-grad-other.md) | 7,121 | 419 |
 
 Back to the [README](../README.md).

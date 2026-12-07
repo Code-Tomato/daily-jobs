@@ -1,11 +1,12 @@
 # Internships and co-ops: Design and creative
 
-186 open, newest first (by the date the scraper first saw them), updated 2026-12-06.
+181 open, newest first (by the date the scraper first saw them), updated 2026-12-07.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Atalanta | [Design Intern](https://jobs.ashbyhq.com/atalanta/10f3431f-ca35-45ef-a0f1-57f2eb4a5a97) | Washington D.C. |  | 2026-12-07 |  |
 | Hyundai Motor America | [UX Prototype Intern (Internship - Summer 2027)](https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-%28Internship-Summer-2027%29-CA-92618/1455403700/) · Summer 2027 | Irvine, CA, US | $30 to $36/hour | 2026-12-03 | no visa sponsorship |
 | SageSure | [UX Research Intern](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4728685006) | Jersey City, New Jersey, United States |  | 2026-12-03 |  |
 | Trimble | [Video Production Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Video-Production-Intern_R58174) | US - OH, Dayton | $18.51 to $27.79/hour | 2026-12-03 |  |
@@ -28,14 +29,12 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Tombras | [Art Director Intern](https://ats.rippling.com/tombrascareers/jobs/20a0213f-b95b-4a7f-8813-3c51039c8318) | Knoxville, TN | $18/hour | 2026-11-26 |  |
 | NBCUniversal | [Universal Studios Hollywood, Entertainment Creative Development, Audio & Video Design Internship – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000163605409-universal-studios-hollywood-entertainment-creative-development-audio-video-design-internship-summer-2027) · Summer 2027 | Universal City, CALIFORNIA, us | $22 to $25/hour | 2026-11-25 | no visa sponsorship |
 | NBCUniversal | [Universal Studios Hollywood, Entertainment Creative Development, Production Design Internship – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000163604904-universal-studios-hollywood-entertainment-creative-development-production-design-internship-summer-2027) · Summer 2027 | Universal City, CALIFORNIA, us | $22 to $25/hour | 2026-11-25 | no visa sponsorship |
-| Ore Designs, Inc | [Graphic Design & Creative Internship (Paid, Part-Time)](https://oredesigns.bamboohr.com/careers/370) | Woods Cross, Utah, United States | $20 to $24/hour | 2026-11-25 |  |
 | Playﬂy Sports | [Graphic Design Intern](https://www.playfly.com/careers?gh_jid=4471204009) | Los Angeles, California, United States; New York, New York, United Sta | $18.42/hour | 2026-11-24 | no visa sponsorship |
 | Red Bull | [2027 Internship, Spring - Graphic Design](https://jobs.smartrecruiters.com/RedBull/744000163296309-2027-internship-spring-graphic-design) · Spring | Harrison, NJ, us |  | 2026-11-24 |  |
 | Ogilvy | [2027 Ogilvy Creative Summer Internship](https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005) · Summer | Chicago, United States | $20 to $25/hour | 2026-11-24 |  |
 | Ogilvy | [2027 Ogilvy Creative Summer Internship](https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005) · Summer | New York, New York | $20 to $25/hour | 2026-11-24 |  |
 | Trinidad Benham | [Intern - UI/UX Design Intern](https://trinidadbenham.pinpointhq.com/en/postings/ad797849-e0b7-402a-b3d5-816383ffcfe0) | Greenwood Village, Colorado (hybrid) |  | 2026-11-24 |  |
 | Feyen Zylstra | [Digital Media Intern (Video Focus)](https://fz.bamboohr.com/careers/259) · Summer 2027 | Grand Rapids, Michigan, United States |  | 2026-11-21 |  |
-| Meyocks | [Graphic Design Intern](https://meyocks.bamboohr.com/careers/75) | West Des Moines, Iowa, United States |  | 2026-11-21 |  |
 | Phillips Auctioneers LLC | [Spring Photographs Internship](https://phillipsauctioneers.bamboohr.com/careers/601) · Spring | New York, New York, United States | $17.50/hour | 2026-11-21 |  |
 | Blizzard Entertainment | [Blizzard 2027 Summer Internships - Game Design (Card Design)](https://careers.blizzard.com/global/en/job/R028379) · Summer 2027 | Irvine, California, United States of America | $20 to $50/hour | 2026-11-20 |  |
 | Adobe | [2027 Intern - Video Production](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Video-Production_R173409) | San Francisco | $25 to $30/hour | 2026-11-20 |  |
@@ -84,14 +83,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Pattern | [UX Design Intern - Summer 2027](https://jobs.lever.co/pattern/c125d285-71d1-4af5-9ed2-b1f8884f2a2d) · Summer 2027 | Lehi, UT, US (hybrid) |  | 2026-11-05 |  |
 | SharkNinja | [Summer 2027: Industrial Design Intern (May through August)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720355006) · Summer 2027 | Needham, MA, United States | $28 to $34/hour | 2026-11-05 |  |
 | Twelve NYC | [Industrial Design Intern](https://twelvenyc.bamboohr.com/careers/197) | Brooklyn, New York, United States | $22/hour | 2026-11-05 |  |
-| TH Experiential | [3-D Design Internship Fall/Winter 2026](https://thexperiential.bamboohr.com/careers/184) · Winter 2026 | New York, New York, United States (Remote) |  | 2026-11-05 |  |
-| TH Experiential | [Motion Graphic Internship Fall/Winter 2026](https://thexperiential.bamboohr.com/careers/185) · Winter 2026 | New York, New York, United States (Remote) |  | 2026-11-05 |  |
 | Road Commission for Oakland County | [Geographic Information Systems Internship](https://rcoc.bamboohr.com/careers/314) · Summer 2027 | Oakland County, Michigan, United States |  | 2026-11-05 |  |
 | SS Digital Media | [Oakland University Internship - Creative](https://ssdigitalmedia.bamboohr.com/careers/93) | Troy, Michigan, United States |  | 2026-11-05 |  |
 | One Tree Planted | [Photo & Video Intern](https://onetreeplanted.bamboohr.com/careers/122) | Remote, New York, United States (Remote) |  | 2026-11-05 |  |
 | Immuta | [UX Design Internship - Summer 2027](https://jobs.lever.co/immuta/682fa987-3f52-4d95-8239-8e145ce04ed3) · Summer 2027 | College Park, MD / Columbus, OH / Boston, MA |  | 2026-11-05 |  |
 | Epicosity | [2027 Graphic Design Intern](https://epicosity.bamboohr.com/careers/35) | Sioux Falls, South Dakota, United States |  | 2026-11-05 |  |
-| TH Experiential | [Graphic Design Internship Fall/Winter 2026](https://thexperiential.bamboohr.com/careers/180) · Winter 2026 | New York, New York, United States (Remote) |  | 2026-11-05 |  |
 | AP Corp | [Apprenticeship Program - Window Film & Graphics Install](https://apcorp.recruitee.com/o/apprenticeship-program-window-film-graphics-install-1) | Sykesville, MD, US | $16 to $26/hour | 2026-11-05 |  |
 | Adjective & Co. | [Creative Intern](https://jobs.smartrecruiters.com/AdjectiveCo/744000136822260-creative-intern) | Jacksonville Beach, FL, us |  | 2026-11-05 |  |
 | Snappr | [Visual Journalist Intern (Photo + Video), Snappr News](https://jobs.lever.co/snappr/dd7e6c07-0c7b-47a6-873a-fc6ed770d291) | San Francisco, CA | $25/hour | 2026-11-05 |  |
@@ -182,7 +178,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Disney | [Disney Experiences Graphic Design Intern, Spring 2027](https://disney.wd5.myworkdayjobs.com/disneycareer/job/Kissimmee-FL-USA/Disney-Experiences-Graphic-Design-Intern--Spring-2027_10160434) · Spring 2027 | Kissimmee, FL, USA | $23/hour | 2026-10-20 |  |
 | Disney | [Disney Consumer Products Retail Creative Graphic Design Intern, Spring 2027](https://disney.wd5.myworkdayjobs.com/disneycareer/job/Kissimmee-FL-USA/Disney-Consumer-Products-Retail-Creative-Graphic-Design-Intern--Spring-2027_10160400-2) · Spring 2027 | Kissimmee, FL, USA | $23/hour | 2026-10-20 |  |
 | Formlabs | [Industrial Design Intern (Winter/Spring 2027)](https://careers.formlabs.com/job/8172232/apply/?gh_jid=8172232) · Spring 2027 | Somerville, MA |  | 2026-10-20 |  |
-| Honda | [Creative Design and Research Co-op/Intern - Spring 2027](https://careers.honda.com/us/en/job/10997) · Spring 2027 | Torrance, California, United States | $26.58 to $34.38/hour | 2026-10-20 |  |
 | Netflix | [Video Algorithms Intern, Video Coding (Gaussian Splatting), Fall 2026](https://explore.jobs.netflix.net/careers/job/790315673635) · Fall 2026 | Los Gatos, California, United States of America | $40 to $110/hour | 2026-10-20 |  |
 | ByteDance | [Student Researcher - (Seed Model - Video) – 2026 Start (PhD)](https://joinbytedance.com/search/7670326702018906421) | San Jose, California, United States of America |  | 2026-10-20 | no visa sponsorship |
 | Epic Systems | [User Experience Design Intern](https://epic.avature.net/Careers/FolderDetail/Verona-Wisconsin-United-States-User-Experience-Design-Intern/1437) | Verona Wisconsin United States |  | 2026-10-20 | no visa sponsorship |

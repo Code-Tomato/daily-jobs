@@ -1,6 +1,6 @@
 # New grad and entry level: Civil, construction and environmental
 
-823 open, newest first (by the date the scraper first saw them), updated 2026-12-06. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+817 open, newest first (by the date the scraper first saw them), updated 2026-12-07. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -56,13 +56,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4357285009) | Richmond, VA | $68,250 to $88,750 | 2026-12-02 |  |
 | MacDonald-Miller Facility Solutions | [Project Engineer - Energy & Sustainable Solutions](https://apply.workable.com/j/C1DE85B3A4) | Seattle, Washington, United States | $83,000 to $108,000 | 2026-12-02 |  |
 | Switchboard | [Structural Engineer](https://jobs.ashbyhq.com/switchboard/9073d196-8c79-4adc-bd48-65ce49bb4263) | Denver | $70,000 to $80,000 | 2026-12-02 | no visa sponsorship |
-| Fort Myer Construction | [Cement Mason Form Setter Trainee-R2725](https://fortmyer.bamboohr.com/careers/555) | Washington, District of Columbia, United States |  | 2026-12-02 |  |
 | Black & Veatch | [Construction Operations Support Coordinator](https://careers.bv.com/OCI/job/Houston-Construction-Operations-Support-Coordinator-TX-77001/1461875433/) | Jacksonville, FL, US |  | 2026-12-01 |  |
 | Kiewit | [Field Engineer 1 - Northern California District (KIECON) 1](https://kiewitcareers.kiewit.com/job/Antioch-Field-Engineer-1-Northern-California-District-%28KIECON%29-1-CA-94509/1454451200/) | San Jose, CA, US | $87,000 to $96,000 | 2026-12-01 |  |
 | Micron | [New College Grad- Construction Manager](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Sr-Process-Manager-II_JR108056) | Boise, ID - Main Site |  | 2026-12-01 |  |
-| Murray's Group - CARSTAR/Fix | [Auto Body Estimator](https://carstar.bamboohr.com/careers/190) | Puyallup, Washington, United States | $28 to $32/hour | 2026-12-01 |  |
-| SpaceX | [Field Engineer (Grok Bot), Commercial](https://boards.greenhouse.io/spacex/jobs/8964763002?gh_jid=8964763002) | San Francisco, CA | $126,000 to $173,250 | 2026-12-01 | US citizens/persons only |
 | SpaceX | [Field Engineer (Grok Bot), Commercial](https://boards.greenhouse.io/spacex/jobs/8964765002?gh_jid=8964765002) | New York City, NY | $126,000 to $173,250 | 2026-12-01 | US citizens/persons only |
+| SpaceX | [Field Engineer (Grok Bot), Commercial](https://boards.greenhouse.io/spacex/jobs/8964763002?gh_jid=8964763002) | San Francisco, CA | $126,000 to $173,250 | 2026-12-01 | US citizens/persons only |
 | Terrafirma Inc | [Earthwork Estimator](https://jobs.ashbyhq.com/TerraFirma-Inc/83670551-3364-4cb8-b2b8-c8391f2e127b) | Robot Ranch (Austin, TX) |  | 2026-12-01 |  |
 | Terrafirma Inc | [Field Engineer - Heavy Civil & Excavation](https://jobs.ashbyhq.com/TerraFirma-Inc/77dfa7f9-efda-4648-9987-ff616de8f00a) | Robot Ranch (Austin, TX) |  | 2026-12-01 |  |
 | Whitaker Construction | [Entry-level Construction Laborer - Northern Utah](https://whitcon.bamboohr.com/careers/392) | Brigham City, Utah, United States |  | 2026-12-01 |  |
@@ -155,7 +153,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Egis Group | [Entry Structural / Rail Bridge Engineer](https://jobs.smartrecruiters.com/EgisGroup/744000161925739-entry-structural-rail-bridge-engineer) | East Hartford, CT, us | $41/hour | 2026-11-17 |  |
 | Olsson | [Entry-Level Geotechnical Driller](https://job-boards.greenhouse.io/olsson/jobs/5483154008) | La Vista, NE; Lincoln, NE |  | 2026-11-17 |  |
 | Quantum Space | [Structural Analyst I](https://job-boards.greenhouse.io/quantumspacellc/jobs/4509811009) | Rockville, MD or Hawthorne, CA | $85,000 to $110,000 | 2026-11-17 | US citizens/persons only |
-| Spriggs Excavation | [Project Engineer](https://spriggsexcavation.bamboohr.com/careers/289) | Houston, Texas, United States (Remote) | $75,000 to $100,000 | 2026-11-17 |  |
 | Veolia Environnement SA | [Environmental Specialist I](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000161903904-environmental-specialist-i) | Phoenix, AZ, us |  | 2026-11-17 |  |
 | Veolia Environnement SA | [Environmental Specialist I](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000161904189-environmental-specialist-i) | Phoenix, AZ, us |  | 2026-11-17 |  |
 | Veolia Environnement SA | [Environmental Specialist I](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000161904079-environmental-specialist-i) | Phoenix, AZ, us |  | 2026-11-17 |  |
@@ -174,10 +171,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Bechtel | [CSA - Field Engineer (Early Career Hire)](https://jobs.bechtel.com/us/en/job/301050) | Portland, Texas, United States |  | 2026-11-12 |  |
 | Black & Veatch | [Graduate Engineer, Structural - Power - EDGE](https://careers.bv.com/job/Ann-Arbor-Graduate-Engineer%2C-Structural-Power-EDGE-MI-48103/1445370533/) | Ann Arbor, MI, US |  | 2026-11-12 |  |
 | Kiewit | [Estimator - Kiewit Building Group](https://kiewitcareers.kiewit.com/job/Federal-Way-Estimator-Kiewit-Building-Group-WA-98001/1449830800/) | Federal Way, WA, US | $95,000 to $99,000 | 2026-11-12 |  |
-| SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938191002?gh_jid=8938191002) | College Station, TX |  | 2026-11-12 | US citizens/persons only |
-| SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938131002?gh_jid=8938131002) | Starbase, TX |  | 2026-11-12 | US citizens/persons only |
-| SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938174002?gh_jid=8938174002) | Bastrop, TX |  | 2026-11-12 | US citizens/persons only |
 | SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938178002?gh_jid=8938178002) | Cape Canaveral, FL |  | 2026-11-12 | US citizens/persons only |
+| SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938174002?gh_jid=8938174002) | Bastrop, TX |  | 2026-11-12 | US citizens/persons only |
+| SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938131002?gh_jid=8938131002) | Starbase, TX |  | 2026-11-12 | US citizens/persons only |
+| SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938191002?gh_jid=8938191002) | College Station, TX |  | 2026-11-12 | US citizens/persons only |
 | Zachry Group | [Engineer I Civil/Structural](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16439) | Downers Grove, IL, United States | $75,400 to $106,145 | 2026-11-12 | no visa sponsorship |
 | Houston Engineering, Inc. | [Engineer (EI) - Water Resources](https://jobs.smartrecruiters.com/HoustonEngineeringInc/744000091691783-engineer-ei-water-resources) | Alexandria, MN, us |  | 2026-11-12 | no visa sponsorship |
 | City of New York | [Administrative Construction Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016786686-administrative-construction-project-manager) | New York City, NY, us |  | 2026-11-11 |  |
@@ -272,9 +269,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | DOF | [Surveyor - Grade I](https://apply.workable.com/j/9D84B914BA) | Houston, Texas, United States |  | 2026-11-06 |  |
 | Consigli Construction | [Construction Laborer](https://apply.workable.com/j/ADB0B4E8DF) | Portland, Maine, United States | $22 to $27/hour | 2026-11-06 |  |
 | Great Basin Industrial | [Experienced Tank Welder Foreman - Industrial Construction - Traveling](https://apply.workable.com/j/F292EEA642) | Salt Lake City, Utah, United States |  | 2026-11-06 |  |
+| Osborn Consulting | [Water Resources Project Engineer](https://osborn.bamboohr.com/careers/214) | Bellevue, Washington, United States (hybrid) | $80,000 to $96,000 | 2026-11-05 |  |
 | Bechtel | [Administrative Assistant (Field Engineering)](https://jobs.bechtel.com/us/en/job/298435) | Clay, New York, United States | $51,300 to $78,200 | 2026-11-05 |  |
 | Hyundai Engineering America | [Civil Construction Engineer I](https://heausa.bamboohr.com/careers/141) | Chesapeake, Virginia, United States |  | 2026-11-05 |  |
-| Murray's Group - CARSTAR/Fix | [Collision Estimator](https://carstar.bamboohr.com/careers/173) | Des Moines, Washington, United States |  | 2026-11-05 |  |
 | Rivian | [Early Career - Structural Safety Engineer (CAE)](https://careers.rivian.com/careers-home/jobs/35755) | Irvine, California | $107,000 to $133,700 | 2026-11-05 |  |
 | City of New York | [Program Executive (Engineering-Structural)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016644426-program-executive-engineering-structural-) | New York City, NY, us |  | 2026-11-05 |  |
 | SpectrumAM | [HOA Architectural Control Committee Coordinator - ACC - Data Entry & Administrator (Entry Level position)](https://spectrumam.recruitee.com/o/hoa-architectural-control-committee-coordinator-acc-data-entry-administrator-entry-level-position) | San Antonio, TX, US | $15/hour | 2026-11-05 |  |
@@ -311,7 +308,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | PND Engineers | [Civil Engineer – Coastal](https://pndengineers1.bamboohr.com/careers/109) | Anchorage, Alaska, United States |  | 2026-11-05 | no visa sponsorship |
 | Wade Trim | [Entry Level Civil Engineer - #3038](https://jobs.lever.co/wadetrim/366d21c8-4cb1-4644-b7fe-09d9be9a887e) | Taylor, MI |  | 2026-11-05 |  |
 | Wade Trim | [Entry Level Civil Engineer - #3039](https://jobs.lever.co/wadetrim/6765497a-5eb6-43a2-a236-49027ef5be38) | Taylor, MI |  | 2026-11-05 |  |
-| Osborn Consulting | [Water Resources Project Engineer](https://osborn.bamboohr.com/careers/214) | Bellevue, Washington, United States (hybrid) | $80,000 to $96,000 | 2026-11-05 |  |
 | S. W. Cole Engineering, Inc. | [Entry-Level - Construction Laboratory Technician - White River Junction](https://swcole.bamboohr.com/careers/462) | White River Junction, Vermont, United States |  | 2026-11-05 | no visa sponsorship |
 | Wade Trim | [Entry Level Civil/Environmental Engineer - #3024](https://jobs.lever.co/wadetrim/67ff8eaf-b0ba-4df2-a322-5fdf649b2995) | Taylor, MI |  | 2026-11-05 |  |
 | BGE, Inc | [FRISCO - Land Development, New Grad](https://job-boards.greenhouse.io/bgeinc/jobs/5397055008) | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 |  | 2026-11-05 |  |
@@ -354,7 +350,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Cogent Talent Solutions | [Construction Operator](https://jobs.lever.co/cogentanalytics/a32317c6-843d-4fcd-886e-857f88b9ae07) | Apex, NC |  | 2026-11-05 |  |
 | Ulliman Schutte | [Construction Skilled Trades - Christiansburg, VA](https://ullimanschutte.bamboohr.com/careers/229) | Christiansburg, Virginia, United States |  | 2026-11-05 |  |
 | NTI | [Project Engineer](https://nti.bamboohr.com/careers/74) | Northglenn, Colorado, United States |  | 2026-11-05 |  |
-| Road Commission for Oakland County | [Civil Engineer I- Development Program](https://rcoc.bamboohr.com/careers/243) | Waterford, Michigan, United States |  | 2026-11-05 |  |
 | Houston Engineering, Inc. | [Engineer (EI) - Civil, Transportation, or Water Resources](https://jobs.smartrecruiters.com/HoustonEngineeringInc/744000106335776-engineer-ei-civil-transportation-or-water-resources) | Bemidji, MN, us |  | 2026-11-05 | no visa sponsorship |
 | Gregory Ralph Architect | [Field Engineer](https://gralpharchitect.bamboohr.com/careers/57) | Green Brook, New Jersey, United States |  | 2026-11-05 |  |
 | Ulliman Schutte | [Heavy Civil Pipelayer](https://ullimanschutte.bamboohr.com/careers/219) | Fredericksburg, Virginia, United States |  | 2026-11-05 |  |
@@ -366,7 +361,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | S.J. Amoroso Construction | [Construction Project Engineer](https://sjamoroso.bamboohr.com/careers/121) | San Francisco, California, United States |  | 2026-11-05 |  |
 | Pen Manufacturing | [Metal Fabrication and Machining Estimator](https://ats.rippling.com/pen-manufacturing/jobs/68d68e1e-3aa4-432a-89d2-7166cf14c932) | Anaheim, CA | $65,000 to $75,000 | 2026-11-05 | clearance |
 | Valdes Architecture & Engineering | [Civil Engineer- Entry Level](https://jobs.lever.co/valdeseng/dd54b521-c98e-47e7-873e-48289508448a) | Lombard, IL |  | 2026-11-05 | no visa sponsorship |
-| KBE Building Corp | [Field Engineer](https://kbebuilding.bamboohr.com/careers/260) | Farmington, Connecticut, United States |  | 2026-11-05 |  |
 | Tysam Tech | [Environmental Engineer I](https://tysamtech.bamboohr.com/careers/24) | US Virgin Islands, Virgin Islands, United States |  | 2026-11-05 | no visa sponsorship |
 | Choice One Engineering | [Civil Engineer - Entry Level](https://choiceoneengineering.bamboohr.com/careers/32) | Loveland, Ohio, United States |  | 2026-11-05 |  |
 | Mechanical Solutions Inc. | [Project Engineer / TWC](https://mechanicalsolutions.bamboohr.com/careers/108) | Haskell, Texas, United States |  | 2026-11-05 |  |
@@ -756,3 +750,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Bechtel | [27 New Grad / US / Const Mgmt FE](https://jobs.bechtel.com/us/en/job/297248) | United States | $80,892 to $97,080 | 2026-10-20 | no visa sponsorship |
 | Bechtel | [27 New Grad / US / Civil Engr](https://jobs.bechtel.com/us/en/job/297372) | United States | $82,440 to $98,928 | 2026-10-20 | no visa sponsorship |
 | Bechtel | [2026 University Hire (U.S.) - Civil/Structural Engineer](https://jobs.bechtel.com/us/en/job/287813) | United States | $77,856 to $93,432 | 2026-10-20 | no visa sponsorship |
+| Bechtel | [27 New Grad / US / Civil Field Eng](https://jobs.bechtel.com/us/en/job/297235) | United States | $80,892 to $97,080 | 2026-10-20 | no visa sponsorship |
+| Bechtel | [27 New Grad / US / Elec Field Eng](https://jobs.bechtel.com/us/en/job/297244) | United States | $81,600 to $97,920 | 2026-10-20 | no visa sponsorship |
+| Bechtel | [27 New Grad / US / Mech Field Eng](https://jobs.bechtel.com/us/en/job/297247) | United States | $81,456 to $97,752 | 2026-10-20 | no visa sponsorship |
+| Kiewit | [Kiewit Building Group - Field Engineer (Entry-Level)](https://kiewitcareers.kiewit.com/job/Omaha-Kiewit-Building-Group-Field-Engineer-%28Entry-Level%29-NE-68046/1424545500/) | El Paso, TX, US | $80,000 to $90,000 | 2026-10-20 |  |
+| Kiewit | [Field Engineer- Weeks Marine Construction-NY, NJ, CT](https://kiewitcareers.kiewit.com/Weeks/job/Cranford-Field-Engineer-Weeks-Marine-Construction-NY%2C-NJ%2C-CT-NJ/1434010100/) | Jersey City, NJ, US | $66,000 to $77,000 | 2026-10-20 |  |
+| Kiewit | [Field Engineer- Weeks Marine Construction-Houston, TX 1](https://kiewitcareers.kiewit.com/Weeks/job/Houston-Field-Engineer-Weeks-Marine-Construction-Houston%2C-TX-1-TX-77001/1434065200/) | Houston, TX, US | $66,000 to $77,000 | 2026-10-20 |  |

@@ -1,11 +1,13 @@
 # Internships and co-ops: Product, program and project management
 
-269 open, newest first (by the date the scraper first saw them), updated 2026-12-06.
+269 open, newest first (by the date the scraper first saw them), updated 2026-12-07.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| JPMorgan Chase | [Early Careers Intern Program Management - Program Manager, Senior Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814327) | Jersey City, NJ, United States |  | 2026-12-07 |  |
+| Somos, Inc. | [Intern, Scrum Master](https://ats.rippling.com/somos-inc/jobs/281f3cc8-3a94-4d4d-aa11-c6ea2f007b6c) · Summer 2027 | East Brunswick, NJ | $30 to $35/hour | 2026-12-07 |  |
 | Sierra Space | [2027 Summer Internship - Program Management (Power & Precision Systems)](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Durham-NC/XMLNAME-2027-Summer-Internship---Program-Management--Power---Precision-Systems-_R26631-1) · Summer 2027 | Durham, NC | $29.75 to $38.50/hour | 2026-12-06 | US citizens/persons only |
 | iHeartMedia | [Digital Product Management Intern](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3) · Fall 2027 | New York, NY (55th St) |  | 2026-12-05 |  |
 | Tanium | [Product Management Intern – Summer 2027](https://job-boards.greenhouse.io/tanium/jobs/8181019) · Summer 2027 | Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Waln | $45 to $60/hour | 2026-12-05 |  |
@@ -69,7 +71,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Amgen | [Undergrad Intern – R&D EOS / Global Program Management (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---R-D-EOS---Global-Program-Management--Summer-2027-_R-260924) · Summer 2027 | United States - Remote | $28.87/hour | 2026-11-18 |  |
 | Panasonic North America | [PMO Intern](https://careers.na.panasonic.com/careers-home/jobs/53001) | Sparks, Nevada |  | 2026-11-18 | no visa sponsorship |
 | RTI International | [Manager, Internships & Experiential Programs](https://careers.rti.org/careers-home/jobs/14230) | Durham, North Carolina | $125,000 to $150,000 | 2026-11-18 |  |
-| We Are Overwatch | [Data Center Apprentice Project Manager Program](https://jobs.gem.com/overwatch/am9icG9zdDqZuP_h7Hwg0SPcSlAyDcwh) | Dallas, TX |  | 2026-11-17 |  |
 | Addepar | [Technical Product Management Intern (ADX) - Summer 2027](https://job-boards.greenhouse.io/addepar1/jobs/8910324002) · Summer 2027 | New York, NY | $39/hour | 2026-11-17 | no visa sponsorship |
 | HPE | [Go-to-Market - Project Manager Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Go-to-Market---Project-Manager-Intern_1216628) | Spring, Texas, United States of America | $26 to $30/hour | 2026-11-17 |  |
 | T-Mobile | [Summer 2027 Assoc Program Manager Internship](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Assoc-Program-Manager-Internship_REQ381566) · Summer 2027 | Overland Park, Kansas | $27 to $50/hour | 2026-11-17 |  |
@@ -98,7 +99,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | TikTok | [Product Operations Intern (SoundOn) - 2027 Start](https://lifeattiktok.com/search/7704784971953916213) | Los Angeles, California, United States of America |  | 2026-11-07 |  |
 | TikTok | [GEO Content Product Manager Intern (TikTok Local Services) - 2027 Start](https://lifeattiktok.com/search/7696000178264361269) | San Jose, California, United States of America |  | 2026-11-07 |  |
 | Match Group | [Technical Program Management Intern](https://jobs.lever.co/matchgroup/107da1ee-5b8a-4a1b-9d75-5ba3d597116c) | Los Angeles, California (hybrid) |  | 2026-11-06 |  |
-| Collective Measures | [Project Management Intern - Marketing](https://collectivemeasures.bamboohr.com/careers/318) | Minneapolis, Minnesota, United States | $20/hour | 2026-11-06 |  |
 | Tenet Healthcare | [HR Project Management Intern – Summer 2027 – Onsite in Dallas, TX](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028283) · Summer 2027 | Dallas, TX, United States |  | 2026-11-06 |  |
 | EC Electric | [Assistant Project Manager Internship](https://apply.workable.com/j/46CB37C0AD) | Hermiston, Oregon, United States | $25/hour | 2026-11-06 |  |
 | AlphaX | [Apprenticeship Program Manager - New Jersey](https://apply.workable.com/j/0009616164) | United States |  | 2026-11-06 |  |
@@ -170,8 +170,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | TikTok | [Product Manager - Project Intern (Global Monetization Product and Technology) - 2027 Start](https://lifeattiktok.com/search/7701486873210390837) | San Jose, California, United States of America |  | 2026-11-02 |  |
 | TikTok | [Product Manager - Project Intern (Global Monetization Product and Technology) - 2027 Start](https://lifeattiktok.com/search/7701480558070597893) | Seattle, Washington, United States of America |  | 2026-11-02 |  |
 | Analog Devices | [Project / Program Management (Eng) Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Project---Program-Management--Eng--Intern_R267572) | US, MA, Wilmington | $22 to $41/hour | 2026-10-29 |  |
-| Skyworks | [Product Management Intern](https://careers.skyworksinc.com/job/Greensboro-Product-Management-Intern-NC-27409/1444618000/) | Greensboro, US | $23 to $49/hour | 2026-10-29 | no visa sponsorship |
 | Skyworks | [Product Management Intern](https://careers.skyworksinc.com/job/Greensboro-Product-Management-Intern-NC-27409/1444620700/) | Greensboro, US | $23 to $49/hour | 2026-10-29 | no visa sponsorship |
+| Skyworks | [Product Management Intern](https://careers.skyworksinc.com/job/Greensboro-Product-Management-Intern-NC-27409/1444618000/) | Greensboro, US | $23 to $49/hour | 2026-10-29 | no visa sponsorship |
 | Zebra Technologies | [2027 Summer Internship (US) - Program Management](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Program-Management_JR103641) · Summer 2027 | Holtsville, New York | $40.50 to $44.50/hour | 2026-10-28 | no visa sponsorship |
 | Kinder Morgan | [2027 BOLT Intern - Project Management](https://careers.kindermorgan.com/careers-home/jobs/6151) | HOUSTON, Texas |  | 2026-10-28 |  |
 | Micron | [Intern – CMBU Product Management](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---CMBU-Product-Management_JR115941) | San Jose, CA | $55.82/hour | 2026-10-28 |  |

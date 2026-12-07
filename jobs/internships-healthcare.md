@@ -1,11 +1,19 @@
 # Internships and co-ops: Healthcare
 
-3,142 open, newest first (by the date the scraper first saw them), updated 2026-12-06. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,138 open, newest first (by the date the scraper first saw them), updated 2026-12-07. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Baylor Scott & White Health | [Clinical Pastoral Edu Intern](https://jobs.bswhealth.com/us/en/job/26021535) | Grapevine, Texas, United States |  | 2026-12-07 |  |
+| Texas Medical Association | [Public Health Practicum Internship](https://texmed.bamboohr.com/careers/175) | Austin, Texas, United States |  | 2026-12-07 |  |
+| Innovetive Petcare | [Veterinary Student Externship - Highland Park](https://innovetivepetcare.pinpointhq.com/en/postings/497e2afc-d3e7-4d61-bb6b-18b3a19d3ea4) | Dallas, TX |  | 2026-12-07 |  |
+| Innovetive Petcare | [Veterinary Student Externship- Vickery Place](https://innovetivepetcare.pinpointhq.com/en/postings/d1d375f1-c2b5-43f7-98a6-a7d0d62c16c1) | Dallas, TX |  | 2026-12-07 |  |
+| Innovetive Petcare | [Veterinary Student Externship - Pearland](https://innovetivepetcare.pinpointhq.com/en/postings/7e385426-0365-4c1a-9715-8aed62b739ec) | Pearland, Texas |  | 2026-12-07 |  |
+| Innovetive Petcare | [Veterinarian Intern - Small Animal Rotating - Oklahoma City, OK](https://innovetivepetcare.pinpointhq.com/en/postings/bf55726e-fa72-4137-9a94-db12d69a4d26) | Oklahoma City, Oklahoma | $20,000 | 2026-12-07 |  |
+| Innovetive Petcare | [Veterinary Student Externship- Chowan](https://innovetivepetcare.pinpointhq.com/en/postings/faf791f2-f607-4e1c-855d-083ad39fc003) | Edenton, North Carolina |  | 2026-12-07 |  |
+| Innovetive Petcare | [Veterinary Student Externship - Innovetive Petcare](https://innovetivepetcare.pinpointhq.com/en/postings/074467a5-371e-4555-a9b0-a8cbf707be78) | Austin, Texas |  | 2026-12-07 |  |
 | Sierra Space | [2027 Summer Internship - Environmental Health & Safety (EHS)](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Environmental-Health---Safety--EHS-_R26629) · Summer 2027 | Louisville, CO | $27 to $38.50/hour | 2026-12-06 | US citizens/persons only |
 | Unitek Learning | [Medical Assistant Career & Externship Coordinator](https://jobs.smartrecruiters.com/UnitekLearning/744000165345079-medical-assistant-career-externship-coordinator) | Hayward, CA, us | $32 to $36/hour | 2026-12-05 |  |
 | Brave Health | [Registered Clinical Social Work Intern (RCSWI) - Remote](https://jobs.ashbyhq.com/bravehealth/678a443a-dbc5-4462-94a7-40a533636c79) | Florida (Remote) |  | 2026-12-05 | no visa sponsorship |
@@ -39,13 +47,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Neptune Medical | [Clinical Development Engineering Co-op](https://job-boards.greenhouse.io/neptunemedical/jobs/4759752005) | Burlingame, California, United States | $38 to $45/hour | 2026-12-02 |  |
 | UTMB Health | [Pharmacy Intern - LEGACI Program - Inpatient and Specialty Pharmacies](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2606502&lang=en) | United States-Texas-Galveston; United States-Texas-Galveston |  | 2026-12-02 |  |
 | Emerson (NI) | [Environmental, Health, and Safety Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013501) | Reno, NV, United States |  | 2026-12-01 |  |
-| Baton Rouge Primary Care Collaborative Inc | [Medical Assistant Intern](https://brpcc.bamboohr.com/careers/155) | Baton Rouge, Louisiana, United States |  | 2026-12-01 |  |
 | Cabarrus Rowan Community Health Centers | [Medical Assistant Apprenticeship Program](https://crchc.bamboohr.com/careers/634) | Salisbury, North Carolina, United States |  | 2026-12-01 |  |
 | Cabarrus Rowan Community Health Centers | [Medical Assistant Apprenticeship Program](https://crchc.bamboohr.com/careers/635) | Concord, North Carolina, United States |  | 2026-12-01 |  |
 | Christus Health | [Nurse Extern I - Acute MedSurgical B](https://careers.christushealth.org/opportunity/nurse-extern-i-acute-medsurgical-b-362526) | Sulphur Springs, TX, US |  | 2026-12-01 |  |
 | Continental Group Sector ContiTech | [CO-OP EHS (Environmental Health & Safety)](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000164348375-co-op-ehs-environmental-health-safety-) | Marysville, Ohio, us |  | 2026-12-01 |  |
 | Kittitas Valley Healthcare | [Clinic Medical Assistant Apprentice - Full Time (40 hours/week)](https://jobs.smartrecruiters.com/KittitasValleyHealthcare/744000164395754-clinic-medical-assistant-apprentice-full-time-40-hours-week-) | Ellensburg, WA, us | $20.16 to $30.56/hour | 2026-12-01 |  |
-| Munson Healthcare | [Medical Assistant Apprenticeship - Cedarwood Internal Medicine](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017135046-medical-assistant-apprenticeship-cedarwood-internal-medicine) | Traverse City, Michigan, us | $17.01 to $17.26/hour | 2026-12-01 |  |
 | UnitedHealth Group | [Clinical Remediation Nurse Intern](https://careers.unitedhealthgroup.com/job/eden-prairie/clinical-remediation-nurse-intern/34088/104002115696) | Eden Prairie, Minnesota | $18 to $24/hour | 2026-12-01 | no visa sponsorship |
 | UTMB Health | [Medication Aide Student Trainee - Skyview Unit](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2605478&lang=en) | United States-Texas-Rusk | $16.25/hour | 2026-12-01 | clearance |
 | Veterinary Emergency Group (VEG) | [Veterinary Technician Student Externship - Santa Clarita, CA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6274036004?gh_jid=6274036004) | Santa Clarita, California, United States |  | 2026-12-01 |  |
@@ -80,11 +86,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1115092) | 770 E. DUPONT RD., Fort Wayne, Indiana,United States | $20.50 to $24.25/hour | 2026-11-26 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1115126) | 102 E US HIGHWAY 20, Middlebury, Indiana,United States | $20.50 to $24.25/hour | 2026-11-26 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1115098) | 13821 LEO RD., Leo Cedarville, Indiana,United States | $20.50 to $24.25/hour | 2026-11-26 |  |
-| Munson Healthcare | [Medical Assistant Apprenticeship - Cedarwood Internal Medicine](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017094896-medical-assistant-apprenticeship-cedarwood-internal-medicine) | Traverse City, Michigan, us | $17.01 to $17.26/hour | 2026-11-26 |  |
 | Munson Healthcare | [Medical Assistant Apprenticeship - Boyne Area Health Center](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017093917-medical-assistant-apprenticeship-boyne-area-health-center) | Boyne City, Michigan, us | $17.01 to $17.26/hour | 2026-11-26 |  |
 | Munson Healthcare | [Medical Assistant Apprenticeship - Frankfort Medical Group](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017093906-medical-assistant-apprenticeship-frankfort-medical-group) | Frankfort, Michigan, us | $17.01 to $17.26/hour | 2026-11-26 |  |
 | Munson Healthcare | [Medical Assistant Apprenticeship - Prudenville Family Practice](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017093656-medical-assistant-apprenticeship-prudenville-family-practice) | Prudenville, Michigan, us | $17.01 to $17.26/hour | 2026-11-26 |  |
-| Munson Healthcare | [Medical Assistant Apprenticeship - Family Practice Clinic](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017093576-medical-assistant-apprenticeship-family-practice-clinic-) | Traverse City, Michigan, us | $17.01 to $17.26/hour | 2026-11-26 |  |
 | Centene | [Clinical Extern](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Long-Island-City---25-01-Jackson-Ave-10936/Clinical-Extern_1640816) | Long Island City - 25-01 Jackson Ave (10936) |  | 2026-11-25 |  |
 | NBCUniversal | [Universal Studios Hollywood, Operations, Environmental Health & Safety Internship – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000163604659-universal-studios-hollywood-operations-environmental-health-safety-internship-summer-2027) · Summer 2027 | Universal City, CALIFORNIA, us | $22 to $25/hour | 2026-11-25 | no visa sponsorship |
 | Amgen | [Undergrad Intern – Global Patient Safety (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---Global-Patient-Safety--Summer-2027-_R-260144) · Summer 2027 | United States - Remote | $28.87/hour | 2026-11-25 |  |
@@ -752,7 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105177) | 3401 CORAL SPRINGS DR., Coral Springs, Florida,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105905) | 101 EAST CHARLES STREET, Bucyrus, Ohio,United States | $30 to $42/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105689) | 101 EAST CHARLES STREET, Bucyrus, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105805) | 701 E. REED AVE., Manitowoc, Wisconsin,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105201) | 5900 STATE RD 7, Lake Worth, Florida,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern - Grad](https://jobs.cvshealth.com/us/en/job/R1074370) | 825 S. CROWLEY RD.,, Crowley, Texas,United States | $23.75 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1104735) | 1128 PARK AVE., NW, Norton, Virginia,United States | $20 to $23.75/hour | 2026-11-15 |  |

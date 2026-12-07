@@ -1,11 +1,14 @@
 # New grad and entry level: Science and research
 
-762 open, newest first (by the date the scraper first saw them), updated 2026-12-06. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+765 open, newest first (by the date the scraper first saw them), updated 2026-12-07. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Memorial Hermann | [Spring 2027 Fellowship Program-Special Procedures Tech for Cath Lab](https://jobs.memorialhermann.org/us/en/job/100190158) · Spring 2027 | Katy, Texas, United States of America |  | 2026-12-07 |  |
+| Westat | [Research Associate - Regulatory Science Research - Hybrid](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=82&siteid=5197&PageType=JobDetails&jobid=945197) | MD - Bethesda (hybrid) | $70,000 to $85,000 | 2026-12-07 | no visa sponsorship |
+| Contraline Inc. | [Office & Lab Coordinator](https://ats.rippling.com/contraline-careers/jobs/9f4b4ff1-5a5f-459a-b34a-b3fb83a946ff) | Charlottesville, VA |  | 2026-12-07 |  |
 | CommonSpirit Health (St. Luke's Health) | [RN Cath Lab](https://www.commonspirit.careers/job/houston/rn-cath-lab/35300/104172593488) | HOUSTON, TX |  | 2026-12-05 |  |
 | Eurofins | [Clinical Laboratory Scientist I](https://jobs.smartrecruiters.com/Eurofins/744000165327066-clinical-laboratory-scientist-i) | Marietta, GA, us | $28 to $33/hour | 2026-12-05 |  |
 | Rady Children's Health Orange County (CHOC) | [Clinical Research Coordinator I - Endocrinology](https://rch.wd108.myworkdayjobs.com/Careers/job/Main-Campus---Orange/Clinical-Research-Coordinator-I---Endocrinology_R-33928) | Main Campus - Orange | $29.48 to $48.61/hour | 2026-12-05 |  |
@@ -98,6 +101,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Nivagen Pharmaceuticals | [Laboratory Technician - Analytical Method Development](https://job-boards.greenhouse.io/nivagenpharmaceuticals/jobs/4814554008) | Sacramento, CA 95834 |  | 2026-11-30 |  |
 | Curaleaf | [Production Technician- Lab](https://job-boards.greenhouse.io/curaleaf/jobs/8964136002) | Taneytown, MD | $17/hour | 2026-11-28 |  |
 | SGS | [Laboratory Technician, Jr](https://jobs.smartrecruiters.com/SGS/744000163921768-laboratory-technician-jr) | Point of Rocks, Wyoming, us |  | 2026-11-27 |  |
+| Boston Analytical | [Scientist I](https://bostonanalytical.bamboohr.com/careers/174) | Salem, New Hampshire, United States |  | 2026-11-26 |  |
+| Boston Analytical | [Scientist I, Advanced Therapeutics, mRNA](https://bostonanalytical.bamboohr.com/careers/175) | Salem, New Hampshire, United States |  | 2026-11-26 |  |
 | Arizona Liver Health | [Phase 1 Clinical Research Coordinator I](https://azliver.com/careers-all-open-positions/?gh_jid=5494731008) | Chandler, AZ | $25 to $30/hour | 2026-11-26 | no visa sponsorship, clearance |
 | Ascension | [Medical Lab Assistant](https://jobs.ascension.org/us/en/job/36234) | Boonville, IN, US |  | 2026-11-26 |  |
 | Cedars-Sinai | [Clinical Research Associate I - Pacific Heart Institute](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22157) | Santa Monica, CA, United States |  | 2026-11-26 |  |
@@ -142,7 +147,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Baylor Scott & White Health | [Lab Tech 2](https://jobs.bswhealth.com/us/en/job/26021396) | Austin, Texas, United States |  | 2026-11-21 |  |
 | Baylor Scott & White Health | [Lab Tech 1](https://jobs.bswhealth.com/us/en/job/26020959) | Dallas, Texas, United States |  | 2026-11-21 |  |
 | City Therapeutics | [Scientist, Conjugation Chemistry](https://job-boards.greenhouse.io/citytherapeutics/jobs/5490688008) | Cambridge, MA | $117,000 to $130,000 | 2026-11-21 |  |
-| Enviri Corporation | [Plant Lab Pack Chemist](https://jobs.smartrecruiters.com/EnviriCorporation/744000162725549-plant-lab-pack-chemist) | Doraville, GA, us |  | 2026-11-21 |  |
 | Eurofins | [Lab Tech/CLS I, II, or III - Tues-Sat, 1:00AM-9:30AM](https://jobs.smartrecruiters.com/Eurofins/744000162762060-lab-tech-cls-i-ii-or-iii-tues-sat-1-00am-9-30am) | Lenexa, KS, us |  | 2026-11-21 | no visa sponsorship |
 | Health Haven | [Clinical Research Coordinator, Stuart](https://healthhaven.bamboohr.com/careers/84) | Stuart, Florida, United States |  | 2026-11-21 |  |
 | Health Haven | [Clinical Research Coordinator, West Palm beach](https://healthhaven.bamboohr.com/careers/85) | West Palm Beach, Florida, United States |  | 2026-11-21 |  |
@@ -286,9 +290,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Weekday AI | [Associate Ingredient Scientist](https://apply.workable.com/j/4364240129) | Boston, Massachusetts, United States |  | 2026-11-07 |  |
 | Sapsol Technologies Inc | [Lab Technician](https://apply.workable.com/j/1B19D6E08F) | San Francisco, California, United States |  | 2026-11-07 |  |
 | Middlebury College | [CNS Graduate Research Assistant (Fall 2026 C91155)](https://apply.workable.com/j/02294CE760) · Fall 2026 | Monterey, California, United States | $17.45/hour | 2026-11-07 |  |
+| START Center for Cancer Research | [Clinical Laboratory Scientist](https://startresearch.bamboohr.com/careers/417) | Los Angeles, California, United States | $50 to $59/hour | 2026-11-06 |  |
 | Harvard University | [Research Assistant II](https://jobs.smartrecruiters.com/HarvardUniversity/3743990016684406-research-assistant-ii) | Boston, MA, us |  | 2026-11-06 | no visa sponsorship |
 | LLNL | [Center for Global Security Research (CGSR) Graduate Research Associate - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990016680626-center-for-global-security-research-cgsr-graduate-research-associate-summer-2027) · Summer 2027 | Livermore, CA, us (hybrid) |  | 2026-11-06 | clearance |
-| START Center for Cancer Research | [Clinical Laboratory Scientist](https://startresearch.bamboohr.com/careers/417) | Los Angeles, California, United States | $50 to $59/hour | 2026-11-06 |  |
 | Cedars-Sinai | [Clinical Research Associate II](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21505) | Los Angeles, CA, United States |  | 2026-11-06 |  |
 | City of Hope | [Open Rank Physicist (Master's degree or PhD) - New Grads Welcome](https://www.cityofhopejobs.org/job/12494/open-rank-physicist-masters-degree-new-grads-welcome-allied-health-us-ca-duarte/) | Duarte, CA, US | $237,577 to $380,140 | 2026-11-06 |  |
 | Eurofins | [Laboratory Technician](https://jobs.smartrecruiters.com/Eurofins/744000159974209-laboratory-technician) | Des Moines, IA, us |  | 2026-11-06 |  |
@@ -300,6 +304,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Intel | [Lab Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Lab-Engineer_JR0288763) | US, Oregon, Hillsboro | $85,950 to $166,060 | 2026-11-05 |  |
 | Baylor Scott & White Health | [Lab Tech 1](https://jobs.bswhealth.com/us/en/job/26020305) | Temple, Texas, United States |  | 2026-11-05 |  |
 | Iterative Health | [Clinical Research Coordinator I - Albany, NY](https://job-boards.greenhouse.io/iterativehealth/jobs/4727246006) | Albany, NY |  | 2026-11-05 |  |
+| NOV | [R&D Lab Technician](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/45546) | Houston, TX, United States |  | 2026-11-05 |  |
 | UC Irvine | [Hospital Assistant I- Lab Support Services- PT Variable Shift](https://jobs.uci.edu/careers-home/jobs/152728) | Orange, California |  | 2026-11-05 |  |
 | BioLabs | [Lab Operations Associate](https://biolabs.bamboohr.com/careers/202) | San Diego, California, United States |  | 2026-11-05 |  |
 | Synthego | [Laboratory Associate II, Pre-Clinical (Night Shift)](https://jobs.lever.co/synthego/009faa39-57cd-4f28-a5a0-6f2c3700f717) | Redwood City, CA |  | 2026-11-05 |  |
@@ -308,7 +313,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Munson Healthcare | [Medical Assistant - Mobile Hearing Lab (Travel Required to Northern Michigan Region)](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990016346716-medical-assistant-mobile-hearing-lab-travel-required-to-northern-michigan-region-) | Traverse City, Michigan, us |  | 2026-11-05 |  |
 | West Liberty University | [Research Assistant](https://westlibertyuniversity.bamboohr.com/careers/440) | West Liberty, West Virginia, United States |  | 2026-11-05 | no visa sponsorship |
 | Clinglobal Group | [Animal Research Technician](https://clincloud.bamboohr.com/careers/383) | Waverly, New York, United States | $20 to $22/hour | 2026-11-05 |  |
-| Ratio Therapeutics, Inc. | [Chemistry Laboratory Operations Associate](https://ratiotx.bamboohr.com/careers/95) | Boston, Massachusetts, United States | $70,000 to $90,000 | 2026-11-05 |  |
 | Revance | [Quality Control Chemist I](http://www.revance.com/careers/job-listings/?gh_jid=8906014002) | Johnson City, TN |  | 2026-11-05 |  |
 | Vitrolife Group | [Laboratory Assistant](https://career.vitrolifegroup.com/jobs/8571722-laboratory-assistant) | Miami, United States |  | 2026-11-05 |  |
 | OVP Health | [Lab Collector](https://ovphealth.bamboohr.com/careers/1229) | Ravenswood, West Virginia, United States |  | 2026-11-05 |  |
@@ -334,7 +338,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BioAgilytix | [Scientist I - LC/MS (Bioanalytical)](https://jobs.lever.co/bioagilytix/8b7cc3db-4c1e-4b18-9913-c1287b39a59f) | San Diego, CA |  | 2026-11-05 |  |
 | Munson Healthcare | [Laboratory Aide III / Medical Technician](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990013298420-laboratory-aide-iii-medical-technician-) | Traverse City, Michigan, us |  | 2026-11-05 |  |
 | Scientific Safety Alliance | [Field Service Engineer - Controlled Environments - Biotech](https://scientific-safety-alliance.breezy.hr/p/beca3c525bf9-field-service-engineer-controlled-environments--biotech) | Milwaukee, WI |  | 2026-11-05 |  |
-| Scientific Safety Alliance | [Field Service Technician - Controlled Environments - Biotech](https://scientific-safety-alliance.breezy.hr/p/4a043cc1873a-field-service-technician-controlled-environments--biotech) | Columbus, OH |  | 2026-11-05 |  |
 | Texas Original | [Lab Technician](https://jobs.lever.co/texas-original/77638d34-9f52-4149-b5de-2cc3deff83ff) | Bastrop, Texas |  | 2026-11-05 |  |
 | Scientific Safety Alliance | [Biomedical Technician (Level 1 or 2)](https://scientific-safety-alliance.breezy.hr/p/4db2884c590d-biomedical-technician-level-1-or-2) | New York City, NY |  | 2026-11-05 |  |
 | ERG | [Entry Level Engineers/Scientists/Chemists/Technicians](https://jobs.lever.co/erg/e1c34ead-a5f9-4d6d-b686-7d347f2051ae) | Research Triangle Park, NC |  | 2026-11-05 |  |
@@ -753,6 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Tenet Healthcare | [Charge Nurse (RN) - Cath Lab](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2503034578) | El Paso, TX, United States |  | 2026-10-20 |  |
 | Christus Health | [Clinical Laboratory Scientist / Medical Laboratory Technician - Laboratory MFH-Tyler](https://careers.christushealth.org/opportunity/clinical-laboratory-scientist-medical-laboratory-technician-laboratory-mfh-tyler-330155) | Tyler, TX, US |  | 2026-10-20 |  |
 | Cedars-Sinai | [Research Associate II - Regenerative Medicine Institute](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/15145) | Los Angeles, CA, United States |  | 2026-10-20 |  |
-| CommonSpirit Health (St. Luke's Health) | [Flex Team I RN-Cath lab](https://www.commonspirit.careers/job/sugar-land/flex-team-i-rn-cath-lab/35300/92061400464) | SUGAR LAND, TX |  | 2026-10-20 |  |
-| Rady Children's Health San Diego | [Catheterization Lab Radiology Technician - Catheterization](https://jobs.rchsd.org/job/san-diego/catheterization-lab-radiology-technician-catheterization/1717/101780451072) | San Diego, California | $56.17 to $78.13/hour | 2026-10-20 |  |
-| Christus Health | [Medical Laboratory Technician I - Lab AdminGeneral - PRN](https://careers.christushealth.org/opportunity/medical-laboratory-technician-i-lab-admingeneral-prn-313623) | Atlanta, TX, US |  | 2026-10-20 |  |

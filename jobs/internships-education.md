@@ -1,6 +1,6 @@
 # Internships and co-ops: Education
 
-64 open, newest first (by the date the scraper first saw them), updated 2026-12-06.
+64 open, newest first (by the date the scraper first saw them), updated 2026-12-07.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 

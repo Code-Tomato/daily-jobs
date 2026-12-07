@@ -1,11 +1,32 @@
 # New grad and entry level: Healthcare
 
-12,344 open, newest first (by the date the scraper first saw them), updated 2026-12-06. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+12,304 open, newest first (by the date the scraper first saw them), updated 2026-12-07. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of Hope | [Patient Access Representative I - OC](https://www.cityofhopejobs.org/job/12741/patient-access-representative-i-oc-administrative-support-us-ca-irvine/) | Irvine, CA, US |  | 2026-12-07 |  |
+| Memorial Hermann | [RN Fellowship Program - Spring 2027](https://jobs.memorialhermann.org/us/en/job/100190156) · Spring 2027 | Houston, Texas, United States of America |  | 2026-12-07 |  |
+| Rady Children's Health Orange County (CHOC) | [Polysomnographic Technologist I](https://rch.wd108.myworkdayjobs.com/Careers/job/CHOC-at-Mission-Hospital/Polysomnographic-Technologist-I_R-33921) | CHOC at Mission Hospital | $34.11 to $56.28/hour | 2026-12-07 |  |
+| Texas Children's Hospital | [Registered Nurse (RN) - Outpatient Autism Clinic](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429321) | Houston, TX, United States |  | 2026-12-07 |  |
+| Texas Children's Hospital | [Registered Nurse (RN) - Outpatient Orthopedic Surgery](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429383) | Katy, TX, United States |  | 2026-12-07 |  |
+| UnitedHealth Group | [Care Transitions Coordinator RN/LPN Clinical Sales](https://careers.unitedhealthgroup.com/job/dayton/care-transitions-coordinator-rn-lpn-clinical-sales/34088/104284929728) | Dayton, Ohio | $65,600 to $87,400 | 2026-12-07 |  |
+| UnitedHealth Group | [Part Time Associate Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/mukwonago/part-time-associate-patient-care-coordinator/34088/95307230336) | Mukwonago, Wisconsin | $16.15 to $28.80/hour | 2026-12-07 |  |
+| UnitedHealth Group | [Part-Time Associate Patient Care Coordinator, Supporting ProHealth Care WI](https://careers.unitedhealthgroup.com/job/waukesha/part-time-associate-patient-care-coordinator-supporting-prohealth-care-wi/34088/102829678464) | Waukesha, Wisconsin | $16 to $29/hour | 2026-12-07 |  |
+| US Physical Therapy | [New Graduate Physical Therapist - Outpatient](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017269316-new-graduate-physical-therapist-outpatient) | Valley Stream, NY, us |  | 2026-12-07 |  |
+| US Physical Therapy | [New Graduate Physical Therapist - Outpatient](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017269276-new-graduate-physical-therapist-outpatient) | Massapequa, NY, us |  | 2026-12-07 |  |
+| UT Southwestern | [RN Fellowship Program - February 2027 Cohort](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=260000NB&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-12-07 |  |
+| Northwestern Memorial Healthcare | [Acute Care Nurse Practitioner - Cardiac Recovery and Observation and Invasive Cardiac Post Anesthesia Care , F](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165545379-acute-care-nurse-practitioner-cardiac-recovery-and-observation-and-invasive-cardiac-post-anesthesia-care-full-time-days) | Chicago, IL, us |  | 2026-12-07 |  |
+| Thrive Scholars | [Summer Academy Nurse](https://ats.rippling.com/thrive-scholars-jobs/jobs/8f0fc672-3a05-49fe-8025-f48875cbdf12) | Saint Louis, MO |  | 2026-12-07 |  |
+| Spokane County Fire District | [Entry Level Firefighter/Paramedic](https://scfd9.bamboohr.com/careers/29) | Mead, Washington, United States | $95,328 to $129,784 | 2026-12-07 |  |
+| CHW Solutions | [Community Health Worker Trainee, Northern Minnesota](https://chwsolutions.bamboohr.com/careers/36) | Duluth, Minnesota, United States | $21/hour | 2026-12-07 |  |
+| Innovetive Petcare | [Veterinary Assistant (Experienced)](https://innovetivepetcare.pinpointhq.com/en/postings/8319f497-f62b-42b7-a7b0-7b332d242526) | Huntington, New York | $19/hour | 2026-12-07 |  |
+| Innovetive Petcare | [Veterinary Technician Assistant](https://innovetivepetcare.pinpointhq.com/en/postings/43229cce-830d-4589-a7b6-e93f4790b5df) | Bastrop, Texas |  | 2026-12-07 |  |
+| Innovetive Petcare | [Daytime ER Veterinary Assistant](https://innovetivepetcare.pinpointhq.com/en/postings/88d5e859-eefb-414d-b4c9-f250d416b5b9) | Charlottesville, Virginia |  | 2026-12-07 |  |
+| Innovetive Petcare | [Experienced Veterinary Technician](https://innovetivepetcare.pinpointhq.com/en/postings/10a7d046-d6eb-494b-a335-6f929e533b0e) | Dallas, TX | $20 to $22/hour | 2026-12-07 |  |
+| Innovetive Petcare | [Veterinary Technician / Veterinary Assistant - Part Time](https://innovetivepetcare.pinpointhq.com/en/postings/dc52b8ff-9579-4e6e-904d-253df2d7e403) | Greensboro, North Carolina |  | 2026-12-07 |  |
+| Innovetive Petcare | [Veterinary Technician - Internal Medicine](https://innovetivepetcare.pinpointhq.com/en/postings/e92f1c0f-d7ce-4f94-a750-5d8a98d73c82) | Dunwoody, Georgia |  | 2026-12-07 |  |
 | Excel Prep | [Behavior Technician - Entry Level Paid Training](https://excelprep.bamboohr.com/careers/145) | Chicago, Illinois, United States |  | 2026-12-06 |  |
 | Monarch Communities | [Care Manager (CNA/HHA)](https://jobs.smartrecruiters.com/MonarchCommunities/744000165536869-care-manager-cna-hha-) | Englishtown, NJ, us |  | 2026-12-06 |  |
 | National Vision | [Remote Optometrist](https://jobs.smartrecruiters.com/NationalVision1/744000165526319-remote-optometrist) | King of Prussia, PA, us (remote) |  | 2026-12-06 |  |
@@ -320,6 +341,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Northwestern Memorial Healthcare | [Pharmacy Tech - Casual PRN Variable shifts](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165160259-pharmacy-tech-casual-prn-variable-shifts-) | Lake Forest, IL, us |  | 2026-12-04 |  |
 | Northwestern Memorial Healthcare | [Medical Imaging Assistant - Part Time Day shift](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165142984-medical-imaging-assistant-part-time-day-shift-) | Huntley, IL, us |  | 2026-12-04 |  |
 | PsyPhyCare | [Licensed Clinical Psychologist (Grand Rapids, MI) – Youth Residential Program](https://psyphycare-7d99d547f19b.breezy.hr/p/ce19cbc72537-licensed-clinical-psychologist-grand-rapids-mi-youth-residential-program) | Grand Rapids, MI |  | 2026-12-04 |  |
+| Seldovia Village Tribe IRA | [Healthcare Custodian](https://svt.bamboohr.com/careers/368) | Homer, Alaska, United States | $18/hour | 2026-12-04 |  |
 | Texas Children's Hospital | [Patient Care Assistant - Acute Care](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429214) | Austin, TX, United States |  | 2026-12-04 |  |
 | UnitedHealth Group | [Patient Access Representative](https://careers.unitedhealthgroup.com/job/cobleskill/patient-access-representative/34088/101999564112) | Cobleskill, New York | $16 to $29/hour | 2026-12-04 |  |
 | UnitedHealth Group | [Medical Assistant](https://careers.unitedhealthgroup.com/job/laguna-hills/medical-assistant/34088/104162489808) | Laguna Hills, California | $16 to $29/hour | 2026-12-04 |  |
@@ -481,7 +503,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Positive Development | [Child Development Specialist](https://jobs.ashbyhq.com/positive-development/e89746ea-dbc2-4ecb-9d54-2e637b7d1226) | Claremont, CA | $20 to $30/hour | 2026-12-04 |  |
 | Reno Orthopedic Center | [Medical Assistant / MA](https://apply.workable.com/j/5606DCC5AE) | Reno, Nevada, United States |  | 2026-12-04 |  |
 | Reno Orthopedic Center | [Pre-Op/PACU Registered Nurse - Per Diem](https://apply.workable.com/j/A5FDAC62D2) | Reno, Nevada, United States |  | 2026-12-04 |  |
-| Seldovia Village Tribe IRA | [Healthcare Custodian](https://svt.bamboohr.com/careers/368) | Homer, Alaska, United States | $18/hour | 2026-12-04 |  |
 | Specialty1 Partners | [Patient Care Coordinator](https://job-boards.greenhouse.io/specialty1/jobs/4733476006) | Watertown, New York, United States | $17 to $20/hour | 2026-12-04 |  |
 | Surgery Partners | [MRI Technologist](https://job-boards.greenhouse.io/surgerypartners/jobs/4533195009) | Fayetteville, Georgia, United States; Newnan, Georgia, United States |  | 2026-12-04 |  |
 | Texas Health Resources | [RN Virtual Hiring Event! Texas Health Dallas – Emergency Department (ED) - December 14, 2026 – 8AM-3PM – Full ](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013153&lang=en) | Dallas (remote) |  | 2026-12-04 |  |
@@ -735,24 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Monarch Communities | [Care Manager (CNA) Per-Diem - All Shifts](https://jobs.smartrecruiters.com/MonarchCommunities/744000164860086-care-manager-cna-per-diem-all-shifts) | Litchfield, CT, us |  | 2026-12-03 |  |
 | Monarch Communities | [Care Manager (CNA) Full-Time 2nd shift (2:30p-10:30p) - 2 positions available](https://jobs.smartrecruiters.com/MonarchCommunities/744000164861579-care-manager-cna-full-time-2nd-shift-2-30p-10-30p-2-positions-available) | Litchfield, CT, us | $22 to $23/hour | 2026-12-03 |  |
 | Monarch Communities | [Caregiver (HHA/CNA)- Overnight Full Time & Part Time](https://jobs.smartrecruiters.com/MonarchCommunities/744000164829879-caregiver-hha-cna-overnight-full-time-part-time) | Mahwah, NJ, us | $20.31 to $21.31/hour | 2026-12-03 |  |
-| Monarch Communities | [Caregiver (HHA/CNA)- All Shifts Part Time & Per Diem](https://jobs.smartrecruiters.com/MonarchCommunities/744000164825005-caregiver-hha-cna-all-shifts-part-time-per-diem) | Mahwah, NJ, us | $20.31 to $21.31/hour | 2026-12-03 |  |
-| Monarch Communities | [Certified Nursing Assistant (HHA/PCA/Caregiver)](https://jobs.smartrecruiters.com/MonarchCommunities/744000164826819-certified-nursing-assistant-hha-pca-caregiver-) | Tuckahoe, NY, us | $19.50 to $21/hour | 2026-12-03 |  |
-| Munson Healthcare | [Medical Assistant - FFCHC Urgent Care Clinic](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017204416-medical-assistant-ffchc-urgent-care-clinic-) | Traverse City, Michigan, us |  | 2026-12-03 |  |
-| Munson Healthcare | [Medical Business Associate - Cowell Family Cancer Center/Munson Medical Oncology](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017203027-medical-business-associate-cowell-family-cancer-center-munson-medical-oncology-) | Traverse City, Michigan, us |  | 2026-12-03 |  |
-| Munson Healthcare | [Medical Assistant - Cowell Family Cancer Center/Gynecologic Oncology](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017202757-medical-assistant-cowell-family-cancer-center-gynecologic-oncology) | Traverse City, Michigan, us |  | 2026-12-03 |  |
-| Munson Healthcare | [Medical Assistant - Traverse Heart and Vascular](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017199776-medical-assistant-traverse-heart-and-vascular) | Traverse City, Michigan, us |  | 2026-12-03 |  |
-| Munson Healthcare | [Medical Assistant - Family Practice Clinic](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017186616-medical-assistant-family-practice-clinic) | Traverse City, Michigan, us |  | 2026-12-03 |  |
-| Munson Healthcare | [Medical Assistant - Family Practice Clinic](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017186301-medical-assistant-family-practice-clinic) | Traverse City, Michigan, us |  | 2026-12-03 |  |
-| Munson Healthcare | [Medical Assistant - Family Practice Clinic](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017186186-medical-assistant-family-practice-clinic) | Traverse City, Michigan, us |  | 2026-12-03 |  |
-| Munson Healthcare | [Medical Assistant - Family Practice Clinic](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017186146-medical-assistant-family-practice-clinic) | Traverse City, Michigan, us |  | 2026-12-03 |  |
-| Munson Healthcare | [Medical Assistant - Nephrology Clinic](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017182366-medical-assistant-nephrology-clinic) | Traverse City, Michigan, us |  | 2026-12-03 |  |
-| Nationwide Vision | [Optometric Technician - Training Provided!](https://job-boards.greenhouse.io/nationwidevision/jobs/8968914002) | Phoenix, AZ |  | 2026-12-03 |  |
-| Nationwide Vision | [Optometric Technician - Training Provided!](https://job-boards.greenhouse.io/nationwidevision/jobs/8968865002) | Tucson, AZ |  | 2026-12-03 |  |
-| Nationwide Vision | [Optometric Technician - Training Provided!](https://job-boards.greenhouse.io/nationwidevision/jobs/8968889002) | Phoenix, AZ |  | 2026-12-03 |  |
-| Northwestern Memorial Healthcare | [Physician Assistant or Nurse Practitioner - Bone Health (Osteoporosis), Full-time, Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164911999-physician-assistant-or-nurse-practitioner-bone-health-osteoporosis-full-time-days) | Bloomingdale, IL, us |  | 2026-12-03 |  |
-| Northwestern Memorial Healthcare | [Physician Assistant - Surgical Nocturnist, Full-time, Nights](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164911284-physician-assistant-surgical-nocturnist-full-time-nights) | Lake Forest, IL, us |  | 2026-12-03 |  |
-| Northwestern Memorial Healthcare | [Client Office Phlebotomist FLOAT-Full-time Days DC](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164909379-client-office-phlebotomist-float-full-time-days-dc) | Joliet, IL, us |  | 2026-12-03 |  |
-| Northwestern Memorial Healthcare | [Registered Nurse-Cardiology Full Time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164904134-registered-nurse-cardiology-full-time-days) | Palos Heights, IL, us |  | 2026-12-03 |  |
-| Northwestern Memorial Healthcare | [CT Technologist-Imaging Casual Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164907414-ct-technologist-imaging-casual-days) | Lake Forest, IL, us |  | 2026-12-03 |  |
-| Northwestern Memorial Healthcare | [Nurse Clinician-Urology Full Time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164907570-nurse-clinician-urology-full-time-days) | Lake Forest, IL, us |  | 2026-12-03 |  |
-| Northwestern Memorial Healthcare | [Client Office Phlebotomist-Part-time Days KA](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164907560-client-office-phlebotomist-part-time-days-ka) | Wood River, IL, us |  | 2026-12-03 |  |

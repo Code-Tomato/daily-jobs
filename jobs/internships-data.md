@@ -1,11 +1,19 @@
 # Internships and co-ops: Data, ML and AI
 
-1,385 open, newest first (by the date the scraper first saw them), updated 2026-12-06. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,388 open, newest first (by the date the scraper first saw them), updated 2026-12-07. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Mubit | [Research Intern](https://jobs.ashbyhq.com/mubit/49b1c4d0-0a92-48a8-9208-1b2fbfeb76e5) | San Francisco (hybrid) |  | 2026-12-07 |  |
+| Category Labs | [Research Intern, Summer 2027](https://jobs.ashbyhq.com/category-labs/248a6400-c18e-4627-9c8c-1b1054869075) · Summer 2027 | New York | $500 to $4,500/week | 2026-12-07 |  |
+| Together AI | [Research Intern, Frontier Agents (Summer 2027)](https://job-boards.greenhouse.io/togetherai/jobs/5238468007) · Summer 2027 | San Francisco | $58 to $70/hour | 2026-12-07 |  |
+| Together AI | [Research Intern, Inference (Summer 2027)](https://job-boards.greenhouse.io/togetherai/jobs/5238462007) · Summer 2027 | San Francisco | $58 to $70/hour | 2026-12-07 |  |
+| Together AI | [Systems Research Engineer Intern - GPU Programming (Summer 2027)](https://job-boards.greenhouse.io/togetherai/jobs/5238460007) · Summer 2027 | San Francisco | $58 to $70/hour | 2026-12-07 |  |
+| Saronic | [Enterprise Technology Intern - AI and Automation (Summer 2027)](https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1) · Summer 2027 | Austin, TX |  | 2026-12-07 | US citizens/persons only |
+| Alinia Ai | [Applied AI Research Intern](https://jobs.gem.com/alinia-ai/am9icG9zdDrncD08rCJoVL3bQUn0vYPi) | Spain, United States |  | 2026-12-07 |  |
+| Twin Labs | [Research Engineering Internship](https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4) | Remote |  | 2026-12-07 |  |
 | Sierra Space | [2027 Summer Internship - IT (Infrastructure, Analytics, AI)](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---IT--Infrastructure--Analytics--AI-_R26622-1) · Summer 2027 | Louisville, CO | $27 to $38.50/hour | 2026-12-06 | US citizens/persons only |
 | Seven Research | [Machine Learning Engineer - Summer Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) · Summer | New York | $200,000 to $300,000 | 2026-12-05 |  |
 | DLH | [AI & Technology Support Intern (Job 1552)](https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007) | United States - Remote | $25 to $38/hour | 2026-12-05 |  |
@@ -425,7 +433,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Duolingo | [AI Research Intern (PhD)](https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002) | New York, NY; Pittsburgh, PA | $67 to $69/hour | 2026-11-07 |  |
 | Invesco | [Early Career Intern - Real Estate (Data Science)](https://invesco.wd1.myworkdayjobs.com/IVZ/job/Dallas-Texas/Early-Career-Intern---Real-Estate--Data-Science-_R-15091-1) | Dallas, Texas | $40/hour | 2026-11-07 |  |
 | Keysight | [Machine Learning — PhD Intern (Modeling and Data Analysis)](https://jobs.keysight.com/careers-home/jobs/54742) | Calabasas, California | $51 to $56/hour | 2026-11-07 |  |
-| Keysight | [Agentic AI — PhD Intern (Modeling Agent)](https://jobs.keysight.com/careers-home/jobs/54739) | Calabasas, California | $51 to $56/hour | 2026-11-07 |  |
+| Keysight | [Agentic AI — PhD Intern (Modeling Agent)](https://jobs.keysight.com/careers-home/jobs/54739) | Sacramento, California | $51 to $56/hour | 2026-11-07 |  |
 | Keysight | [Agentic AI — PhD Intern (Autonomous AI Agent)](https://jobs.keysight.com/careers-home/jobs/54741) | Calabasas, California | $51 to $56/hour | 2026-11-07 |  |
 | Lila Sciences | [Co-op, AI for Protein Design](https://job-boards.greenhouse.io/lilasciences/jobs/4480337009) | San Francisco, CA USA |  | 2026-11-07 |  |
 | Microsoft | [Research Intern - AI & Human Systems](https://apply.careers.microsoft.com/careers/job/1970393557056017) | New York, NY, US; Cambridge, MA, US | $6,810 to $14,610/month | 2026-11-07 |  |
@@ -620,7 +628,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Cylake, Inc | [Security Research Intern (2027 Masters/PhD)](https://jobs.ashbyhq.com/cylake-inc/9cf7d73e-84cf-4bf6-aaae-75c58f72e56d) | Sunnyvale |  | 2026-11-04 | no visa sponsorship |
 | Henry Ford Health | [Research Student- Surgical Research](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990015157186-research-student-surgical-research) | Detroit, MI, us |  | 2026-11-04 |  |
 | Judi Health | [Data Engineering Fall Intern (Part Time)](https://job-boards.greenhouse.io/judihealth/jobs/5418671008) · Fall | Denver, Colorado, United States; New York, New York, United States | $20 to $22/hour | 2026-11-04 |  |
-| Saronic Technologies | [Enterprise Technology Intern - AI and Automation (Summer 2027)](https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1) · Summer 2027 | Austin, TX |  | 2026-11-04 | US citizens/persons only |
 | Allen Control Systems | [Computer Vision/Machine Learning Intern, 2027](https://jobs.ashbyhq.com/allen-control-systems/a7831fef-7125-4c03-b828-5f0472989037) · Summer 2027 | Austin, TX |  | 2026-11-04 |  |
 | Flagship Pioneering Co-Op Program | [Pioneering Intelligence: Data Science Co-Op (Embedded Science Team)](https://job-boards.greenhouse.io/fspco-op012325/jobs/8783960002) | Cambridge, MA USA | $25 to $35/hour | 2026-11-04 |  |
 | M3USA | [AI Engineering Intern (Remote)](https://jobs.smartrecruiters.com/M3USA/744000148244649-ai-engineering-intern-remote-) | Fort Washington, PA, us (remote) |  | 2026-11-04 |  |
@@ -749,10 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Applied Materials | [Summer 2027 Data Scientist Intern -Bachelor's (Austin, TX)](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Summer-2027-Data-Scientist-Intern--Bachelor-s--Austin--TX-_R2627409) · Summer 2027 | Austin,TX |  | 2026-10-29 |  |
 | Applied Materials | [Summer 2027 Data Scientist Intern - Master's (Santa Clara, CA)](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Scientist-Intern---Master-s--Santa-Clara--CA-_R2627691) · Summer 2027 | Santa Clara,CA |  | 2026-10-29 |  |
 | Constellation Energy | [2027 Geothermal Production Analytics Engineering Intern - Geysers](https://jobs.constellationenergy.com/careers-home/jobs/140400) | Middletown, California |  | 2026-10-29 |  |
-| FormFactor | [Electrical Design Automation Intern – AI & EDA Automation](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Electrical-Design-Automation-Intern---AI---EDA-Automation_JR101304) | Livermore, CA | $30.95 to $40.64/hour | 2026-10-29 |  |
-| Intuitive Surgical | [AI Research Intern](https://jobs.smartrecruiters.com/Intuitive/744000158312151-ai-research-intern) | Sunnyvale, CA, us |  | 2026-10-29 |  |
-| Lila Sciences | [Co-Op, Structuring Scientific Data for Discovery](https://job-boards.greenhouse.io/lilasciences/jobs/4469150009) | Cambridge, MA USA; San Francisco, CA USA |  | 2026-10-29 |  |
-| Microsoft | [Research Intern - MSR Systems Research Group - Redmond](https://apply.careers.microsoft.com/careers/job/1970393557050039) | Redmond, WA, US | $6,810 to $14,610/month | 2026-10-29 |  |
-| Microsoft | [Research Intern - Machine Learning and Optimization - Redmond](https://apply.careers.microsoft.com/careers/job/1970393557049981) | Redmond, WA, US | $6,810 to $14,610/month | 2026-10-29 |  |
-| T-Mobile | [Summer 2027 Assoc AI Engineer Internship](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Assoc-AI-Engineer-Internship_REQ380492) · Summer 2027 | Overland Park, Kansas | $27 to $50/hour | 2026-10-29 |  |
-| Morgan Stanley | [2027 Institutional Equity Quantitative Finance Off-Cycle Internship - Derivatives (New York)](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22415-2027-Institutional-Equity-Quantitative-Finance-Off-Cycle-Internship-Derivatives-New-York/en-GB) | New York, United States of America | $72.12 to $84.14/hour | 2026-10-29 |  |

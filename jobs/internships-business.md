@@ -1,11 +1,28 @@
 # Internships and co-ops: Business, consulting and operations
 
-2,311 open, newest first (by the date the scraper first saw them), updated 2026-12-06. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+2,310 open, newest first (by the date the scraper first saw them), updated 2026-12-07. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AccorHotel | [Guest Experience Coordinator (Internship)](https://jobs.smartrecruiters.com/AccorHotel/744000165642716-guest-experience-coordinator-internship-) | Kohala Coast, Hawaii, us | $29.52/hour | 2026-12-07 |  |
+| Bosch | [Logistics Technical Writing Internship](https://jobs.smartrecruiters.com/BoschGroup/744000165741529-logistics-technical-writing-internship) | Pineville, NC, us |  | 2026-12-07 |  |
+| Clera | [Operations Intern](https://jobs.ashbyhq.com/Clera/f9fb2262-cd04-41b6-8523-af13b0f50e50) | Salt Lake City | $20 to $25/hour | 2026-12-07 | no visa sponsorship |
+| Clera | [Strategy & Operations Working Student](https://jobs.ashbyhq.com/Clera/bf5f16de-0187-42a1-9b5c-9a8a3a1de4d9) | San Francisco |  | 2026-12-07 | no visa sponsorship |
+| Clera | [Strategic Operations Intern](https://jobs.ashbyhq.com/Clera/98b46336-8ec9-44b6-95fb-32f6d12d44f8) | New York |  | 2026-12-07 |  |
+| All In Energy | [Community Engagement Team Internship](https://allinenergy.bamboohr.com/careers/70) | Flexible, Massachusetts, United States | $21.70/hour | 2026-12-07 |  |
+| Tacto | [[Intern] Founder's Associate (Growth)](https://jobs.ashbyhq.com/tacto/776490ef-95ff-48fd-8681-ae3688cb1454) | Chicago | $3,000 to $5,000/month | 2026-12-07 |  |
+| Tidal Partners | [2028 Summer Analyst](https://tidalpartners.breezy.hr/p/38e815b1f710-2028-summer-analyst) · Summer 2028 | Palo Alto, CA |  | 2026-12-07 |  |
+| Mountain True | [Southwestern Region Events & Outreach Intern](https://mountaintrue.bamboohr.com/careers/49) | Murphy, North Carolina, United States | $11/hour | 2026-12-07 |  |
+| Ecology Project International | [Bitterroot Wildlife Internship- Student Participant - Summer 2027](https://ecologyproject.bamboohr.com/careers/137) · Summer 2027 | Missoula, Montana, United States |  | 2026-12-07 |  |
+| SLC Public Library | [Afterschool and Summer Program Associate](https://slcpl.bamboohr.com/careers/86) · Summer | Salt Lake City, Utah, United States | $27.30/hour | 2026-12-07 |  |
+| Digital Strike | [Sales & Marketing Coordinator Intern (Summer 2027)](https://digitalstrike.bamboohr.com/careers/23) · Summer 2027 | Webster Groves, Missouri, United States | $20/hour | 2026-12-07 |  |
+| Relay | [Value Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/relaypro/jobs/8245644) · Summer 2027 | Raleigh, NC |  | 2026-12-07 |  |
+| Saronic | [Supply Chain Intern (Summer 2027)](https://jobs.ashbyhq.com/saronic/fe4b7026-42a9-4774-b223-fff882a39bc8) · Summer 2027 | Austin, TX |  | 2026-12-07 | US citizens/persons only |
+| New York Life | [2027 Group Benefit Solutions (GBS) - Service Operations Strategy & Planning Intern](https://careers.newyorklife.com/careers/job/44603085) | Philadelphia, Pennsylvania, United States | $21/hour | 2026-12-07 |  |
+| BroadFutures | [BroadFutures' DC Winter 2027 Internship Program](https://broadfutures.pinpointhq.com/en/postings/67068bb7-b650-4c4a-abbe-2a8ea12de025) · Winter 2027 | Washington, Washington DC |  | 2026-12-07 |  |
+| TikTok | [Category Management Project Intern (TikTok Shop - US Operation) - 2027 Start](https://lifeattiktok.com/search/7715344069258381573) | Seattle, Washington, United States of America |  | 2026-12-07 |  |
 | Throttle and Thrive | [Paid Internship for Lead BHT / RADT /CADC](https://throttleandthrive.bamboohr.com/careers/147) | Palos Verdes Estates, California, United States |  | 2026-12-06 |  |
 | Sierra Space | [2027 Summer Internship - Solar Operations](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Broomfield-CO/XMLNAME-2027-Summer-Internship---Solar-Operations_R26632-1) · Summer 2027 | Broomfield, CO | $29.75 to $38.50/hour | 2026-12-06 | US citizens/persons only |
 | Sierra Space | [2027 Summer Internship - Supply Chain](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Supply-Chain_R26620) · Summer 2027 | Centennial, CO | $27 to $38.50/hour | 2026-12-06 | US citizens/persons only |
@@ -298,8 +315,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | HCSC | [Early Careers - Business Analyst Intern](https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/IL---Chicago/Early-Careers---Business-Analyst-Intern_R0059500) | IL - Chicago | $19.13 to $34.17/hour | 2026-11-21 | no visa sponsorship |
 | Marsh McLennan | [Workforce and Rewards Summer Associate (MBA or Masters Track)- Boston- MBA Program 2027](https://mmc.wd1.myworkdayjobs.com/MMC/job/Boston---High-St/Workforce-and-Rewards-Summer-Associate--MBA-or-Masters-Track---Boston--MBA-Program-2027_R_373574) · Spring 2028 | Boston - High St (hybrid) |  | 2026-11-21 | no visa sponsorship |
 | Method, a GlobalLogic company | [Residency Internship Program - Design](https://job-boards.greenhouse.io/method/jobs/8205864003) | Charlotte, Atlanta, Denver, New York, US- Remote | $20/hour | 2026-11-21 |  |
-| Meyocks | [SEO + Content Strategy Intern](https://meyocks.bamboohr.com/careers/72) | West Des Moines, Iowa, United States |  | 2026-11-21 |  |
-| Meyocks | [Brand Strategy Intern](https://meyocks.bamboohr.com/careers/76) | West Des Moines, Iowa, United States |  | 2026-11-21 |  |
 | Minitab | [Business Development Intern](https://job-boards.greenhouse.io/minitab/jobs/8210859003) | State College, Pennsylvania, United States |  | 2026-11-21 | no visa sponsorship |
 | Minitab | [Sales Operations Analyst Intern](https://job-boards.greenhouse.io/minitab/jobs/8200684003) | State College, Pennsylvania, United States |  | 2026-11-21 | no visa sponsorship |
 | NASA JPL | [Business Administration Academic Part-time Intern](https://www.jpl.jobs/us/en/job/R6311) | Pasadena, California, United States of America | $21 to $24.50/hour | 2026-11-21 |  |
@@ -464,7 +479,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SiriusXM | [Spring Intern, Music Programming Operations - Miami - Part-Time](https://careers.siriusxm.com/careers-home/jobs/17668) · Spring | Miami, Florida | $18/hour | 2026-11-13 |  |
 | SiriusXM | [Spring Intern, Sports Programming - Part-Time](https://careers.siriusxm.com/careers-home/jobs/17660) · Spring | New York, New York | $18/hour | 2026-11-13 |  |
 | Symphony Communication Services | [Summer Intern](https://symphony.com/company/apply?gh_jid=8382811) · Summer | New York | $30/hour | 2026-11-13 |  |
-| Veracity Insurance Solutions | [Automation Specialist Intern](https://ats.rippling.com/veracityinsurance-careers/jobs/e0e9d2a0-6877-4e2b-a8be-cc0f79ceaf7f) | Pleasant Grove, UT | $20/hour | 2026-11-13 |  |
+| Veracity Insurance Solutions | [Automation Specialist Intern](https://ats.rippling.com/veracityinsurance-careers/jobs/e0e9d2a0-6877-4e2b-a8be-cc0f79ceaf7f) | Remote (United States) | $20/hour | 2026-11-13 |  |
 | Walmart Global Tech | [Summer 2027 Corporate Intern: eCommerce Site Experience](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--eCommerce-Site-Experience_R-2699454) · Summer 2027 | Bentonville, AR | $21 to $40/hour | 2026-11-13 | no visa sponsorship |
 | Walmart Global Tech | [Summer 2027 Corporate Intern: eCommerce Site Experience](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--eCommerce-Site-Experience_R-2699496) · Summer 2027 | Bentonville, AR | $21 to $40/hour | 2026-11-13 | no visa sponsorship |
 | Netflix | [Strategy MBA Internship, Summer 2027](https://explore.jobs.netflix.net/careers/job/790319427586) · Summer 2027 | Los Angeles, California, United States of America |  | 2026-11-13 |  |
@@ -652,12 +667,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Fehr & Peers | [Transportation Internship (Summer 2027)](https://jobs.lever.co/fehrandpeers/981eb88e-958e-46fa-a91d-fda4139132af) · Summer 2027 | Tacoma, Washington |  | 2026-11-05 |  |
 | Fehr & Peers | [Transportation Internship (Summer 2027)](https://jobs.lever.co/fehrandpeers/de59e4af-bc9d-4a6b-bf5c-c3b6fb9f6a30) · Summer 2027 | Los Angeles, California |  | 2026-11-05 |  |
 | Fehr & Peers | [Transportation Internship (Summer 2027)](https://jobs.lever.co/fehrandpeers/eaac4489-7f75-4b58-a0b6-27dcc08396e7) · Summer 2027 | Sacramento, California |  | 2026-11-05 |  |
-| Girls on the Run Minnesota | [Program Internship (Twin Cities)](https://gotrminnesota.bamboohr.com/careers/35) · Spring 2027 | St. Paul, Minnesota, United States | $17.50/hour | 2026-11-05 |  |
-| Girls on the Run Minnesota | [Program Internship (Duluth)](https://gotrminnesota.bamboohr.com/careers/36) · Spring 2027 | Duluth, Minnesota, United States (Remote) | $17.50/hour | 2026-11-05 |  |
 | IMA Financial Group | [W3 Intern - Summer 2027](https://imacorp.com/careers/openings/5274335007?gh_jid=5274335007) · Summer 2027 | St. Petersburg, FL |  | 2026-11-05 |  |
 | GenWealth Financial Advisors | [Pathway Intern: Year Round](https://genwealthfinancialadvisors.bamboohr.com/careers/55) | Alexander, Arkansas, United States | $14/hour | 2026-11-05 |  |
 | TH Experiential | [ACCOUNT MANAGEMENT/PM INTERNSHIP](https://thexperiential.bamboohr.com/careers/189) | Remote |  | 2026-11-05 |  |
-| Water for Good | [Impact Assessment and Reporting Intern](https://waterforgood.bamboohr.com/careers/175) | Bentonville, Arkansas, United States | $14/hour | 2026-11-05 |  |
 | Strada Education Foundation | [Strada Education Foundation Internship: Executive Affairs Intern](https://jobs.lever.co/stradaeducation/b7d12a46-921c-4434-89e5-08b391654928) | Washington, DC | $22.75 to $25/hour | 2026-11-05 |  |
 | DoorDash | [Drone Operations, Intern - Labs (Summer 2027)](https://job-boards.greenhouse.io/doordashusa/jobs/8312381) · Summer 2027 | San Francisco, CA |  | 2026-11-05 |  |
 | Stand Together | [KIP Spring 2027 - Legislative Intern - Citizens Against Government Waste](https://jobs.lever.co/standtogether/7fbfcfa1-c229-4a95-9006-329375973572) · Spring 2027 | Washington, DC (remote) |  | 2026-11-05 |  |
@@ -673,8 +685,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ACT Group | [Operations Summer Intern](https://careers.actgroup.com/v/8869271002?gh_jid=8869271002) · Summer | New York, NY, United States | $30 to $40/hour | 2026-11-05 |  |
 | Hunter Douglas | [2027 MBA Program - Internship](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8014482003?gh_jid=8014482003) | New York, Atlanta, Colorado, Irvine, Florida, Texas |  | 2026-11-05 |  |
 | Stand Together | [KIP Spring 2027 - Events Intern - Competitive Enterprise Institute](https://jobs.lever.co/standtogether/a9aae301-77fc-4ca7-afea-1805de69f185) · Spring 2027 | Washington, DC |  | 2026-11-05 |  |
-| National Center on Sexual Exploitation | [Internship: Corporate Advocacy](https://ncose.bamboohr.com/careers/214) | Washington, District of Columbia, United States |  | 2026-11-05 |  |
-| Cultural Survival | [Spring 2027 - Grantmaking Program Internship - Remote / Primavera 2027 - Pasantía de Concesión de Subvenciones](https://culturalsurvival.bamboohr.com/careers/117) · Spring 2027 | Remote |  | 2026-11-05 |  |
 | University of Pikeville | [WS - Spring Term INTERNSHIP - Pike Co Tourism Welcome Center – Tourism Assistant - FWS](https://upike.bamboohr.com/careers/567) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 |  |
 | University of Pikeville | [WS - Spring Term INTERNSHIP - Appalachian Center For The Arts Stage Management Intern - FWS](https://upike.bamboohr.com/careers/568) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 |  |
 | University of Pikeville | [WS - Spring Term INTERNSHIP - Appalachian Center For The Arts Tech/Design Assistant - FWS](https://upike.bamboohr.com/careers/569) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 |  |
@@ -694,16 +704,15 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Passion For Life | [General Volunteer/Internship Applications](https://mypassion4life.bamboohr.com/careers/59) | Atlanta, Georgia, United States |  | 2026-11-05 |  |
 | Safe Harbor | [Volunteer Engagement Intern (Unpaid/Spring 2027)](https://safeharborsc.bamboohr.com/careers/225) · Spring 2027 | Greenville, South Carolina, United States |  | 2026-11-05 |  |
 | Passion For Life | [Internship - Career Coach](https://mypassion4life.bamboohr.com/careers/45) · Spring 2027 | Atlanta, Georgia, United States |  | 2026-11-05 |  |
-| Passion For Life | [Internship - School Program Coordinator/Site Lead](https://mypassion4life.bamboohr.com/careers/50) | Atlanta, Georgia, United States |  | 2026-11-05 |  |
 | Stand Together | [KIP Spring 2027 - Programs & Events Intern - America's Future](https://jobs.lever.co/standtogether/2880654f-d555-44e6-91fe-aee484184917) · Spring 2027 | Washington, DC |  | 2026-11-05 |  |
 | Fortis | [Global Travel Intern - Spring 2027](https://fortis.bamboohr.com/careers/68) · Spring 2027 | Greenville, South Carolina, United States |  | 2026-11-05 |  |
 | Fortis | [Global Travel Intern - Summer 2027](https://fortis.bamboohr.com/careers/69) · Summer 2027 | Greenville, South Carolina, United States |  | 2026-11-05 |  |
-| Orion180 Insurance Services LLC | [2027 Orion180 Summer Internship](https://ats.rippling.com/orion180/jobs/0feb7084-29ed-4114-a50a-8c1bb82c1abe) · Summer | Melbourne, FL |  | 2026-11-05 |  |
+| Orion180 Insurance Services LLC | [2027 Orion180 Summer Internship](https://ats.rippling.com/orion180/jobs/0feb7084-29ed-4114-a50a-8c1bb82c1abe) · Summer | Irving, TX |  | 2026-11-05 |  |
 | Cross Creek Nursery | [Landscape Operations & Design Summer Internship](https://crosscreeknursery.bamboohr.com/careers/108) · Summer | North Chesterfield, Virginia, United States |  | 2026-11-05 |  |
+| Owen Ames Kimball | [Assistant Superintendent - Intern](https://oakmi.bamboohr.com/careers/242) | Grand Rapids, Michigan, United States |  | 2026-11-05 |  |
 | Passion For Life | [Internship - Marketing Assistant](https://mypassion4life.bamboohr.com/careers/56) | Atlanta, Georgia, United States |  | 2026-11-05 |  |
 | Dove Schools of Tulsa | [Intern](https://doveschoolstulsa.bamboohr.com/careers/259) | Tulsa, Oklahoma, United States |  | 2026-11-05 |  |
 | Ethree | [2027 Consulting Internship](https://jobs.lever.co/ethree/4e029b3e-2c44-4f90-a04c-3980f4dedd57) | San Francisco, CA |  | 2026-11-05 | no visa sponsorship |
-| J.S. Held LLC | [IP, Expert Testimony Internship - Summer 2027 (Ocean Tomo, a part of J.S. Held)](https://jobs.smartrecruiters.com/JSHeldLLC/744000149712069-ip-expert-testimony-internship-summer-2027-ocean-tomo-a-part-of-j-s-held-) · Summer 2027 | Chicago, IL, us | $30 to $34/hour | 2026-11-05 | no visa sponsorship |
 | NYISO Internship Program | [Intern - Interconnection Coordination Engineering](https://job-boards.greenhouse.io/nyisointernships/jobs/5236018007) | Rensselaer, New York, United States | $22 to $35/hour | 2026-11-05 |  |
 | Passion For Life | [Internship - Program Coordinator](https://mypassion4life.bamboohr.com/careers/47) | Atlanta, Georgia, United States |  | 2026-11-05 |  |
 | Drake & Associates | [Client Operations Intern](https://drakeandassociates.bamboohr.com/careers/87) | Waukesha, Wisconsin, United States |  | 2026-11-05 |  |
@@ -719,12 +728,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Wind Energy Transmission Texas | [Summer 2027 Transmission Planning Intern](https://windenergyoftexas.bamboohr.com/careers/144) · Summer 2027 | Austin, Texas, United States |  | 2026-11-05 |  |
 | Commercial Fire Protection, Inc. | [Fire Life Safety Apprentice](https://cfp.bamboohr.com/careers/245) | PHOENIX, Arizona, United States |  | 2026-11-05 |  |
 | BGE, Inc | [HOUSTON - Planning & Landscape Architecture, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5415804008) | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 |  | 2026-11-05 |  |
-| Delta /v/ Forensic Engineering | [Associate Engineer Intern](https://deltavinc.bamboohr.com/careers/65) · Summer 2026 | Charlotte, North Carolina, United States |  | 2026-11-05 |  |
 | Colossal Biosciences | [Summer 2027 Internships - General Interest Posting](https://colossal.com/careers/?gh_jid=6178142004) · Summer 2027 | Dallas, TX |  | 2026-11-05 |  |
 | Dreamgolf | [2027 Golf Operations Internship at Sand Valley](https://jobs.lever.co/dreamgolf/e7677bba-c27f-41e0-a74d-325ecdafabca) | Nekoosa, WI |  | 2026-11-05 |  |
 | Metopera | [Executive Office Internship](https://jobs.lever.co/metopera/b989b364-3031-48ab-a467-f6dcfa926644) | Lincoln Center - New York, NY |  | 2026-11-05 |  |
 | PMAT | [PMAT Internship Opportunities](https://pmat.bamboohr.com/careers/314) | Washington DC, District of Columbia, United States (Remote) |  | 2026-11-05 | US citizens/persons only, clearance |
-| TH Experiential | [Creative Strategy Internship Fall/Winter 2026](https://thexperiential.bamboohr.com/careers/182) · Winter 2026 | New York, New York, United States (Remote) |  | 2026-11-05 |  |
 | Bethel University | [Leadership Institute Intern](https://ats.rippling.com/bethel-university-students/jobs/ac543850-38c7-4713-8bfb-29943fdbfed3) | Saint Paul, MN |  | 2026-11-05 | no visa sponsorship |
 | Crest Industries | [DIS-TRAN Steel 2027 Internship](https://jobs.lever.co/crestoperations/c0c5625b-1b11-4314-9e2f-e3cad468bd16) | Pineville, Louisiana |  | 2026-11-05 |  |
 | Miebach | [Supply Chain Intern - Summer 2027](https://ats.rippling.com/miebach-northamerica-career-page/jobs/0b9ca8de-0565-4d1c-8821-963093bcda6a) · Summer 2027 | Fishers, IN |  | 2026-11-05 |  |
@@ -745,14 +752,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | University of Pikeville | [WS - Library Student Assistant](https://upike.bamboohr.com/careers/416) | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 |  |
 | University of Pikeville | [WS - Library Student Assistant II](https://upike.bamboohr.com/careers/417) | Pikeville, Kentucky, United States | $9.75/hour | 2026-11-05 |  |
 | California Appellate Project | [Summer Intern - 2027](https://capsf.bamboohr.com/careers/38) · Summer | San Francisco, California, United States |  | 2026-11-05 |  |
-| National Center on Sexual Exploitation | [Internship: Executive Leadership & Special Projects (Winter 2027)](https://ncose.bamboohr.com/careers/206) · Winter 2027 | Washington, District of Columbia, United States |  | 2026-11-05 |  |
 | Township of Upper St Clair | [Internship -Local Government Administration](https://townshipusc.bamboohr.com/careers/236) | Upper St. Clair, Pennsylvania, United States | $13/hour | 2026-11-05 |  |
 | Endpoint Clinical | [Business Development Intern](https://jobs.lever.co/endpointclinical/22bcfb31-cc62-4c7d-a43b-87a0fa79ce32) | Remote US |  | 2026-11-05 |  |
 | Color Bar Hair Salon | [Stylist Assistant (Intern)](https://colorbar.bamboohr.com/careers/101) | Magnolia, Texas, United States |  | 2026-11-05 |  |
 | Dreamgolf | [2027-2028 Assistant in Training (AIT) Internship / The Lido & 21 Golf Club](https://jobs.lever.co/dreamgolf/0fc1480f-645d-4b7f-b5f1-5069bd3de9a5) | Nekoosa, WI |  | 2026-11-05 |  |
-| Adjective & Co. | [Account Management Intern](https://jobs.smartrecruiters.com/AdjectiveCo/744000136550381-account-management-intern) | Jacksonville Beach, FL, us |  | 2026-11-05 |  |
-| Wellnest Fertility | [Wellnest Business Development Intern](https://job-boards.greenhouse.io/wellnestfertility/jobs/5156211007) · Summer 2026 | Ogden, Utah (onsite) |  | 2026-11-05 |  |
-| Dove Schools of Oklahoma | [Intern](https://doveschoolsoklahoma.bamboohr.com/careers/324) | WARR ACRES, Oklahoma, United States |  | 2026-11-05 |  |
-| Konare Law | [2027 Summer Associate](https://konarelaw.bamboohr.com/careers/159) · Summer 2027 | Timonium, Maryland, United States |  | 2026-11-05 |  |
-| Bailey-Harris Construction | [Co-op/Intern Fall 2027](https://baileyharris.bamboohr.com/careers/136) · Fall 2027 | Auburn, Alabama, United States |  | 2026-11-05 |  |
-| SFMOMA | [Archives and Records Management Intern: Artwork Documentation](https://jobs.lever.co/sfmoma/1f7fa3df-ef91-460c-a93d-9673565028a7) · Fall 2027 | San Francisco, CA |  | 2026-11-05 |  |

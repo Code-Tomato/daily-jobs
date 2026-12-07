@@ -1,11 +1,19 @@
 # Internships and co-ops: Software engineering
 
-1,451 open, newest first (by the date the scraper first saw them), updated 2026-12-06. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,446 open, newest first (by the date the scraper first saw them), updated 2026-12-07. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Atalanta | [Forward Deployed Engineer Intern](https://jobs.ashbyhq.com/atalanta/f7625af9-5408-44bd-a707-7f4519ca41d8) | Washington D.C. | $100,000 to $150,000 | 2026-12-07 | US citizens/persons only, clearance |
+| Atalanta | [Software Engineer Intern](https://jobs.ashbyhq.com/atalanta/52011b21-df9a-4304-81a9-005a79f55335) | Washington D.C. | $100,000 to $150,000 | 2026-12-07 | US citizens/persons only, clearance |
+| Relay | [Solutions Engineer Intern (Summer 2027 Opportunity)](https://job-boards.greenhouse.io/relaypro/jobs/8214334) · Summer 2027 | Raleigh, NC |  | 2026-12-07 |  |
+| Saronic | [Information Technology Intern (Summer 2027)](https://jobs.ashbyhq.com/saronic/0fa1ca8f-0dca-43cc-a5fa-59c40840986f) · Summer 2027 | Austin, TX |  | 2026-12-07 | US citizens/persons only |
+| Saronic | [Forward Deployed Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/saronic/cffe4bc2-5f34-45bf-904d-e9a6c8a8e5ce) · Summer 2027 | Austin, TX |  | 2026-12-07 | US citizens/persons only |
+| Saronic | [Software Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/saronic/60afb634-5515-4347-824a-3816735541c2) · Summer 2027 | Austin, TX |  | 2026-12-07 | US citizens/persons only |
+| Contactout | [Software Engineering Intern](https://jobs.gem.com/contactout/am9icG9zdDq1QXt6QdKank3Fr9xTURYZ) | London, Austin |  | 2026-12-07 |  |
+| Atalanta | [Software Understanding Researcher (PhD Internship)](https://jobs.ashbyhq.com/atalanta/c65215c6-9f9e-4521-895a-0a00f73d3e9b) | Washington D.C. | $150,000 to $180,000 | 2026-12-07 | US citizens/persons only, clearance |
 | Clera | [Product Engineer Intern, Mobile](https://jobs.ashbyhq.com/Clera/ddc1ed01-e5b9-4952-9823-8a1d5cb6aacc) | United States (remote) | $4,000 to $8,000/month | 2026-12-06 |  |
 | Sierra Space | [2027 Summer Internship - Cybersecurity](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Cybersecurity_R26617-1) · Summer 2027 | Louisville, CO | $27 to $38.50/hour | 2026-12-06 | US citizens/persons only |
 | Lam Research | [2027 Summer - Computational Software Engineering Intern - PhD](https://careers.lamresearch.com/careers/job/1099557272232) · Summer 2027 | Waltham, MA, US |  | 2026-12-05 |  |
@@ -57,7 +65,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Keysight | [R&D Software Engineering Internship](https://jobs.keysight.com/careers-home/jobs/53652) | Calabasas, California | $51.84 to $55.83/hour | 2026-12-03 |  |
 | Ericsson | [Cybersecurity Intern](https://jobs.ericsson.com/careers/job/563121777707888) | Plano, TX, US |  | 2026-12-02 | no visa sponsorship |
 | Ericsson | [Software Engineering Intern](https://jobs.ericsson.com/careers/job/563121776668598) | Plano, TX, US |  | 2026-12-02 | no visa sponsorship |
-| Houston Engineering, Inc. | [IT Support Intern](https://jobs.smartrecruiters.com/HoustonEngineeringInc/744000164667550-it-support-intern) | Fargo, ND, us |  | 2026-12-02 |  |
 | Intuitive Surgical | [AI Solutions Engineering Intern, Global Operations](https://jobs.smartrecruiters.com/Intuitive/744000164668000-ai-solutions-engineering-intern-global-operations) | Sunnyvale, CA, us |  | 2026-12-02 |  |
 | Intuitive Surgical | [Software Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000164668929-software-engineering-intern) | Sunnyvale, CA, us |  | 2026-12-02 |  |
 | Intuitive Surgical | [Embedded Software Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000164668489-embedded-software-engineering-intern) | Sunnyvale, CA, us |  | 2026-12-02 |  |
@@ -144,7 +151,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Simpson Gumpertz & Heger | [Technical Intern, Building Technology Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8858513002?gh_jid=8858513002) · Summer 2027 | New York, New York, United States | $30.25 to $38.25/hour | 2026-11-26 |  |
 | Veeva Systems | [Intern Software Engineer (Summer 2027)](https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2) · Summer 2027 | Massachusetts - Boston | $35/hour | 2026-11-26 | no visa sponsorship |
 | Veeva Systems | [Intern Software Engineer (Summer 2027)](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7) · Summer 2027 | California - Pleasanton | $40/hour | 2026-11-26 | no visa sponsorship |
-| Base Power | [Quantitative Developer Intern](https://jobs.ashbyhq.com/base-power/b6b2332e-1226-4575-b2c9-9e5258f2540e) | Austin, TX |  | 2026-11-25 |  |
 | NetApp | [Software Engineer Intern](https://netapp.eightfold.ai/careers/job/45752497) | Wichita, KS, USA Office (WICHITA) |  | 2026-11-25 |  |
 | Amgen | [Undergrad Intern - Commercialization Technology and Decision Support (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---Commercialization-Technology-and-Decision-Support--Summer-2027-_R-261663) · Summer 2027 | United States - Remote | $28.87/hour | 2026-11-25 |  |
 | Apex Technology, Inc. | [Software Engineer, Test Automation Internship (Summer 2027)](https://jobs.ashbyhq.com/apex-technology-inc/2268adcb-a0f6-4e12-a206-8f99e048486d) · Summer 2027 | Los Angeles |  | 2026-11-25 | US citizens/persons only |
@@ -168,7 +174,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | T-Mobile | [Summer 2027 Software Engineering Internship](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ382100) · Summer 2027 | Bellevue, Washington | $27 to $50/hour | 2026-11-25 |  |
 | Microsoft | [Data Science - Forward Deployed Engineer: PhD Internship Opportunities](https://apply.careers.microsoft.com/careers/job/1970393557040991) | Redmond, WA, US | $6,810 to $14,610/month | 2026-11-25 | no visa sponsorship |
 | Microsoft | [Research Intern - AI Software Systems](https://apply.careers.microsoft.com/careers/job/1970393557075527) | Redmond, WA, US | $6,810 to $14,610/month | 2026-11-25 |  |
-| Skyworks | [Software Engineer Summer/Fall Co-Op (June - Dec '27)](https://careers.skyworksinc.com/job/Austin-Software-Engineer-SummerFall-Co-Op-%28June-Dec-'27%29-TX-78702/1453533600/) · Summer | Austin, TX, US | $23 to $49/hour | 2026-11-25 |  |
 | Illumio | [AI-Based Scale & Performance Test Automation Intern](https://jobs.ashbyhq.com/illumio/78a9e57d-c213-405b-9cf3-6e68109a4ce7) | Sunnyvale, California - HQ |  | 2026-11-24 | no visa sponsorship |
 | National Laboratory of the Rockies (NREL) | [Graduate Intern – Interfacing the Anderson Impurity Model Benchmark for Correlated Electron Systems](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergaduate-Graduate-Intern---Interfacing-the-Anderson-Impurity-Model-Benchmark-for-Correlated-Electron-Systems_R14630) | Golden, CO | $44,500 to $71,200 | 2026-11-24 |  |
 | apexanalytix | [Software Engineering Intern, Platform Tooling](https://ats.rippling.com/apexanalytix-careers/jobs/0ab75bb7-08ee-403a-bbe5-3937bb948b19) | Greensboro, NC |  | 2026-11-24 |  |
@@ -511,7 +516,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Veryable | [Platform Engineer Intern](https://ats.rippling.com/veryable-careers/jobs/87c0311c-cd08-449c-8353-03c48314e4cb) | Dallas, TX |  | 2026-11-05 |  |
 | Axonify Ats | [Software Engineering Intern](https://jobs.gem.com/axonify-ats/am9icG9zdDoIiKEqb6hXawMnLB5Tr6wK) | SF, NYC, California, United States - Remote, Boston, Toronto, London,  |  | 2026-11-05 |  |
 | Affirm Ats | [Software Engineering Intern](https://jobs.gem.com/affirm-ats/am9icG9zdDoCqdmjhmVOgaAJ9HC2nLWI) | Chicago |  | 2026-11-05 |  |
-| Coupa Software Inc Ats | [Software Engineering Intern](https://jobs.gem.com/coupa-software-inc-ats/am9icG9zdDqvJDmiAlNOO0FJUQ006IJX) | SF, NYC, Texas, United States, Chicago, Singapore |  | 2026-11-05 |  |
+| Coupa Software Inc Ats | [Software Engineering Intern](https://jobs.gem.com/coupa-software-inc-ats/am9icG9zdDqvJDmiAlNOO0FJUQ006IJX) | Chicago, Singapore, SF, NYC, Texas, United States |  | 2026-11-05 |  |
 | InfoDefense, Inc. | [Cybersecurity Intern (TX and AK) - SkillBridge (Military Only)](https://infodefense.bamboohr.com/careers/37) | United States (Remote) |  | 2026-11-05 |  |
 | Dev | [Summer 2024 Technology Internships](https://jobs.smartrecruiters.com/Dev2/743999950404880-summer-2024-technology-internships) · Summer 2024 | Greenwood Village, COLORADO, us | $19 to $23/hour | 2026-11-05 | no visa sponsorship |
 | The Bridge Group | [IT Service Desk Intern - Dayton, OH](https://bridgegroup.bamboohr.com/careers/23) | Dayton, Ohio, United States |  | 2026-11-05 |  |
@@ -528,7 +533,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Bose | [Software/DSP Research Engineer Co-op](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369) · Spring 2027 | US, MA - Framingham | $40 to $51.25/hour | 2026-11-04 |  |
 | HP Inc | [Software Engineering Intern, Product & Developer Productivity - HP IQ](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803-1) | San Francisco, California, United States of America | $40 to $50/hour | 2026-11-04 |  |
 | HP Inc | [Software Engineering Intern, AIML Platform - HP IQ](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--AIML-Platform---HP-IQ_UNI4800-1) | San Francisco, California, United States of America | $40 to $50/hour | 2026-11-04 |  |
-| Keysight | [R&D Software Engineer, Intern](https://jobs.keysight.com/careers-home/jobs/56415) | Colorado Springs, Colorado | $30.34 to $32.68/hour | 2026-11-04 | no visa sponsorship, US citizens/persons only |
+| Keysight | [R&D Software Engineer, Intern](https://jobs.keysight.com/careers-home/jobs/56415) | Colorado Springs, Colorado | $30.34 to $32.68/hour | 2026-11-04 | no visa sponsorship |
 | Microsoft | [Software Engineer, Teamwork Experiences Internship Opportunities](https://apply.careers.microsoft.com/careers/job/1970393557037859) · Summer 2027 | Redmond, WA, US | $5,690 to $12,250/month | 2026-11-04 |  |
 | Nex | [Summer 2027 / Game Engineer Intern (Sports & Fitness)](https://job-boards.greenhouse.io/nex/jobs/5421056008) · Summer 2027 | San Jose, California (Hybrid) | $30 to $40/hour | 2026-11-04 |  |
 | Plus One Robotics | [IT Intern](https://plusonerobotics.bamboohr.com/careers/113) | San Antonio, Texas, United States |  | 2026-11-04 |  |
@@ -656,9 +661,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Barnes & Thornburg LLP | [2027 BT RISE Internship - Information Security](https://jobs.ashbyhq.com/barnes/c77ef2c2-6aeb-4350-9fd4-842931c14177) | Indianapolis |  | 2026-11-04 |  |
 | Domino | [Forward Deployed Engineer, Intern - Campus Recruiting 2027](https://job-boards.greenhouse.io/dominodatalab/jobs/7992534) · Spring 2028 | New York City, New York | $50 to $55/hour | 2026-11-04 |  |
 | Domino | [Software Engineer, Intern - Campus Recruiting 2027](https://job-boards.greenhouse.io/dominodatalab/jobs/7992560) · Spring 2028 | New York City, New York | $50 to $55/hour | 2026-11-04 |  |
-| Saronic Technologies | [Information Technology Intern (Summer 2027)](https://jobs.ashbyhq.com/saronic/0fa1ca8f-0dca-43cc-a5fa-59c40840986f) · Summer 2027 | Austin, TX |  | 2026-11-04 | US citizens/persons only |
-| Saronic Technologies | [Forward Deployed Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/saronic/cffe4bc2-5f34-45bf-904d-e9a6c8a8e5ce) · Summer 2027 | Austin, TX |  | 2026-11-04 | US citizens/persons only |
-| Saronic Technologies | [Software Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/saronic/60afb634-5515-4347-824a-3816735541c2) · Summer 2027 | Austin, TX |  | 2026-11-04 | US citizens/persons only |
 | Syska Hennessy Group | [Software Developer (Innovation) Summer Intern](https://job-boards.greenhouse.io/syskahennessy/jobs/8177938) · Summer | New York, NY | $25 to $28/hour | 2026-11-04 |  |
 | Fab2 | [Automation Software Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/602d73a8-d190-4fc1-97e9-99b7f5fa7475) · Summer | Austin | $114,000 to $131,000 | 2026-11-04 |  |
 | Fab2 | [Embedded Software Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/15020e6e-be1c-4455-95a3-aa798474cec4) · Summer | Austin | $114,000 to $131,000 | 2026-11-04 |  |
@@ -754,5 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Palantir Technologies | [Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial](https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d) | New York, NY | $5,900 to $10,500/month | 2026-11-04 | clearance |
 | Palantir Technologies | [Year at Palantir - Forward Deployed Software Engineer, Internship - USG](https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333) | New York, NY | $5,900 to $10,500/month | 2026-11-04 | clearance |
 | Palantir Technologies | [Year at Palantir - Software Engineer, Internship](https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329) | New York, NY | $5,900 to $10,500/month | 2026-11-04 | clearance |
-| Creatify Lab Inc | [Software Engineer Intern](https://jobs.ashbyhq.com/creatify/75a1f1ad-13d2-4513-952c-71b6dfcaa84f) | Mountain View |  | 2026-11-04 |  |
-| Albacore | [Software Engineering Intern](https://jobs.gem.com/albacore/am9icG9zdDo0W8STbXMq8F9HcjJ8m7yZ) | Philadelphia |  | 2026-11-04 | clearance |

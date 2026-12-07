@@ -1,11 +1,14 @@
 # New grad and entry level: Data, ML and AI
 
-1,537 open, newest first (by the date the scraper first saw them), updated 2026-12-06. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,537 open, newest first (by the date the scraper first saw them), updated 2026-12-07. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Weekday AI | [AI Video Evaluator](https://apply.workable.com/j/23412AAB3E) | United States | $12 to $15/hour | 2026-12-07 |  |
+| Clera | [Research Engineer, AI Evals](https://jobs.ashbyhq.com/Clera/258ffedf-8fa6-466f-861c-1d0216582f6c) | Palo Alto | $180,000 to $350,000 | 2026-12-07 |  |
+| Gramian Consulting Group | [General Physician (AI Evaluation)](https://apply.workable.com/j/40EC1B91FE) | United States |  | 2026-12-07 |  |
 | V4C.ai | [Data Engineer (Hybrid - Frisco, TX or Phoenix, AZ)](https://apply.workable.com/j/464A835139) | Phoenix, Arizona, United States (hybrid) |  | 2026-12-06 |  |
 | Atlassian | [AI Product Marketing Manager- MBA, 2027 Graduate U.S.](https://www.atlassian.com/company/careers/details/26004) | San Francisco - United States - San Francisco, California 94104 United |  | 2026-12-05 |  |
 | Hearst | [Data Journalist](https://job-boards.greenhouse.io/hearst/jobs/4533170009) | Washington, DC, United States | $87,500 to $100,000 | 2026-12-05 |  |
@@ -60,7 +63,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | GOODWILL IND OF THE CHESAPEAKE INC | [Data Entry - NB](https://goodwill-ind-of-the-chesapeake-inc.breezy.hr/p/5cc6c11c7fd6-data-entry-nb) | Baltimore, MD | $20.54/hour | 2026-12-02 |  |
 | Goldman Sachs | [Asset & Wealth Management, Quantitative Investment Strategies, Liquid Alternatives, Analyst / Associate - New ](https://higher.gs.com/roles/186421) | New York, NY, United States | $100,000 to $180,000 | 2026-12-02 |  |
 | Botrista | [Beverage Research and Development Mixologist - Chicago or New York](https://apply.workable.com/j/F79381CEC4) | New York, New York, United States |  | 2026-12-01 |  |
-| SpaceX | [AI Tutor, Design - Temporary](https://boards.greenhouse.io/spacex/jobs/8946340002?gh_jid=8946340002) | Remote, United States | $35 to $75/hour | 2026-12-01 | no visa sponsorship, US citizens/persons only |
 | Zoom | [AI Engineer](https://zoom.wd5.myworkdayjobs.com/Zoom/job/Seattle-WA/AI-Engineer_R19823-1) | Seattle (WA) | $137,700 to $275,400 | 2026-12-01 |  |
 | Comcast | [Machine Learning Engineer 1](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/Machine-Learning-Engineer-1_R445311) | NY - New York, 1407 Broadway Floor 12 | $110,529.63 to $165,794.45 | 2026-12-01 |  |
 | CommonSpirit Health (St. Luke's Health) | [Data Integrity Specialist](https://www.commonspirit.careers/job/centennial/data-integrity-specialist/35300/103266621600) | Centennial, CO |  | 2026-12-01 |  |
@@ -156,7 +158,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Deepgram | [People AI Operations Specialist](https://jobs.ashbyhq.com/Deepgram/dbf72159-6a8f-4825-ae7c-124cfda76de4) | USA - Remote |  | 2026-11-20 |  |
 | Formlabs | [Revenue Strategy & Analytics Manager](https://careers.formlabs.com/job/8401219/apply/?gh_jid=8401219) | Somerville, MA | $125,000 to $200,000 | 2026-11-20 |  |
 | Guidehouse | [Healthcare Financial Transformation - Automation & Analytics - Consultant (Multiple Levels)](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---NC-Charlotte/Healthcare-Financial-Transformation---Automation---Analytics---Consultant--Multiple-Levels-_46770) | US - NC, Charlotte | $68,000 to $113,000 | 2026-11-20 |  |
-| Keysight | [AI Productivity Specialist, Corporate Communications](https://jobs.keysight.com/careers-home/jobs/58059) | Santa Rosa, California (remote) | $58,000 to $115,000 | 2026-11-20 |  |
 | Scripps Research | [RESEARCH SCIENTIST - COMPUTATIONAL PEPTIDE CHEMISTRY](https://recruiting2.ultipro.com/SCR1003TSRI/JobBoard/5a2b5c2e-5e7c-43c7-a1c9-ea69e44b03f4/OpportunityDetail?opportunityId=3a9f5495-9a74-41d7-a3db-e19070fb822c) | San Diego, CA, USA | $77,000 to $100,000 | 2026-11-20 |  |
 | JPMorgan Chase | [Data Scientist Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810053) | Plano, TX, United States |  | 2026-11-19 |  |
 | Crisp Recruit | [Document Management and AI Assistant](https://job-boards.greenhouse.io/crisprecruit/jobs/5301689007) | Canton, MI |  | 2026-11-19 |  |
@@ -265,7 +266,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Google | [Research Scientist, AI Safety and Alignment, DeepMind](https://www.google.com/about/careers/applications/jobs/results/112836257989436102) | Seattle, WA, USA | $174,000 to $252,000 | 2026-11-13 |  |
 | Arm | [Graduate, Research Scientist, AI](https://careers.arm.com/job/seattle/graduate-research-scientist-ai/33099/103208990256) | Seattle, Washington |  | 2026-11-13 |  |
 | Esri | [Data Steward](https://www.esri.com/careers/5287986007?gh_jid=5287986007) | Redlands, CA | $70,720 to $110,240 | 2026-11-13 |  |
-| FosterAdopt Connect | [Behavioral Intervention (Leavenworth/Atchinson) PART-TIME $21-$24/hour ENTRY LEVEL](https://fosteradopt.bamboohr.com/careers/716) | Leavenworth, Kansas, United States | $21.65 to $24/hour | 2026-11-13 |  |
 | Guidehouse | [Jr. Data Scientist](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Jr-Data-Scientist_44767) | US - VA, McLean | $98,000 to $163,000 | 2026-11-13 | clearance |
 | Viasat | [Systems AI&T - Satellite Payload STE Engineer](https://careers.viasat.com/careers-home/jobs/9521) | Tempe, Arizona | $95,000 to $176,500 | 2026-11-13 | US citizens/persons only, clearance |
 | Vurvey Labs, Inc. | [Applied AI Specialist](https://ats.rippling.com/vurvey-labs-inc/jobs/a3f11794-6792-4b44-8fe7-a30d5c538aa5) | Cincinnati, OH |  | 2026-11-13 |  |

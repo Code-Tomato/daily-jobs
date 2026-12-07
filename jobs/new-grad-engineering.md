@@ -1,11 +1,14 @@
 # New grad and entry level: Other engineering
 
-444 open, newest first (by the date the scraper first saw them), updated 2026-12-06.
+441 open, newest first (by the date the scraper first saw them), updated 2026-12-07.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| StarCompliance | [Junior Application Support Engineer](https://jobs.lever.co/starcompliance/8c6a2454-2ac8-4894-8939-b23b705b521e) | Leeds, Hybrid |  | 2026-12-07 |  |
+| Saronic | [Mission Operation Engineer (Platform - Effectors)](https://jobs.ashbyhq.com/saronic/1eb72659-5b57-4f31-97e2-82fa04b0bfdf) | Austin, TX |  | 2026-12-07 | US citizens/persons only |
+| Liberty Mutual | [Risk Engineering Development Program – Summer 2027](https://searchjobs.libertymutualgroup.com/careers/job/618519615954) · Summer 2027 | Raleigh, North Carolina, United States |  | 2026-12-07 |  |
 | Clera | [Founding Engineer](https://jobs.ashbyhq.com/Clera/3b55bfba-8373-46c5-972f-1f90abe9015f) | San Francisco | $150,000 to $250,000 | 2026-12-06 | no visa sponsorship |
 | LaBella Associates | [Entry Level Distribution Engineer](https://apply.workable.com/j/CAC3CB7A42) | Rochester, New York, United States | $65,000 to $70,000 | 2026-12-06 |  |
 | Microchip | [Engineer I - Corporate Applications](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Engineer-I---Corporate-Applications_R4509-26) | AZ - Chandler |  | 2026-12-06 |  |
@@ -61,7 +64,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Oak Ridge National Laboratory | [HPC Engineer (Early Career), System Acceptance and User Environment](https://jobs.ornl.gov/job/Oak-Ridge-HPC-Engineer-%28Early-Career%29%2C-System-Acceptance-and-User-Environment-TN-37830/1423991000/) | Oak Ridge, TN, US |  | 2026-11-26 |  |
 | Cook Children's | [Building Utility Engineer I](https://cookchildrens.wd1.myworkdayjobs.com/Cook_Childrens_Careers/job/Fort-Worth-TX/Building-Utility-Engineer-I_JR-120452) | Fort Worth, TX |  | 2026-11-25 |  |
 | City of New York | [Resident Engineer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017084096-resident-engineer) | New York City, NY, us |  | 2026-11-25 |  |
-| Honda | [Engineer I (100133)](https://careers.honda.com/us/en/job/13517) | Santa Clarita, California, United States |  | 2026-11-25 |  |
 | Broadcom | [R&D Engineer IC Design 3](https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-CA-Irvine-Alton-Parkway-Bldg-2/R-D-Engineer-IC-Design-3_R027936) | USA-CA Irvine Alton Parkway Bldg 2 | $91,100 to $146,000 | 2026-11-25 |  |
 | Edwards Lifesciences | [Engineer I, Supplier Development](https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---California--Irvine/Engineer-I--Supplier-Development_Req-52212-1) | USA - California – Irvine | $59,000 to $81,000 | 2026-11-25 |  |
 | Everlaw | [Manager, Engineering](https://job-boards.greenhouse.io/everlaw/jobs/4732024006) | Oakland, California, United States | $218,000 to $276,000 | 2026-11-25 |  |
@@ -89,9 +91,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Lam Research | [Field Service Engineer 1](https://careers.lamresearch.com/careers/job/1099555380633) | Chandler, AZ, US |  | 2026-11-21 |  |
 | Microchip | [Engineer I - Design](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/NY---Hauppauge/Engineer-I---Design_R4658-26) | NY - Hauppauge | $70,304 to $143,000 | 2026-11-21 |  |
 | Micron | [New College Grad - ENGINEER, TD IE OPS](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---ENGINEER--TD-IE-OPS_JR117346) | Boise, ID - Main Site |  | 2026-11-21 |  |
-| SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945916002?gh_jid=8945916002) | Hawthorne, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8941647002?gh_jid=8941647002) | Palo Alto, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945874002?gh_jid=8945874002) | Washington, DC | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
+| SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945916002?gh_jid=8945916002) | Hawthorne, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | UPS | [Aircraft Engineer Level 1](https://www.jobs-ups.com/us/en/job/R26042826) | LOUISVILLE, Kentucky, United States of America |  | 2026-11-21 | no visa sponsorship |
 | Equinox | [Help Desk Engineer](https://jobs.smartrecruiters.com/Equinox/744000162609569-help-desk-engineer) | New York, NY, us | $70,000 to $75,000 | 2026-11-20 |  |
 | Qualcomm | [Test Support Engineers (QGOV)](https://careers.qualcomm.com/careers/job/446722225089) | San Diego, CA, US | $35.10 to $52.60/hour | 2026-11-20 | clearance |
@@ -110,7 +112,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Microsoft | [Technical Support Engineer](https://apply.careers.microsoft.com/careers/job/1970393557046194) | Charlotte, NC, US; Atlanta, GA, US; Irving, TX, US; Dallas, TX, US; Re | $70,500 to $153,200 | 2026-11-18 |  |
 | Northwestern Memorial Healthcare | [Power Plant Stationary Engineer Full Time Nights](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000162125839-power-plant-stationary-engineer-full-time-nights) | Palos Heights, IL, us |  | 2026-11-18 |  |
 | Northwestern Memorial Healthcare | [Power Plant Stationary Engineer Full Time Evenings](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000162124918-power-plant-stationary-engineer-full-time-evenings) | Palos Heights, IL, us |  | 2026-11-18 |  |
-| Saronic Technologies | [Mission Operation Engineer (Platform - Effectors)](https://jobs.ashbyhq.com/saronic/1eb72659-5b57-4f31-97e2-82fa04b0bfdf) | Austin, TX |  | 2026-11-18 | US citizens/persons only |
 | Westgate Resorts | [Engineering Tech II](https://jobs.smartrecruiters.com/WestgateResorts/744000162171984-engineering-tech-ii) | Kissimmee, FL, us | $19/hour | 2026-11-18 |  |
 | KLA | [Product Development Engineer](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineer_2640244) | Milpitas, CA | $117,800 to $200,300 | 2026-11-17 |  |
 | The Quality Group | [Engineering Manager (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5035562101) | Deutschland, remote |  | 2026-11-17 |  |
@@ -165,12 +166,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Silver Star | [OSP Engineer I](https://silverstar.bamboohr.com/careers/337) | Freedom, Wyoming, United States |  | 2026-11-05 |  |
 | PhoenixAI | [Support Engineer (open to New Grad)](https://ats.rippling.com/celerdataopenroles/jobs/c2f3baa4-ea22-40c1-9a91-b9bce899fa1e) | Menlo Park, CA | $80,000 to $100,000 | 2026-11-05 |  |
 | Carolina Solar Services | [Performance Engineer I](https://carolinasolarservices.bamboohr.com/careers/139) | Durham, North Carolina, United States |  | 2026-11-05 |  |
-| Novva Data Centers | [Jr. Mission Critical Engineer (Day or Night shift available)](https://novva.bamboohr.com/careers/198) | McCarran, Nevada, United States |  | 2026-11-05 |  |
 | Wind Energy Transmission Texas | [Jr. Metering Engineer](https://windenergyoftexas.bamboohr.com/careers/149) | Austin, Texas, United States |  | 2026-11-05 |  |
-| Rainbow Sign & Design + Decorworx | [Junior Production Drafter](https://rainbowsigndesign.bamboohr.com/careers/73) | CEDAR CITY, Utah, United States |  | 2026-11-05 |  |
 | EHS Support, LLC | [Entry-Level Engineer](https://ats.rippling.com/ehs-support-llc/jobs/b9aadfd8-937c-4467-8a62-44acbd371305) | Los Angeles, CA |  | 2026-11-05 |  |
 | BillionToOne | [Automation Service Engineer I/II, Oncology](https://jobs.ashbyhq.com/billiontoone/25c03c50-c29c-4bb2-b9be-ce9aa088e8ff) | Menlo Park - Base Building | $179,169 | 2026-11-05 |  |
-| Houston Engineering, Inc. | [Engineer (EIT)](https://jobs.smartrecruiters.com/HoustonEngineeringInc/744000147079469-engineer-eit-) | Sioux Falls, SD, us |  | 2026-11-05 |  |
 | Nexus Engineering Group | [Substation Engineer](https://jobs.lever.co/nexuse-group/5e147152-d780-4a08-a438-2365aaadd98a) | Cleveland, OH |  | 2026-11-05 |  |
 | Alston Construction | [Commissioning Engineer - Mission Critical](https://alstonco.bamboohr.com/careers/1298) | Dallas, Texas, United States |  | 2026-11-05 |  |
 | Branco Enterprises, Inc. | [Pre-Engineered Metal Building (PEMB) Specialist](https://branco.bamboohr.com/careers/113) | Neosho, Missouri, United States |  | 2026-11-05 |  |
@@ -180,7 +178,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Preload | [Drafter](https://job-boards.greenhouse.io/preload/jobs/5051438007) | Louisville, KY | $24 to $32/hour | 2026-11-05 |  |
 | JetRails | [Linux Support Engineer](https://jetrails.recruitee.com/o/linux-support-engineer) | Des Plaines, IL, US (Remote) | $45,000 | 2026-11-05 |  |
 | Mechanical Solutions Inc. | [VDC Engineer / TWC](https://mechanicalsolutions.bamboohr.com/careers/113) | St. Louis, Missouri, United States |  | 2026-11-05 |  |
-| Road Commission for Oakland County | [Engineering Inspector I - Development Program](https://rcoc.bamboohr.com/careers/121) | Waterford, Michigan, United States |  | 2026-11-05 |  |
 | Chroma ATE Inc. | [Field Service Engineer - Supersizers](https://ats.rippling.com/chroma-ate-inc/jobs/036189ef-ab96-4593-9e47-2e300085fb86) | Remote (Oregon, US) |  | 2026-11-05 |  |
 | City of New York | [Junior Engineer (Design)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016578896-junior-engineer-design-) | New York City, NY, us |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | Hankook Tire | [OE Engineer I (Bilingual Korean/English)](https://careers-hankooktire.breezy.hr/p/e67b228f6801-oe-engineer-i-bilingual-korean-english) | Clarksville, TN |  | 2026-11-04 |  |

@@ -1,11 +1,14 @@
 # Internships and co-ops: Mechanical, aerospace and manufacturing
 
-1,411 open, newest first (by the date the scraper first saw them), updated 2026-12-06. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,405 open, newest first (by the date the scraper first saw them), updated 2026-12-07. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Hyundai Motor America | [Materials Engineering Intern(Internship - Summer 2027)](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-Materials-Engineering-Intern%28Internship-Summer-2027%29-MI-48198/1456328100/) · Summer 2027 | Superior Charter Township, MI, US |  | 2026-12-07 | no visa sponsorship |
+| Saronic | [Mechanical Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/saronic/f52ae6eb-7eba-4c64-97c7-57e2a234e088) · Summer 2027 | Austin, TX |  | 2026-12-07 | US citizens/persons only |
+| Saronic | [Manufacturing Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/saronic/2b037fca-754c-4077-b224-eb35cf2b2b97) · Summer 2027 | Franklin, LA |  | 2026-12-07 | US citizens/persons only |
 | Sierra Space | [2027 Summer Internship - Flight Support Equipment](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Flight-Support-Equipment_R26635) · Summer 2027 | Louisville, CO | $29.75 to $38.50/hour | 2026-12-06 | US citizens/persons only |
 | Sierra Space | [2027 Summer Internship - Industrial Engineering](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Industrial-Engineering_R26633-1) · Summer 2027 | Louisville, CO | $27 to $38.50/hour | 2026-12-06 | US citizens/persons only |
 | Sierra Space | [2027 Summer Internship - Manufacturing Engineering (Solar, Subsystems, Ops)](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Broomfield-CO/XMLNAME-2027-Summer-Internship---Manufacturing-Engineering--Solar--Subsystems--Ops-_R26621-2) · Summer 2027 | Broomfield, CO | $29.75 to $38.50/hour | 2026-12-06 | US citizens/persons only |
@@ -53,7 +56,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | National Laboratory of the Rockies (NREL) | [Graduate Intern- Mining Vehicle Analysis and Grid Integration](https://nrel.wd5.myworkdayjobs.com/NLR/job/Remote-Site/Graduate-Intern--Mining-Vehicle-Analysis-and-Grid-Integration_R14666) | Remote Site | $51,200 to $81,900 | 2026-12-04 |  |
 | Impulse Space | [Manufacturing Engineering Intern (Spring 2027)](https://impulsespace.pinpointhq.com/en/postings/d466f97d-0d4a-479d-b764-acf687745208) · Spring 2027 | Redondo Beach, California |  | 2026-12-04 | US citizens/persons only |
 | BNSF Railway | [Signal Apprentice - Denver, CO](https://jobs.bnsf.com/us/en/job/96320) | Denver, CO, United States | $39.32 to $45.56/hour | 2026-12-03 |  |
-| Smiths Group | [Customer Reliability Engineer Intern (PT)](https://jobs.smartrecruiters.com/SmithsGroup2/744000164946949-customer-reliability-engineer-intern-pt-) | Baton Rouge, LA, us |  | 2026-12-03 |  |
 | Toyota Research Institute | [Robotics Intern, Tactile Sensing](https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149) | Cambridge, MA | $40 to $63/hour | 2026-12-03 |  |
 | AECOM | [Mechanical Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000164877759-mechanical-engineering-intern-) · Summer 2027 | Hunt Valley, MD, us |  | 2026-12-03 |  |
 | Burgess & Niple | [Mechanical Engineering Intern](https://job-boards.greenhouse.io/burgessniple/jobs/4525774009) · Summer 2027 | Roanoke, VA |  | 2026-12-03 |  |
@@ -725,7 +727,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | NYISO Internship Program | [Intern - Market Design](https://job-boards.greenhouse.io/nyisointernships/jobs/5236095007) | Rensselaer, New York, United States | $22 to $33/hour | 2026-11-05 |  |
 | TKDA | [2027 Summer Intern - Mechanical Engineering](https://jobs.lever.co/tkda/a21189fd-0377-4a16-b075-71053a28e750) · Summer 2027 | Bloomington, Minnesota |  | 2026-11-05 |  |
 | TKDA | [2027 Summer Intern - Water/Wastewater Engineering](https://jobs.lever.co/tkda/68d6edf0-1fd4-461b-b5fa-f279bd7eb73f) · Summer 2027 | Bloomington, Minnesota |  | 2026-11-05 |  |
-| USA Rare Earth LLC | [Mining Engineering Intern (Summer 2027)](https://ats.rippling.com/usare/jobs/05f28dd6-bfd8-414a-b35c-c7ff94b8e614) · Summer 2027 | Sierra Blanca, TX |  | 2026-11-05 |  |
 | Moove | [Autonomous Vehicle Technician Apprentice](https://careers.moove.io/jobs/8361538-autonomous-vehicle-technician-apprentice) | Phoenix, United States |  | 2026-11-05 |  |
 | Smiths Group | [Mechanical Engineering Co-Op](https://jobs.smartrecruiters.com/SmithsGroup2/744000148498329-mechanical-engineering-co-op) | Morton Grove, IL, us |  | 2026-11-05 |  |
 | WNA Engineering | [Intern Mechanical Engineer](https://wnaengineering.bamboohr.com/careers/93) · Summer 2027 | Pittsburgh, Pennsylvania, United States |  | 2026-11-05 | no visa sponsorship |
@@ -750,7 +751,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Sila Services | [HVAC Apprentice](https://jobs.lever.co/sila/66818e7d-715e-4721-aee3-62ad6b034c1c) | Pittsburgh, PA |  | 2026-11-05 |  |
 | Specter Aerospace | [Vehicle Design Co-Op - Spring 2027](https://specteraerospace.bamboohr.com/careers/116) · Spring 2027 | Boston, Massachusetts, United States |  | 2026-11-05 | US citizens/persons only |
 | Sila Services | [HVAC Install Apprentice](https://jobs.lever.co/sila/7f381801-a4f6-45e4-9517-0b085b229622) | Geneva, NY | $32,000 to $55,000 | 2026-11-05 |  |
-| Smiths Group | [Customer Reliability Engineer Intern (PT)](https://jobs.smartrecruiters.com/SmithsGroup2/744000135011634-customer-reliability-engineer-intern-pt-) | Port Arthur, TX, us |  | 2026-11-05 |  |
 | SoloPulse | [Systems Engineering Intern](https://jobs.lever.co/solopulseco/418b3949-3b21-48f9-b7a0-1c036ca0ba51) | Peachtree Corners, GA |  | 2026-11-05 |  |
 | GSM Services | [HVAC Service Technician/Apprentice (Residential) - Entry Level 8:00 am - 5:00 pm Tuesday - Saturday](https://ats.rippling.com/gsm-jobs/jobs/e2b6982c-2d31-4f07-88cf-f0757031569c) | Gastonia, NC |  | 2026-11-05 |  |
 | Hiller Plumbing, Heating, Cooling & Electrical | [HVAC Apprentice](https://jobs.lever.co/happyhiller/27d9ec38-e04a-4cc2-bf16-b4f8f1730b44) | Nashville, TN |  | 2026-11-05 |  |

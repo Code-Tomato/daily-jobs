@@ -1,11 +1,12 @@
 # Internships and co-ops: Other engineering
 
-458 open, newest first (by the date the scraper first saw them), updated 2026-12-06.
+457 open, newest first (by the date the scraper first saw them), updated 2026-12-07.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Liberty Mutual | [Property Risk Engineering Internship - Summer 2027](https://searchjobs.libertymutualgroup.com/careers/job/618519615469) · Summer 2027 | Atlanta, Georgia, United States |  | 2026-12-07 |  |
 | Boston Scientific | [Design Assurance Engineer Intern](https://bostonscientific.eightfold.ai/careers/job/563602814053047) · Fall 2027 | Maple Grove, MN, US | $43,368 to $73,736 | 2026-12-05 | no visa sponsorship |
 | Pacific Northwest National Laboratory | [Master’s Intern - Marine Algal Cultivation and Domestic Fertilizer Development](https://careers.pnnl.gov/careers-home/jobs/15365) | Sequim, Washington | $20.87 to $31.30/hour | 2026-12-05 | US citizens/persons only, clearance |
 | Pacific Northwest National Laboratory | [Masters Intern - Chemical & Bio Processing](https://careers.pnnl.gov/careers-home/jobs/15398) | United States | $20.87 to $31.30/hour | 2026-12-05 | US citizens/persons only, clearance |
@@ -285,8 +286,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Alcon | [Spring/Summer 2027 Engineering Co-op](https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Johns-Creek-Georgia/Spring-Summer-2027-Engineering-Co-op_R-2026-50574) · Summer 2027 | Johns Creek, Georgia |  | 2026-10-28 |  |
 | Amgen | [Undergrad Intern – R&D Knowledge Management (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---R-D-Knowledge-Management--Summer-2027-_R-259905) · Summer 2027 | United States - Remote | $28.87/hour | 2026-10-28 |  |
 | GlobalFoundries | [Buildings Engineer Intern (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Buildings-Engineer-Intern--Summer-2027-_JR-2604571) · Summer 2027 | USA - Vermont - Essex Junction | $20 to $40/hour | 2026-10-28 |  |
-| Skyworks | [SAW R&D Intern](https://careers.skyworksinc.com/job/Apopka-SAW-R&D-Intern-FL-32703/1444203700/) | Apopka, US | $23 to $49/hour | 2026-10-28 |  |
 | Skyworks | [Characterization Engineering Intern](https://careers.skyworksinc.com/job/Greensboro-Characterization-Engineering-Intern-NC-27409/1444327600/) | Greensboro, US | $23 to $49/hour | 2026-10-28 | no visa sponsorship |
+| Skyworks | [SAW R&D Intern](https://careers.skyworksinc.com/job/Apopka-SAW-R&D-Intern-FL-32703/1444203700/) | Apopka, US | $23 to $49/hour | 2026-10-28 |  |
 | Teradyne | [Quality Applications Engineering Co-Op, Spring 2026, (Teradyne, North Reading, MA)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Quality-Applications-Engineering-Co-Op%2C-Spring-2026%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1443702500/) · Spring 2026 | North Reading, MA, US | $25.50 to $47/hour | 2026-10-27 | no visa sponsorship, US citizens/persons only |
 | Wolfspeed | [Engineering Intern, Plating, Bond & Grind](https://cree.wd108.myworkdayjobs.com/EXT/job/Marcy-New-York/Engineering-Intern--Plating--Bond---Grind_26-983) | Marcy, New York | $16.35 to $49.95/hour | 2026-10-27 |  |
 | Commonwealth Fusion Systems | [Intern - Cryogenics Engineer - Spring 2027](https://jobs.lever.co/cfsenergy/12638cfd-8bad-40b5-88b4-1fe3b21aec8f) · Spring 2027 | Devens, MA |  | 2026-10-27 |  |
@@ -449,13 +450,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Oncor | [Protection and Control (P&C) Engineering Specialist Internship - Military ETN / EMN](https://recruiting2.ultipro.com/ONC1003OEDC/JobBoard/de43ded3-2d19-4562-a2bc-bc2c9b595f44/OpportunityDetail?opportunityId=2e953434-b19d-4f0f-b7b8-1c49041a86d6) | Dallas, TX, USA; Ft Worth, TX, USA; Odessa, TX, USA; Tyler, TX, USA; W |  | 2026-10-20 |  |
 | Weatherford | [USA - Weatherford Summer Engineering Internship](https://fa-exmi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/107150) · Summer 2027 | Houston, TX, United States |  | 2026-10-20 | no visa sponsorship |
 | Boom Supersonic | [Summer 2027 Engineering and Tech Internship](https://ats.rippling.com/boom-supersonic/jobs/4053f749-3d30-4d71-a64c-5fa79e162bbf) · Summer 2027 | Centennial, CO | $35 to $40/hour | 2026-10-20 | US citizens/persons only |
-| Honda | [Engineering Co-op/Intern - Spring 2027](https://careers.honda.com/us/en/job/10993) · Spring 2027 | Lincoln, Alabama, United States | $27.22 to $35.22/hour | 2026-10-20 | no visa sponsorship |
 | Infineon | [Internship - Applications Engineer](https://jobs.infineon.com/careers/job/563808970287558) | Warwick, RI, US | $20 to $36.50/hour | 2026-10-20 |  |
 | Neuralink | [Neuroengineer Intern](https://boards.greenhouse.io/neuralink/jobs/7483748003?gh_jid=7483748003) | South San Francisco, California, United States | $35/hour | 2026-10-20 |  |
 | Entergy | [Student, Intern Engineering Spring 2027](https://jobs.entergy.com/job/New-Orleans-Student%2C-Intern-Engineering-Spring-2027-Loui/1426675500/) · Spring 2027 | New Orleans, Louisiana, United States |  | 2026-10-20 | no visa sponsorship |
-| Skyworks | [High frequency PA design, Winter/Spring Engineering Co-op (Jan-June '27)](https://careers.skyworksinc.com/job/Newbury-Park-High-frequency-PA-design%2C-WinterSpring-Engineering-Co-op-%28Jan-June-'27%29-CA-91320/1424304500/) · Winter | Newbury Park, CA, US | $23 to $49/hour | 2026-10-20 |  |
 | Skyworks | [Characterization Engineering Summer/Fall Co-Op (June-Dec '27)](https://careers.skyworksinc.com/job/Newbury-Park-Characterization-Engineering-SummerFall-Co-Op-%28June-Dec-'27%29-CA-91320/1434277600/) · Summer | Newbury Park, CA, US | $23 to $49/hour | 2026-10-20 |  |
-| Skyworks | [Characterization Engineering Winter/Spring Co-Op (Jan-Jun '27)](https://careers.skyworksinc.com/job/Newbury-Park-Characterization-Engineering-WinterSpring-Co-Op-%28Jan-Jun-'27%29-CA-91320/1427729300/) · Winter | Newbury Park, CA, US | $23 to $49/hour | 2026-10-20 |  |
+| Skyworks | [High frequency PA design, Winter/Spring Engineering Co-op (Jan-June '27)](https://careers.skyworksinc.com/job/Newbury-Park-High-frequency-PA-design%2C-WinterSpring-Engineering-Co-op-%28Jan-June-'27%29-CA-91320/1424304500/) · Winter | Newbury Park, CA, US | $23 to $49/hour | 2026-10-20 |  |
 | Valero University Recruiting | [Safety Engineering Intern (Summer 2027) – U.S. Refining Locations](https://valero.taleo.net/careersection/3/jobdetail.ftl?job=26001D2&lang=en) · Summer 2027 | United States | $29 to $35/hour | 2026-10-20 |  |
 | Blue Origin | [2026 Intern Conversion - Radiation Effects Engineer I](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Radiation-Effects-Engineer-I_R73219) | Greater Seattle Area | $81,313 to $113,837.85 | 2026-10-19 | US citizens/persons only |
 | Micron | [Intern - ID1 ATE PI Engineer](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/Intern---ID1-ATE-PI-Engineer_JR114304) | Boise, ID - ID1 |  | 2026-10-19 |  |

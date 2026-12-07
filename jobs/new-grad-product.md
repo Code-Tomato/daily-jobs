@@ -1,11 +1,12 @@
 # New grad and entry level: Product, program and project management
 
-282 open, newest first (by the date the scraper first saw them), updated 2026-12-06.
+281 open, newest first (by the date the scraper first saw them), updated 2026-12-07.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Saronic | [Associate Product Manager](https://jobs.ashbyhq.com/saronic/faedc1a5-99c2-41c8-a7ce-8329084b0224) | Austin, TX |  | 2026-12-07 | US citizens/persons only |
 | Bertelsmann | [Supply Chain Project Manager Trainee](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000165318804-supply-chain-project-manager-trainee) | Memphis, Tennessee (TN), us |  | 2026-12-05 |  |
 | Bosch | [Associate Product Manager](https://jobs.smartrecruiters.com/BoschGroup/744000165328699-associate-product-manager) | Farmington Hills, MI, us |  | 2026-12-05 |  |
 | Eurofins | [Project Management Specialist I](https://jobs.smartrecruiters.com/Eurofins/744000165327749-project-management-specialist-i) | Portage, MI, us |  | 2026-12-05 |  |
@@ -111,7 +112,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Double L Management | [Assistant Project Manager (Fireproofing)](https://doublel.bamboohr.com/careers/82) | Westerville, Ohio, United States |  | 2026-11-05 |  |
 | PMA Consultants | [Assistant Project Manager](https://jobs.lever.co/pmaconsultants/46af906e-a7da-47b0-a1ca-577937313264) | Springfield, MA (hybrid) |  | 2026-11-05 |  |
 | Hive | [Associate Product Manager, Deploy Models](https://jobs.lever.co/hive/d5b22ed0-fdd2-4be1-8e6c-b6d734c17986) | San Francisco | $90,000 to $120,000 | 2026-11-05 |  |
-| Optimal Workshop | [Associate Product Manager (ANZ, Remote)](https://optimalworkshop.bamboohr.com/careers/149) | Remote |  | 2026-11-05 |  |
 | Soluna | [Grid Interconnection Project Manager](https://ats.rippling.com/soluna-us-services-llc/jobs/074af315-7e3d-4dfb-b0a4-77eb801297c1) | Remote (Texas, US) |  | 2026-11-05 |  |
 | UnitX | [Product Operations Engineer](https://jobs.ashbyhq.com/unitxlabs/839e403d-8050-4432-925f-3e59fe65feae) | Milpitas, CA - HQ |  | 2026-11-05 |  |
 | PMA Consultants | [Assistant Project Manager (00557)](https://jobs.lever.co/pmaconsultants/91cb8b20-f127-421f-bb03-4175de9e46be) | Boston, MA |  | 2026-11-05 |  |
@@ -183,7 +183,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Solace | [Associate Product Manager (College Grad 2027)](https://jobs.ashbyhq.com/Solace/ee8ee239-ad20-4c1e-868d-3357799589ea) | Redwood City, CA |  | 2026-11-04 |  |
 | Construction Resources | [Associate Project Manager, Sales](https://job-boards.greenhouse.io/constructionresources/jobs/5391838008) | 9735 Patriot Blvd, North Charleston, SC, 29456 |  | 2026-11-04 |  |
 | iCapital | [Product Manager - Analyst / Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8738666002) | Salt Lake City, Utah, United States | $60,000 to $90,000 | 2026-11-04 |  |
-| Saronic Technologies | [Associate Product Manager](https://jobs.ashbyhq.com/saronic/faedc1a5-99c2-41c8-a7ce-8329084b0224) | Austin, TX |  | 2026-11-04 | US citizens/persons only |
 | Fortuna Health | [Product Operations Associate](https://jobs.ashbyhq.com/fortuna-health/aa48c14b-e38e-4f27-84ef-a6b032bb9b60) | New York, NY |  | 2026-11-04 |  |
 | Voyager Technologies, Inc. | [Project Manager](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4342333009) | Webster, TX; (hybrid) |  | 2026-11-04 | US citizens/persons only, clearance |
 | GITAI | [Mission Manager](https://job-boards.greenhouse.io/gitai/jobs/5376000008) | Los Angeles, California, United States | $140,000 to $185,000 | 2026-11-04 | no visa sponsorship, US citizens/persons only |

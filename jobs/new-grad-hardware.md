@@ -1,11 +1,12 @@
 # New grad and entry level: Hardware, chips and embedded
 
-1,099 open, newest first (by the date the scraper first saw them), updated 2026-12-06. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,094 open, newest first (by the date the scraper first saw them), updated 2026-12-07. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Matrix Technologies | [Electrical Engineer](https://matrix-technologies-inc.breezy.hr/p/6ae236581001-electrical-engineer) | Overland Park, KS (hybrid) | $69,000 to $90,000 | 2026-12-07 | no visa sponsorship |
 | National Vision | [Sales Associate - Optical Specialist](https://jobs.smartrecruiters.com/NationalVision1/744000165527370-sales-associate-optical-specialist) | Springfield, MO, us |  | 2026-12-06 |  |
 | National Vision | [Sales Associate - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000165527469-sales-associate-optical-specialist-part-time) | Walker, MI, us |  | 2026-12-06 |  |
 | National Vision | [Sales Associate - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000165527409-sales-associate-optical-specialist-part-time) | Indianapolis, IN, us |  | 2026-12-06 |  |
@@ -41,7 +42,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SpaceX | [Design Verification Engineer (Silicon Engineering)](https://boards.greenhouse.io/spacex/jobs/8971654002?gh_jid=8971654002) | Palo Alto, CA | $135,000 to $210,000 | 2026-12-04 | US citizens/persons only |
 | SpaceX | [Design Verification Engineer (Silicon Engineering)](https://boards.greenhouse.io/spacex/jobs/8971638002?gh_jid=8971638002) | Austin, TX |  | 2026-12-04 | US citizens/persons only |
 | SpaceX | [Electrical Engineer (Raptor Avionics)](https://boards.greenhouse.io/spacex/jobs/8971867002?gh_jid=8971867002) | Hawthorne, CA | $105,000 to $170,000 | 2026-12-04 | US citizens/persons only |
-| Toast | [Collections Specialist 1](https://careers.toasttab.com/jobs?gh_jid=8437857) | Remote, US | $21.63 to $44.71/hour | 2026-12-04 |  |
 | Worley | [Rotational Electrical Graduate](https://jobs.worley.com/careers/job/1133916926035) | Monrovia, CA, US | $74,418 to $109,438 | 2026-12-04 |  |
 | Siemens | [Electrical Assembler I - 3rd Shift](https://jobs.siemens.com/en_US/externaljobs/JobDetail/525330) | Wendell, North Carolina, United States of America |  | 2026-12-04 |  |
 | Analog Devices | [Associate Engineer, Defect Reduction & Yield Enhancement](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-WA-Camas/Engineer--Defect-Reduction---Yield-Enhancement_R264914) | US, WA, Camas | $64,000 to $88,000 | 2026-12-03 |  |
@@ -78,6 +78,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SpaceX | [Structural Welder (Starship Launch Hardware) - Day Shift](https://boards.greenhouse.io/spacex/jobs/8966893002?gh_jid=8966893002) | Cape Canaveral, FL |  | 2026-12-02 | US citizens/persons only |
 | Siemens | [Electrical Assembly Technician (Entry Level) - 1st Shift](https://jobs.siemens.com/en_US/externaljobs/JobDetail/521941) | Memphis - Tennessee - United States of America; Southaven - Mississipp | $18.50/hour | 2026-12-02 | no visa sponsorship |
 | Quaise Energy, Inc | [Electromagnetics Engineer](https://job-boards.greenhouse.io/quaise/jobs/4254003009) | Houston, TX |  | 2026-12-02 |  |
+| Volcanix Automation Inc. | [Controls Engineer (ONLY U.S. Passport Holder)](https://volcanix.bamboohr.com/careers/551) | Tijuana, Baja California, Mexico |  | 2026-12-01 |  |
 | John Deere | [Packaging Engineer](https://careers.deere.com/careers/job/137484669946) | Milan, IL, US |  | 2026-12-01 | no visa sponsorship |
 | SpaceX | [Antenna Engineer (Starship)](https://boards.greenhouse.io/spacex/jobs/8966489002?gh_jid=8966489002) | Hawthorne, CA | $125,000 to $195,000 | 2026-12-01 | US citizens/persons only |
 | Anduril Industries | [2027 New Grad Optical Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007) | Waltham, Massachusetts, United States | $101,000 to $135,000 | 2026-12-01 | US citizens/persons only |
@@ -100,7 +101,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SpaceX | [Wireless Firmware Engineer (Starlink Mobile)](https://boards.greenhouse.io/spacex/jobs/8965841002?gh_jid=8965841002) | Redmond, WA | $125,000 to $200,000 | 2026-12-01 | US citizens/persons only |
 | SpaceX | [Wireless Firmware Engineer (Starlink Mobile)](https://boards.greenhouse.io/spacex/jobs/8965830002?gh_jid=8965830002) | Palo Alto, CA | $135,000 to $210,000 | 2026-12-01 | US citizens/persons only |
 | Texas Instruments | [Digital Design Development Program](https://careers.ti.com/en/sites/CX_1/job/25020440) | Tucson, AZ, United States |  | 2026-12-01 |  |
-| Volcanix Automation Inc. | [Controls Engineer (ONLY U.S. Passport Holder)](https://volcanix.bamboohr.com/careers/551) | Tijuana, Baja California, Mexico |  | 2026-12-01 |  |
 | Zebra Technologies | [RF Engineer I](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/RF-Engineer-I_JR104046) | Holtsville, New York | $68,400 to $102,600 | 2026-12-01 |  |
 | Nomad GCS | [Electrical Technician](https://nomadgcs.bamboohr.com/careers/134) | Libby, Montana, United States |  | 2026-12-01 | no visa sponsorship, US citizens/persons only |
 | POWERX Edge | [P&C Test Engineer](https://job-boards.greenhouse.io/powerxedge/jobs/4474274009) | Oklahoma City |  | 2026-11-30 |  |
@@ -153,7 +153,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Seagate | [Development Engineer - Equipment Engineering (Early Career)](https://seagatecareers.com/job/Fremont-Development-Engineer-Equipment-Engineering-%28Early-Career%29-CA-94536/1453645500/) | Fremont USA Research Center | $69,222 to $99,002 | 2026-11-25 |  |
 | Wolfspeed | [Business Process Analyst, Process Engineering](https://cree.wd108.myworkdayjobs.com/EXT/job/Marcy-New-York/Business-Process-Analyst--Process-Engineering_26-1090) | Marcy, New York | $70,000 to $97,000 | 2026-11-25 |  |
 | Baylor Scott & White Health | [Insurance Verification Spec 1](https://jobs.bswhealth.com/us/en/job/26018861) | Dallas, Texas, United States |  | 2026-11-25 |  |
-| SpaceX | [Industrial Paint Technician (Starship Launch Hardware)](https://boards.greenhouse.io/spacex/jobs/8879389002?gh_jid=8879389002) | Cape Canaveral, FL |  | 2026-11-25 | US citizens/persons only |
 | Astranis | [PCB Librarian](https://job-boards.greenhouse.io/astranis/jobs/4351487006) | San Francisco | $100,000 to $150,000 | 2026-11-25 | US citizens/persons only |
 | SpaceX | [Test Engineer (Falcon Test)](https://boards.greenhouse.io/spacex/jobs/8951723002?gh_jid=8951723002) | McGregor, TX |  | 2026-11-24 | US citizens/persons only |
 | Applied Materials | [New College Grad Test Engineer I (Bachelors - Gloucester, MA)](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/New-College-Grad-Test-Engineer-I---Bachelors---Gloucester--MA-_R2632406) | Gloucester,MA | $65,500 to $90,000 | 2026-11-24 |  |
@@ -229,7 +228,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Varda | [Spacecraft Systems Integration & Test Engineer](https://job-boards.greenhouse.io/vardaspace/jobs/8208956003) | El Segundo, California, United States | $109,148 to $172,673 | 2026-11-20 | US citizens/persons only |
 | Anduril Industries | [Operations Analyst, Hardware Platform Operations](https://boards.greenhouse.io/andurilindustries/jobs/5286764007?gh_jid=5286764007) | Costa Mesa, California, United States | $124,000 to $164,000 | 2026-11-20 | US citizens/persons only |
 | Kairos Power | [Firmware Development Engineer](https://job-boards.greenhouse.io/kairospower/jobs/6193295004) | Alameda, CA | $92,454 to $108,769 | 2026-11-20 |  |
-| Rocket Lab | [Avionics Test Engineer I](https://job-boards.greenhouse.io/rocketlab/jobs/8055497003) | Long Beach, CA | $68,000 to $93,500 | 2026-11-20 | US citizens/persons only |
 | Astranis | [RF Test Engineer](https://job-boards.greenhouse.io/astranis/jobs/4005511006) | San Francisco | $115,000 to $180,000 | 2026-11-20 | US citizens/persons only |
 | Eye Care Partners | [Optical Sales Associate / Optician - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8951594002) | Lake St. Louis, MO |  | 2026-11-19 |  |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8950112002) | Jacksonville, NC 28540 / 34.762214469 / -77.472743592 | $16/hour | 2026-11-19 |  |
@@ -418,6 +416,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ITAC | [Industrial Electrical Foreman](https://apply.workable.com/j/1FB62BFBAF) | Lexington, South Carolina, United States | $37 to $41/hour | 2026-11-06 |  |
 | ITAC | [Industrial Electrical Foreman](https://apply.workable.com/j/C5BEB102FC) | Norfolk, Virginia, United States | $38 to $41/hour | 2026-11-06 |  |
 | Falcomm | [RF/mmWave Engineer](https://apply.workable.com/j/1AD2D521F8) | Atlanta, Georgia, United States |  | 2026-11-06 | US citizens/persons only |
+| PALS, Inc. | [Direct Support Professional (DSP)](https://palsworks.bamboohr.com/careers/145) | Pomona, California, United States |  | 2026-11-05 | clearance |
 | Expression | [Junior Test Engineer (DEA)](https://expression-networks.breezy.hr/p/bbc272b1fcdf-junior-test-engineer-dea) | Arlington, VA |  | 2026-11-05 | clearance |
 | Eye Care Partners | [Optical Technician / Optician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8931204002) | Sea Girt, NJ |  | 2026-11-05 |  |
 | Ford | [Thermal Firmware Integration Engineer - Early Career Program, Advanced EV](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73527) · Spring 2027 | Palo Alto, CA, United States |  | 2026-11-05 | no visa sponsorship |
@@ -428,7 +427,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SpaceX | [Power Electronics Engineer - High Voltage (Starlink)](https://boards.greenhouse.io/spacex/jobs/8921006002?gh_jid=8921006002) | Redmond, WA | $105,000 to $175,000 | 2026-11-05 | US citizens/persons only |
 | SpaceX | [RF/Microwave Engineer, Satellites (Starlink)](https://boards.greenhouse.io/spacex/jobs/8928728002?gh_jid=8928728002) | Redmond, WA | $125,000 to $200,000 | 2026-11-05 | US citizens/persons only |
 | SpaceX | [Test Engineer - Electric Propulsion, Satellites (Starlink)](https://boards.greenhouse.io/spacex/jobs/8929324002?gh_jid=8929324002) | Redmond, WA | $100,000 to $165,000 | 2026-11-05 | US citizens/persons only |
-| Volcanix Automation Inc. | [Controls Engineer (ONLY U.S. Passport Holder)](https://volcanix.bamboohr.com/careers/520) | Tijuana, Baja California, Mexico |  | 2026-11-05 |  |
 | Wavetronix | [Electrical Engineer— Entry-Level](https://wavetronix.breezy.hr/p/e8291a28d1b7-electrical-engineer-entry-level) | Springville, UT |  | 2026-11-05 |  |
 | Yellowstone Local | [Electrical Estimator](https://jobs.yellowstonelocal.com/o/electrical-estimator-325) | Clackamas, OR, US | $28 to $37/hour | 2026-11-05 |  |
 | DABS, Inc. | [Direct Support Professional (DSP)](https://jobs.lever.co/dabsinc/1a075e46-d628-4ec4-afcf-0dc9e5735a93) | Pinole, CA | $17 to $25/hour | 2026-11-05 |  |
@@ -440,7 +438,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BGE, Inc | [AUSTIN - Junior Instrumentation and Controls Engineer](https://job-boards.greenhouse.io/bgeinc/jobs/5454657008) | 101 W Louis Henna Blvd, Suite 400, Austin, Texas 78728 |  | 2026-11-05 |  |
 | BGE, Inc | [FRISCO - Junior Electrical Power Engineer](https://job-boards.greenhouse.io/bgeinc/jobs/5454634008) | 2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034 |  | 2026-11-05 |  |
 | BGE, Inc | [FRISCO - Junior Instrumentation and Controls Engineer](https://job-boards.greenhouse.io/bgeinc/jobs/5454647008) | 2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034 |  | 2026-11-05 |  |
-| PALS, Inc. | [Direct Support Professional (DSP)](https://palsworks.bamboohr.com/careers/145) | Pomona, California, United States |  | 2026-11-05 | clearance |
 | Synergy Companies | [Electrical Draftsman](https://synergycompanies.bamboohr.com/careers/371) | Fresno, California, United States |  | 2026-11-05 |  |
 | Synergy Companies | [Electrical Draftsman](https://synergycompanies.bamboohr.com/careers/372) | Stockton , California, United States |  | 2026-11-05 |  |
 | CMTS LLC | [Mechanical Electrical Plumbing Inspector – Part-time](https://cmtsllc.bamboohr.com/careers/1401) | Dallas, Texas, United States |  | 2026-11-05 |  |
@@ -479,7 +476,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Dev | [Instrumentation Test Technician I (Day Shift)](https://jobs.smartrecruiters.com/Dev2/743999950420993-instrumentation-test-technician-i-day-shift-) | Mossville, ILLINOIS, us |  | 2026-11-05 |  |
 | Able ARTS Work | [DSP (Direct Service Professional)](https://ableartswork.bamboohr.com/careers/29) | San Diego, California, United States | $18 to $20/hour | 2026-11-05 |  |
 | Able ARTS Work | [DSP (Direct Service Professional)](https://ableartswork.bamboohr.com/careers/42) | Long Beach, California, United States | $18 to $20/hour | 2026-11-05 |  |
-| PALS, Inc. | [Direct Support Professional (DSP)](https://palsworks.bamboohr.com/careers/82) | SANTA PAULA, California, United States |  | 2026-11-05 | clearance |
 | Valdes Architecture & Engineering | [Electrical Engineer - Entry Level](https://jobs.lever.co/valdeseng/2b063ba9-2c10-440d-b7f3-13b71c74d966) | Lombard, IL |  | 2026-11-05 | no visa sponsorship |
 | 360 IT Professionals | [Circuit Provisioner](https://jobs.smartrecruiters.com/360ITProfessionals1/743999659199625-circuit-provisioner) | Overland Park, KS, us |  | 2026-11-05 |  |
 | Integrated Resources INC | [Scientist 1 (Verification and Validation)](https://jobs.smartrecruiters.com/IntegratedResourcesINC/109629715-scientist-1-verification-and-validation-) | Rochester, NY, us |  | 2026-11-05 |  |
@@ -512,7 +508,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Longshot | [Electrical Engineer I](https://ats.rippling.com/longshot/jobs/4392677a-3d26-4049-845d-bb7fb04246fd) | Alameda, CA |  | 2026-11-04 | US citizens/persons only |
 | Moxxi Digital | [Junior Optimization Specialist](https://job-boards.greenhouse.io/moxxidigital/jobs/5468587008) | New York, New York | $60,000 to $65,000 | 2026-11-04 |  |
 | Slice | [Hardware Fulfillment Associate](https://slice.careers/careers-listing?gh_jid=8325605) | Bellmawr New Jersey, Philadelphia Pennsylvania | $22/hour | 2026-11-04 |  |
-| We Are Overwatch | [Electrical Commissioning Engineer](https://jobs.gem.com/overwatch/am9icG9zdDrjXaIPWmNjRtqua1pTSWKc) | Remote |  | 2026-11-04 |  |
 | BluestoneLogic | [Systems Engineer / Test Engineer (Junior–Mid)](https://bluestonelogic.recruitee.com/o/systems-engineer-test-engineer-juniormid) | Fort Meade, MD, US; Washington, DC, US; Washington, DC, US (Remote) |  | 2026-11-04 | clearance |
 | Loram | [Electrical Engineer I](https://jobs.smartrecruiters.com/Loram1/3743990016504227-electrical-engineer-i) | Hamel, MN, us |  | 2026-11-04 | no visa sponsorship |
 | Noble Machines, Inc | [Electrical Engineer (Early Career)](https://job-boards.greenhouse.io/undercontrolroboticsinc/jobs/4473572009) | Sunnyvale, CA | $120,000 to $150,000 | 2026-11-04 |  |
@@ -756,3 +751,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SpaceX | [Environmental & Thermal Control Engineer (Dragon)](https://boards.greenhouse.io/spacex/jobs/8904042002?gh_jid=8904042002) | Hawthorne, CA | $100,000 to $160,000 | 2026-10-21 | US citizens/persons only |
 | Varda | [Propulsion Engineer I - Hardware and Bus Systems](https://job-boards.greenhouse.io/vardaspace/jobs/8039672003) | El Segundo, California, United States | $109,148 to $139,466 | 2026-10-21 | US citizens/persons only |
 | Lattice Semiconductor | [Junior BMC Firmware Engineer](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Duluth-Georgia/Junior-BMC-Firmware-Engineer_R-102808) | Duluth, Georgia |  | 2026-10-20 | US citizens/persons only |
+| Hyundai Motor America | [Powertrain Performance Test Engineer (Engineer I / Engineer II)](https://careers-americas.hyundai.com/hatci/job/Chino-Powertrain-Performance-Test-Engineer-%28Engineer-I-Engineer-II%29-CA-91710/1362835400/) | Chino, CA, US | $115,000 to $155,000 | 2026-10-20 |  |
+| Bechtel | [2026 University Hire (U.S.) - Electrical Engineer](https://jobs.bechtel.com/us/en/job/287881) | United States | $83,500 to $100,200 | 2026-10-20 | no visa sponsorship |
+| Bechtel | [27 New Grad / US / Electrical Engr](https://jobs.bechtel.com/us/en/job/297377) | United States | $84,984 to $101,988 | 2026-10-20 | no visa sponsorship |
+| Intel | [Module Engineer On-Shift (MEOS) – Night Shift (6)](https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Module-Engineer-On-Shift--MEOS----Night-Shift--6-_JR0287817) | US, Arizona, Phoenix | $85,200 to $139,810 | 2026-10-20 | no visa sponsorship |
+| Northwood Space | [DSP Engineer (Platform)](https://jobs.ashbyhq.com/northwoodspace/135405b4-f27a-42ef-8206-89caef240496) | Torrance, CA |  | 2026-10-20 | US citizens/persons only |
