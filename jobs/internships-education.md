@@ -1,11 +1,13 @@
 # Internships and co-ops: Education
 
-64 open, newest first (by the date the scraper first saw them), updated 2026-12-07.
+66 open, newest first (by the date the scraper first saw them), updated 2026-12-08.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of New York | [Law School Summer (1L) Intern 2027](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017302036-law-school-summer-1l-intern-2027) · Summer 2027 | New York City, NY, us |  | 2026-12-08 |  |
+| Pacific Northwest National Laboratory | [Business Intern - STEM Education](https://careers.pnnl.gov/careers-home/jobs/15761) | Richland, Washington | $17.13 to $27.02/hour | 2026-12-08 | US citizens/persons only, clearance |
 | Uncommon Schools | [Apprentice Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000165332620-apprentice-teacher) | Rochester, New York, us | $45,000 | 2026-12-05 |  |
 | Uncommon Schools | [Apprentice Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000165332239-apprentice-teacher) | Newark, New Jersey, us | $59,000 | 2026-12-05 |  |
 | Uncommon Schools | [High School Apprentice Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000165329799-high-school-apprentice-teacher) | Brooklyn, New York, us | $60,000 | 2026-12-05 |  |

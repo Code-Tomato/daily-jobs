@@ -1,11 +1,16 @@
 # Internships and co-ops: Other engineering
 
-457 open, newest first (by the date the scraper first saw them), updated 2026-12-07.
+458 open, newest first (by the date the scraper first saw them), updated 2026-12-08.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Veolia Environnement SA | [Quality Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165860590-quality-intern) | Minnetonka, MN, us | $20 to $25/hour | 2026-12-08 | no visa sponsorship |
+| Parspec | [Application Engineer Intern](https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244) · Summer 2027 | Hybrid - San Mateo, California |  | 2026-12-08 |  |
+| Zebra Technologies | [2027 Summer Internship (US) - Machine Vision Application Engineer](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/USA---Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Machine-Vision-Application-Engineer_JR103661) · Summer 2027 | USA - Holtsville, New York (hybrid) | $32 to $44.50/hour | 2026-12-08 | no visa sponsorship |
+| Skyworks | [Engineering Winter/Spring Co-Op (Jan - June '27)](https://careers.skyworksinc.com/job/Newbury-Park-Engineering-WinterSpring-Co-Op-%28Jan-June-'27%29-CA-91320/1456452000/) · Winter | Newbury Park, CA, US | $23 to $49/hour | 2026-12-08 |  |
+| Skyworks | [Engineering Summer/Fall Co-Op (June - Dec '27)](https://careers.skyworksinc.com/job/Newbury-Park-Engineering-SummerFall-Co-Op-%28June-Dec-'27%29-CA-91320/1456459300/) · Summer | Newbury Park, CA, US | $23 to $49/hour | 2026-12-08 |  |
 | Liberty Mutual | [Property Risk Engineering Internship - Summer 2027](https://searchjobs.libertymutualgroup.com/careers/job/618519615469) · Summer 2027 | Atlanta, Georgia, United States |  | 2026-12-07 |  |
 | Boston Scientific | [Design Assurance Engineer Intern](https://bostonscientific.eightfold.ai/careers/job/563602814053047) · Fall 2027 | Maple Grove, MN, US | $43,368 to $73,736 | 2026-12-05 | no visa sponsorship |
 | Pacific Northwest National Laboratory | [Master’s Intern - Marine Algal Cultivation and Domestic Fertilizer Development](https://careers.pnnl.gov/careers-home/jobs/15365) | Sequim, Washington | $20.87 to $31.30/hour | 2026-12-05 | US citizens/persons only, clearance |
@@ -42,6 +47,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | FSH Technologies | [Engineer - Intern](https://jobs.ashbyhq.com/FSH/baa9ae85-a578-4017-a41a-fc4999a4e077) | Philadelphia |  | 2026-11-30 |  |
 | BETA Technologies Summer 2027 Internships | [Aircraft Design & Engineering Internships - Summer 2027](https://job-boards.greenhouse.io/summer2027/jobs/4398138009) · Summer 2027 | South Burlington, Vermont, United States | $22 to $32/hour | 2026-11-30 |  |
 | Elveo | [Engineering Internship](https://jobs.ashbyhq.com/Elveo/8d009d59-e18d-4771-80ed-ccaca41e86ef) | Chantilly, VA |  | 2026-11-30 | US citizens/persons only |
+| Mach Industries | [Spring 2027 Engineering Internship](https://job-boards.greenhouse.io/machindustries/jobs/4397035009) · Spring 2027 | Huntington Beach, California, United States; San Francisco, California | $30 to $55/hour | 2026-11-30 | no visa sponsorship, US citizens/persons only |
 | Verne Robotics | [Engineering Intern](https://jobs.ashbyhq.com/Verne/bb78cdd4-449b-49f0-bd10-2c62fc85f83b) | San Francisco |  | 2026-11-28 |  |
 | Eight Sleep | [New Grad - Engineering (internship)](https://jobs.ashbyhq.com/eightsleep/3291df7a-cf2b-45f4-af52-34f00065255a) | New York City |  | 2026-11-26 |  |
 | Home Depot | [Product & Engineering Co-Op](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Product---Engineering-Co-Op_Req199629) | STORE SUPPORT CENTER, ATLANTA - 9090 |  | 2026-11-26 |  |
@@ -71,7 +77,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Analog Devices | [Process Sustaining Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Alpha/Process-Sustaining-Engineering-Intern_R269554-1) | US, MA, Chelmsford, Alpha | $22 to $41/hour | 2026-11-20 |  |
 | Skyworks | [BAW Engineering Summer/Fall Co-Op (June - Dec '27)](https://careers.skyworksinc.com/job/Irvine-BAW-Engineering-SummerFall-Co-Op-%28June-Dec-'27%29-CA-92617/1452400400/) · Summer | Irvine, CA, US | $23 to $49/hour | 2026-11-20 |  |
 | SharkNinja | [Spring 2027: Cost Engineering Co-op (January to June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730253006) · Spring 2027 | Needham, MA, United States |  | 2026-11-19 |  |
-| Arc Boat Company | [Service Engineering Intern](https://job-boards.greenhouse.io/arcboatcompany/jobs/5477182008) | Torrance, CA | $36/hour | 2026-11-19 |  |
 | Axogen | [Intern, New Product Development (R&D)](https://www.axogeninc.com/about-axogen/careers/?gh_jid=8853157002) · Spring 2027 | Tampa, Florida, United States | $18 to $20/hour | 2026-11-19 |  |
 | US Internships Public Careers Site | [Service Reliability Intern - Undergraduate](https://job-boards.greenhouse.io/usinternshipspubliccareerssite/jobs/6264738004) · Spring 2026 | United States, Aliso Viejo, CA | $45.75/hour | 2026-11-19 | no visa sponsorship |
 | Wade Trim | [Engineer Summer Intern - #3085.12](https://jobs.lever.co/wadetrim/06a4a1b1-466a-4d9d-8419-4ff50cb4a0cc) · Summer | Palm Bay, FL |  | 2026-11-19 |  |
@@ -146,14 +151,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SharkNinja | [Spring 2027: Design & Engineering Co-op (January through June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726759006) · Spring 2027 | Needham, MA, United States | $28 to $34/hour | 2026-11-05 |  |
 | Yonkers Contracting | [Internship Summer 2027 - Engineering](https://yonkerscontracting.bamboohr.com/careers/39) · Summer 2027 | YONKERS, New York, United States |  | 2026-11-05 |  |
 | Nomagic | [Engineering and Commercial Intern](https://jobs.lever.co/Nomagic/53672f09-541e-4037-8370-137abab635c1) · Spring 2027 | Atlanta |  | 2026-11-05 |  |
-| Wade Trim | [Engineer Summer Intern - #3075](https://jobs.lever.co/wadetrim/fdbb72e3-1271-430f-90ee-3501b66afd8e) · Summer | Atlanta, GA |  | 2026-11-05 |  |
 | Smiths Group | [Engineering Intern](https://jobs.smartrecruiters.com/SmithsGroup2/744000151387389-engineering-intern) | 603 Hendee Street, Springfield, MA, us |  | 2026-11-05 |  |
 | Smiths Group | [Engineering Intern – Braid Design](https://jobs.smartrecruiters.com/SmithsGroup2/744000151383182-engineering-intern-braid-design) | 603 Hendee Street, Springfield, MA, us |  | 2026-11-05 |  |
 | Wade Trim | [Engineer Summer Intern - #3048](https://jobs.lever.co/wadetrim/fccad92f-36fa-4b8b-a776-fc2101d28207) · Summer | Fort Worth, TX |  | 2026-11-05 |  |
-| Wade Trim | [Engineer Summer Intern - #3049](https://jobs.lever.co/wadetrim/1743cb56-18c6-44d8-9c27-03cce728d5a2) · Summer | Grand Rapids, MI |  | 2026-11-05 |  |
 | Wade Trim | [Engineer Summer Intern - #3050](https://jobs.lever.co/wadetrim/a6660993-5674-4a91-beda-5c20dd903732) · Summer | Orlando, FL |  | 2026-11-05 |  |
 | Wade Trim | [Engineer Summer Intern - #3051](https://jobs.lever.co/wadetrim/ac8bd217-a337-4a1a-a672-9725bba9d9ed) · Summer | Bay City, MI |  | 2026-11-05 |  |
-| Wade Trim | [Engineer Summer Intern - #3053](https://jobs.lever.co/wadetrim/8c23ac87-7936-41a0-9bce-64a77060b996) · Summer | Detroit, MI |  | 2026-11-05 |  |
 | Wade Trim | [Engineer Summer Intern - #3054](https://jobs.lever.co/wadetrim/ae4697fd-5920-4176-ad0f-a1fed57c982c) · Summer | Tampa, FL |  | 2026-11-05 |  |
 | Wade Trim | [Engineer Summer Intern - #3055](https://jobs.lever.co/wadetrim/ee355c3b-45d4-45d8-94a1-d394fe7af258) · Summer | Taylor, MI |  | 2026-11-05 |  |
 | Wade Trim | [Engineer Summer Intern - #3056](https://jobs.lever.co/wadetrim/2d2a0593-7e26-4cbc-aabe-db6ce0cd351e) · Summer | Taylor, MI |  | 2026-11-05 |  |
@@ -184,9 +186,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | EraDrive | [Engineering Intern](https://jobs.ashbyhq.com/eradrive/2e859dab-3dfa-4d27-b0ab-67f70f0412ec) | Palo Alto |  | 2026-11-04 |  |
 | Westmag | [Engineering Intern (Jan 2027)](https://jobs.ashbyhq.com/westmag/590ae373-6aab-4d70-a9c9-9b3c08e48408) | South San Francisco |  | 2026-11-04 |  |
 | HP IQ | [Engineering Intern, Wireless Automation and Test (Summer 2027)](https://job-boards.greenhouse.io/hpiq/jobs/6114741004) · Summer 2027 | San Francisco, CA | $40 to $50/hour | 2026-11-04 |  |
-| Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5462623008) | Allen, Texas, United States | $20 to $30/hour | 2026-11-04 |  |
 | Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5462641008) | Denver, Colorado, United States | $20 to $30/hour | 2026-11-04 |  |
 | Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5462676008) | Denver, Colorado, United States | $20 to $30/hour | 2026-11-04 |  |
+| Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5462623008) | Allen, Texas, United States | $20 to $30/hour | 2026-11-04 |  |
 | SOCOTEC | [Life Safety – Fire & Life Safety Engineering Intern](https://jobs.smartrecruiters.com/Socotec/744000157922529-life-safety-fire-life-safety-engineering-intern) | Worcester, MA, us |  | 2026-11-04 |  |
 | SOCOTEC | [Life Safety – Fire & Life Safety Engineering Intern](https://jobs.smartrecruiters.com/Socotec/744000157921000-life-safety-fire-life-safety-engineering-intern) | Coral Gables, FL, us |  | 2026-11-04 |  |
 | SOCOTEC | [Life Safety – Fire & Life Safety Engineering Intern](https://jobs.smartrecruiters.com/Socotec/744000157922330-life-safety-fire-life-safety-engineering-intern) | Boston, MA, us |  | 2026-11-04 |  |
@@ -246,7 +248,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Arcturus | [Engineering Internship](https://jobs.ashbyhq.com/arcturus/f6cc56f2-38d0-4fb5-90b9-ae3650118f35) | Los Angeles |  | 2026-11-04 |  |
 | Clera | [Founding Engineer Intern](https://jobs.ashbyhq.com/Clera/d3c69268-3324-4a84-b911-7a4303672767) | San Francisco |  | 2026-11-04 |  |
 | Quaise Energy, Inc | [Future Internship Opportunities](https://job-boards.greenhouse.io/quaise/jobs/4259386009) | Houston, TX |  | 2026-11-04 |  |
-| Power Digital | [Creators (UGC) Intern, Spring 2027](https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5096590007) · Spring 2027 | Remote - United States |  | 2026-11-04 |  |
 | etc. | [Engineering Intern (Fall/Winter 2026)](https://ats.rippling.com/etc/jobs/75ad65e6-f504-4ae2-adf1-587e704b2bcc) · Winter 2026 | San Francisco, CA |  | 2026-11-04 |  |
 | Cluely | [Engineering Intern](https://jobs.ashbyhq.com/cluely/89809243-a79a-4a8f-a394-8e8b12743108) | San Francisco |  | 2026-11-04 |  |
 | Roam | [Engineering Intern](https://jobs.ashbyhq.com/tryroam/59b76a77-44e5-424b-a3d5-71edf091869c) | San Francisco | $150/hour | 2026-11-04 |  |

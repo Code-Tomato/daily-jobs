@@ -1,11 +1,17 @@
 # New grad and entry level: Education
 
-371 open, newest first (by the date the scraper first saw them), updated 2026-12-07.
+374 open, newest first (by the date the scraper first saw them), updated 2026-12-08.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Elmhurst Park District | [Recreational Gymnastics Instructor (Weekday Mornings)](https://elmhurstpark.bamboohr.com/careers/324) | Elmhurst, Illinois, United States | $16 to $35.50/hour | 2026-12-08 |  |
+| Elmhurst Park District | [Recreational Gymnastics Instructor](https://elmhurstpark.bamboohr.com/careers/325) | Elmhurst, Illinois, United States | $16 to $35.50/hour | 2026-12-08 |  |
+| LaAmistad | [Afterschool Instructor SY26-27](https://laamistadinc.bamboohr.com/careers/501) | Atlanta, Georgia, United States |  | 2026-12-08 | no visa sponsorship |
+| Southeast Alabama Regional Planning and Development Commission | [Teacher - Early Head Start](https://searpdc.bamboohr.com/careers/47) | Andalusia, Alabama, United States |  | 2026-12-08 |  |
+| IslandWood | [Urban Programs Educator](https://islandwood.bamboohr.com/careers/221) | Woodinville, Washington, United States | $23.98/hour | 2026-12-08 |  |
+| MLK Charter School Of Excellence | [Special Education Paraprofessional (SY26-27)](https://job-boards.greenhouse.io/mlkcharterschoolofexcellence/jobs/7570289003) | 285 Dorset Street, Springfield, MA | $20 to $25/hour | 2026-12-08 |  |
 | Cornerstone of Jacksonville | [3rd Grade Teacher](https://csjax.bamboohr.com/careers/397) | Jacksonville, Florida, United States | $38,000 | 2026-12-07 |  |
 | SLC Public Library | [Supervisory Librarian of a Department/Branch](https://slcpl.bamboohr.com/careers/76) | Salt Lake City, Utah, United States | $33.17/hour | 2026-12-07 |  |
 | Akron Children's Museum | [Museum Educator](https://akronkids.bamboohr.com/careers/26) | Akron, Ohio, United States | $18/hour | 2026-12-07 |  |
@@ -61,9 +67,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Rocketship Public Schools | [Teacher Resident](https://jobs.lever.co/rocketship/6e89fd7b-89c4-41b6-8007-f27e2fde8aa7) | Redwood City, CA |  | 2026-11-24 |  |
 | Rocketship Public Schools | [Teacher Resident](https://jobs.lever.co/rocketship/a0a920c3-e5c8-409a-87ab-fdf27c7d8132) | Antioch, CA |  | 2026-11-24 |  |
 | Texas Health Resources | [Admissions Specialist I](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012612&lang=en) | Fort Worth |  | 2026-11-24 |  |
-| TPAPT | [ISEE & SSAT Tutors](https://apply.workable.com/j/AFB2239259) | San Francisco, California, United States | $45 to $65/hour | 2026-11-24 |  |
+| TPAPT | [ISEE / SSAT Tutors (Remote)](https://apply.workable.com/j/AFB2239259) | San Francisco, California, United States (remote) | $45 to $65/hour | 2026-11-24 |  |
 | Rocketship Public Schools | [Teacher Resident](https://jobs.lever.co/rocketship/0f5c0a8a-b4a4-47e4-bc11-75d923bee078) | San Jose, CA |  | 2026-11-24 |  |
-| Discovery Kidzone | [Full Time Preschool Teacher](https://discoverykidzone.bamboohr.com/careers/501) | West Haven, Utah, United States | $15 to $18/hour | 2026-11-21 |  |
 | Equip Health | [Admissions Specialist (PST)](https://jobs.ashbyhq.com/equip/c55be18a-6d8f-4895-8963-f807924482a2) | Remote - USA |  | 2026-11-21 |  |
 | Town Square Academy | [Floater](https://job-boards.greenhouse.io/townsquareacademy/jobs/5304031007) | 7597 Taylor Road Riverdale, GA 30274 |  | 2026-11-21 |  |
 | The Vanguard School | [Junior High Science Teacher (Grades 7-8)](https://thevanguardschool.bamboohr.com/careers/270) | Colorado Springs, Colorado, United States | $48,000 | 2026-11-20 |  |
@@ -139,7 +144,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Harlem Children's Zone | [Pre-K Learning Specialist (Special Education Teacher)](https://apply.workable.com/j/39335E83D2) | New York, New York, United States | $70,000 to $140,000 | 2026-11-06 |  |
 | Amazing Athletes | [Sports Coach - Preschool](https://apply.workable.com/j/E0C6177539) | Arlington, Texas, United States | $50/hour | 2026-11-06 |  |
 | Domino's | [Delivery Driver(06615) - 1300 Gattis School Rd., Ste 700](https://jobs.smartrecruiters.com/Dominos/744000159757468-delivery-driver-06615-1300-gattis-school-rd-ste-700) | Round Rock, TX, us |  | 2026-11-05 |  |
-| Magical Beginnings | [Infant Toddler Teacher - Paid Winter Break](https://jobs.lever.co/magicalbeginningslc/628e7460-b2b5-4741-8d11-acc4e0c07695) | Plymouth, MA |  | 2026-11-05 |  |
 | Everspring Inc | [Admissions Advisor I](https://everspring-inc.breezy.hr/p/f9734859da9c-admissions-advisor-i) | Chicago, IL (hybrid) | $55,000 to $58,000 | 2026-11-05 |  |
 | Aspire Early Learning Academy | [Full Time Infant Teacher](https://aspireearlylearningacademy.bamboohr.com/careers/82) | Moncks Corner, South Carolina, United States |  | 2026-11-05 |  |
 | Capitol Language Services | [After School Dedicated Aid SY 26-27](https://capitollanguageservices.bamboohr.com/careers/68) | Washington, District of Columbia, United States | $21/hour | 2026-11-05 |  |
@@ -352,7 +356,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | YMCA of Greater Boston | [Group Exercise Instructor - Les Mills BodyPump](https://ymcaboston.pinpointhq.com/en/postings/ed042f1f-df32-4923-829e-b2e702095d75) | Boston, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - REFORMER PILATES](https://ymcaboston.pinpointhq.com/en/postings/529798e6-d35c-4ec7-a5ba-3141f846ed7f) | Boston, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Girl's Jr. Celtics Basketball Instructor](https://ymcaboston.pinpointhq.com/en/postings/b86d7c93-b84e-4ae0-8c33-8a6196d6ac18) | Hyde Park, MA |  | 2026-11-04 |  |
-| YMCA of Greater Boston | [Pilates Reformer Instructor](https://ymcaboston.pinpointhq.com/en/postings/cc771597-616e-4f63-bf7c-5a7d23b7d7fb) | West Roxbury, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Tai Chi](https://ymcaboston.pinpointhq.com/en/postings/03eec98f-3a10-4a48-82da-055dd353be60) | West Roxbury, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Fit for Life](https://ymcaboston.pinpointhq.com/en/postings/75b93418-3da7-4e6a-8b74-cf366e927d5c) | Woburn, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Aqua Zumba (certification required)](https://ymcaboston.pinpointhq.com/en/postings/a61a4db0-60e5-4b9e-857a-7f79ee89c003) | Woburn, MA |  | 2026-11-04 |  |

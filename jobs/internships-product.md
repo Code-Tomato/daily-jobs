@@ -1,6 +1,6 @@
 # Internships and co-ops: Product, program and project management
 
-269 open, newest first (by the date the scraper first saw them), updated 2026-12-07.
+268 open, newest first (by the date the scraper first saw them), updated 2026-12-08.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -236,7 +236,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | American Express | [Campus Graduate Masters Summer Internship Program - 2027 Product Management, Global Merchant & Network Service](https://careers.americanexpress.com/en/sites/CX_1/job/26012638) · Summer | Phoenix, AZ, United States |  | 2026-10-20 | no visa sponsorship |
 | American Express | [Campus Graduate Masters Summer Internship Program - 2027 Digital Product Management, Enterprise Technology Ser](https://careers.americanexpress.com/en/sites/CX_1/job/26012681) · Summer | Phoenix, AZ, United States |  | 2026-10-20 | no visa sponsorship |
 | American Express | [Campus Graduate Masters Summer Internship Program - 2027 Product Management, Global Commercial Services - New ](https://careers.americanexpress.com/en/sites/CX_1/job/26012558) · Summer | New York, NY, United States |  | 2026-10-20 | no visa sponsorship |
-| Zipline | [Marketing Operations & Project Management Intern (Summer 2027)](https://www.zipline.com/open-roles/7968933003?gh_jid=7968933003) · Summer 2027 | South San Francisco, California, USA | $34/hour | 2026-10-20 | no visa sponsorship |
 | DTCC | [Product Management Intern [2027 Internship Program]](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214410) · Spring 2028 | Jersey City, NJ, United States (hybrid) |  | 2026-10-20 | no visa sponsorship |
 | ByteDance | [Product Management Project Intern (Global Payment) - 2027 Start](https://joinbytedance.com/search/7686394581777631541) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | ByteDance | [Project Management Project Intern (Real Estate & Facilities - AMS) - 2026 Start (BS/MS)](https://joinbytedance.com/search/7620892797440379189) | San Jose, California, United States of America |  | 2026-10-20 |  |

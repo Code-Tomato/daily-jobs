@@ -1,11 +1,17 @@
 # Internships and co-ops: Science and research
 
-135 open, newest first (by the date the scraper first saw them), updated 2026-12-07.
+141 open, newest first (by the date the scraper first saw them), updated 2026-12-08.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AbbVie | [2027 Safety Pharmacology Neurobehavioral Intern (Masters)](https://jobs.smartrecruiters.com/AbbVie/3743990017285797-2027-safety-pharmacology-neurobehavioral-intern-masters-) | North Chicago, IL, us |  | 2026-12-08 |  |
+| AbbVie | [2027 Investigative Toxicology Complex In Vitro Models Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017284877-2027-investigative-toxicology-complex-in-vitro-models-intern-phd-) | North Chicago, IL, us |  | 2026-12-08 |  |
+| AbbVie | [2027 Clinical Pharmacology Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017276057-2027-clinical-pharmacology-intern-phd-) | North Chicago, IL, us |  | 2026-12-08 |  |
+| AbbVie | [2027 Biologics Analytical Research & Development Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017276176-2027-biologics-analytical-research-development-intern) | North Chicago, IL, us |  | 2026-12-08 |  |
+| ICF | [2027 Summer Intern, Wildlife Biologist (TX)](https://careers.icf.com/us/en/job/R2603412) · Summer 2027 | Austin, Texas, United States of America | $34,564 to $58,758 | 2026-12-08 | no visa sponsorship |
+| Samsung Research America Internship | [2027 Spring/Summer Intern, Memory and Personalization](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002) · Spring 2027 | 665 Clyde Avenue, Mountain View, CA, USA | $44 to $63/hour | 2026-12-08 |  |
 | AbbVie | [2027 Biologics Analytical Research & Development Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017250267-2027-biologics-analytical-research-development-intern) | North Chicago, IL, us |  | 2026-12-05 |  |
 | TerraPower LLC. | [Health Physicist Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535637009) | Everett, WA | $23.15 to $40.22/hour | 2026-12-05 |  |
 | TerraPower LLC. | [R&D Radiochemistry Intern - TPI](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535625009) | Everett, WA | $23.15 to $52.85/hour | 2026-12-05 |  |

@@ -1,25 +1,26 @@
 # New grad and entry level: Design and creative
 
-184 open, newest first (by the date the scraper first saw them), updated 2026-12-07.
+183 open, newest first (by the date the scraper first saw them), updated 2026-12-08.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Konrad | [UI/UX Designer](https://www.konrad.com/careers/job/8227189003?gh_jid=8227189003) | New York | $80,000 to $100,000 | 2026-12-08 |  |
+| Navy Federal Credit Union | [Multimedia Designer I (Training)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/35074) | Pensacola, FL, United States |  | 2026-12-08 |  |
+| Front Office Sports | [Creative Strategist](https://careers.frontofficesports.com/en/postings/0c4c0e1e-230d-4279-b147-3d6bd58ad429) | New York, New York |  | 2026-12-08 |  |
 | Clera | [Founding Product Designer](https://jobs.ashbyhq.com/Clera/ba583aa3-aad9-4878-b25d-799b673f5b2d) | San Francisco | $150,000 to $250,000 | 2026-12-07 |  |
 | Quarks Tech | [Junior Creative Motion Designer (Part-time)](https://jobs.ashbyhq.com/quarks-tech/e59ce78f-5223-46b3-9749-670a8652fec9) | Remote |  | 2026-12-07 |  |
 | Snappy Kraken | [Junior Web Designer](https://ats.rippling.com/snappy-kraken-careers/jobs/505e01a7-11e1-46b0-b540-c2147a944754) | Remote (United States) | $45,000 to $50,000 | 2026-12-07 |  |
 | Aspen Custom Electronics, Inc. | [Audio Visual Technician](https://ats.rippling.com/aspen-custom-electronics-inc/jobs/5304e548-0e2d-4f01-99d3-69dff4693e9f) | Remote (Oklahoma City, Oklahoma, US) |  | 2026-12-07 |  |
 | Saronic | [3D Generalist / Visualization Designer](https://jobs.ashbyhq.com/saronic/0783226b-e1bf-4723-a1e5-6d6317f65546) | Austin, TX |  | 2026-12-07 | US citizens/persons only |
 | Lam Research | [Technical Game Designer 1](https://careers.lamresearch.com/careers/job/1099557480223) | Fremont, CA, US | $84,000 to $136,500 | 2026-12-05 |  |
-| Sony Interactive Entertainment | [UX Designer, Payments and Commerce](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6237585004) | United States, San Diego, CA | $129,600 to $194,400 | 2026-12-05 |  |
 | CompTech Computer Technologies | [Technical Illustrator, Jr.](https://job-boards.greenhouse.io/comptechcomputertechnologies/jobs/5501923008) | Warner Robins, GA |  | 2026-12-04 | clearance |
 | Macy's | [Manager, Visual Creative - Apparel](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/95151) | New York, NY, United States |  | 2026-12-04 |  |
 | University of Notre Dame | [Temporary / Graphic Designer](https://jobs.smartrecruiters.com/UniversityOfNotreDame/3743990017230196-temporary-graphic-designer) | Notre Dame, IN, us | $25/hour | 2026-12-04 |  |
 | AECOM | [Entry-Level Transportation Designer](https://jobs.smartrecruiters.com/AECOM2/744000164928562-entry-level-transportation-designer) | New York, NY, us |  | 2026-12-03 | no visa sponsorship |
 | Chemistry | [Studio Designer](https://ats.rippling.com/chemistry-careers/jobs/711afdaa-2f72-4b75-bb95-3d00d1ea7a24) | Boston, MA |  | 2026-12-03 |  |
 | Intersection | [Production Designer](https://ats.rippling.com/intersection/jobs/c393129d-88a1-42c6-9975-6714cd21dd63) | New York, NY (hybrid) | $65,000 to $75,000 | 2026-12-03 |  |
-| Konrad | [UI/UX Designer](https://www.konrad.com/careers/job/8219881003?gh_jid=8219881003) | New York | $80,000 to $100,000 | 2026-12-01 |  |
 | Motorola Solutions | [Video Surveillance Technician](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Las-Vegas-NV-NV07/Video-Surveillance-Technician_R71068) | Las Vegas, NV (NV07) | $18.33/hour | 2026-12-01 | no visa sponsorship |
 | SpaceX | [Data Visualization Engineer](https://boards.greenhouse.io/spacex/jobs/8946222002?gh_jid=8946222002) | Palo Alto, CA | $100,000 to $198,000 | 2026-12-01 | US citizens/persons only |
 | TEGNA Inc. | [News Producer](https://boards.greenhouse.io/tegnainc/jobs/5302752007?gh_jid=5302752007) | KENS-TV San Antonio |  | 2026-12-01 |  |
@@ -67,8 +68,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Garmin | [Industrial Designer 1](https://careers.garmin.com/careers-home/jobs/22246) | Olathe, Kansas |  | 2026-11-11 |  |
 | Garmin | [Industrial Designer 1](https://careers.garmin.com/careers-home/jobs/22247) | Portland, Oregon |  | 2026-11-11 |  |
 | Panasonic North America | [Technician I Visual Inspection, Rotating Days / C-Shift / 7AM-7PM](https://careers.na.panasonic.com/careers-home/jobs/51991) | Sparks, Nevada |  | 2026-11-11 |  |
-| The Quality Group | [D2C Promotion, Campaign & Hype Manager (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5032407101) | Deutschland, remote; Hamburg (hybrid) |  | 2026-11-11 |  |
-| The Quality Group GmbH | [D2C Promotion, Campaign & Hype Manager (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5023226101) | Deutschland, remote; Hamburg (hybrid) |  | 2026-11-11 |  |
 | AccuWeather | [Weather Graphics Production Artist](https://job-boards.greenhouse.io/accuweather/jobs/8367396) | State College, PA |  | 2026-11-10 |  |
 | Online Labels Group | [Flexographic Press Operator](https://online-labels.breezy.hr/p/0a3c014235e6-flexographic-press-operator) | 12177 28th Street N St. Petersburg, FL |  | 2026-11-07 |  |
 | Online Labels Group | [Flexographic Press Operator](https://online-labels.breezy.hr/p/ce599aad1ae7-flexographic-press-operator) | 2001 E Lake Mary Blvd Sanford, FL |  | 2026-11-07 |  |

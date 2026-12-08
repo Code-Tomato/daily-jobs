@@ -1,11 +1,15 @@
 # New grad and entry level: Other engineering
 
-441 open, newest first (by the date the scraper first saw them), updated 2026-12-07.
+441 open, newest first (by the date the scraper first saw them), updated 2026-12-08.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| SBT Global, Inc. | [BIM Modeler / Junior Engineer (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017288936-bim-modeler-junior-engineer-korean-bilingual-) | Taylor, TX, us |  | 2026-12-08 | no visa sponsorship |
+| SpaceX | [Loads Engineer (Starship)](https://boards.greenhouse.io/spacex/jobs/8975341002?gh_jid=8975341002) | Starbase, TX |  | 2026-12-08 | US citizens/persons only |
+| Technip Energies | [Engineer I](https://hcxg.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16646) | Houston, Texas, United States |  | 2026-12-08 |  |
+| Novva Data Centers | [Junior Mission Critical Engineer / Night Shift](https://novva.bamboohr.com/careers/164) | North Las Vegas, Nevada, United States |  | 2026-12-08 |  |
 | StarCompliance | [Junior Application Support Engineer](https://jobs.lever.co/starcompliance/8c6a2454-2ac8-4894-8939-b23b705b521e) | Leeds, Hybrid |  | 2026-12-07 |  |
 | Saronic | [Mission Operation Engineer (Platform - Effectors)](https://jobs.ashbyhq.com/saronic/1eb72659-5b57-4f31-97e2-82fa04b0bfdf) | Austin, TX |  | 2026-12-07 | US citizens/persons only |
 | Liberty Mutual | [Risk Engineering Development Program – Summer 2027](https://searchjobs.libertymutualgroup.com/careers/job/618519615954) · Summer 2027 | Raleigh, North Carolina, United States |  | 2026-12-07 |  |
@@ -49,13 +53,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Tokyo Electron | [Field Service/Start-Up Engineer - 3DI](https://tel.wd3.myworkdayjobs.com/TEL-Careers/job/North-Phoenix-Deer-Valley/Field-Service-Start-Up-Engineer---3DI_R26-02704) | North Phoenix (Deer Valley) |  | 2026-12-01 |  |
 | Viasat | [Programmable Logic Engineer, Early Career](https://careers.viasat.com/careers-home/jobs/9158) | Carlsbad, California | $95,000 to $177,000 | 2026-12-01 | US citizens/persons only |
 | Micron | [New College Grad - Product Applications Engineer](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Product-Applications-Engineer_JR118104-1) | Boise, ID - Main Site | $101,000 to $215,000 | 2026-11-30 |  |
-| SBT Global, Inc. | [BIM Modeler / Junior Engineer (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990016983166-bim-modeler-junior-engineer-korean-bilingual-) | Taylor, TX, us |  | 2026-11-30 | no visa sponsorship |
 | Iron Bow Technologies | [Jr. IronCare Engineer- Swing Shift](https://ironbow-com.sandbox.hs-sites.com/job-details?gh_jid=5263207007) | United States | $45,000 to $55,000 | 2026-11-30 | US citizens/persons only, clearance |
-| Iron Bow Technologies | [Jr IronCare Engineer- Weekend Shift](https://ironbow-com.sandbox.hs-sites.com/job-details?gh_jid=5263375007) | United States | $45,000 to $55,000 | 2026-11-30 | US citizens/persons only, clearance |
 | SBT Global, Inc. | [BIM Modeler / Junior Engineer - Korean Bilingual MUST](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990015567606-bim-modeler-junior-engineer-korean-bilingual-must) | Taylor, TX, us |  | 2026-11-30 |  |
 | FSH Technologies | [Engineer - New Grad](https://jobs.ashbyhq.com/FSH/71b6506a-10c2-4498-9cff-1009e0582bda) | Philadelphia |  | 2026-11-30 |  |
 | City of New York | [Deputy Engineer-In-Charge](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119586-deputy-engineer-in-charge) | Corona, NY, us |  | 2026-11-28 |  |
-| Rocket Lab | [Radar Phase Array Engineer I](https://job-boards.greenhouse.io/rocketlab/jobs/8203626003) | Long Beach, CA | $88,000 to $121,000 | 2026-11-28 | US citizens/persons only |
+| Rocket Lab | [Radar Phased Array Engineer I](https://job-boards.greenhouse.io/rocketlab/jobs/8203626003) | Long Beach, CA | $88,000 to $121,000 | 2026-11-28 | US citizens/persons only |
 | Westgate Resorts | [Engineering Tech I](https://jobs.smartrecruiters.com/WestgateResorts/744000164075305-engineering-tech-i) | Hollister, MO, us | $18/hour | 2026-11-28 |  |
 | Burgess & Niple | [Water/Wastewater Engineer, Early Career](https://job-boards.greenhouse.io/burgessniple/jobs/4514397009) | Columbus, OH |  | 2026-11-26 |  |
 | Eight Sleep | [New Grad - Engineering (full-time)](https://jobs.ashbyhq.com/eightsleep/1ea47d9f-b325-4fbb-a59e-f13646ad092c) | New York City |  | 2026-11-26 |  |
@@ -87,12 +89,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Microchip | [Engineer I-Process](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/MA---Lawrence/Engineer-I-Process_R4995-26) | MA - Lawrence | $70,304 to $143,000 | 2026-11-24 | US citizens/persons only |
 | Microchip | [Engineer I- Applications](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/TX---Austin---Park-Centre/Engineer-I--Applications_R4993-26) | TX - Austin - Park Centre |  | 2026-11-24 |  |
 | SimpliSafe | [IS&T Engineer I](https://job-boards.greenhouse.io/simplisafe/jobs/8411385) | Richmond, VA | $59,000 to $78,000 | 2026-11-24 |  |
-| QGenda | [QGenda Technical Engineer - New Grad 2026](https://job-boards.greenhouse.io/qgenda/jobs/5226438008) | Atlanta, Georgia |  | 2026-11-24 | no visa sponsorship |
 | Lam Research | [Field Service Engineer 1](https://careers.lamresearch.com/careers/job/1099555380633) | Chandler, AZ, US |  | 2026-11-21 |  |
 | Microchip | [Engineer I - Design](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/NY---Hauppauge/Engineer-I---Design_R4658-26) | NY - Hauppauge | $70,304 to $143,000 | 2026-11-21 |  |
 | Micron | [New College Grad - ENGINEER, TD IE OPS](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---ENGINEER--TD-IE-OPS_JR117346) | Boise, ID - Main Site |  | 2026-11-21 |  |
-| SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8941647002?gh_jid=8941647002) | Palo Alto, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945874002?gh_jid=8945874002) | Washington, DC | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
+| SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8941647002?gh_jid=8941647002) | Palo Alto, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945916002?gh_jid=8945916002) | Hawthorne, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | UPS | [Aircraft Engineer Level 1](https://www.jobs-ups.com/us/en/job/R26042826) | LOUISVILLE, Kentucky, United States of America |  | 2026-11-21 | no visa sponsorship |
 | Equinox | [Help Desk Engineer](https://jobs.smartrecruiters.com/Equinox/744000162609569-help-desk-engineer) | New York, NY, us | $70,000 to $75,000 | 2026-11-20 |  |
@@ -125,6 +126,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | KLA | [Product Development Engineer](https://kla.wd1.myworkdayjobs.com/Search/job/Totowa-NJ/Product-Development-Engineer_2643126) | Totowa, NJ | $106,000 to $180,200 | 2026-11-15 |  |
 | Re:Build Manufacturing | [Drone Pilot (part-time)](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4753924005) | Englewood, CO | $25 to $45/hour | 2026-11-14 | clearance |
 | Mechanical Solutions Inc. | [VDC Engineer / Vision](https://mechanicalsolutions.bamboohr.com/careers/181) | O'Fallon, Missouri, United States |  | 2026-11-13 |  |
+| SAP | [SAP NS2 Technical Quality Manager / Support Engineer (MaxSecure)](https://jobs.sap.com/en/jobs/744000161322409/sap-ns2-technical-quality-manager-support-engineer-maxsecure/) | Herndon, Virginia, US |  | 2026-11-13 | no visa sponsorship, US citizens/persons only, clearance |
 | Trilon Group | [Drainage Engineer EI](https://trilongroup.pinpointhq.com/en/postings/e916a081-194b-42dc-8cbb-d2cbb1592896) | Orlando, Florida |  | 2026-11-13 |  |
 | ERCOT | [Grid Interconnections Engineer](https://ercot.wd1.myworkdayjobs.com/ercot_careers/job/Taylor-TX/Grid-Interconnections-Engineer_R2556) | Taylor, TX | $89,000 to $122,000 | 2026-11-12 |  |
 | AtriCure | [R&D Engineer](https://job-boards.greenhouse.io/atricure/jobs/4480201009) | Mason, OH |  | 2026-11-12 |  |
@@ -379,7 +381,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SIG | [Virtualization Engineer / OpenStack / Experienced Hire](https://careers.sig.com/careers-home/jobs/9247) | Bala Cynwyd (Philadelphia Area), Pennsylvania |  | 2026-10-20 |  |
 | Keysight | [R&D Engineer 1](https://jobs.keysight.com/careers-home/jobs/54405) | Santa Rosa, California | $76,870 to $128,120 | 2026-10-20 | no visa sponsorship |
 | Garmin | [Aviation Programs Engineer - General Aviation](https://careers.garmin.com/careers-home/jobs/19504) | Olathe, Kansas |  | 2026-10-20 |  |
-| Siemens | [Application Engineer - Protection and Automation Proposals (Early Career)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/522677) | Wendell, North Carolina, United States of America (hybrid) |  | 2026-10-20 | no visa sponsorship |
 | Emerson (NI) | [Early Career Field Service Engineer, Power & Water Solutions](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010371) | Pittsburgh, PA, United States | $75,000 to $80,000 | 2026-10-20 |  |
 | Zachry Group | [Engineer I I&C](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/15619) | Stonington, CT, United States |  | 2026-10-20 |  |
 | John Deere | [Engineering Development Program - Weld](https://careers.deere.com/careers/job/137482619546) | IL,US |  | 2026-10-20 | no visa sponsorship |
@@ -396,7 +397,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Freeform | [Additive Engineer (New Grad December 2026)](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826912003) | Los Angeles, CA (On-site) | $95 to $110/hour | 2026-10-20 |  |
 | Nokia | [Process Development Engineer](https://jobs.nokia.com/en/sites/CX_1/job/39125) | United States |  | 2026-10-20 |  |
 | Rivian | [Early Career - HIL Engineer II, Charging and Energy](https://careers.rivian.com/careers-home/jobs/32511) | Torrance, California | $107,000 to $133,000 | 2026-10-20 |  |
-| Aeva | [LiDAR Test & Calibration Engineer](https://jobs.lever.co/aeva/6ef71f14-3ed2-4b4a-b608-32657bb89e6b) | Mountain View, CA |  | 2026-10-20 |  |
 | Relativity Space | [Weld Engineer I](https://boards.greenhouse.io/relativity/jobs/8643520002?gh_jid=8643520002) | Long Beach, California | $90,000 to $136,000 | 2026-10-20 |  |
 | Constellation Energy | [Stationary Engineer I-Fort Detrick](https://jobs.constellationenergy.com/careers-home/jobs/137702) | Fort Detrick, Maryland | $38.46 to $48/hour | 2026-10-20 | clearance |
 | Lam Research | [Field Service Engineer - Early Career Opportunity](https://careers.lamresearch.com/careers/job/1099554765641) | Austin, TX, US |  | 2026-10-20 |  |

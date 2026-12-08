@@ -1,11 +1,20 @@
 # Internships and co-ops: Healthcare
 
-3,138 open, newest first (by the date the scraper first saw them), updated 2026-12-07. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,147 open, newest first (by the date the scraper first saw them), updated 2026-12-08. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Baylor Scott & White Health | [Inpatient Pharmacist Intern](https://jobs.bswhealth.com/us/en/job/26021816) | Buda, Texas, United States |  | 2026-12-08 |  |
+| Christus Health | [Nurse Extern I - Nursing Internship](https://careers.christushealth.org/opportunity/nurse-extern-i-nursing-internship-408544) | Shreveport, LA, US |  | 2026-12-08 |  |
+| CommonSpirit Health (St. Luke's Health) | [Patient Care Tech Apprenticeship](https://www.commonspirit.careers/job/lakewood/patient-care-tech-apprenticeship/35300/103216058464) | Lakewood, CO |  | 2026-12-08 |  |
+| Infineon | [Internship – Environmental Health and Safety](https://jobs.infineon.com/careers/job/563808972409766) · Spring 2028 | Leominster, MA, US | $29.50/hour | 2026-12-08 | US citizens/persons only |
+| The Wonderful Company | [Wonderful Scholar Summer Internship, Healthcare Administration](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000165858829-wonderful-scholar-summer-internship-healthcare-administration) · Summer | Lost Hills, CA, us | $23/hour | 2026-12-08 |  |
+| Western Veterinary Partners | [DVM Internship - Veterinarian - Little Critters](https://job-boards.greenhouse.io/westernveterinarypartnersllc/jobs/4538705009) | Gilbert, AZ |  | 2026-12-08 |  |
+| Everstand | [Internship- Clinical](https://job-boards.greenhouse.io/everstand/jobs/4422230009) | 3300 Gaither Road, Baltimore, MD 21244 |  | 2026-12-08 |  |
+| American Veterinary Group | [Veterinary Student Externship](https://careers.americanveterinarygroup.com/en/postings/62e987f0-26cf-4577-ac57-517a06e7e942) | Omaha, Nebraska |  | 2026-12-08 |  |
+| American Veterinary Group | [Veterinary Student Externship](https://careers.americanveterinarygroup.com/en/postings/a1d863d8-52da-4078-9cbf-8a6fea435b2d) | Mentor, Ohio |  | 2026-12-08 |  |
 | Baylor Scott & White Health | [Clinical Pastoral Edu Intern](https://jobs.bswhealth.com/us/en/job/26021535) | Grapevine, Texas, United States |  | 2026-12-07 |  |
 | Texas Medical Association | [Public Health Practicum Internship](https://texmed.bamboohr.com/careers/175) | Austin, Texas, United States |  | 2026-12-07 |  |
 | Innovetive Petcare | [Veterinary Student Externship - Highland Park](https://innovetivepetcare.pinpointhq.com/en/postings/497e2afc-d3e7-4d61-bb6b-18b3a19d3ea4) | Dallas, TX |  | 2026-12-07 |  |
@@ -747,12 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105534) | 727 28TH ST. SE, Grand Rapids, Michigan,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105615) | 955 N. 21ST STREET, Newark, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105891) | 1370 WEST MAIN STREET, Newark, Ohio,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105896) | 955 N. 21ST STREET, Newark, Ohio,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105601) | 1925 MARKETPLACE DR SE, Caledonia, Michigan,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105830) | 3601 CLYDE PARK SW, Wyoming, Michigan,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105300) | 206 S. MAIN ST./PO BOX 901, Hemingway, South Carolina,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105275) | 212 E. WOOSTER ST., Bowling Green, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105179) | 9600 WESTVIEW DR, Coral Springs, Florida,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105177) | 3401 CORAL SPRINGS DR., Coral Springs, Florida,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105905) | 101 EAST CHARLES STREET, Bucyrus, Ohio,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105689) | 101 EAST CHARLES STREET, Bucyrus, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
