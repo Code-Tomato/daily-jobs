@@ -1,11 +1,16 @@
 # Internships and co-ops: HR, legal and policy
 
-533 open, newest first (by the date the scraper first saw them), updated 2026-12-08.
+530 open, newest first (by the date the scraper first saw them), updated 2026-12-09.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Bosch | [HR Service Intern (Year Round)](https://jobs.smartrecruiters.com/BoschGroup/744000166246749-hr-service-intern-year-round-) | Farmington Hills, MI, us |  | 2026-12-09 |  |
+| KBRA | [2027 Summer Intern - Legal (NY)](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8972251002) · Summer 2027 | New York, New York | $37.50/hour | 2026-12-09 |  |
+| Pilot Company | [Program Intern, Talent Management](https://jobs.smartrecruiters.com/PilotCompany/744000166063176-program-intern-talent-management) | Knoxville, TN, us |  | 2026-12-09 |  |
+| Agora | [Copy of Legal Intern – Contract & Governance Focus](https://ats.rippling.com/agora/jobs/0991fe56-8834-4e2c-9f57-03bc328853f4) | Santa Clara, CA (hybrid) |  | 2026-12-09 |  |
+| BroadFutures | [GE Vernova + BroadFutures Summer Internship: Global University Recruiting team](https://broadfutures.pinpointhq.com/en/postings/6583bfae-9b30-4d6f-860b-1dbcdf9ba307) · Summer 2027 | Washington, Washington DC |  | 2026-12-09 |  |
 | Panasonic North America | [HR Intern](https://careers.na.panasonic.com/careers-home/jobs/54989) | Sparks, Nevada |  | 2026-12-08 | no visa sponsorship |
 | BioMed Realty | [Internship - Human Resources, Learning & Development, San Diego (Summer 2027)](https://job-boards.greenhouse.io/biomedrealty/jobs/4734066006) · Summer 2027 | San Diego, CA | $21 to $30/hour | 2026-12-08 |  |
 | Central Health (Travis County) | [Government Affairs Intern (Part-Time)](https://careers-centralhealth.icims.com/jobs/11590/government-affairs-intern-%28part-time%29/job) | Austin, TX |  | 2026-12-08 |  |
@@ -43,7 +48,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Excelerate Energy | [Legal Intern](https://excelerateenergy.wd503.myworkdayjobs.com/ExcelerateEnergy/job/United-States---TX---The-Woodlands/Legal-Intern_JR100175) | United States - TX - The Woodlands | $30/hour | 2026-12-03 | no visa sponsorship |
 | Mission Critical Group | [2027 Summer Internship - Human Resources](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017192676-2027-summer-internship-human-resources) · Summer 2027 | Belle Chasse, Louisiana, us |  | 2026-12-03 |  |
 | National Life Insurance Company | [Law & Compliance Intern – Summer 2027](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4521767009) · Summer 2027 | Addison, TX; Montpelier, VT | $19 to $28/hour | 2026-12-03 | no visa sponsorship |
-| Tactile Medical | [Quality Systems Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4520756009) | New Brighton, Minnesota | $24/hour | 2026-12-03 | no visa sponsorship |
+| Tactile Medical | [Quality Systems Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4520756009) | New Brighton, Minnesota |  | 2026-12-03 | no visa sponsorship |
 | EOG Resources | [Engineering Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11517&apply=yes&) | San Antonio, TX, US |  | 2026-12-03 |  |
 | The Corning Museum of Glass | [2027 Human Resources Intern](https://ats.rippling.com/the-corning-museum-of-glass/jobs/1520e708-e31c-4832-b44c-21c62fe7e579) · Summer 2027 | Corning, NY |  | 2026-12-03 |  |
 | EOG Resources | [Engineering Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11498&apply=yes&) | Denver, CO, US |  | 2026-12-03 |  |
@@ -106,9 +111,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | National Laboratory of the Rockies (NREL) | [Graduate (Summer) Intern - Energy Law and Policy Analysis](https://nrel.wd5.myworkdayjobs.com/NLR/job/Remote-Site/Graduate--Summer--Intern---Energy-Law-and-Policy-Analysis_R14646) · Summer | Remote Site | $44,500 to $71,200 | 2026-11-24 |  |
 | National Laboratory of the Rockies (NREL) | [Graduate Intern (Year-round) - Energy Law and Policy Analysis](https://nrel.wd5.myworkdayjobs.com/NLR/job/Remote-Site/Graduate-Intern--Year-round----Energy-Law-and-Policy-Analysis_R14643-1) | Remote Site | $44,500 to $71,200 | 2026-11-24 |  |
 | Oceaneering | [2027 Contracts Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11945) | Hanover, MD, United States |  | 2026-11-24 |  |
-| Playﬂy Sports | [Human Resources Intern](https://www.playfly.com/careers?gh_jid=4478420009) | Chicago, Illinois, United States | $17.05/hour | 2026-11-24 | no visa sponsorship |
-| Playﬂy Sports | [Legal Intern](https://www.playfly.com/careers?gh_jid=4477752009) | Berwyn, PA | $25/hour | 2026-11-24 | no visa sponsorship |
-| Playﬂy Sports | [Legal Intern](https://www.playfly.com/careers?gh_jid=4477735009) | New York, New York, United States | $25/hour | 2026-11-24 | no visa sponsorship |
 | Protiviti | [Metro DC Legal, Risk and Compliance Intern - 2027](https://roberthalf.wd1.myworkdayjobs.com/ProtivitiNA/job/WASHINGTON-DC---MCLEAN/Metro-DC-Legal--Risk-and-Compliance-Intern---2027_JR-258922-2) | WASHINGTON DC - MCLEAN | $28/hour | 2026-11-24 | no visa sponsorship |
 | Feyen Zylstra | [Human Resources Intern (Learning & Development Focus)](https://fz.bamboohr.com/careers/260) · Summer 2027 | Grand Rapids, Michigan, United States |  | 2026-11-21 |  |
 | Feyen Zylstra | [Talent Acquisition Intern](https://fz.bamboohr.com/careers/261) · Summer 2027 | Grand Rapids, Michigan, United States |  | 2026-11-21 |  |
@@ -216,8 +218,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | IMA Financial Group | [Employee Benefits Intern - Summer 2027](https://imacorp.com/careers/openings/5274428007?gh_jid=5274428007) · Summer 2027 | Atlanta, GA |  | 2026-11-05 |  |
 | IMA Financial Group | [Employee Benefits Private Equity M&A Intern - Summer 2027](https://imacorp.com/careers/openings/5274498007?gh_jid=5274498007) · Summer 2027 | Denver, CO | $18 to $22/hour | 2026-11-05 |  |
 | ACLU Georgia | [Voter Access Project Internship](https://acluga.bamboohr.com/careers/43) · Spring 2027 | Atlanta, Georgia, United States |  | 2026-11-05 |  |
-| IMA Financial Group | [Employee Benefits Intern - Summer 2027](https://imacorp.com/careers/openings/5275283007?gh_jid=5275283007) · Summer 2027 | Overland Park, KS |  | 2026-11-05 |  |
 | IMA Financial Group | [Employee Benefits Intern - Summer 2027](https://imacorp.com/careers/openings/5274464007?gh_jid=5274464007) · Summer 2027 | Harrison, NY (hybrid) | $18 to $22/hour | 2026-11-05 |  |
+| IMA Financial Group | [Employee Benefits Intern - Summer 2027](https://imacorp.com/careers/openings/5275283007?gh_jid=5275283007) · Summer 2027 | Overland Park, KS |  | 2026-11-05 |  |
 | Strada Education Foundation | [Strada Education Foundation Internship: Legal Intern](https://jobs.lever.co/stradaeducation/cf1023bd-5d9f-4caa-a6ed-270bd965eb25) | Indianapolis, Indiana | $22.75 to $25/hour | 2026-11-05 |  |
 | Strada Education Foundation | [Strada Education Foundation Internship: Policy Intern](https://jobs.lever.co/stradaeducation/a5d0b720-c67c-466d-829e-bd3cc72d1339) | Washington, DC | $22.75 to $25/hour | 2026-11-05 |  |
 | Alabama Ag Credit | [Skillbridge- Compliance Specialist Internship (DOW Partnership)](https://alabamaagcredit.bamboohr.com/careers/215) | Montgomery, Alabama, United States |  | 2026-11-05 |  |
@@ -317,14 +319,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | AMOREPACIFIC US, INC | [Talent Acquisition Intern](https://job-boards.greenhouse.io/amorepacificusinc/jobs/4476836009) | New York, NY | $18 to $21/hour | 2026-11-04 |  |
 | SLB | [HR Intern](https://careers.slb.com/jobdescription.aspx?id=EF22516-en_US%201) | Midland, United States |  | 2026-11-04 |  |
 | Stratolaunch | [People Team Intern- Summer 2027](https://job-boards.greenhouse.io/stratolaunch/jobs/5470814008) · Summer 2027 | Mojave, California, United States |  | 2026-11-04 | US citizens/persons only |
-| ACLU - Internships | [Spring 2027 Legal Intern, Policy & Government Affairs - Democracy & Technology](https://job-boards.greenhouse.io/acluinternships/jobs/8927795002) · Spring 2027 | Hybrid - Washington D.C. |  | 2026-11-04 |  |
 | Keeley Construction | [Spring 2027 Talent Acquisition Co-Op (Full-Time)](https://job-boards.greenhouse.io/keeleyconstruction/jobs/4749988005) · Spring 2027 | St. Louis, Missouri, United States |  | 2026-11-04 |  |
 | Antares | [Government Affairs Intern](https://jobs.ashbyhq.com/Antares/0ba5a72f-35b5-451e-b05a-8f96c9d3101e) | DC |  | 2026-11-04 | US citizens/persons only |
 | World Wildlife Fund, Inc. | [Policy and Government Affairs - Spring 2027 Intern](https://jobs.smartrecruiters.com/WorldWildlifeFundInc1/744000158839274-policy-and-government-affairs-spring-2027-intern) · Spring 2027 | Washington D.C., us (hybrid) |  | 2026-11-04 | no visa sponsorship |
-| ACLU - Internships | [Spring 2027 Legal Intern, National Political Advocacy Department- Policy & Government Affairs](https://job-boards.greenhouse.io/acluinternships/jobs/8924671002) · Spring 2027 | Hybrid - Washington D.C. |  | 2026-11-04 |  |
 | Hydrite | [HR & Talent Acquisition Intern](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8334008) | Brookfield, WI |  | 2026-11-04 |  |
 | AccuWeather | [Human Resources Intern](https://job-boards.greenhouse.io/accuweather/jobs/8331085) | State College, PA |  | 2026-11-04 |  |
-| ACLU - Internships | [Spring 2027 Legal Intern, Affiliate Support and Nationwide Initiatives- Policy](https://job-boards.greenhouse.io/acluinternships/jobs/8922334002) · Spring 2027 | Hybrid-Puerto Rico |  | 2026-11-04 |  |
 | Dalcom, LLC | [Part Time Human Resources Intern](https://dalcom-llc.breezy.hr/p/fc3247930333-part-time-human-resources-intern) | Galena, MD | $15 to $20/hour | 2026-11-04 |  |
 | Mission Critical Group | [2027 Summer Internship](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990016430853-2027-summer-internship) · Summer 2027 | Remote, us |  | 2026-11-04 |  |
 | Select Management Group | [Talent Management & Entertainment Internship - Winter 2027 (LA/NYC)](https://job-boards.greenhouse.io/selectmanagementgroup/jobs/6224630004) · Winter 2027 | Los Angeles, California, United States; New York, New York, United Sta |  | 2026-11-04 |  |
@@ -350,7 +349,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ACLU - Internships | [Summer 2027 Legal Intern, Racial Justice Program](https://job-boards.greenhouse.io/acluinternships/jobs/8846186002) · Summer 2027 | Remote/Hybrid-New York, NY | $24/hour | 2026-11-04 |  |
 | ACLU - Internships | [Summer 2027 Legal Intern, Reproductive Freedom Project](https://job-boards.greenhouse.io/acluinternships/jobs/8853145002) · Summer 2027 | Remote/Hybrid-New York, NY | $24/hour | 2026-11-04 |  |
 | ACLU - Internships | [Summer 2027 Legal Intern, SCOTUS Docket](https://job-boards.greenhouse.io/acluinternships/jobs/8843060002) · Summer 2027 | Hybrid-New York, NY, San Francisco, CA or Remote | $24/hour | 2026-11-04 |  |
-| ACLU - Internships | [Summer 2027 Legal Intern, State Supreme Court Initiative](https://job-boards.greenhouse.io/acluinternships/jobs/8843188002) · Summer 2027 | Remote/Hybrid-New York City or Washington D.C. | $24/hour | 2026-11-04 |  |
 | ACLU - Internships | [Summer 2027 Legal Intern, Voting Rights Project](https://job-boards.greenhouse.io/acluinternships/jobs/8853159002) · Summer 2027 | Hybrid-New York City or Washington D.C. | $24/hour | 2026-11-04 |  |
 | ACLU - Internships | [Summer 2027 Legal Intern, Women's Rights Project](https://job-boards.greenhouse.io/acluinternships/jobs/8846084002) · Summer 2027 | Remote/Hybrid-New York City | $24/hour | 2026-11-04 |  |
 | ACLU - Internships | [Summer 2027 Undergraduate Intern, Speech, Privacy and Technology Project](https://job-boards.greenhouse.io/acluinternships/jobs/8843314002) · Summer 2027 | Remote/Hybrid-New York York, NY | $20/hour | 2026-11-04 |  |
@@ -360,7 +358,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ACLU of Northern California | [Summer 2027 Democracy, Speech & Technology Internship](https://job-boards.greenhouse.io/aclunc/jobs/8829550002) · Summer 2027 | San Francisco, CA |  | 2026-11-04 |  |
 | The Lockwood Group, LLC | [HR Intern](https://job-boards.greenhouse.io/lockwood/jobs/5246227007) | Stamford, CT |  | 2026-11-04 |  |
 | ACLU of Northern California | [Summer 2027 Criminal Law & Immigration Project Internship](https://job-boards.greenhouse.io/aclunc/jobs/8822361002) · Summer 2027 | San Francisco, CA |  | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Intern/Co-op - Environmental Permitting & Compliance (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403230009) · Summer 2027 | Austin, TX |  | 2026-11-04 |  |
 | Think Academy US | [Recruiting Intern](https://job-boards.greenhouse.io/thinkacademyus/jobs/7997492003) | Remote | $24 to $28/hour | 2026-11-04 |  |
 | CEO Lawyer | [Legal Interns Summer 2027](https://ats.rippling.com/ceo-lawyer/jobs/45a4d13f-6e12-4d5c-a457-ac8aa774aecb) · Summer 2027 | AR |  | 2026-11-04 |  |
 | Veeam Software | [Policy Engineering Intern- Summer 2027](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955482101) · Summer 2027 | San Jose, CA, USA | $40 to $50/hour | 2026-11-04 |  |

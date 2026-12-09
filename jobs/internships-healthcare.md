@@ -1,11 +1,17 @@
 # Internships and co-ops: Healthcare
 
-3,147 open, newest first (by the date the scraper first saw them), updated 2026-12-08. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,153 open, newest first (by the date the scraper first saw them), updated 2026-12-09. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AbbVie | [2027 Health Economics and Outcomes Research (HEOR) Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017329316-2027-health-economics-and-outcomes-research-heor-intern-phd-) | Mettawa, IL, us |  | 2026-12-09 |  |
+| AbbVie | [2027 Clinical Supply Project Management Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017319566-2027-clinical-supply-project-management-intern) | North Chicago, IL, us |  | 2026-12-09 |  |
+| AbbVie | [2027 Medical Device & Combination Product Quality Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017314926-2027-medical-device-combination-product-quality-intern) | North Chicago, IL, us |  | 2026-12-09 |  |
+| Bear River Health Department | [Poison & Injury Prevention Internship](https://brhd.bamboohr.com/careers/103) | Logan, Utah, United States |  | 2026-12-09 |  |
+| Cactus | [SA - Quality Intern](https://recruiting2.ultipro.com/CAC1001CACC/JobBoard/a107cbd1-c097-4da7-a6f4-2a4ab021b86e/OpportunityDetail?opportunityId=42d021e8-d3f2-4ed2-b6d2-5abca4453cfc) | Houston, TX, USA |  | 2026-12-09 |  |
+| Munson Healthcare | [Medical Assistant Apprenticeship - Elmwood Primary Care](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017322504-medical-assistant-apprenticeship-elmwood-primary-care) | Traverse City, Michigan, us | $17.01 to $17.26/hour | 2026-12-09 |  |
 | Baylor Scott & White Health | [Inpatient Pharmacist Intern](https://jobs.bswhealth.com/us/en/job/26021816) | Buda, Texas, United States |  | 2026-12-08 |  |
 | Christus Health | [Nurse Extern I - Nursing Internship](https://careers.christushealth.org/opportunity/nurse-extern-i-nursing-internship-408544) | Shreveport, LA, US |  | 2026-12-08 |  |
 | CommonSpirit Health (St. Luke's Health) | [Patient Care Tech Apprenticeship](https://www.commonspirit.careers/job/lakewood/patient-care-tech-apprenticeship/35300/103216058464) | Lakewood, CO |  | 2026-12-08 |  |
@@ -750,9 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105183) | 11586 US HWY 1, Palm Beach Gardens, Florida,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105214) | 2480 PGA BLVD, Palm Beach Gardens, Florida,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105190) | 4465 NORTHLAKE BLVD, Palm Beach Gardens, Florida,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105512) | 3130 44TH ST SW, Grandville, Michigan,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105202) | 575 W INDIANTOWN RD, Jupiter, Florida,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105783) | 1105 SOUTH MAIN STREET, Kernersville, North Carolina,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105534) | 727 28TH ST. SE, Grand Rapids, Michigan,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105615) | 955 N. 21ST STREET, Newark, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105891) | 1370 WEST MAIN STREET, Newark, Ohio,United States | $30 to $42/hour | 2026-11-16 |  |

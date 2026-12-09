@@ -1,11 +1,12 @@
 # Internships and co-ops: Product, program and project management
 
-268 open, newest first (by the date the scraper first saw them), updated 2026-12-08.
+268 open, newest first (by the date the scraper first saw them), updated 2026-12-09.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Panasonic North America | [Product Management Intern- Device Solutions](https://careers.na.panasonic.com/careers-home/jobs/55377) | Newark, New Jersey | $17 to $38/hour | 2026-12-09 |  |
 | JPMorgan Chase | [Early Careers Intern Program Management - Program Manager, Senior Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814327) | Jersey City, NJ, United States |  | 2026-12-07 |  |
 | Somos, Inc. | [Intern, Scrum Master](https://ats.rippling.com/somos-inc/jobs/281f3cc8-3a94-4d4d-aa11-c6ea2f007b6c) · Summer 2027 | East Brunswick, NJ | $30 to $35/hour | 2026-12-07 |  |
 | Sierra Space | [2027 Summer Internship - Program Management (Power & Precision Systems)](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Durham-NC/XMLNAME-2027-Summer-Internship---Program-Management--Power---Precision-Systems-_R26631-1) · Summer 2027 | Durham, NC | $29.75 to $38.50/hour | 2026-12-06 | US citizens/persons only |
@@ -84,7 +85,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Bask Health | [Apprentice Product Manager](https://apply.workable.com/j/641A955226) | United States |  | 2026-11-12 |  |
 | Bask Health | [Product Management Intern](https://apply.workable.com/j/AAE5145A49) | United States |  | 2026-11-12 |  |
 | Bask Health | [Product Operations Intern](https://apply.workable.com/j/69C7B282BF) | United States |  | 2026-11-12 |  |
-| Insomniac Games | [Publishing Project Management Intern - Undergraduate](https://job-boards.greenhouse.io/insomniac/jobs/6226347004) | United States, Burbank, CA | $36.50/hour | 2026-11-12 | no visa sponsorship |
 | Businessolver - Invitation Only | [Product Manager Internship (Remote)](https://job-boards.greenhouse.io/businessolverinvitationonly/jobs/8375098) | remote | $23.40/hour | 2026-11-11 |  |
 | Rubrik | [Product Management Intern (RCV), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8350601?gh_jid=8350601) · Summer 2027 | Palo Alto, CA |  | 2026-11-11 |  |
 | NVIDIA | [Product Management Space Compute MBA Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-Space-Compute-MBA-Intern---Summer-2027_JR2029628) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-10 |  |

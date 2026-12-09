@@ -1,11 +1,16 @@
 # New grad and entry level: Design and creative
 
-183 open, newest first (by the date the scraper first saw them), updated 2026-12-08.
+188 open, newest first (by the date the scraper first saw them), updated 2026-12-09.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Bohler | [Landscape Designer](https://jobs.gem.com/bohler-/am9icG9zdDp-ICFxDHcFG5XNX_f52uYc) | CT - West Hartford |  | 2026-12-09 | no visa sponsorship, US citizens/persons only |
+| Chariot | [Designer](https://jobs.ashbyhq.com/chariot/6ed346dc-c94b-4749-b166-38b868fee7ec) | New York City |  | 2026-12-09 |  |
+| McCall-Thomas Engineering | [Field Designer I](https://mctengineering.bamboohr.com/careers/313) | Orangeburg, South Carolina, United States |  | 2026-12-09 | no visa sponsorship |
+| Persona AI Inc | [Engineer I, Locomotion](https://jobs.ashbyhq.com/persona.ai/ee6a2445-6a20-49c5-bf26-15395707fc72) | Houston, TX |  | 2026-12-09 |  |
+| Baisch Engineering | [Process Drafter/Designer (Entry-Level)](https://baisch-engineering.breezy.hr/p/adc410df37ef-process-drafter-designer-entry-level) | Kaukauna, WI |  | 2026-12-09 |  |
 | Konrad | [UI/UX Designer](https://www.konrad.com/careers/job/8227189003?gh_jid=8227189003) | New York | $80,000 to $100,000 | 2026-12-08 |  |
 | Navy Federal Credit Union | [Multimedia Designer I (Training)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/35074) | Pensacola, FL, United States |  | 2026-12-08 |  |
 | Front Office Sports | [Creative Strategist](https://careers.frontofficesports.com/en/postings/0c4c0e1e-230d-4279-b147-3d6bd58ad429) | New York, New York |  | 2026-12-08 |  |

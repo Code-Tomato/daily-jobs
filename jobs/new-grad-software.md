@@ -1,11 +1,50 @@
 # New grad and entry level: Software engineering
 
-1,616 open, newest first (by the date the scraper first saw them), updated 2026-12-08. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,640 open, newest first (by the date the scraper first saw them), updated 2026-12-09. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Barrios Technology | [Ground Software Engineer](https://careers-barrios.icims.com/jobs/3345/ground-software-engineer/job) | Houston, TX |  | 2026-12-09 | US citizens/persons only |
+| Base Power | [Software Engineer, Backend](https://jobs.ashbyhq.com/base-power/23bc4e94-d63c-4933-926b-edcb69138410) | Austin, TX |  | 2026-12-09 |  |
+| Arista Networks | [Full Stack Application Developer](https://jobs.smartrecruiters.com/AristaNetworks/744000166023610-full-stack-application-developer) | Santa Clara, CA, us | $125,000 to $161,000 | 2026-12-09 | no visa sponsorship |
+| Baylor Scott & White Health | [Analytics Developer 1](https://jobs.bswhealth.com/us/en/job/26021960) | Remote, United States | $60,798 to $91,228 | 2026-12-09 |  |
+| Charles Schwab | [C Sharp / .Net Developer](https://www.schwabjobs.com/job/southlake/c-sharp-net-developer/33727/104355467888) | Southlake, Texas |  | 2026-12-09 |  |
+| Cisco | [Software Engineer Data & AI I (Full Time) – United States](https://careers.cisco.com/global/en/job/2024526) | San Jose, California, United States of America | $107,800 to $157,400 | 2026-12-09 |  |
+| Cisco | [Software Quality Assurance Engineer I (Full-Time) - United States](https://careers.cisco.com/global/en/job/2029616) | Research Triangle Park, North Carolina, United States of America | $107,800 to $157,400 | 2026-12-09 |  |
+| Datalab USA | [Programmer Analyst - Marketing Analytics (entry-level data scientist)](https://jobs.lever.co/datalabusa/bcbca84c-35b2-4d7d-aa9b-e3a0405e8cf3) | Germantown, MD |  | 2026-12-09 | no visa sponsorship |
+| Ericsson | [Modem Software Engineer](https://jobs.ericsson.com/careers/job/563121777731547) | Boise, ID, US; Santa Clara, CA, US | $107,000 to $133,500 | 2026-12-09 | no visa sponsorship |
+| Experian | [Software Engineer](https://jobs.smartrecruiters.com/Experian/744000166033199-software-engineer) | United States, UNITED STATES, us |  | 2026-12-09 |  |
+| Forge Biologics | [Quality Systems Investigation Specialist I](https://boards.greenhouse.io/forgebiologics/jobs/6274268004?gh_jid=6274268004) | Columbus, Ohio |  | 2026-12-09 |  |
+| GRVTY | [Junior Software Engineer](https://job-boards.greenhouse.io/grvty/jobs/4540894009) | Denver, CO; Sterling, Virginia, United States | $114,400 to $156,000 | 2026-12-09 | clearance |
+| GRVTY | [Junior Software Engineer](https://job-boards.greenhouse.io/grvty/jobs/4541078009) | Cambridge, Massachusetts, United States | $90,000 to $100,000 | 2026-12-09 |  |
+| H-E-B | [Manufacturing Quality Assurance Tech](https://careers.heb.com/careers-home/jobs/265298) | San Antonio, Texas |  | 2026-12-09 |  |
+| Hard Rock Digital | [QA Analyst - Sportsbook](https://hardrockdigital.recruitee.com/o/qa-analyst-sportsbook-2) | United States, FL, US (Remote) |  | 2026-12-09 |  |
+| Horace Mann | [Software Engineer I](https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/6278465004) | Remote | $66,500 to $92,000 | 2026-12-09 |  |
+| JPMorgan Chase | [Software Engineer I-Java/Springboot/SQL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803021) | Newark, DE, United States |  | 2026-12-09 |  |
+| MetroStar | [Associate Software Engineer (6932)](https://metrostar.com/job-post/?gh_jid=8228702003) | Hybrid - Reston, VA | $80,000 | 2026-12-09 |  |
+| MobilityWare | [QA Analyst](http://boards.greenhouse.io/mobilityware/jobs/8460899?gh_jid=8460899) | Irvine, Ca | $28 to $41/hour | 2026-12-09 |  |
+| Pathward, N.A. | [Software Engineer I](https://job-boards.greenhouse.io/pathward/jobs/6275418004) | Remote | $60,000 to $100,500 | 2026-12-09 |  |
+| Persona AI Inc | [Engineer I, DevOps](https://jobs.ashbyhq.com/persona.ai/ded9b440-0dbf-4cd8-948c-d85120dea6d0) | Houston, TX |  | 2026-12-09 |  |
+| Persona AI Inc | [Engineer I, Software Infrastructure](https://jobs.ashbyhq.com/persona.ai/6dfbf2fb-1154-445b-8fde-258f513be83a) | Houston, TX |  | 2026-12-09 |  |
+| Quantum Space | [Flight Software Engineer I](https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009) | Rockville, MD or Hawthorne, CA or Tulsa, OK |  | 2026-12-09 | US citizens/persons only |
+| Relativity Space | [Infrastructure Engineer I](https://boards.greenhouse.io/relativity/jobs/8975125002?gh_jid=8975125002) | Stennis Space Center, Mississippi, United States | $90,000 to $136,000 | 2026-12-09 |  |
+| Rocket Lab | [Flight Software Engineer I](https://job-boards.greenhouse.io/rocketlab/jobs/7785980003) | Littleton, CO |  | 2026-12-09 | US citizens/persons only, clearance |
+| RSA Security | [Cyber Security Analyst I](https://ats.rippling.com/rsa-security/jobs/de3969f0-4ae5-4dca-9386-0fbbdc97d786) | Remote (United States) |  | 2026-12-09 |  |
+| SharkNinja | [Associate Product Developer - Indoor Heated](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4734116006) | Needham, MA, United States |  | 2026-12-09 |  |
+| SpaceX | [Software Engineer (Thermal & Fluid Analysis)](https://boards.greenhouse.io/spacex/jobs/8976476002?gh_jid=8976476002) | Starbase, TX |  | 2026-12-09 | US citizens/persons only |
+| United Placement Group | [AI Developer (Claude + Python) - Bradenton / Sarasota (On-Site)](https://apply.workable.com/j/4B78B681E6) | Bradenton, Florida, United States |  | 2026-12-09 |  |
+| Restaurant365 | [IT Support Operations Specialist](https://jobs.lever.co/restaurant365/e581f40b-0772-4df3-b246-88be1ca848b0) | Denver, CO (hybrid) | $72,500 to $85,000 | 2026-12-09 |  |
+| talentpluto | [Forward Deployed Engineer](https://apply.workable.com/j/F489E10223) | San Francisco, California, United States |  | 2026-12-09 |  |
+| talentpluto | [Software Engineer](https://apply.workable.com/j/0EFF131F07) | San Francisco, California, United States |  | 2026-12-09 |  |
+| Gruve | [Junior Full Stack Developer](https://gruve.ai/careers/?gh_jid=5496553008) | California (hybrid) | $70,000 to $80,000 | 2026-12-09 | no visa sponsorship, US citizens/persons only |
+| Zscaler | [Software Development Engineer](https://job-boards.greenhouse.io/zscaler/jobs/5283494007) | Santa Clara, California, USA (hybrid) |  | 2026-12-09 |  |
+| Redwood Credit Union | [DevOps Engineer I](https://jobs.lever.co/redwoodcu/69c327df-2541-4395-b14a-2f66d3236bf4) | Napa, California | $100,604 to $118,351 | 2026-12-09 |  |
+| Neuralink | [Software Engineer, Hippocampus](https://boards.greenhouse.io/neuralink/jobs/6521585003?gh_jid=6521585003) | Austin, Texas, United States |  | 2026-12-09 |  |
+| ByteDance | [Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start](https://joinbytedance.com/search/7717152533458979125) | San Jose, California, United States of America |  | 2026-12-09 |  |
+| ByteDance | [Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start](https://joinbytedance.com/search/7717151597931776309) | Seattle, Washington, United States of America |  | 2026-12-09 |  |
+| Celanese | [Engineer, Chemical Process Technology](https://career-celanese.icims.com/jobs/24781/engineer%2c-chemical-process-technology/job) | Narrows, VA | $81,000 to $107,400 | 2026-12-09 |  |
 | Dell | [ISG Software Engineer 1](https://jobs.dell.com/en/sites/CX_1/job/297772) | Hopkinton, MA, United States | $96,000 to $132,000 | 2026-12-08 |  |
 | Experian | [Software Engineer](https://jobs.smartrecruiters.com/Experian/744000166003629-software-engineer) | United States, UNITED STATES, us |  | 2026-12-08 |  |
 | ION Group | [Software Developer, 2027 Leadership Development Program, Houston](https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41) · Winter 2026 | Houston, TX |  | 2026-12-08 |  |
@@ -18,14 +57,12 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | H-E-B | [Software Engineer I- Kubernetes (San Antonio, Austin or Dallas, TX)](https://careers.heb.com/careers-home/jobs/254785) | San Antonio, Texas |  | 2026-12-08 |  |
 | Interco | [Junior Software Developer](https://jobs.smartrecruiters.com/Interco/744000165755740-junior-software-developer) | St. Louis, MO, us |  | 2026-12-08 | no visa sponsorship |
 | Keysight | [Solution Engineer - NAS, Recent Graduate](https://jobs.keysight.com/careers-home/jobs/54646) | Santa Clara, California | $137,190 to $228,650 | 2026-12-08 | no visa sponsorship, US citizens/persons only |
-| Lavendo | [Forward Deployed Engineer, Agentic AI for Chip Design (San Jose, On-site)](https://jobs.ashbyhq.com/lavendo/62449f4b-7a60-4414-9087-4d99ddb9eda4) | San Jose |  | 2026-12-08 |  |
-| Northmarq | [Junior Full Stack Engineer](https://job-boards.greenhouse.io/northmarq/jobs/5504138008) | Minneapolis, Minnesota, United States | $75,000 to $90,000 | 2026-12-08 | no visa sponsorship |
+| Lavendo | [Forward Deployed Engineer, AI for Chip Design (San Jose, CA, On-site)](https://jobs.ashbyhq.com/lavendo/62449f4b-7a60-4414-9087-4d99ddb9eda4) | San Jose | $180,000 to $300,000 | 2026-12-08 |  |
 | Rushdown Studios | [Associate Backend Engineer](https://job-boards.greenhouse.io/rushdownstudios/jobs/4537483009) | Saratoga Springs, NY | $60,000 to $85,000 | 2026-12-08 |  |
 | UT Dallas | [IT Support Specialist I](https://jobs.utdallas.edu/postings/33407) | Richardson, TX | $45,000 to $47,000 | 2026-12-08 |  |
 | WEX | [Software Development Engineer 1](https://wexinc.wd5.myworkdayjobs.com/WEXInc/job/Portland-ME/Software-Development-Engineer-1_R23233) | Portland, ME (remote) | $75,200 to $95,300 | 2026-12-08 |  |
 | mthree Recruiting Portal | [Junior Software Engineer](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374589006) | USA | $48,000 to $66,000 | 2026-12-08 | no visa sponsorship |
 | KPMG | [Specialist, Federal UiPath Developer](https://www.kpmguscareers.com/jobdetail/?jobId=140470) | St Louis, MO |  | 2026-12-08 |  |
-| Vals AI | [Platform Engineer (Early Career)](https://jobs.ashbyhq.com/vals-ai/9cccd88a-e87d-46cc-ad09-cd5d039ff742) | San Francisco |  | 2026-12-07 |  |
 | Secureframe | [Software Engineer, New Grad](https://jobs.ashbyhq.com/secureframe/ab69f040-9b87-4420-9150-edc6e4f54cfb) | New York, NY (hybrid) |  | 2026-12-07 |  |
 | MOCIC | [Criminal Information Specialist I](https://mocic.bamboohr.com/careers/62) | Springfield, Missouri, United States | $47,673 | 2026-12-07 |  |
 | Relay | [Associate Software Engineer, Embedded Development](https://job-boards.greenhouse.io/relaypro/jobs/7968124) | Raleigh, NC (hybrid) |  | 2026-12-07 |  |
@@ -128,17 +165,16 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SpaceX | [Infrastructure Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8966178002?gh_jid=8966178002) | Palo Alto, CA | $150,000 to $210,000 | 2026-12-01 | US citizens/persons only |
 | SpaceX | [Infrastructure Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8966177002?gh_jid=8966177002) | Hawthorne, CA | $135,000 to $195,000 | 2026-12-01 | US citizens/persons only |
 | SpaceX | [Site Reliability Engineer, Observability (Starlink)](https://boards.greenhouse.io/spacex/jobs/8959038002?gh_jid=8959038002) | Bastrop, TX |  | 2026-12-01 | US citizens/persons only |
-| SpaceX | [Site Reliability Engineer, Observability (Starlink)](https://boards.greenhouse.io/spacex/jobs/8959037002?gh_jid=8959037002) | Redmond, WA | $140,000 to $200,000 | 2026-12-01 | US citizens/persons only |
 | SpaceX | [Site Reliability Engineer, Observability (Starlink)](https://boards.greenhouse.io/spacex/jobs/8959018002?gh_jid=8959018002) | Hawthorne, CA | $135,000 to $195,000 | 2026-12-01 | US citizens/persons only |
 | SpaceX | [Site Reliability Engineer, Observability (Starlink)](https://boards.greenhouse.io/spacex/jobs/8959035002?gh_jid=8959035002) | Palo Alto, CA | $150,000 to $210,000 | 2026-12-01 | US citizens/persons only |
+| SpaceX | [Site Reliability Engineer, Observability (Starlink)](https://boards.greenhouse.io/spacex/jobs/8959037002?gh_jid=8959037002) | Redmond, WA | $140,000 to $200,000 | 2026-12-01 | US citizens/persons only |
 | SpaceX | [Software Engineer, Ads Product](https://boards.greenhouse.io/spacex/jobs/8946067002?gh_jid=8946067002) | Palo Alto, CA | $140,000 to $225,000 | 2026-12-01 | US citizens/persons only |
 | SpaceX | [Software Engineer, Kernels/CUDA (C++)](https://boards.greenhouse.io/spacex/jobs/8955830002?gh_jid=8955830002) | Seattle, WA | $160,000 to $250,000 | 2026-12-01 | US citizens/persons only |
 | SpaceX | [Software Engineer, Kernels/CUDA (C++)](https://boards.greenhouse.io/spacex/jobs/8946226002?gh_jid=8946226002) | Palo Alto, CA | $160,000 to $250,000 | 2026-12-01 | US citizens/persons only |
 | SpaceX | [Software Engineer, Linux Kernel](https://boards.greenhouse.io/spacex/jobs/8966030002?gh_jid=8966030002) | Palo Alto, CA | $140,000 to $225,000 | 2026-12-01 | US citizens/persons only |
 | SpaceX | [Software Engineer, Linux Kernel](https://boards.greenhouse.io/spacex/jobs/8946077002?gh_jid=8946077002) | Seattle, WA | $140,000 to $225,000 | 2026-12-01 | US citizens/persons only |
-| SpaceX | [Software Engineer, Training/Inference (C++)](https://boards.greenhouse.io/spacex/jobs/8946228002?gh_jid=8946228002) | Palo Alto, CA | $160,000 to $250,000 | 2026-12-01 | US citizens/persons only |
 | SpaceX | [Software Engineer, Training/Inference (C++)](https://boards.greenhouse.io/spacex/jobs/8955832002?gh_jid=8955832002) | Seattle, WA | $160,000 to $250,000 | 2026-12-01 | US citizens/persons only |
-| SPRCHRGR | [Junior Systems Administrator](https://job-boards.greenhouse.io/sprchrgr/jobs/4732937006) | Remote - US | $45,000 to $50,000 | 2026-12-01 |  |
+| SpaceX | [Software Engineer, Training/Inference (C++)](https://boards.greenhouse.io/spacex/jobs/8946228002?gh_jid=8946228002) | Palo Alto, CA | $160,000 to $250,000 | 2026-12-01 | US citizens/persons only |
 | Target | [Android Engineer – Mobile Application Platform](https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Android-Engineer---Mobile-Application-Platform_R0000480296-1) | 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 | $75,400 to $135,700 | 2026-12-01 |  |
 | Texas Tech University | [IT Support Specialist I](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=929115) | Lubbock, Texas, US | $23.08 to $37.69/hour | 2026-12-01 |  |
 | TransPerfect | [DevOps Engineer (Maynard, MA)](https://transperfect.com/o/devops-engineer-maynard-ma) | Boston, MA, US |  | 2026-12-01 |  |
@@ -180,7 +216,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Planet Technologies | [IT Service Desk Support](https://jobs.lever.co/planettechnologies/f2af3973-4da8-4238-9ebc-fe4cb9ef7a78) | Germantown, MD | $50,000 to $65,000 | 2026-11-26 | US citizens/persons only |
 | SimpliSafe | [QA Analyst](https://job-boards.greenhouse.io/simplisafe/jobs/8415724) | Richmond, VA (hybrid) | $17.16 to $22.88/hour | 2026-11-26 |  |
 | Sonos | [Junior Software Development Engineer, Web](https://sonos.wd1.myworkdayjobs.com/Sonos/job/Boston-MA/Junior-Software-Development-Engineer--Web_R2912) | Boston, MA | $93,000 to $115,900 | 2026-11-26 | no visa sponsorship |
-| SpaceX | [Data Engineer, Application Software](https://boards.greenhouse.io/spacex/jobs/8957969002?gh_jid=8957969002) | Bastrop, TX |  | 2026-11-26 | US citizens/persons only |
 | Thrivent | [Associate Engineer - QA, Thrivent Asset Management](https://thrivent.wd5.myworkdayjobs.com/External/job/MN---Minneapolis/Associate-Engineer---QA--Thrivent-Asset-Management_REQ-48353) | MN - Minneapolis (hybrid) | $72,031 to $97,455 | 2026-11-26 |  |
 | UnitedHealth Group | [IT Asset Specialist I](https://careers.unitedhealthgroup.com/job/la-crosse/it-asset-specialist-i/34088/103778288608) | La Crosse, Wisconsin | $18 to $32/hour | 2026-11-26 | US citizens/persons only, clearance |
 | Vestwell | [Associate, Software Engineer](https://job-boards.greenhouse.io/vestwell/jobs/8209363003) | New York, NY / Austin, TX / King of Prussia, PA / Scottsdale, AZ (hybrid) | $95,000 to $110,000 | 2026-11-26 |  |
@@ -231,8 +266,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Waste Connections | [Front End Load Driver](https://wasteconnections.wd1.myworkdayjobs.com/Careers/job/5123-Pro-Star-Waste/Front-End-Load-Driver_R-105935) | 5123-Pro Star Waste |  | 2026-11-24 |  |
 | webAI | [Jr Software Developer](https://jobs.ashbyhq.com/webAI/571ff25a-c3ad-44f5-8f35-f4a7944899df) | Austin, TX |  | 2026-11-24 |  |
 | HPE | [Embedded Software Developer - Entry](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-2) | Spring, Texas, United States of America | $73,900 to $170,800 | 2026-11-24 |  |
-| talentpluto | [Forward Deployed Engineer](https://apply.workable.com/j/B4ECE67519) | San Francisco, California, United States |  | 2026-11-24 |  |
-| talentpluto | [Software Engineer](https://apply.workable.com/j/D3354CBA28) | San Francisco, California, United States |  | 2026-11-24 |  |
 | SMX | [Junior Software Engineer (5510)](https://www.smxtech.com/careers/?gh_jid=7832667003) | Huntsville, AL | $73,100 to $121,800 | 2026-11-24 | no visa sponsorship |
 | M&T Bank | [Software Engineer - .Net / API](https://mtb.wd5.myworkdayjobs.com/MTB/job/Philadelphia-PA/Software-Engineer---Net---API_R88163) | Philadelphia, PA | $89,000 to $148,300 | 2026-11-21 | no visa sponsorship |
 | ServiceNow | [Assoc Software Engineer](https://jobs.smartrecruiters.com/ServiceNow/744000162837679-assoc-software-engineer) | Santa Clara, CALIFORNIA, us | $121,051 to $136,000 | 2026-11-21 |  |
@@ -250,10 +283,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | NVIDIA | [Software Engineer, DL Kernel Libraries - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337) | US, CA, Santa Clara |  | 2026-11-21 |  |
 | Oracle | [Spring 2027 Start - Undergrad Software Engineer - Oracle Cloud Infrastructure (OCI) - Nashville, TN](https://careers.oracle.com/en/sites/CX_45001/job/350824) · Spring 2027 | Nashville, TN, United States | $74,100 to $148,300 | 2026-11-21 | US citizens/persons only |
 | SpaceX | [IT Support Technician (Help Desk)](https://boards.greenhouse.io/spacex/jobs/8957538002?gh_jid=8957538002) | Hawthorne, CA | $34 to $50/hour | 2026-11-21 | US citizens/persons only |
-| SpaceX | [Superintelligence (SI) Engineer, Supercomputing, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8942121002?gh_jid=8942121002) | Washington, DC | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | SpaceX | [Superintelligence (SI) Engineer, Supercomputing, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8947462002?gh_jid=8947462002) | Hawthorne, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
-| SpaceX | [Superintelligence (SI) Engineer, Supercomputing, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8947472002?gh_jid=8947472002) | Redmond, WA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
+| SpaceX | [Superintelligence (SI) Engineer, Supercomputing, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8942121002?gh_jid=8942121002) | Washington, DC | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | SpaceX | [Superintelligence (SI) Engineer, Supercomputing, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8947451002?gh_jid=8947451002) | Palo Alto, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
+| SpaceX | [Superintelligence (SI) Engineer, Supercomputing, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8947472002?gh_jid=8947472002) | Redmond, WA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | Toyota North America | [Software Engineer](https://toyota.wd503.myworkdayjobs.com/TMNA/job/Plano-Texas/Software-Engineer_10340846) | Plano, Texas |  | 2026-11-21 | no visa sponsorship |
 | UnitedHealth Group | [Software Engineer](https://careers.unitedhealthgroup.com/job/hartford/software-engineer/34088/103572556288) | Hartford, Connecticut | $72,800 to $130,000 | 2026-11-21 |  |
 | Verizon | [Engineer-Security Engineering](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/New-York-New-York/Engineer-Security-Engineering_R-1104233) | New York, New York | $94,016 to $105,000 | 2026-11-21 |  |
@@ -269,7 +302,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | HPE | [Systems / Software Engineer I Graduate](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Systems---Software-Engineer-I-Graduate_1214972-1) | Sunnyvale, California, United States of America | $84,200 to $170,300 | 2026-11-20 |  |
 | Logan A/C & Heat Services | [Junior Business Systems & Automation Developer](https://logan-a-c-heat-services-b29ac6f9712d.breezy.hr/p/dcaae58041cb-junior-business-systems-automation-developer) | Vandalia, OH |  | 2026-11-20 |  |
 | Motorola Solutions | [Web Interface Software Engineer](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Web-Interface-Software-Engineer_R70951) | Los Angeles, CA (hybrid) | $43.27 to $57/hour | 2026-11-20 | US citizens/persons only |
-| OKX | [Software Engineer, Card](https://job-boards.greenhouse.io/okx/jobs/8209722003) | San Jose, California, United States | $133,752 to $200,628 | 2026-11-20 |  |
 | Siemens | [Electrical Product Engineer, AutoCAD](https://jobs.siemens.com/en_US/externaljobs/JobDetail/530172) | Grand Prairie, Texas, United States of America |  | 2026-11-20 | no visa sponsorship |
 | Sopra Steria | [Embedded Software Verification Engineer (Entry Level)](https://jobs.smartrecruiters.com/SopraSteria1/744000162564518-embedded-software-verification-engineer-entry-level-) | Platteville, WI, us |  | 2026-11-20 | US citizens/persons only |
 | Formlabs | [Manufacturing Engineer - Software](https://careers.formlabs.com/job/8371375/apply/?gh_jid=8371375) | Perrysburg, OH |  | 2026-11-20 |  |
@@ -362,7 +394,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Micron | [New College Grad - Software Engineer](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Software-Engineer_JR109692) | Boise, ID - Main Site |  | 2026-11-13 |  |
 | HUMAN | [Cyber Security Analyst (PST)](https://jobs.ashbyhq.com/HUMAN/2ef78102-b19a-440b-8876-3bbc52c7f216) | United States |  | 2026-11-13 |  |
 | Prosperity Bank | [Credit Analyst I (Full Time) - Houston, River Oaks](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=604950&lang=en_US) | RIVER OAKS, Houston, TX, US |  | 2026-11-13 |  |
-| Affirm | [Software Engineer I, Backend (Continuous Delivery)](https://job-boards.greenhouse.io/affirm/jobs/8181183003) | Remote US | $115,000 to $180,000 | 2026-11-13 |  |
 | HPE | [Systems/Software Engineer I](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Systems-Software-Engineer-I_1215821-2) | Sunnyvale, California, United States of America | $84,100 to $170,800 | 2026-11-13 |  |
 | Oguz Law | [Junior IT Specialist](https://ats.rippling.com/oguz-law/jobs/d16fcee4-6bd3-4ded-bba1-3df7d435f2e3) | Türkiye - Remote |  | 2026-11-13 |  |
 | Qdrant | [Solutions Engineer (US)](https://jobs.ashbyhq.com/qdrant.tech/f8850cc9-c587-48e2-b1dc-1d20d3f91362) | Remote - United States |  | 2026-11-13 |  |
@@ -504,8 +535,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Mom's Meals | [Information Vulnerability Management Engineer](https://jobs.lever.co/momsmeals/dc0f6984-da76-4609-861a-62fb48add19a) | North Jackson, OH (hybrid) | $89,000 to $94,000 | 2026-11-06 |  |
 | Qu Pos, Inc. | [DevOps Engineer 1](https://ats.rippling.com/qu-careers/jobs/73bf0c96-e3e8-42ca-820c-01f2360ed78d) | Remote (United States) |  | 2026-11-06 |  |
 | Scowtt Inc | [Fullstack Software Engineer](https://job-boards.greenhouse.io/scowtt/jobs/4482602009) | Seattle | $110,000 to $150,000 | 2026-11-06 |  |
-| SpaceX | [Site Reliability Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8932369002?gh_jid=8932369002) | Redmond, WA | $140,000 to $200,000 | 2026-11-06 | US citizens/persons only |
 | SpaceX | [Site Reliability Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8886620002?gh_jid=8886620002) | Hawthorne, CA | $135,000 to $195,000 | 2026-11-06 | US citizens/persons only |
+| SpaceX | [Site Reliability Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8932369002?gh_jid=8932369002) | Redmond, WA | $140,000 to $200,000 | 2026-11-06 | US citizens/persons only |
 | SpaceX | [Site Reliability Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8932368002?gh_jid=8932368002) | Palo Alto, CA | $150,000 to $210,000 | 2026-11-06 | US citizens/persons only |
 | StubHub | [Software Engineer I (New Grad) - Consumer Experience](https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5027626101) | New York, New York, United States | $120,000 to $150,000 | 2026-11-06 |  |
 | TTUHSC | [IT Support Technician I - Help Desk Support](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5283&PageType=JobDetails&jobid=927719) | Lubbock, Texas, US | $100,000 | 2026-11-06 |  |
@@ -539,9 +570,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | HP Inc | [Entry Product Engineer](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States-of-America/Entry-Product-Engineer_3170560-1) | Corvallis, Oregon, United States of America | $65,600 to $101,000 | 2026-11-05 |  |
 | JPMorgan Chase | [Test Automation Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806442) | Wilmington, DE, United States |  | 2026-11-05 | no visa sponsorship |
 | SpaceX | [Mechanical Engineer, Production Operations (Starship)](https://boards.greenhouse.io/spacex/jobs/8931455002?gh_jid=8931455002) | Starbase, TX |  | 2026-11-05 | US citizens/persons only |
+| Twitch | [Software Dev Engineer I - Security Platform](https://job-boards.greenhouse.io/twitch/jobs/8929545002) | San Francisco, CA | $110,500 to $185,000 | 2026-11-05 |  |
 | Twitch | [Software Dev Engineer I - Security Platform](https://job-boards.greenhouse.io/twitch/jobs/8931343002) | Seattle, WA | $110,500 to $185,000 | 2026-11-05 |  |
 | Twitch | [Software Dev Engineer I - Security Platform](https://job-boards.greenhouse.io/twitch/jobs/8931345002) | Irvine, CA | $110,500 to $185,000 | 2026-11-05 |  |
-| Twitch | [Software Dev Engineer I - Security Platform](https://job-boards.greenhouse.io/twitch/jobs/8929545002) | San Francisco, CA | $110,500 to $185,000 | 2026-11-05 |  |
 | 650 Industries, Inc. (\ | [Platform Engineer (Early Career)](https://ats.rippling.com/expo/jobs/a5b1330b-7061-4e37-8a2e-7ef1f77ee4aa) | Remote (United States) |  | 2026-11-05 |  |
 | USAN | [Application Developer - Recent Graduate - Hybrid - Norcross, GA](https://usan.bamboohr.com/careers/204) | Norcross, Georgia, United States (hybrid) |  | 2026-11-05 | no visa sponsorship |
 | Ascent Developer Solutions | [Forward Deployed Engineer I](https://job-boards.greenhouse.io/ascentds/jobs/4462777009) | Encino, CA | $90,000 | 2026-11-05 |  |
@@ -558,7 +589,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Significance, Inc. | [RPA Developer Technical Advisor](https://jobs.lever.co/significanceinc/0ae594c0-3af9-4f91-a521-ca5363822cd6) | Alexandria, VA (hybrid) |  | 2026-11-05 | US citizens/persons only, clearance |
 | Forge Nano | [Software Engineer I](https://forge-nano.breezy.hr/p/66630c61f7e4-software-engineer-i) | Thornton, CO | $90,000 to $95,000 | 2026-11-05 | US citizens/persons only |
 | Agile Defense | [Systems Administrator - UNIX](https://jobs.lever.co/agile-defense/3c8291b6-1d61-4890-9320-768176ceb836) | Fort Huachuca, AZ |  | 2026-11-05 | clearance |
-| Datalab USA | [Programmer Analyst - (entry-level data analyst/data scientist) Marketing Analytics](https://jobs.lever.co/datalabusa/4bc04d86-bef3-40c8-a410-b0d0c41a683d) | Germantown, MD |  | 2026-11-05 | no visa sponsorship |
 | Lumafield | [IT Specialist](https://jobs.lever.co/lumafield/91cb61a4-089e-41a9-bd04-95db311cdd12) | San Francisco, CA |  | 2026-11-05 |  |
 | Texas AirSystems | [Controls Specialist](https://job-boards.greenhouse.io/texasairsystems/jobs/5436721008) | Austin, Texas |  | 2026-11-05 |  |
 | TeleTracking Technologies, Inc. | [Software Engineer I](https://job-boards.greenhouse.io/teletrackingtechnologiesinc/jobs/5425154008) | Pittsburgh, PA |  | 2026-11-05 | no visa sponsorship |
@@ -570,7 +600,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BGE, Inc | [SAN ANTONIO - Transportation, New Grad](https://job-boards.greenhouse.io/bgeinc/jobs/5415790008) | 7330 San Pedro Ave., Suite 301, San Antonio, Texas 78216 |  | 2026-11-05 |  |
 | FreedomPay | [Associate Site Reliability Engineer](https://jobs.lever.co/freedompay/9c37c52b-d55d-4261-9766-8edaaf8e04ac) | Select USA Remote Locations |  | 2026-11-05 |  |
 | Slate | [Software Engineer](https://jobs.lever.co/slate/557fe4ab-d292-4069-8c63-36752f3da91d) | Remote - US ONLY |  | 2026-11-05 |  |
-| Datalab USA | [Production Programmer - Entry Level SQL Developer](https://jobs.lever.co/datalabusa/dd9a80d9-a296-4ea9-a231-b68bf268e8ea) | Germantown, MD |  | 2026-11-05 |  |
 | Ketch | [Backend Software Engineer](https://jobs.lever.co/Ketch/9835fb73-d8c3-4b96-b499-2ce10bc70e57) | San Francisco, California (hybrid) |  | 2026-11-05 |  |
 | Asure Software | [Associate AI Software Engineer](https://asuresoftware.bamboohr.com/careers/1058) | Addison, Texas, United States | $80,000 | 2026-11-05 | no visa sponsorship |
 | Tank Payments | [Software Engineer](https://jobs.ashbyhq.com/tank-payments/8987c748-ded7-4fc1-9353-19e98153642d) | Austin |  | 2026-11-05 |  |
@@ -665,7 +694,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Tulip Interfaces | [IT Support Engineer](https://tulip.co/careers/job-posting/?gh_jid=8036932003) | Somerville, MA | $72,000 to $92,000 | 2026-11-04 |  |
 | Interco | [Junior Software Developer](https://jobs.smartrecruiters.com/Interco/744000158582219-junior-software-developer) | St. Louis, MO, us |  | 2026-11-04 | no visa sponsorship |
 | VIDIZMO LLC | [Sales Development Representative, AI Software (Remote, US)](https://vidizmo.bamboohr.com/careers/450) | Austin, Texas, United States (Remote) |  | 2026-11-04 |  |
-| Avalere Health | [Database Administrator - Medical Communications](https://jobs.lever.co/avalerehealth/98de9daf-8b13-4443-8053-6eaa4f27aea1) | Philadelphia, PA |  | 2026-11-04 |  |
 | City of New York | [DATABASE APPLICATION DEVELOPER/REPORT DESIGNER](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016455096-database-application-developer-report-designer) | New York, NY, us |  | 2026-11-04 |  |
 | Galaxy | [Site Reliability Engineer](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6237795004) | Afton, Texas |  | 2026-11-04 |  |
 | Instrumental, Inc. | [Backend Engineer](https://jobs.gem.com/instrumental-inc-/am9icG9zdDqbgX8gmTYBRDHOVjV3ZLHv) | Palo Alto, CA | $136,000 to $177,000 | 2026-11-04 |  |
@@ -694,7 +722,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | i360technologies, Inc. | [Oracle Analytics FDI Developer](https://job-boards.greenhouse.io/i360technologiesinc/jobs/4452547009) | Remote (United States) |  | 2026-11-04 |  |
 | R.E. Mason | [Automation Engineer - DCS](https://job-boards.greenhouse.io/remason/jobs/4451548009) | Rocky Mount, North Carolina, United States; Zebulon, NC |  | 2026-11-04 |  |
 | SirenOpt | [Software Engineer (Early Career) – C++ & Systems](https://job-boards.greenhouse.io/sirenopt/jobs/4452002009) | San Leandro, California, United States | $120,000 to $160,000 | 2026-11-04 |  |
-| Constructive Dialogue Institute | [Software Engineer (Early Career)](https://constructivedialogue.org/o/software-engineer-early-career) | New York, NY, US (Remote) | $72,000 to $82,000 | 2026-11-04 |  |
 | SideShift | [Security Engineer](https://jobs.ashbyhq.com/sideshift/b4ce903e-3f87-4783-af9d-c7602f6f5271) | NYC-HQ |  | 2026-11-04 |  |
 | Talkdesk | [Associate Solutions Engineer - Mixed Industries (West)](https://job-boards.greenhouse.io/talkdesk2/jobs/8249947) | Remote - United States | $124,000 to $164,000 | 2026-11-04 |  |
 | Arc Institute | [Software Engineer, Lab Platform](https://job-boards.greenhouse.io/arcinstitute/jobs/6222737004) | Palo Alto, CA | $118,000 to $146,000 | 2026-11-04 |  |
@@ -729,30 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Via Logic LLC | [Security Engineer [U.S. Citizenship, Secret or Top Secret Clearance Required]](https://job-boards.greenhouse.io/vialogic/jobs/5437194008) | Ashburn, VA | $80,000 to $130,000 | 2026-11-04 |  |
 | AppLovin | [ML Data Infrastructure Engineer](https://boards.greenhouse.io/applovin/jobs/4716524006?gh_jid=4716524006) | Palo Alto, CA | $140,000 to $250,000 | 2026-11-04 |  |
 | lyacollective.com | [Backend Engineer (222place)](https://jobs.gem.com/lyacollective-com/am9icG9zdDqjNU-oRDcMbSG4bmP1bGrm) | New York |  | 2026-11-04 |  |
-| CannonDesign | [Technology - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8832873002) | Buffalo, NY; Chicago, IL | $29.50 to $36.86/hour | 2026-11-04 |  |
-| CannonDesign | [Technology - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8832624002) | St. Louis, MO |  | 2026-11-04 |  |
-| SeatGeek | [Software Engineer - New Grad](https://seatgeek.com/jobs/8227548?gh_jid=8227548) | New York, New York | $120,000 to $150,000 | 2026-11-04 |  |
-| Striveworks | [Junior Software Engineer](https://job-boards.greenhouse.io/striveworks/jobs/8002825003) | Austin, Texas, United States | $100,000 to $130,000 | 2026-11-04 | clearance |
-| TechSur Solutions | [Junior Infrastructure Engineer](https://jobs.smartrecruiters.com/TechSurSolutions/3743990015608116-junior-infrastructure-engineer) | Reston, VA, us |  | 2026-11-04 |  |
-| CRB | [Control Systems Developer I](https://jobs.smartrecruiters.com/CRB/744000151124346-control-systems-developer-i) | Kansas City, MO, us |  | 2026-11-04 |  |
-| Options Technology | [C++ Software Developer](https://jobs.ashbyhq.com/options-it/74e9993d-65d5-402e-81e2-f2bd94fb4af0) | Cambridge |  | 2026-11-04 |  |
-| Options Technology | [PHP/SQL Web Developer](https://jobs.ashbyhq.com/options-it/cb8e50e4-5ef8-4140-bcb6-2193e047cfb8) | Cambridge |  | 2026-11-04 |  |
-| Rivian and Volkswagen Group Technologies | [Systems Architecture Software Engineer](https://jobs.ashbyhq.com/rivianvw.tech/b6017142-1123-4999-8c04-d6d3b897f8d9) | Palo Alto, California |  | 2026-11-04 |  |
-| Sony Music Global | [Onestream Application Admin](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8828110002) | United States, New York, New York | $90,000 to $120,000 | 2026-11-04 |  |
-| Striveworks | [Junior Front-End Engineer](https://job-boards.greenhouse.io/striveworks/jobs/8002598003) | Austin, Texas, United States | $100,000 to $130,000 | 2026-11-04 | clearance |
-| The Quality Group | [Senior Cloud Engineer (gn) - AWS](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/4982614101) | Deutschland, remote |  | 2026-11-04 |  |
-| The Quality Group GmbH | [Senior Cloud Engineer (gn) - AWS](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/4982613101) | Deutschland, remote |  | 2026-11-04 |  |
-| Accenture Federal Services | [Junior Forward Deployed Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4715182006?gh_jid=4715182006) | Arlington, VA |  | 2026-11-04 | US citizens/persons only, clearance |
-| Apex Technology, Inc. | [Flight Software Engineer (Early)](https://jobs.ashbyhq.com/apex-technology-inc/a78c2ffd-bbaf-4884-b5a1-09631798f655) | Los Angeles |  | 2026-11-04 | US citizens/persons only |
-| Rule4 | [Cybersecurity Associate Engineer](https://rule4.breezy.hr/p/e772f370160d-cybersecurity-associate-engineer) | Boulder, CO | $70,000 to $95,000 | 2026-11-04 |  |
-| Nominal | [Mission Dev Engineer - New Grad (Summer 2027)](https://jobs.gem.com/nominal/am9icG9zdDpgt_L0hB_S2rbd-acejJJS) · Summer 2027 | New York, NY, Los Angeles, CA |  | 2026-11-04 | US citizens/persons only |
-| NETSEA Technologies | [NS-ECCOS6_Cyber Security Analyst I VM Journeyman](https://netsea-technologies.breezy.hr/p/7a238693f2b3-ns-eccos6-cyber-security-analyst-i-vm-journeyman) | Colorado Springs, CO |  | 2026-11-04 |  |
-| NETSEA Technologies | [NS-ECCOS_Cyber Security Analyst I Journeyman](https://netsea-technologies.breezy.hr/p/619660c4d4be-ns-eccos-cyber-security-analyst-i-journeyman) | Colorado Springs, CO |  | 2026-11-04 |  |
-| Study.com | [Associate Software Engineer (New Grad)](https://study.com/pages/jobApplication.html/?gh_jid=5429313008) | Mountain View, CA | $43 to $59/hour | 2026-11-04 |  |
-| Meow | [Software Engineer - December 2026 Graduates](https://jobs.ashbyhq.com/meow/56e3b840-11a0-4e98-baca-44e8e26b5218) | New York City | $140,000 to $150,000 | 2026-11-04 | no visa sponsorship, US citizens/persons only |
-| Anduril Industries | [Software Engineer, Battlespace Awareness](https://boards.greenhouse.io/andurilindustries/jobs/5240165007?gh_jid=5240165007) | Broomfield, Colorado, United States; Fort Collins, Colorado, United St | $111,000 to $147,000 | 2026-11-04 |  |
-| Cirrus Logic | [Product Engineer - New College Graduate](https://jobs.eu.lever.co/cirrus/44d45ee9-9f41-4ea2-abd6-be343e61cc2b) | Austin, Texas |  | 2026-11-04 | no visa sponsorship |
-| Lexington Medical, Inc. | [Manufacturing Automation Engineer](https://job-boards.greenhouse.io/lexingtonmedical/jobs/5425607008) | Bedford, MA | $80,000 to $100,000 | 2026-11-04 |  |
-| C3 AI | [Forward Deployed Engineer, New Grad 2027](https://c3.ai/job-description/8804558002?gh_jid=8804558002) · Fall 2027 | Redwood City, California, United States |  | 2026-11-04 |  |
-| C3 AI | [Platform Full-Stack Engineer, New Grad 2027](https://c3.ai/job-description/8801434002?gh_jid=8801434002) · Fall 2027 | Redwood City, California, United States |  | 2026-11-04 |  |
-| Cogent Security | [Forward Deployed Agent Engineer, Early Career](https://jobs.ashbyhq.com/cogent-security/0ee6520e-8da8-4498-9580-57e9ff255d21) · Spring 2027 | New York, NY | $100,000 to $160,000 | 2026-11-04 |  |

@@ -1,11 +1,17 @@
 # New grad and entry level: Education
 
-374 open, newest first (by the date the scraper first saw them), updated 2026-12-08.
+379 open, newest first (by the date the scraper first saw them), updated 2026-12-09.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of New York | [Librarian](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017332576-librarian) | New York City, NY, us |  | 2026-12-09 |  |
+| Apollo After School | [After School Educator - Mendham, NJ](https://apollo-after-school.breezy.hr/p/0a69ba4c08e0-after-school-educator-mendham-nj) | Randolph, NJ | $21/hour | 2026-12-09 |  |
+| Covista | [Primary Care of the Childbearing and Childrearing Family Practicum - Part-time Faculty](https://jobs.smartrecruiters.com/Covista/744000166004489-primary-care-of-the-childbearing-and-childrearing-family-practicum-part-time-faculty) | Remote, REMOTE, us |  | 2026-12-09 |  |
+| KIPP | [Middle School Head Track Coach](https://jobs.smartrecruiters.com/KIPP/744000166042532-middle-school-head-track-coach) | Columbus, OH, us |  | 2026-12-09 |  |
+| Resource Area for Teaching | [Enrichment Teacher (Non-Certificated) - STEAM Camp](https://raft.bamboohr.com/careers/145) | San Jose, California, United States |  | 2026-12-09 | clearance |
+| Unitek Learning | [Student Persistence Specialist](https://jobs.smartrecruiters.com/UnitekLearning/744000166024669-student-persistence-specialist) | Provo, UT, us |  | 2026-12-09 |  |
 | Elmhurst Park District | [Recreational Gymnastics Instructor (Weekday Mornings)](https://elmhurstpark.bamboohr.com/careers/324) | Elmhurst, Illinois, United States | $16 to $35.50/hour | 2026-12-08 |  |
 | Elmhurst Park District | [Recreational Gymnastics Instructor](https://elmhurstpark.bamboohr.com/careers/325) | Elmhurst, Illinois, United States | $16 to $35.50/hour | 2026-12-08 |  |
 | LaAmistad | [Afterschool Instructor SY26-27](https://laamistadinc.bamboohr.com/careers/501) | Atlanta, Georgia, United States |  | 2026-12-08 | no visa sponsorship |
@@ -76,6 +82,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Rady Children's Health San Diego | [Preschool Classroom Floater - Alexa's PLAYC](https://jobs.rchsd.org/job/murrieta/preschool-classroom-floater-alexa-s-playc/1717/103512519664) | Murrieta, California | $24.26 to $33.36/hour | 2026-11-20 |  |
 | UCLA | [Graduate Advisor](https://jobs.ucla.edu/careers-home/jobs/12562) | Los Angeles, California |  | 2026-11-20 |  |
 | New Mexico Junior College | [Part-Time Adult Education Instructor in Hobbs PM (Revised)](https://nmjc.bamboohr.com/careers/77) | Hobbs, New Mexico, United States |  | 2026-11-19 | no visa sponsorship |
+| Parallel | [Speech-Language Pathologist – Indiana (26-27 School Year) / $500 Sign On Bonus](https://job-boards.greenhouse.io/parallellearning/jobs/4756344005) | United States | $52 to $66/hour | 2026-11-19 |  |
 | Alma del Mar Charter School | [English as a Second Language (ESL) Specialist Teacher](https://alma-del-mar-charter-school.breezy.hr/p/08bbad196e77-english-as-a-second-language-esl-specialist-teacher) | New Bedford, MA | $49,150 | 2026-11-19 |  |
 | Apollo After School | [After School Substitute Educator](https://apollo-after-school.breezy.hr/p/c26248f2d95c-after-school-substitute-educator) | Howard Beach, NY | $20 to $22/hour | 2026-11-19 |  |
 | KIPP | [High School Team Teacher](https://jobs.smartrecruiters.com/KIPP/744000162391109-high-school-team-teacher) | Columbus, OH, us |  | 2026-11-19 |  |
@@ -154,8 +161,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CSC Generation | [Seasonal Chef Instructor (Sur La Table)](https://jobs.lever.co/cscgeneration-2/ec5cb317-2456-40f6-97c1-a39ece7229ec) | Newport Beach, CA |  | 2026-11-05 |  |
 | Saginaw Intermediate School District | [Severe Cognitive Impairment Post-Secondary Teacher](https://sisd.bamboohr.com/careers/185) | Saginaw, Michigan, United States |  | 2026-11-05 |  |
 | Magical Beginnings | [Floating Teacher](https://jobs.lever.co/magicalbeginningslc/f3bfc66f-44b6-48f9-9d7a-f803dd9f5084) | Lynbrook, NY |  | 2026-11-05 |  |
-| Rocketship Public Schools | [Special Education Teacher](https://jobs.lever.co/rocketship/4153ec80-44a3-4040-aa61-7d87c2979077) | Milwaukee, WI |  | 2026-11-05 |  |
-| Rocketship Public Schools | [Special Education Teacher: Mod/Severe](https://jobs.lever.co/rocketship/369f35a6-0440-4f18-ad39-79187729853d) | Milwaukee, WI |  | 2026-11-05 |  |
 | Aspire Early Learning Academy | [Full Time Teacher](https://aspireearlylearningacademy.bamboohr.com/careers/76) | West Columbia, South Carolina, United States |  | 2026-11-05 |  |
 | CAIRO | [Inclusion Classroom Aide - ELC](https://cairo.bamboohr.com/careers/324) | Portland, Oregon, United States | $23.16/hour | 2026-11-05 |  |
 | Township of Upper St Clair | [Group Exercise Instructor](https://townshipusc.bamboohr.com/careers/251) | Upper St. Clair, Pennsylvania, United States |  | 2026-11-05 |  |

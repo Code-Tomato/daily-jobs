@@ -1,11 +1,90 @@
 # New grad and entry level: Skilled trades, service and retail
 
-5,214 open, newest first (by the date the scraper first saw them), updated 2026-12-08. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+5,278 open, newest first (by the date the scraper first saw them), updated 2026-12-09. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Better Homes and Gardens Real Estate Advantage Realty | [Real Estate Data Entry Operator](https://jobs.smartrecruiters.com/BetterHomesAndGardensRealEstateAdvantageRealty/744000166138679-real-estate-data-entry-operator) | San Antonio, TX, us | $27.81 to $29.97/hour | 2026-12-09 |  |
+| Insulet | [Wire Technician (Third Shift - Onsite in Irvine, CA)](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---California/Wire-Technician--Third-Shift---Onsite-_REQ-2026-18515) | US - California | $19.97 to $29.95/hour | 2026-12-09 |  |
+| Symbotic | [Cell Operator](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Perris-CA/Cell-Operator_R8713) | USA Perris, CA | $24 to $26/hour | 2026-12-09 |  |
+| Westgate Resorts | [Facilities Maintenance Technician 1](https://jobs.smartrecruiters.com/WestgateResorts/744000166116029-facilities-maintenance-technician-1) | Park City, UT, us | $22 to $23/hour | 2026-12-09 |  |
+| Advanced Technology Services | [Maintenance Tech I](https://job-boards.greenhouse.io/advancedtechnologyservices/jobs/4733861006) | United States- Bristol, Pennsylvania |  | 2026-12-09 |  |
+| Arkana Laboratories | [Facilities Technician I](https://www.arkanalabs.com/careers?gh_jid=5320909007) | Arkansas |  | 2026-12-09 |  |
+| Bertelsmann | [Material Handler II (1st Shift)](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000166047379-material-handler-ii-1st-shift-) | Shepherdsville, Kentucky (KY), us | $20.50/hour | 2026-12-09 |  |
+| BNSF Railway | [Conductor Trainee - Laurel, MT](https://jobs.bnsf.com/us/en/job/96381) | LAURELML, MT, United States | $259.65/hour | 2026-12-09 |  |
+| Burris Logistics | [Response & Resolution Technician I](https://job-boards.greenhouse.io/burrislogistics/jobs/8977106002) | Milford, DE |  | 2026-12-09 |  |
+| Carvana | [Alloy Wheel Repair Technician](https://www.carvana.com/careers/apply?gh_jid=8463369) | Syracuse, NY | $20 to $24/hour | 2026-12-09 | no visa sponsorship |
+| Castellucci Hospitality Group | [Prep Cook - The Iberian Pig - Nashville](https://chgcareers.recruitee.com/o/prep-cook-the-iberian-pig-nashville) | Nashville, TN, US |  | 2026-12-09 |  |
+| Catholic Charities Diocese | [Prep Cook](https://catholiccharitiesdiocese.bamboohr.com/careers/365) | Carlsbad, California, United States | $21.50 to $22.50/hour | 2026-12-09 |  |
+| Charlie's Produce | [Class B Driver - Anchorage](https://jobs.smartrecruiters.com/CharliesProduce1/3743990017319896-class-b-driver-anchorage) | Anchorage, AK, us |  | 2026-12-09 |  |
+| Charlie's Produce | [Class A Driver - Anchorage](https://jobs.smartrecruiters.com/CharliesProduce1/3743990017319846-class-a-driver-anchorage) | Anchorage, AK, us |  | 2026-12-09 |  |
+| City of Baltimore, Mayor's Office of Employment Development | [General Maintenance Engineer - Hyatt Regency Baltimore Inner Harbor](https://city-of-baltimore-mayor-s-office-of-employment-development.breezy.hr/p/0ace2244d27b-general-maintenance-engineer-hyatt-regency-baltimore-inner-harbor) | Baltimore, MD | $27.94/hour | 2026-12-09 |  |
+| Cornerstone Building Brands | [GMAW/Mig Production Welder DAYSHIFT](https://jobs.smartrecruiters.com/CornerstoneBuildingBrandsCareers/3743990017315906-gmaw-mig-production-welder-dayshift) | Lexington, TN, us | $25/hour | 2026-12-09 |  |
+| Cortland | [Front Door Waste Technician - Fort Worth,TX](https://job-boards.greenhouse.io/cortland/jobs/4540182009) | Fort Worth, TX |  | 2026-12-09 |  |
+| CSN Collision | [Auto Body Technician](https://apply.workable.com/j/054D691E67) | Orem, Utah, United States |  | 2026-12-09 |  |
+| DH Pace | [Commercial and Entry Door Technicians - Hiring Experienced or Trainees!](https://job-boards.greenhouse.io/dhpace/jobs/5505178008) | Atlanta GA |  | 2026-12-09 |  |
+| DH Pace | [Commercial Door Service Technician - Experienced or Trainee (North Atlanta)](https://job-boards.greenhouse.io/dhpace/jobs/5505924008) | Atlanta GA |  | 2026-12-09 |  |
+| Enviri Corporation | [CDL B Driver](https://jobs.smartrecruiters.com/EnviriCorporation/744000166039309-cdl-b-driver) | Fairburn, GA, us |  | 2026-12-09 |  |
+| Enviva | [Scale House Operator](https://job-boards.greenhouse.io/enviva/jobs/8225400003) | Waycross, GA |  | 2026-12-09 |  |
+| Eurofins | [Sample Receiving Technician, Eurofins Environment Testing, New Hampshire](https://jobs.smartrecruiters.com/Eurofins/744000166072939-sample-receiving-technician-eurofins-environment-testing-new-hampshire) | Concord, NH, us |  | 2026-12-09 | no visa sponsorship |
+| Haverford Township | [Park Maintenance Laborer - Full Time](https://haverfordtownship.bamboohr.com/careers/139) | Havertown, Pennsylvania, United States |  | 2026-12-09 |  |
+| Hawthorne Residential Partners | [Maintenance Technician I](https://job-boards.greenhouse.io/hrpliving/jobs/4541032009) | Legacy at Lake Charles - 5225 Elliott Rd - Lake Charles, LA - 70605 |  | 2026-12-09 |  |
+| Hawthorne Residential Partners | [Maintenance Technician I](https://job-boards.greenhouse.io/hrpliving/jobs/4541030009) | Legacy at Lake Charles - 5225 Elliott Rd - Lake Charles, LA - 70605 |  | 2026-12-09 |  |
+| Henry Ford Health | [Housekeeper I](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017312356-housekeeper-i) | Jackson, MI, us |  | 2026-12-09 |  |
+| Honda | [Stock & Material Handler - French Camp, California](https://careers.honda.com/us/en/job/13596) | French Camp, California, United States |  | 2026-12-09 |  |
+| Internal | [Manager in Training - Clackamas Town Center](https://job-boards.greenhouse.io/internaljobsatlush/jobs/8464552) | Happy Valley, Oregon, United States | $26.44/hour | 2026-12-09 |  |
+| Jack Link's Protein Snacks | [Maintenance Technician, 3rd shift, Fri-Sun, 5:30 am- 6 pm](https://jobs.smartrecruiters.com/JackLinksProteinSnacks/744000165999625-maintenance-technician-3rd-shift-fri-sun-5-30-am-6-pm) | Underwood, IA, us |  | 2026-12-09 |  |
+| JPMorgan Chase | [Retail Fraud Specialist I - EMM (Columbus)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814853) | Columbus, OH, United States |  | 2026-12-09 |  |
+| Kiewit | [Service Delivery Technician - Kiewit Technology Group](https://kiewitcareers.kiewit.com/job/Omaha-Service-Delivery-Technician-Kiewit-Technology-Group-NE-68046/1456832600/) | Omaha, NE, US |  | 2026-12-09 |  |
+| Kinder Morgan | [Heavy Equipment Operator](https://careers.kindermorgan.com/careers-home/jobs/8873) | PASADENA, Texas |  | 2026-12-09 |  |
+| Loma Linda University Health | [Operator Service Specialist 1](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18410) | Loma Linda, CA, United States |  | 2026-12-09 |  |
+| Loma Linda University Health | [Diet Technician 1*](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18472) | Murrieta, CA, United States |  | 2026-12-09 |  |
+| MAT Holdings, Inc | [Forklift Operator](https://jobs.smartrecruiters.com/MATHoldings/744000166037839-forklift-operator) | Dallas, TX, us |  | 2026-12-09 |  |
+| Memorial Hermann | [Sterile Process Technician - Evening](https://jobs.memorialhermann.org/us/en/job/100188517) | The Woodlands, Texas, United States of America |  | 2026-12-09 |  |
+| Memorial Hermann | [Maintenance Mechanic I](https://jobs.memorialhermann.org/us/en/job/100188566) | Houston, Texas, United States of America |  | 2026-12-09 |  |
+| Monarch Communities | [Cook Part-time](https://jobs.smartrecruiters.com/MonarchCommunities/744000166078329-cook-part-time) | Queens, NY, us | $24/hour | 2026-12-09 |  |
+| Monarch Communities | [Dining Server Full-Time/Part Time](https://jobs.smartrecruiters.com/MonarchCommunities/744000166078112-dining-server-full-time-part-time-) | Queens, NY, us | $17/hour | 2026-12-09 |  |
+| Monarch Communities | [Dining Server (Part Time)](https://jobs.smartrecruiters.com/MonarchCommunities/744000166075949-dining-server-part-time-) | Voorhees Township, NJ, us | $17 to $17.37/hour | 2026-12-09 |  |
+| Monarch Communities | [Cook (Full-Time)](https://jobs.smartrecruiters.com/MonarchCommunities/744000166034329-cook-full-time-) | Phoenixville, PA, us | $21 to $23/hour | 2026-12-09 |  |
+| Monarch Communities | [Dining Server part-time](https://jobs.smartrecruiters.com/MonarchCommunities/744000166034079-dining-server-part-time) | Southbury, CT, us | $17 to $18/hour | 2026-12-09 |  |
+| Monarch Communities | [Cook part-time](https://jobs.smartrecruiters.com/MonarchCommunities/744000166033959-cook-part-time) | Southbury, CT, us | $20 to $21/hour | 2026-12-09 |  |
+| Munson Healthcare | [Emergency Room Technician I - Full Time Nights - Gaylord, MI](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017303836-emergency-room-technician-i-full-time-nights-gaylord-mi) | Gaylord, Michigan, us |  | 2026-12-09 |  |
+| Network Connex | [Foreman-Data Center](https://jobs.lever.co/networkconnex/ec247e6a-d895-4e1c-a8c9-767cff047cc0) | Grove City, OH |  | 2026-12-09 |  |
+| Oil States International | [CDL HAZMAT Driver](https://recruiting2.ultipro.com/OIL1000OIL/JobBoard/db65c907-0c03-4705-9894-b6385fdde36e/OpportunityDetail?opportunityId=971da494-9fc9-4d11-bd8f-8f2645a572df) | Midland, TX, USA |  | 2026-12-09 |  |
+| Promise Robotics | [Cutting Station Operator](https://jobs.lever.co/promiserobotics/40382664-c6df-4a1b-b65a-4d93cf3f71bc) | Phoenix, AZ |  | 2026-12-09 |  |
+| Quantum Leap Property Management | [Maintenance Tech](https://quantumleap.bamboohr.com/careers/1192) | San Antonio, Texas, United States |  | 2026-12-09 |  |
+| Rady Children's Health San Diego | [EVS Attendant (Per Diem) - Environmental Services](https://jobs.rchsd.org/job/san-diego/evs-attendant-per-diem-environmental-services/1717/104381192080) | San Diego, California | $23 to $28.88/hour | 2026-12-09 |  |
+| Red Wing Shoe Company | [Production Operator (Nights)- Potosi, MO](https://jobs.smartrecruiters.com/RedWingShoeCompany/744000165983844-production-operator-nights-potosi-mo) | Potosi, MO, us | $19.42 to $20.42/hour | 2026-12-09 |  |
+| Ricart Automotive | [Entry-Level Bodyshop Technician](https://ricart-automotive.breezy.hr/p/4ea9781c7dbe-entry-level-bodyshop-technician) | Columbus, OH |  | 2026-12-09 |  |
+| Salt City Trucking | [TD: CDL-A Local Driver – $32/Hour / TWIC Required / Twin Cities](https://salt-city-trucking.breezy.hr/p/fc166ccac050-td-cdl-a-local-driver-32-hour-twic-required-twin-cities) | Minneapolis, MN | $32/hour | 2026-12-09 |  |
+| Small Potato Trucking | [TD: CDL-A Local Shuttle Driver – $32/Hour + WEEKENDS OFF](https://small-potato-trucking.breezy.hr/p/e42b93d9e96d-td-cdl-a-local-shuttle-driver-32-hour-weekends-off) | MInneapolis, MN | $32/hour | 2026-12-09 |  |
+| Smiths Group | [Field Service Technician I - DEN](https://jobs.smartrecruiters.com/SmithsGroup2/744000166044394-field-service-technician-i-den) | Denver, CO, us | $67,760 to $91,630 | 2026-12-09 |  |
+| Surge Staffing | [Roto Machine Operator-Entry Level](https://surge.breezy.hr/p/253ae8fdd628-roto-machine-operator-entry-level) | Streetsboro, OH | $21 to $22/hour | 2026-12-09 |  |
+| Symbotic | [Cell Operator](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Woodland-CA/Cell-Operator_R8707) | USA Woodland, CA | $23/hour | 2026-12-09 |  |
+| The Panaro Group | [Quality Technician](https://jobs.smartrecruiters.com/ThePanaroGroup/744000166078389-quality-technician) | Lomira, WI, us |  | 2026-12-09 |  |
+| The Panaro Group | [CNC Machine Operator II - 2nd Shift](https://jobs.smartrecruiters.com/ThePanaroGroup/744000166030424-cnc-machine-operator-ii-2nd-shift) | Lomira, WI, us |  | 2026-12-09 |  |
+| Tomra | [CDL A Driver](https://jobs.smartrecruiters.com/Tomra/744000165987492-cdl-a-driver) | Schenectady, NY, us |  | 2026-12-09 |  |
+| UTMB Health | [ER Technician I - ED Galveston (7A-7P/Full-Time)](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2607444&lang=en) | United States-Texas-Galveston |  | 2026-12-09 |  |
+| Veracyte | [Histology Technician l](https://veracyte.com/job-detail?gh_jid=5316940007) | San Diego, California, United States | $36 to $47/hour | 2026-12-09 |  |
+| Veracyte | [Tissue Technician I](https://veracyte.com/job-detail?gh_jid=5317014007) | San Diego, California, United States | $24 to $27/hour | 2026-12-09 |  |
+| WM (Waste Management) | [Plant Maintenance Technician](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355213) | Dacono, CO, United States | $32/hour | 2026-12-09 |  |
+| WM (Waste Management) | [Small Equipment Operator MRF](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356597) | Pittsburgh, PA, United States |  | 2026-12-09 |  |
+| Worldwide TechServices | [Dynamic PC Support](https://jobs.smartrecruiters.com/WorldwideTechServices/744000166014741-dynamic-pc-support) | Rochester, NY, us |  | 2026-12-09 |  |
+| Worldwide TechServices | [Dynamic PC Support](https://jobs.smartrecruiters.com/WorldwideTechServices/744000166012552-dynamic-pc-support) | Oklahoma City, OK, us |  | 2026-12-09 |  |
+| Blue Sky Plumbing & Heating | [Appliance Service Technician](https://apply.workable.com/j/6FAB23509A) | Wheat Ridge, Colorado, United States |  | 2026-12-09 |  |
+| Jushi | [Machine Operator](https://jobs.lever.co/jushico/52083f54-cf41-4c33-9990-fafeb8f74ad9) | Manassas, VA |  | 2026-12-09 |  |
+| MetroStar | [Service Desk Technician (6913)](https://metrostar.com/job-post/?gh_jid=8200545003) | Reston, VA | $55,000 to $65,000 | 2026-12-09 |  |
+| Knight’s Companies Inc. | [Concrete Delivery Professional](https://job-boards.greenhouse.io/knightscompaniesinc/jobs/4477435009) | Aiken, SC |  | 2026-12-09 |  |
+| SanMar- External | [7pm Equipment Operator-NP](https://boards.greenhouse.io/sanmar/jobs/5286558007?gh_jid=5286558007) | Dallas, TX | $18.50/hour | 2026-12-09 |  |
+| Siemens | [Forklift Warehouse Operator](https://jobs.siemens.com/en_US/externaljobs/JobDetail/527476) | Southaven, Mississippi, United States of America | $18/hour | 2026-12-09 | no visa sponsorship |
+| Unlimited Technology | [Entry Level Installation Technician](https://job-boards.greenhouse.io/unlimitedtechnology/jobs/5463747008) | Herndon VA | $40,000 to $56,000 | 2026-12-09 |  |
+| SpaceX | [Integration Technician (Starshield)](https://boards.greenhouse.io/spacex/jobs/8635662002?gh_jid=8635662002) | Hawthorne, CA | $23 to $38/hour | 2026-12-09 | US citizens/persons only |
+| WelbeHealth | [Driver](https://job-boards.greenhouse.io/welbehealth/jobs/8076403002) | San Bernardino, CA, USA | $22 to $24/hour | 2026-12-09 |  |
+| Supreme Services | [Helpdesk Technician - Tier 1](https://supremeservices.bamboohr.com/careers/71) | Houma, Louisiana, United States |  | 2026-12-09 |  |
+| B.F. Saul Company Hospitality Group | [Banquet Server - Courtyard by Marriott Tysons](https://jobs.lever.co/bfsaulhotels/c238e7c8-c9dd-4b93-b2f3-27fd26213bf5) | McLean, Virginia |  | 2026-12-09 |  |
+| Orchestrate Hospitality | [PM Line Cook - Bubba](https://orchestrate-hospitality.breezy.hr/p/fcc7bad01d54-pm-line-cook-bubba) | Des Moines, IA | $17 to $19/hour | 2026-12-09 |  |
 | Aspen Skiing Company | [Breakfast Cook - The Little Nell - Winter - Housing Available](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000165862609-breakfast-cook-the-little-nell-winter-housing-available-) | Aspen, CO, us | $23 to $28/hour | 2026-12-08 |  |
 | Aspen Skiing Company | [Cook - The Little Nell - Winter](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000165862299-cook-the-little-nell-winter) | Aspen, CO, us | $23 to $28/hour | 2026-12-08 |  |
 | Atmos Energy | [Service Technician 1](https://atmosenergy.wd108.myworkdayjobs.com/External_Career_Site/job/Mississippi---Flowood/Service-Technician-1_JR14576) | Mississippi - Flowood |  | 2026-12-08 |  |
@@ -45,7 +124,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Eye Care Partners | [Ophthalmic Technician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8974410002) | Muskegon, MI |  | 2026-12-08 |  |
 | Eye Care Partners | [Ophthalmic Technician-Somerset](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8974731002) | Somerset, KY |  | 2026-12-08 |  |
 | Flagship Pioneering, Inc. | [Field Technician](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8973414002?gh_jid=8973414002) | Louisville, CO USA | $61,000 to $77,100 | 2026-12-08 |  |
-| Flagship Pioneering, Inc. | [UAS Pilot and Field Technician](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8973418002?gh_jid=8973418002) | Louisville, CO USA |  | 2026-12-08 |  |
+| Flagship Pioneering, Inc. | [UAS Pilot and Field Technician](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8973418002?gh_jid=8973418002) | Louisville, CO USA | $62,000 to $92,500 | 2026-12-08 |  |
 | Halliburton | [Service Operator I-II - Service Specialist - Frac/Acid](https://careers.halliburton.com/job/williston/service-operator-i-ii-service-specialist-frac-acid/543/104304892400) | Williston, ND | $22 to $45/hour | 2026-12-08 |  |
 | Harris Health | [Cardiac Monitor Technician I-Full Time-Days-LBJ](https://jobs.harrishealth.org/cardiac-monitor-technician-i-full-time-days-lbj/job/13BC96E91CF21062D1BFE79337844405) | Houston, TX, US |  | 2026-12-08 |  |
 | Konecranes | [Industrial Crane Technician - Lafayette, Indiana](https://jobs.smartrecruiters.com/Konecranes/744000165756811-industrial-crane-technician-lafayette-indiana) | Lafayette, IN, us | $22 to $48/hour | 2026-12-08 |  |
@@ -93,7 +172,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | VSC Fire & Security | [Fire Alarm Service Technician](https://job-boards.greenhouse.io/vscfiresecurityinc/jobs/5503557008) | Nashville, Tennessee, United States | $25 to $35/hour | 2026-12-08 |  |
 | Wabtec | [Machinist WMS 3W](https://jobs.smartrecruiters.com/Wabtec/3743990017287885-machinist-wms-3w) | Fort Worth, TX, us | $35.23 to $37.51/hour | 2026-12-08 | no visa sponsorship |
 | Westgate Resorts | [Engineering Technician 1](https://jobs.smartrecruiters.com/WestgateResorts/744000165805060-engineering-technician-1) | Park City, UT, us | $22 to $23/hour | 2026-12-08 |  |
-| Window Nation | [Warehouse Technician - Chicago, IL](https://jobs.lever.co/windownation/b93352c3-1de4-417f-b062-405513255a4b) | Chicago, IL | $23/hour | 2026-12-08 | no visa sponsorship |
+| Window Nation | [Warehouse Technician - Romeoville IL](https://jobs.lever.co/windownation/b93352c3-1de4-417f-b062-405513255a4b) | Romeoville, IL | $23/hour | 2026-12-08 | no visa sponsorship |
 | WM (Waste Management) | [Small Equipment Operator](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2352717) | Capitol Heights, MD, United States | $18.50/hour | 2026-12-08 |  |
 | WM (Waste Management) | [Small Equipment Operator MRF](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2354806) | Cleveland, OH, United States | $23/hour | 2026-12-08 |  |
 | WM (Waste Management) | [Small Equipment Operator](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356629) | Colorado Springs, CO, United States | $19 to $21/hour | 2026-12-08 |  |
@@ -117,7 +196,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Worldwide TechServices | [Dynamic PC Support](https://jobs.smartrecruiters.com/WorldwideTechServices/744000165791797-dynamic-pc-support) | Bakersfield, CA, us |  | 2026-12-08 |  |
 | Zachry Group | [Laborer 1](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16721) | Marana, AZ, United States |  | 2026-12-08 |  |
 | Black & Veatch | [Beech Island -3293 - Laborer](https://careers.bv.com/OCI/job/Beech-Island-Beech-Island-3293-Laborer-SC-29841/1441119633/) | Claude, TX, US |  | 2026-12-08 |  |
-| Culligan Quench | [Refurbishment Technician I](https://jobs.lever.co/quenchwater/3def013f-0c15-4e64-9bde-71a673cc92ef) | Grapevine, TX |  | 2026-12-08 |  |
 | HP Hood | [Conventional Driver Jumper](https://job-boards.greenhouse.io/hoodhp/jobs/5432655008) | Concord, NH |  | 2026-12-08 |  |
 | SpaceX | [Porter - Temporary](https://boards.greenhouse.io/spacex/jobs/8762670002?gh_jid=8762670002) | Cape Canaveral, FL |  | 2026-12-08 | US citizens/persons only |
 | ADDIUM, Inc. | [Receiving/Inventory Clerk](https://addium.bamboohr.com/careers/96) | Pullman, Washington, United States | $19 to $24/hour | 2026-12-08 | no visa sponsorship |
@@ -429,7 +507,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SpaceX | [TIG Welder, Chamber and Nozzle (Raptor) - 2nd Shift](https://boards.greenhouse.io/spacex/jobs/8621590002?gh_jid=8621590002) | Hawthorne, CA | $23 to $38/hour | 2026-12-04 | US citizens/persons only |
 | The Pharmacy Hub | [Runner - Shipping Department](https://job-boards.greenhouse.io/thepharmacyhub/jobs/5290474008) | Fort Lauderdale, FL | $16 to $17/hour | 2026-12-04 |  |
 | One Stop Pool Pros Inc | [(MIA) ENTRY-LEVEL COMMERCIAL SWIMMING POOL FIELD TECHNICIAN](https://onestoppoolpros.bamboohr.com/careers/148) | Oakland Park, Florida, United States |  | 2026-12-04 |  |
-| Misfits Market | [2nd Shift - Forklift Operator](https://job-boards.greenhouse.io/misfitsmarket/jobs/6500506003) | Hanover MD | $20/hour | 2026-12-04 |  |
 | Aspen Contracting | [Field Service Technician](https://roofsbyaspen.pinpointhq.com/en/postings/06eba381-4311-43d4-b691-1884d413acef) | Atlanta, Georgia | $22 to $25/hour | 2026-12-04 |  |
 | Group O | [Yard Jockey Driver](https://groupo.pinpointhq.com/en/postings/c35b10ca-7b7c-4c51-aeec-d11095000bb4) | Mansfield, Texas |  | 2026-12-04 |  |
 | Boyd Gaming | [Slot Technician](https://jobs.smartrecruiters.com/BoydGaming/3743990017206366-slot-technician) | Kansas City, us |  | 2026-12-03 |  |
@@ -457,19 +534,18 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CommonSpirit Health (St. Luke's Health) | [General Maintenance Engineer](https://www.commonspirit.careers/job/prescott-valley/general-maintenance-engineer/35300/104096724944) | PRESCOTT VALLEY, AZ |  | 2026-12-03 |  |
 | CommonSpirit Health (St. Luke's Health) | [Cook](https://www.commonspirit.careers/job/the-woodlands/cook/35300/104101510512) | THE WOODLANDS, TX |  | 2026-12-03 |  |
 | Core One | [Special Security Support Technician: Anti-terrorism and Force Protection (ATFP)](https://job-boards.greenhouse.io/coreone/jobs/8969806002) | Quantico, VA | $100,000 to $104,000 | 2026-12-03 | clearance |
-| Cortland | [Front Door Waste Technician - Cortland Grand River](https://job-boards.greenhouse.io/cortland/jobs/4530591009) | Colorado Springs, CO | $18 to $20/hour | 2026-12-03 |  |
 | Cortland | [Front Door Waste Technician - Cortland Grand River](https://job-boards.greenhouse.io/cortland/jobs/4530647009) | Colorado Springs, CO | $18 to $20/hour | 2026-12-03 |  |
+| Cortland | [Front Door Waste Technician - Cortland Grand River](https://job-boards.greenhouse.io/cortland/jobs/4530591009) | Colorado Springs, CO | $18 to $20/hour | 2026-12-03 |  |
 | Cortland | [Maintenance Technician - Cortland Columbia Pike](https://job-boards.greenhouse.io/cortland/jobs/4526473009) | Arlington, VA |  | 2026-12-03 |  |
 | Cottonwood Residential | [Maintenance Technician I at Fox Point in Old Farm Apartments](https://job-boards.greenhouse.io/cottonwoodresidential/jobs/6277514004) | Utah - Millcreek |  | 2026-12-03 |  |
 | Curaleaf | [Production Technician](https://job-boards.greenhouse.io/curaleaf/jobs/8968576002) | Hammonton, NJ | $17/hour | 2026-12-03 |  |
 | DH Pace | [Commercial Door Installer](https://job-boards.greenhouse.io/dhpace/jobs/5499584008) | Asheville NC |  | 2026-12-03 |  |
-| DH Pace | [Door Installers and Service Technicians](https://job-boards.greenhouse.io/dhpace/jobs/5498171008) | Cincinnati OH; Columbus OH | $21.50 to $31/hour | 2026-12-03 |  |
 | DH Pace | [Entry Door Technician and Installer-Experienced or Trainees!](https://job-boards.greenhouse.io/dhpace/jobs/5499138008) | Springfield MO |  | 2026-12-03 |  |
 | Diamond Assets | [Technical Services Repair Technician](https://diamond-assets.breezy.hr/p/1215115480d8-technical-services-repair-technician) | Milton, WI |  | 2026-12-03 |  |
 | Ericsson | [Data Center Technician I - Ohio](https://jobs.ericsson.com/careers/job/563121777647293) | New Albany, OH, US |  | 2026-12-03 | no visa sponsorship |
 | Experience Senior Living | [Environmental Services Technician (Maintenance Technician) Full Time](https://apply.workable.com/j/D053923567) | North Port, Florida, United States |  | 2026-12-03 |  |
-| Green Thumb | [Order Fulfillment Technician](https://job-boards.greenhouse.io/greenthumbindustries/jobs/8430762) | Centreville, Maryland, United States | $19.50 to $20/hour | 2026-12-03 |  |
 | Green Thumb | [Order Fulfillment Technician](https://job-boards.greenhouse.io/greenthumbindustries/jobs/8437869) | Danville, Pennsylvania, United States |  | 2026-12-03 |  |
+| Green Thumb | [Order Fulfillment Technician](https://job-boards.greenhouse.io/greenthumbindustries/jobs/8430762) | Centreville, Maryland, United States | $19.50 to $20/hour | 2026-12-03 |  |
 | Guidehealth | [Retinal Camera Operator - Eye Exam Specialist (Ophthalmic Technician)](https://jobs.smartrecruiters.com/Guidehealth/3743990017198846-retinal-camera-operator-eye-exam-specialist-ophthalmic-technician-) | Chamblee, GA, us (remote) |  | 2026-12-03 |  |
 | Guidehealth | [Retinal Camera Operator - Eye Exam Specialist (Ophthalmic Technician)](https://jobs.smartrecruiters.com/Guidehealth/3743990017198278-retinal-camera-operator-eye-exam-specialist-ophthalmic-technician-) | Atlanta, GA, us (remote) |  | 2026-12-03 |  |
 | Guidehealth | [Retinal Camera Operator - Eye Exam Specialist (Ophthalmology Technician)](https://jobs.smartrecruiters.com/Guidehealth/3743990017198462-retinal-camera-operator-eye-exam-specialist-ophthalmology-technician-) | Sandy Springs, GA, us (remote) |  | 2026-12-03 |  |
@@ -543,7 +619,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | WM (Waste Management) | [Yard Driver](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356445) | Raleigh, NC, United States | $21/hour | 2026-12-03 |  |
 | Zone 5 Technologies | [Custodian](https://job-boards.greenhouse.io/zone5technologies/jobs/5499163008) | San Luis Obispo, California | $20 to $28/hour | 2026-12-03 | US citizens/persons only |
 | City of Bentonville | [(3) Wastewater Collection Operator I](https://bentonvillear.bamboohr.com/careers/1325) | Bentonville, Arkansas, United States |  | 2026-12-03 |  |
-| Clearwaters.IT | [Telecom Line/Splice Technician - Level 1 SSHO Capable](https://apply.workable.com/j/A69EA75A63) | Joint Base Pearl Harbor-Hickam, Hawaii, United States |  | 2026-12-03 | clearance |
+| Clearwaters.IT | [Telecom Line/Splice Technician - Level 1 SSHO Capable](https://apply.workable.com/j/A69EA75A63) | Joint Base Pearl Harbor-Hickam, Hawaii, United States | $85,000 to $105,000 | 2026-12-03 | clearance |
 | Kimberly-Clark | [Multicraft Maintainer-Operator](https://kimberlyclark.wd1.myworkdayjobs.com/GLOBAL/job/USA-GA-LaGrange/Multicraft-Maintainer-Operator_888312-2) | USA-GA-LaGrange | $35.49/hour | 2026-12-03 |  |
 | North Point Hospitality | [Bartender - Lavender Rooftop Kitchen + Bar](https://ats.rippling.com/north-point-hospitality/jobs/54142962-0339-4734-be33-5a868a73ea29) | Savannah, GA |  | 2026-12-03 |  |
 | Protolabs | [Sheet Metal Machine Operator (Second Shift)](https://jobs.lever.co/protolabs/45996a70-b5b9-4f76-9390-db3fe59acf54) | Nashua, NH |  | 2026-12-03 |  |
@@ -587,13 +663,13 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Devon Energy | [Enviromental Operator](https://wd5.myworkdaysite.com/recruiting/devonenergy/Careers/job/Williston-ND/Enviromental-Operator_R26490) | Williston, ND |  | 2026-12-02 |  |
 | DH Pace | [Commercial Door Installer Trainee](https://job-boards.greenhouse.io/dhpace/jobs/5498292008) | San Antonio TX |  | 2026-12-02 |  |
 | DH Pace | [Commercial Door Technician - Experienced or Trainee Level!](https://job-boards.greenhouse.io/dhpace/jobs/5497867008) | San Antonio TX |  | 2026-12-02 |  |
-| DH Pace | [Commercial Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5497693008) | Santa Fe NM |  | 2026-12-02 |  |
-| DH Pace | [Commercial Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5498324008) | Austin TX |  | 2026-12-02 |  |
-| DH Pace | [Commercial Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5497864008) | Midland TX |  | 2026-12-02 |  |
-| DH Pace | [Commercial Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5497861008) | San Antonio TX |  | 2026-12-02 |  |
-| DH Pace | [Commercial Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5497696008) | Dallas TX |  | 2026-12-02 |  |
-| DH Pace | [Commercial Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5497694008) | Farmington NM |  | 2026-12-02 |  |
 | DH Pace | [Commercial Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5497689008) | Albuquerque NM |  | 2026-12-02 |  |
+| DH Pace | [Commercial Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5497693008) | Santa Fe NM |  | 2026-12-02 |  |
+| DH Pace | [Commercial Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5497694008) | Farmington NM |  | 2026-12-02 |  |
+| DH Pace | [Commercial Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5497696008) | Dallas TX |  | 2026-12-02 |  |
+| DH Pace | [Commercial Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5497861008) | San Antonio TX |  | 2026-12-02 |  |
+| DH Pace | [Commercial Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5497864008) | Midland TX |  | 2026-12-02 |  |
+| DH Pace | [Commercial Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5498324008) | Austin TX |  | 2026-12-02 |  |
 | DH Pace | [Entry Door Technicians and Installers](https://job-boards.greenhouse.io/dhpace/jobs/5498428008) | Houston TX |  | 2026-12-02 |  |
 | DH Pace | [Residential Door Technician Trainee](https://job-boards.greenhouse.io/dhpace/jobs/5498372008) | Albuquerque NM |  | 2026-12-02 |  |
 | DH Pace | [Residential Door Technician Trainee](https://job-boards.greenhouse.io/dhpace/jobs/5498330008) | Santa Fe NM |  | 2026-12-02 |  |
@@ -680,79 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Drive Time Transports | [CDL-A Truck Driver, home DAILY*, $1.00 CPM](https://drive-time-transports.breezy.hr/p/f29936c6671c-cdl-a-truck-driver-home-daily-1-00-cpm) | Harrisburg, PA |  | 2026-12-02 |  |
 | Drive Time Transports | [Cdl - A Drivers needed, dedicated - SEMI-LOCAL](https://drive-time-transports.breezy.hr/p/a4f5852df195-cdl-a-drivers-needed-dedicated--semi-local) | Sacramento, FL |  | 2026-12-02 |  |
 | Drive Time Transports | [CDL - A Drivers needed, guaranteed to be home daily, dedicated](https://drive-time-transports.breezy.hr/p/8c7950e57704-cdl-a-drivers-needed-guaranteed-to-be-home-daily-dedicated) | Haines City, FL |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL - A Drivers needed, guaranteed to be home daily, intermodal](https://drive-time-transports.breezy.hr/p/4923efa5e46e-cdl-a-drivers-needed-guaranteed-to-be-home-daily-intermodal) | Winter Haven, FL |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL - A Drivers needed, guaranteed to be home daily, intermodal](https://drive-time-transports.breezy.hr/p/eaa894d7daae-cdl-a-drivers-needed-guaranteed-to-be-home-daily-intermodal) | Lakeland, FL |  | 2026-12-02 |  |
-| Drive Time Transports | [Cdl A Driver needed, DEDICATED - home DAILY! $5000 Signing bonus](https://drive-time-transports.breezy.hr/p/29c7eb5c1b4d-cdl-a-driver-needed-dedicated-home-daily-5000-signing-bonus) | Albany, NY | $20 to $240/hour | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Driver needed, home DAILY with DAY shift!](https://drive-time-transports.breezy.hr/p/917f922fbe24-cdl-a-driver-needed-home-daily-with-day-shift) | Washington DC, DC |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed for DEDICATED home daily! Hourly pay, 5 day work week!](https://drive-time-transports.breezy.hr/p/d384f782cf33-cdl-a-drivers-needed-for-dedicated-home-daily-hourly-pay-5-day-work-week) | Roseville, CA |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Truck Driver, INTERMODAL, home DAILY, 4 Day work week](https://drive-time-transports.breezy.hr/p/582b336bfe5b-cdl-a-truck-driver-intermodal-home-daily-4-day-work-week) | Jonestown, PA |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed URGENTLY for growing Intermodal account, home DAILY! Hazmat required.](https://drive-time-transports.breezy.hr/p/f1ba841f047d-cdl-a-drivers-needed-urgently-for-growing-intermodal-account-home-daily-hazmat-required) | Bell Gardens, CA |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Truck Driver, INTERMODAL, home DAILY, 4 Day work week](https://drive-time-transports.breezy.hr/p/7c0dfa09c406-cdl-a-truck-driver-intermodal-home-daily-4-day-work-week) | Baltimore, MD |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed for Intermodal, home DAILY!](https://drive-time-transports.breezy.hr/p/72ec648d5c51-cdl-a-drivers-needed-for-intermodal-home-daily) | houston, TX |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Truck Driver, home DAILY, $1.00 CPM](https://drive-time-transports.breezy.hr/p/33406c56e66c-cdl-a-truck-driver-home-daily-1-00-cpm) | Martinsburg, WV |  | 2026-12-02 |  |
-| Drive Time Transports | [Experienced CDL-A Driver for a home WEEKLY dedicated account](https://drive-time-transports.breezy.hr/p/d98c00594843-experienced-cdl-a-driver-for-a-home-weekly-dedicated-account) | Cockeysville, MD |  | 2026-12-02 |  |
-| Drive Time Transports | [Experienced CDL-A Driver for a home WEEKLY dedicated account](https://drive-time-transports.breezy.hr/p/f18451216f08-experienced-cdl-a-driver-for-a-home-weekly-dedicated-account) | Wilmington, DE |  | 2026-12-02 |  |
-| Drive Time Transports | [Experienced CDL-A Driver for a home WEEKLY dedicated account](https://drive-time-transports.breezy.hr/p/1746cb809f79-experienced-cdl-a-driver-for-a-home-weekly-dedicated-account) | Baltimore, MD |  | 2026-12-02 |  |
-| Drive Time Transports | [Experienced CDL-A Driver for a home WEEKLY dedicated account](https://drive-time-transports.breezy.hr/p/c93a5039f361-experienced-cdl-a-driver-for-a-home-weekly-dedicated-account) | York, PA |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL A Drivers needed, home DAILY - Intermodal](https://drive-time-transports.breezy.hr/p/8317de14b69b-cdl-a-drivers-needed-home-daily-intermodal) | Groveport, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed for Intermodal, home DAILY*!](https://drive-time-transports.breezy.hr/p/115f3a52a966-cdl-a-drivers-needed-for-intermodal-home-daily) | Hilliard, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed for Intermodal, home DAILY*!](https://drive-time-transports.breezy.hr/p/2d390b3567d8-cdl-a-drivers-needed-for-intermodal-home-daily) | Columbus, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [EXP CDL-A DRIVER, dedicated, home *DAILY, $101,400 yearly!](https://drive-time-transports.breezy.hr/p/0a5bcae43c41-exp-cdl-a-driver-dedicated-home-daily-101-400-yearly) | Shelbyville, IN |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed, TEAMS! Great money!](https://drive-time-transports.breezy.hr/p/087d65b228cb-cdl-a-drivers-needed-teams-great-money) | Chicago, IL |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed, TEAMS! Great money!](https://drive-time-transports.breezy.hr/p/6b950b6fe40d-cdl-a-drivers-needed-teams-great-money) | Atlanta, GA |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed, TEAMS! Great money!](https://drive-time-transports.breezy.hr/p/c71b0a69790c-cdl-a-drivers-needed-teams-great-money) | memphis, TN |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed, TEAMS! Great money!](https://drive-time-transports.breezy.hr/p/8cdb38cdf879-cdl-a-drivers-needed-teams-great-money) | Cincinnati, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed, TEAMS! Great money!](https://drive-time-transports.breezy.hr/p/b222efdd92a9-cdl-a-drivers-needed-teams-great-money) | Lake City, FL |  | 2026-12-02 |  |
-| Drive Time Transports | [EXP CDL-A DRIVER, dedicated, home *DAILY, $101,400 yearly!](https://drive-time-transports.breezy.hr/p/f60bdda8205f-exp-cdl-a-driver-dedicated-home-daily-101-400-yearly) | Indianapolis, IN |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed for Intermodal, home DAILY*!](https://drive-time-transports.breezy.hr/p/d3d4ea07eb4a-cdl-a-drivers-needed-for-intermodal-home-daily) | Columbus, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [EXP CDL-A DRIVER, dedicated, home *DAILY, $101,400 yearly!](https://drive-time-transports.breezy.hr/p/7b9ba12ec4b7-exp-cdl-a-driver-dedicated-home-daily-101-400-yearly) | Fishers, IN |  | 2026-12-02 |  |
-| Drive Time Transports | [EXP CDL-A DRIVER, dedicated, home *DAILY, $101,400 yearly!](https://drive-time-transports.breezy.hr/p/5477ac97c29b-exp-cdl-a-driver-dedicated-home-daily-101-400-yearly) | Indianapolis, IN |  | 2026-12-02 |  |
-| Drive Time Transports | [URGENT HIRING – LOCAL CDL-A INTERMODAL DRIVER (NIGHT SHIFT) / CHICAGO](https://drive-time-transports.breezy.hr/p/96ad73faaf57-urgent-hiring-local-cdl-a-intermodal-driver-night-shift-chicago) | Chicago, IL | $20/hour | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A DRIVER – $1,500–$1,700/WEEK – $2,500 SIGN-ON BONUS](https://drive-time-transports.breezy.hr/p/1ff6775f6357-cdl-a-driver-1-500-1-700-week---2-500-sign-on-bonus) | Syracuse, NY | $1,500 to $1,700/week | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A DRIVER – $1,500–$1,700/WEEK – $2,500 SIGN-ON BONUS](https://drive-time-transports.breezy.hr/p/5cf2f6b56385-cdl-a-driver-1-500-1-700-week---2-500-sign-on-bonus) | Oswego, NY | $1,500 to $1,700/week | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A DRIVER – $1,500–$1,700/WEEK – $2,500 SIGN-ON BONUS](https://drive-time-transports.breezy.hr/p/07e643d39bba-cdl-a-driver-1-500-1-700-week---2-500-sign-on-bonus) | Liverpool, NY | $1,500 to $1,700/week | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A DRIVER – $1,500–$1,700/WEEK – $2,500 SIGN-ON BONUS](https://drive-time-transports.breezy.hr/p/106b4fdeb72b-cdl-a-driver-1-500-1-700-week---2-500-sign-on-bonus) | Baldwinsville, NY | $1,500 to $1,700/week | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A DRIVER – $1,500–$1,700/WEEK – $2,500 SIGN-ON BONUS](https://drive-time-transports.breezy.hr/p/ed556d8310d2-cdl-a-driver-1-500-1-700-week---2-500-sign-on-bonus) | Cicero, NY | $1,500 to $1,700/week | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A DRIVER – $1,500–$1,700/WEEK – $2,500 SIGN-ON BONUS](https://drive-time-transports.breezy.hr/p/2bb981d0f95f-cdl-a-driver-1-500-1-700-week---2-500-sign-on-bonus) | Newburgh, NY | $1,500 to $1,700/week | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A DRIVER – $1,500–$1,700/WEEK – $2,500 SIGN-ON BONUS](https://drive-time-transports.breezy.hr/p/dbdf72beafe9-cdl-a-driver-1-500-1-700-week---2-500-sign-on-bonus) | Middletown, NY | $1,500 to $1,700/week | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A DRIVER – $1,500–$1,700/WEEK – $2,500 SIGN-ON BONUS](https://drive-time-transports.breezy.hr/p/0fe69b4632d0-cdl-a-driver-1-500-1-700-week---2-500-sign-on-bonus) | Poughkeepsie, NY | $1,500 to $1,700/week | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A DRIVER – $1,500–$1,700/WEEK – $2,500 SIGN-ON BONUS](https://drive-time-transports.breezy.hr/p/3b09360e4cf7-cdl-a-driver-1-500-1-700-week---2-500-sign-on-bonus) | Beacon, NY | $1,500 to $1,700/week | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Driver, Intermodal - home DAILY!](https://drive-time-transports.breezy.hr/p/464c19eea893-cdl-a-driver-intermodal-home-daily) | Albany, NY |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed for Intermodal, home DAILY*!](https://drive-time-transports.breezy.hr/p/44c273fa56a9-cdl-a-drivers-needed-for-intermodal-home-daily) | Sidney, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed for Intermodal, home DAILY*!](https://drive-time-transports.breezy.hr/p/d7fb925ecd95-cdl-a-drivers-needed-for-intermodal-home-daily) | Springfield, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [Experienced CDL-A Driver for a home WEEKLY dedicated account](https://drive-time-transports.breezy.hr/p/b9a46e24b14c-experienced-cdl-a-driver-for-a-home-weekly-dedicated-account) | York, PA |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Driver, DEDICATED, no touch freight, SEMI-LOCAL, great pay!](https://drive-time-transports.breezy.hr/p/d741b3431faa-cdl-a-driver-dedicated-no-touch-freight-semi-local-great-pay) | York, PA |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Driver, Intermodal - home DAILY!](https://drive-time-transports.breezy.hr/p/6b3530f93a31-cdl-a-driver-intermodal-home-daily) | Schenectady, NY |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Driver, Intermodal - home DAILY!](https://drive-time-transports.breezy.hr/p/e42cee6e22be-cdl-a-driver-intermodal-home-daily) | Albany, NY |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Driver, Intermodal - home DAILY!](https://drive-time-transports.breezy.hr/p/313b6ebe7cab-cdl-a-driver-intermodal-home-daily) | Mechanicville, NY |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Truck Driver, home LOCAL, $1.00 CPM](https://drive-time-transports.breezy.hr/p/73b30a77c401-cdl-a-truck-driver-home-local-1-00-cpm) | Martinsburg, WV |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed for Intermodal, home DAILY*!](https://drive-time-transports.breezy.hr/p/47317a0ca79f-cdl-a-drivers-needed-for-intermodal-home-daily) | Delaware, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed for Intermodal, home DAILY*!](https://drive-time-transports.breezy.hr/p/8b057e86998e-cdl-a-drivers-needed-for-intermodal-home-daily) | Circleville, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed for Intermodal, home DAILY*!](https://drive-time-transports.breezy.hr/p/15969da79243-cdl-a-drivers-needed-for-intermodal-home-daily) | Columbus, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed for Intermodal, home DAILY*!](https://drive-time-transports.breezy.hr/p/f0f1a0978f4f-cdl-a-drivers-needed-for-intermodal-home-daily) | Dublin, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed for Intermodal, home DAILY*!](https://drive-time-transports.breezy.hr/p/617dc7452929-cdl-a-drivers-needed-for-intermodal-home-daily) | London, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed for Intermodal, home DAILY*!](https://drive-time-transports.breezy.hr/p/6c657123a789-cdl-a-drivers-needed-for-intermodal-home-daily) | Lancaster, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed for Intermodal, home DAILY*!](https://drive-time-transports.breezy.hr/p/00181f12c849-cdl-a-drivers-needed-for-intermodal-home-daily) | Newark, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Driver, DEDICATED, home WEEKLY - Flatbed experience preferred](https://drive-time-transports.breezy.hr/p/eb6c37057f44-cdl-a-driver-dedicated-home-weekly-flatbed-experience-preferred) | Akron, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Driver, DEDICATED, home WEEKLY - Flatbed experience preferred](https://drive-time-transports.breezy.hr/p/0484174d15c2-cdl-a-driver-dedicated-home-weekly-flatbed-experience-preferred) | youngstown, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Driver, DEDICATED, home WEEKLY - Flatbed experience preferred](https://drive-time-transports.breezy.hr/p/6653cdd95b86-cdl-a-driver-dedicated-home-weekly-flatbed-experience-preferred) | Columbus, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Driver, DEDICATED, home WEEKLY - Flatbed experience preferred](https://drive-time-transports.breezy.hr/p/e1ca5b70590f-cdl-a-driver-dedicated-home-weekly-flatbed-experience-preferred) | Parkersburg, WV |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Driver, DEDICATED, home WEEKLY - Flatbed experience preferred](https://drive-time-transports.breezy.hr/p/498f1cc3fb36-cdl-a-driver-dedicated-home-weekly-flatbed-experience-preferred) | Chillicothe, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Driver, DEDICATED, home WEEKLY - Flatbed experience preferred](https://drive-time-transports.breezy.hr/p/753cadfa2d6d-cdl-a-driver-dedicated-home-weekly-flatbed-experience-preferred) | Canton, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Driver, DEDICATED, home WEEKLY - Flatbed experience preferred](https://drive-time-transports.breezy.hr/p/471bcde39889-cdl-a-driver-dedicated-home-weekly-flatbed-experience-preferred) | McConnelsville, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Driver, DEDICATED, home WEEKLY - Flatbed experience preferred](https://drive-time-transports.breezy.hr/p/69c79690197f-cdl-a-driver-dedicated-home-weekly-flatbed-experience-preferred) | New Philadelphia, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Driver, DEDICATED, home WEEKLY - Flatbed experience preferred](https://drive-time-transports.breezy.hr/p/2ff790f3b6e9-cdl-a-driver-dedicated-home-weekly-flatbed-experience-preferred) | Cambridge, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed URGENTLY for growing Dedicated account, home DAILY! Hazmat required.](https://drive-time-transports.breezy.hr/p/6a3e27be7322-cdl-a-drivers-needed-urgently-for-growing-dedicated-account-home-daily-hazmat-required) | Scottsdale, AZ | $7.25 to $17.25/hour | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed URGENTLY for growing Dedicated account, home DAILY! Hazmat required.](https://drive-time-transports.breezy.hr/p/8dce6f9338ef-cdl-a-drivers-needed-urgently-for-growing-dedicated-account-home-daily-hazmat-required) | Tolleson, AZ | $7.25 to $17.25/hour | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed URGENTLY for growing Intermodal account, home DAILY! Hazmat required.](https://drive-time-transports.breezy.hr/p/180ffee4e0db-cdl-a-drivers-needed-urgently-for-growing-intermodal-account-home-daily-hazmat-required) | Bell Gardens, CA |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Drivers needed for Intermodal, home DAILY*!](https://drive-time-transports.breezy.hr/p/77ac75298926-cdl-a-drivers-needed-for-intermodal-home-daily) | Columbus, OH |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Truck Driver, home *LOCAL, $1.00 CPM](https://drive-time-transports.breezy.hr/p/4297386d6633-cdl-a-truck-driver-home-local-1-00-cpm) | Harrisburg, PA |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Truck Driver, home *LOCAL, $1.00 CPM](https://drive-time-transports.breezy.hr/p/e96a24784a63-cdl-a-truck-driver-home-local-1-00-cpm) | Martinsburg, WV |  | 2026-12-02 |  |
-| Drive Time Transports | [CDL-A Driver, DEDICATED, home WEEKLY (semi-local), good pay!](https://drive-time-transports.breezy.hr/p/e8fc5c19294f-cdl-a-driver-dedicated-home-weekly-semi-local-good-pay) | Salt Lake City, UT |  | 2026-12-02 |  |
-| Drive Time Transports | [EXP CDL-A DRIVER, dedicated, home *DAILY, $101,400 yearly!](https://drive-time-transports.breezy.hr/p/e41e47aa202d-exp-cdl-a-driver-dedicated-home-daily-101-400-yearly) | Shelbyville, IN |  | 2026-12-02 |  |
-| Drive Time Transports | [EXP CDL-A DRIVER, dedicated, home *DAILY, $101,400 yearly!](https://drive-time-transports.breezy.hr/p/0c40f11ccc33-exp-cdl-a-driver-dedicated-home-daily-101-400-yearly) | Fishers, IN |  | 2026-12-02 |  |
-| Drive Time Transports | [EXP CDL-A DRIVER, dedicated, home *DAILY, $101,400 yearly!](https://drive-time-transports.breezy.hr/p/1164995a2f38-exp-cdl-a-driver-dedicated-home-daily-101-400-yearly) | Shelbyville, IN |  | 2026-12-02 |  |
-| Drive Time Transports | [EXP CDL-A DRIVER, dedicated, home *DAILY, $101,400 yearly!](https://drive-time-transports.breezy.hr/p/1136f4c3a892-exp-cdl-a-driver-dedicated-home-daily-101-400-yearly) | Shelbyville, IN |  | 2026-12-02 |  |
-| Drive Time Transports | [Experienced CDL-A Driver for a home WEEKLY dedicated account](https://drive-time-transports.breezy.hr/p/ada17ad34bc7-experienced-cdl-a-driver-for-a-home-weekly-dedicated-account) | Cockeysville, MD |  | 2026-12-02 |  |
-| Drive Time Transports | [Experienced CDL-A Driver for a home WEEKLY dedicated account](https://drive-time-transports.breezy.hr/p/ee2d6b5ddc66-experienced-cdl-a-driver-for-a-home-weekly-dedicated-account) | Mechanicsburg, PA |  | 2026-12-02 |  |
-| Drive Time Transports | [Experienced CDL-A Driver for a home WEEKLY dedicated account](https://drive-time-transports.breezy.hr/p/790c24482ee7-experienced-cdl-a-driver-for-a-home-weekly-dedicated-account) | York, PA |  | 2026-12-02 |  |
