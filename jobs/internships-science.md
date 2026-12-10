@@ -1,11 +1,12 @@
 # Internships and co-ops: Science and research
 
-141 open, newest first (by the date the scraper first saw them), updated 2026-12-09.
+141 open, newest first (by the date the scraper first saw them), updated 2026-12-10.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AbbVie | [2027 Translational Safety Pharmacology New Approach Methodologies (NAMs) Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017350567-2027-translational-safety-pharmacology-new-approach-methodologies-nams-intern) | North Chicago, IL, us |  | 2026-12-10 |  |
 | AbbVie | [2027 Safety Pharmacology Neurobehavioral Intern (Masters)](https://jobs.smartrecruiters.com/AbbVie/3743990017285797-2027-safety-pharmacology-neurobehavioral-intern-masters-) | North Chicago, IL, us |  | 2026-12-08 |  |
 | AbbVie | [2027 Investigative Toxicology Complex In Vitro Models Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017284877-2027-investigative-toxicology-complex-in-vitro-models-intern-phd-) | North Chicago, IL, us |  | 2026-12-08 |  |
 | AbbVie | [2027 Clinical Pharmacology Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017276057-2027-clinical-pharmacology-intern-phd-) | North Chicago, IL, us |  | 2026-12-08 |  |
@@ -94,7 +95,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Syngenta Group | [Digital Genomics Prediction Intern](https://jobs.smartrecruiters.com/SyngentaGroup/744000156883109-digital-genomics-prediction-intern) | Durham, North Carolina, us | $20 to $45/hour | 2026-11-04 |  |
 | Flagship Pioneering Co-Op Program | [Apriori Bio, Inc.: Translational Immunology Co-Op](https://job-boards.greenhouse.io/fspco-op012325/jobs/8882282002) | Cambridge, MA USA | $25 to $35/hour | 2026-11-04 |  |
 | SGS | [Microbiology Intern (8 Month Contract)](https://jobs.smartrecruiters.com/SGS/744000153516116-microbiology-intern-8-month-contract-) | Fairfield, NJ, us | $17/hour | 2026-11-04 |  |
-| Flagship Pioneering Co-Op Program | [Metaphore: Antibody Discovery and Molecular Biology Co-Op](https://job-boards.greenhouse.io/fspco-op012325/jobs/8851766002) | Cambridge, MA USA | $25 to $35/hour | 2026-11-04 |  |
 | Kernal Biologics, Inc. | [Co-op, Synthetic Biology (mRNA Therapeutics)](https://job-boards.greenhouse.io/kernalbio/jobs/8008352003) | Boston, MA (Seaport) | $20 to $25/hour | 2026-11-04 |  |
 | Flagship Pioneering Co-Op Program | [Flagship Labs 117: Generative Chemistry Co-Op](https://job-boards.greenhouse.io/fspco-op012325/jobs/8845062002) | Cambridge, MA USA | $25 to $35/hour | 2026-11-04 |  |
 | Ginkgo Bioworks Inc. | [Automation Scientist Graduate Intern, RAC Operations](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5249264007) | Boston, Massachusetts | $37,700 to $53,500 | 2026-11-04 |  |

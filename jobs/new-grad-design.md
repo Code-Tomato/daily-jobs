@@ -1,11 +1,17 @@
 # New grad and entry level: Design and creative
 
-188 open, newest first (by the date the scraper first saw them), updated 2026-12-09.
+194 open, newest first (by the date the scraper first saw them), updated 2026-12-10.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| JCC Greater Boston | [Photographer, Camp Kaleidoscope, Summer Day Camp 2027](https://apply.workable.com/j/BF6AB22070) | Newton, Massachusetts, United States | $18/hour | 2026-12-10 |  |
+| JCC Greater Boston | [Photographer, School Break Camps](https://apply.workable.com/j/217C2FA988) | Newton, Massachusetts, United States | $18/hour | 2026-12-10 |  |
+| JCC Greater Boston | [Videographer, Camp Kaleidoscope, Summer Day Camp 2027](https://apply.workable.com/j/948BFE85BC) | Newton, Massachusetts, United States | $20/hour | 2026-12-10 |  |
+| Fanatics Collectibles | [Junior Packaging Designer](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4528562009) | New York, NY, United States | $58,000 to $70,000 | 2026-12-10 |  |
+| Fanatics Commerce | [Headwear Graphic Designer I](https://job-boards.greenhouse.io/fanaticscommerce/jobs/4480419009) | Tampa, FL, United States |  | 2026-12-10 |  |
+| Allied Maker | [Junior Interior Designer](https://job-boards.greenhouse.io/alliedmaker/jobs/4376551009) | Glen Cove, New York | $75,000 to $85,000 | 2026-12-10 |  |
 | Bohler | [Landscape Designer](https://jobs.gem.com/bohler-/am9icG9zdDp-ICFxDHcFG5XNX_f52uYc) | CT - West Hartford |  | 2026-12-09 | no visa sponsorship, US citizens/persons only |
 | Chariot | [Designer](https://jobs.ashbyhq.com/chariot/6ed346dc-c94b-4749-b166-38b868fee7ec) | New York City |  | 2026-12-09 |  |
 | McCall-Thomas Engineering | [Field Designer I](https://mctengineering.bamboohr.com/careers/313) | Orangeburg, South Carolina, United States |  | 2026-12-09 | no visa sponsorship |
@@ -80,9 +86,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | RTM Business Group | [Junior Producer](https://apply.workable.com/j/C95C318714) | Georgia, United States (hybrid) | $50,000 to $70,000 | 2026-11-07 |  |
 | F. Schumacher & Co. | [Junior Graphic Designer](https://job-boards.greenhouse.io/fschumacherco/jobs/5474520008) | New York, NY | $55,000 to $60,000 | 2026-11-06 |  |
 | ConsumerAffairs | [Video Producer](https://apply.workable.com/j/45BACC36FD) | Tulsa, Oklahoma, United States |  | 2026-11-06 |  |
-| JCC Greater Boston | [Photographer, Camp Kaleidoscope, Summer Day Camp](https://apply.workable.com/j/6E3AF45FD6) | Newton, Massachusetts, United States | $18/hour | 2026-11-06 |  |
-| JCC Greater Boston | [Videographer, Camp Kaleidoscope, Summer Day Camp](https://apply.workable.com/j/28EEDAEC3D) | Newton, Massachusetts, United States | $20/hour | 2026-11-06 |  |
-| JCC Greater Boston | [Photographer, School Break Camps](https://apply.workable.com/j/1DCA2B10BE) | Newton, Massachusetts, United States | $18/hour | 2026-11-06 |  |
+| JCC Greater Boston | [2026 Photographer, Camp Kaleidoscope, Summer Day Camp](https://apply.workable.com/j/6E3AF45FD6) | Newton, Massachusetts, United States | $18/hour | 2026-11-06 |  |
+| JCC Greater Boston | [2026 Videographer, Camp Kaleidoscope, Summer Day Camp](https://apply.workable.com/j/28EEDAEC3D) | Newton, Massachusetts, United States | $20/hour | 2026-11-06 |  |
+| JCC Greater Boston | [2026 Photographer, School Break Camps](https://apply.workable.com/j/1DCA2B10BE) | Newton, Massachusetts, United States | $18/hour | 2026-11-06 |  |
 | Airrack | [Junior Producer](https://apply.workable.com/j/BE04CD0080) | Los Angeles, California, United States |  | 2026-11-06 |  |
 | ARC'TERYX | [Colour Designer 1, Footwear](https://jobs.lever.co/arcteryx.com/d13eb8f4-c1a1-42a5-b27c-6326ac92a8a5) | Portland, Oregon | $70,000 to $92,000 | 2026-11-05 |  |
 | Lasko Products | [Industrial Designer I](https://job-boards.greenhouse.io/laskoproducts/jobs/5272267007) | West Chester, PA |  | 2026-11-05 |  |

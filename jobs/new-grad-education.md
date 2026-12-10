@@ -1,11 +1,24 @@
 # New grad and entry level: Education
 
-379 open, newest first (by the date the scraper first saw them), updated 2026-12-09.
+387 open, newest first (by the date the scraper first saw them), updated 2026-12-10.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of New York | [Librarian](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017361551-librarian) | New York City, NY, us |  | 2026-12-10 |  |
+| Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/f95e0e7fd2e8-after-school-educator) | Niles, IL | $20/hour | 2026-12-10 |  |
+| Henry Ford Health | [Unit Educator - MPCU - 40 Hours - Days](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017351916-unit-educator-mpcu-40-hours-days-) | West Bloomfield, MI, us |  | 2026-12-10 |  |
+| Inspira Education | [DAT Tutor](https://job-boards.greenhouse.io/inspiraeducation/jobs/5506856008) | Remote, United States |  | 2026-12-10 |  |
+| International SOS Government Medical Services | [Registered Yoga Teacher (RYT)](https://jobs.smartrecruiters.com/InternationalSOSGovernmentMedicalServices/744000166279058-registered-yoga-teacher-ryt-) | Portsmouth, VA, us |  | 2026-12-10 | US citizens/persons only |
+| KIPP | [KIPP - Instructional Aide/After School Instructor - K-8 (27-28 SY)](https://jobs.smartrecruiters.com/KIPP/744000166299409-kipp-instructional-aide-after-school-instructor-k-8-27-28-sy-) | Stockton, CA, us | $20 to $24/hour | 2026-12-10 |  |
+| KIPP | [KIPP - After School Program Instructor (Part Time) - K-8 - Elementary/Middle School](https://jobs.smartrecruiters.com/KIPP/744000166291393-kipp-after-school-program-instructor-part-time-k-8-elementary-middle-school-) | Stockton, CA, us | $20 to $23/hour | 2026-12-10 |  |
+| KIPP | [Middle School Computer Science Teacher (Immediate)](https://jobs.smartrecruiters.com/KIPP/744000166258599-middle-school-computer-science-teacher-immediate-) | Nashville, TN, us |  | 2026-12-10 |  |
+| Texas Health Resources | [Admissions Specialist I](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013095&lang=en) | Fort Worth |  | 2026-12-10 |  |
+| UCAR / NCAR | [UCAR Center for Science Education Program Specialist I](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/UCAR-Center-for-Science-Education-Program-Specialist-I_REQ-2026-269-2) | Boulder, CO | $26.33 to $32.91/hour | 2026-12-10 | no visa sponsorship |
+| Magical Beginnings | [Preschool Teacher- PAID WINTER BREAK](https://jobs.lever.co/magicalbeginningslc/76e049b8-3e19-4fb5-ab28-98351bedf111) | Leominster, MA |  | 2026-12-10 |  |
+| YMCA of Greater Boston | [Group Exercise Instructor - GEX](https://ymcaboston.pinpointhq.com/en/postings/5bcf271d-ee52-45be-aff0-d906311368f0) | Reading, MA |  | 2026-12-10 |  |
+| YMCA of Greater Boston | [Group Exercise Instructor - Cycle](https://ymcaboston.pinpointhq.com/en/postings/b17a0d62-0ee1-487d-b14d-8a53ac4008b9) | West Roxbury, MA |  | 2026-12-10 |  |
 | City of New York | [Librarian](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017332576-librarian) | New York City, NY, us |  | 2026-12-09 |  |
 | Apollo After School | [After School Educator - Mendham, NJ](https://apollo-after-school.breezy.hr/p/0a69ba4c08e0-after-school-educator-mendham-nj) | Randolph, NJ | $21/hour | 2026-12-09 |  |
 | Covista | [Primary Care of the Childbearing and Childrearing Family Practicum - Part-time Faculty](https://jobs.smartrecruiters.com/Covista/744000166004489-primary-care-of-the-childbearing-and-childrearing-family-practicum-part-time-faculty) | Remote, REMOTE, us |  | 2026-12-09 |  |
@@ -35,14 +48,13 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | UTRGV | [EARLY CHILDHOOD SPECIALIST](https://careers.utrgv.edu/postings/53289) | Edinburg, Texas |  | 2026-12-04 |  |
 | CompTech Computer Technologies | [Technical Order (TO) Librarian](https://job-boards.greenhouse.io/comptechcomputertechnologies/jobs/5501940008) | Warner Robins, GA |  | 2026-12-04 | clearance |
 | Southeast Alabama Regional Planning and Development Commission | [Teacher - Head Start](https://searpdc.bamboohr.com/careers/45) | Andalusia, Alabama, United States |  | 2026-12-04 |  |
-| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223838003) | Shallotte, North Carolina, United States | $14 to $144/hour | 2026-12-04 |  |
-| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223840003) | Southport, North Carolina, United States | $14 to $144/hour | 2026-12-04 |  |
-| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223834003) | Wilmington, North Carolina, United States | $14 to $144/hour | 2026-12-04 |  |
 | Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223839003) | Leland, North Carolina, United States | $14 to $144/hour | 2026-12-04 |  |
+| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223840003) | Southport, North Carolina, United States | $14 to $144/hour | 2026-12-04 |  |
+| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223838003) | Shallotte, North Carolina, United States | $14 to $144/hour | 2026-12-04 |  |
+| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223834003) | Wilmington, North Carolina, United States | $14 to $144/hour | 2026-12-04 |  |
 | BCRC | [Special Education Transition & Employment Specialist (Job Coach) for youth and adults](https://bcrc.bamboohr.com/careers/52) | Beaver, Pennsylvania, United States |  | 2026-12-04 |  |
 | Mission Bit | [Workshop Instructor](https://apply.workable.com/j/3F50E47925) | San Francisco, California, United States | $30/hour | 2026-12-04 |  |
 | Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/5d2a009732a3-after-school-educator) | Mendham, NJ | $21/hour | 2026-12-03 |  |
-| Inspira Education | [DAT Tutor](https://job-boards.greenhouse.io/inspiraeducation/jobs/5499659008) | Remote, United States |  | 2026-12-03 |  |
 | Senior Resource Group, LLC | [Fitness Instructor - The Village at Sherman Oaks](https://jobs.smartrecruiters.com/SeniorResourceGroupLLC/744000164867530-fitness-instructor-the-village-at-sherman-oaks) | Los Angeles, CA, us |  | 2026-12-03 |  |
 | Texas Health Resources | [Admissions Specialist-Full-Time Night's](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012822&lang=en) | Fort Worth |  | 2026-12-03 |  |
 | Magical Beginnings | [Preschool Teacher- PAID WINTER BREAK](https://jobs.lever.co/magicalbeginningslc/77848195-778b-4d55-9630-84ce1421fedc) | Kingston, MA |  | 2026-12-03 |  |
@@ -59,7 +71,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Texas Children's Hospital | [Diabetes Educator II PT/PD](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/428998) | Houston, TX, United States |  | 2026-11-26 |  |
 | Apollo After School | [Substitute Educator (After care/ morning care)](https://apollo-after-school.breezy.hr/p/e87108ca12c6-substitute-educator-after-care-morning-care) | Beachwood, OH | $20/hour | 2026-11-26 |  |
 | Avid4 Adventure | [Colorado Expedition Camp Instructor](https://jobs.ashbyhq.com/avid4/1287cd4c-297d-47d5-8899-8406bcbfa48a) | Colorado Expeditions | $612 to $734.40/week | 2026-11-26 |  |
-| Green Tree School & Services | [1:1 Support](https://jobs.ashbyhq.com/Green-Tree-School-and-Services/afac86cb-debe-4663-94cc-6d4acb9d45f9) | Philadelphia, PA |  | 2026-11-26 |  |
 | Western Camps, Inc. | [Experienced Horseback Rider - Wrangler / Trail Guide (Part-Time)](https://ats.rippling.com/western-camps-inc/jobs/3dc87de2-b203-4b36-860d-ac11a56d821d) | Sanger, CA | $16.90 to $18.50/hour | 2026-11-26 |  |
 | A Bright Beginning Childcare | [Floater Teacher](https://job-boards.greenhouse.io/abrightbeginnings/jobs/5308708007) | 216 E 90th Dr., Merrillville, IN 46410 |  | 2026-11-25 |  |
 | Texas A&M University | [Library Specialist I](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Library-Specialist-I_R-097432-1) | College Station, TX | $15.85/hour | 2026-11-25 |  |
@@ -189,12 +200,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Magical Beginnings | [Preschool Teacher - Paid Winter Break](https://jobs.lever.co/magicalbeginningslc/3ca771f3-ad7d-4b3b-a48b-cbbac5de0c77) | Bellingham, MA |  | 2026-11-05 |  |
 | DREAM | [[Immediate Start] Recess Coach - East Harlem Elementary and Middle School](https://jobs.lever.co/wearedream/27b34abb-26da-4fa6-b786-0776224b93f7) | New York, NY - Multi-Site | $17.50 to $18/hour | 2026-11-05 |  |
 | Faith Life Church | [Music Teacher (part time)](https://faithlife.bamboohr.com/careers/130) | Powell, Ohio, United States |  | 2026-11-05 |  |
-| Lansing School District | [Everett Junior Varsity Girls Volleyball Coach](https://jobs.lever.co/lansingschools/9e2d80a5-77ce-494f-a3f4-19176734c1ac) | Lansing, MI |  | 2026-11-05 |  |
 | Yu Ming Charter School | [[2026-2027] School Custodian](https://yumingcharterschool.bamboohr.com/careers/251) | Oakland, California, United States | $23 to $28/hour | 2026-11-05 |  |
 | Ilisagvik College | [Adjunct Instructor (CDL/HEO)](https://ilisagvik.bamboohr.com/careers/337) | Utqiaġvik, Alaska, United States |  | 2026-11-05 |  |
 | Colusa Indian Community Council | [Tutor (Educational Liaison)](https://colusa.bamboohr.com/careers/175) | Colusa, California, United States |  | 2026-11-05 |  |
 | Magical Beginnings | [Toddler Teacher- PAID WINTER BREAK](https://jobs.lever.co/magicalbeginningslc/90acc833-2fc6-4ed1-9bf0-486a3860e92a) | Middleton, MA |  | 2026-11-05 |  |
-| Lansing School District | [Junior Varsity Boys Basketball Coach](https://jobs.lever.co/lansingschools/cb0fea30-4a47-4eb1-9605-a9f0483544ab) | Lansing, MI |  | 2026-11-05 |  |
 | French American School of Denver | [French Immersion Classroom Teacher Pool (K-5)](https://fasdenver.bamboohr.com/careers/30) | Denver, Colorado, United States |  | 2026-11-05 |  |
 | Pacific College | [MSN-FNP Adjunct Faculty](https://pacific.bamboohr.com/careers/89) | Costa Mesa, California, United States |  | 2026-11-05 |  |
 | Saginaw Intermediate School District | [Special Education Teacher - Autism Spectrum Disorder (ASD), Post-Secondary - Millet](https://sisd.bamboohr.com/careers/70) | Saginaw, Michigan, United States |  | 2026-11-05 |  |
@@ -206,7 +215,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Rocketship Public Schools | [Elementary Teacher](https://jobs.lever.co/rocketship/21858cee-837a-42c5-b1b0-b3c8e7ee7ff7) | Milwaukee, WI | $54,827 to $79,534 | 2026-11-05 |  |
 | Greenwood Christian Academy | [School Bus Driver](https://gcak12.bamboohr.com/careers/197) | Greenwood, Indiana, United States |  | 2026-11-05 |  |
 | College Admissions Made Possible 2.0 | [USC GEAR UP Tutor](https://campcollege2.bamboohr.com/careers/43) | Columbia, South Carolina, United States | $30 to $40/hour | 2026-11-05 |  |
-| Lansing School District | [Junior J-Dubbs Middle School Football Coach](https://jobs.lever.co/lansingschools/89fb8f97-5f14-41d6-a517-c155dae9756e) | Lansing, MI |  | 2026-11-05 |  |
 | Khan Lab School | [Prospective Lower School Applicants (Grades TK-5)](https://khanlabschool.bamboohr.com/careers/149) | Palo Alto, California, United States | $85,000 to $114,000 | 2026-11-05 |  |
 | Hope Center for Children | [Relief Family Teacher (PRN) Direct Care](https://hopecfc.bamboohr.com/careers/64) | Spartanburg, South Carolina, United States |  | 2026-11-05 |  |
 | LanguageBird | [Online Greek Instructor (Remote)](https://languagebird.bamboohr.com/careers/38) | Los Angeles, California, United States (Remote) |  | 2026-11-05 | no visa sponsorship |

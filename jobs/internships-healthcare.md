@@ -1,11 +1,25 @@
 # Internships and co-ops: Healthcare
 
-3,153 open, newest first (by the date the scraper first saw them), updated 2026-12-09. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,163 open, newest first (by the date the scraper first saw them), updated 2026-12-10. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| DNV | [Global Marketing Intern, Healthcare](https://ecyq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8139) | Houston, TX, United States |  | 2026-12-10 | no visa sponsorship |
+| Colorado Legal Services | [Summer Law Student Internship – Low Income Taxpayer Clinic](https://coloradolegalservices.bamboohr.com/careers/179) · Summer | Denver, Colorado, United States |  | 2026-12-10 |  |
+| CommonSpirit Health (St. Luke's Health) | [Nursing Student Extern](https://www.commonspirit.careers/job/westminster/nursing-student-extern/35300/104401096256) | Westminster, CO |  | 2026-12-10 |  |
+| Henry Ford Health | [Intern-Clinical - Physician Support](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017347966-intern-clinical-physician-support-) | Troy, MI, us |  | 2026-12-10 |  |
+| ICF | [2027 Summer Intern, Program Operations (MD; VA)](https://careers.icf.com/us/en/job/R2603469) · Summer 2027 | Reston, Virginia, United States of America | $23/hour | 2026-12-10 | no visa sponsorship |
+| The Wonderful Company | [Wonderful Scholar Summer Internship, Family Wellness](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166301733-wonderful-scholar-summer-internship-family-wellness) · Summer | Lost Hills, CA, us | $23/hour | 2026-12-10 |  |
+| West Cancer Center | [Chemotherapy Prep Technician Apprentice - Full Time - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8979832002) | Germantown, TN |  | 2026-12-10 |  |
+| Revance | [Medical Affairs Operations Intern](http://www.revance.com/careers/job-listings/?gh_jid=8962981002) · Spring 2027 | Remote |  | 2026-12-10 |  |
+| Veterinary Emergency Group (VEG) | [Veterinary Technician Student Externship - Columbia, MD](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/5712276004?gh_jid=5712276004) | Elkridge, Maryland, United States |  | 2026-12-10 |  |
+| Compass Health Center | [Art Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/6287012003) | Northbrook, Illinois, United States |  | 2026-12-10 |  |
+| Compass Health Center | [Family Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/5851748003) | Oak Brook, Illinois, United States |  | 2026-12-10 |  |
+| Compass Health Center | [Group Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/4846363003) | Oak Brook, Illinois, United States |  | 2026-12-10 |  |
+| Compass Health Center | [Group Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/4844423003) | Chicago, Illinois, United States |  | 2026-12-10 |  |
+| Compass Health Center | [Group Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/4844469003) | Northbrook, Illinois, United States |  | 2026-12-10 |  |
 | AbbVie | [2027 Health Economics and Outcomes Research (HEOR) Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017329316-2027-health-economics-and-outcomes-research-heor-intern-phd-) | Mettawa, IL, us |  | 2026-12-09 |  |
 | AbbVie | [2027 Clinical Supply Project Management Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017319566-2027-clinical-supply-project-management-intern) | North Chicago, IL, us |  | 2026-12-09 |  |
 | AbbVie | [2027 Medical Device & Combination Product Quality Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017314926-2027-medical-device-combination-product-quality-intern) | North Chicago, IL, us |  | 2026-12-09 |  |
@@ -742,17 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105432) | 170 EAST MAIN ST, Geneva, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105167) | 1255 NE JENSEN BEACH BLVD, Jensen Beach, Florida,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105856) | 8910 E. BROAD ST., Pataskala, Ohio,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105669) | 32 S. COURT ST., Athens, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105662) | 111 W CHERRY ST, Sunbury, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105622) | 221 CROSSINGS MALL RD, Elkview, West Virginia,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105959) | 137 MCMAHAN BLVD., Marion, Ohio,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105956) | 535 DELAWARE AVE, Marion, Ohio,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105936) | 797 W. COSHOCTON ST., Johnstown, Ohio,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105148) | 8800 SE BRIDGE RD/PO BOX 371, Hobe Sound, Florida,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105753) | 72 WHITEWATER AVE., Fayetteville, West Virginia,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105957) | 200 E. BROADWAY, Granville, Ohio,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105633) | 251 E BROADWAY, New Lexington, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105369) | 700 WEST WISCONSIN AVE., Appleton, Wisconsin,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105183) | 11586 US HWY 1, Palm Beach Gardens, Florida,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105214) | 2480 PGA BLVD, Palm Beach Gardens, Florida,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105190) | 4465 NORTHLAKE BLVD, Palm Beach Gardens, Florida,United States | $20 to $23.75/hour | 2026-11-16 |  |

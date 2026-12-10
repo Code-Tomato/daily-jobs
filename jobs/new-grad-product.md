@@ -1,11 +1,14 @@
 # New grad and entry level: Product, program and project management
 
-278 open, newest first (by the date the scraper first saw them), updated 2026-12-09.
+273 open, newest first (by the date the scraper first saw them), updated 2026-12-10.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Google | [Technical Program Manager, Data Center, Risk and Compliance, CSRM](https://www.google.com/about/careers/applications/jobs/results/123380298548159174) | Moncks Corner, SC, USA | $116,000 to $165,000 | 2026-12-10 |  |
+| Group O | [Technical Project Manager](https://groupo.pinpointhq.com/en/postings/dc786d6d-520a-434a-8a74-d937d8154a6e) | Los Angeles, California (Remote) |  | 2026-12-10 |  |
+| Siemens Energy | [Project Manager for Turbomachinery Repairs](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Project-Manager-for-Turbomachinery-Repairs/308944) | Horsham, Pennsylvania, United States |  | 2026-12-10 |  |
 | Navy Federal Credit Union | [Associate Project Manager](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34839) | Pensacola, FL, United States |  | 2026-12-09 |  |
 | Paychex | [Client Migration Project Manager](https://careers.paychex.com/careers-home/jobs/52813) | May reside in any Paychex location, United States | $59,669.90 to $93,766.99 | 2026-12-09 |  |
 | REXEL | [Project Manager](https://jobs.smartrecruiters.com/REXEL1/744000165998223-project-manager) | Pasadena, TX, us |  | 2026-12-09 |  |
@@ -139,11 +142,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016455616-project-manager) | New York City, NY, us |  | 2026-11-04 |  |
 | AECOM | [Entry-Level Deputy Project Manager](https://jobs.smartrecruiters.com/AECOM2/744000157843708-entry-level-deputy-project-manager) | Philadelphia, PA, us |  | 2026-11-04 | no visa sponsorship |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464240008) | Olathe KS |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464242008) | Omaha NE |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464243008) | Port St. Lucie FL |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464229008) | Nashville TN |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464244008) | Atlanta GA |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464242008) | Omaha NE |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464229008) | Nashville TN |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
 | iCapital | [Product Manager - Analyst / Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8907186002) | Colorado Springs, Colorado, United States | $60,000 to $90,000 | 2026-11-04 |  |
 | Pleasant Valley Corporation | [Project Manager, Parking Lot Solutions](https://pleasant-valley-corporation.breezy.hr/p/ed5f415fafa0-project-manager-parking-lot-solutions) | Medina, OH |  | 2026-11-04 |  |
 | REI Engineers | [Project Manager- Building Enclosure](https://rei.bamboohr.com/careers/83) | Raleigh, North Carolina, United States |  | 2026-11-04 |  |
@@ -157,12 +160,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Verse | [Product Manager, Fleet Telemetry, Controls & Optimization](https://job-boards.greenhouse.io/verse/jobs/5448559008) | San Francisco, CA | $130,000 to $200,000 | 2026-11-04 |  |
 | Guidepoint | [Associate Project Manager](https://job-boards.greenhouse.io/guidepoint/jobs/8836428002) | Phoenix, Arizona, United States (hybrid) | $65,000 | 2026-11-04 |  |
 | IXL Learning | [Associate Product Manager, New Grad](https://www.ixl.com/company/jobs?gh_jid=8862211002) | San Mateo, CA |  | 2026-11-04 |  |
-| The Quality Group | [Product Owner (gn) – Product Data Flow](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/4999362101) | Hamburg (hybrid) |  | 2026-11-04 |  |
-| The Quality Group | [Product Owner (gn) - Product Data & Integration](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/4999359101) | Hamburg (hybrid) |  | 2026-11-04 |  |
-| The Quality Group | [Product Owner (gn) – Product Master Data](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/4999363101) | Hamburg (hybrid) |  | 2026-11-04 |  |
-| The Quality Group GmbH | [Product Owner (gn) – Product Data Flow](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/4999360101) | Hamburg (hybrid) |  | 2026-11-04 |  |
-| The Quality Group GmbH | [Product Owner (gn) - Product Data & Integration](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/4999327101) | Hamburg (hybrid) |  | 2026-11-04 |  |
-| The Quality Group GmbH | [Product Owner (gn) – Product Master Data](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/4999361101) | Hamburg (hybrid) |  | 2026-11-04 |  |
 | ARCO Companies | [Project Manager (New Grad 2026)](https://job-boards.greenhouse.io/arco/jobs/4434892009) | Fort Myers, FL, US |  | 2026-11-04 |  |
 | ARCO/Murray Construction Company | [Project Manager (New Grad 2026)](https://job-boards.greenhouse.io/amcc/jobs/4434957009) | Fort Myers, FL, US |  | 2026-11-04 |  |
 | Equus | [Program Manager, Supportive Services](https://jobs.smartrecruiters.com/Equus/744000153829979-program-manager-supportive-services-) | Providence, RI, us |  | 2026-11-04 |  |
@@ -182,11 +179,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Construction Resources | [Associate Project Manager, Sales](https://job-boards.greenhouse.io/constructionresources/jobs/5391838008) | 9735 Patriot Blvd, North Charleston, SC, 29456 |  | 2026-11-04 |  |
 | iCapital | [Product Manager - Analyst / Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8738666002) | Salt Lake City, Utah, United States | $60,000 to $90,000 | 2026-11-04 |  |
 | Fortuna Health | [Product Operations Associate](https://jobs.ashbyhq.com/fortuna-health/aa48c14b-e38e-4f27-84ef-a6b032bb9b60) | New York, NY |  | 2026-11-04 |  |
-| Voyager Technologies, Inc. | [Project Manager](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4342333009) | Webster, TX; (hybrid) |  | 2026-11-04 | US citizens/persons only, clearance |
 | GITAI | [Mission Manager](https://job-boards.greenhouse.io/gitai/jobs/5376000008) | Los Angeles, California, United States | $140,000 to $185,000 | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | Shorr Packaging | [Project Manager - National Accounts](https://jobs.gem.com/shorr-careers/am9icG9zdDpSWnHzx90XB8O3VtEVLd-s) | Cincinnati, OH |  | 2026-11-04 |  |
 | Volexity | [Associate Product Manager](https://job-boards.greenhouse.io/volexity/jobs/4323110009) | Silver Spring, MD |  | 2026-11-04 |  |
-| US Conec, Ltd. | [Associate Product Manager](https://job-boards.greenhouse.io/usconec/jobs/4314187009) | Hickory, North Carolina, United States |  | 2026-11-04 |  |
 | GW&K Investment Management, LLC | [Associate Product Manager](https://job-boards.greenhouse.io/gwkinvestmentmanagementllc/jobs/4709432005) | Boston, MA (hybrid) | $105,000 to $120,000 | 2026-11-04 |  |
 | Refined Gardens | [Junior Landscape Design Project Manager](https://refinedgardens.bamboohr.com/careers/45) | Tempe, Arizona, United States |  | 2026-11-04 |  |
 | Jobs for Humanity | [Project Manager (Remote)](https://jobs.smartrecruiters.com/JobsForHumanity/744000130568839-project-manager-remote-) | Grand Rapids, MI, us (remote) |  | 2026-11-04 |  |

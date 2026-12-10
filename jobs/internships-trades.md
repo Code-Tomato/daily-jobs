@@ -1,11 +1,18 @@
 # Internships and co-ops: Skilled trades, service and retail
 
-625 open, newest first (by the date the scraper first saw them), updated 2026-12-09.
+629 open, newest first (by the date the scraper first saw them), updated 2026-12-10.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| CenterPoint Energy | [LCL227 Service Apprentice - Cypress](https://careers.centerpointenergy.com/job/Cypress-LCL227-Service-Apprentice-Cypress-TX-77429/1457570300/) | Cypress, TX, US |  | 2026-12-10 |  |
+| Kroger | [Summer 2027 Store Management/Leadership Essentials Intern - King Soopers](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/258953) · Summer 2027 | Denver, CO, United States |  | 2026-12-10 |  |
+| Avanath | [Maintenance Apprentice - The Terraces](https://job-boards.greenhouse.io/communitymanager/jobs/5321632007) | Escondido, California, United States | $19 to $21/hour | 2026-12-10 |  |
+| Service Champions | [Plumbing Installer Apprentice](https://job-boards.greenhouse.io/servicechampions/jobs/5506733008) | Brea, California, United States | $50,000 to $80,000 | 2026-12-10 |  |
+| Twelve NYC | [Product Intern, Retail Kitting](https://twelvenyc.bamboohr.com/careers/205) | Brooklyn, New York, United States | $22/hour | 2026-12-10 |  |
+| Loenbro | [Apprentice Electrician](https://job-boards.greenhouse.io/loenbro/jobs/4488490009) | Afton, TX |  | 2026-12-10 |  |
+| Bell Brothers | [Plumbing Install Apprentice](https://job-boards.greenhouse.io/bellbros/jobs/5455249008) | Hayward, CA | $45,000 to $65,000 | 2026-12-10 |  |
 | Black & Veatch | [4694 - Laborer Apprentice 4 (Solar)](https://careers.bv.com/OCI/job/Lake-Cormorant-4694-Laborer-Apprentice-4-%28Solar%29-MS-38641/1464344133/) | Lake Cormorant, MS, US |  | 2026-12-09 |  |
 | Chipotle | [Apprentice Hourly](https://chipotle.wd5.myworkdayjobs.com/ChipotleCareers/job/3934---Valrico/Apprentice-Hourly_JR-2026-01525201) | 3934 - Valrico |  | 2026-12-09 |  |
 | Chipotle | [Apprentice Hourly](https://chipotle.wd5.myworkdayjobs.com/ChipotleCareers/job/5538---Gibsonton-Dr/Apprentice-Hourly_JR-2026-01525175) | 5538 - Gibsonton Dr. |  | 2026-12-09 |  |
@@ -20,7 +27,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Oncor | [Apprentice 4 through Journeyman Lineman](https://recruiting2.ultipro.com/ONC1003OEDC/JobBoard/de43ded3-2d19-4562-a2bc-bc2c9b595f44/OpportunityDetail?opportunityId=b75ded43-0e0d-4bcb-81e4-02c77616fe75) | Big Spring, TX, USA |  | 2026-12-08 |  |
 | WM (Waste Management) | [Apprentice Truck Driver No CDL or experience required! Home daily, PTO and 401k](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356872) | Sheboygan, WI, United States |  | 2026-12-08 |  |
 | fairlife | [Engineering Utilities Intern (Summer 2027)](https://job-boards.greenhouse.io/fairlife/jobs/5231477007) · Summer 2027 | Goodyear, Arizona, United States | $28/hour | 2026-12-08 |  |
-| Holder Construction | [Laborer Intern (Hourly)](https://job-boards.greenhouse.io/holderconstruction/jobs/4299423009) | Atlanta, Ga |  | 2026-12-08 | no visa sponsorship |
 | Backbone Fiber | [Apprentice Install Technician](https://backbonefiber.bamboohr.com/careers/47) | Berthoud, Colorado, United States |  | 2026-12-07 |  |
 | FSS Technologies | [Apprentice Inspector (Fire Alarm & Sprinkler)](https://fsstechnologies.bamboohr.com/careers/224) | Waukegan, Illinois, United States (Remote) | $20 to $25/hour | 2026-12-07 |  |
 | FSS Technologies | [Apprentice Inspector (Fire Alarm & Sprinkler)](https://fsstechnologies.bamboohr.com/careers/225) | Lake Zurich, Illinois, United States (Remote) | $20 to $25/hour | 2026-12-07 |  |
@@ -69,7 +75,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Network Right | [Intern (IT) - SF](https://jobs.ashbyhq.com/networkright/0411bbba-ff94-4f2d-b442-7124ca5ff3e6) | San Francisco Office | $20/hour | 2026-12-02 |  |
 | Skilled Trades Partners | [Licensed Sheet Metal Mechanics/Apprentices](https://skilled-trades-partners.breezy.hr/p/09659499bd1c-licensed-sheet-metal-mechanics-apprentices) | Fall River, MA | $20 to $40/hour | 2026-12-02 |  |
 | Sonic Automotive | [Apprentice Technician - Jaguar Land Rover Houston Central](https://jobs.smartrecruiters.com/SonicAutomotive/744000164622339-apprentice-technician-jaguar-land-rover-houston-central) | Houston, TX, us | $20 to $24/hour | 2026-12-02 |  |
-| Kelso Building Services | [Apprentice Electrician - BAS Installations](https://kelsobuildingservices.com/careers/?gh_jid=5494734008) | Salt Lake City, UT | $35/hour | 2026-12-02 |  |
 | Hearst | [Apprentice Pressperson](https://job-boards.greenhouse.io/hearst/jobs/4466326009) | Albany, NY, United States | $22.43/hour | 2026-12-02 | no visa sponsorship |
 | Entergy | [Substation Apprentice 2nd Year - Technician](https://jobs.entergy.com/job/Conroe-Substation-Apprentice-2nd-Year-Technician-Texa/1453804300/) | Conroe, Texas, United States |  | 2026-12-02 | no visa sponsorship |
 | Entergy | [Apprentice 3rd Step - Journeyman Lineman](https://jobs.entergy.com/job/Winnie-Apprentice-3rd-Step-Journeyman-Lineman-Texa/1453824000/) | Winnie, Texas, United States |  | 2026-12-02 | no visa sponsorship |
@@ -154,7 +159,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Re:Build Manufacturing | [Apprentice Electrician](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4754366005) | Rochester, NY | $17 to $25.54/hour | 2026-11-20 |  |
 | Re:Build Manufacturing | [Apprentice Millwright](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4754370005) | Rochester, NY | $17 to $25.54/hour | 2026-11-20 |  |
 | Xcel Energy | [ERC Tester Apprentice - Maple Grove, MN](https://xcelenergy.wd1.myworkdayjobs.com/External/job/Maple-Grove-MN-55369/ERC-Tester-Apprentice---Maple-Grove--MN_JR116899-2) | Maple Grove, MN, 55369 | $37.66 to $59.62/hour | 2026-11-20 |  |
-| Aeriz | [Plumber Apprentice- 2nd Shift](https://aeriz.pinpointhq.com/en/postings/238166b1-5377-4b63-8763-e721bcc5c82d) | Riverbank, California |  | 2026-11-20 |  |
 | HP Hood | [Food Safety & Quality 2027 Intern/Co-Op](https://job-boards.greenhouse.io/hoodhp/jobs/5474617008) | Wilmington, MA | $27/hour | 2026-11-19 |  |
 | Longshot | [Technician Internship](https://ats.rippling.com/longshot/jobs/6b4b0ac5-2a97-4dea-97b5-bac36965d82d) | Alameda, CA | $20 to $25/hour | 2026-11-19 | US citizens/persons only |
 | PGTEK | [SkillBridge Internship - Service Delivery Engineer](https://apply.workable.com/j/95AF9B1C2C) | Boston, Massachusetts, United States |  | 2026-11-19 |  |
@@ -366,8 +370,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Murgado Automotive Group | [Apprentice / Express Technician - Audi Stuart!](https://jobs.lever.co/murgadoautomotive/02aad680-5d20-4a27-8f4b-f4e6d26fdf6e) | Stuart, FL | $18/hour | 2026-11-04 |  |
 | CVS Health | [Retail Store Management Internship Summer 2027 - Texas - Dallas Metro](https://jobs.cvshealth.com/us/en/job/R1024496) · Summer 2027 | 1372 BELTLINE RD, Garland, Texas,United States | $16.50 to $24/hour | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer](https://job-boards.greenhouse.io/studsinc/jobs/6166095004) | 6000 Glades Road, Space # 1008A Boca Raton, FL. 33431 | $19 to $35.65/hour | 2026-11-04 |  |
-| Compeer Financial | [Intern Engineering](https://job-boards.greenhouse.io/compeerfinancial/jobs/5404850008) | IL-Bloomington; WI-SunPrairie | $19 to $20/hour | 2026-11-04 | no visa sponsorship |
 | Compeer Financial | [Intern Engineering](https://job-boards.greenhouse.io/compeerfinancial/jobs/5404994008) | WI-Sun Prairie; IL-Bloomington | $19 to $20/hour | 2026-11-04 | no visa sponsorship |
+| Compeer Financial | [Intern Engineering](https://job-boards.greenhouse.io/compeerfinancial/jobs/5404850008) | IL-Bloomington; WI-SunPrairie | $19 to $20/hour | 2026-11-04 | no visa sponsorship |
 | Wipliance | [Experienced Low Volt Apprentice](https://wipliance.bamboohr.com/careers/36) | Spokane Valley, Washington, United States | $20 to $24/hour | 2026-11-04 |  |
 | Reliant Mission | [Planted Apprenticeship / Christian Fellowship Church](https://reliantinternships.breezy.hr/p/6b14cfcb08e2-planted-apprenticeship-christian-fellowship-church) | Evansville, IN |  | 2026-11-04 |  |
 | A.N. Publishing | [Food & Drink Journalist Intern](https://jobs.smartrecruiters.com/ANPublishing1/744000144630909-food-drink-journalist-intern) | New York, NY, us |  | 2026-11-04 |  |

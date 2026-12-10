@@ -1,11 +1,14 @@
 # Internships and co-ops: Product, program and project management
 
-268 open, newest first (by the date the scraper first saw them), updated 2026-12-09.
+270 open, newest first (by the date the scraper first saw them), updated 2026-12-10.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Boston Dynamics | [Technical Program Manager Intern](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Technical-Program-Manager-Intern_R3434) | Waltham Office (POST) | $32 to $37/hour | 2026-12-10 | no visa sponsorship |
+| UX Woman | [Entry Level Product Manager Apprenticeship](https://ux-woman.breezy.hr/p/a20596efa239-entry-level-product-manager-apprenticeship) | Philadelphia, PA |  | 2026-12-10 |  |
+| UX Woman | [Entry Level Product Manager Apprenticeship](https://ux-woman.breezy.hr/p/9ee4a806d775-entry-level-product-manager-apprenticeship) | Philadelphia, PA |  | 2026-12-10 |  |
 | Panasonic North America | [Product Management Intern- Device Solutions](https://careers.na.panasonic.com/careers-home/jobs/55377) | Newark, New Jersey | $17 to $38/hour | 2026-12-09 |  |
 | JPMorgan Chase | [Early Careers Intern Program Management - Program Manager, Senior Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814327) | Jersey City, NJ, United States |  | 2026-12-07 |  |
 | Somos, Inc. | [Intern, Scrum Master](https://ats.rippling.com/somos-inc/jobs/281f3cc8-3a94-4d4d-aa11-c6ea2f007b6c) · Summer 2027 | East Brunswick, NJ | $30 to $35/hour | 2026-12-07 |  |
@@ -95,7 +98,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | NBCUniversal | [Program Management & Operations Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000160658984-program-management-operations-internships-summer-2027) · Summer 2027 | New York, NY, us | $30/hour | 2026-11-10 | no visa sponsorship |
 | DocuSign | [Product Manager Intern](https://careers.docusign.com/careers-home/jobs/30625) | San Francisco, California |  | 2026-11-07 | no visa sponsorship |
 | Zoox | [MBA Program Manager Intern [Summer 2027]](https://jobs.lever.co/zoox/affbfa7d-30c5-4639-aa56-2ba138200bd8) · Summer 2027 | Foster City, CA |  | 2026-11-07 |  |
-| Kids in the Game | [Program Management Internship](https://apply.workable.com/j/800D84EB24) · Fall 2026 | New York, New York, United States |  | 2026-11-07 |  |
 | TikTok | [Product Operations Intern (SoundOn) - 2027 Start](https://lifeattiktok.com/search/7704784971953916213) | Los Angeles, California, United States of America |  | 2026-11-07 |  |
 | TikTok | [GEO Content Product Manager Intern (TikTok Local Services) - 2027 Start](https://lifeattiktok.com/search/7696000178264361269) | San Jose, California, United States of America |  | 2026-11-07 |  |
 | Match Group | [Technical Program Management Intern](https://jobs.lever.co/matchgroup/107da1ee-5b8a-4a1b-9d75-5ba3d597116c) | Los Angeles, California (hybrid) |  | 2026-11-06 |  |
