@@ -1,11 +1,12 @@
 # Internships and co-ops: Science and research
 
-141 open, newest first (by the date the scraper first saw them), updated 2026-12-10.
+134 open, newest first (by the date the scraper first saw them), updated 2026-12-11.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Constellation Energy | [Summer 2027 Chemical Engineering Intern - Byron, IL](https://jobs.constellationenergy.com/careers-home/jobs/138592) · Summer 2027 | Byron, Illinois |  | 2026-12-11 |  |
 | AbbVie | [2027 Translational Safety Pharmacology New Approach Methodologies (NAMs) Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017350567-2027-translational-safety-pharmacology-new-approach-methodologies-nams-intern) | North Chicago, IL, us |  | 2026-12-10 |  |
 | AbbVie | [2027 Safety Pharmacology Neurobehavioral Intern (Masters)](https://jobs.smartrecruiters.com/AbbVie/3743990017285797-2027-safety-pharmacology-neurobehavioral-intern-masters-) | North Chicago, IL, us |  | 2026-12-08 |  |
 | AbbVie | [2027 Investigative Toxicology Complex In Vitro Models Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017284877-2027-investigative-toxicology-complex-in-vitro-models-intern-phd-) | North Chicago, IL, us |  | 2026-12-08 |  |
@@ -19,7 +20,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Veolia Environnement SA | [R&D Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165337139-r-d-intern) | Trevose, PA, us |  | 2026-12-05 |  |
 | National Laboratory of the Rockies (NREL) | [Post Undergraduate/Graduate (Year-Round) Intern – Molecular Biology](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Post-Undergraduate-Graduate--Year-Round--Intern---Molecular-Biology_R14633) | Golden, CO | $39,600 to $63,400 | 2026-12-04 |  |
 | Western Digital | [Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer](https://jobs.smartrecruiters.com/WesternDigital/744000165094193-summer-2027-intern-material-scientist-thin-film-processes-engineer) · Summer 2027 | Fremont, CA, us |  | 2026-12-04 |  |
-| Cell Signaling Technology | [Automation Internship](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731465006) | DANVERS, MA |  | 2026-12-04 |  |
 | AbbVie | [2027 Genomic Medicine Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017201316-2027-genomic-medicine-intern-phd-) | North Chicago, IL, us |  | 2026-12-03 |  |
 | AbbVie | [2027 Clinical Pharmacology Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017185270-2027-clinical-pharmacology-intern-phd-) | North Chicago, IL, us |  | 2026-12-03 |  |
 | Cedars-Sinai | [Research Intern, Koltsova Lab](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22473) | Los Angeles, CA, United States |  | 2026-12-03 |  |
@@ -73,11 +73,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BillionToOne | [Research Associate Intern](https://jobs.ashbyhq.com/billiontoone/9aaeac68-f686-4aa7-b6ab-6dbc8dd65fa3) · Fall 2027 | Menlo Park - Base Building | $25/hour | 2026-11-05 |  |
 | Foth | [Geology Intern (Summer 2027)](https://jobs.lever.co/foth/3f136255-1052-4b7b-abc4-0aa0c7f354c3) · Summer 2027 | Green Bay, Wisconsin |  | 2026-11-05 |  |
 | ANS | [Lab Engineer (Intern)](https://jobs.lever.co/ans/3700266c-cbf2-4735-893a-f73d34be5862) · Fall 2025 | Alvarado, TX |  | 2026-11-05 |  |
-| Profound Research | [Internship Clinical Research -Talent Community Graduates for 2027-2028](https://jobs.lever.co/profoundresearch/19e10f23-6047-46b7-9cfa-8f1e62ebaa6d) | Hybrid |  | 2026-11-05 |  |
-| Profound Research | [Internship Clinical Research -Talent Community Graduates for 2027-2028 (Detroit, MI)](https://jobs.lever.co/profoundresearch/5d3fac93-31f3-455a-94e3-322fa2262d4b) | Detroit, MI |  | 2026-11-05 |  |
-| Profound Research | [Internship Clinical Research -Talent Community Graduates for 2027-2028 (Las Vegas, NV)](https://jobs.lever.co/profoundresearch/ecc569d2-630f-49ad-ac2c-ebd315664871) | Las Vegas, NV |  | 2026-11-05 |  |
-| Profound Research | [Internship Clinical Research -Talent Community Graduates for 2027-2028 (Munster, IN)](https://jobs.lever.co/profoundresearch/a99bf3f2-493e-40fe-a9d7-4983ac580a4b) | Munster, IN |  | 2026-11-05 |  |
-| Profound Research | [Internship Clinical Research -Talent Community Graduates for 2027-2028 (Southern California)](https://jobs.lever.co/profoundresearch/76dc9e92-41e4-4257-9409-2141ca03e3ae) | Southern California |  | 2026-11-05 |  |
 | Porch Light Health | [Laboratory Internship](https://frontrangeclinic.bamboohr.com/careers/359) | Fort Collins, Colorado, United States |  | 2026-11-05 |  |
 | University of Pikeville | [WS - Spring Term INTERNSHIP - Biology Agricultural Research Technologist - FWS](https://upike.bamboohr.com/careers/564) · Spring | Pikeville, Kentucky, United States |  | 2026-11-05 |  |
 | University of Pikeville | [WS - NSF Biology Student Researcher - IWS](https://upike.bamboohr.com/careers/476) | Pikeville, Kentucky, United States | $10.50/hour | 2026-11-05 |  |
@@ -98,10 +93,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Kernal Biologics, Inc. | [Co-op, Synthetic Biology (mRNA Therapeutics)](https://job-boards.greenhouse.io/kernalbio/jobs/8008352003) | Boston, MA (Seaport) | $20 to $25/hour | 2026-11-04 |  |
 | Flagship Pioneering Co-Op Program | [Flagship Labs 117: Generative Chemistry Co-Op](https://job-boards.greenhouse.io/fspco-op012325/jobs/8845062002) | Cambridge, MA USA | $25 to $35/hour | 2026-11-04 |  |
 | Ginkgo Bioworks Inc. | [Automation Scientist Graduate Intern, RAC Operations](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5249264007) | Boston, Massachusetts | $37,700 to $53,500 | 2026-11-04 |  |
-| Lydian | [Coatings Engineer/Scientist Co-op](https://jobs.ashbyhq.com/lydian/bc092b36-e885-41dd-b970-ae2c06f5e271) · Spring 2027 | Boston |  | 2026-11-04 |  |
 | Cartesian Systems | [Micro-Intern: Research Assistant (IAP - Alumni Host)](https://job-boards.greenhouse.io/cartesiansystems/jobs/4408725009) | Cambridge, MA | $20 to $25/hour | 2026-11-04 |  |
 | Flagship Pioneering Co-Op Program | [Flagship Labs 116: Protein Chemistry Co-Op](https://job-boards.greenhouse.io/fspco-op012325/jobs/8766460002) | Cambridge, MA USA | $25 to $35/hour | 2026-11-04 |  |
-| Hydrite | [Part-Time QC Lab Intern (Winter - Spring 2027)](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8157819) · Spring 2027 | Oshkosh, WI |  | 2026-11-04 |  |
 | SGS | [Summer Internship - Lab Technician](https://jobs.smartrecruiters.com/SGS/744000143536639-summer-internship-lab-technician) · Summer | Appleton, WI, us | $16/hour | 2026-11-04 |  |
 | Terasaki Institute for Biomedical Innovation | [Jr Biomedical Intern - 2026 (Year Round)](https://terasakiinstitute.bamboohr.com/careers/75) | Woodland Hills, California, United States |  | 2026-11-04 |  |
 | Ginkgo Bioworks Inc. | [Automation Scientist Intern, RAC Operations](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5022683007) | Boston, Massachusetts | $37,700 to $53,500 | 2026-11-04 |  |

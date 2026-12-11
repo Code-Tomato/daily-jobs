@@ -1,11 +1,15 @@
 # Internships and co-ops: Healthcare
 
-3,163 open, newest first (by the date the scraper first saw them), updated 2026-12-10. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,166 open, newest first (by the date the scraper first saw them), updated 2026-12-11. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Munson Healthcare | [Medical Assistant Apprenticeship - Family Practice Center](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017386736-medical-assistant-apprenticeship-family-practice-center) | Traverse City, Michigan, us | $17.01 to $17.26/hour | 2026-12-11 |  |
+| Henry Ford Health | [Pharmacy Tech Apprentice](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017371349-pharmacy-tech-apprentice) | Saint Clair Shores, MI, us |  | 2026-12-11 |  |
+| Personal Growth Counseling Services | [Clinical Intern](https://personalgrowthcs.bamboohr.com/careers/198) | Toledo, Ohio, United States |  | 2026-12-11 |  |
+| Veterinary Emergency Group (VEG) | [Veterinary Technician Student Externship - Woodbury, MN](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/5721889004?gh_jid=5721889004) | Woodbury, Minnesota, United States |  | 2026-12-11 |  |
 | DNV | [Global Marketing Intern, Healthcare](https://ecyq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8139) | Houston, TX, United States |  | 2026-12-10 | no visa sponsorship |
 | Colorado Legal Services | [Summer Law Student Internship – Low Income Taxpayer Clinic](https://coloradolegalservices.bamboohr.com/careers/179) · Summer | Denver, Colorado, United States |  | 2026-12-10 |  |
 | CommonSpirit Health (St. Luke's Health) | [Nursing Student Extern](https://www.commonspirit.careers/job/westminster/nursing-student-extern/35300/104401096256) | Westminster, CO |  | 2026-12-10 |  |
@@ -752,7 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105876) | 8100 E BROAD ST, Reynoldsburg, Ohio,United States | $30 to $42/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105499) | 111 SOUTH MEMORIAL DRIVE, Lancaster, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105672) | 620 S. CLEVELAND AVE., Westerville, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105477) | 1390 W. HUNTER ST., Logan, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105432) | 170 EAST MAIN ST, Geneva, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105167) | 1255 NE JENSEN BEACH BLVD, Jensen Beach, Florida,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105856) | 8910 E. BROAD ST., Pataskala, Ohio,United States | $30 to $42/hour | 2026-11-16 |  |

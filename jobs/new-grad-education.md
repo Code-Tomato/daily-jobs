@@ -1,11 +1,17 @@
 # New grad and entry level: Education
 
-387 open, newest first (by the date the scraper first saw them), updated 2026-12-10.
+390 open, newest first (by the date the scraper first saw them), updated 2026-12-11.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| UTRGV | [ACADEMIC ADVISOR](https://careers.utrgv.edu/postings/53371) | Edinburg, Texas |  | 2026-12-11 |  |
+| Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/a79f9b506d38-after-school-educator) | Chicago, IL | $20/hour | 2026-12-11 |  |
+| Promesa Academy | [Speech Language Pathologist (SLP) - Full time employee](https://jobs.lever.co/promesaacademy/dd9cbd21-79dc-4aa8-b757-466e628cd31c) | San Antonio, Texas |  | 2026-12-11 |  |
+| Texas State University | [Academic Advisor I - Round Rock](https://jobs.hr.txstate.edu/postings/59519) | Round Rock, TX |  | 2026-12-11 |  |
+| Compass Health Center | [Education Specialist](https://job-boards.greenhouse.io/compasshealthcenter/jobs/4793485003) | Oak Brook, Illinois, United States | $65,000 to $75,000 | 2026-12-11 |  |
+| TeachMichigan | [Early Career Educator Fellowship '27](https://teachmichigan.pinpointhq.com/en/postings/ae023a04-4ab0-435b-9f44-5b8e5a9e7b58) | Michigan |  | 2026-12-11 |  |
 | City of New York | [Librarian](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017361551-librarian) | New York City, NY, us |  | 2026-12-10 |  |
 | Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/f95e0e7fd2e8-after-school-educator) | Niles, IL | $20/hour | 2026-12-10 |  |
 | Henry Ford Health | [Unit Educator - MPCU - 40 Hours - Days](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017351916-unit-educator-mpcu-40-hours-days-) | West Bloomfield, MI, us |  | 2026-12-10 |  |
@@ -251,7 +257,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Kokua Education - IDEA Public Schools | [Substitute Teacher - IDEA Public Schools - Rio Grande Valley, TX](https://job-boards.greenhouse.io/kokuaeducationpartnerreferrals/jobs/6375591002) | Rio Grande Valley, TX | $117 to $145/hour | 2026-11-05 |  |
 | Kokua Education - IDEA Public Schools | [Substitute Teacher - IDEA Public Schools - San Antonio, TX](https://job-boards.greenhouse.io/kokuaeducationpartnerreferrals/jobs/6375485002) | San Antonio, TX | $140 to $172/hour | 2026-11-05 |  |
 | Philadelphia Ballet | [School Accompanist](https://philadelphiaballet.bamboohr.com/careers/39) | Philadelphia, Pennsylvania, United States |  | 2026-11-05 | clearance |
-| TeachMichigan | [Early Career Educator Fellowship '26](https://teachmichigan.pinpointhq.com/en/postings/df6c76ab-295f-42db-932e-43d487b89b0c) | Michigan |  | 2026-11-05 |  |
 | Trinity Logistics | [Agent Education & Training Specialist](https://trinitylogistics.com/join-us/job/?gh_jid=8929315002) | Seaford, DE (hybrid) |  | 2026-11-04 |  |
 | Accenture | [Instructor Specialist](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Atlanta-3565-Piedmont-Rd-NE-ACN-Ops/Instructor-Specialist_14465756) | Atlanta, 3565 Piedmont Rd NE., ACN Ops | $63,800 to $154,800 | 2026-11-04 |  |
 | Zeta Charter Schools | [Elementary School Science Teacher (2027-2028)](https://zetaschools.org/careers?gh_jid=8044944003) | New York City, NY | $71,500 to $115,500 | 2026-11-04 |  |
@@ -287,8 +292,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Apollo After School | [Behavior Support Educator](https://apollo-after-school.breezy.hr/p/1f2ce66479fc-behavior-support-educator) | Washington, DC | $25/hour | 2026-11-04 |  |
 | Red Rabbit | [Food Service Worker/Packer (Part-Time), In-School - Northeast Philadelphia](https://red-rabbit.breezy.hr/p/6211464cb64d-food-service-worker-packer-part-time-in-school-northeast-philadelphia) | Philadelphia, PA | $16.50 to $18.50/hour | 2026-11-04 |  |
 | Red Rabbit | [Porter/Dishwasher, In School (No Nights / Weekends) - Washington, DC](https://red-rabbit.breezy.hr/p/ee755354f6e2-porter-dishwasher-in-school-no-nights-weekends-washington-dc) | Washington, DC | $18.50 to $20.50/hour | 2026-11-04 |  |
-| Primer | [Admissions Representative](https://jobs.ashbyhq.com/primer/65a65498-b564-4630-b231-22c703ba8645) | Gainesville, Florida |  | 2026-11-04 |  |
-| Primer | [Admissions Representative](https://jobs.ashbyhq.com/primer/3a038e27-3102-4b71-8ef4-7a94bdf03096) | Orlando, Florida |  | 2026-11-04 |  |
 | Red Rabbit | [Food Service Worker/Packer , In-School - Washinton D.C.](https://red-rabbit.breezy.hr/p/9e21ccf451d1-food-service-worker-packer-in-school-washinton-d-c) | Washington, DC | $18 to $20/hour | 2026-11-04 |  |
 | KIPP | [KIPP - Instructional Aide - Elementary School (26-27)](https://jobs.smartrecruiters.com/KIPP/744000143922449-kipp-instructional-aide-elementary-school-26-27-) | San Francisco, CA, us | $20.92 to $24.84/hour | 2026-11-04 |  |
 | Boyd Gaming | [Dealer School Trainee](https://jobs.smartrecruiters.com/BoydGaming/3743990014382054-dealer-school-trainee) | Michigan City, IN, us |  | 2026-11-04 |  |

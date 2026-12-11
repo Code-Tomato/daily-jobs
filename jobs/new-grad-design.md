@@ -1,11 +1,16 @@
 # New grad and entry level: Design and creative
 
-194 open, newest first (by the date the scraper first saw them), updated 2026-12-10.
+197 open, newest first (by the date the scraper first saw them), updated 2026-12-11.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| UTHealth Houston | [Data Visualization Specialist I in Information Technology](https://careers.uth.tmc.edu/us/en/job/260002KM) | Texas Medical Center-Houston, Texas, United States (hybrid) |  | 2026-12-11 |  |
+| Abramson Labor Group | [Law and Motion Attorney](https://jobs.smartrecruiters.com/AbramsonLaborGroup/3743990017383076-law-and-motion-attorney) | Burbank, CA, us | $110,000 to $130,000 | 2026-12-11 |  |
+| Rice University | [Creative Media Producer](https://emdz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/6450) | United States |  | 2026-12-11 |  |
+| SeatGeek | [UX Design - New Grad](https://seatgeek.com/jobs/8248135?gh_jid=8248135) | New York, New York | $110,000 to $130,000 | 2026-12-11 |  |
+| Front Office Sports | [Social Graphic Designer](https://careers.frontofficesports.com/en/postings/9df31bae-de6a-4af6-a715-25b0b22ad8c4) | New York, New York |  | 2026-12-11 |  |
 | JCC Greater Boston | [Photographer, Camp Kaleidoscope, Summer Day Camp 2027](https://apply.workable.com/j/BF6AB22070) | Newton, Massachusetts, United States | $18/hour | 2026-12-10 |  |
 | JCC Greater Boston | [Photographer, School Break Camps](https://apply.workable.com/j/217C2FA988) | Newton, Massachusetts, United States | $18/hour | 2026-12-10 |  |
 | JCC Greater Boston | [Videographer, Camp Kaleidoscope, Summer Day Camp 2027](https://apply.workable.com/j/948BFE85BC) | Newton, Massachusetts, United States | $20/hour | 2026-12-10 |  |
@@ -120,7 +125,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Jackson Spalding | [Junior Designer](https://ats.rippling.com/jackson-spalding/jobs/787c5542-0e88-47aa-8fe5-713212367328) | Atlanta, GA |  | 2026-11-04 |  |
 | Heavy Construction Systems Specialists, LLC | [Product Designer I](https://jobs.gem.com/heavy-construction-systems-specialists-llc/am9icG9zdDoRG9Mm9wyfqMehtdh9PpQE) | Remote |  | 2026-11-04 |  |
 | CannonDesign | [Interior Designer - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8906456002) | Chicago, IL | $23.53 to $26.46/hour | 2026-11-04 |  |
-| Storable | [Junior Graphic Designer](https://www.storable.com/about-us/culture/careers/?gh_jid=6229546004) | Seattle, WA (hybrid) | $70,000 to $100,000 | 2026-11-04 |  |
 | Bohler | [Landscape Designer](https://jobs.gem.com/bohler-/am9icG9zdDoekGRWIxwYxewww1kdDHyi) | FL - Orlando |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | Bohler | [Landscape Designer](https://jobs.gem.com/bohler-/am9icG9zdDpSYhEaiEMAjFxFDuQ2oLrK) | FL - Boca Raton |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | Bohler | [Landscape Designer](https://jobs.gem.com/bohler-/am9icG9zdDqzDcvPGcNba8OiCBdY3ygQ) | NC - Raleigh |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
@@ -142,10 +146,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Tecovas | [Junior Designer, Men's Footwear](https://job-boards.greenhouse.io/tecovas/jobs/8756968002) | Austin, TX |  | 2026-11-04 |  |
 | Abramson Labor Group | [Law and Motion Attorney](https://jobs.smartrecruiters.com/AbramsonLaborGroup/3743990014860606-law-and-motion-attorney) | Burbank, CA, us | $110,000 to $180,000 | 2026-11-04 |  |
 | Patriot Growth Insurance Services, LLC | [Commercial Lines Producer](https://job-boards.greenhouse.io/patriotgrowthinsuranceservicesllc/jobs/4370621009) | Waterloo, IA | $55,000 to $260,000 | 2026-11-04 |  |
-| Life.Church | [Motion Designer](https://jobs.lever.co/life/8855c924-5777-45b7-8bf5-dba9c7511c52) | Edmond, OK |  | 2026-11-04 |  |
 | CannonDesign | [Designer - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8652909002) | St. Louis, MO |  | 2026-11-04 |  |
-| Metropolis | [Learning Experience Designer](https://job-boards.greenhouse.io/metropolis/jobs/7782388003) | Los Angeles, California, United States | $80,000 to $90,000 | 2026-11-04 |  |
 | Metropolis | [Learning Experience Designer](https://job-boards.greenhouse.io/metropolis/jobs/7782384003) | New York, New York, United States | $80,000 to $90,000 | 2026-11-04 |  |
+| Metropolis | [Learning Experience Designer](https://job-boards.greenhouse.io/metropolis/jobs/7782388003) | Los Angeles, California, United States | $80,000 to $90,000 | 2026-11-04 |  |
 | DLR Group | [Designer, Justice & Civic](https://job-boards.greenhouse.io/dlrgroup/jobs/5366446008) | Phoenix, Arizona, United States (hybrid) |  | 2026-11-04 |  |
 | PMG | [Graduate Leadership Program - Creative Motion Designer](https://job-boards.greenhouse.io/pmg/jobs/8594740002) | Dallas, Texas |  | 2026-11-04 |  |
 | PMG | [Graduate Leadership Program - Junior Designer](https://job-boards.greenhouse.io/pmg/jobs/8594731002) | Dallas, Texas |  | 2026-11-04 |  |

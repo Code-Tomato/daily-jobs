@@ -1,15 +1,23 @@
 # Internships and co-ops: Skilled trades, service and retail
 
-629 open, newest first (by the date the scraper first saw them), updated 2026-12-10.
+636 open, newest first (by the date the scraper first saw them), updated 2026-12-11.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| EquipmentShare | [Heavy Equipment Technician (Mechanic) Apprentice](https://www.equipmentshare.com/careers/openings/?gh_jid=8474474) | Golden, CO | $17 to $26/hour | 2026-12-11 |  |
+| JGM | [Shop Apprentice- multiple openings](https://jgmusa.bamboohr.com/careers/350) | Coatesville, Pennsylvania, United States | $20 to $150/hour | 2026-12-11 |  |
+| Salesforce | [Summer 2027 Intern - Demand & Delivery](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Demand---Delivery-Intern_JR370170-1) · Summer 2027 | Indiana - Indianapolis |  | 2026-12-11 |  |
+| T3 Services Group | [Drain Install Apprentice](https://radiant-plumbing-and-air-conditioning.breezy.hr/p/97fbcf8d17be-drain-install-apprentice) | Austin, TX |  | 2026-12-11 |  |
+| T3 Services Group | [Plumbing Apprentice](https://radiant-plumbing-and-air-conditioning.breezy.hr/p/c04e4bf0a76b-plumbing-apprentice) | Austin, TX | $18 to $22/hour | 2026-12-11 |  |
+| Texas A&M AgriLife Research | [Student Technician](https://tamus.wd1.myworkdayjobs.com/AgriLife_Research_External/job/College-Station-TX/Student-Technician_R-099404-1) | College Station, TX | $10 to $13/hour | 2026-12-11 |  |
+| Chipotle | [Apprentice Hourly](https://chipotle.wd5.myworkdayjobs.com/ChipotleCareers/job/2515---Ormond-Beach/Apprentice-Hourly_JR-2026-01526183) | 2515 - Ormond Beach |  | 2026-12-11 |  |
+| Chipotle | [Apprentice Hourly](https://chipotle.wd5.myworkdayjobs.com/ChipotleCareers/job/3190---Deland/Apprentice-Hourly_JR-2026-01526180) | 3190 - Deland |  | 2026-12-11 |  |
+| SALT Service Co. | [Apprentice Plumber](https://salt-home-services.breezy.hr/p/c11c2b0f7fcf-apprentice-plumber) | Hutto, TX | $40,000 to $60,000 | 2026-12-11 |  |
 | CenterPoint Energy | [LCL227 Service Apprentice - Cypress](https://careers.centerpointenergy.com/job/Cypress-LCL227-Service-Apprentice-Cypress-TX-77429/1457570300/) | Cypress, TX, US |  | 2026-12-10 |  |
 | Kroger | [Summer 2027 Store Management/Leadership Essentials Intern - King Soopers](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/258953) · Summer 2027 | Denver, CO, United States |  | 2026-12-10 |  |
 | Avanath | [Maintenance Apprentice - The Terraces](https://job-boards.greenhouse.io/communitymanager/jobs/5321632007) | Escondido, California, United States | $19 to $21/hour | 2026-12-10 |  |
-| Service Champions | [Plumbing Installer Apprentice](https://job-boards.greenhouse.io/servicechampions/jobs/5506733008) | Brea, California, United States | $50,000 to $80,000 | 2026-12-10 |  |
 | Twelve NYC | [Product Intern, Retail Kitting](https://twelvenyc.bamboohr.com/careers/205) | Brooklyn, New York, United States | $22/hour | 2026-12-10 |  |
 | Loenbro | [Apprentice Electrician](https://job-boards.greenhouse.io/loenbro/jobs/4488490009) | Afton, TX |  | 2026-12-10 |  |
 | Bell Brothers | [Plumbing Install Apprentice](https://job-boards.greenhouse.io/bellbros/jobs/5455249008) | Hayward, CA | $45,000 to $65,000 | 2026-12-10 |  |
@@ -86,6 +94,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Kroger | [Summer 2027 Store Management/Leadership Essentials Intern - Houston, TX](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/257479) · Summer 2027 | Houston, TX, United States |  | 2026-12-01 |  |
 | Kroger | [Summer 2027 Store Management/Leadership Essentials Intern - Cincinnati, OH](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/257500) · Summer 2027 | Cincinnati, OH, United States |  | 2026-12-01 |  |
 | Kroger | [Summer 2027 Store Management/Leadership Essentials Intern - Dillons Stores](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/257695) · Summer 2027 | Hutchinson, KS, United States |  | 2026-12-01 |  |
+| Lex Cooling, Heating, Plumbing and Electric | [Plumbing Install Apprentice](https://job-boards.greenhouse.io/lex/jobs/5496812008) | Dallas, TX | $16 to $20/hour | 2026-12-01 |  |
 | Loenbro | [Apprentice Electrician](https://job-boards.greenhouse.io/loenbro/jobs/4517779009) | Douglas, GA |  | 2026-12-01 |  |
 | RR Donnelley | [Apprentice - Bindery](https://jobs.smartrecruiters.com/RRDonnelley/744000164341323-apprentice-bindery) | Pittsburgh, PA, us | $18/hour | 2026-12-01 |  |
 | STUDS | [Apprentice Piercer (Full Time)](https://job-boards.greenhouse.io/studsinc/jobs/6273853004) | 2855 Stevens Creek Blvd. Suite 1343 Santa Clara, CA 95050 | $19 to $35.65/hour | 2026-12-01 |  |
@@ -98,7 +107,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | USA Mechanical & Energy Services | [Sheet Metal Apprentice](https://job-boards.greenhouse.io/usamechasp/jobs/5466923008) | Hartford, CT |  | 2026-11-30 |  |
 | Hearst | [Food & Events Intern - Summer 2027](https://job-boards.greenhouse.io/hearst/jobs/4466385009) · Summer 2027 | Dallas, TX, United States |  | 2026-11-30 |  |
 | Wisler Plumbing, Heating, Cooling & Electric | [Plumbing Install Apprentice](https://wislerplumbingandair.recruitee.com/o/plumbing-install-apprentice-1) | Rocky Mount, VA, US | $20 to $23/hour | 2026-11-30 |  |
-| Gracent | [BCBA Apprentice / BCBA in training](https://job-boards.greenhouse.io/gracent/jobs/5257004007) | St. Charles, Illinois, United States |  | 2026-11-30 |  |
 | Wisler Plumbing, Heating, Cooling & Electric | [Plumber Apprentice](https://wislerplumbingandair.recruitee.com/o/plumber-apprentice-7) | Rocky Mount, VA, US |  | 2026-11-30 |  |
 | George Nice & Sons | [Apprentice Craft Laborer](https://georgeniceandsons.bamboohr.com/careers/45) | Toano, Virginia, United States |  | 2026-11-30 |  |
 | George Nice & Sons | [Apprentice Motorgrader Operator](https://georgeniceandsons.bamboohr.com/careers/46) | Toano, Virginia, United States |  | 2026-11-30 |  |
@@ -330,7 +338,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | STUDS | [Apprentice Piercer](https://job-boards.greenhouse.io/studsinc/jobs/6233028004) | 8888 SW 136th St, Miami, FL 33176 | $19 to $35.65/hour | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer](https://job-boards.greenhouse.io/studsinc/jobs/6231439004) | 4416 Lovers Ln, Dallas, TX 75225 | $19 to $35.65/hour | 2026-11-04 |  |
 | Avanath | [Maintenance Apprentice](https://job-boards.greenhouse.io/communitymanager/jobs/5266405007) | Hillsboro, Oregon, United States | $19.53 to $21.53/hour | 2026-11-04 |  |
-| EquipmentShare | [Heavy Equipment Technician (Mechanic) Apprentice](https://www.equipmentshare.com/careers/openings/?gh_jid=8247325) | Golden, CO | $17 to $26/hour | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer (Full Time)](https://job-boards.greenhouse.io/studsinc/jobs/6225007004) | 629 State Street Madison, WI 53703 | $19 to $35.65/hour | 2026-11-04 |  |
 | KSI | [Hardwood Floor Installer / Apprentice](https://katalystsystemsimpact.bamboohr.com/careers/744) | Robins, Iowa, United States | $18 to $35/hour | 2026-11-04 |  |
 | RR Donnelley | [Bindery Operator 2 (Overwrap Operator- Apprentice)](https://jobs.smartrecruiters.com/RRDonnelley/744000155319209-bindery-operator-2-overwrap-operator-apprentice-) | Durham, NC, us | $21 to $29.41/hour | 2026-11-04 |  |
@@ -363,9 +370,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Bill Howe Plumbing, Inc. | [Lining Apprentice](https://ats.rippling.com/bill-howe-careers/jobs/b9ef6161-c9fc-4b61-a16a-7e38dc817d53) | San Diego, CA |  | 2026-11-04 |  |
 | Anton Paar | [Apprenticeship - Working Trial 2027](https://jobs.smartrecruiters.com/AntonPaar1/744000148562099-apprenticeship-working-trial-2027) | Ashland - Virginia, VA, us |  | 2026-11-04 |  |
 | Fortis Fire & Safety | [Inspector Apprentice](https://job-boards.greenhouse.io/fortisfiresafety/jobs/4399473009) | Boynton Beach, FL |  | 2026-11-04 |  |
-| Hydrite | [Technical Service Intern - Food & Dairy](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8186648) · Summer 2027 | Lubbock, TX |  | 2026-11-04 |  |
-| Hydrite | [Technical Service Intern - Food & Dairy](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8186652) · Summer 2027 | Dodge City, KS |  | 2026-11-04 |  |
 | Hydrite | [Technical Service Intern - Food & Dairy](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8186685) · Summer 2027 | Boise, ID |  | 2026-11-04 |  |
+| Hydrite | [Technical Service Intern - Food & Dairy](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8186652) · Summer 2027 | Dodge City, KS |  | 2026-11-04 |  |
+| Hydrite | [Technical Service Intern - Food & Dairy](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8186648) · Summer 2027 | Lubbock, TX |  | 2026-11-04 |  |
 | Syska Hennessy Group | [Plumbing Engineering Summer Intern](https://job-boards.greenhouse.io/syskahennessy/jobs/8175610) · Summer | Los Angeles, CA | $24 to $27/hour | 2026-11-04 |  |
 | Murgado Automotive Group | [Apprentice / Express Technician - Audi Stuart!](https://jobs.lever.co/murgadoautomotive/02aad680-5d20-4a27-8f4b-f4e6d26fdf6e) | Stuart, FL | $18/hour | 2026-11-04 |  |
 | CVS Health | [Retail Store Management Internship Summer 2027 - Texas - Dallas Metro](https://jobs.cvshealth.com/us/en/job/R1024496) · Summer 2027 | 1372 BELTLINE RD, Garland, Texas,United States | $16.50 to $24/hour | 2026-11-04 |  |

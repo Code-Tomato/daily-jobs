@@ -1,11 +1,13 @@
 # Internships and co-ops: Education
 
-68 open, newest first (by the date the scraper first saw them), updated 2026-12-10.
+70 open, newest first (by the date the scraper first saw them), updated 2026-12-11.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| The Wonderful Company | [Wonderful Scholar Summer Internship, High School Success](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166547248-wonderful-scholar-summer-internship-high-school-success) · Summer | Shafter, CA, us | $19/hour | 2026-12-11 | clearance |
+| Grow Pittsburgh | [School Gardens Seasonal Intern](https://growpittsburgh.bamboohr.com/careers/59) | Pittsburgh, Pennsylvania, United States | $17/hour | 2026-12-11 |  |
 | The Wonderful Company | [Wonderful Scholar Summer Internship, Preschool](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166075648-wonderful-scholar-summer-internship-preschool) · Summer | Lost Hills, CA, us | $19/hour | 2026-12-09 |  |
 | The Wonderful Company | [Wonderful Scholar Summer Internship, High School Success](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166067078-wonderful-scholar-summer-internship-high-school-success) · Summer | Shafter, CA, us | $19/hour | 2026-12-09 | clearance |
 | City of New York | [Law School Summer (1L) Intern 2027](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017302036-law-school-summer-1l-intern-2027) · Summer 2027 | New York City, NY, us |  | 2026-12-08 |  |

@@ -1,11 +1,13 @@
 # New grad and entry level: Other engineering
 
-444 open, newest first (by the date the scraper first saw them), updated 2026-12-10.
+444 open, newest first (by the date the scraper first saw them), updated 2026-12-11.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Alston Construction | [Commissioning Engineer - Mission Critical](https://alstonco.bamboohr.com/careers/1428) | Tempe, Arizona, United States |  | 2026-12-11 |  |
+| Westgate Resorts | [Engineering Tech I](https://jobs.smartrecruiters.com/WestgateResorts/744000166639879-engineering-tech-i) | Lynden, WA, us |  | 2026-12-11 |  |
 | Beyond Reach Labs | [Solar Array Engineer](https://jobs.ashbyhq.com/beyondreachlabs/3fa3cfd6-595a-475f-ade7-9e507d09bb48) | New York City |  | 2026-12-10 | US citizens/persons only |
 | LG Electronics | [Application Engineer I - Chillers](https://job-boards.greenhouse.io/lgelectronics/jobs/5505893008) | Alpharetta, GA | $60,000 to $70,000 | 2026-12-10 |  |
 | SpaceX | [Factory Build Engineer (Starlink Production)](https://boards.greenhouse.io/spacex/jobs/8978844002?gh_jid=8978844002) | Bastrop, TX |  | 2026-12-10 | US citizens/persons only |
@@ -97,8 +99,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Lam Research | [Field Service Engineer 1](https://careers.lamresearch.com/careers/job/1099555380633) | Chandler, AZ, US |  | 2026-11-21 |  |
 | Microchip | [Engineer I - Design](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/NY---Hauppauge/Engineer-I---Design_R4658-26) | NY - Hauppauge | $70,304 to $143,000 | 2026-11-21 |  |
 | Micron | [New College Grad - ENGINEER, TD IE OPS](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---ENGINEER--TD-IE-OPS_JR117346) | Boise, ID - Main Site |  | 2026-11-21 |  |
-| SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945874002?gh_jid=8945874002) | Washington, DC | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8941647002?gh_jid=8941647002) | Palo Alto, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
+| SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945874002?gh_jid=8945874002) | Washington, DC | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945916002?gh_jid=8945916002) | Hawthorne, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | UPS | [Aircraft Engineer Level 1](https://www.jobs-ups.com/us/en/job/R26042826) | LOUISVILLE, Kentucky, United States of America |  | 2026-11-21 | no visa sponsorship |
 | Equinox | [Help Desk Engineer](https://jobs.smartrecruiters.com/Equinox/744000162609569-help-desk-engineer) | New York, NY, us | $70,000 to $75,000 | 2026-11-20 |  |
@@ -175,7 +177,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Carolina Solar Services | [Performance Engineer I](https://carolinasolarservices.bamboohr.com/careers/139) | Durham, North Carolina, United States |  | 2026-11-05 |  |
 | Wind Energy Transmission Texas | [Jr. Metering Engineer](https://windenergyoftexas.bamboohr.com/careers/149) | Austin, Texas, United States |  | 2026-11-05 |  |
 | EHS Support, LLC | [Entry-Level Engineer](https://ats.rippling.com/ehs-support-llc/jobs/b9aadfd8-937c-4467-8a62-44acbd371305) | Los Angeles, CA |  | 2026-11-05 |  |
-| BillionToOne | [Automation Service Engineer I/II, Oncology](https://jobs.ashbyhq.com/billiontoone/25c03c50-c29c-4bb2-b9be-ce9aa088e8ff) | Menlo Park - Base Building | $179,169 | 2026-11-05 |  |
+| BillionToOne | [Automation Service Engineer I/II, Oncology](https://jobs.ashbyhq.com/billiontoone/25c03c50-c29c-4bb2-b9be-ce9aa088e8ff) | Menlo Park - Base Building |  | 2026-11-05 |  |
 | Nexus Engineering Group | [Substation Engineer](https://jobs.lever.co/nexuse-group/5e147152-d780-4a08-a438-2365aaadd98a) | Cleveland, OH |  | 2026-11-05 |  |
 | Alston Construction | [Commissioning Engineer - Mission Critical](https://alstonco.bamboohr.com/careers/1298) | Dallas, Texas, United States |  | 2026-11-05 |  |
 | Branco Enterprises, Inc. | [Pre-Engineered Metal Building (PEMB) Specialist](https://branco.bamboohr.com/careers/113) | Neosho, Missouri, United States |  | 2026-11-05 |  |
@@ -194,7 +196,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | RedBlack | [GTM Engineer](https://ats.rippling.com/redblack/jobs/d0397e1c-6390-4b98-b0c4-381ae445d8e5) | Atlanta, GA |  | 2026-11-04 |  |
 | LG Energy Solution Arizona | [Engineer I, Process](https://job-boards.greenhouse.io/lgenergyaz/jobs/5467095008) | Queen Creek, Arizona |  | 2026-11-04 |  |
 | Westgate Resorts | [Engineering Tech I](https://jobs.smartrecruiters.com/WestgateResorts/744000158745439-engineering-tech-i) | Lynden, WA, us |  | 2026-11-04 |  |
-| Cleo (US) | [Implementation Engineer](https://job-boards.greenhouse.io/cleo/jobs/4747888005) | Remote US | $80,000 to $100,000 | 2026-11-04 |  |
 | AECOM | [Entry-Level Water/Wastewater Engineer](https://jobs.smartrecruiters.com/AECOM2/744000158146309-entry-level-water-wastewater-engineer) | North Charleston, SC, us |  | 2026-11-04 | no visa sponsorship |
 | TEGNA Inc. | [Broadcast Engineer](https://boards.greenhouse.io/tegnainc/jobs/5274530007?gh_jid=5274530007) | KPNX-TV Phoenix |  | 2026-11-04 |  |
 | Proconex | [Lifecycle Services Engineer I](https://job-boards.greenhouse.io/proconex/jobs/6235009004) | Royersford, Pennsylvania, United States |  | 2026-11-04 | no visa sponsorship |
@@ -395,7 +396,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Zachry Group | [Engineer I Piping](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/15564) | Downers Grove, IL, United States | $75,400 to $106,163.20 | 2026-10-20 |  |
 | Zachry Group | [Engineer I Process](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/15554) | Downers Grove, IL, United States | $75,400 to $97,560 | 2026-10-20 |  |
 | Formlabs | [Technical Support Engineer](https://careers.formlabs.com/job/8167039/apply/?gh_jid=8167039) | Milwaukee, WI |  | 2026-10-20 |  |
-| Applied Intuition | [Build & Release Engineer - New Grad (2027)](https://jobs.ashbyhq.com/applied/9534b49a-9feb-4063-ac33-a9c4d94a1352) · Summer 2027 | Sunnyvale |  | 2026-10-20 |  |
 | K2 Space | [Dynamics Engineer](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5406078008) | Los Angeles, CA |  | 2026-10-20 | US citizens/persons only |
 | Deepgram | [Forward-Deployed Engineer (FDE), Strategic Accounts](https://jobs.ashbyhq.com/Deepgram/4bfadd29-fa58-4e06-bbf0-7b5dbc41a621) | San Francisco, CA |  | 2026-10-20 |  |
 | Freeform | [Additive Engineer (New Grad Summer 2027)](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7894104003) · Summer 2027 | Los Angeles, CA (On-site) | $95 to $110/hour | 2026-10-20 |  |

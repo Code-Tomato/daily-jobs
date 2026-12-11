@@ -1,11 +1,28 @@
 # Internships and co-ops: Other
 
-1,536 open, newest first (by the date the scraper first saw them), updated 2026-12-10. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,533 open, newest first (by the date the scraper first saw them), updated 2026-12-11. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| The Evoke Agency | [Internship - Summer 2027](https://theevokeagency.bamboohr.com/careers/137) · Summer 2027 | Madison, Wisconsin, United States |  | 2026-12-11 |  |
+| BorgWarner | [Quality Intern](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Quality-Intern_R2026-4719) | Auburn Hills - Michigan - USA |  | 2026-12-11 |  |
+| Bosch | [A.I. Integration Intern](https://jobs.smartrecruiters.com/BoschGroup/744000166533729-a-i-integration-intern) | Albion, IN, us |  | 2026-12-11 |  |
+| Etched | [Datapath Architecture Intern](https://jobs.ashbyhq.com/Etched/953b6f2c-2c63-41d4-8d4b-0bffe36fb187) · Spring 2027 | San Jose |  | 2026-12-11 |  |
+| Fussball Club Cincinnati LLC (“FC Cincinnati”) | [Human Resource Intern](https://job-boards.greenhouse.io/fccincinnati/jobs/8231743003) | Cincinnati, OH |  | 2026-12-11 |  |
+| German American Chambers of Commerce | [- Future Internship Opportunities at GACC South](https://german-american-chambers-of-commerce.breezy.hr/p/1dade454f8d3-future-internship-opportunities-at-gacc-south) | Atlanta, GA |  | 2026-12-11 |  |
+| Hearst | [WISN Spring Intern](https://job-boards.greenhouse.io/hearst/jobs/4535322009) · Spring | Milwaukee, WI, United States |  | 2026-12-11 |  |
+| Legend Biotech US | [Commercial Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4762544005) | Bridgewater, New Jersey, United States |  | 2026-12-11 |  |
+| Legend Biotech US | [Novel CAR Design Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4762558005) | Philadelphia, Pennsylvania, United States |  | 2026-12-11 |  |
+| REXEL | [2027 Summer Intern (Starting May 2027)](https://jobs.smartrecruiters.com/REXEL1/744000166521409-2027-summer-intern-starting-may-2027-) · Summer 2027 | Denver, CO, us | $20 to $23/hour | 2026-12-11 |  |
+| Salesforce | [Summer 2027 Intern - Q2C Innovation](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Q2C-Innovation_JR366377-1) · Summer 2027 | Indiana - Indianapolis |  | 2026-12-11 |  |
+| Strategic HR Client | [2027 Summer Festival Internships](https://job-boards.greenhouse.io/strategichr/jobs/8231620003) · Summer 2027 | Cincinnati, Ohio | $15/hour | 2026-12-11 |  |
+| The Task Force for Global Health | [Intern - Fall 2027 APE [Voice for Vaccines]](https://taskforce.bamboohr.com/careers/136) · Fall 2027 | Decatur, Georgia, United States |  | 2026-12-11 |  |
+| The Corning Museum of Glass | [2027 Studio Intern](https://ats.rippling.com/the-corning-museum-of-glass/jobs/886503f9-ec86-4900-b69a-45f2af8c85b7) · Summer 2027 | Corning, NY |  | 2026-12-11 |  |
+| Robinhood | [Crypto Partnership Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710) · Summer 2027 | New York, NY |  | 2026-12-11 |  |
+| International Contractors Inc. | [Project Intern - Summer 2027](https://icibuilds.bamboohr.com/careers/64) · Summer 2027 | Oakbrook Terrace, Illinois, United States |  | 2026-12-11 |  |
+| NRG Energy | [Plant Intern - Doswell](https://careers.nrgenergy.com/nrg/job/Ashland-Plant-Intern-Doswell-VA-23005/1457563000/) | Ashland, VA, US |  | 2026-12-11 | no visa sponsorship |
 | Aflac | [2027 Summer Global Security Intern](https://careers.aflac.com/job/2027-Summer-Global-Security-Intern-GA-31999/1457441800/) · Summer 2027 | GA, US | $20 to $25/hour | 2026-12-10 |  |
 | Boston Dynamics | [Supplier Development Co-Op](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Supplier-Development-Co-Op_R3496) | Waltham Office (POST) | $32 to $37/hour | 2026-12-10 | no visa sponsorship |
 | Boston Dynamics | [Supplier Development Intern](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Supplier-Development-Intern_R3495) | Waltham Office (POST) | $32 to $37/hour | 2026-12-10 | no visa sponsorship |
@@ -31,7 +48,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BRPH | [Interior Design Intern](https://job-boards.greenhouse.io/brph/jobs/4540467009) | Atlanta, Georgia, United States |  | 2026-12-09 |  |
 | BRPH | [Interior Design Intern](https://job-boards.greenhouse.io/brph/jobs/4540440009) | Orlando, Florida, United States |  | 2026-12-09 |  |
 | Create Music Group | [Studio Intern](https://ats.rippling.com/createmusicgroup/jobs/bb67a03f-7f12-44d1-8d46-e699afd74516) | Los Angeles, CA |  | 2026-12-09 |  |
-| Current Advisors | [Intern](https://jobs.ashbyhq.com/current-advisors/60a652e5-db23-4a1b-a82d-f21fe1b7a73d) | New Jersey |  | 2026-12-09 |  |
 | Electronic Imaging Materials, Inc. | [Work Instruction Intern](https://eiminc.bamboohr.com/careers/133) | Keene, New Hampshire, United States |  | 2026-12-09 |  |
 | JF Restaurants | [Externship (Culinary Institute of America Students)](https://job-boards.greenhouse.io/jfrestaurants/jobs/5503973008) | Southold, NY; New York, NY; Boston, MA; Orlando, FL |  | 2026-12-09 |  |
 | Keysight | [Radar Test Innovation Intern](https://jobs.keysight.com/careers-home/jobs/58524) | Santa Rosa, California | $34.39 to $37.04/hour | 2026-12-09 |  |
@@ -47,7 +63,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | AbbVie | [2027 Customer Solutions Specialist (CSS) Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017288726-2027-customer-solutions-specialist-css-intern) | Mettawa, IL, us |  | 2026-12-08 |  |
 | AbbVie | [2027 Human Factors Center of Excellence Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017283554-2027-human-factors-center-of-excellence-intern) | North Chicago, IL, us |  | 2026-12-08 |  |
 | AbbVie | [2027 Drug Product Design and Development Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017282886-2027-drug-product-design-and-development-intern-phd-) | North Chicago, IL, us |  | 2026-12-08 |  |
-| AccuWeather | [Forecasting Intern](https://job-boards.greenhouse.io/accuweather/jobs/8456894) | State College, PA |  | 2026-12-08 |  |
 | AECOM | [Design Intern – Hiring Event with AECOM – Coral Gables, FL](https://jobs.smartrecruiters.com/AECOM2/744000165842909-design-intern-hiring-event-with-aecom-coral-gables-fl) · Summer 2027 | Coral Gables, FL, us |  | 2026-12-08 | no visa sponsorship |
 | AECOM | [Design Intern – Hiring Event with AECOM – Coral Gables, FL](https://jobs.smartrecruiters.com/AECOM2/744000165842749-design-intern-hiring-event-with-aecom-coral-gables-fl) · Summer 2027 | Coral Gables, FL, us |  | 2026-12-08 | no visa sponsorship |
 | hopaero.com | [Winter Intern](https://jobs.gem.com/hopaero-com/am9icG9zdDqENeowOb4zMGaLW0lXc133) · Winter 2027 | HQ | $25/hour | 2026-12-08 |  |
@@ -79,7 +94,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Nemera | [Facilities and EHS Intern](https://jobs.smartrecruiters.com/Nemera/744000165291650-facilities-and-ehs-intern) | Buffalo Grove, Illinois, us | $24/hour | 2026-12-05 |  |
 | TerraPower LLC. | [Fuel Performance Model Validation Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535500009) | Bellevue, WA | $23.15 to $52.85/hour | 2026-12-05 |  |
 | Verizon | [Verizon Consumer Group: Next Gen Rep Experience Summer 2027 Internship](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Next-Gen-Rep-Experience-Summer-2027-Internship_R-1104283) · Summer 2027 | Basking Ridge, New Jersey (hybrid) | $27/hour | 2026-12-05 |  |
-| Place Showroom | [NYC Internship Spring 2027](https://jobs.lever.co/placeshowroom.com/9b067b1e-48f9-47ad-a6e5-94c919a4e36d) · Spring 2027 | New York City |  | 2026-12-05 |  |
 | Toyota Research Institute | [Automated Driving Advanced Development Intern, Pre-training and Interpretability](https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374) | Los Altos, CA | $45 to $70/hour | 2026-12-04 |  |
 | Achira | [Internship - Expression of Interest](https://jobs.ashbyhq.com/achira/54d4c7fa-0668-4680-a654-87518e548d6a) · Summer 2027 | San Francisco Office |  | 2026-12-04 |  |
 | Black & Veatch | [Power System Protection Intern - Studies](https://careers.bv.com/job/Houston-Power-System-Protection-Intern-Studies-TX-77001/1463054033/) | Dallas, TX, US |  | 2026-12-04 |  |
@@ -184,8 +198,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Bosch | [Painter Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164302829-painter-intern) | Bethlehem, PA, us |  | 2026-11-30 |  |
 | Children's Health (Dallas) | [Summer 2027 Graduate Internship](https://jobsearch.childrens.com/us/en/job/34151) · Summer 2027 | Dallas, TX, US |  | 2026-11-30 |  |
 | SAP IT Business Systeme | [SAP iXp Intern - NA Campaign Advisory & Execution](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000163541279-sap-ixp-intern-na-campaign-advisory-execution) | Alpharetta, Georgia, us |  | 2026-11-30 |  |
-| Hearst | [Audience Intern - Summer 2027](https://job-boards.greenhouse.io/hearst/jobs/4466419009) · Summer 2027 | Houston, TX, United States | $15/hour | 2026-11-30 |  |
 | Hearst | [Audience Intern - Summer 2027](https://job-boards.greenhouse.io/hearst/jobs/4466386009) · Summer 2027 | Houston, TX, United States | $15/hour | 2026-11-30 |  |
+| Hearst | [Audience Intern - Summer 2027](https://job-boards.greenhouse.io/hearst/jobs/4466419009) · Summer 2027 | Houston, TX, United States | $15/hour | 2026-11-30 |  |
 | Hearst | [Intern](https://job-boards.greenhouse.io/hearst/jobs/4466478009) · Spring 2027 | Winter Park, FL, United States |  | 2026-11-30 |  |
 | Hextronics | [Intern](https://jobs.ashbyhq.com/hextronics/44760e14-d563-4d05-9486-48dc7cc937ee) · Summer 2027 | Miami |  | 2026-11-30 |  |
 | General Intuition & Medal | [Technical Interns and New Grads](https://jobs.ashbyhq.com/generalintuition-medal/69448319-5261-4828-a5c2-af35dc8c42b0) | New York City |  | 2026-11-30 |  |
@@ -359,8 +373,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | iCapital | [Investor Relations - Summer 2027 Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8938467002) · Summer 2027 | New York, New York, United States |  | 2026-11-19 |  |
 | Southern Poverty Law Center | [Intern, Hate Prevention (Summer 2027)](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8950825002) · Summer 2027 | Remote | $18.40/hour | 2026-11-19 |  |
 | Unbound Now | [Youth Prevention Internship - BCS](https://unboundnow.bamboohr.com/careers/155) | Bryan, Texas, United States |  | 2026-11-19 |  |
-| WellPower - All | [American Sign Language (ASL) Student Intern](https://job-boards.greenhouse.io/mentalhealthcenterofdenver/jobs/8208199003) | Denver |  | 2026-11-19 |  |
-| WellPower - Student Placements | [American Sign Language (ASL) Student Intern](https://job-boards.greenhouse.io/studentplacements/jobs/8208201003) | Denver |  | 2026-11-19 |  |
 | Ascendigo | [Summer Camp Sports Specialist/Intern](https://ascendigo.bamboohr.com/careers/145) · Summer | Carbondale, Colorado, United States |  | 2026-11-18 |  |
 | Alliance Animal Health | [DVM Student Externship](https://jobs.smartrecruiters.com/AllianceAnimalHealth/744000162172781-dvm-student-externship) | Wesley Chapel, FL, us |  | 2026-11-18 |  |
 | Amgen | [Grad Intern – Mass Spectrometry (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---Thousand-Oaks/Grad-Intern---Mass-Spectrometry--Summer-2027-_R-261946) · Summer 2027 | US - California - Thousand Oaks | $35.34 to $41.20/hour | 2026-11-18 |  |
@@ -634,8 +646,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Bethel University | [Student Worker: Campus Ministries](https://ats.rippling.com/bethel-university-students/jobs/f22b7db1-ad8c-4e84-9cc7-6e7cf741f191) | Saint Paul, MN |  | 2026-11-05 | no visa sponsorship |
 | Changing Lives Productions LLC | [Shorts Production Intern](https://dharmannstudios.bamboohr.com/careers/802) | Burbank, California, United States |  | 2026-11-05 |  |
 | BGE, Inc | [ATLANTA - Land/Site Development, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5417905008) | 245 TownPark Drive, Suite 470, Kennesaw, Georgia 30144 |  | 2026-11-05 |  |
-| BGE, Inc | [TAMPA - Land/Site Development, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5417915008) | 5426 Bay Center Dr., Suite 100, Tampa, Florida 33609 |  | 2026-11-05 |  |
-| BGE, Inc | [TAMPA - Public Works, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5417922008) | 5426 Bay Center Dr., Suite 100, Tampa, Florida 33609 |  | 2026-11-05 |  |
 | Crest Industries | [2027 Internships - All Disciplines](https://jobs.lever.co/crestoperations/4ad7d2f7-7775-4819-94c8-45627a11e66e) | Pineville, Louisiana |  | 2026-11-05 |  |
 | Crop Quest | [Agronomy Intern - St. John, KS Division](https://cropquest.bamboohr.com/careers/172) | St. John, Kansas, United States |  | 2026-11-05 |  |
 | Crop Quest | [Agronomy Intern - Garden City, KS Division](https://cropquest.bamboohr.com/careers/173) | Scott City, Kansas, United States |  | 2026-11-05 |  |
@@ -661,7 +671,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Unbound Now | [Youth Prevention Internship-North Texas](https://unboundnow.bamboohr.com/careers/144) | Fort Worth, Texas, United States |  | 2026-11-05 |  |
 | Thea Energy | [Physics Intern - Spring/Summer 2027](https://jobs.lever.co/thea.energy/a2396f89-49c9-4ff4-adc5-37b91e227df5) · Summer 2027 | Kearny, NJ | $18 to $30/hour | 2026-11-05 |  |
 | Reply | [Social Network Intern](https://jobs.lever.co/reply/7bb0afb0-cea1-4e7a-b51e-1c529f37d843) | Chicago, Illinois | $17.05/hour | 2026-11-05 |  |
-| The Weather Company | [Weather Science Intern](https://job-boards.greenhouse.io/theweathercompany/jobs/5209679007) | Atlanta, GA (hybrid) | $35 to $50/hour | 2026-11-05 |  |
 | Bang Zoom! Studios | [Support Intern (Fall/Winter 2026)](https://bangzoomstudios.bamboohr.com/careers/55) · Winter 2026 | Burbank, California, United States |  | 2026-11-05 |  |
 | Crop Quest | [Agronomy Intern - General Consideration](https://cropquest.bamboohr.com/careers/167) | Dodge City, Kansas, United States |  | 2026-11-05 | no visa sponsorship |
 | Third City Christian Church | [Summer Internship](https://thirdcitychristianchurch.bamboohr.com/careers/31) · Summer 2027 | Grand Island, Nebraska, United States |  | 2026-11-05 |  |
@@ -747,12 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Beli | [Product Design Intern - Summer 2027](https://beli.breezy.hr/p/d626dd05f64d-product-design-intern-summer-2027) · Summer 2027 | New York, NY |  | 2026-11-04 |  |
 | Reliant Mission | [Fountain City Church Internship](https://reliantinternships.breezy.hr/p/4965f0c63484-fountain-city-church-internship) | Knoxville, TN |  | 2026-11-04 |  |
 | GripFusion | [Internship Opportunities](https://gripfusion.breezy.hr/p/9f819bbe534a-internship-opportunities) | Ann Arbor, MI |  | 2026-11-04 |  |
-| Center for Strategic and International Studies, Inc. | [Spring Intern, Asia Maritime Transparency Initiative](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4476570009) · Spring | Washington, D.C. | $18.40 to $20.40/hour | 2026-11-04 |  |
-| Center for Strategic and International Studies, Inc. | [Spring Intern, Center for the Industrial Base](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4474425009) · Spring | Washington, D.C. | $18.40 to $20.40/hour | 2026-11-04 |  |
-| Ayar Labs | [Intern, Laser Die Validation](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a19e0f78b5051e) | San Jose, CA, United States | $50 to $60/hour | 2026-11-04 |  |
-| Boston Scientific | [Process Development Co-op - Summer/Fall 2027](https://bostonscientific.eightfold.ai/careers/job/563602813554206) · Fall 2027 | Arden Hills, MN, US (hybrid) | $43,368 to $73,736 | 2026-11-04 | no visa sponsorship |
-| Fussball Club Cincinnati LLC (“FC Cincinnati”) | [Athletic Development Intern](https://job-boards.greenhouse.io/fccincinnati/jobs/8177629003) | Cincinnati, OH |  | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Intern/Co-op - Environmental (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4463370009) · Summer 2027 | Nashville, TN |  | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Intern/Co-op – Land Surveying (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4467231009) · Summer 2027 | New York, NY | $25 to $28/hour | 2026-11-04 |  |
-| Marsh McLennan | [Retirement Services Intern - Retirement Services](https://mmc.wd1.myworkdayjobs.com/MMC/job/Golden-Valley---Golden/Retirement-Services-Intern---Retirement-Services_R_371623) | Golden Valley - Golden | $20/hour | 2026-11-04 |  |
-| SharkNinja | [Spring 2027: Ninja Test Kitchen Co-op (January through June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4722650006) · Spring 2027 | Needham, MA, United States | $28 to $34/hour | 2026-11-04 |  |
