@@ -1,12 +1,25 @@
 # Internships and co-ops: Skilled trades, service and retail
 
-636 open, newest first (by the date the scraper first saw them), updated 2026-12-11.
+649 open, newest first (by the date the scraper first saw them), updated 2026-12-12.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
-| EquipmentShare | [Heavy Equipment Technician (Mechanic) Apprentice](https://www.equipmentshare.com/careers/openings/?gh_jid=8474474) | Golden, CO | $17 to $26/hour | 2026-12-11 |  |
+| BathWorks Michigan | [Apprentice Plumber / Installer](https://job-boards.greenhouse.io/bathworksmichigan/jobs/5508952008) | Novi, Michigan, United States |  | 2026-12-12 |  |
+| Bosch | [Apprentice Machinist](https://jobs.smartrecruiters.com/BoschGroup/744000166709089-apprentice-machinist) | Mount Prospect, IL, us | $33 to $38/hour | 2026-12-12 | no visa sponsorship |
+| CenTrio | [Maintenance Technician Apprentice](https://centrio.bamboohr.com/careers/74) | New Orleans, Louisiana, United States |  | 2026-12-12 |  |
+| Guild Garage Group | [Garage Door - Technician Apprentice](https://job-boards.greenhouse.io/guildgaragegroup/jobs/4547357009) | Enid, Oklahoma, United States | $17.50/hour | 2026-12-12 |  |
+| Kroger | [Summer 2027 Store Management/Leadership Essentials Intern - Novi, Michigan](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/261975) · Summer 2027 | Novi, MI, United States |  | 2026-12-12 |  |
+| QE Solar | [Apprentice Technician - Tucson, AZ](https://ats.rippling.com/qesolar/jobs/cc79512e-3618-4d3b-a017-6f238e7f0318) | Tucson, AZ |  | 2026-12-12 |  |
+| RR Donnelley | [Digital Press Operator Apprentice 1st shift](https://jobs.smartrecruiters.com/RRDonnelley/744000166731653-digital-press-operator-apprentice-1st-shift) | Cudahy, WI, us | $20 to $26/hour | 2026-12-12 |  |
+| RR Donnelley | [Digital Press Operator Apprentice 3rd Shift](https://jobs.smartrecruiters.com/RRDonnelley/744000166731124-digital-press-operator-apprentice-3rd-shift) | Cudahy, WI, us | $20 to $26/hour | 2026-12-12 |  |
+| Suburban Enterprises | [Apprentice Electrician](https://suburbanenterprises.bamboohr.com/careers/366) | Appleton, Wisconsin, United States |  | 2026-12-12 |  |
+| Wabash Valley Power Alliance | [Carroll White REMC Groundman / Apprentice Lineman](https://jobs.smartrecruiters.com/WabashValleyPowerAlliance/744000166711108-carroll-white-remc-groundman-apprentice-lineman) | Delphi, IN, us |  | 2026-12-12 |  |
+| Siemens | [Fire Alarm Systems Technician Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/521780) | Harleysville, Pennsylvania, United States of America | $22 to $24/hour | 2026-12-12 |  |
+| Acds | [Apprenticely Pre-Apprenticeship Scholarship Application](https://jobs.lever.co/acds/55ca5744-929e-44a5-8822-1121b0667fc8) | Arkansas (remote) |  | 2026-12-12 |  |
+| Wilkinson Electric | [Electrician - Southern Utah - Journeyman & Apprentice - Not currently Hiring - Please fill out if interested i](https://wilkinsonelectric.bamboohr.com/careers/35) | St George, Utah, United States |  | 2026-12-12 |  |
+| Wilkinson Electric | [Electrician - Northern Utah - Journeyman & Apprentice - Not currently Hiring - Please fill out if interested i](https://wilkinsonelectric.bamboohr.com/careers/33) | Springville, Utah, United States |  | 2026-12-12 |  |
 | JGM | [Shop Apprentice- multiple openings](https://jgmusa.bamboohr.com/careers/350) | Coatesville, Pennsylvania, United States | $20 to $150/hour | 2026-12-11 |  |
 | Salesforce | [Summer 2027 Intern - Demand & Delivery](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Demand---Delivery-Intern_JR370170-1) · Summer 2027 | Indiana - Indianapolis |  | 2026-12-11 |  |
 | T3 Services Group | [Drain Install Apprentice](https://radiant-plumbing-and-air-conditioning.breezy.hr/p/97fbcf8d17be-drain-install-apprentice) | Austin, TX |  | 2026-12-11 |  |
@@ -370,9 +383,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Bill Howe Plumbing, Inc. | [Lining Apprentice](https://ats.rippling.com/bill-howe-careers/jobs/b9ef6161-c9fc-4b61-a16a-7e38dc817d53) | San Diego, CA |  | 2026-11-04 |  |
 | Anton Paar | [Apprenticeship - Working Trial 2027](https://jobs.smartrecruiters.com/AntonPaar1/744000148562099-apprenticeship-working-trial-2027) | Ashland - Virginia, VA, us |  | 2026-11-04 |  |
 | Fortis Fire & Safety | [Inspector Apprentice](https://job-boards.greenhouse.io/fortisfiresafety/jobs/4399473009) | Boynton Beach, FL |  | 2026-11-04 |  |
-| Hydrite | [Technical Service Intern - Food & Dairy](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8186685) · Summer 2027 | Boise, ID |  | 2026-11-04 |  |
-| Hydrite | [Technical Service Intern - Food & Dairy](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8186652) · Summer 2027 | Dodge City, KS |  | 2026-11-04 |  |
 | Hydrite | [Technical Service Intern - Food & Dairy](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8186648) · Summer 2027 | Lubbock, TX |  | 2026-11-04 |  |
+| Hydrite | [Technical Service Intern - Food & Dairy](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8186652) · Summer 2027 | Dodge City, KS |  | 2026-11-04 |  |
+| Hydrite | [Technical Service Intern - Food & Dairy](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8186685) · Summer 2027 | Boise, ID |  | 2026-11-04 |  |
 | Syska Hennessy Group | [Plumbing Engineering Summer Intern](https://job-boards.greenhouse.io/syskahennessy/jobs/8175610) · Summer | Los Angeles, CA | $24 to $27/hour | 2026-11-04 |  |
 | Murgado Automotive Group | [Apprentice / Express Technician - Audi Stuart!](https://jobs.lever.co/murgadoautomotive/02aad680-5d20-4a27-8f4b-f4e6d26fdf6e) | Stuart, FL | $18/hour | 2026-11-04 |  |
 | CVS Health | [Retail Store Management Internship Summer 2027 - Texas - Dallas Metro](https://jobs.cvshealth.com/us/en/job/R1024496) · Summer 2027 | 1372 BELTLINE RD, Garland, Texas,United States | $16.50 to $24/hour | 2026-11-04 |  |

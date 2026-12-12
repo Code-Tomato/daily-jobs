@@ -1,11 +1,22 @@
 # Internships and co-ops: Other
 
-1,533 open, newest first (by the date the scraper first saw them), updated 2026-12-11. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,532 open, newest first (by the date the scraper first saw them), updated 2026-12-12. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Antares | [Directed Energy Intern - Summer 2027](https://jobs.ashbyhq.com/Antares/47ed8dfd-130d-4b5c-9e08-52b0152022c1) · Summer 2027 | Los Angeles |  | 2026-12-12 | US citizens/persons only |
+| Association To Preserve Cape Cod | [Summer/Fall 2027 Cyanobacteria Monitoring Internship](https://associationtopreservecapecod.bamboohr.com/careers/41) · Fall 2027 | DENNIS, Massachusetts, United States |  | 2026-12-12 |  |
+| Center for Strategic and International Studies, Inc. | [Spring Intern, Renewing American Innovation](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4544613009) · Spring | Washington, D.C. | $18.40 to $20.40/hour | 2026-12-12 |  |
+| Expeditors | [Full-Time Internship - Customs Brokerage](https://jobs.smartrecruiters.com/Expeditors/744000166745109-full-time-internship-customs-brokerage) | Hawthorne, CA, us | $19 to $20/hour | 2026-12-12 | no visa sponsorship |
+| Expeditors | [Air Export, Intern *Full-Time*](https://jobs.smartrecruiters.com/Expeditors/744000166731790-air-export-intern-full-time-) | Hawthorne, CA, us | $20/hour | 2026-12-12 | no visa sponsorship |
+| Firestorm | [Product Intern](https://jobs.gem.com/firestorm/am9icG9zdDrsn2vKPh7g1V3rFjsg6BLA) | San Diego, CA | $28 to $34/hour | 2026-12-12 | US citizens/persons only |
+| Innocence Project | [Spring 2027 Social Work Intern](https://apply.workable.com/j/7EB3377712) · Spring 2027 | New York, New York, United States | $19 to $21/hour | 2026-12-12 | no visa sponsorship |
+| Ramboll | [Intern, Site Solutions](https://jobs.smartrecruiters.com/Ramboll3/744000166709359-intern-site-solutions) | Oakland, California, us | $22 to $25/hour | 2026-12-12 |  |
+| Timmons Group | [Land Survey Internship - Summer 2027](https://jobs.smartrecruiters.com/TimmonsGroup1/744000166706499-land-survey-internship-summer-2027) · Summer 2027 | Elizabeth City, NC, us |  | 2026-12-12 |  |
+| Microsoft | [Product Design INTERN](https://apply.careers.microsoft.com/careers/job/1970393557114189) | Redmond, WA, US |  | 2026-12-12 |  |
+| Skyworks | [RFIC Design / 6-month Summer/Fall Co-op (June '27 - Dec '27)](https://careers.skyworksinc.com/job/Andover-RFIC-Design-6-month-SummerFall-Co-op-%28June-'27-Dec-'27%29-MA-01810/1458003300/) · Summer | Andover, MA, US | $23 to $49/hour | 2026-12-12 |  |
 | The Evoke Agency | [Internship - Summer 2027](https://theevokeagency.bamboohr.com/careers/137) · Summer 2027 | Madison, Wisconsin, United States |  | 2026-12-11 |  |
 | BorgWarner | [Quality Intern](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Quality-Intern_R2026-4719) | Auburn Hills - Michigan - USA |  | 2026-12-11 |  |
 | Bosch | [A.I. Integration Intern](https://jobs.smartrecruiters.com/BoschGroup/744000166533729-a-i-integration-intern) | Albion, IN, us |  | 2026-12-11 |  |
@@ -34,7 +45,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ICF | [2027 Summer Intern, Natural Resources (Southern California)](https://careers.icf.com/us/en/job/R2603520) · Summer 2027 | Irvine, California, United States of America (hybrid) | $23 to $28/hour | 2026-12-10 | no visa sponsorship |
 | Lightmatter | [Laser Development Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5506048008?gh_jid=5506048008) · Summer 2027 | Mountain View, CA | $60 to $67/hour | 2026-12-10 |  |
 | Colorado Legal Services | [Summer Law Student Internship – Denver Consumer Unit](https://coloradolegalservices.bamboohr.com/careers/176) · Summer | Denver, Colorado, United States |  | 2026-12-10 |  |
-| LaBella Associates | [Architecture Intern](https://apply.workable.com/j/2986F9650B) | Rochester, New York, United States | $16 to $20/hour | 2026-12-10 |  |
 | Colorado Legal Services | [Summer Law Student Internship – Denver Family & Children Unit](https://coloradolegalservices.bamboohr.com/careers/169) · Summer | Denver, Colorado, United States |  | 2026-12-10 |  |
 | Colorado Legal Services | [Summer Law Student Internship – Denver Housing Unit](https://coloradolegalservices.bamboohr.com/careers/175) · Summer | Denver, Colorado, United States |  | 2026-12-10 |  |
 | UCAR / NCAR | [2027 NSF Unidata Student Intern](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1) | Boulder, CO | $23.41 to $28.32/hour | 2026-12-10 | no visa sponsorship |
@@ -71,7 +81,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | National Laboratory of the Rockies (NREL) | [Graduate Year Round Intern: Grid Scheduling and Next-Generation Ancillary Services](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Year-Round-Intern--Grid-Scheduling-and-Next-Generation-Ancillary-Services_R14671) | Golden, CO | $44,500 to $71,200 | 2026-12-08 |  |
 | NBCUniversal | [NBC Connecticut Reporter Intern - Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000165801504-nbc-connecticut-reporter-intern-summer-2027) · Summer 2027 | Hartford, Connecticut, us | $17.48/hour | 2026-12-08 | no visa sponsorship |
 | Texas Tech University | [Department Intern - Early Head Start](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=929617) | Lubbock, Texas, US | $13 to $20.82/hour | 2026-12-08 |  |
-| Woolpert | [Aviation Design Intern (Summer 2027)](https://job-boards.greenhouse.io/woolpert/jobs/4530739009) · Summer 2027 | Indianapolis, IN | $23 to $27/hour | 2026-12-08 | no visa sponsorship |
 | Unbound Now | [Internship-The Underground Drop-In Center](https://unboundnow.bamboohr.com/careers/131) | Fort Worth, Texas, United States |  | 2026-12-08 |  |
 | Oaktree Capital Management | [2027 Summer Internships: Enterprise Solutions](https://oaktree.wd1.myworkdayjobs.com/Oaktree/job/XMLNAME-2027-Summer-Internships--Enterprise-Solutions_2026-600) · Summer 2027 |  | $36/hour | 2026-12-07 |  |
 | Expeditors | [Senior Intern](https://jobs.smartrecruiters.com/Expeditors/744000165546039-senior-intern) | Piperton, TN, us |  | 2026-12-07 | no visa sponsorship |
@@ -122,7 +131,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Analog Devices | [Product Applications Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CO-Colorado-Springs-Centennial/Product-Applications-Intern_R267465) | US, CO, Colorado Springs, Centennial | $19 to $35/hour | 2026-12-03 |  |
 | Black & Veatch | [Instrument & Controls Intern - SCADA](https://careers.bv.com/job/Houston-Instrument-&-Controls-Intern-SCADA-TX-77001/1462718633/) | Houston, TX, US |  | 2026-12-03 |  |
 | Custer Inc. | [Interior Design Intern](https://ats.rippling.com/custer-inc/jobs/b324b175-4d57-4fae-9a49-f4961269ed61) | Grand Rapids, MI |  | 2026-12-03 |  |
-| Dga | [Spring 2027 Fundraising Internship](https://jobs.lever.co/dga/7ab1855e-1447-4f44-acf0-f37f3ddf457e) · Spring 2027 | Washington, DC |  | 2026-12-03 |  |
 | Expeditors | [Senior Intern / Sun-Thur, 8am-5pm](https://jobs.smartrecruiters.com/Expeditors/744000164866280-senior-intern-sun-thur-8am-5pm) | Charlotte, NC, us |  | 2026-12-03 | no visa sponsorship |
 | Granger Construction | [Safety Intern](https://jobs.gem.com/granger-construction/am9icG9zdDrZkYZ5kYP6jQmAxraH1j2G) | Lansing, MI |  | 2026-12-03 |  |
 | Hoppe Development | [Real Estate Development Intern](https://hoppedevelopment.bamboohr.com/careers/208) | Lincoln, Nebraska, United States |  | 2026-12-03 |  |
@@ -168,7 +176,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Hyundai Motor America | [Durability Intern (Internship - Summer 2027)](https://careers-americas.hyundai.com/hatci/job/California-City-Durability-Intern-%28Internship-Summer-2027%29-CA-93505/1454567800/) · Summer 2027 | California City, CA, US | $32 to $36/hour | 2026-12-01 | no visa sponsorship |
 | Hyundai Motor America | [Closures Mechanism & Sealing Intern (Internship - Summer 2027)](https://careers-americas.hyundai.com/hatci/job/Ann-Arbor-Closures-Mechanism-&-Sealing-Intern-%28Internship-Summer-2027%29-MI-48108/1454571400/) · Summer 2027 | Ann Arbor, MI, US |  | 2026-12-01 | no visa sponsorship |
 | Hyundai Motor America | [CAS Design Intern (Internship - Summer 2027)](https://careers-americas.hyundai.com/hatci/job/Irvine-CAS-Design-Intern-%28Internship-Summer-2027%29-CA-92618/1454604100/) · Summer 2027 | Irvine, CA, US | $34 to $36/hour | 2026-12-01 | no visa sponsorship |
-| LaBella Associates | [Architecture Intern](https://apply.workable.com/j/8CFA3E6838) | Latham, New York, United States | $16 to $20/hour | 2026-12-01 |  |
 | McMurry University | [Work Study - Spring '27 - Band Student Worker](https://mcmurry.bamboohr.com/careers/127) · Spring 2027 | Abilene, Texas, United States |  | 2026-12-01 |  |
 | NextEra Energy | [Technical Intern - Wind (2- Year Degree ONLY): Blue Summit - Vernon, TX](https://jobs.nexteraenergy.com/job/Vernon-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Blue-Summit-Vernon%2C-TX-TX-76384/1454511700/) | Vernon, TX, US |  | 2026-12-01 |  |
 | NextEra Energy | [Technical Intern - Wind (2- Year Degree ONLY): Brady Wind - Dickinson, ND](https://jobs.nexteraenergy.com/job/Dickinson-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Brady-Wind-Dickinson%2C-ND-ND-58601/1454526100/) | Dickinson, ND, US |  | 2026-12-01 |  |
@@ -749,10 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Civitech | [General--Interested in future (Intern) opportunities?](https://jobs.lever.co/civitech/8fb8b8fa-d38a-44d8-b987-2cff9f75648e) | Austin, TX or Remote |  | 2026-11-05 |  |
 | AeroVect | [Autonomy Intern](https://jobs.smartrecruiters.com/AeroVect/743999725988642-autonomy-intern) | San Francisco, CA, us |  | 2026-11-05 |  |
 | Stoss | [Internship--Landscape Architecture + Urbanism](https://stoss-inc.breezy.hr/p/0c097b3f0ae1-internship-landscape-architecture-urbanism) | Boston, MA |  | 2026-11-05 |  |
-| Integrated Resources INC | [Intern](https://jobs.smartrecruiters.com/IntegratedResourcesINC/93063390-intern) | Philadelphia, PA, us |  | 2026-11-05 |  |
-| Franklin Electric | [Summer 2027 Facilities Intern](https://franklin-electric.pinpointhq.com/en/postings/8557fe17-8856-47b5-ab10-ba913c0396c5) · Summer 2027 | Fort Wayne, Indiana |  | 2026-11-05 |  |
-| Portnox | [Intern](https://portnox.pinpointhq.com/en/postings/3b45b423-210e-4045-a026-2981b80fcff0) | Austin, TX |  | 2026-11-05 |  |
-| Satterfield & Pontikes | [Intern - Summer 2027](https://satpon.bamboohr.com/careers/69) · Summer 2027 | San Antonio, Texas, United States |  | 2026-11-04 |  |
-| Beli | [Product Design Intern - Summer 2027](https://beli.breezy.hr/p/d626dd05f64d-product-design-intern-summer-2027) · Summer 2027 | New York, NY |  | 2026-11-04 |  |
-| Reliant Mission | [Fountain City Church Internship](https://reliantinternships.breezy.hr/p/4965f0c63484-fountain-city-church-internship) | Knoxville, TN |  | 2026-11-04 |  |
-| GripFusion | [Internship Opportunities](https://gripfusion.breezy.hr/p/9f819bbe534a-internship-opportunities) | Ann Arbor, MI |  | 2026-11-04 |  |

@@ -1,11 +1,19 @@
 # Internships and co-ops: Other engineering
 
-468 open, newest first (by the date the scraper first saw them), updated 2026-12-11.
+474 open, newest first (by the date the scraper first saw them), updated 2026-12-12.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AECOM | [Rail Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000166735427-rail-engineering-intern) · Summer 2027 | Chicago, IL, us |  | 2026-12-12 | no visa sponsorship |
+| AECOM | [Engineering Intern II](https://jobs.smartrecruiters.com/AECOM2/744000166707619-engineering-intern-ii) | Honolulu, HI, us |  | 2026-12-12 | no visa sponsorship |
+| Boston Scientific | [Electrophysiology R&D Engineering Intern](https://bostonscientific.eightfold.ai/careers/job/563602813639456) · Fall 2027 | Arden Hills, MN, US |  | 2026-12-12 | no visa sponsorship |
+| Boston Scientific | [Electrophysiology R&D Engineering Intern](https://bostonscientific.eightfold.ai/careers/job/563602813686577) · Fall 2027 | Arden Hills, MN, US |  | 2026-12-12 | no visa sponsorship |
+| Genius Sports | [Summer Engineering Internship 2027](https://boards.greenhouse.io/geniussports/jobs/7988854003?gh_jid=7988854003) · Summer 2027 | New York, New York, United States | $62/hour | 2026-12-12 |  |
+| Monolithic Power Systems | [Field Applications Engineer Intern](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose-CA/Field-Applications-Engineer-Intern_R-2192) | San Jose, CA | $40 to $45/hour | 2026-12-12 |  |
+| Vital Lyfe | [Membrane Science Internship - Summer 2027](https://jobs.ashbyhq.com/vital-lyfe/04fa8f15-e129-4cf0-8c2a-af9c773d51d2) · Summer 2027 | Los Angeles - Greater Area |  | 2026-12-12 |  |
+| Skyworks | [Summer/Fall Co-Op Applications Engineering](https://careers.skyworksinc.com/job/Woburn-SummerFall-Co-Op-Applications-Engineering-MA-01801/1458002000/) · Summer | Woburn, MA, US | $23 to $49/hour | 2026-12-12 |  |
 | AECOM | [Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000166525569-engineering-intern) | Houston, TX, us |  | 2026-12-11 | US citizens/persons only |
 | AECOM | [Dam Safety Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000166520178-dam-safety-engineering-intern) · Summer 2027 | Germantown, MD, us |  | 2026-12-11 | US citizens/persons only |
 | Apex Companies | [Engineering Internship (Spring/Summer 2027)](https://job-boards.greenhouse.io/apexcompanies/jobs/5507879008) · Summer 2027 | Boise, ID |  | 2026-12-11 | no visa sponsorship |
@@ -18,7 +26,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Alcon | [2027 R&D Innovate Boldly Externship](https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Fort-Worth-Texas/XMLNAME-2027-R-D-Innovate-Boldly-Externship_R-2026-51506) · Summer 2028 | Fort Worth, Texas |  | 2026-12-11 |  |
 | Apex Companies | [Engineering Internship (Spring/Summer 2027)](https://job-boards.greenhouse.io/apexcompanies/jobs/5472025008) · Summer 2027 | Boise, ID |  | 2026-12-11 | no visa sponsorship |
 | Cerebras | [System Engineer Intern](https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b) | Sunnyvale, CA |  | 2026-12-10 |  |
-| Clera | [GTM Intern](https://jobs.ashbyhq.com/Clera/9e1b00ac-d455-4711-9073-7d502daadd46) | San Francisco |  | 2026-12-10 |  |
 | Forward | [Productivity Engineering Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003) · Spring 2027 | Santa Clara | $40/hour | 2026-12-10 |  |
 | Teradyne | [Factory Applications Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1457375200/) · Spring 2027 | North Reading, MA, US | $25.50 to $47/hour | 2026-12-10 | no visa sponsorship |
 | Teradyne | [Factory Applications Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1457377100/) · Spring 2027 | North Reading, MA, US | $25.50 to $47/hour | 2026-12-10 | no visa sponsorship |
@@ -146,8 +153,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | NBCUniversal | [Media Tech: Product & Engineering Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000160652254-media-tech-product-engineering-internships-summer-2027) · Summer 2027 | Universal City, CA, us | $38 to $43/hour | 2026-11-10 | no visa sponsorship |
 | NBCUniversal | [Media Tech: Product & Engineering Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000160652809-media-tech-product-engineering-internships-summer-2027) · Summer 2027 | New York, NY, us | $38 to $43/hour | 2026-11-10 | no visa sponsorship |
 | PTC | [EDU Engineering Solutions Intern (Summer 2027)](https://ptc.wd1.myworkdayjobs.com/PTC/job/Boston-MA-USA/EDU-Engineering-Solutions-Intern--Summer-2027-_JR112949-1) · Summer 2027 | Boston, MA, USA | $28 to $36/hour | 2026-11-10 | no visa sponsorship |
-| Simpson Gumpertz & Heger | [Technical Intern, Fire Protection Engineering Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8864358002?gh_jid=8864358002) · Summer 2027 | New York, New York, United States | $30.25 to $38.25/hour | 2026-11-09 |  |
 | Simpson Gumpertz & Heger | [Technical Intern, Fire Protection Engineering Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8863492002?gh_jid=8863492002) · Summer 2027 | Waltham, Massachusetts, United States | $30.25 to $38.25/hour | 2026-11-09 |  |
+| Simpson Gumpertz & Heger | [Technical Intern, Fire Protection Engineering Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8864358002?gh_jid=8864358002) · Summer 2027 | New York, New York, United States | $30.25 to $38.25/hour | 2026-11-09 |  |
 | City and County of San Francisco | [San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Engineering Intern (L](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016714546-san-francisco-municipal-transportation-agency-student-intern-program-summer-2027-5381-engineering-intern-level-2-) · Summer 2027 | San Francisco, CA, us | $40.77/hour | 2026-11-07 |  |
 | RMF Engineering, Inc | [Intern/Co-Op - PA](https://apply.workable.com/j/BD5080C814) | York, Pennsylvania, United States |  | 2026-11-07 | no visa sponsorship |
 | TMEIC Corporation Americas | [Intern - Engineer (Spring2027) IS (ET26080)](https://apply.workable.com/j/532EE44DFB) · Spring 2027 | Roanoke, Virginia, United States |  | 2026-11-07 | no visa sponsorship |
@@ -197,10 +204,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | STR | [5G SA O-RAN Test Bed Co-Op (Engineering Co-Op)](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4726405006) | Woburn, MA | $25.20 to $54/hour | 2026-11-04 | US citizens/persons only |
 | 42dot | [Internship, Foundation Models](https://jobs.ashbyhq.com/42dot/da2487a2-afa1-464e-9f08-bf448e2b2f3b) | Sunnyvale, United States |  | 2026-11-04 |  |
 | EraDrive | [Engineering Intern](https://jobs.ashbyhq.com/eradrive/2e859dab-3dfa-4d27-b0ab-67f70f0412ec) | Palo Alto |  | 2026-11-04 |  |
-| Westmag | [Engineering Intern (Jan 2027)](https://jobs.ashbyhq.com/westmag/590ae373-6aab-4d70-a9c9-9b3c08e48408) | South San Francisco |  | 2026-11-04 |  |
 | HP IQ | [Engineering Intern, Wireless Automation and Test (Summer 2027)](https://job-boards.greenhouse.io/hpiq/jobs/6114741004) · Summer 2027 | San Francisco, CA | $40 to $50/hour | 2026-11-04 |  |
-| Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5462641008) | Denver, Colorado, United States | $20 to $30/hour | 2026-11-04 |  |
 | Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5462623008) | Allen, Texas, United States | $20 to $30/hour | 2026-11-04 |  |
+| Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5462641008) | Denver, Colorado, United States | $20 to $30/hour | 2026-11-04 |  |
 | Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5462676008) | Denver, Colorado, United States | $20 to $30/hour | 2026-11-04 |  |
 | SOCOTEC | [Life Safety – Fire & Life Safety Engineering Intern](https://jobs.smartrecruiters.com/Socotec/744000157922529-life-safety-fire-life-safety-engineering-intern) | Worcester, MA, us |  | 2026-11-04 |  |
 | SOCOTEC | [Life Safety – Fire & Life Safety Engineering Intern](https://jobs.smartrecruiters.com/Socotec/744000157921000-life-safety-fire-life-safety-engineering-intern) | Coral Gables, FL, us |  | 2026-11-04 |  |

@@ -1,11 +1,13 @@
 # Internships and co-ops: Science and research
 
-134 open, newest first (by the date the scraper first saw them), updated 2026-12-11.
+135 open, newest first (by the date the scraper first saw them), updated 2026-12-12.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| General Proximity | [Research Associate Intern, Assay Development & Cell Biology](https://job-boards.greenhouse.io/generalproximity/jobs/6290542004) | San Francisco, CA | $30/hour | 2026-12-12 |  |
+| RE/SPEC Inc. | [Student Geology/Engineering Intern](https://jobs.smartrecruiters.com/RESPECInc/744000166718589-student-geology-engineering-intern) | Cheyenne, WY, us |  | 2026-12-12 |  |
 | Constellation Energy | [Summer 2027 Chemical Engineering Intern - Byron, IL](https://jobs.constellationenergy.com/careers-home/jobs/138592) · Summer 2027 | Byron, Illinois |  | 2026-12-11 |  |
 | AbbVie | [2027 Translational Safety Pharmacology New Approach Methodologies (NAMs) Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017350567-2027-translational-safety-pharmacology-new-approach-methodologies-nams-intern) | North Chicago, IL, us |  | 2026-12-10 |  |
 | AbbVie | [2027 Safety Pharmacology Neurobehavioral Intern (Masters)](https://jobs.smartrecruiters.com/AbbVie/3743990017285797-2027-safety-pharmacology-neurobehavioral-intern-masters-) | North Chicago, IL, us |  | 2026-12-08 |  |
@@ -23,7 +25,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | AbbVie | [2027 Genomic Medicine Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017201316-2027-genomic-medicine-intern-phd-) | North Chicago, IL, us |  | 2026-12-03 |  |
 | AbbVie | [2027 Clinical Pharmacology Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017185270-2027-clinical-pharmacology-intern-phd-) | North Chicago, IL, us |  | 2026-12-03 |  |
 | Cedars-Sinai | [Research Intern, Koltsova Lab](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22473) | Los Angeles, CA, United States |  | 2026-12-03 |  |
-| Trace3 | [Innovation Research & Development Lab Intern](https://job-boards.greenhouse.io/trace3/jobs/8306880?gh_jid=8306880) | Houston, TX | $18 to $27/hour | 2026-12-03 |  |
 | BioAgilytix | [Scientific Research Intern](https://jobs.lever.co/bioagilytix/15cf94be-093e-49a6-ad47-e5aea261829e) | San Diego, CA |  | 2026-12-02 |  |
 | BioAgilytix | [Scientific Research Intern](https://jobs.lever.co/bioagilytix/b4b50775-e027-48c5-8f4a-1a82e283ae47) | Boston, MA |  | 2026-12-02 |  |
 | Calico | [Intern, Vascular Cell Biology (BS)](https://www.calicolabs.com/careers/?gh_jid=8967933002) · Fall 2027 | South San Francisco, CA | $45 to $65/hour | 2026-12-02 |  |

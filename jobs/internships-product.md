@@ -1,11 +1,14 @@
 # Internships and co-ops: Product, program and project management
 
-270 open, newest first (by the date the scraper first saw them), updated 2026-12-11.
+272 open, newest first (by the date the scraper first saw them), updated 2026-12-12.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Boston Scientific | [Project Management Business Process Intern (IO&E)](https://bostonscientific.eightfold.ai/careers/job/563602813674045) · Fall 2027 | Maple Grove, MN, US | $43,368 to $73,736 | 2026-12-12 | no visa sponsorship |
+| Dell | [ISG Product Management Graduate Internship](https://jobs.dell.com/en/sites/CX_1/job/297775) | Round Rock, TX, United States | $46.33 to $50.60/hour | 2026-12-12 |  |
+| Pinterest | [Product Manager Intern 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | San Francisco, CA, US |  | 2026-12-12 |  |
 | Adobe | [2027 Intern - Design Program Manager](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Design-Program-Manager_R173614) | San Jose | $25 to $30/hour | 2026-12-11 |  |
 | Proofpoint | [Technical Program Manager Intern](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Sunnyvale-CA/Technical-Program-Manager-Intern_R15116) · Summer 2027 | Sunnyvale, CA |  | 2026-12-11 |  |
 | Zebra Technologies | [2027 Summer Internship (US) - Product Management, Advanced Data Capture](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648) · Summer 2027 | Holtsville, New York (hybrid) | $27 to $29/hour | 2026-12-11 | no visa sponsorship |
@@ -49,7 +52,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Snowflake | [Product Management Intern (Summer 2027)](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf) · Summer 2027 | US-CA-Menlo Park |  | 2026-11-25 |  |
 | State Street | [Project Management Office Intern - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801462) | Irvine, California, United States of America | $41,600 to $65,000 | 2026-11-25 |  |
 | Veolia Environnement SA | [Project Management Office Co-Op](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163461905-project-management-office-co-op) | Boston, MA, us | $27/hour | 2026-11-25 |  |
-| Emergent Labs | [Doom Scroller Intern](https://job-boards.greenhouse.io/emergentlabsinc/jobs/4518530009) | Remote |  | 2026-11-24 |  |
 | First Resonance | [Product Management Intern (Summer 2027)](https://jobs.ashbyhq.com/first-resonance/56d901c8-ad63-4206-b5cb-b5691585b741) · Summer 2027 | Los Angeles | $30 to $35/hour | 2026-11-24 | US citizens/persons only |
 | Illumio | [Technical Product Management Intern](https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af) · Winter 2026 | Sunnyvale, California - HQ |  | 2026-11-24 | no visa sponsorship |
 | Illumio | [Technical Program Manager Intern](https://jobs.ashbyhq.com/illumio/c7efc869-b5da-48ca-a6ce-defc15525a34) | Sunnyvale, California - HQ |  | 2026-11-24 | no visa sponsorship |

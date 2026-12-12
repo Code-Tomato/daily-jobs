@@ -1,11 +1,12 @@
 # New grad and entry level: Product, program and project management
 
-275 open, newest first (by the date the scraper first saw them), updated 2026-12-11.
+274 open, newest first (by the date the scraper first saw them), updated 2026-12-12.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of New York | [Project Manager (Environmental)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413376-project-manager-environmental-) | New York City, NY, us |  | 2026-12-12 |  |
 | City of New York | [PROJECT MANAGER](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389556-project-manager) | New York, NY, us |  | 2026-12-11 |  |
 | City of New York | [Bureau of Bridges-Associate Project Manager III](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389496-bureau-of-bridges-associate-project-manager-iii) | New York City, NY, us |  | 2026-12-11 |  |
 | Google | [Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Comp](https://www.google.com/about/careers/applications/jobs/results/105901087323497158) | Papillion, NE, USA / Austin, TX, USA / Midlothian, TX, USA | $116,000 to $165,000 | 2026-12-11 |  |
@@ -17,7 +18,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Navy Federal Credit Union | [Associate Project Manager](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34839) | Pensacola, FL, United States |  | 2026-12-09 |  |
 | Paychex | [Client Migration Project Manager](https://careers.paychex.com/careers-home/jobs/52813) | May reside in any Paychex location, United States | $59,669.90 to $93,766.99 | 2026-12-09 |  |
 | REXEL | [Project Manager](https://jobs.smartrecruiters.com/REXEL1/744000165998223-project-manager) | Pasadena, TX, us |  | 2026-12-09 |  |
-| Datavant | [Risk Adjustment Coding Project Manager](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5489482008) | Remote - United States | $75,000 to $90,000 | 2026-12-09 | no visa sponsorship |
+| Datavant | [Risk Adjustment Coding Project Manager](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5489482008) | Remote - United States | $75,000 to $95,000 | 2026-12-09 | no visa sponsorship |
 | REXEL | [Project Manager - Wire & Cable](https://jobs.smartrecruiters.com/REXEL1/744000165788739-project-manager-wire-cable) | Richmond, VA, us |  | 2026-12-08 |  |
 | Saronic | [Associate Product Manager](https://jobs.ashbyhq.com/saronic/faedc1a5-99c2-41c8-a7ce-8329084b0224) | Austin, TX |  | 2026-12-07 | US citizens/persons only |
 | Bertelsmann | [Supply Chain Project Manager Trainee](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000165318804-supply-chain-project-manager-trainee) | Memphis, Tennessee (TN), us |  | 2026-12-05 |  |
@@ -35,7 +36,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Sharp HealthCare | [Product Manager I - Digital Marketing - Day Shift - Full Time](https://sharp.wd1.myworkdayjobs.com/External/job/Virtual/Product-Manager-I---Digital-Marketing---Day-Shift---Full-Time_JR211933) | Virtual (remote) | $55.31 to $79.92/hour | 2026-12-03 |  |
 | St. Joseph Center | [Licensed ICMS Program Manager - Care Campus](https://jobs.smartrecruiters.com/STJOSEPHCENTER/744000164671479-licensed-icms-program-manager-care-campus) | Los Angeles, CA, us |  | 2026-12-02 |  |
 | Black & Veatch | [Design Build Project Manager](https://careers.bv.com/job/Blue-Ash-Design-Build-Project-Manager-OH/1462319133/) | Blue Ash, OH, US |  | 2026-12-02 |  |
-| Illumia, LLC | [Product Manager, Higher Education](https://job-boards.greenhouse.io/illumiallc/jobs/4523501009) | Alpharetta, Georgia, United States, Scottsdale, Arizona, United States | $80,000 to $85,000 | 2026-12-02 |  |
 | The Jewish Federations of North America | [Program Manager, Israel & Overseas- JFNA](https://job-boards.greenhouse.io/thejewishfederationsofnorthamerica/jobs/5498259008) | Jewish Federations of North America | $60,000 to $70,000 | 2026-12-02 |  |
 | impact.com | [Associate Product Manager (Contracting/Action Processing)](https://job-boards.greenhouse.io/impact/jobs/8871230002) | Seattle, WA | $85,000 to $95,000 | 2026-12-02 |  |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148646-project-manager) | New York City, NY, us |  | 2026-12-01 |  |
@@ -144,11 +144,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016455616-project-manager) | New York City, NY, us |  | 2026-11-04 |  |
 | AECOM | [Entry-Level Deputy Project Manager](https://jobs.smartrecruiters.com/AECOM2/744000157843708-entry-level-deputy-project-manager) | Philadelphia, PA, us |  | 2026-11-04 | no visa sponsorship |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464240008) | Olathe KS |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464244008) | Atlanta GA |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464229008) | Nashville TN |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464242008) | Omaha NE |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464243008) | Port St. Lucie FL |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464229008) | Nashville TN |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464244008) | Atlanta GA |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
 | iCapital | [Product Manager - Analyst / Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8907186002) | Colorado Springs, Colorado, United States | $60,000 to $90,000 | 2026-11-04 |  |
 | Pleasant Valley Corporation | [Project Manager, Parking Lot Solutions](https://pleasant-valley-corporation.breezy.hr/p/ed5f415fafa0-project-manager-parking-lot-solutions) | Medina, OH |  | 2026-11-04 |  |
 | REI Engineers | [Project Manager- Building Enclosure](https://rei.bamboohr.com/careers/83) | Raleigh, North Carolina, United States |  | 2026-11-04 |  |
@@ -172,7 +172,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | AECOM | [Entry-Level Deputy Project Managers - Hiring Event with AECOM - Boston](https://jobs.smartrecruiters.com/AECOM2/744000150216610-entry-level-deputy-project-managers-hiring-event-with-aecom-boston) | Boston, MA, us |  | 2026-11-04 | no visa sponsorship |
 | HexArmor | [Technical Project Manager](https://job-boards.greenhouse.io/hexarmor/jobs/7994586003) | Grand Rapids, Michigan, United States |  | 2026-11-04 |  |
 | Canam | [Project Management Assistant](https://jobs.smartrecruiters.com/GroupeCanam/744000148851569-project-management-assistant) | Glendale, AZ, us (hybrid) |  | 2026-11-04 |  |
-| Smartleaf | [Technical Product Manager](https://jobs.ashbyhq.com/smartleaf/f45b9ca9-55db-4c29-a8c5-2d4a9c704bd8) | Remote | $100,000 to $120,000 | 2026-11-04 | no visa sponsorship |
 | SunEnergy1 | [Assistant Project Manager – Scheduling](https://sunenergy1.breezy.hr/p/ee74fb6e3291-assistant-project-manager-scheduling) | Bethel, NC |  | 2026-11-04 |  |
 | EliseAI | [Associate Product Manager / Housing](https://jobs.ashbyhq.com/EliseAI/85db5edc-d93e-4b7b-be46-3895046f1dab) | San Francisco | $150,000 to $220,000 | 2026-11-04 |  |
 | Eurofins | [Project Management Associate](https://jobs.smartrecruiters.com/Eurofins/744000146219840-project-management-associate) | Louisville, KY, us |  | 2026-11-04 |  |

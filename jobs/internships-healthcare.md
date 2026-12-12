@@ -1,11 +1,26 @@
 # Internships and co-ops: Healthcare
 
-3,166 open, newest first (by the date the scraper first saw them), updated 2026-12-11. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,179 open, newest first (by the date the scraper first saw them), updated 2026-12-12. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Constellation Energy | [2027 Summer Commercial Transactions Intern (Baltimore, MD)](https://jobs.constellationenergy.com/careers-home/jobs/139497) · Summer 2027 | Baltimore, Maryland |  | 2026-12-12 |  |
+| Munson Healthcare | [Medical Assistant Apprenticeship - Cadillac Family Practice](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017400056-medical-assistant-apprenticeship-cadillac-family-practice) | Cadillac, Michigan, us | $17.01 to $17.26/hour | 2026-12-12 |  |
+| Northwestern Memorial Healthcare | [Pre-Psychology Undergraduate Intern Program - Summer 2027](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166676280-pre-psychology-undergraduate-intern-program-summer-2027) · Summer 2027 | Chicago, IL, us |  | 2026-12-12 |  |
+| Northwestern Memorial Healthcare | [Pre-Physician Assistant Undergraduate Intern Program - Northwestern Memorial Hospital - Summer 2027](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166671095-pre-physician-assistant-undergraduate-intern-program-northwestern-memorial-hospital-summer-2027) · Summer 2027 | Chicago, IL, us |  | 2026-12-12 |  |
+| Northwestern Memorial Healthcare | [Pre-Physician Assistant Undergraduate Intern Program - Northwestern Medicine Lake Forest Hospital - Summer 202](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166673559-pre-physician-assistant-undergraduate-intern-program-northwestern-medicine-lake-forest-hospital-summer-2027) · Summer 2027 | Lake Forest, IL, us |  | 2026-12-12 |  |
+| Northwestern Memorial Healthcare | [Student Nurse Extern Program - Summer 2027](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166672999-student-nurse-extern-program-summer-2027) · Summer 2027 | Chicago, IL, us |  | 2026-12-12 |  |
+| Northwestern Memorial Healthcare | [Student Nurse Intern Program - Summer 2027](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166671970-student-nurse-intern-program-summer-2027) · Summer 2027 | Chicago, IL, us |  | 2026-12-12 |  |
+| Parkland Health | [Respiratory Care Extern](https://wd12.myworkdaysite.com/recruiting/parklandhospital/Parkland_Careers/job/Parkland-LL-BLK-300/Respiratory-Care-Extern_990725) | Parkland: LL BLK 300 |  | 2026-12-12 |  |
+| The Wonderful Company | [Wonderful Scholar Summer Internship, Physical Wellness](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166753108-wonderful-scholar-summer-internship-physical-wellness) · Summer | Lost Hills, CA, us |  | 2026-12-12 | clearance |
+| UnitedHealth Group | [Medical Student Summer Intern](https://careers.unitedhealthgroup.com/job/eden-prairie/medical-student-summer-intern/34088/104477767280) · Summer | Eden Prairie, Minnesota | $18 to $32/hour | 2026-12-12 |  |
+| University of Pikeville | [WS - Spring Term INTERNSHIP – UPIKE Health & Human Performance – Fitness Assessor - IWS](https://upike.bamboohr.com/careers/644) · Spring | Pikeville, Kentucky, United States |  | 2026-12-12 |  |
+| Veterinary Emergency Group (VEG) | [Veterinary Technician Student Externship - Redmond, WA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6290458004?gh_jid=6290458004) | Redmond, Washington, United States |  | 2026-12-12 |  |
+| Franklin County Public Health | [HSP Intern](https://franklincounty.bamboohr.com/careers/257) | Columbus, Ohio, United States | $15.38/hour | 2026-12-12 |  |
+| Compass Health Center | [Group Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/7544314003) | Brookfield, Wisconsin, United States |  | 2026-12-12 |  |
+| Compass Health Center | [Group Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/5855727003) | Silver Spring, Maryland, United States |  | 2026-12-12 |  |
 | Munson Healthcare | [Medical Assistant Apprenticeship - Family Practice Center](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017386736-medical-assistant-apprenticeship-family-practice-center) | Traverse City, Michigan, us | $17.01 to $17.26/hour | 2026-12-11 |  |
 | Henry Ford Health | [Pharmacy Tech Apprentice](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017371349-pharmacy-tech-apprentice) | Saint Clair Shores, MI, us |  | 2026-12-11 |  |
 | Personal Growth Counseling Services | [Clinical Intern](https://personalgrowthcs.bamboohr.com/careers/198) | Toledo, Ohio, United States |  | 2026-12-11 |  |
@@ -22,8 +37,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Compass Health Center | [Art Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/6287012003) | Northbrook, Illinois, United States |  | 2026-12-10 |  |
 | Compass Health Center | [Family Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/5851748003) | Oak Brook, Illinois, United States |  | 2026-12-10 |  |
 | Compass Health Center | [Group Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/4846363003) | Oak Brook, Illinois, United States |  | 2026-12-10 |  |
-| Compass Health Center | [Group Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/4844423003) | Chicago, Illinois, United States |  | 2026-12-10 |  |
 | Compass Health Center | [Group Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/4844469003) | Northbrook, Illinois, United States |  | 2026-12-10 |  |
+| Compass Health Center | [Group Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/4844423003) | Chicago, Illinois, United States |  | 2026-12-10 |  |
 | AbbVie | [2027 Health Economics and Outcomes Research (HEOR) Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017329316-2027-health-economics-and-outcomes-research-heor-intern-phd-) | Mettawa, IL, us |  | 2026-12-09 |  |
 | AbbVie | [2027 Clinical Supply Project Management Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017319566-2027-clinical-supply-project-management-intern) | North Chicago, IL, us |  | 2026-12-09 |  |
 | AbbVie | [2027 Medical Device & Combination Product Quality Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017314926-2027-medical-device-combination-product-quality-intern) | North Chicago, IL, us |  | 2026-12-09 |  |
@@ -741,18 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105592) | 3066 STATE RT. 160, Gallipolis, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105720) | 4961 ROBERTS ROAD, Hilliard, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105708) | 3883 PARK MILL RUN DRIVE, Hilliard, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105710) | 201 MACCORKLE AVENUE, Saint Albans, West Virginia,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105557) | 5350 W MAIN ST, Kalamazoo, Michigan,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105348) | 3100 CLEVELAND AVE., Columbus, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105937) | 11506 S 4000 W, South Jordan, Utah,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105958) | 11525 S PARKWAY PLAZA DR, South Jordan, Utah,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105902) | 341 WEST HIGH ST, Bryan, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105440) | 2532 E. MAIN ST., Columbus, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105532) | 2600 W. MICHIGAN AVE., Kalamazoo, Michigan,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105929) | 9801 US HWY 1, Port Saint Lucie, Florida,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105579) | 885 OAKWOOD RD., Charleston, West Virginia,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105504) | 4205 MACCORKLE AVE., Charleston, West Virginia,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105970) | 1269 E 2100 S, Salt Lake City, Utah,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105876) | 8100 E BROAD ST, Reynoldsburg, Ohio,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105499) | 111 SOUTH MEMORIAL DRIVE, Lancaster, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105672) | 620 S. CLEVELAND AVE., Westerville, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |

@@ -1,11 +1,16 @@
 # New grad and entry level: Education
 
-390 open, newest first (by the date the scraper first saw them), updated 2026-12-11.
+395 open, newest first (by the date the scraper first saw them), updated 2026-12-12.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| UC Irvine | [Graduate Student Services Advisor](https://jobs.uci.edu/careers-home/jobs/164507) | Irvine, California | $61,530 to $72,607.50 | 2026-12-12 |  |
+| KIPP | [Middle School Building-Wide Support Teacher (Team Teacher)](https://jobs.smartrecruiters.com/KIPP/744000166745409-middle-school-building-wide-support-teacher-team-teacher-) | Columbus, OH, us |  | 2026-12-12 |  |
+| KIPP | [Middle School Electives Teacher (Music, Art, Physical Education, Drama, Dance, etc)](https://jobs.smartrecruiters.com/KIPP/744000166742940-middle-school-electives-teacher-music-art-physical-education-drama-dance-etc-) | Columbus, OH, us |  | 2026-12-12 |  |
+| KIPP | [High School Science Teacher](https://jobs.smartrecruiters.com/KIPP/744000166743839-high-school-science-teacher) | Columbus, OH, us |  | 2026-12-12 |  |
+| KIPP | [Elementary Art Teacher](https://jobs.smartrecruiters.com/KIPP/744000166742835-elementary-art-teacher) | Columbus, OH, us |  | 2026-12-12 |  |
 | UTRGV | [ACADEMIC ADVISOR](https://careers.utrgv.edu/postings/53371) | Edinburg, Texas |  | 2026-12-11 |  |
 | Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/a79f9b506d38-after-school-educator) | Chicago, IL | $20/hour | 2026-12-11 |  |
 | Promesa Academy | [Speech Language Pathologist (SLP) - Full time employee](https://jobs.lever.co/promesaacademy/dd9cbd21-79dc-4aa8-b757-466e628cd31c) | San Antonio, Texas |  | 2026-12-11 |  |
@@ -54,10 +59,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | UTRGV | [EARLY CHILDHOOD SPECIALIST](https://careers.utrgv.edu/postings/53289) | Edinburg, Texas |  | 2026-12-04 |  |
 | CompTech Computer Technologies | [Technical Order (TO) Librarian](https://job-boards.greenhouse.io/comptechcomputertechnologies/jobs/5501940008) | Warner Robins, GA |  | 2026-12-04 | clearance |
 | Southeast Alabama Regional Planning and Development Commission | [Teacher - Head Start](https://searpdc.bamboohr.com/careers/45) | Andalusia, Alabama, United States |  | 2026-12-04 |  |
-| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223839003) | Leland, North Carolina, United States | $14 to $144/hour | 2026-12-04 |  |
 | Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223840003) | Southport, North Carolina, United States | $14 to $144/hour | 2026-12-04 |  |
-| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223838003) | Shallotte, North Carolina, United States | $14 to $144/hour | 2026-12-04 |  |
 | Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223834003) | Wilmington, North Carolina, United States | $14 to $144/hour | 2026-12-04 |  |
+| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223838003) | Shallotte, North Carolina, United States | $14 to $144/hour | 2026-12-04 |  |
+| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223839003) | Leland, North Carolina, United States | $14 to $144/hour | 2026-12-04 |  |
 | BCRC | [Special Education Transition & Employment Specialist (Job Coach) for youth and adults](https://bcrc.bamboohr.com/careers/52) | Beaver, Pennsylvania, United States |  | 2026-12-04 |  |
 | Mission Bit | [Workshop Instructor](https://apply.workable.com/j/3F50E47925) | San Francisco, California, United States | $30/hour | 2026-12-04 |  |
 | Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/5d2a009732a3-after-school-educator) | Mendham, NJ | $21/hour | 2026-12-03 |  |

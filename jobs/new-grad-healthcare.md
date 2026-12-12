@@ -1,11 +1,326 @@
 # New grad and entry level: Healthcare
 
-13,210 open, newest first (by the date the scraper first saw them), updated 2026-12-11. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+13,358 open, newest first (by the date the scraper first saw them), updated 2026-12-12. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Boston Scientific | [CRM Field Clinical Representative - Houston, TX](https://bostonscientific.eightfold.ai/careers/job/563602813905398) | Houston, TX, US | $70,000 to $90,000 | 2026-12-12 | no visa sponsorship |
+| City of New York | [Junior Public Health Nurse, Bureau of School Health](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413271-junior-public-health-nurse-bureau-of-school-health) | Long Island City, NY, us |  | 2026-12-12 |  |
+| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5462540008) | Alabama | $15/hour | 2026-12-12 | no visa sponsorship |
+| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5490000008) | Atlanta | $15/hour | 2026-12-12 | no visa sponsorship |
+| Flo Health | [Patient Care Associate](https://job-boards.greenhouse.io/flohealth/jobs/8233103003) | United States | $20 to $23/hour | 2026-12-12 |  |
+| Texas Children's Hospital | [Patient Care Assistant - AUSTIN LDRP (Nights)](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429297) | Austin, TX, United States |  | 2026-12-12 |  |
+| Alliance Animal Health | [Registered Veterinary Technician](https://jobs.smartrecruiters.com/AllianceAnimalHealth/744000166750834-registered-veterinary-technician) | Charleston, WV, us |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Admissions Registered Nurse, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983217002) | Wilmington, MA 01887 / 42.557759298 / -71.172713717 | $60 to $70/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Adult Personal Care- Certified Home Health Aide (CHHA) Hourly](https://jobs.bayada.com/en/jobs?gh_jid=8983985002) | Livingston, NJ 07039 / 40.790284349 / -74.321330065 | $19 to $20/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Baylor Weekend, Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982811002) | Wilmington, MA 01887 / 42.557759298 / -71.172713717 | $58 to $63/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Caregiver - CNA / HHA - Flexible Day Hours](https://jobs.bayada.com/en/jobs?gh_jid=8957437002) | Bourne, MA 02532 / 41.746337808 / -70.606372385 | $23/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Certified Nurse Aide, CNA - Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8983792002) | Pittsboro, NC 27312 / 35.756142911 / -79.169846353 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Certified Nurse Aide, CNA - Home Visits](https://jobs.bayada.com/en/jobs?gh_jid=8983787002) | Castle Pines, CO 80108 / 39.438366272 / -104.86426285 | $25 to $30/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Certified Nurse Aide, Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8981236002) | Columbia, SC 29202 / 34.006663 / -81.037988 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Certified Nursing Assistant, CNA - Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8984327002) | Phoenix, AZ 85008 / 33.465134753 / -111.9953625 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Certified Nursing Assistant, CNA - Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8984273002) | Glendale, AZ 85308 / 33.659540756 / -112.18439458 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Certified Nursing Assistant, CNA, Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8982949002) | Doylestown, PA 18901 / 40.307905368 / -75.140596498 | $22 to $32/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Certified Nursing Assistant, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983182002) | Charleston, SC 29404 / 32.8989861 / -80.058405839 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [CNA- Home Health Aide](https://jobs.bayada.com/en/jobs?gh_jid=8983520002) | Richmond, VA 23222 / 37.574922424 / -77.426535436 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [CNA- Home Health Aide, Hospice](https://jobs.bayada.com/en/jobs?gh_jid=8983461002) | Charleston, SC 29402 / 32.77643 / -79.931265 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [CNA or HHA- Day Shifts](https://jobs.bayada.com/en/jobs?gh_jid=8982792002) | Parrish, FL 34219 / 27.548176854 / -82.41777474 | $17 to $19/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [HHA and CNA](https://jobs.bayada.com/en/jobs?gh_jid=8982913002) | Palmetto, FL 34220 / 27.5122 / -82.5694 | $17 to $19/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Care - NICU Nurse (LPN)](https://jobs.bayada.com/en/jobs?gh_jid=8982829002) | Mckeesport, PA 15133 / 40.332234127 / -79.866060224 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Aide/Certified Nursing Assistant/Caregiver](https://jobs.bayada.com/en/jobs?gh_jid=8982922002) | Longboat Key, FL 34228 / 27.373384847 / -82.626479254 | $17 to $19/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Aide, Hospice](https://jobs.bayada.com/en/jobs?gh_jid=8982880002) | Richmond, VA 23226 / 37.581974952 / -77.516363377 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Medical Social Worker](https://jobs.bayada.com/en/jobs?gh_jid=8982781002) | Waltham, MA 02451 / 42.394248035 / -71.246709719 | $60 to $75/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Occupational Therapist](https://jobs.bayada.com/en/jobs?gh_jid=8982808002) | Seekonk, MA 02771 / 41.836931222 / -71.324123549 | $64 to $69/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Occupational Therapist](https://jobs.bayada.com/en/jobs?gh_jid=8984214002) | Marlborough, MA 01752 / 42.349334872 / -71.543102018 | $64 to $70/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Physical Therapist Assistant](https://jobs.bayada.com/en/jobs?gh_jid=8982884002) | Falmouth, MA 02540 / 41.563507263 / -70.619632997 | $45 to $52/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Physical Therapist Assistant](https://jobs.bayada.com/en/jobs?gh_jid=8982881002) | South Yarmouth, MA 02664 / 41.668008826 / -70.198443077 | $45 to $52/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Registered Nurse - Float RN Case Manager](https://jobs.bayada.com/en/jobs?gh_jid=8983203002) | Wilmington, MA 01887 / 42.557759298 / -71.172713717 | $60 to $70/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Speech Language Pathologist](https://jobs.bayada.com/en/jobs?gh_jid=8982804002) | Boston, MA 02110 / 42.357552209 / -71.052151382 | $65 to $75/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Speech Language Pathologist](https://jobs.bayada.com/en/jobs?gh_jid=8982980002) | Exeter, RI 02822 / 41.56216603 / -71.582652481 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Visits Licensed Practical Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982756002) | Dorchester, MA 02121 / 42.307906452 / -71.082652658 | $47 to $56/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Visits Licensed Practical Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982824002) | Newton, MA 02458 / 42.355174316 / -71.190057069 | $45 to $53/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982886002) | Hyannis, MA 02601 / 41.654098348 / -70.296091585 | $58 to $65/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8984114002) | Marlborough, MA 01752 / 42.349334872 / -71.543102018 | $58 to $65/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982972002) | Exeter, RI 02822 / 41.56216603 / -71.582652481 | $57 to $62/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982908002) | Warwick, RI 02886 / 41.703717341 / -71.457569955 | $58 to $63/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982906002) | Woonsocket, RI 02895 / 42.003291382 / -71.50522839 | $57 to $62/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982793002) | Boston, MA 02118 / 42.340601994 / -71.073239019 | $60 to $68/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982795002) | Needham, MA 02492 / 42.279067988 / -71.23523388 | $60 to $68/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Hospice Nurse, RN- Full time](https://jobs.bayada.com/en/jobs?gh_jid=8982760002) | Newport, NH 03773 / 43.362664397 / -72.179340312 | $45 to $55/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Hospice Nurse, RN- Full time](https://jobs.bayada.com/en/jobs?gh_jid=8982757002) | Claremont, NH 03743 / 43.370942885 / -72.3420946 | $45 to $55/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Licensed Practical Nurse- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983316002) | Georgetown, SC 29442 / 33.387677 / -79.288966 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Licensed Practical Nurse- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8982616002) | Jacksonville, FL 32207 / 30.294720018 / -81.634617628 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [LPN New Grad Nurse Residency Program](https://jobs.bayada.com/en/jobs?gh_jid=8982658002) | Garden City, NY 11530 / 40.725588421 / -73.647075488 | $30 to $35/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [New Grad Physical Therapist- Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8983707002) | Gaithersburg, MD 20877 / 39.143095973 / -77.189152539 | $53 to $63/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [NICU - Home Care (LPN, Nights)](https://jobs.bayada.com/en/jobs?gh_jid=8982878002) | Dillsburg, PA 17019 / 40.102023375 / -77.027211161 | $42/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [NICU - Home Care (RN - Days)](https://jobs.bayada.com/en/jobs?gh_jid=8982846002) | Monroeville, PA 15146 / 40.43051069 / -79.765676874 | $47/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [NICU - Hospital at Home (LPN, Night)](https://jobs.bayada.com/en/jobs?gh_jid=8982874002) | Palmyra, PA 17078 / 40.298406787 / -76.589959991 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [NICU - Hospital at Home (RN - Days)](https://jobs.bayada.com/en/jobs?gh_jid=8982858002) | Lawrence, PA 15055 / 40.304597528 / -80.128578859 | $47/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [NICU Nurse - Home Care (LPN)](https://jobs.bayada.com/en/jobs?gh_jid=8982833002) | Burgettstown, PA 15021 / 40.384452581 / -80.426696752 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Nurse Residency, RN New Grad](https://jobs.bayada.com/en/jobs?gh_jid=8982666002) | Hauppauge, NY 11788 / 40.820883782 / -73.204907856 | $36 to $40/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Occupational Therapist](https://jobs.bayada.com/en/jobs?gh_jid=8983322002) | Marion, SC 29571 / 34.173063773 / -79.394505571 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Occupational Therapist- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8982971002) | Jacksonville, FL 32216 / 30.284537894 / -81.579442657 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Occupational Therapist- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8982842002) | Woburn, MA 01801 / 42.485272351 / -71.155692004 | $60 to $70/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Occupational Therapist- Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8983713002) | Gaithersburg, MD 20877 / 39.143095973 / -77.189152539 | $53 to $68/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Occupational Therapist- Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8983712002) | Gaithersburg, MD 20877 / 39.143095973 / -77.189152539 | $53 to $68/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Occupational Therapist - Home Visits](https://jobs.bayada.com/en/jobs?gh_jid=8983070002) | Winchester, MA 01890 / 42.453456366 / -71.143309944 | $60 to $70/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Occupational Therapist, (OT) - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983867002) | Rocky Mount, NC 27801 / 35.925054609 / -77.764308838 | $60 to $65/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Occupational Therapist, OT - Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8983061002) | Wilmington, MA 01887 / 42.557759298 / -71.172713717 | $60 to $70/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Physical Therapist](https://jobs.bayada.com/en/jobs?gh_jid=8983380002) | Florence, SC 29502 / 34.195479 / -79.802907 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Physical Therapist, Admissions](https://jobs.bayada.com/en/jobs?gh_jid=8982938002) | Jacksonville, FL 32207 / 30.294720018 / -81.634617628 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Physical Therapist- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983152002) | Wilmington, MA 01887 / 42.557759298 / -71.172713717 | $65 to $70/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Physical Therapist- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983138002) | Ipswich, MA 01938 / 42.681200832 / -70.847690895 | $65 to $75/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Physical Therapist, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983355002) | Myrtle Beach, SC 29575 / 33.62036239 / -78.978761314 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Physical Therapist, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983354002) | Georgetown, SC 29440 / 33.399407414 / -79.316479693 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Physical Therapist - Home Health Admissions](https://jobs.bayada.com/en/jobs?gh_jid=8982982002) | Wilmington, MA 01887 / 42.557759298 / -71.172713717 | $65 to $70/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Physical Therapist - New Graduate Opportunity](https://jobs.bayada.com/en/jobs?gh_jid=8983856002) | Roxboro, NC 27573 / 36.397842093 / -78.980255845 | $60 to $68/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Physical Therapist- New Graduate Opportunity](https://jobs.bayada.com/en/jobs?gh_jid=8983872002) | Laurinburg, NC 28352 / 34.761154769 / -79.470421486 | $60 to $68/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Physical Therapist- New Graduate Opportunity](https://jobs.bayada.com/en/jobs?gh_jid=8983863002) | Rocky Mount, NC 27801 / 35.925054609 / -77.764308838 | $60 to $68/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Physical Therapist,- New Graduate Opportunity](https://jobs.bayada.com/en/jobs?gh_jid=8983850002) | Fayetteville, NC 28302 / 35.055478 / -78.877262 | $60 to $68/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Physical Therapist, PT - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983819002) | Pittsboro, NC 27312 / 35.756142911 / -79.169846353 | $68 to $70/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Physical Therapist, PT, Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8982959002) | Medina, OH 44215 / 41.070020995 / -81.901524981 | $63 to $73/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Physical Therapist, Weekend Baylor](https://jobs.bayada.com/en/jobs?gh_jid=8983528002) | Richmond, VA 23225 / 37.515888586 / -77.507884447 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Physical Therapy Assistant, PTA - Home Visits](https://jobs.bayada.com/en/jobs?gh_jid=8983075002) | Lowell, MA 01850 / 42.656498775 / -71.304997062 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Private Duty Home Care - Home Health Aide - HHA](https://jobs.bayada.com/en/jobs?gh_jid=8982803002) | Ocoee, FL 34761 / 28.577672307 / -81.529865479 | $16 to $18/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Registered Nurse Case Manager - Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8983628002) | Gaithersburg, MD 20877 / 39.143095973 / -77.189152539 | $55 to $62/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Registered Nurse, Full Time, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8982767002) | Joplin, MO 64804 / 37.045934433 / -94.512205699 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Registered Nurse, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983029002) | Winthrop, MA 02152 / 42.377499337 / -70.979735475 | $60 to $70/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Registered Nurse, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983277002) | Wilmington, MA 01887 / 42.557759298 / -71.172713717 | $60 to $70/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Registered Nurse, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983034002) | Salem, MA 01970 / 42.51506292 / -70.90031602 | $60 to $70/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Registered Nurse, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983053002) | Lynnfield, MA 01940 / 42.527233643 / -71.027573915 | $60 to $70/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Registered Nurse, Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8983557002) | Richmond, VA 23220 / 37.550519971 / -77.458344784 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Registered Nurse, Per Diem Weekends, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8982773002) | Lebanon, MO 65536 / 37.682497096 / -92.662247641 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Registered Nurse, RN - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983830002) | Yadkinville, NC 27055 / 36.119213259 / -80.639524218 | $71,500 to $95,000 | 2026-12-12 |  |
+| BAYADA Home Health Care | [Registered Nurse, RN- Hospice, Full time](https://jobs.bayada.com/en/jobs?gh_jid=8982758002) | Springfield, VT 05156 / 43.300610824 / -72.478657759 | $45 to $55/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Weekend Baylor Physical Therapist, PT, Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8982941002) | Warminster, PA 18974 / 40.20717887 / -75.086555895 | $64 to $73/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Weekend Home Health Physical Therapist](https://jobs.bayada.com/en/jobs?gh_jid=8982885002) | Hyannis, MA 02601 / 41.654098348 / -70.296091585 | $65 to $72/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Weekend Home Health Physical Therapist](https://jobs.bayada.com/en/jobs?gh_jid=8982845002) | Canton, MA 02021 / 42.163450397 / -71.131008431 | $65 to $75/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Weekend Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982859002) | Canton, MA 02021 / 42.163450397 / -71.131008431 | $58 to $65/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Weekend Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982815002) | Dartmouth, MA 02747 / 41.642275581 / -70.998006485 | $60 to $65/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Weekend Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982801002) | Newton, MA 02458 / 42.355174316 / -71.190057069 | $60 to $68/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Weekend Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982888002) | Hyannis, MA 02601 / 41.654098348 / -70.296091585 | $58 to $65/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Weekend Registered Nurse, (RN) - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983860002) | Roxboro, NC 27573 / 36.397842093 / -78.980255845 |  | 2026-12-12 |  |
+| Baylor Scott & White Health | [RN Medicine Telemetry](https://jobs.bswhealth.com/us/en/job/26022600) | Dallas, Texas, United States |  | 2026-12-12 |  |
+| Baylor Scott & White Health | [Patient Care Tech PCT](https://jobs.bswhealth.com/us/en/job/26022535) | Dallas, Texas, United States |  | 2026-12-12 |  |
+| Baylor Scott & White Health | [Patient Care Tech HUC Nights](https://jobs.bswhealth.com/us/en/job/26021997) | Grapevine, Texas, United States |  | 2026-12-12 |  |
+| Baylor Scott & White Health | [Patient Care Tech HUC Nights](https://jobs.bswhealth.com/us/en/job/26022559) | Denton, Texas, United States |  | 2026-12-12 |  |
+| Baylor Scott & White Health | [Physician Assistant (PA) / Spine Surgery](https://jobs.bswhealth.com/us/en/job/26019872) | Frisco, Texas, United States |  | 2026-12-12 |  |
+| Baylor Scott & White Health | [RN Medical ICU Nights](https://jobs.bswhealth.com/us/en/job/26018478) | Temple, Texas, United States |  | 2026-12-12 |  |
+| Baylor Scott & White Health | [PCT HUC](https://jobs.bswhealth.com/us/en/job/26022633) | Fort Worth, Texas, United States |  | 2026-12-12 |  |
+| Baylor Scott & White Health | [Patient Care Tech HUC](https://jobs.bswhealth.com/us/en/job/26021438) | Grapevine, Texas, United States |  | 2026-12-12 |  |
+| Baylor Scott & White Health | [RN Ortho](https://jobs.bswhealth.com/us/en/job/26022541) | Dallas, Texas, United States |  | 2026-12-12 |  |
+| Baylor Scott & White Health | [Multimodality Tech Weekend](https://jobs.bswhealth.com/us/en/job/26022623) | College Station, Texas, United States |  | 2026-12-12 |  |
+| BB Imaging | [Travel Sonographer (Copy)](https://jobs.gem.com/bb-imaging/am9icG9zdDpHKS1rGJTDNk9S78793krX) | Parsons, KS, Manhattan, KS | $3,300/week | 2026-12-12 | no visa sponsorship |
+| Bicycle Health | [Provider (Physician Assistant/Nurse Practitioner) - West Region](https://bicyclehealth.com/careers-opportunities?gh_jid=6222184004) | Remote |  | 2026-12-12 | no visa sponsorship |
+| BlueSky Telepsych | [Psychotherapist](https://job-boards.greenhouse.io/blueskytelepsych/jobs/5325193007) | Arizona City, Arizona, United States | $60 to $70/hour | 2026-12-12 |  |
+| BlueSky Telepsych | [Psychotherapist](https://job-boards.greenhouse.io/blueskytelepsych/jobs/5325192007) | Seattle, Washington, United States | $60 to $70/hour | 2026-12-12 |  |
+| Boston Scientific | [Medical Device Assembler I](https://bostonscientific.eightfold.ai/careers/job/563602814119173) | Maple Grove, MN, US | $30,056 to $51,064 | 2026-12-12 | no visa sponsorship |
+| Cain Watters & Associates, LLC | [Member Engagement Assistant - ELITE Dental Alliance](https://cainwattersassociates.recruitee.com/o/member-engagement-assistant-elite-dental-alliance) | Frisco, TX, US | $22 to $27/hour | 2026-12-12 |  |
+| CBEM LLC | [Critical Intervention Specialist](https://job-boards.greenhouse.io/cbemllc/jobs/4763264005) | San Francisco, California, United States |  | 2026-12-12 |  |
+| CBEM LLC | [Stabilization Interventionist](https://job-boards.greenhouse.io/cbemllc/jobs/4763284005) | San Francisco, California, United States |  | 2026-12-12 |  |
+| Cedars-Sinai | [Registered Nurse II – ICU Medical/Respiratory, Full-time, 7PM-7AM Night Shift](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22125) | Marina Del Rey, CA, United States |  | 2026-12-12 |  |
+| Cedars-Sinai | [Clinic Assistant - COACH for Kids Mobile Clinic - Full Time - 8hr Days](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22168) | Los Angeles, CA, United States |  | 2026-12-12 |  |
+| Cedars-Sinai | [Nurse Navigator - Lung - 8 Hour Days](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22505) | Beverly Hills, CA, United States |  | 2026-12-12 |  |
+| Centria Autism | [Entry Level ABA Behavior Technician (Part Time Only) Work With Kids! Training Provided! (Walpole)](https://job-boards.greenhouse.io/centriaautism/jobs/8983761002) | Walpole, Massachusetts, United States | $20/hour | 2026-12-12 |  |
+| Christus Health | [Ambulatory Service Representative - Pediatric Multi Specialty](https://careers.christushealth.org/opportunity/ambulatory-service-representative-pediatric-multi-specialty-411077) | San Antonio, TX, US |  | 2026-12-12 |  |
+| Christus Health | [Pharmacy Technician I Certified - Pharmacy General](https://careers.christushealth.org/opportunity/pharmacy-technician-i-certified-pharmacy-general-372235) | Alexandria, LA, US |  | 2026-12-12 |  |
+| Christus Health | [Pharmacy Technician I Certified - Pharmacy General](https://careers.christushealth.org/opportunity/pharmacy-technician-i-certified-pharmacy-general-409483) | Alexandria, LA, US |  | 2026-12-12 |  |
+| Christus Health | [Registered Nurse - ICU Neonatal](https://careers.christushealth.org/opportunity/registered-nurse-icu-neonatal-410425) | San Antonio, TX, US |  | 2026-12-12 |  |
+| Christus Health | [Registered Nurse - ICU Neonatal](https://careers.christushealth.org/opportunity/registered-nurse-icu-neonatal-411939) | San Antonio, TX, US |  | 2026-12-12 |  |
+| Christus Health | [Registered Nurse Wound Care - Other Ancillary Wound Care](https://careers.christushealth.org/opportunity/registered-nurse-wound-care-other-ancillary-wound-care-409163) | Alexandria, LA, US |  | 2026-12-12 |  |
+| Cigna | [Bilingual Medical Administrative Assistant- Evernorth- Midland, Texas](https://jobs.thecignagroup.com/us/en/job/26013395) | Midland, Texas, United States of America |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [LPN](https://www.commonspirit.careers/job/belfair/lpn/35300/104497128768) | BELFAIR, WA |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [RN OR](https://www.commonspirit.careers/job/burien/rn-or/35300/104494686384) | BURIEN, WA |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Operating Room RN](https://www.commonspirit.careers/job/college-station/operating-room-rn/35300/104486960784) | COLLEGE STATION, TX |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Operating Room RN](https://www.commonspirit.careers/job/college-station/operating-room-rn/35300/104486960832) | COLLEGE STATION, TX |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Registered Nurse NICU](https://www.commonspirit.careers/job/colorado-springs/registered-nurse-nicu/35300/104491292448) | Colorado Springs, CO |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [RN Charge Sub Acute Care](https://www.commonspirit.careers/job/glendale/rn-charge-sub-acute-care/35300/104491199360) | GLENDALE, CA |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [RN Charge Sub Acute Care](https://www.commonspirit.careers/job/glendale/rn-charge-sub-acute-care/35300/104491199408) | GLENDALE, CA |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Progressive Care RN](https://www.commonspirit.careers/job/houston/progressive-care-rn/35300/104491236992) | HOUSTON, TX |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Progressive Care RN](https://www.commonspirit.careers/job/houston/progressive-care-rn/35300/104491277552) | HOUSTON, TX |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Radiologic Technologist II](https://www.commonspirit.careers/job/houston/radiologic-technologist-ii/35300/104477857216) | HOUSTON, TX |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Radiology Tech](https://www.commonspirit.careers/job/lakewood/radiology-tech/35300/104497336640) | Lakewood, CO |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [RN](https://www.commonspirit.careers/job/lakewood/rn/35300/104494686896) | LAKEWOOD, WA |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Imaging Technologist CT Scanner](https://www.commonspirit.careers/job/las-vegas/imaging-technologist-ct-scanner/35300/104481617664) | LAS VEGAS, NV |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Cardiac Telemetry Nurse](https://www.commonspirit.careers/job/little-rock/cardiac-telemetry-nurse/35300/104487033888) | LITTLE ROCK, AR |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Cardiac Telemetry Nurse](https://www.commonspirit.careers/job/little-rock/cardiac-telemetry-nurse/35300/104487033936) | LITTLE ROCK, AR |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Cardiac Telemetry Nurse](https://www.commonspirit.careers/job/little-rock/cardiac-telemetry-nurse/35300/104487034080) | LITTLE ROCK, AR |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [ICU Stepdown Nurse](https://www.commonspirit.careers/job/little-rock/icu-stepdown-nurse/35300/104487034208) | LITTLE ROCK, AR |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Emergency Room Nurse](https://www.commonspirit.careers/job/livingston/emergency-room-nurse/35300/104494930400) | LIVINGSTON, TX |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Emergency Room Nurse](https://www.commonspirit.careers/job/livingston/emergency-room-nurse/35300/104494930464) | LIVINGSTON, TX |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Patient Care Assistant Med Surg](https://www.commonspirit.careers/job/mount-sterling/patient-care-assistant-med-surg/35300/104473278176) | MOUNT STERLING, KY |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [ICU Registered Nurse](https://www.commonspirit.careers/job/pasadena/icu-registered-nurse/35300/104481921184) | Pasadena, TX |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Nutrition Assistant](https://www.commonspirit.careers/job/pendleton/nutrition-assistant/35300/104494992272) | PENDLETON, OR |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Cardiac Thoracic ICU Nurse](https://www.commonspirit.careers/job/phoenix/cardiac-thoracic-icu-nurse/35300/102298611600) | PHOENIX, AZ |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Patient Services Associate II](https://www.commonspirit.careers/job/san-luis-obispo/patient-services-associate-ii/35300/104486830192) | San Luis Obispo, CA |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Patient Services Associate II](https://www.commonspirit.careers/job/san-luis-obispo/patient-services-associate-ii/35300/104486830240) | San Luis Obispo, CA |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Registered Nurse](https://www.commonspirit.careers/job/silverdale/registered-nurse/35300/104491142416) | SILVERDALE, WA |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [RN ED PRN](https://www.commonspirit.careers/job/spring/rn-ed-prn/35300/104477906416) | SPRING, TX |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Emergency Nurse](https://www.commonspirit.careers/job/stockton/emergency-nurse/35300/104481633296) | STOCKTON, CA |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Emergency Nurse](https://www.commonspirit.careers/job/stockton/emergency-nurse/35300/104481633328) | STOCKTON, CA |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Mother - Baby RN](https://www.commonspirit.careers/job/tacoma/mother-baby-rn/35300/104491141568) | TACOMA, WA |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Mother - Bay Charge RN](https://www.commonspirit.careers/job/tacoma/mother-bay-charge-rn/35300/104494687008) | TACOMA, WA |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [RN Residency 2S Med Surg](https://www.commonspirit.careers/job/tacoma/rn-residency-2s-med-surg/35300/102853619168) | TACOMA, WA |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [RN Residency 5S Med Surg](https://www.commonspirit.careers/job/tacoma/rn-residency-5s-med-surg/35300/102853620144) | TACOMA, WA |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [RN Residency Cardiac ICU](https://www.commonspirit.careers/job/tacoma/rn-residency-cardiac-icu/35300/102853619872) | TACOMA, WA |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [RN Residency PCU](https://www.commonspirit.careers/job/tacoma/rn-residency-pcu/35300/102853622256) | TACOMA, WA |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [IMU RN](https://www.commonspirit.careers/job/the-woodlands/imu-rn/35300/104491327728) | THE WOODLANDS, TX |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Nutrition Assistant I](https://www.commonspirit.careers/job/the-woodlands/nutrition-assistant-i/35300/104486940416) | THE WOODLANDS, TX |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Nutrition Assistant I](https://www.commonspirit.careers/job/the-woodlands/nutrition-assistant-i/35300/104486940544) | THE WOODLANDS, TX |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [RN Emergency Dept](https://www.commonspirit.careers/job/the-woodlands/rn-emergency-dept/35300/104477906368) | THE WOODLANDS, TX |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [RN Surgery](https://www.commonspirit.careers/job/the-woodlands/rn-surgery/35300/104491327840) | THE WOODLANDS, TX |  | 2026-12-12 |  |
+| CommonSpirit Health (St. Luke's Health) | [Nutrition Assistant II](https://www.commonspirit.careers/job/west-jordan/nutrition-assistant-ii/35300/104491340656) | West Jordan, UT |  | 2026-12-12 |  |
+| Cortica - Neurodevelopmental | [Behavior Technician (Entry-Level)](https://job-boards.greenhouse.io/allcareers/jobs/8983464002) | Mesa, Arizona | $21.73 to $29.15/hour | 2026-12-12 |  |
+| Cortica - Neurodevelopmental | [Behavior Technician – Entry-Level / Paid Training](https://job-boards.greenhouse.io/allcareers/jobs/8983512002) | Springfield, Massachusetts, United States | $20.87 to $28/hour | 2026-12-12 |  |
+| Cortica - Neurodevelopmental | [Entry level ABA Therapist](https://job-boards.greenhouse.io/allcareers/jobs/8983028002) | Danvers, MA | $23.62 to $31.69/hour | 2026-12-12 |  |
+| Cortica - Neurodevelopmental | [Entry-Level Behavior Technician – Paid Training](https://job-boards.greenhouse.io/allcareers/jobs/8983308002) | Lynn, MA | $23.62 to $31.69/hour | 2026-12-12 |  |
+| Cortica - Neurodevelopmental | [Entry Level Behavior Therapist (Paid Training)](https://job-boards.greenhouse.io/allcareers/jobs/8982977002) | Laguna Beach, California | $21.18 to $28.42/hour | 2026-12-12 |  |
+| Cortica - Neurodevelopmental | [Entry Level Play Based Behavior Therapist](https://job-boards.greenhouse.io/allcareers/jobs/8982995002) | North Hollywood, California | $20.87 to $28/hour | 2026-12-12 |  |
+| Crestwood Behavioral Health | [Recovery Coach / Entry-Level Mental Health Aide](https://job-boards.greenhouse.io/crestwoodcareers/jobs/8232849003) | Fairfield, California, United States | $23 to $24.17/hour | 2026-12-12 |  |
+| Crestwood Behavioral Health, Inc. | [Recovery Coach / Entry-Level Mental Health Aide](https://job-boards.greenhouse.io/crestwoodziprecruiterjobs/jobs/8232850003) | Fairfield, California, United States | $23 to $24.17/hour | 2026-12-12 |  |
+| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5494871008) | Remote - Louisiana | $15/hour | 2026-12-12 | no visa sponsorship |
+| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5494015008) | Sebring, FL 33872 |  | 2026-12-12 | no visa sponsorship |
+| Datavant | [Health Information Specialist I-Entry Level-8949](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5490570008) | Georgia, North Carolina | $15/hour | 2026-12-12 | no visa sponsorship |
+| Datavant | [Health Information Specialist I - Entry Level-9072](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5499456008) | South Carolina | $15/hour | 2026-12-12 | no visa sponsorship |
+| Datavant | [Health Information Specialist I -Entry Level-9109](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5504168008) | Iowa, North Dakota, Texas | $15/hour | 2026-12-12 | no visa sponsorship |
+| Eating Recovery Center | [Behavioral Health Technician Full-Time Day](https://job-boards.greenhouse.io/erc8585757pathlight53t353/jobs/4548156009) | TX-Plano Legacy |  | 2026-12-12 |  |
+| Equus | [Pharmacy Tech Instructor - Springdale JCC](https://jobs.smartrecruiters.com/Equus/744000166741859-pharmacy-tech-instructor-springdale-jcc) | Troutdale, OR, us |  | 2026-12-12 |  |
+| Equus | [Health & Wellness Manager - Springdale JCC](https://jobs.smartrecruiters.com/Equus/744000166730119-health-wellness-manager-springdale-jcc) | Troutdale, OR, us |  | 2026-12-12 |  |
+| Equus | [Career Counselor - Springdale JCC](https://jobs.smartrecruiters.com/Equus/744000166726009-career-counselor-springdale-jcc) | Troutdale, OR, us |  | 2026-12-12 |  |
+| Equus | [Health & Wellness Manager - Ottumwa JCC](https://jobs.smartrecruiters.com/Equus/744000166724069-health-wellness-manager-ottumwa-jcc) | Ottumwa, IA, us |  | 2026-12-12 |  |
+| Equus | [Health & Wellness Manager - Roswell JCC](https://jobs.smartrecruiters.com/Equus/744000166722709-health-wellness-manager-roswell-jcc) | Roswell, NM, us |  | 2026-12-12 |  |
+| Equus | [Career Counselor - Roswell JCC](https://jobs.smartrecruiters.com/Equus/744000166709619-career-counselor-roswell-jcc) | Roswell, NM, us |  | 2026-12-12 |  |
+| Equus | [Career Counselor - Ottumwa JCC](https://jobs.smartrecruiters.com/Equus/744000166706489-career-counselor-ottumwa-jcc) | Ottumwa, IA, us |  | 2026-12-12 |  |
+| Equus | [Career Counselor - Loring JCC](https://jobs.smartrecruiters.com/Equus/744000166701747-career-counselor-loring-jcc) | Limestone, ME, us |  | 2026-12-12 |  |
+| Equus | [Career Counselor - San Jose JCC](https://jobs.smartrecruiters.com/Equus/744000166701256-career-counselor-san-jose-jcc) | San Jose, CA, us |  | 2026-12-12 |  |
+| Eye Care Partners | [Patient Coordinator](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8984120002) | Millburn, NJ |  | 2026-12-12 |  |
+| Family Resource Home Care | [Part-Time Registered Nurse](https://family-resource-home-care.breezy.hr/p/d9a2a6b3e04f-part-time-registered-nurse) | Ontario, OR | $55/hour | 2026-12-12 |  |
+| Harris Health | [Registered Nurse II- LBJ Hospital- 4A IMU/Med Surg/Tele- Full-time](https://jobs.harrishealth.org/registered-nurse-ii-lbj-hospital-4a-imu-med-surg-tele-full-time/job/123407CD6A363B9F060E6D54E485DB5D) | Houston, TX, US |  | 2026-12-12 |  |
+| Harris Health | [Registered Nurse II- LBJ Hospital- 4B IMU/Med Surg/Tele- Full-time](https://jobs.harrishealth.org/registered-nurse-ii-lbj-hospital-4b-imu-med-surg-tele-full-time/job/56304C8D408B951BA48159974FAEE1AB) | Houston, TX, US |  | 2026-12-12 |  |
+| Harris Health | [Nurse Clinician II-fFT/Evening-NICU Level III (Ben Taub Hospital)](https://jobs.harrishealth.org/nurse-clinician-ii-fft-evening-nicu-level-iii-ben-taub-hospital/job/58CC8670B686B0F51DE63215DA76986D) | Houston, TX, US |  | 2026-12-12 |  |
+| Henry Ford Health | [Medical Support Assistant - Michigan Spine and Brain Surgeons](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017408656-medical-support-assistant-michigan-spine-and-brain-surgeons) | Southfield, MI, us |  | 2026-12-12 |  |
+| Henry Ford Health | [Nurse Assistant - Neuro Stroke](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017403886-nurse-assistant-neuro-stroke) | Clinton Township, MI, us |  | 2026-12-12 |  |
+| Henry Ford Health | [Medical Assistant - Eastside Cardiovascular](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017401238-medical-assistant-eastside-cardiovascular-) | Rochester Hills, MI, us |  | 2026-12-12 |  |
+| Henry Ford Health | [Front Desk Clerk- Outpatient Infusion Clinic](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017398016-front-desk-clerk-outpatient-infusion-clinic) | Grosse Pointe Woods, MI, us |  | 2026-12-12 |  |
+| Henry Ford Health | [Registered Nurse- 5 East Orthopedics- Warren](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017397686-registered-nurse-5-east-orthopedics-warren) | Warren, MI, us |  | 2026-12-12 |  |
+| Henry Ford Health | [Nurse Assistant - Ortho/Trauma](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017397626-nurse-assistant-ortho-trauma) | Novi, MI, us |  | 2026-12-12 |  |
+| Henry Ford Health | [Patient Care Technician - Emergency Department](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017396776-patient-care-technician-emergency-department) | Novi, MI, us |  | 2026-12-12 |  |
+| Henry Ford Health | [Advance Pharmacy Technician (Chemotherapy) – Henry Ford Hospital](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017393586-advance-pharmacy-technician-chemotherapy-henry-ford-hospital) | Detroit, MI, us |  | 2026-12-12 |  |
+| International SOS Government Medical Services | [Pediatrician](https://jobs.smartrecruiters.com/InternationalSOSGovernmentMedicalServices/744000166693970-pediatrician) | Suffolk, VA, us |  | 2026-12-12 |  |
+| International SOS Government Medical Services | [Pediatrician](https://jobs.smartrecruiters.com/InternationalSOSGovernmentMedicalServices/744000166693985-pediatrician) | Chesapeake, VA, us |  | 2026-12-12 |  |
+| International SOS Government Medical Services | [Pediatrician](https://jobs.smartrecruiters.com/InternationalSOSGovernmentMedicalServices/744000166693978-pediatrician) | Portsmouth, VA, us |  | 2026-12-12 |  |
+| Intuitive Health | [Patient Access Advocate - Temple PRN](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017403996-patient-access-advocate-temple-prn) | Temple, TX, us |  | 2026-12-12 |  |
+| Intuitive Health | [Patient Access Advocate, Part Time, 9A-9P](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017403226-patient-access-advocate-part-time-9a-9p) | Melissa, TX, us |  | 2026-12-12 |  |
+| James River Home Health & Hospice | [Physical Therapist Assistant - PRN](https://jamesriverhhh.bamboohr.com/careers/1197) | Fredericksburg, Virginia, United States | $38 to $45/hour | 2026-12-12 |  |
+| James River Home Health & Hospice | [Speech Language Pathologist - PRN](https://jamesriverhhh.bamboohr.com/careers/1199) | Fredericksburg, Virginia, United States | $55 to $65/hour | 2026-12-12 |  |
+| LifeStance Health | [Psychiatric Nurse Practitioner- Lifespan - Outpatient](https://jobs.lever.co/lifestance/72924bc2-876a-4ab9-8b7d-af80e719f745) | Beachwood, OH | $220,000 | 2026-12-12 |  |
+| Loma Linda University Health | [Clinical Nurse B-Inpatient. NICU FT AM. NICU experience.](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18533) | Loma Linda, CA, United States |  | 2026-12-12 |  |
+| Loma Linda University Health | [Clinical Nurse B-Inpatient. NICU. FT AM. NICU experience](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18535) | Loma Linda, CA, United States |  | 2026-12-12 |  |
+| Loma Linda University Health | [Dietitian Specialist 1* (MC, Per-Diem)](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18524) | Loma Linda, CA, United States |  | 2026-12-12 |  |
+| Loma Linda University Health | [Dietitian Specialist 1* (MC, Per-Diem)](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18525) | Loma Linda, CA, United States |  | 2026-12-12 |  |
+| Luminis Health | [Medical Assistant](https://boards.greenhouse.io/luminishealth/jobs/5496711008?gh_jid=5496711008) | Bowie, MD | $20 to $26/hour | 2026-12-12 |  |
+| Luminis Health | [Medical Assistant](https://boards.greenhouse.io/luminishealth/jobs/5501822008?gh_jid=5501822008) | Greenbelt, MD | $20 to $26/hour | 2026-12-12 |  |
+| Luminis Health | [Nursing Graduate - Med/Surg Orthopedics - February Cohort 2027](https://boards.greenhouse.io/luminishealth/jobs/5508162008?gh_jid=5508162008) | Lanham, MD | $19 to $23/hour | 2026-12-12 |  |
+| Memorial Hermann | [Distribution Specialist - CSC (Sun-Thurs, 2p)](https://jobs.memorialhermann.org/us/en/job/100190532) | Houston, Texas, United States of America |  | 2026-12-12 |  |
+| Metro Vein Centers | [Patient Service Representative](https://job-boards.greenhouse.io/metroveincenters/jobs/4548296009) | San Antonio, Texas |  | 2026-12-12 |  |
+| Mission Healthcare | [RN Case Manager / RNCM (Home Health)](https://job-boards.greenhouse.io/missionhealthcare/jobs/4516077009) | Palm Desert, CA |  | 2026-12-12 |  |
+| Munson Healthcare | [Registered Nurse or Graduate Nurse - A4 Cardiac Telemetry - FT Days](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017397394-registered-nurse-or-graduate-nurse-a4-cardiac-telemetry-ft-days) | Traverse City, Michigan, us |  | 2026-12-12 |  |
+| National Vision | [Remote Optometrist](https://jobs.smartrecruiters.com/NationalVision1/744000166703589-remote-optometrist-) | Roseville, MN, us (remote) |  | 2026-12-12 |  |
+| National Vision | [Remote Optometrist](https://jobs.smartrecruiters.com/NationalVision1/744000166702654-remote-optometrist-) | Stratford, CT, us (remote) |  | 2026-12-12 |  |
+| National Vision | [Remote Optometrist](https://jobs.smartrecruiters.com/NationalVision1/744000166703089-remote-optometrist-) | Dearborn, MI, us (remote) |  | 2026-12-12 |  |
+| National Vision | [Remote Optometrist](https://jobs.smartrecruiters.com/NationalVision1/744000166702969-remote-optometrist) | Nashville, TN, us (remote) |  | 2026-12-12 |  |
+| National Vision | [Remote Optometrist](https://jobs.smartrecruiters.com/NationalVision1/744000166702590-remote-optometrist) | Louisville, KY, us (remote) |  | 2026-12-12 |  |
+| Nest Health | [Medical Assistant & Family Advocate- Bullhead City](https://jobs.ashbyhq.com/nest-health/8b4e0127-b6e5-403c-8a72-58b8cc68e16e) | Bullhead City, Arizona |  | 2026-12-12 |  |
+| Nest Health | [Medical Assistant & Family Advocate (Office)- Greensboro](https://jobs.ashbyhq.com/nest-health/4747361a-9dc7-413f-93f5-72a184d20c50) | Greensboro, North Carolina |  | 2026-12-12 |  |
+| Northwestern Memorial Healthcare | [Clinic Assistant RMG Primary Care Full-time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166745120-clinic-assistant-rmg-primary-care-full-time-days) | Orland Park, IL, us |  | 2026-12-12 |  |
+| Northwestern Memorial Healthcare | [Registered Nurse Neurosurgery Full Time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166729608-registered-nurse-neurosurgery-full-time-days) | Palos Heights, IL, us |  | 2026-12-12 |  |
+| Northwestern Memorial Healthcare | [CT Technologist-Imaging Full Time Nights Sign On Bonus Eligible](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166710477-ct-technologist-imaging-full-time-nights-sign-on-bonus-eligible) | Palos Heights, IL, us |  | 2026-12-12 |  |
+| Northwestern Memorial Healthcare | [Health Unit Coordinator CDH ED Part-time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166703729-health-unit-coordinator-cdh-ed-part-time-days) | Winfield, IL, us |  | 2026-12-12 |  |
+| Northwestern Memorial Healthcare | [Registered Nurse Neurotology Full time](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166697279-registered-nurse-neurotology-full-time-) | Winfield, IL, us |  | 2026-12-12 |  |
+| Northwestern Memorial Healthcare | [Registered Nurse Otolaryngology Full time](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166696479-registered-nurse-otolaryngology-full-time-) | Winfield, IL, us |  | 2026-12-12 |  |
+| One Medical | [Float Medical Receptionist (Chevy Chase-Extended Hours)](http://www.onemedical.com/careers/all-departments/8477196?gh_jid=8477196) | Chevy Chase, MD | $21.50/hour | 2026-12-12 |  |
+| One Medical | [Phlebotomist/Administrative Assistant Trainee](http://www.onemedical.com/careers/all-departments/8476518?gh_jid=8476518) | Hanover, NH | $18 to $19/hour | 2026-12-12 |  |
+| Paragon | [Crisis Care Manager](https://paragonbhc.bamboohr.com/careers/240) | Frisco, Colorado, United States | $26.44 to $31.25/hour | 2026-12-12 |  |
+| Parkland Health | [Psychiatric Technician -Days](https://wd12.myworkdaysite.com/recruiting/parklandhospital/Parkland_Careers/job/Main-Hospital-Bldg---1st-Flr/Psychiatric-Technician--Days_990369) | Main Hospital Bldg - 1st Flr |  | 2026-12-12 |  |
+| Phoenix Home Care and Hospice | [Direct Support Professional](https://apply.workable.com/j/3E121CF5AA) | Nixa, Missouri, United States |  | 2026-12-12 |  |
+| Phoenix Home Care and Hospice | [Direct Support Professional](https://apply.workable.com/j/169E7BBEB3) | Pineville, Missouri, United States |  | 2026-12-12 |  |
+| Phoenix Home Care and Hospice | [Direct Support Professional](https://apply.workable.com/j/4119502597) | Walnut Grove, Missouri, United States |  | 2026-12-12 |  |
+| Phoenix Home Care and Hospice | [Direct Support Professional](https://apply.workable.com/j/3225045AD7) | Oak Grove, Missouri, United States | $17/hour | 2026-12-12 |  |
+| Positive Development | [Child Development Specialist](https://jobs.ashbyhq.com/positive-development/4be92ca1-9725-4a61-9fe2-9882621532f2) | Jersey City, NJ | $20 to $28/hour | 2026-12-12 |  |
+| Pure Infusion | [RN Infusion Nurse - Part Time - Idaho Falls](https://ats.rippling.com/pure-infusion/jobs/dccaf7cb-1c30-4acc-9c9e-fe58a12248e8) | Idaho Falls, ID |  | 2026-12-12 |  |
+| SEV SKIN | [Aesthetic Injector Registered Nurse PLUS Laser Practitioner](https://ats.rippling.com/sevlaser/jobs/7ea248d8-e01d-4445-87bf-3718a6faf399) | Alpharetta, GA |  | 2026-12-12 |  |
+| SportsMed Physical Therapy | [Speech Language Pathologist](https://jobs.lever.co/spineandsportsmed/4aebb443-0080-4fd3-90a0-446c1272601f) | North Bergen, NJ |  | 2026-12-12 |  |
+| SportsMed Physical Therapy | [Speech Language Pathologist](https://jobs.lever.co/spineandsportsmed/e0c5564b-5eed-435c-852a-571f1cc291aa) | Jersey City, NJ |  | 2026-12-12 |  |
+| SportsMed Physical Therapy | [Speech Language Pathologist (Pediatric)](https://jobs.lever.co/spineandsportsmed/2411a657-1850-43a5-8d5e-c8791b6be58d) | Woodbridge, NJ | $50 to $65/hour | 2026-12-12 |  |
+| Stanford Medicine Children's Health | [Medical Assistant II](https://jobs.smartrecruiters.com/StanfordMedicineChildrensHealth/3743990017406876-medical-assistant-ii) | MENLO PARK, CA, us | $27.57 to $33.08/hour | 2026-12-12 |  |
+| Stanford Medicine Children's Health | [Medical Interpreter/Translator, Spanish](https://jobs.smartrecruiters.com/StanfordMedicineChildrensHealth/3743990017403786-medical-interpreter-translator-spanish) | SAN FRANCISCO, CA, us | $41.73 to $46.79/hour | 2026-12-12 |  |
+| Surgery Partners | [GI RN FT- McKay-Dee Endoscopy](https://job-boards.greenhouse.io/surgerypartners/jobs/4544616009) | Ogden, Utah, United States |  | 2026-12-12 |  |
+| Surgery Partners | [OR Registered Nurse FT](https://job-boards.greenhouse.io/surgerypartners/jobs/4548458009) | Keller, Texas, United States |  | 2026-12-12 |  |
+| Texas Children's Hospital | [Patient Care Assistant](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/426411) | The Woodlands, TX, United States |  | 2026-12-12 |  |
+| Texas Health Resources | [Patient Care Tech (PCT) Mother Baby (PRN/Nights)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012885&lang=en) | Plano |  | 2026-12-12 |  |
+| Texas Health Resources | [Patient Care Tech (PCT) Medical Surgical (Full-time/Nights)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012987&lang=en) | Frisco |  | 2026-12-12 |  |
+| Texas Health Resources | [Patient Care Tech (PCT) Medical Surgical (Full-time/Days)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012975&lang=en) | Plano |  | 2026-12-12 |  |
+| Texas Health Resources | [Patient Care Tech (PCT) Medical Surgical (Full-time/Days)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013392&lang=en) | Frisco |  | 2026-12-12 |  |
+| Texas Health Resources | [Patient Care Tech (PCT) Antepartum (PRN/Nights)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012868&lang=en) | Plano |  | 2026-12-12 |  |
+| Texas Health Resources | [Medical Librarian – Full-Time, Days](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012839&lang=en) | Arlington |  | 2026-12-12 |  |
+| Theracare INC | [Medical Records Designee/Nurse Scheduler](https://jobs.smartrecruiters.com/TheracareINC/744000166658369-medical-records-designee-nurse-scheduler) | Columbia City, IN, us |  | 2026-12-12 |  |
+| UC Irvine | [Physician Assistant - Plastic Surgery](https://jobs.uci.edu/careers-home/jobs/160317) | Orange, California |  | 2026-12-12 |  |
+| UC Irvine | [Research Medical Assistant - Limited](https://jobs.uci.edu/careers-home/jobs/164375) | Orange, California |  | 2026-12-12 |  |
+| United Vein & Vascular Centers | [Clinical Technologist / Medical Assistant](https://job-boards.greenhouse.io/unitedveincenters/jobs/5508766008) | Richardson, Texas, United States |  | 2026-12-12 |  |
+| UnitedHealth Group | [Part-Time Emergency Department Patient Access Registrar](https://careers.unitedhealthgroup.com/job/boulder/part-time-emergency-department-patient-access-registrar/34088/104491553488) | Boulder, Colorado | $16 to $29/hour | 2026-12-12 |  |
+| UnitedHealth Group | [Specialty Pharmacy Technician](https://careers.unitedhealthgroup.com/job/columbus/specialty-pharmacy-technician/34088/104486890144) | Columbus, Mississippi | $16 to $29/hour | 2026-12-12 |  |
+| UnitedHealth Group | [Baylor Weekend RN](https://careers.unitedhealthgroup.com/job/danville/baylor-weekend-rn/34088/104491553408) | Danville, Pennsylvania | $70,832 to $106,248 | 2026-12-12 |  |
+| UnitedHealth Group | [Associate Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/edinburg/associate-patient-care-coordinator/34088/104491553184) | Edinburg, Texas | $16 to $29/hour | 2026-12-12 |  |
+| UnitedHealth Group | [Medical Assistant - Primary Care](https://careers.unitedhealthgroup.com/job/gahanna/medical-assistant-primary-care/34088/104477766960) | Gahanna, Ohio | $16 to $29/hour | 2026-12-12 |  |
+| UnitedHealth Group | [Graduate RN Hospice, Licensed](https://careers.unitedhealthgroup.com/job/greeneville/graduate-rn-hospice-licensed/34088/104473613536) | Greeneville, Tennessee | $71,640 to $107,460 | 2026-12-12 |  |
+| UnitedHealth Group | [DSNP Care Coordinator - Clark County, IN](https://careers.unitedhealthgroup.com/job/indianapolis/dsnp-care-coordinator-clark-county-in/34088/104491553328) | Indianapolis, Indiana | $29 to $52/hour | 2026-12-12 |  |
+| UnitedHealth Group | [DSNP Care Coordinator - Vigo County, IN](https://careers.unitedhealthgroup.com/job/indianapolis/dsnp-care-coordinator-vigo-county-in/34088/104494809680) | Indianapolis, Indiana | $29 to $52/hour | 2026-12-12 |  |
+| UnitedHealth Group | [Nurse Practitioner PRN](https://careers.unitedhealthgroup.com/job/kingsport/nurse-practitioner-prn/34088/104486889200) | Kingsport, Tennessee | $46 to $69/hour | 2026-12-12 |  |
+| UnitedHealth Group | [Call Center Medical Service Coordinator](https://careers.unitedhealthgroup.com/job/la-crosse/call-center-medical-service-coordinator/34088/104477768016) | La Crosse, Wisconsin | $16 to $29/hour | 2026-12-12 | clearance |
+| UnitedHealth Group | [Associate Patient Care Coordinator (Float)](https://careers.unitedhealthgroup.com/job/las-vegas/associate-patient-care-coordinator-float/34088/104486889328) | Las Vegas, Nevada | $16 to $29/hour | 2026-12-12 |  |
+| UnitedHealth Group | [Associate Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/las-vegas/associate-patient-care-coordinator/34088/104482199360) | Las Vegas, Nevada | $16 to $29/hour | 2026-12-12 |  |
+| UnitedHealth Group | [Associate Clinical Admin Coordinator](https://careers.unitedhealthgroup.com/job/layton/associate-clinical-admin-coordinator/34088/104482211392) | Layton, Utah | $16 to $29/hour | 2026-12-12 |  |
+| UnitedHealth Group | [Associate Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/leominster/associate-patient-care-coordinator/34088/104482210688) | Leominster, Massachusetts | $16 to $29/hour | 2026-12-12 |  |
+| UnitedHealth Group | [Hospice RN Per Diem- Mederi Caretenders](https://careers.unitedhealthgroup.com/job/melbourne/hospice-rn-per-diem-mederi-caretenders/34088/104477767584) | Melbourne, Florida | $37.40 to $56.10/hour | 2026-12-12 |  |
+| UnitedHealth Group | [Hospice RN - Dayton, OH - PRN](https://careers.unitedhealthgroup.com/job/moraine/hospice-rn-dayton-oh-prn/34088/101128927184) | Moraine, Ohio | $38.25 to $57.40/hour | 2026-12-12 |  |
+| UnitedHealth Group | [Registered Nurse, Home Health, Virginia Beach](https://careers.unitedhealthgroup.com/job/norfolk/registered-nurse-home-health-virginia-beach/34088/104482211600) | Norfolk, Virginia | $34.46 to $62.03/hour | 2026-12-12 |  |
+| UnitedHealth Group | [Licensed Practical Nurse](https://careers.unitedhealthgroup.com/job/portland/licensed-practical-nurse/34088/104494809520) | Portland, Oregon | $27.36 to $49.25/hour | 2026-12-12 |  |
+| UnitedHealth Group | [Nurse Practitioner - PRN](https://careers.unitedhealthgroup.com/job/princeton/nurse-practitioner-prn/34088/104491553120) | Princeton, West Virginia | $41.16 to $61.74/hour | 2026-12-12 |  |
+| UnitedHealth Group | [RN Case Manager](https://careers.unitedhealthgroup.com/job/princeton/rn-case-manager/34088/104482211648) | Princeton, West Virginia | $67,660 to $101,490 | 2026-12-12 |  |
+| UnitedHealth Group | [RN Case Manager](https://careers.unitedhealthgroup.com/job/saint-clairsville/rn-case-manager/34088/104482211664) | Saint Clairsville, Ohio | $71,640 to $107,460 | 2026-12-12 |  |
+| UnitedHealth Group | [Registered Dietician Nutritionist Endocrinology Northgate](https://careers.unitedhealthgroup.com/job/seattle/registered-dietician-nutritionist-endocrinology-northgate/34088/104486889104) | Seattle, Washington | $49,700 to $88,800 | 2026-12-12 |  |
+| UnitedHealth Group | [Internal Medicine Registered Nurse, Southington ProHealth Physicians](https://careers.unitedhealthgroup.com/job/southington/internal-medicine-registered-nurse-southington-prohealth-physicians/34088/104482211040) | Southington, Connecticut | $29 to $52/hour | 2026-12-12 |  |
+| UnitedHealth Group | [Hospice CNA - Beaumont, TX - Part Time](https://careers.unitedhealthgroup.com/job/texas/hospice-cna-beaumont-tx-part-time/34088/104477768288) | Texas |  | 2026-12-12 |  |
+| UnitedHealth Group | [Associate Patient Care Coordinator (Float)](https://careers.unitedhealthgroup.com/job/wallingford-center/associate-patient-care-coordinator-float/34088/104491553280) | Wallingford, Connecticut | $16 to $29/hour | 2026-12-12 |  |
+| UnitedHealth Group | [RN Home Health Waycross GA FT](https://careers.unitedhealthgroup.com/job/waycross/rn-home-health-waycross-ga-ft/34088/104477767184) | Waycross, Georgia | $30.83 to $55.50/hour | 2026-12-12 |  |
+| UnitedHealth Group | [Ambulatory Service Representative II - Kelsey Seybold Clinic - Bay Area Campus](https://careers.unitedhealthgroup.com/job/webster/ambulatory-service-representative-ii-kelsey-seybold-clinic-bay-area-campus/34088/104491553248) | Webster, Texas | $18 to $32/hour | 2026-12-12 |  |
+| UnitedHealth Group | [Physical Therapist Assistant](https://careers.unitedhealthgroup.com/job/west-bridgewater/physical-therapist-assistant/34088/104482211152) | West Bridgewater, Massachusetts | $66,977 to $100,465 | 2026-12-12 |  |
+| UnitedHealth Group | [Physical Therapist Assistant](https://careers.unitedhealthgroup.com/job/yuma/physical-therapist-assistant/34088/104491553232) | Yuma, Arizona | $55,329 to $82,993 | 2026-12-12 |  |
+| UTMB Health | [Correctional Clinical Associate (CCA) - Plane Unit](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2607461&lang=en) | United States-Texas-Dayton |  | 2026-12-12 | clearance |
+| UTMB Health | [Patient Care Technician I (PCT) - Medicine/Cardiology Galveston (Days)](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2607474&lang=en) | United States-Texas-Galveston |  | 2026-12-12 |  |
+| UTMB Health | [Patient Navigator, Radiology - Full-Time, Baybrook or Gatesville work location](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2607490&lang=en) | United States-Texas-Friendswood |  | 2026-12-12 |  |
+| Veterinary Emergency Group (VEG) | [Emergency Veterinarian - Clifton, NJ](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6289438004?gh_jid=6289438004) | Clifton, New Jersey, United States | $140,000 to $300,000 | 2026-12-12 |  |
+| Veterinary Practice Partners | [Veterinary Receptionist](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8982903002?gh_jid=8982903002) | Weaverville, NC | $17.50 to $18.50/hour | 2026-12-12 |  |
+| Veterinary Practice Partners | [Veterinary Receptionist](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8982914002?gh_jid=8982914002) | Dwight, IL | $16.50 to $19/hour | 2026-12-12 |  |
+| Veterinary Practice Partners | [Veterinary Receptionist](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8982872002?gh_jid=8982872002) | Charleston, SC | $18.50 to $25/hour | 2026-12-12 |  |
+| Veterinary Practice Partners | [Veterinary Receptionist - Part-Time](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8981111002?gh_jid=8981111002) | Shawnee, OK | $12 to $14/hour | 2026-12-12 |  |
+| Veterinary Practice Partners | [Veterinary Technician](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8982818002?gh_jid=8982818002) | Austin, TX | $19 to $23/hour | 2026-12-12 |  |
+| Western Veterinary Partners | [Veterinary Receptionist / Client Service Representative](https://job-boards.greenhouse.io/westernveterinarypartnersllc/jobs/4549183009) | Chesapeake, VA | $17 to $19/hour | 2026-12-12 |  |
+| Baylor Scott & White Health | [Sterile Processing Tech 1 FT Weekend](https://jobs.bswhealth.com/us/en/job/26022184) | Irving, Texas, United States |  | 2026-12-12 |  |
+| Baylor Scott & White Health | [Sterile Processing Tech 2 PRN](https://jobs.bswhealth.com/us/en/job/26022185) | Irving, Texas, United States |  | 2026-12-12 |  |
+| Franklin County Public Health | [Licensed Social Worker II](https://franklincounty.bamboohr.com/careers/256) | Columbus, Ohio, United States | $30.54 to $35.89/hour | 2026-12-12 |  |
+| Pathways Healthcare | [Speech Language Pathologist - Home Health](https://ats.rippling.com/pathways-healthcare-careers/jobs/df4e792a-a257-490c-8879-bc325f147fd1) | Westwood, MA | $35/hour | 2026-12-12 |  |
+| CityVet DVM | [Veterinary Technician - VT](https://job-boards.greenhouse.io/cityvetinc/jobs/4533140009) | Chandler |  | 2026-12-12 |  |
+| Defy Medical | [Clinical Support Specialist](https://defymedical.bamboohr.com/careers/291) | Tampa, Florida, United States (Remote) | $18.50/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Social Worker, MSW - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8967763002) | Greenville, SC 29607 / 34.820908452 / -82.334834424 |  | 2026-12-12 |  |
+| Western Veterinary Partners | [Veterinary Technician](https://job-boards.greenhouse.io/westernveterinarypartnersllc/jobs/4513831009) | Orlando, FL | $18 to $22/hour | 2026-12-12 |  |
+| MIND 24-7 | [Crisis Case Manager - Behavioral Health](https://job-boards.greenhouse.io/mind247/jobs/4727761006) | Metro - Phoenix, AZ |  | 2026-12-12 |  |
+| CityVet DVM | [CityVet Oak Lawn Veterinary Technician (LVT, RVT, CVT)](https://job-boards.greenhouse.io/cityvetinc/jobs/4451640009) | Dallas, TX |  | 2026-12-12 |  |
+| CityVet DVM | [CityVet Old East Dallas Veterinary Technician - VT](https://job-boards.greenhouse.io/cityvetinc/jobs/4407270009) | Old East Dallas |  | 2026-12-12 |  |
+| Quality Temp Staffing | [Emergency Medical Technician (Part Time Temporary)](https://qualitytempstaffing.bamboohr.com/careers/595) | Torrance, California, United States | $25/hour | 2026-12-12 | no visa sponsorship, US citizens/persons only, clearance |
+| BAYADA Home Health Care | [Home Health Aide or Certified Nursing Assistant](https://jobs.bayada.com/en/jobs?gh_jid=8442889002) | Wilmington, DE 19805 / 39.743586198 / -75.580892813 |  | 2026-12-12 |  |
 | Baylor Scott & White Health | [Multimodality CT Tech Premium TDA PT Night Every other weekend](https://jobs.bswhealth.com/us/en/job/26021833) | Lakeway, Texas, United States |  | 2026-12-11 |  |
 | Baylor Scott & White Health | [ED Support Tech FT Nights](https://jobs.bswhealth.com/us/en/job/26022410) | Irving, Texas, United States |  | 2026-12-11 |  |
 | Baylor Scott & White Health | [ED Support Tech PT Night](https://jobs.bswhealth.com/us/en/job/26022414) | Irving, Texas, United States |  | 2026-12-11 |  |
@@ -140,10 +455,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Crestwood Behavioral Health | [Recovery Coach / Entry-Level Mental Health Aide](https://job-boards.greenhouse.io/crestwoodcareers/jobs/8231687003) | Vallejo, California, United States | $23 to $24.17/hour | 2026-12-11 |  |
 | Datavant | [Area Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5495612008) | Jersey City, NJ 07302 | $15.92 to $19.44/hour | 2026-12-11 | no visa sponsorship |
 | Datavant | [Health Information Specialist 1 - Onsite Beaver Dam](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5504184008) | Beaver Dam WI |  | 2026-12-11 | no visa sponsorship |
-| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5496105008) | New Brunswick, NJ 08901 | $15.92 to $19.44/hour | 2026-12-11 | no visa sponsorship |
-| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5483917008) | Columbus, OH 43215 |  | 2026-12-11 | no visa sponsorship |
-| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5477254008) | New Brunswick, NJ 08901 | $15.92 to $19.44/hour | 2026-12-11 | no visa sponsorship |
 | Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5481559008) | Remote - Oklahoma City, OK | $15/hour | 2026-12-11 | no visa sponsorship |
+| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5477254008) | New Brunswick, NJ 08901 | $15.92 to $19.44/hour | 2026-12-11 | no visa sponsorship |
+| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5483917008) | Columbus, OH 43215 |  | 2026-12-11 | no visa sponsorship |
+| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5496105008) | New Brunswick, NJ 08901 | $15.92 to $19.44/hour | 2026-12-11 | no visa sponsorship |
 | Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5505407008) | New Hampshire |  | 2026-12-11 | no visa sponsorship |
 | Datavant | [Health Information Specialist I -](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5493633008) | Remote - Tennessee | $15/hour | 2026-12-11 | no visa sponsorship |
 | Datavant | [Health Information Specialist I - Remote](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5493505008) | Oklahoma City, OK (remote) | $15/hour | 2026-12-11 | no visa sponsorship |
@@ -215,7 +530,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Surgery Partners | [Copy of PRN Registered Nurse PreOp/PACU](https://job-boards.greenhouse.io/surgerypartners/jobs/4518699009) | Durham, North Carolina, United States |  | 2026-12-11 |  |
 | Surgery Partners | [GI RN PRN - McKay-Dee Endoscopy](https://job-boards.greenhouse.io/surgerypartners/jobs/4544628009) | Ogden, Utah, United States |  | 2026-12-11 |  |
 | Surgery Partners | [Patient Access Specialist, Full-Time (Richardson)](https://job-boards.greenhouse.io/surgerypartners/jobs/4541374009) | Addison, Texas, United States |  | 2026-12-11 |  |
-| Tellos, Inc. | [Entry-Level Autism Therapist](https://jobs.ashbyhq.com/tellos/f06f1528-407a-4e28-abc9-fa2c0bccd9f8) | United States / Summerville, SC |  | 2026-12-11 |  |
 | Texas Health Resources | [Patient Care Tech, PCT, FT, Days, Gen Surg](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013010&lang=en) | Denton |  | 2026-12-11 |  |
 | Texas Health Resources | [Registered Nurse (RN) – PCCU Surgical Telemetry - Full Time Days](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013007&lang=en) | Dallas |  | 2026-12-11 |  |
 | Texas Health Resources | [Registered Nurse III- PRN](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013038&lang=en) | Southlake |  | 2026-12-11 |  |
@@ -274,9 +588,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Veterinary Emergency Group (VEG) | [Emergency Credentialed Veterinary Technician (Full-Time) - Upper East Side, NYC](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6288845004?gh_jid=6288845004) | Upper East Side, New York, United States | $28 to $50/hour | 2026-12-11 |  |
 | Veterinary Emergency Group (VEG) | [Emergency Credentialed Veterinary Technician - Greenville, SC](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6218061004?gh_jid=6218061004) | Greenville, South Carolina, United States |  | 2026-12-11 |  |
 | Veterinary Emergency Group (VEG) | [Emergency Credentialed Veterinary Technician - Knoxville, TN](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6284169004?gh_jid=6284169004) | Knoxville, Tennessee, United States |  | 2026-12-11 |  |
-| Veterinary Practice Partners | [Veterinary Assistant](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8981107002?gh_jid=8981107002) | Shawnee, OK | $13 to $15/hour | 2026-12-11 |  |
-| Veterinary Practice Partners | [Veterinary Assistant](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8980904002?gh_jid=8980904002) | East Meadow, NY | $22 to $24/hour | 2026-12-11 |  |
 | Veterinary Practice Partners | [Veterinary Assistant](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8974218002?gh_jid=8974218002) | Palmetto, FL | $16 to $20/hour | 2026-12-11 |  |
+| Veterinary Practice Partners | [Veterinary Assistant](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8981107002?gh_jid=8981107002) | Shawnee, OK | $13 to $15/hour | 2026-12-11 |  |
 | Veterinary Practice Partners | [Veterinary Receptionist](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8978518002?gh_jid=8978518002) | Sparta, NJ | $18 to $25/hour | 2026-12-11 |  |
 | Veterinary Practice Partners | [Veterinary Receptionist](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8980910002?gh_jid=8980910002) | Tempe, AZ | $18 to $21/hour | 2026-12-11 |  |
 | Vitable Health | [Virtual Mental Health Coach](https://jobs.ashbyhq.com/vitable/867cee15-a4f1-41d9-a0a1-fd39c121ac62) | Remote |  | 2026-12-11 |  |
@@ -327,9 +640,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BAYADA Home Health Care | [Caregiver/HHA](https://jobs.bayada.com/en/jobs?gh_jid=8978835002) | Sun City, AZ 85375 / 33.67081129 / -112.3558429 | $16.50 to $20/hour | 2026-12-10 |  |
 | BAYADA Home Health Care | [Caregiver - Home Health Aide](https://jobs.bayada.com/en/jobs?gh_jid=8978784002) | Broomfield, CO 80021 / 39.886951794 / -105.10301479 |  | 2026-12-10 |  |
 | BAYADA Home Health Care | [Certified Nursing Assistant (CNA), Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8978421002) | Chambersburg, PA 17201 / 39.939848206 / -77.655479902 | $23 to $28/hour | 2026-12-10 |  |
-| BAYADA Home Health Care | [Certified Nursing Assistant (CNA) - Pediatrics](https://jobs.bayada.com/en/jobs?gh_jid=8978837002) | Aliquippa, PA 15001 / 40.604456819 / -80.281620505 |  | 2026-12-10 |  |
-| BAYADA Home Health Care | [Certified Nursing Assistant (CNA) - Pediatrics](https://jobs.bayada.com/en/jobs?gh_jid=8978840002) | Butler, PA 16001 |  | 2026-12-10 |  |
 | BAYADA Home Health Care | [Certified Nursing Assistant (CNA) - Pediatrics](https://jobs.bayada.com/en/jobs?gh_jid=8978843002) | Knox, PA 16232 / 41.227313688 / -79.549104314 |  | 2026-12-10 |  |
+| BAYADA Home Health Care | [Certified Nursing Assistant (CNA) - Pediatrics](https://jobs.bayada.com/en/jobs?gh_jid=8978840002) | Butler, PA 16001 |  | 2026-12-10 |  |
+| BAYADA Home Health Care | [Certified Nursing Assistant (CNA) - Pediatrics](https://jobs.bayada.com/en/jobs?gh_jid=8978837002) | Aliquippa, PA 15001 / 40.604456819 / -80.281620505 |  | 2026-12-10 |  |
 | BAYADA Home Health Care | [CNA/Certified Nursing Assistant](https://jobs.bayada.com/en/jobs?gh_jid=8978555002) | Naples, FL 34102 / 26.143907301 / -81.797588933 | $18 to $20/hour | 2026-12-10 |  |
 | BAYADA Home Health Care | [DCW/ Direct Care Worker and CNA/ Certified Nursing Assistant](https://jobs.bayada.com/en/jobs?gh_jid=8978823002) | Tucson, AZ 85719 / 32.254714139 / -110.95098975 | $16.50 to $30/hour | 2026-12-10 |  |
 | BAYADA Home Health Care | [HHA/Home Health Aide](https://jobs.bayada.com/en/jobs?gh_jid=8978568002) | Sarasota, FL 34230 / 27.335036 / -82.53721 | $18 to $20/hour | 2026-12-10 |  |
@@ -347,7 +660,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Baylor Scott & White Health | [Surgical Technologist II - 10k Sign on Bonus](https://jobs.bswhealth.com/us/en/job/26019799) | College Station, Texas, United States |  | 2026-12-10 |  |
 | Baylor Scott & White Health | [RN Internal Medicine FT Night](https://jobs.bswhealth.com/us/en/job/26022176) | Dallas, Texas, United States |  | 2026-12-10 |  |
 | Building Block Resolutions | [Entry-Level Behavior Technician (BT)](https://buildingblockresolutions.bamboohr.com/careers/439) | Harbor City, California, United States |  | 2026-12-10 |  |
-| Centrum Health | [Clinic Manager - McCart Clinic](https://job-boards.greenhouse.io/centrumhealth/jobs/6285268004) | Fort Worth, Texas, United States |  | 2026-12-10 |  |
 | Christus Health | [Executive & Physician Benefits Specialist](https://careers.christushealth.org/opportunity/executive-physician-benefits-specialist-412021) | Irving, TX, US |  | 2026-12-10 |  |
 | Christus Health | [Registered Nurse - ECC Emergency Care](https://careers.christushealth.org/opportunity/registered-nurse-ecc-emergency-care-412067) | San Antonio, TX, US |  | 2026-12-10 |  |
 | Christus Health | [Registered Nurse - IMC MedSurgical A](https://careers.christushealth.org/opportunity/registered-nurse-imc-medsurgical-a-409790) | Texarkana, TX, US |  | 2026-12-10 |  |
@@ -401,14 +713,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CommonSpirit Health (St. Luke's Health) | [Wound Care Clinic LPN](https://www.commonspirit.careers/job/tacoma/wound-care-clinic-lpn/35300/104400893392) | TACOMA, WA |  | 2026-12-10 |  |
 | CommonSpirit Health (St. Luke's Health) | [RN Home Health](https://www.commonspirit.careers/job/university-place/rn-home-health/35300/104387921280) | University Place, WA |  | 2026-12-10 |  |
 | Compass Surgical Partners | [Surgical Technologist](https://jobs.ashbyhq.com/compass-surgical-partners/ec160605-e449-4646-8cdf-3afa0d2075c5) | Baystate New England Orthopedic Surgery Center |  | 2026-12-10 |  |
-| Cortica - Neurodevelopmental | [Entry level ABA Therapist](https://job-boards.greenhouse.io/allcareers/jobs/8980107002) | Danvers, MA | $23.62 to $31.69/hour | 2026-12-10 |  |
-| Cortica - Neurodevelopmental | [Entry Level Behavior Therapist (Paid Training)](https://job-boards.greenhouse.io/allcareers/jobs/8980141002) | Laguna Beach, California | $21.18 to $28.42/hour | 2026-12-10 |  |
-| Cortica - Neurodevelopmental | [Entry Level Play Based Behavior Therapist](https://job-boards.greenhouse.io/allcareers/jobs/8980126002) | North Hollywood, California | $20.87 to $28/hour | 2026-12-10 |  |
 | Datavant | [Area Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5502049008) | Camden, NJ 08103 | $15.92 to $19.44/hour | 2026-12-10 | no visa sponsorship |
 | Datavant | [Area Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5495583008) | Jersey City, NJ 07302 | $15.92 to $19.44/hour | 2026-12-10 | no visa sponsorship |
-| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5495578008) | Hackensack NJ 07601 | $15.92 to $19.44/hour | 2026-12-10 | no visa sponsorship |
-| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5494607008) | Farmington, CT 06030 | $15 to $18.32/hour | 2026-12-10 | no visa sponsorship |
 | Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5475805008) | Waukesha, WI |  | 2026-12-10 | no visa sponsorship |
+| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5494607008) | Farmington, CT 06030 | $15 to $18.32/hour | 2026-12-10 | no visa sponsorship |
+| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5495578008) | Hackensack NJ 07601 | $15.92 to $19.44/hour | 2026-12-10 | no visa sponsorship |
 | Datavant | [Health Information Specialist I - Temp (PST Hours)](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5501038008) | Oklahoma, Wisconsin, Wyoming, North Dakota | $15 to $18.32/hour | 2026-12-10 | no visa sponsorship |
 | Equus | [Career Counselor](https://jobs.smartrecruiters.com/Equus/744000166299509-career-counselor) | Bangor, ME, us |  | 2026-12-10 |  |
 | Eye Care Partners | [Medical Assistant (Eyecare) - Training Provided, Full-Time](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8979602002) | North Woodbury, OH |  | 2026-12-10 |  |
@@ -446,313 +755,4 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Intuitive Health | [Patient Access Advocate - Full-time Overnights](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017351206-patient-access-advocate-full-time-overnights) | Woodway, TX, us |  | 2026-12-10 |  |
 | Intuitive Health | [Patient Access Advocate, FT Nights](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017336296-patient-access-advocate-ft-nights) | Carmel, IN, us |  | 2026-12-10 |  |
 | Intuitive Health | [Patient Access Advocate, Part-time Weekend, Days, New Kings](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017335286-patient-access-advocate-part-time-weekend-days-new-kings-) | Jacksonville, FL, us |  | 2026-12-10 |  |
-| LifeStance Health | [Psychiatric Nurse Practitioner (PMHNP)](https://jobs.lever.co/lifestance/0e4d1751-dea2-4ccd-ae66-72f93b49475e) | Houston, TX (hybrid) |  | 2026-12-10 |  |
 | Loma Linda University Health | [Clinical Nurse B-Inpatient- Acute Care Pediatrics. FT NOC](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18501) | Loma Linda, CA, United States |  | 2026-12-10 |  |
-| Loma Linda University Health | [Clinical Nurse B-Inpatient. Acute Care Pediatrics. FT NOC](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18502) | Loma Linda, CA, United States |  | 2026-12-10 |  |
-| Loma Linda University Health | [Clinical Nurse B-Inpatient. NICU FT NOC](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18528) | Loma Linda, CA, United States |  | 2026-12-10 |  |
-| Loma Linda University Health | [Clinical Nurse B-Infusion Cntr. Pediatrics. FT AM](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18518) | Loma Linda, CA, United States |  | 2026-12-10 |  |
-| Loma Linda University Health | [Clinical Nurse B-PeriAnesthesia](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18487) | Loma Linda, CA, United States |  | 2026-12-10 |  |
-| Memorial Hermann | [RN - Post-Surgical Acute, FT Nights](https://jobs.memorialhermann.org/us/en/job/100190330) | The Woodlands, Texas, United States of America |  | 2026-12-10 |  |
-| MIND 24-7 | [Crisis Case Manager - Behavioral Health](https://job-boards.greenhouse.io/mind247/jobs/4735241006) | Higley - Mesa, AZ |  | 2026-12-10 |  |
-| MIND 24-7 | [Registered Nurse - Behavioral Health](https://job-boards.greenhouse.io/mind247/jobs/4734791006) | Higley - Mesa, AZ |  | 2026-12-10 |  |
-| MIND 24-7 | [Registered Nurse - Behavioral Health - Days (PRN)](https://job-boards.greenhouse.io/mind247/jobs/4735260006) | Higley - Mesa, AZ |  | 2026-12-10 |  |
-| Molina Healthcare | [Specialist, Functional Screening](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2039508) | La Crosse, WI, United States |  | 2026-12-10 |  |
-| Molina Healthcare | [Pharmacy CSR Rep, Remote](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040393) | United States (remote) |  | 2026-12-10 |  |
-| Monarch Communities | [Care Manager (CNA/CHHA) - Full-Time/Part-Time/Per Diem](https://jobs.smartrecruiters.com/MonarchCommunities/744000166290428-care-manager-cna-chha-full-time-part-time-per-diem) | Toms River, NJ, us | $21/hour | 2026-12-10 |  |
-| Monarch Communities | [Certified Nursing Assistant (HHA/PCA/Caregiver)](https://jobs.smartrecruiters.com/MonarchCommunities/744000166285469-certified-nursing-assistant-hha-pca-caregiver-) | Tuckahoe, NY, us | $19.50 to $21/hour | 2026-12-10 |  |
-| Monarch Communities | [Care Manager (Part-time all shifts)](https://jobs.smartrecruiters.com/MonarchCommunities/744000166219364-care-manager-part-time-all-shifts-) | Kennett Square, PA, us | $20 to $22/hour | 2026-12-10 |  |
-| Munson Healthcare | [Graduate Nurse - Medical Surgical Unit - Nights](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017351136-graduate-nurse-medical-surgical-unit-nights-) | Charlevoix, Michigan, us |  | 2026-12-10 |  |
-| Munson Healthcare | [Part-Time Medical Assistant - General Surgery Clinic](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017346296-part-time-medical-assistant-general-surgery-clinic) | Manistee, Michigan, us |  | 2026-12-10 |  |
-| Munson Healthcare | [Medical Assistant - Traverse Heart & Vascular](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017340757-medical-assistant-traverse-heart-vascular-) | Grayling, Michigan, us |  | 2026-12-10 |  |
-| Munson Healthcare | [Medical Assistant - General Surgery Clinic](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017339216-medical-assistant-general-surgery-clinic) | Manistee, Michigan, us |  | 2026-12-10 |  |
-| Neko Health | [Nurse Practitioner - Part Time](https://jobs.ashbyhq.com/neko-health/32fec2b2-3942-485f-bf10-2f61e57f71bd) | Washington D.C. |  | 2026-12-10 |  |
-| Neko Health | [Nurse Practitioner - Part Time](https://jobs.ashbyhq.com/neko-health/a2368912-db18-43c0-bb61-178af762f8e9) | Miami |  | 2026-12-10 |  |
-| Neko Health | [Physician - Part Time](https://jobs.ashbyhq.com/neko-health/eb4adafa-439a-46da-8e7d-a5c388224fda) | Washington D.C. |  | 2026-12-10 |  |
-| Neko Health | [Physician - Part Time](https://jobs.ashbyhq.com/neko-health/343c4928-185b-45a7-951c-fa383a278ec3) | Miami |  | 2026-12-10 |  |
-| Northwestern Memorial Healthcare | [Application Analyst Associate (Epic ClinDoc or Inpatient Orders Certified)](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166321959-application-analyst-associate-epic-clindoc-or-inpatient-orders-certified-) | Chicago, IL, us |  | 2026-12-10 |  |
-| Northwestern Memorial Healthcare | [CT Technologist-Imaging Casual Rotating Shift](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166318319-ct-technologist-imaging-casual-rotating-shift) | Grayslake, IL, us |  | 2026-12-10 |  |
-| Northwestern Memorial Healthcare | [Client Office Phlebotomist FLOAT-Full-time Days RM](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166307892-client-office-phlebotomist-float-full-time-days-rm) | Elgin, IL, us |  | 2026-12-10 |  |
-| Optima Medical | [Care Coordinator - Chronic Management](https://job-boards.greenhouse.io/optimamedical/jobs/4544793009) | Glendale, Arizona |  | 2026-12-10 |  |
-| Optima Medical | [Care Coordinator - Chronic Management](https://job-boards.greenhouse.io/optimamedical/jobs/4544792009) | Queen Creek, Arizona |  | 2026-12-10 |  |
-| Optima Medical | [Care Coordinator - Chronic Management](https://job-boards.greenhouse.io/optimamedical/jobs/4544785009) | Dewey, Arizona |  | 2026-12-10 |  |
-| Paragon | [Crisis Center Nurse - PRN](https://paragonbhc.bamboohr.com/careers/239) | Frisco, Colorado, United States | $36 to $42/hour | 2026-12-10 |  |
-| Pathways Healthcare | [Speech Therapist - Home Health](https://ats.rippling.com/pathways-healthcare-careers/jobs/703f9e2d-55e5-4e8d-a978-369c75614145) | Westwood, MA | $35/hour | 2026-12-10 |  |
-| Pediatrica Health Group Inc. | [Pediatric Nurse Practitioner (PNP) - Part Time, Bilingual (Spanish/English)](https://ats.rippling.com/pediatrica-health-group-inc/jobs/42e9cffc-5304-44b8-b081-b67c8022850e) | Miami Lakes, FL |  | 2026-12-10 |  |
-| Rady Children's Health San Diego | [Respiratory Therapist II - Respiratory Therapy](https://jobs.rchsd.org/job/san-diego/respiratory-therapist-ii-respiratory-therapy/1717/104423564832) | San Diego, California | $49.35 to $69.78/hour | 2026-12-10 |  |
-| Shields Health Solutions | [Pharmacy Technician Test Claims](https://job-boards.greenhouse.io/shieldshealthsolutions/jobs/8228869003) | Baton Rouge, LA |  | 2026-12-10 |  |
-| Shriners Children's | [Department Assistant, Radiology - Per Diem](https://shrinerschildrens.wd12.myworkdayjobs.com/Shriners/job/Sacramento-CA/Department-Assistant--Radiology---Per-Diem_JR103000) | Sacramento, CA | $27.88 to $39.36/hour | 2026-12-10 |  |
-| Stanford Medicine Children's Health | [Medical Assistant II](https://jobs.smartrecruiters.com/StanfordMedicineChildrensHealth/3743990017346646-medical-assistant-ii) | FOSTER CITY, CA, us | $27.57 to $33.08/hour | 2026-12-10 |  |
-| Surgery Partners | [OR Registered Nurse Full Time](https://job-boards.greenhouse.io/surgerypartners/jobs/4544997009) | West Chester, Pennsylvania, United States |  | 2026-12-10 |  |
-| Texas Health Resources | [Patient Care Tech (PCT) – Labor and Delivery, Full-Time Nights](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012890&lang=en) | Fort Worth |  | 2026-12-10 |  |
-| Texas Health Resources | [Registered Nurse (RN II) - Emergency Department (ED) (Full Time/Days 7a-7p)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012927&lang=en) | Dallas |  | 2026-12-10 |  |
-| Texas Health Resources | [Patient Care Tech (PCT) – Cardiac PCU , Full-Time Days](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012974&lang=en) | Fort Worth |  | 2026-12-10 |  |
-| Texas Health Resources | [Patient Care Tech (PCT) – Neuro Tele, Full-Time Nights](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012964&lang=en) | Fort Worth |  | 2026-12-10 |  |
-| Texas Health Resources | [Patient Care Tech (PCT) – Cardiac Tele, Full-Time Nights](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013071&lang=en) | Fort Worth |  | 2026-12-10 |  |
-| Texas Health Resources | [Patient Care Tech (PCT) – Cardiac Tele, Part-Time Days](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013073&lang=en) | Fort Worth |  | 2026-12-10 |  |
-| Texas Health Resources | [Patient Care Technician (PCT) - Ortho Trauma, Full-Time Nights](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013100&lang=en) | Fort Worth |  | 2026-12-10 |  |
-| Texas Health Resources | [Patient Care Technician (PCT) - Ortho/Plastics, Full-Time Days](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013155&lang=en) | Fort Worth |  | 2026-12-10 |  |
-| Texas Health Resources | [Patient Care Technician (PCT) - Telemetry, Full-Time Nights](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26011980&lang=en) | Fort Worth |  | 2026-12-10 |  |
-| Texas Health Resources | [Patient Care Tech (PCT) Mother Baby (Full-Time / Days)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012243&lang=en) | Dallas |  | 2026-12-10 |  |
-| Texas Health Resources | [Registered Nurse/RN Float Pool - ICU/RRT Full Time Nights](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012274&lang=en) | Dallas |  | 2026-12-10 |  |
-| Texas Health Resources | [Charge RN II- PRN, Nights](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012606&lang=en) | Southlake |  | 2026-12-10 |  |
-| UnitedHealth Group | [Home Health Clinical Triage Specialist - Registered Nurse](https://careers.unitedhealthgroup.com/job/baton-rouge/home-health-clinical-triage-specialist-registered-nurse/34088/103475546864) | Baton Rouge, Louisiana | $76,608 to $114,912 | 2026-12-10 |  |
-| UnitedHealth Group | [Home Infusion RN](https://careers.unitedhealthgroup.com/job/bend/home-infusion-rn/34088/104383558096) | Bend, Oregon | $41 to $62/hour | 2026-12-10 |  |
-| UnitedHealth Group | [Phlebotomist](https://careers.unitedhealthgroup.com/job/columbia/phlebotomist/34088/104404769072) | Columbia, South Carolina | $16 to $29/hour | 2026-12-10 |  |
-| UnitedHealth Group | [Part-time Care Coordinator-Hospice](https://careers.unitedhealthgroup.com/job/covington/part-time-care-coordinator-hospice/34088/104387973952) | Covington, Louisiana | $16 to $22.85/hour | 2026-12-10 |  |
-| UnitedHealth Group | [Occupational Therapist OT](https://careers.unitedhealthgroup.com/job/crestview-hills/occupational-therapist-ot/34088/104387977808) | Crestview Hills, Kentucky | $74,376 to $111,564 | 2026-12-10 |  |
-| UnitedHealth Group | [Patient Access Representative](https://careers.unitedhealthgroup.com/job/delhi/patient-access-representative/34088/98996135536) | Delhi, New York | $16 to $29/hour | 2026-12-10 |  |
-| UnitedHealth Group | [Licensed Practical Nurse - PRN](https://careers.unitedhealthgroup.com/job/dover/licensed-practical-nurse-prn/34088/104401357600) | Dover, Delaware | $51,738 to $77,606 | 2026-12-10 |  |
-| UnitedHealth Group | [Licensed Practical Nurse PT Eligible Kent/NC Count](https://careers.unitedhealthgroup.com/job/dover/licensed-practical-nurse-pt-eligible-kent-nc-count/34088/104383557856) | Dover, Delaware | $51,738 to $77,606 | 2026-12-10 |  |
-| UnitedHealth Group | [Registered Nurse - Kent County](https://careers.unitedhealthgroup.com/job/dover/registered-nurse-kent-county/34088/104392080000) | Dover, Delaware | $36.27 to $65.29/hour | 2026-12-10 |  |
-| UnitedHealth Group | [RN Hospice Nurse Case Manager](https://careers.unitedhealthgroup.com/job/east-hartford/rn-hospice-nurse-case-manager/34088/104404769088) | East Hartford, Connecticut | $87,560 to $131,340 | 2026-12-10 |  |
-| UnitedHealth Group | [Medical Assistant - Gastroenterology](https://careers.unitedhealthgroup.com/job/fishkill/medical-assistant-gastroenterology/34088/104387974752) | Fishkill, New York | $16 to $29/hour | 2026-12-10 |  |
-| UnitedHealth Group | [Licensed Practical Nurse - PT Eastern Sussex County](https://careers.unitedhealthgroup.com/job/georgetown/licensed-practical-nurse-pt-eastern-sussex-county/34088/104392078784) | Georgetown, Delaware | $51,738 to $77,606 | 2026-12-10 |  |
-| UnitedHealth Group | [Licensed Practical Nurse FT Hinesville GA](https://careers.unitedhealthgroup.com/job/hinesville/licensed-practical-nurse-ft-hinesville-ga/34088/104383557888) | Hinesville, Georgia | $22.39 to $40.30/hour | 2026-12-10 |  |
-| UnitedHealth Group | [Medical Assistant I/II/III - Plastic Surgery - Kelsey-Seybold Clinic](https://careers.unitedhealthgroup.com/job/houston/medical-assistant-i-ii-iii-plastic-surgery-kelsey-seybold-clinic/34088/104396725744) | Houston, Texas | $16 to $32/hour | 2026-12-10 |  |
-| UnitedHealth Group | [Medical Assistant I/II/III - Surgery - Kelsey-Seybold Clinic - Main Campus](https://careers.unitedhealthgroup.com/job/houston/medical-assistant-i-ii-iii-surgery-kelsey-seybold-clinic-main-campus/34088/104396725488) | Houston, Texas | $16 to $32/hour | 2026-12-10 |  |
-| UnitedHealth Group | [RN Admit - Weekend](https://careers.unitedhealthgroup.com/job/indianapolis/rn-admit-weekend/34088/103120836496) | Indianapolis, Indiana | $36.27 to $65.29/hour | 2026-12-10 |  |
-| UnitedHealth Group | [Hospice RN Case Manager](https://careers.unitedhealthgroup.com/job/kimball/hospice-rn-case-manager/34088/104387975808) | Kimball, Tennessee | $75,620 to $113,430 | 2026-12-10 |  |
-| UnitedHealth Group | [Part-Time Benefited Registered Nurse](https://careers.unitedhealthgroup.com/job/lebanon/part-time-benefited-registered-nurse/34088/104401357680) | Lebanon, Tennessee | $34.46 to $62.03/hour | 2026-12-10 |  |
-| UnitedHealth Group | [Licensed Practical Nurse](https://careers.unitedhealthgroup.com/job/masontown/licensed-practical-nurse/34088/104401357760) | Masontown, Pennsylvania | $24.87 to $40.77/hour | 2026-12-10 |  |
-| UnitedHealth Group | [Associate Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/meriden/associate-patient-care-coordinator/34088/104401357552) | Meriden, Connecticut | $16 to $29/hour | 2026-12-10 |  |
-| UnitedHealth Group | [RN Clinical Manager](https://careers.unitedhealthgroup.com/job/metairie/rn-clinical-manager/34088/102263565424) | Metairie, Louisiana | $73,188 to $109,782 | 2026-12-10 |  |
-| UnitedHealth Group | [RN Case Manager Hospice - Newark, DE](https://careers.unitedhealthgroup.com/job/newark/rn-case-manager-hospice-newark-de/34088/104387977264) | Newark, Delaware | $90,000 to $100,000 | 2026-12-10 |  |
-| UnitedHealth Group | [Pulmonology/PFT Float Medical Assistant](https://careers.unitedhealthgroup.com/job/newburgh/pulmonology-pft-float-medical-assistant/34088/104387974192) | Newburgh, New York | $16 to $29/hour | 2026-12-10 |  |
-| UnitedHealth Group | [Home Health LPN](https://careers.unitedhealthgroup.com/job/norfolk/home-health-lpn/34088/102568779408) | Norfolk, Virginia | $23.63 to $42.53/hour | 2026-12-10 |  |
-| UnitedHealth Group | [PRN Weekend LPN - Hospice (Omaha, NE)](https://careers.unitedhealthgroup.com/job/omaha/prn-weekend-lpn-hospice-omaha-ne/34088/104383557616) | Omaha, Nebraska | $20 to $36/hour | 2026-12-10 |  |
-| UnitedHealth Group | [Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/owensboro/patient-care-coordinator/34088/103481972832) | Owensboro, Kentucky | $18 to $32/hour | 2026-12-10 |  |
-| UnitedHealth Group | [Physical Therapist Assistant - Central Phoenix](https://careers.unitedhealthgroup.com/job/phoenix/physical-therapist-assistant-central-phoenix/34088/104387975216) | Phoenix, Arizona | $58,241 to $87,361 | 2026-12-10 |  |
-| UnitedHealth Group | [Medical Assistant Podiatry - Plainview, NY](https://careers.unitedhealthgroup.com/job/plainview/medical-assistant-podiatry-plainview-ny/34088/104392079968) | Plainview, New York | $16 to $25/hour | 2026-12-10 |  |
-| UnitedHealth Group | [Account Executive Healthcare Sales](https://careers.unitedhealthgroup.com/job/pleasant-hill/account-executive-healthcare-sales/34088/104392078224) | Pleasant Hill, California | $82,000 to $120,000 | 2026-12-10 |  |
-| UnitedHealth Group | [Medical Assistant](https://careers.unitedhealthgroup.com/job/redlands/medical-assistant/34088/104387978336) | Redlands, California | $16 to $29/hour | 2026-12-10 |  |
-| UnitedHealth Group | [Medical Assistant](https://careers.unitedhealthgroup.com/job/redlands/medical-assistant/34088/104387978480) | Redlands, California | $16 to $29/hour | 2026-12-10 |  |
-| UnitedHealth Group | [Ambulatory Service Rep II - Kelsey Seybold Clinics - Katy Campus](https://careers.unitedhealthgroup.com/job/richmond/ambulatory-service-rep-ii-kelsey-seybold-clinics-katy-campus/34088/104387974272) | Richmond, Texas | $18 to $32/hour | 2026-12-10 |  |
-| UnitedHealth Group | [Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/rio-rancho/patient-care-coordinator/34088/102659307552) | Rio Rancho, New Mexico | $18 to $32/hour | 2026-12-10 |  |
-| UnitedHealth Group | [Hospice Social Worker - Rockwall, TX - PRN](https://careers.unitedhealthgroup.com/job/rockwall/hospice-social-worker-rockwall-tx-prn/34088/104392078832) | Rockwall, Texas | $31.90 to $47.90/hour | 2026-12-10 |  |
-| UnitedHealth Group | [Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/san-antonio/patient-care-coordinator/34088/104396725232) | San Antonio, Texas | $18 to $32/hour | 2026-12-10 |  |
-| UnitedHealth Group | [LPN Licensed Practical Nurse Home Health](https://careers.unitedhealthgroup.com/job/stockbridge/lpn-licensed-practical-nurse-home-health/34088/104383558272) | Stockbridge, Georgia | $24.87 to $44.77/hour | 2026-12-10 |  |
-| UnitedHealth Group | [Associate Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/sumter/associate-patient-care-coordinator/34088/104396726384) | Sumter, South Carolina | $16 to $29/hour | 2026-12-10 |  |
-| US Physical Therapy | [Physical Therapist (PT) Full-Time **$2,000 Retention Bonus](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017345096-physical-therapist-pt-full-time-2-000-retention-bonus) | Everett, Washington, us | $93,500 | 2026-12-10 |  |
-| US Physical Therapy | [Occupational Therapist (OT) Full-Time **$2,000 Retention Bonus](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017345056-occupational-therapist-ot-full-time-2-000-retention-bonus) | Everett, Washington, us | $93,500 | 2026-12-10 |  |
-| UT Southwestern | [Sterile Processing Tech II EVENINGS](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=260000LU&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-12-10 |  |
-| UT Southwestern | [Medical Assistant](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=976963&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-12-10 |  |
-| UT Southwestern | [Transition of Care Pharmacy Technician](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=992707&lang=en) | Texas-Dallas-6201 Harry Hines Blvd |  | 2026-12-10 |  |
-| UT Southwestern | [RN - Bone Marrow Transplant Oncology Unit](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=990425&lang=en) | Texas-Dallas-6201 Harry Hines Blvd |  | 2026-12-10 |  |
-| UTMB Health | [Patient Services Specialist I - Stewart Road Family Medicine (Galveston)](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2607458&lang=en) | United States-Texas-Galveston |  | 2026-12-10 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Credentialed Veterinary Technician (Overnight) - Woodbridge, VA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6283227004?gh_jid=6283227004) | Woodbridge, Virginia, United States | $27 to $68/hour | 2026-12-10 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Credentialed Veterinary Technician Specialist (VTS) - Woodbridge, VA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6283228004?gh_jid=6283228004) | Woodbridge, Virginia, United States | $48 to $68/hour | 2026-12-10 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Veterinarian - Miami, FL (Edgewater)](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6285041004?gh_jid=6285041004) | Miami, Florida, United States |  | 2026-12-10 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Veterinarian - West Chester, OH](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6281789004?gh_jid=6281789004) | West Chester, Ohio, United States |  | 2026-12-10 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Veterinary Assistant (Full-Time) - White Plains, NY](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6229955004?gh_jid=6229955004) | White Plains, New York, United States |  | 2026-12-10 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Veterinary Nurse Trainer - Encinitas, CA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6272595004?gh_jid=6272595004) | Encinitas, California, United States | $36 to $60/hour | 2026-12-10 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Veterinary Nursing Trainer - Annapolis, MD](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6281451004?gh_jid=6281451004) | Annapolis, Maryland, United States | $36 to $62/hour | 2026-12-10 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Veterinary Nursing Trainer - Leesburg, VA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6284242004?gh_jid=6284242004) | Leesburg, Virginia, United States | $40 to $68/hour | 2026-12-10 |  |
-| WelbeHealth | [Training & Adoption RN Specialist](https://job-boards.greenhouse.io/welbehealth/jobs/8978926002) | Remote, CA, USA | $90,281.44 to $119,171.49 | 2026-12-10 |  |
-| West Cancer Center | [Oncology Nurse Navigator - Full Time - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8979833002) | Germantown, TN |  | 2026-12-10 |  |
-| West Cancer Center | [Registered Nurse - Full Time - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8979845002) | Germantown, TN |  | 2026-12-10 |  |
-| Western Veterinary Partners | [Certified Veterinary Technician (CVT)](https://job-boards.greenhouse.io/westernveterinarypartnersllc/jobs/4545466009) | Philadelphia, PA | $22 to $34/hour | 2026-12-10 |  |
-| Western Veterinary Partners | [Veterinary Assistant](https://job-boards.greenhouse.io/westernveterinarypartnersllc/jobs/4430434009) | Avon, CT | $19 to $21/hour | 2026-12-10 |  |
-| Baylor Scott & White Health | [Patient Services Specialist I - OB/GYN & Physical Therapy (Brenham - 290 Clinic)](https://jobs.bswhealth.com/us/en/job/26020576) | Brenham, Texas, United States |  | 2026-12-10 |  |
-| Gotham Enterprises Ltd | [Licensed Independent Clinical Social Worker (LICSW)](https://apply.workable.com/j/4F9344C8BF) | Lake Stevens, Washington, United States | $125,000 to $135,000 | 2026-12-10 |  |
-| Pacific Health Group | [Licensed Vocational Nurse (LVN) - Entry Level](https://apply.workable.com/j/2E7EE60780) | Monterey, California, United States (hybrid) | $29 to $32/hour | 2026-12-10 |  |
-| Phoenix Home Care and Hospice | [Direct Support Professional](https://apply.workable.com/j/A47BC1026E) | Pineville, Missouri, United States |  | 2026-12-10 |  |
-| Serenity Mental Health Centers | [Front Desk Receptionist](https://apply.workable.com/j/3BB4D1ABA0) | Layton, Utah, United States |  | 2026-12-10 |  |
-| H2 Health | [Patient Coordinator](https://apply.workable.com/j/F4061F4DF3) | Tampa, Florida, United States |  | 2026-12-10 |  |
-| Optima Medical | [Medical Assistant](https://job-boards.greenhouse.io/optimamedical/jobs/4526409009) | 13926 W. Bell Road, Surprise, AZ 85374 |  | 2026-12-10 |  |
-| Baylor Scott & White Health | [Infection Preventionist 1 - Part Time/Lakeway](https://jobs.bswhealth.com/us/en/job/26020028) | Lakeway, Texas, United States |  | 2026-12-10 |  |
-| One Medical | [Clinical Administrative Assistant/Front Desk Coordinator (Beverly Hills - Flex)](http://www.onemedical.com/careers/all-departments/8393699?gh_jid=8393699) | Beverly Hills, California, United States | $22/hour | 2026-12-10 |  |
-| One Medical | [Clinical Administrative Assistant/Front Desk Coordinator (Downtown LA - Flex)](http://www.onemedical.com/careers/all-departments/8393977?gh_jid=8393977) | Los Angeles, California, United States | $22/hour | 2026-12-10 |  |
-| One Medical | [Clinical Administrative Assistant/Front Desk Coordinator (El Segundo - Flex)](http://www.onemedical.com/careers/all-departments/8394006?gh_jid=8394006) | El Segundo, California, United States | $22/hour | 2026-12-10 |  |
-| Christus Health | [Registered Nurse - Emergency Care Center](https://careers.christushealth.org/opportunity/registered-nurse-emergency-care-center-403741) | Shreveport, LA, US |  | 2026-12-10 |  |
-| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5474310008) | Texas, Louisiana | $15/hour | 2026-12-10 | no visa sponsorship |
-| CommonSpirit Health (St. Luke's Health) | [RN Residency PCU](https://www.commonspirit.careers/job/tacoma/rn-residency-pcu/35300/102853623024) | TACOMA, WA |  | 2026-12-10 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Veterinary Assistant - Boston, MA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6229912004?gh_jid=6229912004) | Boston, Massachusetts, United States | $20 to $49/hour | 2026-12-10 |  |
-| Baylor Scott & White Health | [Certified Medical Assistant Family Med](https://jobs.bswhealth.com/us/en/job/26019182) | Cedar Park, Texas, United States |  | 2026-12-10 |  |
-| Christus Health | [Registered Nurse - Labor and Delivery](https://careers.christushealth.org/opportunity/registered-nurse-labor-and-delivery-368266) | San Antonio, TX, US |  | 2026-12-10 |  |
-| Baylor Scott & White Health | [Nurse Practitioner Primary Care](https://jobs.bswhealth.com/us/en/job/26010939) | Belton, Texas, United States |  | 2026-12-10 |  |
-| Morganside Veterinary Clinic | [Veterinarian Opportunity in One of Wisconsin’s Most Livable Towns - New Grads Welcome](https://job-boards.greenhouse.io/morgansideveterinaryclinic/jobs/5203486008) | Sparta, Wisconsin, United States | $135,000 to $165,000 | 2026-12-10 |  |
-| Christus Health | [Ambulatory Service Representative - PBX Call Center](https://careers.christushealth.org/opportunity/ambulatory-service-representative-pbx-call-center-346502) | San Antonio, TX, US |  | 2026-12-10 |  |
-| Ultra Health | [Licensed Mental Health Professional](https://jobs.lever.co/ultrahealthproviders/539b92d8-4935-4fc8-9d80-ec03a4f1d6db) | Ripley, TN | $75,000 to $90,000 | 2026-12-10 |  |
-| Compass Health Center | [Patient Care Coordinator](https://job-boards.greenhouse.io/compasshealthcenter/jobs/5625776003) | Northbrook, Illinois, United States | $19.50 to $21/hour | 2026-12-10 |  |
-| Compass Health Network | [Co-Occurring Disorders Counselor ACT](https://compasshealthnetwork.pinpointhq.com/en/postings/63db2950-2624-432f-9c07-4eec2fce1801) | Jefferson City, Missouri |  | 2026-12-10 |  |
-| Compass Health Network | [Medical Assistant/Nurse LPN - Primary Care](https://compasshealthnetwork.pinpointhq.com/en/postings/91829b0e-c287-4448-b2e0-defe7d087c4b) | Columbia, Missouri |  | 2026-12-10 |  |
-| Adaptive Home Health | [Certified Home Health Aide (HHA)](https://jobs.ashbyhq.com/fira-health/864a51df-432a-4b57-b58b-7500ad3ec425) | Fort Worth | $17 to $18/hour | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – Paramedic 1](https://asgi.bamboohr.com/careers/376) | Fort Stewart, GA, Georgia, United States |  | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – EMT 2](https://asgi.bamboohr.com/careers/377) | Fort Stewart, GA, Georgia, United States |  | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – Paramedic 1](https://asgi.bamboohr.com/careers/379) | Fort Carson, CO, Colorado, United States |  | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – EMT 2](https://asgi.bamboohr.com/careers/380) | Fort Carson, CO, Colorado, United States |  | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – Paramedic 1](https://asgi.bamboohr.com/careers/381) | Fort Bragg, North Carolina, United States |  | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – EMT 3](https://asgi.bamboohr.com/careers/382) | Fort Bragg, North Carolina, United States |  | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – Paramedic 2](https://asgi.bamboohr.com/careers/383) | Fort Hood, Texas, United States |  | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – EMT 6](https://asgi.bamboohr.com/careers/384) | Fort Hood, Texas, United States |  | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – Paramedic 1](https://asgi.bamboohr.com/careers/385) | Fort Indiantown Gap, Pennsylvania, United States |  | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – EMT 2](https://asgi.bamboohr.com/careers/386) | Fort Indiantown Gap, Pennsylvania, United States |  | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – Paramedic 1](https://asgi.bamboohr.com/careers/387) | Schofield Barracks, Hawaii, United States |  | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – EMT 3](https://asgi.bamboohr.com/careers/388) | Schofield Barracks, Hawaii, United States |  | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – EMT 3](https://asgi.bamboohr.com/careers/389) | Papago Military Reservation, Arizona, United States |  | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – Paramedic 1](https://asgi.bamboohr.com/careers/390) | Camp Williams, Utah, United States |  | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – EMT 2](https://asgi.bamboohr.com/careers/391) | Camp Williams, Utah, United States |  | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – Paramedic 1](https://asgi.bamboohr.com/careers/392) | Fort Campbell, Kentucky, United States |  | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – EMT 2](https://asgi.bamboohr.com/careers/393) | Fort Campbell, Kentucky, United States |  | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – Paramedic 1](https://asgi.bamboohr.com/careers/394) | Fort Lewis, Washington, United States |  | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – EMT 3](https://asgi.bamboohr.com/careers/395) | Fort Lewis, Washington, United States |  | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – Paramedic 1](https://asgi.bamboohr.com/careers/396) | Fort McCoy, WI, Wisconsin, United States |  | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – EMT 3](https://asgi.bamboohr.com/careers/397) | Fort McCoy, WI, Wisconsin, United States |  | 2026-12-09 |  |
-| Alakaʻi Services and Poe'hana Group, Inc. | [02- MSTC I/O – Paramedic 1](https://asgi.bamboohr.com/careers/398) | MEDCoE JBSA, Texas, United States |  | 2026-12-09 |  |
-| Dane Street, LLC | [Medical Assistant](https://apply.workable.com/j/9531240953) | Stockton, California, United States |  | 2026-12-09 |  |
-| Intuitive Health | [Patient Access Advocate full time days](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017334686-patient-access-advocate-full-time-days-) | Milton, DE, us |  | 2026-12-09 |  |
-| Intuitive Health | [Patient Access Advocate Part Time Evening](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017334666-patient-access-advocate-part-time-evening) | Radcliff, KY, us |  | 2026-12-09 |  |
-| Intuitive Health | [Patient Access Advocate Part Time Evening](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017334596-patient-access-advocate-part-time-evening) | Radcliff, KY, us |  | 2026-12-09 |  |
-| Intuitive Health | [Patient Access Advocate PAA](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017334527-patient-access-advocate-paa) | Frisco, TX, us |  | 2026-12-09 |  |
-| Loma Linda University Health | [Clinical Nurse B-Inpatient~Med Tele/Onc](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18435) | Murrieta, CA, United States |  | 2026-12-09 |  |
-| Madera Community Hospital | [Registered Nurse - Medical Surgical/Telemetry-Night Shift](https://maderach.bamboohr.com/careers/512) | Madera, California, United States |  | 2026-12-09 |  |
-| Madera Community Hospital | [Registered Nurse - Medical Surgical/Telemetry-Day Shift](https://maderach.bamboohr.com/careers/514) | Madera, California, United States |  | 2026-12-09 |  |
-| UnitedHealth Group | [Pharmacy Technician - Genoa Healthcare](https://careers.unitedhealthgroup.com/job/wheaton/pharmacy-technician-genoa-healthcare/34088/104379589568) | Wheaton, Illinois | $16 to $29/hour | 2026-12-09 |  |
-| AdvanceCare Health Services | [HR Coordinator - Healthcare Administration](https://tnadvancecare.bamboohr.com/careers/1618) | Columbia, Tennessee, United States (Remote) |  | 2026-12-09 |  |
-| AdvanceCare Health Services | [Medical Coordinator - Healthcare Administration](https://tnadvancecare.bamboohr.com/careers/1619) | Springfield, Tennessee, United States |  | 2026-12-09 |  |
-| AdvisaCare | [Full Time Hospice Registered Nurse Case Manager](https://apply.workable.com/j/32D9F96D89) | Monroe County, Michigan, United States |  | 2026-12-09 |  |
-| AdvisaCare | [PRN Hospice Licensed Practical Nurse](https://apply.workable.com/j/443B2D80FD) | Wayne County, Michigan, United States |  | 2026-12-09 |  |
-| AdvisaCare | [PRN Hospice Registered Nurse](https://apply.workable.com/j/5C399B513C) | Wayne County, Michigan, United States |  | 2026-12-09 |  |
-| Alliance Animal Health | [Associate Veterinarian (DVM) / New Grads Welcome & Mentorship Available](https://jobs.smartrecruiters.com/AllianceAnimalHealth/744000166066604-associate-veterinarian-dvm-new-grads-welcome-mentorship-available) | St. Louis, MO, us |  | 2026-12-09 |  |
-| Alliance Animal Health | [Certified Veterinary Technician](https://jobs.smartrecruiters.com/AllianceAnimalHealth/744000166066019-certified-veterinary-technician) | Bedford, NH, us | $20 to $28/hour | 2026-12-09 |  |
-| Alliance Animal Health | [Veterinary Sourcing Assistant (Remote)](https://jobs.smartrecruiters.com/AllianceAnimalHealth/744000166049909-veterinary-sourcing-assistant-remote-) | Rye Brook, NY, us (remote) |  | 2026-12-09 |  |
-| Alls Well | [Entry Level Adult Caregiver](https://allswell.bamboohr.com/careers/327) | Claremont, California, United States | $17.40/hour | 2026-12-09 |  |
-| Amity Foundation | [AOD Counselor II/III - ASP](https://jobs.lever.co/amityfdn/6fb22df3-1149-4c4a-9bd9-90a329754cb5) | 1 Kings Way, Avenal, CA 93204 |  | 2026-12-09 |  |
-| Amity Foundation | [Intensive Case Manager - JIR-DHS](https://jobs.lever.co/amityfdn/f2023c59-0ebb-4fde-bacc-e16f9905f4ce) | 3316 S. Main St. Los Angeles, CA. 90007 |  | 2026-12-09 |  |
-| Amity Foundation | [Intensive Case Manager (Temp) - JIR-DHS](https://jobs.lever.co/amityfdn/c0af8eb8-18cf-4d09-8922-134b83974e9a) | 3316 S. Main St. Los Angeles, CA. 90007 |  | 2026-12-09 |  |
-| BAYADA Home Health Care | [Caregiver - HHA / CNA](https://jobs.bayada.com/en/jobs?gh_jid=8976867002) | Tampa, FL 33626 / 28.060522034 / -82.611759596 | $17 to $19/hour | 2026-12-09 |  |
-| BAYADA Home Health Care | [Caregiver- Weekends](https://jobs.bayada.com/en/jobs?gh_jid=8976643002) | Troy, NC 27371 / 35.384615626 / -79.927649799 |  | 2026-12-09 |  |
-| BAYADA Home Health Care | [Certified Nursing Assistant (CNA) Home Care](https://jobs.bayada.com/en/jobs?gh_jid=8976864002) | Temple Terrace, FL 33637 / 28.044703262 / -82.364346051 | $17 to $19/hour | 2026-12-09 |  |
-| BAYADA Home Health Care | [Certified Nursing Assistant (CNA)/Home Health Aide (HHA) - Pediatrics](https://jobs.bayada.com/en/jobs?gh_jid=8977264002) | Brookville, PA 15825 / 41.1615508 / -79.0693429 |  | 2026-12-09 |  |
-| BAYADA Home Health Care | [Certified Nursing Assistant (CNA)/Home Health Aide (HHA) - Pediatrics](https://jobs.bayada.com/en/jobs?gh_jid=8977186002) | Indiana, PA 15701 / 40.622348628 / -79.162165964 |  | 2026-12-09 |  |
-| BAYADA Home Health Care | [Certified Nursing Assistant (CNA)/Home Health Aide (HHA) - Pediatrics](https://jobs.bayada.com/en/jobs?gh_jid=8977238002) | Saint Marys, PA 15857 / 41.428703395 / -78.550679727 |  | 2026-12-09 |  |
-| BAYADA Home Health Care | [Certified Nursing Assistant -Home Care Aide - CNA/HHA](https://jobs.bayada.com/en/jobs?gh_jid=8976841002) | New Port Richey, FL 34654 / 28.300577224 / -82.630884047 | $17 to $19/hour | 2026-12-09 |  |
-| BAYADA Home Health Care | [CNA / Certified CNA for Home Care](https://jobs.bayada.com/en/jobs?gh_jid=8977501002) | Gastonia, NC 28053 / 35.26375 / -81.185888 | $19/hour | 2026-12-09 |  |
-| BAYADA Home Health Care | [CNA / HHA – In-Home Caregiver](https://jobs.bayada.com/en/jobs?gh_jid=8961028002) | St Petersburg, FL 33702 / 27.844857245 / -82.644721936 | $17 to $19/hour | 2026-12-09 |  |
-| BAYADA Home Health Care | [CNA'S and PCA'S- 12HR shifts needed](https://jobs.bayada.com/en/jobs?gh_jid=8976418002) | Richmond, VA 23230 / 37.581399871 / -77.486000603 | $17 to $18/hour | 2026-12-09 |  |
-| BAYADA Home Health Care | [HHA/CNA-ALL SHIFTS](https://jobs.bayada.com/en/jobs?gh_jid=8977269002) | Orleans, MA 02653 / 41.781747604 / -69.981914457 |  | 2026-12-09 |  |
-| BAYADA Home Health Care | [HHA- Home Health Aide](https://jobs.bayada.com/en/jobs?gh_jid=8976647002) | Liberty, NC 27298 / 35.883463134 / -79.571179684 | $16.50/hour | 2026-12-09 |  |
-| BAYADA Home Health Care | [Home Care Assistant – HHA, CNA & Personal Care Aide](https://jobs.bayada.com/en/jobs?gh_jid=8976835002) | Wesley Chapel, FL 33543 / 28.19864987 / -82.308652706 | $17 to $19/hour | 2026-12-09 |  |
-| BAYADA Home Health Care | [Home Health Aide (HHA) In-Home Care](https://jobs.bayada.com/en/jobs?gh_jid=8976857002) | Brandon, FL 33510 / 27.95458049 / -82.300227312 | $17 to $19/hour | 2026-12-09 |  |
-| BAYADA Home Health Care | [Home Health Occupational Therapist, OT Visits](https://jobs.bayada.com/en/jobs?gh_jid=8976853002) | Lakewood, CO 80123 / 39.617647413 / -105.07197946 |  | 2026-12-09 |  |
-| BAYADA Home Health Care | [Home Health Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8976856002) | Jacksonville, FL 32257 / 30.193088126 / -81.604154637 |  | 2026-12-09 |  |
-| BAYADA Home Health Care | [Licensed Practical Nurse, LPN, Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8976050002) | Wadsworth, OH 44281 / 41.039940281 / -81.72978453 |  | 2026-12-09 |  |
-| BAYADA Home Health Care | [New Grad Physical Therapist - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8977303002) | Oro Valley, AZ 85704 / 32.332069595 / -110.98446586 |  | 2026-12-09 |  |
-| BAYADA Home Health Care | [New Graduate Residency for Private Duty Nursing](https://jobs.bayada.com/en/jobs?gh_jid=8976861002) | Creve Coeur, MO 63141 / 38.664963269 / -90.453608198 |  | 2026-12-09 |  |
-| BAYADA Home Health Care | [New Graduate Residency for Private Duty Nursing](https://jobs.bayada.com/en/jobs?gh_jid=8976863002) | Columbia, MO 65202 / 38.991450952 / -92.30727538 |  | 2026-12-09 |  |
-| BAYADA Home Health Care | [Nurse Residency Program - RN Grads](https://jobs.bayada.com/en/jobs?gh_jid=8977282002) | Newark, DE 19711 / 39.701915513 / -75.73717091 | $43/hour | 2026-12-09 |  |
-| BAYADA Home Health Care | [Occupational Therapist, OT - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8977329002) | Red Rock, AZ 85145 / 32.574425222 / -111.36332204 |  | 2026-12-09 |  |
-| BAYADA Home Health Care | [Occupational Therapist, OT - Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8976846002) | Parker, CO 80134 / 39.510490281 / -104.78491937 |  | 2026-12-09 |  |
-| BAYADA Home Health Care | [Occupational Therapist, OT - Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8977324002) | Oracle, AZ 85623 / 32.615142333 / -110.86503954 |  | 2026-12-09 |  |
-| BAYADA Home Health Care | [Outpatient Occupational Therapist](https://jobs.bayada.com/en/jobs?gh_jid=8977071002) | Henrico, VA 23238 / 37.607572348 / -77.617371376 | $48 to $53/hour | 2026-12-09 |  |
-| BAYADA Home Health Care | [Physical Therapist, PT, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8977262002) | Lansdale, PA 19446 / 40.237983548 / -75.293334042 | $64 to $73/hour | 2026-12-09 |  |
-| BAYADA Home Health Care | [Physical Therapist, PT, Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8977232002) | Collegeville, PA 19426 / 40.188927589 / -75.454398313 | $64 to $73/hour | 2026-12-09 |  |
-| BAYADA Home Health Care | [Physical Therapist, PT - Weekend Visits](https://jobs.bayada.com/en/jobs?gh_jid=8977290002) | Tucson, AZ 85741 / 32.33686079 / -111.03667278 |  | 2026-12-09 |  |
-| BAYADA Home Health Care | [Registered Nurse,](https://jobs.bayada.com/en/jobs?gh_jid=8976866002) | Ponte Vedra, FL 32081 / 30.094364835 / -81.417585432 |  | 2026-12-09 |  |
-| BAYADA Home Health Care | [Registered Nurse, Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8976812002) | Jacksonville, FL 32218 / 30.458816453 / -81.659536122 |  | 2026-12-09 |  |
-| BAYADA Home Health Care | [Registered Nurse, Home Visits](https://jobs.bayada.com/en/jobs?gh_jid=8976840002) | Jacksonville, FL 32254 / 30.339300269 / -81.724588805 |  | 2026-12-09 |  |
-| BAYADA Home Health Care | [Registered Nurse, RN - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8977294002) | Mammoth, AZ 85618 / 32.728628354 / -110.64018059 |  | 2026-12-09 |  |
-| BAYADA Home Health Care | [Registered Nurse, RN- Hospice Case Manager, Full time](https://jobs.bayada.com/en/jobs?gh_jid=8976682002) | Rutland, VT 05701 / 43.614836735 / -72.967800087 |  | 2026-12-09 |  |
-| BAYADA Home Health Care | [Weekend Registered Nurse, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8977288002) | Tucson, AZ 85704 / 32.332069595 / -110.98446586 |  | 2026-12-09 |  |
-| Baylor Scott & White Health | [Physician Assistant PA Primary Care](https://jobs.bswhealth.com/us/en/job/26015759) | Irving, Texas, United States |  | 2026-12-09 |  |
-| Baylor Scott & White Health | [RN Float Pool](https://jobs.bswhealth.com/us/en/job/26022183) | Rowlett, Texas, United States |  | 2026-12-09 |  |
-| Baylor Scott & White Health | [Inpatient Pharmacist I](https://jobs.bswhealth.com/us/en/job/26022087) | Waco, Texas, United States |  | 2026-12-09 |  |
-| Baylor Scott & White Health | [RN Seasonal Medicine](https://jobs.bswhealth.com/us/en/job/26022179) | Dallas, Texas, United States | $51/hour | 2026-12-09 |  |
-| Baylor Scott & White Health | [Patient Services Specialist 1 - Urgent Care (PRN) / Southlake](https://jobs.bswhealth.com/us/en/job/26022256) | Southlake, Texas, United States |  | 2026-12-09 |  |
-| Baylor Scott & White Health | [Patient Care Tech HUC](https://jobs.bswhealth.com/us/en/job/26022308) | Waxahachie, Texas, United States |  | 2026-12-09 |  |
-| Baylor Scott & White Health | [Certified Medical Assistant Int Radiology](https://jobs.bswhealth.com/us/en/job/26022136) | Pflugerville, Texas, United States |  | 2026-12-09 |  |
-| Baylor Scott & White Health | [Physician Assistant- Urology- Marble Falls](https://jobs.bswhealth.com/us/en/job/26022214) | Marble Falls, Texas, United States |  | 2026-12-09 |  |
-| Baylor Scott & White Health | [Inpatient Pharm Tech I](https://jobs.bswhealth.com/us/en/job/26021817) | Pflugerville, Texas, United States |  | 2026-12-09 |  |
-| Baylor Scott & White Health | [Nurse Practitioner NP Primary Care](https://jobs.bswhealth.com/us/en/job/26015623) | Irving, Texas, United States |  | 2026-12-09 |  |
-| Baylor Scott & White Health | [Patient Care Tech HUC](https://jobs.bswhealth.com/us/en/job/26021446) | Plano, Texas, United States |  | 2026-12-09 |  |
-| Baylor Scott & White Health | [Patient Care Tech HUC](https://jobs.bswhealth.com/us/en/job/26022293) | Waxahachie, Texas, United States |  | 2026-12-09 |  |
-| Baylor Scott & White Health | [Nurse Practitioner- Urology- Marble Falls](https://jobs.bswhealth.com/us/en/job/26022332) | Marble Falls, Texas, United States |  | 2026-12-09 |  |
-| Blackbird Health | [Psychiatric Nurse Practitioner Residency Program](https://job-boards.greenhouse.io/blackbirdhealth/jobs/5498577008) | Hightstown, New Jersey (hybrid) | $100,000 to $112,000 | 2026-12-09 |  |
-| Blink Health | [Pharmacy Prior Authorization Specialist l Onsite - Pittsburgh / Trainee (No Experience Needed)](https://job-boards.greenhouse.io/blinkhealth/jobs/8976874002) | Pittsburgh, PA |  | 2026-12-09 |  |
-| Boston Scientific | [CRM Field Clinical Representative - El Paso, TX/Las Cruces, NM](https://bostonscientific.eightfold.ai/careers/job/563602814105099) | El Paso, TX, US | $70,000 to $90,000 | 2026-12-09 |  |
-| Care Partners | [Client Care Coordinator - Private Pay](https://jobs.smartrecruiters.com/CarePartners1/744000166053919-client-care-coordinator-private-pay) | Irvine, CA, us | $24 to $29/hour | 2026-12-09 |  |
-| Care Partners | [Client Care Coordinator](https://jobs.smartrecruiters.com/CarePartners1/744000166047919-client-care-coordinator) | Irvine, CA, us | $24 to $29/hour | 2026-12-09 |  |
-| Children's Health (Dallas) | [Emergency Room - Registered Nurse Critical Care](https://jobsearch.childrens.com/us/en/job/33913) | Plano, TX, US |  | 2026-12-09 |  |
-| Children's Health (Dallas) | [Clinical Nurse Ambulatory - Neurology](https://jobsearch.childrens.com/us/en/job/34022) | Plano, TX, US |  | 2026-12-09 |  |
-| Children's Health (Dallas) | [Community Health Worker](https://jobsearch.childrens.com/us/en/job/34139) | Dallas, TX, US |  | 2026-12-09 |  |
-| Christus Health | [Registered Nurse - Emergency Care Center](https://careers.christushealth.org/opportunity/registered-nurse-emergency-care-center-407480) | Mount Pleasant, TX, US |  | 2026-12-09 |  |
-| Christus Health | [Registered Nurse - ICU CardioVascular](https://careers.christushealth.org/opportunity/registered-nurse-icu-cardiovascular-408744) | Texarkana, TX, US |  | 2026-12-09 |  |
-| Christus Health | [Registered Nurse - ICU CardioVascular](https://careers.christushealth.org/opportunity/registered-nurse-icu-cardiovascular-408764) | Texarkana, TX, US |  | 2026-12-09 |  |
-| Christus Health | [Registered Nurse - ICU MedSurgical A](https://careers.christushealth.org/opportunity/registered-nurse-icu-medsurgical-a-408745) | Texarkana, TX, US |  | 2026-12-09 |  |
-| Cigna | [Part time - 10 hours / month - RN - Biometrics - Evernorth - Bath Maine](https://jobs.thecignagroup.com/us/en/job/26015039) | Bath, Maine, United States of America |  | 2026-12-09 |  |
-| City of Hope | [Registered Nurse, Nurse Navigator - Urology](https://www.cityofhopejobs.org/job/12765/registered-nurse-nurse-navigator-urology-nursing-us-az-goodyear/) | Goodyear, AZ, US |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [RN Medical Surgical Acute](https://www.commonspirit.careers/job/bakersfield/rn-medical-surgical-acute/35300/104359699536) | BAKERSFIELD, CA |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [RN Telemetry 4W](https://www.commonspirit.careers/job/bakersfield/rn-telemetry-4w/35300/104346277760) | BAKERSFIELD, CA |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [Patient Access Rep - Clinic Referral Center](https://www.commonspirit.careers/job/bryan/patient-access-rep-clinic-referral-center/35300/104366203824) | BRYAN, TX |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [CVICU Nurse](https://www.commonspirit.careers/job/chandler/cvicu-nurse/35300/104355215904) | CHANDLER, AZ |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [Surgical Neuro Trauma ICU Nurse](https://www.commonspirit.careers/job/chandler/surgical-neuro-trauma-icu-nurse/35300/104355180160) | CHANDLER, AZ |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [Pediatric Clinic LPN](https://www.commonspirit.careers/job/chattanooga/pediatric-clinic-lpn/35300/104346505632) | CHATTANOOGA, TN |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [Medical Social Worker Hospice](https://www.commonspirit.careers/job/durango/medical-social-worker-hospice/35300/104359716448) | Durango, CO |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [RN Hospice](https://www.commonspirit.careers/job/durango/rn-hospice/35300/104355253040) | Durango, CO |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [RN Hospice](https://www.commonspirit.careers/job/durango/rn-hospice/35300/104355253088) | Durango, CO |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [RN Hospice](https://www.commonspirit.careers/job/durango/rn-hospice/35300/104359716320) | Durango, CO |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [RN Telemetry Oncology](https://www.commonspirit.careers/job/glendale/rn-telemetry-oncology/35300/101308809760) | GLENDALE, CA |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [Nurse Emergency Services](https://www.commonspirit.careers/job/henderson/nurse-emergency-services/35300/104363231040) | HENDERSON, NV |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [Social Worker BSW](https://www.commonspirit.careers/job/hixson/social-worker-bsw/35300/104346505520) | HIXSON, TN |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [Emergency Room RN](https://www.commonspirit.careers/job/houston/emergency-room-rn/35300/97918762944) | HOUSTON, TX |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [RN Home Health](https://www.commonspirit.careers/job/indianapolis/rn-home-health/35300/104355252992) | Indianapolis, IN |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [ER RN](https://www.commonspirit.careers/job/lake-jackson/er-rn/35300/104350344800) | LAKE JACKSON, TX |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [ICU RN](https://www.commonspirit.careers/job/lake-jackson/icu-rn/35300/104355415664) | LAKE JACKSON, TX |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [CT Technologist](https://www.commonspirit.careers/job/lakewood/ct-technologist/35300/104350196864) | LAKEWOOD, WA |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [RN Labor Delivery](https://www.commonspirit.careers/job/long-beach/rn-labor-delivery/35300/101671117200) | LONG BEACH, CA |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [Nutrition Assistant II](https://www.commonspirit.careers/job/omaha/nutrition-assistant-ii/35300/104350395872) | OMAHA, NE |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [Nutrition Assistant II](https://www.commonspirit.careers/job/omaha/nutrition-assistant-ii/35300/104359918448) | OMAHA, NE |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [System Manager Care Base Clinical Operations](https://www.commonspirit.careers/job/phoenix/system-manager-care-base-clinical-operations/35300/104363336160) | PHOENIX, AZ |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [Social Worker MSW](https://www.commonspirit.careers/job/red-bluff/social-worker-msw/35300/104350235536) | RED BLUFF, CA |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [Nurse Care Coordinator](https://www.commonspirit.careers/job/roseburg/nurse-care-coordinator/35300/102261289696) | ROSEBURG, OR |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [RN Labor & Delivery](https://www.commonspirit.careers/job/san-bernardino/rn-labor-and-delivery/35300/104350241072) | SAN BERNARDINO, CA |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [Patient Support Aide](https://www.commonspirit.careers/job/santa-maria/patient-support-aide/35300/104350242432) | SANTA MARIA, CA |  | 2026-12-09 |  |
-| CommonSpirit Health (St. Luke's Health) | [RN Surgery](https://www.commonspirit.careers/job/the-woodlands/rn-surgery/35300/98898288192) | THE WOODLANDS, TX |  | 2026-12-09 |  |
-| Crestwood Behavioral Health | [Recovery Coach / Entry-Level Mental Health Aide](https://job-boards.greenhouse.io/crestwoodcareers/jobs/8228581003) | Angwin, California, United States | $23 to $24.17/hour | 2026-12-09 |  |
-| Crestwood Behavioral Health | [Recovery Coach / Entry-Level Mental Health Aide](https://job-boards.greenhouse.io/crestwoodcareers/jobs/8228857003) | Selma, California, United States | $23 to $24.34/hour | 2026-12-09 |  |
-| Crestwood Behavioral Health, Inc. | [Recovery Coach / Entry-Level Mental Health Aide](https://job-boards.greenhouse.io/crestwoodziprecruiterjobs/jobs/8228582003) | Angwin, California, United States | $23 to $24.17/hour | 2026-12-09 |  |
-| Crossroads Health | [Counselor, School Based](https://job-boards.greenhouse.io/crossroadshealth/jobs/8977130002) | Mentor, Ohio |  | 2026-12-09 |  |
-| Datavant | [Health Information Specialist I-Entry Level-8889](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5483116008) | Georgia, North Carolina, North Dakota, South Carolina, Tennessee | $15/hour | 2026-12-09 | no visa sponsorship |
-| Datavant | [Health Information Specialist I-Entry Level-8981](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5492923008) | Georgia | $15/hour | 2026-12-09 | no visa sponsorship |
-| Datavant | [Health Information Specialist I-Entry Level-9003](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5493723008) | South Carolina, Tennessee, Texas | $15/hour | 2026-12-09 | no visa sponsorship |
-| Datavant | [Health Information Specialist I-Entry level-9076](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5499819008) | Iowa, Louisiana, Oklahoma, Wyoming | $15/hour | 2026-12-09 | no visa sponsorship |
-| Ennoble Care | [CMA Transitional Care Coordinator (Prince Georges County, MD)](https://job-boards.greenhouse.io/ennoblecare/jobs/4734700006) | Prince Georges County, MD | $19/hour | 2026-12-09 |  |
-| Granted | [Healthcare Advocate (New Grad / Early Career Talent)](https://jobs.ashbyhq.com/granted/334e7eac-91df-46b3-a1ed-3a6943aee22d) | Remote - Continental US |  | 2026-12-09 |  |
-| Harris Health | [Registered Nurse II - 3B IMU/Surgery - Full-Time - LBJ - Day](https://jobs.harrishealth.org/registered-nurse-ii-3b-imu-surgery-full-time-lbj-day/job/54629401B7EB4772DD8B91E82FFC3C2D) | Houston, TX, US |  | 2026-12-09 |  |
-| Harris Health | [Supplmental Psychiatric Technician I](https://jobs.harrishealth.org/supplmental-psychiatric-technician-i/job/A7453B81C563BFB539E74B3A43DAB705) | Houston, TX, US |  | 2026-12-09 |  |
-| Henry Ford Health | [Radiology Technology Assistant](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017325036-radiology-technology-assistant) | Macomb Township, MI, us |  | 2026-12-09 |  |
-| Henry Ford Health | [Henry Ford Health - Cancer Clinical and Translational Research Office (CCTRO)](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017322516-henry-ford-health-cancer-clinical-and-translational-research-office-cctro-) | Detroit, MI, us |  | 2026-12-09 |  |
-| Henry Ford Health | [Nurse Assistant - 6th Floor Med/Surg](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017318566-nurse-assistant-6th-floor-med-surg) | Wyandotte, MI, us |  | 2026-12-09 |  |
-| Henry Ford Health | [Patient Registration Representative](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017318506-patient-registration-representative-) | Clinton Township, MI, us |  | 2026-12-09 |  |
-| Henry Ford Health | [Nurse Assistant - 6th Floor Med Surg](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017317266-nurse-assistant-6th-floor-med-surg) | Wyandotte, MI, us |  | 2026-12-09 |  |
-| Henry Ford Health | [Nurse Assistant - 6th Floor Med Surg](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017317216-nurse-assistant-6th-floor-med-surg) | Wyandotte, MI, us |  | 2026-12-09 |  |
-| Henry Ford Health | [Medical Assistant - Oncology/Hematology](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017309746-medical-assistant-oncology-hematology) | Detroit, MI, us |  | 2026-12-09 |  |
-| Henry Ford Health | [Patient Care Technician - Emergency Department](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017308836-patient-care-technician-emergency-department) | Novi, MI, us |  | 2026-12-09 |  |
-| Houston Methodist | [Patient Services Representative - Urology](https://houstonmethodist.wd12.myworkdayjobs.com/GTI/job/HM-Texas-Medical-Center---Scurlock-Tower/Patient-Services-Representative---Urology_JR-19096-1) | HM Texas Medical Center - Scurlock Tower |  | 2026-12-09 |  |
-| Imagen Technologies | [Part-Time Cardiac Sonographer - Daytime Schedule, Primary Care Setting](https://jobs.gem.com/imagen-technologies/am9icG9zdDrOgic5YKBTA0UWGSSm_sLQ) | Springfield, IL | $40 to $50/hour | 2026-12-09 |  |
-| Intuitive Health | [Patient Access Advocate, Full Time, Mid Shift, Baymeadows](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017325626-patient-access-advocate-full-time-mid-shift-baymeadows-) | Jacksonville, FL, us |  | 2026-12-09 |  |
-| Intuitive Health | [Patient Access Advocate, Full-time Nights, Baymeadows](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017321986-patient-access-advocate-full-time-nights-baymeadows) | Jacksonville, Florida, us |  | 2026-12-09 |  |
-| Intuitive Health | [Patient Access Advocate, Part-time Mid shift, Baymeadows](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017312616-patient-access-advocate-part-time-mid-shift-baymeadows) | Jacksonville, FL, us |  | 2026-12-09 |  |
-| LifeStance Health | [Psychiatric Mental Health Nurse Practitioner (PMHNP)](https://jobs.lever.co/lifestance/344f55e8-f754-41d5-8542-45dac30db66d) | Columbia, MO (hybrid) |  | 2026-12-09 |  |
-| Limitlessli | [LPN](https://casm-limitlessli.breezy.hr/p/ab7b84370558-lpn) | Westminster, MD | $32 to $35/hour | 2026-12-09 |  |
-| Loma Linda University Health | [Patient Navigator-LVN Cancer](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/17154) | Loma Linda, CA, United States |  | 2026-12-09 |  |
-| Madera Community Hospital | [Clinical Documentation Assistant 1](https://maderach.bamboohr.com/careers/511) | Madera, California, United States |  | 2026-12-09 |  |
-| Memorial Hermann | [Phlebotomist, PT Nights, 4 6's shifts, (1:00a - 7:00a)](https://jobs.memorialhermann.org/us/en/job/100190239) | The Woodlands, Texas, United States of America |  | 2026-12-09 |  |
-| Memorial Hermann | [Phlebotomist, FT Nights, 3 12's shift, (7:00p - 7:00a)](https://jobs.memorialhermann.org/us/en/job/100190262) | The Woodlands, Texas, United States of America |  | 2026-12-09 |  |
-| Modena Allergy + Asthma | [Medical Assistant](https://job-boards.greenhouse.io/modenaallergyasthma/jobs/4540875009) | Scottsdale, AZ | $18 to $26/hour | 2026-12-09 |  |
-| Molina Healthcare | [Associate Program Manager (Pharmacy Implementations)](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2039043) | United States |  | 2026-12-09 |  |
-| Monarch Communities | [Care Manger (HHA) Full time](https://jobs.smartrecruiters.com/MonarchCommunities/744000166075499-care-manger-hha-full-time-) | Melville, NY, us | $20 to $22/hour | 2026-12-09 |  |
-| Monarch Communities | [CNA (Care Manager)/CHHA Weekend Warriors](https://jobs.smartrecruiters.com/MonarchCommunities/744000165988209-cna-care-manager-chha-weekend-warriors) | Wall Township, NJ, us | $23/hour | 2026-12-09 |  |
-| Monarch Communities | [Care Manger](https://jobs.smartrecruiters.com/MonarchCommunities/744000165985284-care-manger) | Wall Township, NJ, us |  | 2026-12-09 |  |
-| Munson Healthcare | [Licensed Pharmacy Technician - Trainee Program](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017312286-licensed-pharmacy-technician-trainee-program) | Traverse City, Michigan, us |  | 2026-12-09 |  |
-| Munson Healthcare | [Dialysis New Grad Nurse Opportunities - Traverse City, MI](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017308636-dialysis-new-grad-nurse-opportunities-traverse-city-mi) | Traverse City, Michigan, us |  | 2026-12-09 |  |
-| Munson Healthcare | [Licensed Pharmacy Technician or Trainee](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017304226-licensed-pharmacy-technician-or-trainee) | Grayling, Michigan, us |  | 2026-12-09 |  |
-| Northern Montana Hospital | [Chronic Care Management Navigator - FT](https://ats.rippling.com/northern-montana-hospital/jobs/d6f4c437-32e7-46c0-9817-5eecce8383b3) | Havre, MT |  | 2026-12-09 | no visa sponsorship |
-| Northwestern Memorial Healthcare | [Nurse Navigator Home Health Part Time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166077859-nurse-navigator-home-health-part-time-days) | Lemont, IL, us |  | 2026-12-09 |  |
-| Optimal Care | [Home Health Intake Coordinator](https://job-boards.greenhouse.io/optimalcare/jobs/5503940008) | Bingham Farms, MI | $21 to $25/hour | 2026-12-09 |  |
-| Optimal Care | [Home Health Registered Nurse](https://job-boards.greenhouse.io/optimalcare/jobs/5503779008) | Clinton Township, MI | $77,000 to $88,000 | 2026-12-09 |  |
-| Optimal Care | [Hospice Medical Social Worker](https://job-boards.greenhouse.io/optimalcare/jobs/5498035008) | Lansing, MI | $70,000 to $78,000 | 2026-12-09 |  |
-| Parkland Health | [Registered Nurse - Medicine Progressive Care Unit](https://wd12.myworkdaysite.com/recruiting/parklandhospital/Parkland_Careers/job/Parkland-5th-FLR-BLK-600/Registered-Nurse---Medicine-Progressive-Care-Unit_991601) | Parkland: 5th FLR BLK 600 |  | 2026-12-09 |  |
-| Praxis Health | [Medical Assistant - Vancouver, WA](https://job-boards.greenhouse.io/praxis-health/jobs/4541494009) | Vancouver, WA | $22 to $25/hour | 2026-12-09 |  |
-| Rady Children's Health San Diego | [Pharmacy Technician, Retail - Endocrinology](https://jobs.rchsd.org/job/san-diego/pharmacy-technician-retail-endocrinology/1717/104381194688) | San Diego, California | $30.10 to $41.91/hour | 2026-12-09 |  |
-| Roshal Health | [CT Technologist - Full-Time - Carlisle, PA](https://jobs.lever.co/roshalimaging/027c566c-55af-47cc-a135-9c75602b1f78) | Carlisle, PA |  | 2026-12-09 |  |

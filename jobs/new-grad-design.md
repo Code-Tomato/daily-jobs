@@ -1,11 +1,12 @@
 # New grad and entry level: Design and creative
 
-197 open, newest first (by the date the scraper first saw them), updated 2026-12-11.
+194 open, newest first (by the date the scraper first saw them), updated 2026-12-12.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Target | [UX Designer - Guest](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/UX-Designer---Guest_R0000481680) | 1000 Nicollet Mall, Minneapolis,MN 55403-2542 | $75,400 to $135,700 | 2026-12-12 |  |
 | UTHealth Houston | [Data Visualization Specialist I in Information Technology](https://careers.uth.tmc.edu/us/en/job/260002KM) | Texas Medical Center-Houston, Texas, United States (hybrid) |  | 2026-12-11 |  |
 | Abramson Labor Group | [Law and Motion Attorney](https://jobs.smartrecruiters.com/AbramsonLaborGroup/3743990017383076-law-and-motion-attorney) | Burbank, CA, us | $110,000 to $130,000 | 2026-12-11 |  |
 | Rice University | [Creative Media Producer](https://emdz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/6450) | United States |  | 2026-12-11 |  |
@@ -20,7 +21,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Bohler | [Landscape Designer](https://jobs.gem.com/bohler-/am9icG9zdDp-ICFxDHcFG5XNX_f52uYc) | CT - West Hartford |  | 2026-12-09 | no visa sponsorship, US citizens/persons only |
 | Chariot | [Designer](https://jobs.ashbyhq.com/chariot/6ed346dc-c94b-4749-b166-38b868fee7ec) | New York City |  | 2026-12-09 |  |
 | McCall-Thomas Engineering | [Field Designer I](https://mctengineering.bamboohr.com/careers/313) | Orangeburg, South Carolina, United States |  | 2026-12-09 | no visa sponsorship |
-| Persona AI Inc | [Engineer I, Locomotion](https://jobs.ashbyhq.com/persona.ai/ee6a2445-6a20-49c5-bf26-15395707fc72) | Houston, TX |  | 2026-12-09 |  |
 | Baisch Engineering | [Process Drafter/Designer (Entry-Level)](https://baisch-engineering.breezy.hr/p/adc410df37ef-process-drafter-designer-entry-level) | Kaukauna, WI |  | 2026-12-09 |  |
 | Konrad | [UI/UX Designer](https://www.konrad.com/careers/job/8227189003?gh_jid=8227189003) | New York | $80,000 to $100,000 | 2026-12-08 |  |
 | Navy Federal Credit Union | [Multimedia Designer I (Training)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/35074) | Pensacola, FL, United States |  | 2026-12-08 |  |
@@ -91,9 +91,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | RTM Business Group | [Junior Producer](https://apply.workable.com/j/C95C318714) | Georgia, United States (hybrid) | $50,000 to $70,000 | 2026-11-07 |  |
 | F. Schumacher & Co. | [Junior Graphic Designer](https://job-boards.greenhouse.io/fschumacherco/jobs/5474520008) | New York, NY | $55,000 to $60,000 | 2026-11-06 |  |
 | ConsumerAffairs | [Video Producer](https://apply.workable.com/j/45BACC36FD) | Tulsa, Oklahoma, United States |  | 2026-11-06 |  |
-| JCC Greater Boston | [2026 Photographer, Camp Kaleidoscope, Summer Day Camp](https://apply.workable.com/j/6E3AF45FD6) | Newton, Massachusetts, United States | $18/hour | 2026-11-06 |  |
-| JCC Greater Boston | [2026 Videographer, Camp Kaleidoscope, Summer Day Camp](https://apply.workable.com/j/28EEDAEC3D) | Newton, Massachusetts, United States | $20/hour | 2026-11-06 |  |
-| JCC Greater Boston | [2026 Photographer, School Break Camps](https://apply.workable.com/j/1DCA2B10BE) | Newton, Massachusetts, United States | $18/hour | 2026-11-06 |  |
 | Airrack | [Junior Producer](https://apply.workable.com/j/BE04CD0080) | Los Angeles, California, United States |  | 2026-11-06 |  |
 | ARC'TERYX | [Colour Designer 1, Footwear](https://jobs.lever.co/arcteryx.com/d13eb8f4-c1a1-42a5-b27c-6326ac92a8a5) | Portland, Oregon | $70,000 to $92,000 | 2026-11-05 |  |
 | Lasko Products | [Industrial Designer I](https://job-boards.greenhouse.io/laskoproducts/jobs/5272267007) | West Chester, PA |  | 2026-11-05 |  |
