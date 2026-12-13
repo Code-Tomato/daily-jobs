@@ -1,6 +1,6 @@
 # New grad and entry level: Data, ML and AI
 
-1,583 open, newest first (by the date the scraper first saw them), updated 2026-12-12. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,582 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -100,7 +100,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | wyzecam.com | [Data Scientist ll](https://jobs.gem.com/wyzecam-com/am9icG9zdDqJ-QKmvXmrzc8caIoH5Q7m) | Kirkland, WA HQ | $121,000 to $150,000 | 2026-12-08 |  |
 | Goldman Sachs | [Product Data Engineering - Data Steward - Associate (Salt Lake City, UT)](https://higher.gs.com/roles/190461) | Salt Lake City, UT, United States |  | 2026-12-08 |  |
 | Weekday AI | [AI Video Evaluator](https://apply.workable.com/j/23412AAB3E) | United States | $12 to $15/hour | 2026-12-07 |  |
-| Clera | [Research Engineer, AI Evals](https://jobs.ashbyhq.com/Clera/258ffedf-8fa6-466f-861c-1d0216582f6c) | Palo Alto | $180,000 to $350,000 | 2026-12-07 |  |
 | Gramian Consulting Group | [General Physician (AI Evaluation)](https://apply.workable.com/j/40EC1B91FE) | United States |  | 2026-12-07 |  |
 | V4C.ai | [Data Engineer (Hybrid - Frisco, TX or Phoenix, AZ)](https://apply.workable.com/j/464A835139) | Phoenix, Arizona, United States (hybrid) |  | 2026-12-06 |  |
 | Atlassian | [AI Product Marketing Manager- MBA, 2027 Graduate U.S.](https://www.atlassian.com/company/careers/details/26004) | San Francisco - United States - San Francisco, California 94104 United |  | 2026-12-05 |  |
@@ -756,3 +755,4 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/98f9127c-d2fe-4389-81b1-69f13dc770cd) | Shreveport, Louisiana |  | 2026-11-05 |  |
 | Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/990a1aad-55b6-492b-a992-dd2249d13368) | San Francisco, California |  | 2026-11-05 |  |
 | Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/99de0315-937c-4b19-b10b-aafb850abc06) | Miami, Florida |  | 2026-11-05 |  |
+| Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/a0fc8a6a-01ac-4154-8476-28304e6e6b16) | Los Angeles, California |  | 2026-11-05 |  |

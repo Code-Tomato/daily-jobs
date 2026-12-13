@@ -1,11 +1,23 @@
 # New grad and entry level: Healthcare
 
-13,358 open, newest first (by the date the scraper first saw them), updated 2026-12-12. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+13,366 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Texas Children's Hospital | [Occupational Health Nurse - Employee Health Clinic](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429544) | Austin, TX, United States |  | 2026-12-13 |  |
+| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5466389008) | EXAMPLES: Remote - United States / Remote - Washington / Tacoma, WA /  |  | 2026-12-13 | no visa sponsorship |
+| Northwestern Memorial Healthcare | [Registered Nurse-Neurology Infusion Full Time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166794309-registered-nurse-neurology-infusion-full-time-days) | Lake Forest, IL, us |  | 2026-12-13 |  |
+| Northwestern Memorial Healthcare | [Nurse Clinician-Nephrology Full Time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166794069-nurse-clinician-nephrology-full-time-days) | Lake Forest, IL, us |  | 2026-12-13 |  |
+| AdvisaCare | [Home Health or Hospice Registered Nurse](https://apply.workable.com/j/AE55930677) | Reed City, Michigan, United States |  | 2026-12-13 |  |
+| Baylor Scott & White Health | [RadiologicTech Limited](https://jobs.bswhealth.com/us/en/job/26022154) | Burnet, Texas, United States |  | 2026-12-13 |  |
+| Baylor Scott & White Health | [Patient Care Tech HUC Nights](https://jobs.bswhealth.com/us/en/job/26022531) | Waxahachie, Texas, United States |  | 2026-12-13 |  |
+| CommonSpirit Health (St. Luke's Health) | [ER RN](https://www.commonspirit.careers/job/caldwell/er-rn/35300/104514770592) | CALDWELL, TX |  | 2026-12-13 |  |
+| CommonSpirit Health (St. Luke's Health) | [ER RN](https://www.commonspirit.careers/job/college-station/er-rn/35300/104514770672) | COLLEGE STATION, TX |  | 2026-12-13 |  |
+| CommonSpirit Health (St. Luke's Health) | [NICU RN](https://www.commonspirit.careers/job/college-station/nicu-rn/35300/104514770640) | COLLEGE STATION, TX |  | 2026-12-13 |  |
+| CommonSpirit Health (St. Luke's Health) | [NICU RN](https://www.commonspirit.careers/job/college-station/nicu-rn/35300/104514770704) | COLLEGE STATION, TX |  | 2026-12-13 |  |
+| CommonSpirit Health (St. Luke's Health) | [RN ICU](https://www.commonspirit.careers/job/santa-cruz/rn-icu/35300/104514725792) | SANTA CRUZ, CA |  | 2026-12-13 |  |
 | Boston Scientific | [CRM Field Clinical Representative - Houston, TX](https://bostonscientific.eightfold.ai/careers/job/563602813905398) | Houston, TX, US | $70,000 to $90,000 | 2026-12-12 | no visa sponsorship |
 | City of New York | [Junior Public Health Nurse, Bureau of School Health](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413271-junior-public-health-nurse-bureau-of-school-health) | Long Island City, NY, us |  | 2026-12-12 |  |
 | Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5462540008) | Alabama | $15/hour | 2026-12-12 | no visa sponsorship |
@@ -34,8 +46,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BAYADA Home Health Care | [Home Health Medical Social Worker](https://jobs.bayada.com/en/jobs?gh_jid=8982781002) | Waltham, MA 02451 / 42.394248035 / -71.246709719 | $60 to $75/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Home Health Occupational Therapist](https://jobs.bayada.com/en/jobs?gh_jid=8982808002) | Seekonk, MA 02771 / 41.836931222 / -71.324123549 | $64 to $69/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Home Health Occupational Therapist](https://jobs.bayada.com/en/jobs?gh_jid=8984214002) | Marlborough, MA 01752 / 42.349334872 / -71.543102018 | $64 to $70/hour | 2026-12-12 |  |
-| BAYADA Home Health Care | [Home Health Physical Therapist Assistant](https://jobs.bayada.com/en/jobs?gh_jid=8982884002) | Falmouth, MA 02540 / 41.563507263 / -70.619632997 | $45 to $52/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Home Health Physical Therapist Assistant](https://jobs.bayada.com/en/jobs?gh_jid=8982881002) | South Yarmouth, MA 02664 / 41.668008826 / -70.198443077 | $45 to $52/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Physical Therapist Assistant](https://jobs.bayada.com/en/jobs?gh_jid=8982884002) | Falmouth, MA 02540 / 41.563507263 / -70.619632997 | $45 to $52/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Home Health Registered Nurse - Float RN Case Manager](https://jobs.bayada.com/en/jobs?gh_jid=8983203002) | Wilmington, MA 01887 / 42.557759298 / -71.172713717 | $60 to $70/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Home Health Speech Language Pathologist](https://jobs.bayada.com/en/jobs?gh_jid=8982804002) | Boston, MA 02110 / 42.357552209 / -71.052151382 | $65 to $75/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Home Health Speech Language Pathologist](https://jobs.bayada.com/en/jobs?gh_jid=8982980002) | Exeter, RI 02822 / 41.56216603 / -71.582652481 |  | 2026-12-12 |  |
@@ -43,15 +55,15 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BAYADA Home Health Care | [Home Health Visits Licensed Practical Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982824002) | Newton, MA 02458 / 42.355174316 / -71.190057069 | $45 to $53/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982886002) | Hyannis, MA 02601 / 41.654098348 / -70.296091585 | $58 to $65/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8984114002) | Marlborough, MA 01752 / 42.349334872 / -71.543102018 | $58 to $65/hour | 2026-12-12 |  |
-| BAYADA Home Health Care | [Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982972002) | Exeter, RI 02822 / 41.56216603 / -71.582652481 | $57 to $62/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982793002) | Boston, MA 02118 / 42.340601994 / -71.073239019 | $60 to $68/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982908002) | Warwick, RI 02886 / 41.703717341 / -71.457569955 | $58 to $63/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982906002) | Woonsocket, RI 02895 / 42.003291382 / -71.50522839 | $57 to $62/hour | 2026-12-12 |  |
-| BAYADA Home Health Care | [Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982793002) | Boston, MA 02118 / 42.340601994 / -71.073239019 | $60 to $68/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982972002) | Exeter, RI 02822 / 41.56216603 / -71.582652481 | $57 to $62/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982795002) | Needham, MA 02492 / 42.279067988 / -71.23523388 | $60 to $68/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Hospice Nurse, RN- Full time](https://jobs.bayada.com/en/jobs?gh_jid=8982760002) | Newport, NH 03773 / 43.362664397 / -72.179340312 | $45 to $55/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Hospice Nurse, RN- Full time](https://jobs.bayada.com/en/jobs?gh_jid=8982757002) | Claremont, NH 03743 / 43.370942885 / -72.3420946 | $45 to $55/hour | 2026-12-12 |  |
-| BAYADA Home Health Care | [Licensed Practical Nurse- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983316002) | Georgetown, SC 29442 / 33.387677 / -79.288966 |  | 2026-12-12 |  |
 | BAYADA Home Health Care | [Licensed Practical Nurse- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8982616002) | Jacksonville, FL 32207 / 30.294720018 / -81.634617628 |  | 2026-12-12 |  |
+| BAYADA Home Health Care | [Licensed Practical Nurse- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983316002) | Georgetown, SC 29442 / 33.387677 / -79.288966 |  | 2026-12-12 |  |
 | BAYADA Home Health Care | [LPN New Grad Nurse Residency Program](https://jobs.bayada.com/en/jobs?gh_jid=8982658002) | Garden City, NY 11530 / 40.725588421 / -73.647075488 | $30 to $35/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [New Grad Physical Therapist- Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8983707002) | Gaithersburg, MD 20877 / 39.143095973 / -77.189152539 | $53 to $63/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [NICU - Home Care (LPN, Nights)](https://jobs.bayada.com/en/jobs?gh_jid=8982878002) | Dillsburg, PA 17019 / 40.102023375 / -77.027211161 | $42/hour | 2026-12-12 |  |
@@ -63,8 +75,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BAYADA Home Health Care | [Occupational Therapist](https://jobs.bayada.com/en/jobs?gh_jid=8983322002) | Marion, SC 29571 / 34.173063773 / -79.394505571 |  | 2026-12-12 |  |
 | BAYADA Home Health Care | [Occupational Therapist- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8982971002) | Jacksonville, FL 32216 / 30.284537894 / -81.579442657 |  | 2026-12-12 |  |
 | BAYADA Home Health Care | [Occupational Therapist- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8982842002) | Woburn, MA 01801 / 42.485272351 / -71.155692004 | $60 to $70/hour | 2026-12-12 |  |
-| BAYADA Home Health Care | [Occupational Therapist- Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8983713002) | Gaithersburg, MD 20877 / 39.143095973 / -77.189152539 | $53 to $68/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Occupational Therapist- Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8983712002) | Gaithersburg, MD 20877 / 39.143095973 / -77.189152539 | $53 to $68/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Occupational Therapist- Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8983713002) | Gaithersburg, MD 20877 / 39.143095973 / -77.189152539 | $53 to $68/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Occupational Therapist - Home Visits](https://jobs.bayada.com/en/jobs?gh_jid=8983070002) | Winchester, MA 01890 / 42.453456366 / -71.143309944 | $60 to $70/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Occupational Therapist, (OT) - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983867002) | Rocky Mount, NC 27801 / 35.925054609 / -77.764308838 | $60 to $65/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Occupational Therapist, OT - Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8983061002) | Wilmington, MA 01887 / 42.557759298 / -71.172713717 | $60 to $70/hour | 2026-12-12 |  |
@@ -88,8 +100,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BAYADA Home Health Care | [Registered Nurse, Full Time, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8982767002) | Joplin, MO 64804 / 37.045934433 / -94.512205699 |  | 2026-12-12 |  |
 | BAYADA Home Health Care | [Registered Nurse, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983029002) | Winthrop, MA 02152 / 42.377499337 / -70.979735475 | $60 to $70/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Registered Nurse, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983277002) | Wilmington, MA 01887 / 42.557759298 / -71.172713717 | $60 to $70/hour | 2026-12-12 |  |
-| BAYADA Home Health Care | [Registered Nurse, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983034002) | Salem, MA 01970 / 42.51506292 / -70.90031602 | $60 to $70/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Registered Nurse, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983053002) | Lynnfield, MA 01940 / 42.527233643 / -71.027573915 | $60 to $70/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Registered Nurse, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983034002) | Salem, MA 01970 / 42.51506292 / -70.90031602 | $60 to $70/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Registered Nurse, Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8983557002) | Richmond, VA 23220 / 37.550519971 / -77.458344784 |  | 2026-12-12 |  |
 | BAYADA Home Health Care | [Registered Nurse, Per Diem Weekends, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8982773002) | Lebanon, MO 65536 / 37.682497096 / -92.662247641 |  | 2026-12-12 |  |
 | BAYADA Home Health Care | [Registered Nurse, RN - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983830002) | Yadkinville, NC 27055 / 36.119213259 / -80.639524218 | $71,500 to $95,000 | 2026-12-12 |  |
@@ -97,10 +109,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BAYADA Home Health Care | [Weekend Baylor Physical Therapist, PT, Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8982941002) | Warminster, PA 18974 / 40.20717887 / -75.086555895 | $64 to $73/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Weekend Home Health Physical Therapist](https://jobs.bayada.com/en/jobs?gh_jid=8982885002) | Hyannis, MA 02601 / 41.654098348 / -70.296091585 | $65 to $72/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Weekend Home Health Physical Therapist](https://jobs.bayada.com/en/jobs?gh_jid=8982845002) | Canton, MA 02021 / 42.163450397 / -71.131008431 | $65 to $75/hour | 2026-12-12 |  |
-| BAYADA Home Health Care | [Weekend Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982859002) | Canton, MA 02021 / 42.163450397 / -71.131008431 | $58 to $65/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Weekend Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982815002) | Dartmouth, MA 02747 / 41.642275581 / -70.998006485 | $60 to $65/hour | 2026-12-12 |  |
-| BAYADA Home Health Care | [Weekend Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982801002) | Newton, MA 02458 / 42.355174316 / -71.190057069 | $60 to $68/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Weekend Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982859002) | Canton, MA 02021 / 42.163450397 / -71.131008431 | $58 to $65/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Weekend Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982888002) | Hyannis, MA 02601 / 41.654098348 / -70.296091585 | $58 to $65/hour | 2026-12-12 |  |
+| BAYADA Home Health Care | [Weekend Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982801002) | Newton, MA 02458 / 42.355174316 / -71.190057069 | $60 to $68/hour | 2026-12-12 |  |
 | BAYADA Home Health Care | [Weekend Registered Nurse, (RN) - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8983860002) | Roxboro, NC 27573 / 36.397842093 / -78.980255845 |  | 2026-12-12 |  |
 | Baylor Scott & White Health | [RN Medicine Telemetry](https://jobs.bswhealth.com/us/en/job/26022600) | Dallas, Texas, United States |  | 2026-12-12 |  |
 | Baylor Scott & White Health | [Patient Care Tech PCT](https://jobs.bswhealth.com/us/en/job/26022535) | Dallas, Texas, United States |  | 2026-12-12 |  |
@@ -180,8 +192,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Cortica - Neurodevelopmental | [Entry Level Play Based Behavior Therapist](https://job-boards.greenhouse.io/allcareers/jobs/8982995002) | North Hollywood, California | $20.87 to $28/hour | 2026-12-12 |  |
 | Crestwood Behavioral Health | [Recovery Coach / Entry-Level Mental Health Aide](https://job-boards.greenhouse.io/crestwoodcareers/jobs/8232849003) | Fairfield, California, United States | $23 to $24.17/hour | 2026-12-12 |  |
 | Crestwood Behavioral Health, Inc. | [Recovery Coach / Entry-Level Mental Health Aide](https://job-boards.greenhouse.io/crestwoodziprecruiterjobs/jobs/8232850003) | Fairfield, California, United States | $23 to $24.17/hour | 2026-12-12 |  |
-| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5494871008) | Remote - Louisiana | $15/hour | 2026-12-12 | no visa sponsorship |
 | Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5494015008) | Sebring, FL 33872 |  | 2026-12-12 | no visa sponsorship |
+| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5494871008) | Remote - Louisiana | $15/hour | 2026-12-12 | no visa sponsorship |
 | Datavant | [Health Information Specialist I-Entry Level-8949](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5490570008) | Georgia, North Carolina | $15/hour | 2026-12-12 | no visa sponsorship |
 | Datavant | [Health Information Specialist I - Entry Level-9072](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5499456008) | South Carolina | $15/hour | 2026-12-12 | no visa sponsorship |
 | Datavant | [Health Information Specialist I -Entry Level-9109](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5504168008) | Iowa, North Dakota, Texas | $15/hour | 2026-12-12 | no visa sponsorship |
@@ -455,10 +467,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Crestwood Behavioral Health | [Recovery Coach / Entry-Level Mental Health Aide](https://job-boards.greenhouse.io/crestwoodcareers/jobs/8231687003) | Vallejo, California, United States | $23 to $24.17/hour | 2026-12-11 |  |
 | Datavant | [Area Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5495612008) | Jersey City, NJ 07302 | $15.92 to $19.44/hour | 2026-12-11 | no visa sponsorship |
 | Datavant | [Health Information Specialist 1 - Onsite Beaver Dam](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5504184008) | Beaver Dam WI |  | 2026-12-11 | no visa sponsorship |
-| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5481559008) | Remote - Oklahoma City, OK | $15/hour | 2026-12-11 | no visa sponsorship |
-| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5477254008) | New Brunswick, NJ 08901 | $15.92 to $19.44/hour | 2026-12-11 | no visa sponsorship |
-| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5483917008) | Columbus, OH 43215 |  | 2026-12-11 | no visa sponsorship |
 | Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5496105008) | New Brunswick, NJ 08901 | $15.92 to $19.44/hour | 2026-12-11 | no visa sponsorship |
+| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5483917008) | Columbus, OH 43215 |  | 2026-12-11 | no visa sponsorship |
+| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5477254008) | New Brunswick, NJ 08901 | $15.92 to $19.44/hour | 2026-12-11 | no visa sponsorship |
+| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5481559008) | Remote - Oklahoma City, OK | $15/hour | 2026-12-11 | no visa sponsorship |
 | Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5505407008) | New Hampshire |  | 2026-12-11 | no visa sponsorship |
 | Datavant | [Health Information Specialist I -](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5493633008) | Remote - Tennessee | $15/hour | 2026-12-11 | no visa sponsorship |
 | Datavant | [Health Information Specialist I - Remote](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5493505008) | Oklahoma City, OK (remote) | $15/hour | 2026-12-11 | no visa sponsorship |
@@ -715,10 +727,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Compass Surgical Partners | [Surgical Technologist](https://jobs.ashbyhq.com/compass-surgical-partners/ec160605-e449-4646-8cdf-3afa0d2075c5) | Baystate New England Orthopedic Surgery Center |  | 2026-12-10 |  |
 | Datavant | [Area Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5502049008) | Camden, NJ 08103 | $15.92 to $19.44/hour | 2026-12-10 | no visa sponsorship |
 | Datavant | [Area Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5495583008) | Jersey City, NJ 07302 | $15.92 to $19.44/hour | 2026-12-10 | no visa sponsorship |
-| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5475805008) | Waukesha, WI |  | 2026-12-10 | no visa sponsorship |
-| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5494607008) | Farmington, CT 06030 | $15 to $18.32/hour | 2026-12-10 | no visa sponsorship |
 | Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5495578008) | Hackensack NJ 07601 | $15.92 to $19.44/hour | 2026-12-10 | no visa sponsorship |
-| Datavant | [Health Information Specialist I - Temp (PST Hours)](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5501038008) | Oklahoma, Wisconsin, Wyoming, North Dakota | $15 to $18.32/hour | 2026-12-10 | no visa sponsorship |
+| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5494607008) | Farmington, CT 06030 | $15 to $18.32/hour | 2026-12-10 | no visa sponsorship |
+| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5475805008) | Waukesha, WI |  | 2026-12-10 | no visa sponsorship |
 | Equus | [Career Counselor](https://jobs.smartrecruiters.com/Equus/744000166299509-career-counselor) | Bangor, ME, us |  | 2026-12-10 |  |
 | Eye Care Partners | [Medical Assistant (Eyecare) - Training Provided, Full-Time](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8979602002) | North Woodbury, OH |  | 2026-12-10 |  |
 | Eye Care Partners | [Medical Assistant (Ophthalmic Technician) - Training Provided](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8978860002) | Troy, OH |  | 2026-12-10 |  |
@@ -745,14 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Integrated Management Strategies | [Certified Medical Assistant (sign-on and retention bonus)](https://ats.rippling.com/imstrat/jobs/0768e737-a72b-4abc-b305-127e37b2a434) | Ft Hood, TX |  | 2026-12-10 |  |
 | Integrated Management Strategies | [Registered Nurse (sign-on and retention bonus)](https://ats.rippling.com/imstrat/jobs/276ad491-7f08-47ee-9d6e-b67b94c1083a) | Ft Hood, TX |  | 2026-12-10 |  |
 | International SOS Government Medical Services | [Physical Therapist (PT) – Pain Management](https://jobs.smartrecruiters.com/InternationalSOSGovernmentMedicalServices/744000166271759-physical-therapist-pt-pain-management) | Portsmouth, VA, us |  | 2026-12-10 | US citizens/persons only |
-| International SOS Government Medical Services | [Physical Therapist (PT) – Rehabilitation](https://jobs.smartrecruiters.com/InternationalSOSGovernmentMedicalServices/744000166268709-physical-therapist-pt-rehabilitation) | Portsmouth, VA, us |  | 2026-12-10 | US citizens/persons only |
-| International SOS Government Medical Services | [Physical Therapist (PT)](https://jobs.smartrecruiters.com/InternationalSOSGovernmentMedicalServices/744000166267858-physical-therapist-pt-) | Hampton, VA, us |  | 2026-12-10 | US citizens/persons only |
-| International SOS Government Medical Services | [Physical Therapist (PT)](https://jobs.smartrecruiters.com/InternationalSOSGovernmentMedicalServices/744000166267200-physical-therapist-pt-) | Newport News, VA, us |  | 2026-12-10 | US citizens/persons only |
-| International SOS Government Medical Services | [Physical Therapist Assistant (PTA)](https://jobs.smartrecruiters.com/InternationalSOSGovernmentMedicalServices/744000166266769-physical-therapist-assistant-pta-) | Portsmouth, VA, us |  | 2026-12-10 | US citizens/persons only |
-| International SOS Government Medical Services | [Physical Therapist Assistant (PTA)](https://jobs.smartrecruiters.com/InternationalSOSGovernmentMedicalServices/744000166263095-physical-therapist-assistant-pta-) | Hampton, VA, us |  | 2026-12-10 | US citizens/persons only |
-| International SOS Government Medical Services | [Physical Therapist Assistant (PTA)](https://jobs.smartrecruiters.com/InternationalSOSGovernmentMedicalServices/744000166261882-physical-therapist-assistant-pta-) | Newport News, VA, us |  | 2026-12-10 | US citizens/persons only |
-| International SOS Government Medical Services | [Certified Athletic Trainer (ATC)](https://jobs.smartrecruiters.com/InternationalSOSGovernmentMedicalServices/744000166263784-certified-athletic-trainer-atc-) | Portsmouth, VA, us |  | 2026-12-10 | US citizens/persons only |
-| Intuitive Health | [Patient Access Advocate - Full-time Overnights](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017351206-patient-access-advocate-full-time-overnights) | Woodway, TX, us |  | 2026-12-10 |  |
-| Intuitive Health | [Patient Access Advocate, FT Nights](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017336296-patient-access-advocate-ft-nights) | Carmel, IN, us |  | 2026-12-10 |  |
-| Intuitive Health | [Patient Access Advocate, Part-time Weekend, Days, New Kings](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017335286-patient-access-advocate-part-time-weekend-days-new-kings-) | Jacksonville, FL, us |  | 2026-12-10 |  |
-| Loma Linda University Health | [Clinical Nurse B-Inpatient- Acute Care Pediatrics. FT NOC](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18501) | Loma Linda, CA, United States |  | 2026-12-10 |  |

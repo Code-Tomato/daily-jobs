@@ -1,11 +1,12 @@
 # Internships and co-ops: Mechanical, aerospace and manufacturing
 
-1,094 open, newest first (by the date the scraper first saw them), updated 2026-12-12. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,092 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Terranova | [Controls/Robotics Intern – Summer 2027](https://jobs.ashbyhq.com/Terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656) · Summer 2027 | Berkeley |  | 2026-12-13 |  |
 | ATOMS Careers page | [Manufacturing Intern](https://job-boards.greenhouse.io/cssmerge/jobs/8980571002) · Winter 2027 | San Francisco, CA | $50/hour | 2026-12-12 |  |
 | Atoms | [Manufacturing Intern](https://job-boards.greenhouse.io/atoms/jobs/8980570002) · Winter 2027 | San Francisco, CA | $50/hour | 2026-12-12 |  |
 | CesiumAstro | [Summer 2027 - GNC Internship](https://jobs.lever.co/CesiumAstro/cc0469fd-0e86-4d39-88ce-2dfc4ede1cc8) · Summer 2027 | Huntsville, AL |  | 2026-12-12 | US citizens/persons only |
@@ -305,7 +306,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Stansell Electric Company | [Intern](https://ats.rippling.com/stansell-electric-company/jobs/e87537c6-3f59-4be0-ab48-9255b9ad9694) | Nashville, TN |  | 2026-11-18 |  |
 | Texas Instruments | [Systems Engineering Intern - Power](https://careers.ti.com/en/sites/CX_1/job/25016343) | Dallas, TX, United States |  | 2026-11-18 |  |
 | Toyota Research Institute | [Robotics Intern, Agentic Robotics](https://jobs.lever.co/tri/7f676d3c-6a86-4b00-a9fd-c1009035fe49) | Cambridge, MA | $40 to $63/hour | 2026-11-18 |  |
-| Daimler Truck North America | [Mechanical Design Engineering Intern](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/High-Point-NC-US/Mechanical-Design-Engineering-Intern_DT-20712-1) | High Point, NC US | $21 to $29/hour | 2026-11-17 |  |
 | Intuitive Machines | [Thermal Analysis Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=575804&lang=en_US) · Summer 2027 | Houston, TX, US |  | 2026-11-17 | no visa sponsorship |
 | Intuitive Machines | [Avionics Engineer – EE Design Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=575783&lang=en_US) · Summer 2027 | Houston, TX, US |  | 2026-11-17 | no visa sponsorship |
 | Intuitive Machines | [Avionics Production/Project Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=575782&lang=en_US) · Summer 2027 | Houston, TX, US |  | 2026-11-17 | no visa sponsorship |
@@ -328,8 +328,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SharkNinja | [Spring 2027: Service Desk Co-op (January to June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727535006) · Spring 2027 | Needham, MA, United States |  | 2026-11-17 |  |
 | Toyota Research Institute | [Robotics Intern, Spatial Intelligence for Robotics](https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e) | Cambridge, MA | $40 to $63/hour | 2026-11-17 |  |
 | Toyota Research Institute | [Robotics Intern, World Models, Multimodal Sensing](https://jobs.lever.co/tri/c6569529-4b6b-4229-b2c9-f97467c26cd3) | Cambridge, MA | $40 to $63/hour | 2026-11-17 |  |
-| Olsson | [Student Internship - Construction Materials Testing](https://job-boards.greenhouse.io/olsson/jobs/5473405008) | La Vista, NE; Omaha, NE |  | 2026-11-17 |  |
 | Olsson | [Student Internship - Construction Materials Testing](https://job-boards.greenhouse.io/olsson/jobs/5473398008) | Lincoln, NE |  | 2026-11-17 |  |
+| Olsson | [Student Internship - Construction Materials Testing](https://job-boards.greenhouse.io/olsson/jobs/5473405008) | La Vista, NE; Omaha, NE |  | 2026-11-17 |  |
 | Constellation Energy | [Summer 2027 Nuclear Engineering Intern - Kennett Square, PA](https://jobs.constellationenergy.com/careers-home/jobs/138698) · Summer 2027 | Kennett Square, Pennsylvania |  | 2026-11-16 |  |
 | GM | [2027 Manufacturing Intern - University of Buffalo](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Lockport-New-York-United-States-of-America/XMLNAME-2027-Manufacturing-Intern---University-of-Buffalo_JR-202623880-1) · Summer 2027 | Lockport, New York, United States of America | $23/hour | 2026-11-16 | no visa sponsorship |
 | Fanatics Collectibles | [Summer 2027 Internship - Industrial Engineering Intern](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507650009) · Summer 2027 | Sunnyvale, TX, United States |  | 2026-11-16 |  |
@@ -342,7 +342,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CrowdStrike | [Intelligence Launch Intern - Summer 2027](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Intelligence-Launch-Intern---Summer-2027_R30506) · Summer 2027 | USA - Arlington, VA |  | 2026-11-15 |  |
 | GM | [2027 Summer Intern - Automotive Technician](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Automotive-Technician_JR-202624129) · Summer 2027 | Milford, Michigan, United States of America |  | 2026-11-15 | no visa sponsorship |
 | Fluor | [Infrastructure Construction Intern](https://careers.fluor.com/careers/job/1099556940479) | Austin, US-TX, United States | $39,000 to $53,000 | 2026-11-15 |  |
-| Daimler Truck North America | [Manufacturing Engineering Intern - Thomas Built Bus](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/High-Point-NC-US/Manufacturing-Engineering-Intern---Thomas-Built-Bus_DT-20682) | High Point, NC US | $21 to $29/hour | 2026-11-14 |  |
 | Reliable Robotics | [Flight Simulation Engineering Intern (Summer 2027)](https://jobs.ashbyhq.com/reliable-robotics/0cd44e07-169f-4664-bf31-cded94b93deb) · Summer 2027 | Mountain View, CA |  | 2026-11-14 |  |
 | Reliable Robotics | [Flight Control Law Intern (Summer 2027)](https://jobs.ashbyhq.com/reliable-robotics/5f247482-543f-4b65-8b22-7b4f3a31776c) · Summer 2027 | Mountain View, CA |  | 2026-11-14 |  |
 | Reliable Robotics | [Flight Guidance Intern (Summer 2027)](https://jobs.ashbyhq.com/reliable-robotics/3df94176-256f-49be-af9a-c9a8d1d1f5e4) · Summer 2027 | Mountain View, CA |  | 2026-11-14 |  |
@@ -380,7 +379,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Ultragenyx Pharmaceutical | [Intern, Manufacturing Associate, Upstream, 7:00 AM - 7:00 PM](https://job-boards.greenhouse.io/ultragenyxpharmaceutical/jobs/4753503005?gh_jid=4753503005) | Bedford, MA | $25 to $30/hour | 2026-11-12 |  |
 | Litmus | [Industrial Engineering Intern - Summer 2027](https://jobs.ashbyhq.com/litmus/429f682a-10b4-456a-8d66-8c5c13c6425e) · Summer 2027 | Santa Clara, California |  | 2026-11-11 |  |
 | Rambus | [CAD Engineering Intern](https://careers-rambus.icims.com/jobs/23121/cad-engineering-intern/job) | San Jose, CA | $25.80 to $47.80/hour | 2026-11-11 |  |
-| Daimler Truck North America | [Heavy Duty Engine Assembly Industrial Engineer Intern](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Detroit-MI-US/Heavy-Duty-Engine-Assembly-Industrial-Engineer-Intern_DT-20655) | Detroit, MI US | $21 to $29/hour | 2026-11-11 |  |
 | AECOM | [Design Engineering Intern - Networking Event with AECOM – Raleigh, NC](https://jobs.smartrecruiters.com/AECOM2/744000160950270-design-engineering-intern-networking-event-with-aecom-raleigh-nc) · Summer 2027 | Greenville, SC, us |  | 2026-11-11 | no visa sponsorship |
 | Analog Devices | [Mechatronics Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-OR-Beaverton/Mechatronics-Engineering-Intern_R268831) | US, OR, Beaverton | $22 to $41/hour | 2026-11-11 |  |
 | Entegris | [Quality Engineering Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Franklin-MA/Quality-Engineering-Intern_REQ-15850) · Summer 2027 | Franklin, MA | $20 to $30/hour | 2026-11-11 |  |
@@ -756,3 +754,5 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Southwest Research Institute | [GRADUATE STUDENT-R&D - STUDENT ANALYST - STUDENT ENGINEER - Robotics](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=10-01559) · Summer 2027 | San Antonio, Texas |  | 2026-10-23 | US citizens/persons only |
 | GlobalFoundries | [Manufacturing Quality Intern (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Manufacturing-Quality-Intern--Summer-2026-_JR-2604947) · Summer 2027 | USA - Vermont - Essex Junction | $20 to $40/hour | 2026-10-22 |  |
 | National Laboratory of the Rockies (NREL) | [Undergraduate or Graduate (Year Round) Intern – Building Systems Engineering](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergraduate-or-Graduate--Year-Round--Intern---Building-Systems-Engineering_R14551) | Golden, CO | $39,600 to $63,400 | 2026-10-22 |  |
+| BorgWarner | [EMC Design Engineer Intern (Year-Round)](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/EMC-Design-Engineer-Intern--Year-Round-_R2026-4152) | Kokomo Technical Center - Indiana - USA | $17 to $28.65/hour | 2026-10-22 | no visa sponsorship |
+| GlobalFoundries | [Industrial Engineering Intern (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Industrial-Engineering-Intern--Summer-2027-_JR-2604569) · Summer 2027 | USA - Vermont - Essex Junction | $20 to $40/hour | 2026-10-22 |  |

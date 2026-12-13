@@ -1,11 +1,12 @@
 # Internships and co-ops: Finance, accounting and banking
 
-821 open, newest first (by the date the scraper first saw them), updated 2026-12-12. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+821 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Protiviti | [San Francisco Internal Audit and Financial Advisory Intern - 2027](https://roberthalf.wd1.myworkdayjobs.com/ProtivitiNA/job/SAN-FRANCISCO/San-Francisco-Internal-Audit-and-Financial-Advisory-Intern---2027_JR-258938-2) | SAN FRANCISCO | $28 to $38/hour | 2026-12-13 | no visa sponsorship |
 | BlueHub Capital | [Lending Intern](https://bluehubcapital.bamboohr.com/careers/32) · Spring 2027 | Boston, Massachusetts, United States (hybrid) | $28 to $30/hour | 2026-12-12 |  |
 | BPM LLP | [Tax Intern (Winter 2027) - Full Time](https://jobs.lever.co/bpmcpa/36c847d2-fd65-48d3-9e8b-17a251b617a9) · Winter 2027 | San Jose, CA (remote) |  | 2026-12-12 |  |
 | BPM LLP | [Tax Intern (Winter 2027)- Part Time](https://jobs.lever.co/bpmcpa/3dbc6eca-234c-44c6-8dfb-6930e35869b8) · Winter 2027 | San Jose, CA (remote) |  | 2026-12-12 |  |
@@ -90,9 +91,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Starfish Space Inc. | [Finance Intern](https://jobs.ashbyhq.com/starfish-space-inc/d717d2d4-a0a4-4e11-922d-e81bfe7eaf19) · Summer 2027 | Tukwila, Washington |  | 2026-12-05 | US citizens/persons only |
 | Chubb | [Summer Internship, Underwriting - NYC, June 2027](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38297) · Summer | New York, NY, United States | $18 to $26/hour | 2026-12-05 | no visa sponsorship |
 | Cisco | [Financial Analyst (Intern)- United States Finance/BEF ETR](https://careers.cisco.com/global/en/job/2033078) | Research Triangle Park, North Carolina, United States of America | $44,000 to $185,000 | 2026-12-05 |  |
-| EquipmentShare | [Intern: Accounting](https://www.equipmentshare.com/careers/openings/?gh_jid=8446892) | Columbia, MO (Headquarters) |  | 2026-12-05 |  |
-| EquipmentShare | [Intern: Accounting](https://www.equipmentshare.com/careers/openings/?gh_jid=8446717) | Columbia, MO (Headquarters) |  | 2026-12-05 |  |
 | EquipmentShare | [Intern: Accounting](https://www.equipmentshare.com/careers/openings/?gh_jid=8446716) | Columbia, MO (Headquarters) |  | 2026-12-05 |  |
+| EquipmentShare | [Intern: Accounting](https://www.equipmentshare.com/careers/openings/?gh_jid=8446717) | Columbia, MO (Headquarters) |  | 2026-12-05 |  |
+| EquipmentShare | [Intern: Accounting](https://www.equipmentshare.com/careers/openings/?gh_jid=8446892) | Columbia, MO (Headquarters) |  | 2026-12-05 |  |
 | GP Fund Solutions | [Accounting Internship - Spring 2027](https://gpfs.breezy.hr/p/37619fb82e47-accounting-internship-spring-2027) · Spring 2027 | Latham, NY |  | 2026-12-05 |  |
 | Jencap | [2027 Summer Insurance Internship - Houston, TX](https://job-boards.greenhouse.io/jencapinc/jobs/5317348007) · Summer 2027 | Houston, TX |  | 2026-12-05 |  |
 | Jencap | [2027 Summer Insurance Internship - Worcester, MA](https://job-boards.greenhouse.io/jencapinc/jobs/5317349007) · Summer 2027 | Worcester, MA |  | 2026-12-05 |  |
@@ -336,7 +337,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Schneider Downs | [2028 Audit Summer Intern](https://job-boards.greenhouse.io/schneiderdowns/jobs/4480065009) · Fall 2028 | Pittsburgh, Pennsylvania, United States (hybrid) |  | 2026-11-06 |  |
 | Schneider Downs | [2028 Tax Summer Intern](https://job-boards.greenhouse.io/schneiderdowns/jobs/4483074009) · Fall 2028 | Pittsburgh, Pennsylvania, United States (hybrid) |  | 2026-11-06 |  |
 | Schneider Downs | [2028 Tax Summer Intern](https://job-boards.greenhouse.io/schneiderdowns/jobs/4483090009) · Fall 2028 | Columbus, Ohio, United States (hybrid) |  | 2026-11-06 |  |
-| Bartlett Wealth Management | [Wealth Management Co-op 2027](https://apply.workable.com/j/66B0C95316) | Cincinnati, Ohio, United States |  | 2026-11-06 |  |
 | Capula | [2027 Trading and Research Summer Internship](https://apply.workable.com/j/A15A62A8BE) · Summer | New York, New York, United States |  | 2026-11-06 |  |
 | Enfinity Global | [Corporate Finance Intern](https://apply.workable.com/j/3E1C73D782) | Miami, Florida, United States |  | 2026-11-06 |  |
 | Baker Hughes | [Finance Intern- Summer 2027 Opportunities](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-TX-HOUSTON-575-N-DAIRY-ASHFORD-RD-ENERGY-CENTER-II-EC2/Finance-Intern--Summer-2027-Opportunities_R171713) · Summer 2027 | US-TX-HOUSTON-575 N. DAIRY ASHFORD RD, ENERGY CENTER II EC2 | $22 to $29/hour | 2026-11-05 | no visa sponsorship |

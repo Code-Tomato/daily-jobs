@@ -1,6 +1,6 @@
 # Internships and co-ops: Other engineering
 
-474 open, newest first (by the date the scraper first saw them), updated 2026-12-12.
+474 open, newest first (by the date the scraper first saw them), updated 2026-12-13.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 

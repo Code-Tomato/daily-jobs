@@ -1,11 +1,14 @@
 # New grad and entry level: Sales, marketing and communications
 
-2,688 open, newest first (by the date the scraper first saw them), updated 2026-12-12. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+2,687 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/6403d12b-48e0-4c7d-af2b-1ddb2612703a) | Bend, Oregon (remote) |  | 2026-12-13 |  |
+| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/8ffd4b09-0661-465b-a987-f116abd7ceb7) | Aurora, Illinois (remote) |  | 2026-12-13 |  |
+| talentpluto | [Sales Development Representative](https://apply.workable.com/j/5E4614F4E4) | San Francisco, California, United States |  | 2026-12-13 |  |
 | Alphabe Insight Inc | [Customer Service Representative-Entry Level](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000166779999-customer-service-representative-entry-level-) | Boston, MA, us |  | 2026-12-12 |  |
 | Datavant | [CPC- Processor Customer Support- 9095](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5502474008) | Remote - United States | $15/hour | 2026-12-12 | no visa sponsorship |
 | Firestorm | [Social Media Manager](https://jobs.gem.com/firestorm/am9icG9zdDpl-TKnI4wOERqGubp8VUeD) | San Diego, CA | $34 to $41/hour | 2026-12-12 | US citizens/persons only |
@@ -382,7 +385,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | The N2 Company | [Sales Development Representative](https://job-boards.greenhouse.io/n2co/jobs/4550508008) | Remote |  | 2026-12-05 |  |
 | SpartanX LLC | [Entry-Level Solar Sales Rep](https://ats.rippling.com/spartanx-llc/jobs/73c804c7-2077-4dc8-bf51-3a880c974e17) | Columbus |  | 2026-12-04 |  |
 | Airtable | [Junior Sales and Account Manager](https://job-boards.greenhouse.io/airtable/jobs/8970447002) | Austin, TX (hybrid) | $85,000 | 2026-12-04 |  |
-| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/615d564a-fd27-4554-b81b-6aadea144c3c) | Wake Forest, North Carolina (remote) |  | 2026-12-04 |  |
 | Boston Scientific | [Cardiac Diagnostics Sales Representative - St. Louis, MO](https://bostonscientific.eightfold.ai/careers/job/563602814053048) | St. Louis, MO, US | $70,000 | 2026-12-04 |  |
 | Cardless | [Customer Support Team Member (New Grad)](https://jobs.ashbyhq.com/cardless/306e823d-4645-49b9-87c8-fedb1938857f) | Remote (USA) | $28/hour | 2026-12-04 |  |
 | CompTech Computer Technologies | [Technical Writer/ Editor, Jr.](https://job-boards.greenhouse.io/comptechcomputertechnologies/jobs/5501936008) | Warner Robins, GA |  | 2026-12-04 | clearance |
@@ -419,7 +421,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Stem, Inc. | [Tier 2 Support Specialist](https://ats.rippling.com/stem-inc/jobs/0489d812-3664-4c3d-910d-035e797820fc) | Broomfield, CO |  | 2026-12-04 |  |
 | Group O | [Quality Representative (Marketing)](https://groupo.pinpointhq.com/en/postings/4d28849d-ae32-4898-be20-d9adc4dd435c) | Milan, Illinois |  | 2026-12-04 |  |
 | NRG Energy | [Retention Marketing Manager](https://careers.nrgenergy.com/SMARTHOMES/job/Lehi-Retention-Marketing-Manager-UT-84043/1455841700/) | Lehi, UT, US |  | 2026-12-04 |  |
-| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/96dc585a-d9a6-472a-a0e4-5c06aa4c7d37) | Orlando, Florida (remote) |  | 2026-12-03 |  |
 | Box | [Manager, Sales Development](https://job-boards.greenhouse.io/boxinc/jobs/8439336) | New York, NY, United States | $170,000 to $200,000 | 2026-12-03 |  |
 | HoYoverse | [Marketing Specialist, Publishing - Varsapura](https://jobs.ashbyhq.com/hoyoverse/78e8e784-30ec-45c6-938c-4f50a65851ad) | Los Angeles | $80,000 to $120,000 | 2026-12-03 |  |
 | Seven Starling | [Practice Partnership Manager (Dallas)](https://jobs.lever.co/seven-starling/2a9a743d-3010-4116-8386-97bdc684c01f) | Dallas, TX | $90,000 | 2026-12-03 |  |
@@ -748,7 +749,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Teradyne | [Customer Production Support Engineer (Global Customer Service) - San Jose, CA](https://jobs.teradyne.com/Teradyne/job/San-Jose-Customer-Production-Support-Engineer-%28Global-Customer-Service%29-San-Jose%2C-CA-CA-95101/1452817100/) | San Jose, CA, US | $73,200 to $117,100 | 2026-11-24 | no visa sponsorship |
 | Usasurveyjob | [Customer Service Representative - Remote Data Entry Clerk](https://jobs.lever.co/usasurveyjob/bacec46f-2666-43d3-af42-18453bbbf08e) | Memphis, Tennessee (remote) |  | 2026-11-24 |  |
 | St. Joe County Public Library | [Social Media Marketing Specialist](https://apply.workable.com/j/BE0229B412) | South Bend, Indiana, United States | $18.90 to $26.46/hour | 2026-11-24 |  |
-| talentpluto | [Sales Development Representative](https://apply.workable.com/j/4E16F837CE) | San Francisco, California, United States |  | 2026-11-24 |  |
 | Truist | [Client Care Servicing Specialist-Sheffield](https://careers.truist.com/us/en/job/R0121916) | Orlando, Florida, USA |  | 2026-11-24 |  |
 | Human Interest | [Client Relationship Manager I](https://job-boards.greenhouse.io/humaninterest/jobs/8357729) | United States, Remote | $70,000 to $75,000 | 2026-11-24 |  |
 | Raising Cane's | [Growth Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000154203849-growth-restaurant-manager) | Forest Hills, NY, us |  | 2026-11-24 |  |

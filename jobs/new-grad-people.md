@@ -1,11 +1,13 @@
 # New grad and entry level: HR, legal and policy
 
-577 open, newest first (by the date the scraper first saw them), updated 2026-12-12.
+577 open, newest first (by the date the scraper first saw them), updated 2026-12-13.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/4bf7406e-38b9-4c3d-bea9-1482c86d02de) | Salem, Oregon (remote) |  | 2026-12-13 |  |
+| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/a59546ea-c376-4f2b-abb8-4affedd311aa) | Eagle, Idaho (remote) |  | 2026-12-13 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/0e981396-a485-4e8b-831e-7208d7d9cd69) | Georgetown, Kentucky (remote) |  | 2026-12-12 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/ea5187b7-66ff-46a2-97ef-c3933efd4d07) | Box Elder, South Dakota (remote) |  | 2026-12-12 |  |
 | Cgsfederal | [Law Clerk](https://jobs.lever.co/cgsfederal/99a44f93-875d-4619-84b7-70b56dbde379) | Macon, GA |  | 2026-12-12 |  |
@@ -106,8 +108,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SpaceX | [Technical Recruiter (Bastrop)](https://boards.greenhouse.io/spacex/jobs/8966903002?gh_jid=8966903002) | Bastrop, TX |  | 2026-12-04 | US citizens/persons only |
 | W Harris GSC | [Part-Time Evening Custodian / $22.64/hr / Monday–Friday / Boise, ID](https://wharrisgsc.bamboohr.com/careers/85) | Boise, Idaho, United States | $22.64/hour | 2026-12-04 |  |
 | Robertson, Anschutz, Schneid, Crane & Partners, PLLC | [Foreclosure Paralegal](https://ats.rippling.com/raslegalgroup/jobs/702686e9-2ef3-4dd3-b789-0b0c6f7a7e71) | Remote (Minnesota, US) |  | 2026-12-04 |  |
-| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/7f7e62c4-2b23-49b9-a622-d78c7a626c29) | Camden, Delaware (remote) |  | 2026-12-03 |  |
-| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/db6d1da6-389f-479b-97fa-4073ff2ef33f) | Durham, North Carolina (remote) |  | 2026-12-03 |  |
 | Kiewit | [Field HR Specialist](https://kiewitcareers.kiewit.com/job/Point-Pleasant-Field-HR-Specialist-WV/1418152600/) | Point Pleasant, WV, US |  | 2026-12-03 |  |
 | Sperton Global AS | [Personal Injury Litigation Attorney / Los Angeles](https://career.sperton.com/jobs/8833985-personal-injury-litigation-attorney-los-angeles) | United States, United States |  | 2026-12-03 | no visa sponsorship |
 | Affirm | [Licensing Specialist I](https://job-boards.greenhouse.io/affirm/jobs/8215380003) | Remote US | $80,000 to $110,000 | 2026-12-03 | no visa sponsorship |
@@ -213,8 +213,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | The Symicor Group | [HMDA Compliance Specialist - To 75K - Remote - Job 3704B](https://apply.workable.com/j/BAA6108D22) | United States (remote) | $75,000 | 2026-11-07 |  |
 | NoGigiddy | [(Remote) Entry-Level Community Manager at (20 - 27 / hr)](https://apply.workable.com/j/ECD88589AE) | atlanta, Georgia, United States (remote) | $20 to $27/hour | 2026-11-07 |  |
 | NoGigiddy | [Entry-Level Remote Human Resources Generalist (20 - 27 per hour)](https://apply.workable.com/j/04F7E61A7F) | Dallas, Texas, United States (remote) | $20 to $27/hour | 2026-11-07 |  |
-| Nebius | [Data Center Technician (Early Talent)](https://careers.nebius.com/?gh_jid=5015607101) | Minnesota, United States | $48,000 to $72,000 | 2026-11-06 |  |
 | Nebius | [Data Center Technician (Early Talent)](https://careers.nebius.com/?gh_jid=5010079101) | Kansas City, Missouri, United States | $48,000 to $72,000 | 2026-11-06 |  |
+| Nebius | [Data Center Technician (Early Talent)](https://careers.nebius.com/?gh_jid=5015607101) | Minnesota, United States | $48,000 to $72,000 | 2026-11-06 |  |
 | Collective | [Seasonal Corporate Compliance Specialist](https://jobs.ashbyhq.com/collective/64dbfdb8-8dbb-4074-a3b1-14f932dc9812) | United States |  | 2026-11-06 |  |
 | JGM | [Jr. Talent Acquisition Specialist (Contract)](https://jgmusa.bamboohr.com/careers/344) | Coatesville, Pennsylvania, United States |  | 2026-11-06 |  |
 | Morgan & Morgan, P.A. | [Seeking Paralegal New Grads!](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6250785004) | Fort Lauderdale, Florida, United States |  | 2026-11-06 |  |
@@ -573,8 +573,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | TikTok | [Long-term Incentive Partner Graduate (Performance and Incentives) - 2027 Start](https://lifeattiktok.com/search/7668571364609476917) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | Micron | [University Recruiter (Contract Role)](https://micron.wd1.myworkdayjobs.com/External/job/Syracuse-NY---Downtown-Office/University-Recruiter--Contract-Role-_JR114652) | Syracuse, NY - Downtown Office | $71,000 to $121,000 | 2026-10-19 |  |
 | Micron | [University Recruiter (Contract Role)](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/University-Recruiter--Contract-Role-_JR114651) | Boise, ID - Main Site |  | 2026-10-19 |  |
-| SpaceX | [Technical Recruiter, SG&A](https://boards.greenhouse.io/spacex/jobs/8883358002?gh_jid=8883358002) | Bastrop, TX |  | 2026-10-19 | US citizens/persons only |
 | SpaceX | [Technical Recruiter, SG&A](https://boards.greenhouse.io/spacex/jobs/8880126002?gh_jid=8880126002) | Hawthorne, CA | $85,000 to $135,000 | 2026-10-19 | US citizens/persons only |
+| SpaceX | [Technical Recruiter, SG&A](https://boards.greenhouse.io/spacex/jobs/8883358002?gh_jid=8883358002) | Bastrop, TX |  | 2026-10-19 | US citizens/persons only |
 | SpaceX | [Recruiting Specialist](https://boards.greenhouse.io/spacex/jobs/8796069002?gh_jid=8796069002) | Starbase, TX |  | 2026-10-19 | US citizens/persons only |
 | SpaceX | [HR Generalist](https://boards.greenhouse.io/spacex/jobs/8788674002?gh_jid=8788674002) | Redmond, WA (hybrid) | $80,500 to $95,000 | 2026-10-19 | US citizens/persons only |
 | Texas Instruments | [Human Resources Development Program](https://careers.ti.com/en/sites/CX_1/job/25017704) | United States |  | 2026-10-19 | no visa sponsorship |

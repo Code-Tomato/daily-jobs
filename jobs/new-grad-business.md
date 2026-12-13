@@ -1,11 +1,20 @@
 # New grad and entry level: Business, consulting and operations
 
-11,360 open, newest first (by the date the scraper first saw them), updated 2026-12-12. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+11,358 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| DREAM | [Fundraising Operations Coordinator](https://jobs.lever.co/wearedream/399a645a-96ce-4ebd-86fa-2197cdab2cf8) | New York, NY - Multi-Site | $66,500 to $75,000 | 2026-12-13 |  |
+| Balfour & Company | [Trainee Photographers and Assistants](https://balfour.bamboohr.com/careers/496) | Omaha, Nebraska, United States (Remote) |  | 2026-12-13 |  |
+| Balfour & Company | [Trainee Photographers and Assistants](https://balfour.bamboohr.com/careers/497) | Colorado Springs, Colorado, United States (Remote) |  | 2026-12-13 |  |
+| Clera | [Business Development Representative](https://jobs.ashbyhq.com/Clera/766ae042-64f0-4242-8317-a9654c7a7857) | San Francisco | $70,000 to $115,000 | 2026-12-13 |  |
+| Austin Community College | [Assistant, Alumni Relations & Events](https://austincc.wd1.myworkdayjobs.com/External/job/Highland-Campus/Assistant--Alumni-Relations---Events_R-10188-1) | Highland Campus | $47,840 to $51,189 | 2026-12-13 |  |
+| Boulay | [Marketing Associate](https://apply.workable.com/j/6682831731) | Eden Prairie, Minnesota, United States | $58,000 to $87,000 | 2026-12-13 |  |
+| S&P Global | [Product Associate, Channels CX](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Colorado-US/Product-Associate--Channels-CX_333081-1) | Colorado, US | $45,559 to $58,200 | 2026-12-13 |  |
+| TikTok | [Recruiting Coordinator - Data AMS - San Jose (Third-Party Associate)](https://lifeattiktok.com/search/7717479105353763077) | San Jose, California, United States of America | $29 to $40/hour | 2026-12-13 |  |
+| TikTok | [Recruiting Coordinator - Data AMS - Seattle (Third-Party Associate)](https://lifeattiktok.com/search/7717478658766653701) | Seattle, Washington, United States of America | $29 to $40/hour | 2026-12-13 |  |
 | Alphabe Insight Inc | [Entry Leve l Project Coordinator](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000166780139-entry-leve-l-project-coordinator) | Boston, MA, us |  | 2026-12-12 |  |
 | Alphabe Insight Inc | [Events Assistant-Entry Level](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000166779319-events-assistant-entry-level-) | Los Angeles, CA, us |  | 2026-12-12 |  |
 | Alphabe Insight Inc | [Entry Level Communications Assistant](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000166779269-entry-level-communications-assistant) | Los Angeles, CA, us |  | 2026-12-12 |  |
@@ -38,9 +47,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BAYADA Home Health Care | [Assist Seniors with Homemaking- Flexible Hours Available](https://jobs.bayada.com/en/jobs?gh_jid=8520923002) | Falmouth, MA 02540 / 41.563507263 / -70.619632997 |  | 2026-12-12 |  |
 | BAYADA Home Health Care | [Entry Level - PCA Caring for Seniors - Personal Care Aide](https://jobs.bayada.com/en/jobs?gh_jid=8691138002) | Buzzards Bay, MA 02532 / 41.746337808 / -70.606372385 |  | 2026-12-12 |  |
 | BAYADA Home Health Care | [FLS HEAVY CHORE](https://jobs.bayada.com/en/jobs?gh_jid=8983905002) | Falmouth, MA 02540 / 41.563507263 / -70.619632997 |  | 2026-12-12 |  |
-| Brex | [Commissions Analyst](https://www.brex.com/careers/8983338002?gh_jid=8983338002) | Seattle, Washington, United States | $97,632 to $122,040 | 2026-12-12 |  |
 | Brex | [Commissions Analyst](https://www.brex.com/careers/8983326002?gh_jid=8983326002) | San Francisco, California, United States | $97,632 to $122,040 | 2026-12-12 |  |
 | Brex | [Commissions Analyst](https://www.brex.com/careers/8983321002?gh_jid=8983321002) | New York, New York, United States | $97,632 to $122,040 | 2026-12-12 |  |
+| Brex | [Commissions Analyst](https://www.brex.com/careers/8983338002?gh_jid=8983338002) | Seattle, Washington, United States | $97,632 to $122,040 | 2026-12-12 |  |
 | Capital One | [Sr. Associate- Students and Grads Analyst Program - Talent Development](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Sr-Associate--Students-and-Grads-Analyst-Program---Talent-Development_R1007531) | McLean, VA (hybrid) |  | 2026-12-12 | no visa sponsorship |
 | Carlisle | [Material Analyst I](https://jobs.smartrecruiters.com/Carlisle/3743990017398276-material-analyst-i-) | Remote, U.S.A, us |  | 2026-12-12 |  |
 | Carvana | [Associate, Field Security (2nd Shift / Sun-Thu)](https://www.carvana.com/careers/apply?gh_jid=8476704) | Chandler |  | 2026-12-12 | no visa sponsorship |
@@ -120,8 +129,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Jack Link's Protein Snacks | [Safety Specialist](https://jobs.smartrecruiters.com/JackLinksProteinSnacks/744000166703299-safety-specialist) | Weston, WI, us | $24 to $30/hour | 2026-12-12 |  |
 | JazzX AI | [GTM Associate](https://job-boards.greenhouse.io/jazzx-ai/jobs/5509320008) | Remote, US |  | 2026-12-12 |  |
 | JFF | [Development Coordinator](https://job-boards.greenhouse.io/jobsforthefuture/jobs/8972683002) | Flexible (Boston, DC, Oakland, Remote) | $64,000 to $72,500 | 2026-12-12 | no visa sponsorship |
-| JFrog | [Business Development Representative](https://join.jfrog.com/job/?job=8472164&gh_jid=8472164) | Sunnyvale | $68,000 to $78,000 | 2026-12-12 |  |
 | JFrog | [Business Development Representative](https://join.jfrog.com/job/?job=8451275&gh_jid=8451275) | Atlanta | $62,000 to $72,000 | 2026-12-12 | no visa sponsorship |
+| JFrog | [Business Development Representative](https://join.jfrog.com/job/?job=8472164&gh_jid=8472164) | Sunnyvale | $68,000 to $78,000 | 2026-12-12 |  |
 | Kin Insurance | [Strategy & Operations Associate (Rotational)](https://jobs.ashbyhq.com/kin/06840aac-4926-49c0-a388-22d886d8d236) | Remote |  | 2026-12-12 |  |
 | KIPP | [High School Behavior Assistant](https://jobs.smartrecruiters.com/KIPP/744000166743931-high-school-behavior-assistant) | Columbus, OH, us |  | 2026-12-12 |  |
 | KIPP | [High School Behavior Assistant](https://jobs.smartrecruiters.com/KIPP/744000166743970-high-school-behavior-assistant) | Columbus, OH, us |  | 2026-12-12 |  |
@@ -747,12 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Addify | [Digital Marketing Associate](https://apply.workable.com/j/BE73E4C473) | United States | $50,000 | 2026-12-09 |  |
 | Agtonomy | [Events Coordinator](https://jobs.lever.co/agtonomy/f0de000c-590b-4204-900f-eca44feb5c9f) | South San Francisco, CA (hybrid) |  | 2026-12-09 |  |
 | Capital One | [Full Time Branch Ambassador - Falls Grove](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Rockville-MD/Full-Time-Branch-Ambassador---Falls-Grove_R1007284-1) | Rockville, MD |  | 2026-12-09 | no visa sponsorship |
-| Capital One | [Delivery Consultant Process Manager, Associate - Bank Contact Center (Work from Home)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Delivery-Consultant-Process-Manager--Associate---Bank-Contact-Center--Work-from-Home-_R1007106-1) | Richmond, VA (remote) |  | 2026-12-09 | no visa sponsorship |
-| City of New York | [Special Projects Planner](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333866-special-projects-planner) | New York City, NY, us |  | 2026-12-09 |  |
-| City of New York | [Bureau of Bridges-PAR Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333496-bureau-of-bridges-par-analyst) | New York City, NY, us |  | 2026-12-09 |  |
-| City of New York | [Assistant Commissioner](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333001-assistant-commissioner) | New York City, NY, us |  | 2026-12-09 |  |
-| City of New York | [Assistant Commissioner](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333131-assistant-commissioner) | New York City, NY, us |  | 2026-12-09 |  |
-| City of New York | [Help Desk Associate, Bureau of Early Intervention](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333006-help-desk-associate-bureau-of-early-intervention) | Long Island City, NY, us |  | 2026-12-09 |  |
-| City of New York | [Help Desk Associate, Bureau of Early Intervention](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017332131-help-desk-associate-bureau-of-early-intervention) | Long Island City, NY, us |  | 2026-12-09 |  |
-| Henry Ford Health | [Office Operations Assistant - Family Medicine](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017329946-office-operations-assistant-family-medicine) | Fenton, MI, us |  | 2026-12-09 |  |
-| Jobgether | [Equipment Sales Associate](https://jobs.lever.co/jobgether/1e617800-c8b0-4153-a1e7-b3f87cf8beb4) | US | $50,000 | 2026-12-09 |  |

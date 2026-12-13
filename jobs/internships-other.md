@@ -1,11 +1,13 @@
 # Internships and co-ops: Other
 
-1,532 open, newest first (by the date the scraper first saw them), updated 2026-12-12. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,533 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Proofpoint | [Support Enablement Intern](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Pittsburgh-PA/Support-Enablement-Intern_R15109) | Pittsburgh, PA |  | 2026-12-13 |  |
+| S&P Global | [Commercial Intern](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Commercial-Intern_332675) · Summer 2027 | New York, NY |  | 2026-12-13 |  |
 | Antares | [Directed Energy Intern - Summer 2027](https://jobs.ashbyhq.com/Antares/47ed8dfd-130d-4b5c-9e08-52b0152022c1) · Summer 2027 | Los Angeles |  | 2026-12-12 | US citizens/persons only |
 | Association To Preserve Cape Cod | [Summer/Fall 2027 Cyanobacteria Monitoring Internship](https://associationtopreservecapecod.bamboohr.com/careers/41) · Fall 2027 | DENNIS, Massachusetts, United States |  | 2026-12-12 |  |
 | Center for Strategic and International Studies, Inc. | [Spring Intern, Renewing American Innovation](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4544613009) · Spring | Washington, D.C. | $18.40 to $20.40/hour | 2026-12-12 |  |
@@ -468,7 +470,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Texas Tech University | [Department Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=927918) | Lubbock, Texas, US | $13 to $20.82/hour | 2026-11-13 |  |
 | Amgen | [Grad Intern - PKDM-BA (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Grad-Intern---PKDM-BA--Summer-2027-_R-261206) · Summer 2027 | US - California - South San Francisco | $35.34 to $41.20/hour | 2026-11-13 |  |
 | Atari | [Intern - Records Digitization (On-Site)](https://job-boards.greenhouse.io/atariinc/jobs/5480257008) | Atari - US (Remote) | $22/hour | 2026-11-13 | no visa sponsorship |
-| Daimler Truck North America | [Operational Excellence Intern](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Detroit-MI-US/Operational-Excellence-Intern_DT-20669) | Detroit, MI US | $21 to $29/hour | 2026-11-13 |  |
 | Entegris | [Quality Intern - Summer 2027](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/San-Luis-Obispo-CA/Quality-Intern---Summer-2027_REQ-15846) · Summer 2027 | San Luis Obispo, CA | $20 to $30/hour | 2026-11-13 |  |
 | Entegris | [Continuous Improvement Intern - Summer 2027](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Chaska-MN/Continuous-Improvement-Intern---Summer-2027_REQ-15853) · Summer 2027 | Chaska, MN | $20 to $30/hour | 2026-11-13 |  |
 | Entegris | [IC Metals Slurry Development Intern - Summer 2027](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Aurora-IL/IC-Metals-Slurry-Development-Intern---Summer-2027_REQ-15863) · Summer 2027 | Aurora, IL | $20 to $30/hour | 2026-11-13 |  |
@@ -755,4 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Journey Church | [Journey Internship](https://myjourneychurch.bamboohr.com/careers/26) | Lake Worth, Florida, United States |  | 2026-11-05 |  |
 | Civitech | [General--Interested in future (Intern) opportunities?](https://jobs.lever.co/civitech/8fb8b8fa-d38a-44d8-b987-2cff9f75648e) | Austin, TX or Remote |  | 2026-11-05 |  |
 | AeroVect | [Autonomy Intern](https://jobs.smartrecruiters.com/AeroVect/743999725988642-autonomy-intern) | San Francisco, CA, us |  | 2026-11-05 |  |
-| Stoss | [Internship--Landscape Architecture + Urbanism](https://stoss-inc.breezy.hr/p/0c097b3f0ae1-internship-landscape-architecture-urbanism) | Boston, MA |  | 2026-11-05 |  |

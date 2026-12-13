@@ -1,11 +1,20 @@
 # New grad and entry level: Skilled trades, service and retail
 
-5,375 open, newest first (by the date the scraper first saw them), updated 2026-12-12. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+5,377 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Macy's | [Wine Bar Server, San Francisco Union Square - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/REQ_831132) | San Francisco, CA, United States |  | 2026-12-13 |  |
+| WM (Waste Management) | [Heavy Equipment Operator Landfill](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356690) | White Hall, AR, United States | $20 to $23/hour | 2026-12-13 |  |
+| WM (Waste Management) | [Heavy Equipment Operator Landfill](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356893) | Lithia, FL, United States |  | 2026-12-13 |  |
+| University Health (San Antonio) | [Cook](https://careers.universityhealth.com/job/san-antonio/cook/43277/104492966944) | San Antonio, TX |  | 2026-12-13 |  |
+| University Health (San Antonio) | [Cook](https://careers.universityhealth.com/job/san-antonio/cook/43277/104492967056) | San Antonio, TX |  | 2026-12-13 |  |
+| University Health (San Antonio) | [Cook](https://careers.universityhealth.com/job/san-antonio/cook/43277/104492967072) | San Antonio, TX |  | 2026-12-13 |  |
+| University Health (San Antonio) | [Cook](https://careers.universityhealth.com/job/san-antonio/cook/43277/104492967104) | San Antonio, TX |  | 2026-12-13 |  |
+| University Health (San Antonio) | [Instrument Technician](https://careers.universityhealth.com/job/san-antonio/instrument-technician/43277/104474865808) | San Antonio, TX |  | 2026-12-13 |  |
+| Olsson | [Design Technician - Site Design](https://job-boards.greenhouse.io/olsson/jobs/5447037008) | North Kansas City, MO; Overland Park, KS |  | 2026-12-13 |  |
 | AccorHotel | [Host/Cashier, On-call - AM Shifts Only](https://jobs.smartrecruiters.com/AccorHotel/744000166780689-host-cashier-on-call-am-shifts-only) | Honolulu, HI, us | $27.82 to $34.78/hour | 2026-12-12 |  |
 | Better Homes and Gardens Real Estate Advantage Realty | [Real Estate Data Entry Operator](https://jobs.smartrecruiters.com/BetterHomesAndGardensRealEstateAdvantageRealty/744000166778809-real-estate-data-entry-operator) | San Antonio, TX, us | $27.81 to $29.97/hour | 2026-12-12 |  |
 | The Wonderful Company | [Maintenance Technician I, Packaging (Delano, CA)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166755299-maintenance-technician-i-packaging-delano-ca-) | Tulare, CA, us | $23.18 to $25.34/hour | 2026-12-12 |  |
@@ -316,7 +325,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Hawthorne Residential Partners | [Maintenance Technician I](https://job-boards.greenhouse.io/hrpliving/jobs/4541030009) | Legacy at Lake Charles - 5225 Elliott Rd - Lake Charles, LA - 70605 |  | 2026-12-09 |  |
 | Henry Ford Health | [Housekeeper I](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017312356-housekeeper-i) | Jackson, MI, us |  | 2026-12-09 |  |
 | Honda | [Stock & Material Handler - French Camp, California](https://careers.honda.com/us/en/job/13596) | French Camp, California, United States |  | 2026-12-09 |  |
-| Internal | [Manager in Training - Clackamas Town Center](https://job-boards.greenhouse.io/internaljobsatlush/jobs/8464552) | Happy Valley, Oregon, United States | $26.44/hour | 2026-12-09 |  |
 | Jack Link's Protein Snacks | [Maintenance Technician, 3rd shift, Fri-Sun, 5:30 am- 6 pm](https://jobs.smartrecruiters.com/JackLinksProteinSnacks/744000165999625-maintenance-technician-3rd-shift-fri-sun-5-30-am-6-pm) | Underwood, IA, us |  | 2026-12-09 |  |
 | JPMorgan Chase | [Retail Fraud Specialist I - EMM (Columbus)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814853) | Columbus, OH, United States |  | 2026-12-09 |  |
 | Kiewit | [Service Delivery Technician - Kiewit Technology Group](https://kiewitcareers.kiewit.com/job/Omaha-Service-Delivery-Technician-Kiewit-Technology-Group-NE-68046/1456832600/) | Omaha, NE, US |  | 2026-12-09 |  |
@@ -429,7 +437,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Qualcomm | [Engineering Technician](https://careers.qualcomm.com/careers/job/446722544428) | San Diego, CA, US | $23.70 to $35.60/hour | 2026-12-08 |  |
 | Seneca Nation Health System | [Environmental Service Technician I (Cleaner)](https://senecahealth.bamboohr.com/careers/196) | Salamanca, New York, United States |  | 2026-12-08 |  |
 | Senior Resource Group, LLC | [Busser - The Piedmont at Buckhead](https://jobs.smartrecruiters.com/SeniorResourceGroupLLC/744000165856529-busser-the-piedmont-at-buckhead) | Atlanta, GA, us |  | 2026-12-08 |  |
-| Senior Resource Group, LLC | [Sous Chef - The Carrington at Lincolnwood](https://jobs.smartrecruiters.com/SeniorResourceGroupLLC/744000165828979-sous-chef-the-carrington-at-lincolnwood) | Lincolnwood, IL, us |  | 2026-12-08 |  |
 | Soho House & Co. | [Busser - Soho Beach House Miami](https://job-boards.eu.greenhouse.io/sohohouseco/jobs/5059288101) | Soho Beach House Miami, 4385 Collins Ave, Miami Beach, FL 33140 |  | 2026-12-08 |  |
 | Soho House & Co. | [Club Restaurant Barback (Seasonal) - Soho Beach House Miami](https://job-boards.eu.greenhouse.io/sohohouseco/jobs/5059253101) | Soho Beach House Miami, 4385 Collins Ave, Miami Beach, FL 33140 |  | 2026-12-08 |  |
 | Soho House & Co. | [Club Restaurant Barback - Soho Beach House Miami](https://job-boards.eu.greenhouse.io/sohohouseco/jobs/5059360101) | Soho Beach House Miami, 4385 Collins Ave, Miami Beach, FL 33140 |  | 2026-12-08 |  |
@@ -749,10 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Avery Dennison | [Print Machine Operator I - Xeikon](https://jobs.smartrecruiters.com/AveryDennison/744000164855489-print-machine-operator-i-xeikon) | Charlotte, NC, us | $22/hour | 2026-12-03 |  |
 | Carvana | [Security Guard - ADESA](https://www.carvana.com/careers/apply?gh_jid=8438620) | Maple Grove, MN | $20 to $21/hour | 2026-12-03 | no visa sponsorship |
 | Carvana | [Security Guard -Overnight- ADESA Fargo](https://www.carvana.com/careers/apply?gh_jid=8438060) | Fargo, ND | $20/hour | 2026-12-03 | no visa sponsorship |
-| Castellucci Hospitality Group | [Host - Cooks & Soldiers](https://chgcareers.recruitee.com/o/host-cooks-soldiers) | Atlanta, GA, US |  | 2026-12-03 |  |
-| CommonSpirit Health (St. Luke's Health) | [Barista](https://www.commonspirit.careers/job/phoenix/barista/35300/104096724512) | PHOENIX, AZ |  | 2026-12-03 |  |
-| CommonSpirit Health (St. Luke's Health) | [Cook](https://www.commonspirit.careers/job/phoenix/cook/35300/104096724432) | PHOENIX, AZ |  | 2026-12-03 |  |
-| CommonSpirit Health (St. Luke's Health) | [General Maintenance Engineer](https://www.commonspirit.careers/job/prescott-valley/general-maintenance-engineer/35300/104096724944) | PRESCOTT VALLEY, AZ |  | 2026-12-03 |  |
-| CommonSpirit Health (St. Luke's Health) | [Cook](https://www.commonspirit.careers/job/the-woodlands/cook/35300/104101510512) | THE WOODLANDS, TX |  | 2026-12-03 |  |
-| Core One | [Special Security Support Technician: Anti-terrorism and Force Protection (ATFP)](https://job-boards.greenhouse.io/coreone/jobs/8969806002) | Quantico, VA | $100,000 to $104,000 | 2026-12-03 | clearance |
-| Cortland | [Front Door Waste Technician - Cortland Grand River](https://job-boards.greenhouse.io/cortland/jobs/4530647009) | Colorado Springs, CO | $18 to $20/hour | 2026-12-03 |  |

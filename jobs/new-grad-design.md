@@ -1,6 +1,6 @@
 # New grad and entry level: Design and creative
 
-194 open, newest first (by the date the scraper first saw them), updated 2026-12-12.
+193 open, newest first (by the date the scraper first saw them), updated 2026-12-13.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -25,7 +25,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Konrad | [UI/UX Designer](https://www.konrad.com/careers/job/8227189003?gh_jid=8227189003) | New York | $80,000 to $100,000 | 2026-12-08 |  |
 | Navy Federal Credit Union | [Multimedia Designer I (Training)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/35074) | Pensacola, FL, United States |  | 2026-12-08 |  |
 | Front Office Sports | [Creative Strategist](https://careers.frontofficesports.com/en/postings/0c4c0e1e-230d-4279-b147-3d6bd58ad429) | New York, New York |  | 2026-12-08 |  |
-| Clera | [Founding Product Designer](https://jobs.ashbyhq.com/Clera/ba583aa3-aad9-4878-b25d-799b673f5b2d) | San Francisco | $150,000 to $250,000 | 2026-12-07 |  |
 | Quarks Tech | [Junior Creative Motion Designer (Part-time)](https://jobs.ashbyhq.com/quarks-tech/e59ce78f-5223-46b3-9749-670a8652fec9) | Remote |  | 2026-12-07 |  |
 | Snappy Kraken | [Junior Web Designer](https://ats.rippling.com/snappy-kraken-careers/jobs/505e01a7-11e1-46b0-b540-c2147a944754) | Remote (United States) | $45,000 to $50,000 | 2026-12-07 |  |
 | Aspen Custom Electronics, Inc. | [Audio Visual Technician](https://ats.rippling.com/aspen-custom-electronics-inc/jobs/5304e548-0e2d-4f01-99d3-69dff4693e9f) | Remote (Oklahoma City, Oklahoma, US) |  | 2026-12-07 |  |

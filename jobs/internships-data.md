@@ -1,11 +1,12 @@
 # Internships and co-ops: Data, ML and AI
 
-1,424 open, newest first (by the date the scraper first saw them), updated 2026-12-12. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,424 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| S&P Global | [Machine Learning Engineer - Summer Intern 2027](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Cambridge-MA/Machine-Learning-Engineer---Summer-Intern-2027_331714-1) · Summer | Cambridge, MA |  | 2026-12-13 |  |
 | ATOMS Careers page | [AI Research Intern (BS/MS)](https://job-boards.greenhouse.io/cssmerge/jobs/8982023002) | Mountain View, CA | $70/hour | 2026-12-12 |  |
 | ATOMS Careers page | [AI Research Intern (PhD)](https://job-boards.greenhouse.io/cssmerge/jobs/8982022002) | San Francisco, CA | $70/hour | 2026-12-12 |  |
 | Atoms | [AI Research Intern (BS/MS)](https://job-boards.greenhouse.io/atoms/jobs/8980560002) | Mountain View, CA | $70/hour | 2026-12-12 |  |
@@ -357,7 +358,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CME Group | [Quantitative Data & AI Analytics Intern - Year Round](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/New-York---300-Vesey-Street/Quantitative-Data---AI-Analytics-Intern---Year-Round_35061) | New York - 300 Vesey Street | $23.84 to $39.71/hour | 2026-11-20 | no visa sponsorship |
 | Constellation Energy | [Drexel Co-op (Spring/Summer 2027) - AI Analyst - Baltimore, MD](https://jobs.constellationenergy.com/careers-home/jobs/143249) · Summer 2027 | Baltimore, Maryland |  | 2026-11-20 |  |
 | Crusoe | [AI Applied Research PhD Intern, Summer 2027](https://jobs.ashbyhq.com/Crusoe/8d1d162e-7bed-44fb-aff8-6af75b62937b) · Summer 2027 | San Francisco, CA - US | $80/hour | 2026-11-20 |  |
-| Daimler Truck North America | [Financial Planning & Data Analytics Intern](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Detroit-MI-US/Financial-Planning---Data-Analytics-Intern_DT-20756) | Detroit, MI US | $21 to $29/hour | 2026-11-20 |  |
 | Intel | [Signal integrity AI enabling intern](https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Signal-integrity-AI-enabling-intern_JR0289302) | US, Arizona, Phoenix | $105,698 to $142,002 | 2026-11-20 |  |
 | Intuitive Surgical | [Learning Experience Research Intern](https://jobs.smartrecruiters.com/Intuitive/744000162406479-learning-experience-research-intern) | Sunnyvale, CA, us |  | 2026-11-20 |  |
 | Nike | [NIKE Inc. Nike Computational Materials Innovation, Apparel, Innovation, Graduate Internship](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/NIKE-Inc-Nike-Computational-Materials-Innovation--Apparel--Innovation--Graduate-Internship_R-97647) · Winter 2027 | Beaverton, Oregon |  | 2026-11-20 |  |

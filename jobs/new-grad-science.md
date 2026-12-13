@@ -1,11 +1,15 @@
 # New grad and entry level: Science and research
 
-831 open, newest first (by the date the scraper first saw them), updated 2026-12-12. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+835 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| National Vision | [Lab Maintenance Technician I](https://jobs.smartrecruiters.com/NationalVision1/744000166814514-lab-maintenance-technician-i) | Salt Lake City, UT, us | $17.05/hour | 2026-12-13 |  |
+| Nabla Bio | [Scientist (Entry Level) - Antibody Engineering](https://jobs.gem.com/nabla-bio/am9icG9zdDpXeFMfJi4w9Cn4bk7oNuEu) | Boston, MA |  | 2026-12-13 |  |
+| Nabla Bio | [Scientist (Entry Level) - Protein Production](https://jobs.gem.com/nabla-bio/am9icG9zdDql1AIkfYBO-vpvzxLSHFuG) | Boston, MA |  | 2026-12-13 |  |
+| Nabla Bio | [Scientist (Entry Level) - Mammalian SynBio](https://jobs.gem.com/nabla-bio/am9icG9zdDpBwHDKg86hTgYUyixPH1bh) | Boston, MA |  | 2026-12-13 |  |
 | Eurofins | [Laboratory Analyst I, Eurofins Environment Testing Northern California - Air Toxics, Folsom, CA](https://jobs.smartrecruiters.com/Eurofins/744000166760320-laboratory-analyst-i-eurofins-environment-testing-northern-california-air-toxics-folsom-ca) | Folsom, CA, us | $22 to $24/hour | 2026-12-12 |  |
 | Adams Clinical | [Clinical Research Coordinator](https://job-boards.greenhouse.io/adamsclinical/jobs/4547260009) | Dallas, TX | $27 to $32.04/hour | 2026-12-12 |  |
 | Baylor University | [Postdoctoral Research Associate – Nano Optics and Advanced Health Sensing](https://ejof.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/22454) | Waco, TX, United States |  | 2026-12-12 |  |
@@ -752,7 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CommonSpirit Health (St. Luke's Health) | [Cath Lab RN](https://www.commonspirit.careers/job/houston/cath-lab-rn/35300/101056185824) | HOUSTON, TX |  | 2026-10-20 |  |
 | CommonSpirit Health (St. Luke's Health) | [Cath Lab Technologist II](https://www.commonspirit.careers/job/houston/cath-lab-technologist-ii/35300/101056185760) | HOUSTON, TX |  | 2026-10-20 |  |
 | Southwest Research Institute | [POSTDOCTORAL RESEARCHER - Lucy Mission Spectral Investigations - Boulder, Co](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=19-00198) | Boulder, Colorado |  | 2026-10-20 |  |
-| City of Hope | [Research Associate I - Precision Oncology of Gastrointestinal Cancers](https://www.cityofhopejobs.org/job/12098/research-associate-i-precision-oncology-of-gastrointestinal-cancers-research-us-ca-monrovia/) | Monrovia, CA, US |  | 2026-10-20 |  |
-| Texas Health Resources | [Endoscopic Retrograde Cholangiopancreatography Technician (ERCP) - Endo/GI Lab](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26009818&lang=en) | Plano |  | 2026-10-20 |  |
-| Perplexity | [Perplexity Research Fellowship](https://jobs.ashbyhq.com/Perplexity/ab076e26-adf1-414f-a006-7b1bdc9247c8) | San Francisco |  | 2026-10-20 |  |
-| Tenet Healthcare | [Medical Lab Scientist - Weekend nights 12-hour shifts ED](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603023403) | Fort Mill, SC, United States |  | 2026-10-20 |  |

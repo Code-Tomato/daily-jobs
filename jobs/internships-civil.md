@@ -1,6 +1,6 @@
 # Internships and co-ops: Civil, construction and environmental
 
-720 open, newest first (by the date the scraper first saw them), updated 2026-12-12.
+720 open, newest first (by the date the scraper first saw them), updated 2026-12-13.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -515,8 +515,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Olsson | [Revit Drafting Internship](https://job-boards.greenhouse.io/olsson/jobs/5405474008) | Omaha, NE |  | 2026-11-04 |  |
 | Olsson | [Student Internship - Construction Closeout Administration](https://job-boards.greenhouse.io/olsson/jobs/5408557008) · Summer 2027 | Omaha, NE |  | 2026-11-04 |  |
 | KPFF Consulting Engineers | [2027 Structural Engineering Intern](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990014959785-2027-structural-engineering-intern) | Boise, ID, us |  | 2026-11-04 |  |
-| Olsson | [Civil Engineering Internship - Data Centers Site Design](https://job-boards.greenhouse.io/olsson/jobs/5408678008) · Summer 2027 | Fort Worth, TX |  | 2026-11-04 |  |
 | Olsson | [Civil Engineering Internship - Data Centers Site Design](https://job-boards.greenhouse.io/olsson/jobs/5408723008) · Summer 2027 | Des Moines, IA |  | 2026-11-04 |  |
+| Olsson | [Civil Engineering Internship - Data Centers Site Design](https://job-boards.greenhouse.io/olsson/jobs/5408678008) · Summer 2027 | Fort Worth, TX |  | 2026-11-04 |  |
 | Olsson | [Student Internship - Rail Geotechnical](https://job-boards.greenhouse.io/olsson/jobs/5405921008) | La Vista, NE; Lincoln, NE |  | 2026-11-04 |  |
 | Ruekert & Mielke, Inc | [Civil Engineering Student Intern (Summer 2027)](https://ruekertmielke.bamboohr.com/careers/299) · Summer 2027 | Green Bay, Wisconsin, United States |  | 2026-11-04 |  |
 | Bohler | [Civil Engineering Intern - Construction Administration, Summer 2027](https://jobs.gem.com/bohler-/am9icG9zdDrlSimB1H_FtVJJKuxtN3p1) · Summer 2027 | FL - Tampa |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |

@@ -1,11 +1,14 @@
 # Internships and co-ops: Sales, marketing and communications
 
-1,116 open, newest first (by the date the scraper first saw them), updated 2026-12-12. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,118 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| S&P Global | [Summer intern, Marketing](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Summer-intern--Marketing_332677) · Summer 2027 | New York, NY |  | 2026-12-13 |  |
+| S&P Global | [Summer intern, Inside Sales](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Summer-intern--Inside-Sales_332676-1) · Summer 2027 | New York, NY |  | 2026-12-13 |  |
+| S&P Global | [Summer Intern, Americas Client Coverage](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Commercial-Intern_332673-1) · Summer 2026 | New York, NY |  | 2026-12-13 |  |
 | Benzinga | [Advertising Content Intern](https://benzinga.breezy.hr/p/08cbba4d9bb3-advertising-content-intern) | Detroit, MI |  | 2026-12-12 |  |
 | Eagle Business Credit | [Sales Internship (May 2027)](https://job-boards.greenhouse.io/eaglebusinesscredit/jobs/8981325002) · Summer 2027 | Woodstock, GA |  | 2026-12-12 |  |
 | Siemens | [Strategic Student Program: Content Marketing Intern (Summer 2027, EDA)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/532321) · Summer 2027 |  |  | 2026-12-12 | no visa sponsorship |
@@ -343,7 +346,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Bask Health | [Technical Product Marketing Intern](https://apply.workable.com/j/63058F60EC) | United States |  | 2026-11-14 |  |
 | Bask Health | [Technical Support Intern](https://apply.workable.com/j/0F7C20F77C) | United States |  | 2026-11-14 |  |
 | BNY | [2027 BNY Summer Internship Program – Client Coverage (Berwyn, PA)](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/83756) · Summer | Berwyn, PA, United States |  | 2026-11-14 | no visa sponsorship |
-| Daimler Truck North America | [Customer Experience Intern](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Detroit-MI-US/Customer-Experience-Intern_DT-20685) | Detroit, MI US | $21 to $29/hour | 2026-11-14 |  |
 | David Zwirner | [Sales Intern (Chelsea)](https://job-boards.greenhouse.io/davidzwirnergallery/jobs/5295149007) | New York, NY | $17/hour | 2026-11-14 |  |
 | David Zwirner | [Sales Intern (Tribeca)](https://job-boards.greenhouse.io/davidzwirnergallery/jobs/5295146007) | New York, NY | $17/hour | 2026-11-14 |  |
 | FloSports, Inc. | [Spring Internship - FloTrack](https://jobs.ashbyhq.com/flosports/94f1affe-e181-49f2-aef6-4b4973c56a85) · Spring | Austin, TX | $18/hour | 2026-11-14 |  |
@@ -754,5 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | RF-SMART | [SaaS Sales Internship - Summer 2027](https://job-boards.greenhouse.io/rfsmart/jobs/5409028008) · Summer 2027 | Jacksonville, Florida, United States | $20/hour | 2026-11-04 | no visa sponsorship |
 | AMOREPACIFIC US, INC | [Laneige PR Intern](https://job-boards.greenhouse.io/amorepacificusinc/jobs/4158316009) | New York, NY | $18 to $21/hour | 2026-11-04 |  |
 | AKS Internships | [2027 AKS Marketing Internship Program](https://job-boards.greenhouse.io/aks-internships/jobs/4395456009) | Tualatin, Oregon, United States; Vancouver, Washington, United States | $19 to $25/hour | 2026-11-04 |  |
-| Symphony Communication Services | [Intern, Customer Success](https://symphony.com/company/apply?gh_jid=8125850) | New York | $30/hour | 2026-11-04 |  |
-| Dynamic Catholic | [Internship - Email Marketing](https://jobs.lever.co/dynamiccatholic/09f21913-6fc3-461f-83d2-0e931f7e2495) | Erlanger, Kentucky |  | 2026-11-04 |  |

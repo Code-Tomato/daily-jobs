@@ -1,11 +1,15 @@
 # New grad and entry level: Civil, construction and environmental
 
-848 open, newest first (by the date the scraper first saw them), updated 2026-12-12. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+852 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Olsson | [Entry-Level Civil Engineer - Site Design](https://job-boards.greenhouse.io/olsson/jobs/5493753008) | Des Moines, IA |  | 2026-12-13 |  |
+| Olsson | [Entry-Level Civil Engineer - Site Design](https://job-boards.greenhouse.io/olsson/jobs/5447062008) | North Kansas City, MO; Overland Park, KS |  | 2026-12-13 |  |
+| Olsson | [Entry-Level Civil Engineer - Site Design](https://job-boards.greenhouse.io/olsson/jobs/5433174008) | Springfield, MO |  | 2026-12-13 |  |
+| Olsson | [Entry-level Civil Engineer - Site Design/Municipal](https://job-boards.greenhouse.io/olsson/jobs/4934474008) | Grand Island, NE; Kearney, NE; Lincoln, NE; Norfolk, NE; South Sioux C |  | 2026-12-13 |  |
 | Coffman Engineers, Inc. | [Civil Engineering Entry Level Engineer (0-1Years)](https://jobs.smartrecruiters.com/CoffmanEngineersInc/744000166756518-civil-engineering-entry-level-engineer-0-1years-) | Los Angeles, CA, us | $75,000 to $82,000 | 2026-12-12 |  |
 | AECOM | [Entry Level Environmental Scientist](https://jobs.smartrecruiters.com/AECOM2/744000166688689-entry-level-environmental-scientist) | Saint Louis, MO, us |  | 2026-12-12 | US citizens/persons only |
 | KPFF Consulting Engineers | [Entry Level Structural Engineer](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017409826-entry-level-structural-engineer) | Austin, TX, us |  | 2026-12-12 |  |
@@ -222,9 +226,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Bechtel | [CSA - Field Engineer (Early Career Hire)](https://jobs.bechtel.com/us/en/job/301050) | Portland, Texas, United States |  | 2026-11-12 |  |
 | Black & Veatch | [Graduate Engineer, Structural - Power - EDGE](https://careers.bv.com/job/Ann-Arbor-Graduate-Engineer%2C-Structural-Power-EDGE-MI-48103/1445370533/) | Ann Arbor, MI, US |  | 2026-11-12 |  |
 | Kiewit | [Estimator - Kiewit Building Group](https://kiewitcareers.kiewit.com/job/Federal-Way-Estimator-Kiewit-Building-Group-WA-98001/1449830800/) | Federal Way, WA, US | $95,000 to $99,000 | 2026-11-12 |  |
-| SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938191002?gh_jid=8938191002) | College Station, TX |  | 2026-11-12 | US citizens/persons only |
 | SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938178002?gh_jid=8938178002) | Cape Canaveral, FL |  | 2026-11-12 | US citizens/persons only |
 | SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938174002?gh_jid=8938174002) | Bastrop, TX |  | 2026-11-12 | US citizens/persons only |
+| SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938191002?gh_jid=8938191002) | College Station, TX |  | 2026-11-12 | US citizens/persons only |
 | SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938131002?gh_jid=8938131002) | Starbase, TX |  | 2026-11-12 | US citizens/persons only |
 | Zachry Group | [Engineer I Civil/Structural](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16439) | Downers Grove, IL, United States | $75,400 to $106,145 | 2026-11-12 | no visa sponsorship |
 | GeoStabilization International | [Traveling Heavy Civil Construction Technician – All Experience Levels](https://www.geostabilization.com/why-gsi/careers/?gh_jid=4287483009#geostabilization-jobs/4287483009/job) | Boise, ID | $20 to $32.69/hour | 2026-11-12 |  |
@@ -752,7 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ISG | [Graduate Engineer - Civil](https://isginc.pinpointhq.com/en/postings/e119148b-bb7b-49bf-a893-d38debd695bf) | Bloomington, Minnesota |  | 2026-11-04 |  |
 | ISG | [Graduate Engineer - Civil](https://isginc.pinpointhq.com/en/postings/b2c18fa2-b2e5-448c-87d9-70cbdec0f8f4) | Des Moines, Iowa |  | 2026-11-04 |  |
 | ISG | [Graduate Engineer - Civil](https://isginc.pinpointhq.com/en/postings/574485de-002b-45fc-882b-092fea985b59) | La Crosse, Wisconsin |  | 2026-11-04 |  |
-| ISG | [Graduate Engineer - Civil](https://isginc.pinpointhq.com/en/postings/f224e264-434a-48b0-8a24-5d52d46ab8d5) | Mankato, Minnesota |  | 2026-11-04 |  |
-| Trilon Group | [Field Civil Engineer](https://trilongroup.pinpointhq.com/en/postings/344b9942-6d23-49e6-8aa1-a5198b688c6a) | Salt Lake City, Utah |  | 2026-11-04 |  |
-| Trilon Group | [Transportation Project Engineer I/II](https://trilongroup.pinpointhq.com/en/postings/e4356d4d-9216-4685-aad0-8b673706c388) | St. Louis, Missouri |  | 2026-11-04 |  |
-| Trilon Group | [Construction Inspector](https://trilongroup.pinpointhq.com/en/postings/2674ae2b-2082-44bb-a796-25d23117d47f) | Blacksburg, Virginia |  | 2026-11-04 | no visa sponsorship |

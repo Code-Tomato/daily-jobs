@@ -1,11 +1,18 @@
 # New grad and entry level: Other
 
-7,219 open, newest first (by the date the scraper first saw them), updated 2026-12-12. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+7,222 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Prosperity Bank | [Teller (Full Time) - Seven Points](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=605899&lang=en_US) | SEVEN POINTS-CEDAR CREEK, Seven Points, TX, US |  | 2026-12-13 |  |
+| Prosperity Bank | [Teller (Part Time) - Lubbock, 86th St.](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=605816&lang=en_US) | 86TH-LUBBOCK, Lubbock, TX, US |  | 2026-12-13 |  |
+| Prosperity Bank | [Teller (Part Time) - Lubbock, Ave. Q](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=605834&lang=en_US) | AVE Q LUBBOCK, Lubbock, TX, US |  | 2026-12-13 |  |
+| Baylor Scott & White Health | [PA Surgery Operative PT Orthopedics](https://jobs.bswhealth.com/us/en/job/26020025) | Grapevine, Texas, United States |  | 2026-12-13 |  |
+| Expeditors | [Transcon Agent](https://jobs.smartrecruiters.com/Expeditors/744000166791714-transcon-agent) | Orlando, FL, us |  | 2026-12-13 |  |
+| Control Risks | [GSOC Specialist - Night Shift](https://apply.workable.com/j/B748B737A9) | Boston, Massachusetts, United States | $39/hour | 2026-12-13 |  |
+| Mint Source | [Email Deliverability Specialist](https://mintsource.bamboohr.com/careers/180) | Remote |  | 2026-12-13 |  |
 | Prosperity Bank | [Teller I (Full Time) - Palacios](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=605848&lang=en_US) | Palacios, Palacios, TX, US |  | 2026-12-12 |  |
 | Prosperity Bank | [Teller I (Full Time) - Gainesville](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=605847&lang=en_US) | Gainesville, Gainesville, TX, US |  | 2026-12-12 |  |
 | City of New York | [Parks Enforcement Patrol](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413131-parks-enforcement-patrol) | New York City, NY, us | $58,843 to $92,000 | 2026-12-12 |  |
@@ -42,9 +49,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Granite State Manufacturing | [Material Expediter](https://apply.workable.com/j/EB7A78F381) | Nashua, New Hampshire, United States |  | 2026-12-12 | US citizens/persons only |
 | Houston Methodist | [Imaging Representative - PRN](https://houstonmethodist.wd12.myworkdayjobs.com/GTI/job/HM-Texas-Medical-Center---Main-Tower/Imaging-Representative_JR-16419-1) | HM Texas Medical Center - Main Tower |  | 2026-12-12 |  |
 | JPMorgan Chase | [Transactions Specialist I - Insertion/Personalization](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814679) | Coppell, TX, United States |  | 2026-12-12 |  |
+| Madison Reed | [Colorist, Licensed Cosmetologist](https://app.careerpuck.com/job-board/madisonreedcolorbar/job/8476671?gh_jid=8476671) | Plano, TX | $35.50 to $37.50/hour | 2026-12-12 |  |
 | Madison Reed | [Colorist, Licensed Cosmetologist](https://app.careerpuck.com/job-board/madisonreedcolorbar/job/8476659?gh_jid=8476659) | Sugar Land, TX | $35.50 to $37.50/hour | 2026-12-12 |  |
 | Madison Reed | [Colorist, Licensed Cosmetologist](https://app.careerpuck.com/job-board/madisonreedcolorbar/job/8476707?gh_jid=8476707) | Southlake, TX | $35.50 to $37.50/hour | 2026-12-12 |  |
-| Madison Reed | [Colorist, Licensed Cosmetologist](https://app.careerpuck.com/job-board/madisonreedcolorbar/job/8476671?gh_jid=8476671) | Plano, TX | $35.50 to $37.50/hour | 2026-12-12 |  |
 | McWane, Inc. | [Tyler Union - Drill Utility - 1st Shift](https://jobs.smartrecruiters.com/McWaneInc/3743990017392986-tyler-union-drill-utility-1st-shift) | Anniston, AL, us |  | 2026-12-12 |  |
 | Muller, Inc. | [Foreman, Wet Utility](https://job-boards.greenhouse.io/mullerinc/jobs/8233214003) | Manassas, Virginia, United States |  | 2026-12-12 |  |
 | Nabors | [ALASKA ROUSTABOUT](https://jobs.nabors.com/en/sites/nabors-careers/job/1002089) | AK, United States |  | 2026-12-12 |  |
@@ -535,7 +542,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | PSI CRO | [Study Startup Specialist I](https://jobs.smartrecruiters.com/PSICRO/744000164642559-study-startup-specialist-i) | Remote, US, us |  | 2026-12-02 |  |
 | Regional Center of the East Bay | [Vendor Clerk](https://job-boards.greenhouse.io/regionalcenteroftheeastbay/jobs/5313276007) | San Leandro, CA | $58,411.60 to $86,300.76 | 2026-12-02 |  |
 | Republic Services | [Clerk for Truck Shop Fleet](https://jobs.republicservices.com/us/en/job/R-188973) | Kenedy, Texas, United States of America |  | 2026-12-02 |  |
-| Senior Resource Group, LLC | [LVN - The Village at Northridge](https://jobs.smartrecruiters.com/SeniorResourceGroupLLC/744000164600729-lvn-the-village-at-northridge) | Los Angeles, CA, us |  | 2026-12-02 |  |
 | Tonti Properties | [Make-Ready](https://tonti-properties.breezy.hr/p/218a9578f53b-make-ready) | Dallas, TX |  | 2026-12-02 |  |
 | UnitedHealth Group | [Hospice Chaplain](https://careers.unitedhealthgroup.com/job/conroe/hospice-chaplain/34088/104040221200) | Conroe, Texas | $56,280 to $84,420 | 2026-12-02 |  |
 | UnitedHealth Group | [Hospice Chaplain](https://careers.unitedhealthgroup.com/job/mobile/hospice-chaplain/34088/104040221088) | Mobile, Alabama | $50,920 to $76,380 | 2026-12-02 |  |
@@ -603,8 +609,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Harris Health | [Sup Sterile Process Tech I-PT (Ben Taub Hospital)](https://jobs.harrishealth.org/sup-sterile-process-tech-i-pt-ben-taub-hospital/job/523E2A3E3D1E411D8160E24D2BE23B42) | Houston, TX, US |  | 2026-12-01 |  |
 | iHeartMedia | [DJ Announcer](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/Sacramento-CA-River-Park/DJ-Announcer_Req39710-3) | Sacramento, CA (River Park) |  | 2026-12-01 |  |
 | Kent Companies | [Concrete Foreman](https://apply.workable.com/j/39607BE96F) | Fort Mill, South Carolina, United States |  | 2026-12-01 |  |
-| Madison Reed | [Colorist, Licensed Cosmetologist](https://app.careerpuck.com/job-board/madisonreedcolorbar/job/8403096?gh_jid=8403096) | Westport, CT | $38 to $40/hour | 2026-12-01 |  |
 | Madison Reed | [Colorist, Licensed Cosmetologist](https://app.careerpuck.com/job-board/madisonreedcolorbar/job/8400267?gh_jid=8400267) | Huntington Station, NY | $42 to $44/hour | 2026-12-01 |  |
+| Madison Reed | [Colorist, Licensed Cosmetologist](https://app.careerpuck.com/job-board/madisonreedcolorbar/job/8403096?gh_jid=8403096) | Westport, CT | $38 to $40/hour | 2026-12-01 |  |
 | Memorial Hermann | [Sterile Processing Tech I - TMC (FT)](https://jobs.memorialhermann.org/us/en/job/100187822) | Houston, Texas, United States of America |  | 2026-12-01 |  |
 | Nemera | [Quality Inspector (APU 3 D Novelia)](https://jobs.smartrecruiters.com/Nemera/744000164367489-quality-inspector-apu-3-d-novelia-) | Buffalo Grove, Illinois, us | $20 to $30/hour | 2026-12-01 |  |
 | Northwestern Memorial Healthcare | [Mammography Tech-Casual As Needed](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164371140-mammography-tech-casual-as-needed) | Winfield, IL, us |  | 2026-12-01 |  |
@@ -750,9 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | aeis llc | [Fab Shop Inspector](https://aeis.bamboohr.com/careers/211) | NY, New York, United States | $50 to $55/hour | 2026-11-24 | no visa sponsorship |
 | BAYADA Home Health Care | [Direct Care Worker](https://jobs.bayada.com/en/jobs?gh_jid=8958780002) | Bunnell, FL 32110 / 29.456005614 / -81.295492967 | $16 to $18/hour | 2026-11-24 |  |
 | CommonSpirit Health (St. Luke's Health) | [Multi-Modality Tech](https://www.commonspirit.careers/job/west-jordan/multi-modality-tech/35300/103695431184) | West Jordan, UT |  | 2026-11-24 |  |
-| Community Resources for Justice | [Employment Placement Specialist](https://ats.rippling.com/crjcareers/jobs/cfe98cf1-68a7-43eb-b1c7-ad202758469e) | Manchester, NH | $20/hour | 2026-11-24 |  |
-| CVS Health | [Medicare Service Advocate](https://jobs.cvshealth.com/us/en/job/R1106475) | Work at Home, Arizona, United States | $17 to $31.30/hour | 2026-11-24 |  |
-| Destination | [Remote Travel Advisor / Entry Level](https://jobs.lever.co/destinationknot/22a388a4-1e88-49a3-8d38-d51a967358b2) | Maryland (remote) |  | 2026-11-24 |  |
-| East West Hospitality | [Front Desk Agent - Solaris Residences](https://ats.rippling.com/east-west-hospitality/jobs/f5e91d30-d8c3-4fc2-a05c-90eaa68ce492) | Vail, CO | $24/hour | 2026-11-24 |  |
-| Elevance Health | [Overnight Resource & Referral Specialist](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/MA-BOSTON-200-STATE-ST/Overnight-Resource---Referral-Specialist_JR213583) | MA-BOSTON, 200 STATE ST | $24.27 to $41.60/hour | 2026-11-24 |  |
-| Elevance Health | [Outreach Specialist (US)](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/FL-SARASOTA-2824-UNIVERSITY-PKWY/Outreach-Specialist--US-_JR206247) | FL-SARASOTA, 2824 UNIVERSITY PKWY, |  | 2026-11-24 |  |

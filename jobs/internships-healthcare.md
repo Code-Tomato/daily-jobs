@@ -1,11 +1,12 @@
 # Internships and co-ops: Healthcare
 
-3,179 open, newest first (by the date the scraper first saw them), updated 2026-12-12. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,180 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Daimler Truck North America | [Health & Safety Intern](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Portland-OR-US/Health---Safety-Intern_DT-20194) · Summer 2027 | Portland, OR US | $21 to $29/hour | 2026-12-13 |  |
 | Constellation Energy | [2027 Summer Commercial Transactions Intern (Baltimore, MD)](https://jobs.constellationenergy.com/careers-home/jobs/139497) · Summer 2027 | Baltimore, Maryland |  | 2026-12-12 |  |
 | Munson Healthcare | [Medical Assistant Apprenticeship - Cadillac Family Practice](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017400056-medical-assistant-apprenticeship-cadillac-family-practice) | Cadillac, Michigan, us | $17.01 to $17.26/hour | 2026-12-12 |  |
 | Northwestern Memorial Healthcare | [Pre-Psychology Undergraduate Intern Program - Summer 2027](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166676280-pre-psychology-undergraduate-intern-program-summer-2027) · Summer 2027 | Chicago, IL, us |  | 2026-12-12 |  |
@@ -755,4 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105642) | 15800 87TH ST NE, Otsego, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105592) | 3066 STATE RT. 160, Gallipolis, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105720) | 4961 ROBERTS ROAD, Hilliard, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105708) | 3883 PARK MILL RUN DRIVE, Hilliard, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
