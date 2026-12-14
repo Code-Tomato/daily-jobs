@@ -1,11 +1,12 @@
 # Internships and co-ops: HR, legal and policy
 
-532 open, newest first (by the date the scraper first saw them), updated 2026-12-13.
+532 open, newest first (by the date the scraper first saw them), updated 2026-12-14.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Evolv Technologies Inc. | [Human Resources Intern (Summer 27')](https://apply.workable.com/j/AD9099E741) · Summer 2027 | Waltham, Massachusetts, United States | $20 to $27/hour | 2026-12-14 |  |
 | Climate First Bank | [People Attraction and People Team Intern](https://job-boards.greenhouse.io/climatefirstbank/jobs/4547485009) | United States - Remote |  | 2026-12-11 |  |
 | Kroger | [Summer 2027 Facility Engineering Intern - King Soopers](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/261527) · Summer 2027 | Denver, CO, United States |  | 2026-12-11 |  |
 | Profound Research | [Talent Community - Join our Talent Community for Entry Level & Internships Remote Opportunties](https://jobs.lever.co/profoundresearch/c35b9c18-1382-4d84-9166-85749619ce8e) | Remote |  | 2026-12-11 |  |
@@ -340,7 +341,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Lawyers Alliance for New York | [Summer Legal Internships](https://LawyersAllianceForNewYork.bamboohr.com/careers/28) · Summer | New York, New York, United States |  | 2026-11-04 |  |
 | RF-SMART | [Human Resource Intern - Summer 2027](https://job-boards.greenhouse.io/rfsmart/jobs/5433175008) · Summer 2027 | Jacksonville, Florida, United States | $20/hour | 2026-11-04 | no visa sponsorship |
 | Astra | [2026 Winter/Spring Intern (Dec-Apr)](https://ats.rippling.com/astra/jobs/836e5e96-ea87-45bd-a10e-aae78b14632f) · Winter 2026 | Alameda, CA | $22/hour | 2026-11-04 | US citizens/persons only |
-| OTTO Engineering | [Human Resources Intern - Summer 2027](https://otto-engineering-inc.breezy.hr/p/18b52a1c8c66-human-resources-intern-summer-2027) · Summer 2027 | Carpentersville, IL | $16/hour | 2026-11-04 | no visa sponsorship |
+| OTTO Engineering | [Human Resources Intern - Summer 2027](https://otto-engineering-inc.breezy.hr/p/18b52a1c8c66-human-resources-intern-summer-2027) · Summer 2027 | Carpentersville, IL | $18/hour | 2026-11-04 | no visa sponsorship |
 | Katapult Network | [Recruiting Specialist Intern (Summer 2027)](https://katapult.breezy.hr/p/4099629916a1-recruiting-specialist-intern-summer-2027) · Summer 2027 | Bloomington, MN |  | 2026-11-04 |  |
 | ACLU - Internships | [Summer 2027 Legal Intern, Capital Punishment Project](https://job-boards.greenhouse.io/acluinternships/jobs/8843536002) · Summer 2027 | Hybrid-Durham, North Carolina | $24/hour | 2026-11-04 |  |
 | ACLU - Internships | [Summer 2027 Legal Intern, Disability Rights Program](https://job-boards.greenhouse.io/acluinternships/jobs/8846199002) · Summer 2027 | Remote/Hybrid-Washington D.C. or San Francisco CA | $24/hour | 2026-11-04 |  |
@@ -364,7 +365,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | The Lockwood Group, LLC | [HR Intern](https://job-boards.greenhouse.io/lockwood/jobs/5246227007) | Stamford, CT |  | 2026-11-04 |  |
 | ACLU of Northern California | [Summer 2027 Criminal Law & Immigration Project Internship](https://job-boards.greenhouse.io/aclunc/jobs/8822361002) · Summer 2027 | San Francisco, CA |  | 2026-11-04 |  |
 | Think Academy US | [Recruiting Intern](https://job-boards.greenhouse.io/thinkacademyus/jobs/7997492003) | Remote | $24 to $28/hour | 2026-11-04 |  |
-| CEO Lawyer | [Legal Interns Summer 2027](https://ats.rippling.com/ceo-lawyer/jobs/45a4d13f-6e12-4d5c-a457-ac8aa774aecb) · Summer 2027 | AR |  | 2026-11-04 |  |
+| CEO Lawyer | [Legal Interns Summer 2027](https://ats.rippling.com/ceo-lawyer/jobs/45a4d13f-6e12-4d5c-a457-ac8aa774aecb) · Summer 2027 | MO |  | 2026-11-04 |  |
 | Veeam Software | [Policy Engineering Intern- Summer 2027](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955482101) · Summer 2027 | San Jose, CA, USA | $40 to $50/hour | 2026-11-04 |  |
 | Xcimer Energy | [Summer 2027 Internship - Physics](https://jobs.lever.co/xcimer/27e40b7a-0008-42e6-b43f-200d727f9b49) · Summer 2027 | Denver, CO |  | 2026-11-04 | US citizens/persons only |
 | Langan Engineering & Environmental Services | [Intern/Co-op – Environmental Permitting & Compliance (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393453009) · Summer 2027 | Houston, TX |  | 2026-11-04 |  |
@@ -378,14 +379,13 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Pixi Beauty | [HR Intern - US](https://pixiandpop.bamboohr.com/careers/199) | Los Angeles, California, United States |  | 2026-11-04 |  |
 | Americans United for Separation of Church & State | [Fall/Spring Constitutional Litigation Internships](https://americansunited.bamboohr.com/careers/85) · Fall | Washington, District of Columbia, United States (Remote) |  | 2026-11-04 |  |
 | Lawyers Alliance for New York | [School Year Legal Internship](https://LawyersAllianceForNewYork.bamboohr.com/careers/25) | New York, New York, United States |  | 2026-11-04 |  |
-| Our Childrens Trust | [2027 Spring Government Affairs Climate Intern](https://oct.bamboohr.com/careers/104) · Spring 2027 | Washington, District of Columbia, United States (Remote) |  | 2026-11-04 |  |
 | Prophet | [Talent Acquisition Intern](https://job-boards.greenhouse.io/prophet/jobs/4702324005) · Winter 2026 | New York | $27/hour | 2026-11-04 |  |
 | AgHeritage FCS | [2027 Internship Program](https://agheritagefcs.bamboohr.com/careers/125) | Little Rock, Arkansas, United States |  | 2026-11-04 |  |
 | AMOREPACIFIC US, INC | [Talent Acquisition Intern](https://job-boards.greenhouse.io/amorepacificusinc/jobs/4244501009) | New York, NY (hybrid) | $18 to $21/hour | 2026-11-04 |  |
 | The Boring Company | [Recruiting Intern (Fall 2026)](https://jobs.gem.com/the-boring-company/am9icG9zdDoghSGvVWOUKQZx4Zz-DLji) · Fall 2026 | Bastrop, TX |  | 2026-11-04 |  |
 | Brock, Schechter & Polakoff, LLP | [Summer Semester Internship](https://bspcpa.bamboohr.com/careers/45) · Summer | Buffalo, New York, United States | $25/hour | 2026-11-04 |  |
 | Brock, Schechter & Polakoff, LLP | [Spring Semester Internship](https://bspcpa.bamboohr.com/careers/46) · Spring | Buffalo, New York, United States | $25/hour | 2026-11-04 |  |
-| Smartland | [Plumber Apprentice – $21/HR](https://smartland.bamboohr.com/careers/85) | Eastlake, Ohio, United States | $21/hour | 2026-11-04 |  |
+| Smartland | [Plumber Apprentice – $21/hr / Paid On-the-Job Training](https://smartland.bamboohr.com/careers/85) | Eastlake, Ohio, United States | $21/hour | 2026-11-04 |  |
 | Elloe AI | [Technical Product Intern (Compliance x LLM Ops)](https://jobs.gem.com/elloe-ai/am9icG9zdDoX4tv5_RtRIxrZIRIpYkld) | Austin, Texas (remote) |  | 2026-11-04 |  |
 | Checkbook | [Checkbook Internship Talent Pool](https://job-boards.greenhouse.io/checkbook/jobs/4747061007) | San Mateo, CA |  | 2026-11-04 |  |
 | ACLU of New Jersey | [Summer Legal Intern- ACLU-NJ](https://job-boards.greenhouse.io/aclunj/jobs/4179166008) · Summer 2025 | Newark, NJ |  | 2026-11-04 |  |

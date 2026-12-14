@@ -1,11 +1,13 @@
 # Internships and co-ops: Design and creative
 
-184 open, newest first (by the date the scraper first saw them), updated 2026-12-13.
+185 open, newest first (by the date the scraper first saw them), updated 2026-12-14.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Eight Sleep | [Creative Producer Intern 2027 (New York)](https://jobs.ashbyhq.com/eightsleep/27512baf-ad6f-4ad4-87e8-53e32e877d6a) | New York City |  | 2026-12-14 |  |
+| Hyundai Motor America | [HDC - Visualization Design Intern (Internship - Summer 2027)](https://careers-americas.hyundai.com/hatci/job/Irvine-HDC-Visualization-Design-Intern-%28Internship-Summer-2027%29-CA-92618/1458248700/) · Summer 2027 | Irvine, CA, US | $34 to $36/hour | 2026-12-14 |  |
 | Activision | [Activision 2027 Summer Internships - UI/UX Tech Design](https://careers.activision.com/us/en/job/R028072) · Summer 2027 | Middleton, Wisconsin, United States of America | $20 to $50/hour | 2026-12-12 |  |
 | Formlabs | [Industrial Design Intern (Summer 2027)](https://careers.formlabs.com/job/8474744/apply/?gh_jid=8474744) · Summer 2027 | Somerville, MA |  | 2026-12-12 |  |
 | Microsoft | [UX Research INTERN](https://apply.careers.microsoft.com/careers/job/1970393557114188) | Redmond, WA, US |  | 2026-12-12 |  |
@@ -46,7 +48,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Ogilvy | [2027 Ogilvy Creative Summer Internship](https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005) · Summer | Chicago, United States | $20 to $25/hour | 2026-11-24 |  |
 | Ogilvy | [2027 Ogilvy Creative Summer Internship](https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005) · Summer | New York, New York | $20 to $25/hour | 2026-11-24 |  |
 | Trinidad Benham | [Intern - UI/UX Design Intern](https://trinidadbenham.pinpointhq.com/en/postings/ad797849-e0b7-402a-b3d5-816383ffcfe0) | Greenwood Village, Colorado (hybrid) |  | 2026-11-24 |  |
-| Feyen Zylstra | [Digital Media Intern (Video Focus)](https://fz.bamboohr.com/careers/259) · Summer 2027 | Grand Rapids, Michigan, United States |  | 2026-11-21 |  |
+| Feyen Zylstra | [Digital Media Intern (Videography Focus)](https://fz.bamboohr.com/careers/259) · Summer 2027 | Grand Rapids, Michigan, United States |  | 2026-11-21 |  |
 | Phillips Auctioneers LLC | [Spring Photographs Internship](https://phillipsauctioneers.bamboohr.com/careers/601) · Spring | New York, New York, United States | $17.50/hour | 2026-11-21 |  |
 | Blizzard Entertainment | [Blizzard 2027 Summer Internships - Game Design (Card Design)](https://careers.blizzard.com/global/en/job/R028379) · Summer 2027 | Irvine, California, United States of America | $20 to $50/hour | 2026-11-20 |  |
 | Adobe | [2027 Intern - Video Production](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Video-Production_R173409) | San Francisco | $25 to $30/hour | 2026-11-20 |  |
@@ -126,7 +128,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | DLR Group | [Audiovisual Systems Design Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5441252008) · Summer 2027 | Cleveland, Ohio, United States; Los Angeles, California, United States | $20 to $26/hour | 2026-11-04 | no visa sponsorship |
 | National Life Insurance Company | [Graphic Design Intern – Summer 2027](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4404976009) · Summer 2027 | Addison, TX; Montpelier, VT | $19 to $28/hour | 2026-11-04 | no visa sponsorship |
 | Timmons Group | [Landscape Designer Internship - Summer 2027](https://jobs.smartrecruiters.com/TimmonsGroup1/744000148861879-landscape-designer-internship-summer-2027) · Summer 2027 | Charlottesville, VA, us | $25/hour | 2026-11-04 |  |
-| Timmons Group | [Landscape Designer Internship - Summer 2027](https://jobs.smartrecruiters.com/TimmonsGroup1/744000148861399-landscape-designer-internship-summer-2027) · Summer 2027 | Richmond, VA, us | $25/hour | 2026-11-04 |  |
 | Force Factor | [Summer 2027 Digital Graphic Design Intern](https://forcefactor.com/pages/job-openings?gh_jid=6165087004) · Summer 2027 | Boston, MA or Bentonville, AR |  | 2026-11-04 |  |
 | Dynamic Catholic | [Internship - Videographer](https://jobs.lever.co/dynamiccatholic/ccbc8f9a-ea32-477a-ab54-6901c7ad7ca2) | Erlanger, Kentucky |  | 2026-11-04 |  |
 | DMS International | [UI/UX Design Intern](https://dms-international.breezy.hr/p/01e49142535e-ui-ux-design-intern) | Silver Spring, MD |  | 2026-11-04 |  |

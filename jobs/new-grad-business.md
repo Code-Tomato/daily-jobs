@@ -1,11 +1,25 @@
 # New grad and entry level: Business, consulting and operations
 
-11,358 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+11,121 open, newest first (by the date the scraper first saw them), updated 2026-12-14. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Blp Digital | [Founding People and Associate Manager](https://jobs.ashbyhq.com/blp-digital/04a505af-2e15-41ab-a5c9-3e48057f50cc) | Boston |  | 2026-12-14 |  |
+| Navan | [Specialist, Expense Operations](https://navan.com/careers/openings?gh_jid=8465525) | Delhi, IN |  | 2026-12-14 |  |
+| Texas Children's Hospital | [Front Office Specialist I - TCP Kingwood](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429554) | Kingwood, TX, United States |  | 2026-12-14 |  |
+| UT Health San Antonio | [Public Safety Officer (Entry Level)](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8685) | San Antonio, TX, United States |  | 2026-12-14 |  |
+| Verizon | [Retail Sales Associate Spanish Bilingual](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/710-N-University-Dr-Coral-Springs-Florida/Retail-Sales-Associate-Spanish-Bilingual_R-1104890-1) | 710 N University Dr, Coral Springs, Florida | $16 to $21/hour | 2026-12-14 |  |
+| Verizon | [Retail Sales Associate Spanish Bilingual](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/18707-Biscayne-Blvd-Aventura-Florida/Retail-Sales-Associate-Spanish-Bilingual_R-1104889-1) | 18707 Biscayne Blvd, Aventura, Florida | $16 to $21/hour | 2026-12-14 |  |
+| Alphabe Insight Inc | [Sales Executive Trainee](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000166830869-sales-executive-trainee) | Cincinnati, OH, us | $53,000 to $59,000 | 2026-12-14 |  |
+| Alphabe Insight Inc | [Management Trainee](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000166830539-management-trainee) | Cincinnati, OH, us | $60,000 to $66,000 | 2026-12-14 |  |
+| Alphabe Insight Inc | [Leadership Development Trainee](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000166827619-leadership-development-trainee) | San Antonio, TX, us | $51,000 to $57,000 | 2026-12-14 |  |
+| Alphabe Insight Inc | [Leadership Development Trainee](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000166826919-leadership-development-trainee) | San Antonio, TX, us | $51,000 to $57,000 | 2026-12-14 |  |
+| Baylor Scott & White Health | [Supply Chain Management Inventory Control Manager](https://jobs.bswhealth.com/us/en/job/26022248) | Fort Worth, Texas, United States |  | 2026-12-14 |  |
+| EliseAI | [GTM Strategy and Operations Associate / Housing](https://jobs.ashbyhq.com/EliseAI/bec3a7d9-3ee0-4fdf-8918-81f7a36f08b9) | New York City | $110,000 to $140,000 | 2026-12-14 |  |
+| Unum | [Professional Development Program Associate](https://unum.wd1.myworkdayjobs.com/External/job/Chattanooga-Tennessee-USA/Professional-Development-Program-Associate_836142) | Chattanooga, Tennessee, USA | $63,500 to $120,000 | 2026-12-14 |  |
+| Wander | [Associate GTM Engineer](https://ats.rippling.com/wander/jobs/5767a4c2-2223-4e9c-980a-57e38a90c965) | Austin, TX |  | 2026-12-14 |  |
 | DREAM | [Fundraising Operations Coordinator](https://jobs.lever.co/wearedream/399a645a-96ce-4ebd-86fa-2197cdab2cf8) | New York, NY - Multi-Site | $66,500 to $75,000 | 2026-12-13 |  |
 | Balfour & Company | [Trainee Photographers and Assistants](https://balfour.bamboohr.com/careers/496) | Omaha, Nebraska, United States (Remote) |  | 2026-12-13 |  |
 | Balfour & Company | [Trainee Photographers and Assistants](https://balfour.bamboohr.com/careers/497) | Colorado Springs, Colorado, United States (Remote) |  | 2026-12-13 |  |
@@ -90,11 +104,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Dexterra | [Janitor - Rotational Schedule](https://jobs.smartrecruiters.com/Dexterra/744000166729319-janitor-rotational-schedule) | Fort Worth, TX, us |  | 2026-12-12 |  |
 | Dexterra | [Janitor - Rotational Schedule](https://jobs.smartrecruiters.com/Dexterra/744000166728257-janitor-rotational-schedule) | Dallas, TX, us |  | 2026-12-12 |  |
 | Dexterra | [Janitor - Rotational Schedule](https://jobs.smartrecruiters.com/Dexterra/744000166727050-janitor-rotational-schedule) | Addison, TX, us |  | 2026-12-12 |  |
-| DigitalOcean | [Associate Cloud Support Engineer](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351045) | San Francisco (remote) | $29 to $37/hour | 2026-12-12 |  |
+| DigitalOcean | [Associate Cloud Support Engineer](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351048) | Denver (remote) | $29 to $37/hour | 2026-12-12 |  |
 | DigitalOcean | [Associate Cloud Support Engineer](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351047) | Boston (remote) | $29 to $37/hour | 2026-12-12 |  |
 | DigitalOcean | [Associate Cloud Support Engineer](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351049) | Seattle (hybrid) | $29 to $37/hour | 2026-12-12 |  |
-| DigitalOcean | [Associate Cloud Support Engineer](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351048) | Denver (remote) | $29 to $37/hour | 2026-12-12 |  |
 | DigitalOcean | [Associate Cloud Support Engineer](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351046) | Austin (remote) | $29 to $37/hour | 2026-12-12 |  |
+| DigitalOcean | [Associate Cloud Support Engineer](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351045) | San Francisco (remote) | $29 to $37/hour | 2026-12-12 |  |
 | Dungarvin | [Supportive Housing Case Manager / ** Up to $1500 Retention Bonus **](https://jobs.smartrecruiters.com/Dungarvin/744000166746970-supportive-housing-case-manager-up-to-1500-retention-bonus-) | Tacoma, WA, us |  | 2026-12-12 |  |
 | EōS Fitness | [Personal Training Manager - NEW Gym Opening!](https://job-boards.greenhouse.io/eosfitness/jobs/4548259009) | Grand Prairie, Texas, United States | $60,000 | 2026-12-12 |  |
 | Eataly North America | [Warehouse Associate](https://jobs.smartrecruiters.com/Eataly/744000166682609-warehouse-associate) | Aventura, FL, us |  | 2026-12-12 |  |
@@ -181,7 +195,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000166710861-restaurant-zone-manager) | Thousand Oaks, CA, us |  | 2026-12-12 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000166688442-restaurant-manager) | Sugar Land, TX, us |  | 2026-12-12 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000166660209-restaurant-manager) | San Antonio, TX, us |  | 2026-12-12 |  |
-| Ramboll | [Associate Consultant, Impact Assessment/Biodiversity/Ecology](https://jobs.smartrecruiters.com/Ramboll3/744000166735369-associate-consultant-impact-assessment-biodiversity-ecology) | Los Angeles, California, us | $58,416 to $100,167 | 2026-12-12 |  |
 | Ramboll | [Associate Consultant, Air Quality](https://jobs.smartrecruiters.com/Ramboll3/744000166713090-associate-consultant-air-quality) | Dublin, Ohio, us | $58,416 to $73,020 | 2026-12-12 |  |
 | REXEL | [Pipe Yard Associate](https://jobs.smartrecruiters.com/REXEL1/744000166740489-pipe-yard-associate) | Norcross, GA, us |  | 2026-12-12 |  |
 | REXEL | [2027 Sales & Operations Development Program (Starting June 2027)](https://jobs.smartrecruiters.com/REXEL1/744000166701018-2027-sales-operations-development-program-starting-june-2027-) | Denver, CO, us | $26.44 to $30/hour | 2026-12-12 |  |
@@ -252,7 +265,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | City of New York | [Supervising Assistant District Attorney (Day)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389591-supervising-assistant-district-attorney-day-) | New York City, NY, us |  | 2026-12-11 | US citizens/persons only |
 | City of New York | [Investigative Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389896-investigative-analyst) | New York City, NY, us |  | 2026-12-11 |  |
 | City of New York | [Bureau of Bridges-PAR Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389626-bureau-of-bridges-par-analyst) | New York City, NY, us |  | 2026-12-11 |  |
-| City of New York | [Clerical Associate](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389486-clerical-associate) | New York City, NY, us |  | 2026-12-11 |  |
 | City of New York | [Borough Planner](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389346-borough-planner) | New York City, NY, us |  | 2026-12-11 |  |
 | Jobgether | [Enterprise East Early Career Territory Manager](https://jobs.lever.co/jobgether/d60bb8c1-338d-4de2-b90d-66ebdfa8bc3d) | US | $125,000 to $294,000 | 2026-12-11 |  |
 | Quintairos, Prieto, Wood & Boyer, P.A. | [Legal Assistant](https://ats.rippling.com/qpwblaw/jobs/58369a82-18e9-46fb-9c33-7897dc007c5c) | Pensacola, FL |  | 2026-12-11 |  |
@@ -355,7 +367,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Dexterra | [Housekeeper - Rotational Schedule](https://jobs.smartrecruiters.com/Dexterra/744000166492359-housekeeper-rotational-schedule) | Midland, TX, us |  | 2026-12-11 |  |
 | Dexterra | [Housekeeper - Rotational Schedule](https://jobs.smartrecruiters.com/Dexterra/744000166489666-housekeeper-rotational-schedule) | Dallas, TX, us |  | 2026-12-11 |  |
 | Drata | [GTM Engineer](https://jobs.ashbyhq.com/drata/21436d34-e51b-41e4-b249-e6491465e34e) | Hybrid - San Francisco | $150,000 to $175,000 | 2026-12-11 |  |
-| Dungarvin | [Supportive Housing Case Manager / ** Up to $1500 Retention Bonus **](https://jobs.smartrecruiters.com/Dungarvin/744000166542819-supportive-housing-case-manager-up-to-1500-retention-bonus-) | Tacoma, WA, us |  | 2026-12-11 |  |
 | Eating Recovery Center | [Float Program Coordinator](https://job-boards.greenhouse.io/erc8585757pathlight53t353/jobs/4547030009) | WA-Seattle Nordstrom | $22.40 to $31/hour | 2026-12-11 |  |
 | Eating Recovery Center | [Program Coordinator Fri-Sun dayshift](https://job-boards.greenhouse.io/erc8585757pathlight53t353/jobs/4546909009) | WA-Seattle Nordstrom | $22.40 to $31/hour | 2026-12-11 |  |
 | Emerson (NI) | [Marketing Strategic Planner - MBA Leadership Program Class of 2027](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010844) | St. Louis, MO, United States |  | 2026-12-11 |  |
@@ -387,7 +398,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Monster Energy | [Administrative Assistant](https://job-boards.greenhouse.io/monsterenergy/jobs/4531673009) | USA - Rogers, AR | $18 to $25/hour | 2026-12-11 |  |
 | NBCUniversal | [Program Coordinator, Dateline (contract)](https://jobs.smartrecruiters.com/NBCUniversal3/744000166527534-program-coordinator-dateline-contract-) | New York, NEW YORK, us | $26 to $31/hour | 2026-12-11 |  |
 | NextEra Energy | [Business Analyst I, Power Generation Division](https://jobs.nexteraenergy.com/job/Palm-Beach-Gardens-Business-Analyst-I%2C-Power-Generation-Division-FL-33410/1457759300/) | Palm Beach Gardens, FL, US |  | 2026-12-11 |  |
-| NielsenIQ | [Insights Analyst](https://jobs.smartrecruiters.com/NielsenIQ/744000166501970-insights-analyst) | Ohio, OH, us | $58,100 to $65,000 | 2026-12-11 |  |
 | Nordstrom | [Asset Protection - Coordinator - International Plaza](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Tampa-FL/Asset-Protection---Coordinator---International-Plaza_R-902946) | Tampa, FL | $19.60 to $20.40/hour | 2026-12-11 |  |
 | Olympus Property | [Leasing Consultant - The Springs at Georgetown](https://job-boards.greenhouse.io/olympusproperty/jobs/8232064003) | Houston, TX |  | 2026-12-11 |  |
 | Olympus Property | [Leasing Consultant - The Springs at Georgetown](https://job-boards.greenhouse.io/olympusproperty/jobs/8232068003) | Houston, TX |  | 2026-12-11 |  |
@@ -484,8 +494,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Charter Communications | [Advertising Account Executive](https://jobs.spectrum.com/job/gainesville/advertising-account-executive/4673/104404716784) | Gainesville, Florida |  | 2026-12-10 | no visa sponsorship |
 | Charter Communications | [Advertising Account Executive](https://jobs.spectrum.com/job/nags-head/advertising-account-executive/4673/104404718160) | Nags Head, North Carolina |  | 2026-12-10 | no visa sponsorship |
 | City of New York | [Special Projects Planner](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017362436-special-projects-planner) | New York City, NY, us |  | 2026-12-10 |  |
-| City of New York | [Bureau of Bridges-PAR Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017362356-bureau-of-bridges-par-analyst) | New York City, NY, us |  | 2026-12-10 |  |
-| City of New York | [Clerical Associate - 4](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017361876-clerical-associate-4) | New York City, NY, us |  | 2026-12-10 |  |
 | Ericsson | [Buyer entry level](https://jobs.ericsson.com/careers/job/563121777518037) | Lewisville, TX, US |  | 2026-12-10 | no visa sponsorship |
 | ICF | [HR Technology Consultant](https://careers.icf.com/us/en/job/R2604073) | Reston, Virginia, United States of America | $67,355 to $114,503 | 2026-12-10 | no visa sponsorship |
 | Lucas Museum of Narrative Art | [People & Culture Coordinator](https://jobs.lever.co/lucasmuseum/b9608f90-2c64-4d17-9b17-fff9e20b6eac) | Los Angeles |  | 2026-12-10 |  |
@@ -509,7 +517,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Array Behavioral Care | [Full-Time Temporary Access Center Representative](https://jobs.ashbyhq.com/array-behavioral-care/875a2d60-ae19-43be-96cf-d374967c3a01) | Nationwide Remote | $18/hour | 2026-12-10 |  |
 | Aspen Skiing Company | [Procurement Coordinator](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000166280949-procurement-coordinator) | Denver, CO, us | $24.50 to $29/hour | 2026-12-10 |  |
 | AssetWatch, Inc. | [Business Development Representative](https://job-boards.greenhouse.io/assetwatch/jobs/4761439005) | United States (remote) | $100,000 to $130,000 | 2026-12-10 |  |
-| Avery Dennison | [Retail Media Analyst](https://jobs.smartrecruiters.com/AveryDennison/744000166223999-retail-media-analyst) | Remote, REMOTE, us | $69,825 to $104,272 | 2026-12-10 | no visa sponsorship |
 | Aviation Institute of Maintenance | [Career Success Coordinator](https://job-boards.greenhouse.io/aviationinstituteofmaintenance/jobs/5506599008) | Chicago, IL | $29/hour | 2026-12-10 |  |
 | Baylor Scott & White Health | [Supply Chain Services Tech I - Part-time](https://jobs.bswhealth.com/us/en/job/26021993) | Pflugerville, Texas, United States |  | 2026-12-10 |  |
 | Baylor Scott & White Health | [Supply Chain Services Tech I](https://jobs.bswhealth.com/us/en/job/26021953) | Dallas, Texas, United States |  | 2026-12-10 |  |
@@ -521,7 +528,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Capital One | [Part Time Branch Ambassador - Rego Park](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Rego-Park-NY/Part-Time-Branch-Ambassador---Rego-Park_R1007289-1) | Rego Park, NY |  | 2026-12-10 | no visa sponsorship |
 | Capital One | [Part Time Branch Ambassador - Southampton](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Southampton-NY/Part-Time-Branch-Ambassador---Southampton_R1006982-1) | Southampton, NY |  | 2026-12-10 | no visa sponsorship |
 | Capital One | [Full Time Branch Ambassador - East Meadow](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/East-Meadow-NY/Full-Time-Branch-Ambassador---East-Meadow_R1007293-1) | East Meadow, NY |  | 2026-12-10 | no visa sponsorship |
-| Carlisle | [Material Analyst I](https://jobs.smartrecruiters.com/Carlisle/3743990017336567-material-analyst-i-) | Remote, U.S.A, us |  | 2026-12-10 |  |
 | Cedars-Sinai | [Case Management Assistant, Part-time -Case Management, 8:00 am - 4:30 pm](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22414) | Los Angeles, CA, United States |  | 2026-12-10 |  |
 | Charter Communications | [Advertising Account Executive](https://jobs.spectrum.com/job/cary/advertising-account-executive/4673/104404718480) | Cary, North Carolina |  | 2026-12-10 | no visa sponsorship |
 | Charter Communications | [Advertising Account Executive](https://jobs.spectrum.com/job/duluth/advertising-account-executive/4673/104396651872) | Duluth, Minnesota | $27,500 to $41,250 | 2026-12-10 | no visa sponsorship |
@@ -594,7 +600,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Guidant Financial | [Retirement Plan Operation Specialist](https://apply.workable.com/j/CB518D116E) | Ann Arbor, Michigan, United States (remote) | $23.55/hour | 2026-12-10 |  |
 | Halliburton | [Operator Assistant Trainee - Wireline & Perforating](https://careers.halliburton.com/job/new-iberia/operator-assistant-trainee-wireline-and-perforating/543/104388926560) | New Iberia, LA |  | 2026-12-10 |  |
 | HealthVerity | [Associate Account Executive, Commercial Accounts](https://healthverity.com/careers/jobs/?gh_jid=5507414008) | Remote |  | 2026-12-10 |  |
-| Henry Ford Health | [Administrative Secretary](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017351426-administrative-secretary) | Clinton Township, MI, us |  | 2026-12-10 |  |
 | Hilltop Holdings | [Operations Specialist](https://ejlu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/HilltopHoldingsAllJobs/job/32323) | Dallas, TX, United States |  | 2026-12-10 |  |
 | Ilisagvik College | [Administrative Assistant to IT](https://ilisagvik.bamboohr.com/careers/365) | Utqiaġvik, Alaska, United States |  | 2026-12-10 |  |
 | IVX Health | [Front Desk Coordinator](https://job-boards.greenhouse.io/ivxhealth/jobs/4531388009) | Bellaire, Texas, United States |  | 2026-12-10 |  |
@@ -611,8 +616,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Nom Nom | [Inventory Associate](https://boards.greenhouse.io/nomnom/jobs/4732979007?gh_jid=4732979007) | Nashville, Tennessee | $20/hour | 2026-12-10 |  |
 | North Wind Group | [Marine Mammals Systems Assistant I 04294 LBYD Federal](https://north-wind-group.breezy.hr/p/afdf94ad74a0-marine-mammals-systems-assistant-i-04294-lbyd-federal) | KINGS BAY, GA |  | 2026-12-10 | US citizens/persons only, clearance |
 | Northwestern Memorial Healthcare | [Tech Support Analyst Associate](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166322189-tech-support-analyst-associate-) | Grayslake, IL, us |  | 2026-12-10 |  |
-| Northwestern Memorial Healthcare | [Tech Support Analyst Associate](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166322059--tech-support-analyst-associate-) | Grayslake, IL, us |  | 2026-12-10 |  |
-| Northwestern Memorial Healthcare | [Tech Support Analyst Associate](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166306427--tech-support-analyst-associate-) | Grayslake, IL, us |  | 2026-12-10 |  |
 | Olympus Property | [Leasing Consultant - (Future Growth) - Broomfield, CO](https://job-boards.greenhouse.io/olympusproperty/jobs/8230208003) | Broomfield, CO | $19 to $20/hour | 2026-12-10 |  |
 | Orchard | [Brightwater Title - Escrow Officer w/ Book](https://job-boards.greenhouse.io/orchard/jobs/8979553002) | Austin, Texas, United States | $60,000 to $138,000 | 2026-12-10 |  |
 | Otterbein SeniorLife | [Marketing Assistant/Move in Coordinator](https://boards.greenhouse.io/otterbein/jobs/8229720003?gh_jid=8229720003) | Lebanon, OH |  | 2026-12-10 |  |
@@ -632,7 +635,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000166276382-restaurant-manager) | Rock Hill, SC, us |  | 2026-12-10 |  |
 | Raising Cane's | [Hourly Restaurant Manager *PLUS Monthly Bonus*](https://jobs.smartrecruiters.com/RaisingCanes/744000166247954-hourly-restaurant-manager-plus-monthly-bonus-) | Louisville, KY, us |  | 2026-12-10 |  |
 | Raising Cane's | [Hourly Restaurant Manager *PLUS Monthly Bonus*](https://jobs.smartrecruiters.com/RaisingCanes/744000166230059-hourly-restaurant-manager-plus-monthly-bonus-) | Evansville, IN, us |  | 2026-12-10 |  |
-| Red Wing Shoe Company | [Full Time Retail Associate Spanish Bilingual Preferred](https://jobs.smartrecruiters.com/RedWingShoeCompany/744000166286389-full-time-retail-associate-spanish-bilingual-preferred) | New York, NY, us |  | 2026-12-10 |  |
 | Red Wing Shoe Company | [Retail Associate (PT)](https://jobs.smartrecruiters.com/RedWingShoeCompany/744000166260452-retail-associate-pt-) | Dallas, TX, us |  | 2026-12-10 |  |
 | Reformation | [Operations Associate, Part Time - Flatiron](https://job-boards.greenhouse.io/reformation/jobs/8306394) | New York | $17 to $19/hour | 2026-12-10 |  |
 | Regional Center of the East Bay | [Administrative Secretary I](https://job-boards.greenhouse.io/regionalcenteroftheeastbay/jobs/5321673007) | San Leandro, CA | $58,411.60 to $86,300.76 | 2026-12-10 |  |
@@ -754,5 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Teaching Strategies, LLC | [Associate Instructional Designer and Technical Writer (Remote)](https://teaching-strategies.pinpointhq.com/en/postings/13d9a498-c385-4b05-aa80-0d51b608d452) | Denton, Texas (Remote) |  | 2026-12-10 |  |
 | Accelion | [Account Executive - Pittsburgh, PA](https://accelion.bamboohr.com/careers/784) | Pittsburgh, Pennsylvania, United States | $50,000 to $65,000 | 2026-12-09 |  |
 | Addify | [Digital Marketing Associate](https://apply.workable.com/j/BE73E4C473) | United States | $50,000 | 2026-12-09 |  |
-| Agtonomy | [Events Coordinator](https://jobs.lever.co/agtonomy/f0de000c-590b-4204-900f-eca44feb5c9f) | South San Francisco, CA (hybrid) |  | 2026-12-09 |  |
-| Capital One | [Full Time Branch Ambassador - Falls Grove](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Rockville-MD/Full-Time-Branch-Ambassador---Falls-Grove_R1007284-1) | Rockville, MD |  | 2026-12-09 | no visa sponsorship |

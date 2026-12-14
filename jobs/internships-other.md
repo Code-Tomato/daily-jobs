@@ -1,11 +1,14 @@
 # Internships and co-ops: Other
 
-1,533 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,522 open, newest first (by the date the scraper first saw them), updated 2026-12-14. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Hyundai Motor America | [GDC - CMF Design Intern (Internship - Summer 2027)](https://careers-americas.hyundai.com/hatci/job/El-Segundo-GDC-CMF-Design-Intern-%28Internship-Summer-2027%29-CA-90245/1458245200/) · Summer 2027 | El Segundo, CA, US | $34 to $36/hour | 2026-12-14 |  |
+| Hyundai Motor America | [GDC - Interior Design Intern (Internship - Summer 2027)](https://careers-americas.hyundai.com/hatci/job/El-Segundo-GDC-Interior-Design-Intern-%28Internship-Summer-2027%29-CA-90245/1458246700/) · Summer 2027 | El Segundo, CA, US | $34 to $36/hour | 2026-12-14 |  |
+| Parkland Health | [College Intern Summer 2027 PRN](https://wd12.myworkdaysite.com/recruiting/parklandhospital/Parkland_Careers/job/Moody-Outpatient-Center-5th-Floor/College-Intern-Summer-2027-PRN_991453) · Summer 2027 | Moody Outpatient Center 5th Floor |  | 2026-12-14 |  |
 | Proofpoint | [Support Enablement Intern](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Pittsburgh-PA/Support-Enablement-Intern_R15109) | Pittsburgh, PA |  | 2026-12-13 |  |
 | S&P Global | [Commercial Intern](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Commercial-Intern_332675) · Summer 2027 | New York, NY |  | 2026-12-13 |  |
 | Antares | [Directed Energy Intern - Summer 2027](https://jobs.ashbyhq.com/Antares/47ed8dfd-130d-4b5c-9e08-52b0152022c1) · Summer 2027 | Los Angeles |  | 2026-12-12 | US citizens/persons only |
@@ -93,7 +96,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Paul Bunyan Communications | [GIS Internship](https://paulbunyancommunications.bamboohr.com/careers/52) | Bemidji, Minnesota, United States |  | 2026-12-07 |  |
 | Outright International | [Internship - United Nations - Spring 2027](https://outrightinternational.bamboohr.com/careers/87) · Spring 2027 | New York, New York, United States |  | 2026-12-07 |  |
 | Saronic | [EHS Intern (Summer 2027)](https://jobs.ashbyhq.com/saronic/45058422-8f60-426d-af8a-a5567d68deb7) · Summer 2027 | Austin, TX |  | 2026-12-07 | US citizens/persons only |
-| United Nations Watch | [Volunteer Internship](https://unwatch.recruitee.com/o/volunteer-internship) | New York, NY, US |  | 2026-12-07 |  |
 | Sierra Space | [2027 Summer Internship - Real Estate / Facilities](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Real-Estate---Facilities_R26627-1) · Summer 2027 | Louisville, CO | $27 to $38.50/hour | 2026-12-06 | US citizens/persons only |
 | Sierra Space | [2027 Summer Internship - Real Estate](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Real-Estate_R26628-1) · Summer 2027 | Louisville, CO | $27 to $38.50/hour | 2026-12-06 | US citizens/persons only |
 | AbbVie | [2027 mRNA Process Development Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017248506-2027-mrna-process-development-intern) | North Chicago, IL, us |  | 2026-12-05 |  |
@@ -159,11 +161,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Toyota Research Institute | [Seedling Foundry Intern, Human-Scale Mobility](https://jobs.lever.co/tri/ffaf099f-9456-44bb-aa0a-bbacc003e704) | Los Altos, CA | $45 to $70/hour | 2026-12-02 |  |
 | William Vaughan | [Full-Time Spring 2027 Internship](https://wvco.com/careers/available-positions/?gh_jid=5165830007) · Spring 2027 | Maumee, Ohio |  | 2026-12-02 |  |
 | Hyder Construction | [Intern](https://hyderconstruction.bamboohr.com/careers/28) | Denver, Colorado, United States | $25/hour | 2026-12-02 |  |
-| Aalo Atomics | [Spring 2027 Quality Control Intern - Austin, TX](https://ats.rippling.com/aalo-atomics/jobs/35932f4d-da54-4929-b309-405f513673ce) · Spring 2027 | Austin, TX |  | 2026-12-02 |  |
 | goodr | [Product Development Intern](https://job-boards.greenhouse.io/goodr/jobs/8895538002) · Spring 2027 | Los Angeles | $20/hour | 2026-12-02 |  |
 | The Commons Church | [Salt Company Intern](https://thecommonschurch.bamboohr.com/careers/80) | Okemos, Michigan, United States |  | 2026-12-02 |  |
 | G&S Integrated Marketing Communications Group | [Luke Lambert Legacy Scholarship & Internship](https://gsbusinesscommunications.bamboohr.com/careers/240) · Fall 2027 | United States (Remote) | $20/hour | 2026-12-02 |  |
-| Punchcut | [Interaction Design Intern - Spring 2027](https://punchcut.bamboohr.com/careers/38) · Spring 2027 | United States (Remote) | $35 to $50/hour | 2026-12-02 |  |
 | Huntington Bank | [Capstone Partners - Summer Internship 2028](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Boston-MA/Capstone-Partners---Summer-Internship-2028_R0078049) · Summer 2028 | Boston, MA | $30/hour | 2026-12-01 | no visa sponsorship |
 | iHeartMedia | [Podcast Development Intern](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Podcast-Development-Intern_Req39732-3) | New York, NY (55th St) |  | 2026-12-01 |  |
 | iHeartMedia | [Podcast Production Intern](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Podcast-Production-Intern_Req39731) | New York, NY (55th St) |  | 2026-12-01 |  |
@@ -497,7 +497,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Kiewit | [Kiewit Scholars - Summer 2027 Internship](https://kiewitcareers.kiewit.com/job/Omaha-Kiewit-Scholars-Summer-2027-Internship-NE-68046/1421264600/) · Summer 2027 | Phoenix, AZ, US | $17 to $25/hour | 2026-11-11 |  |
 | Ayar Labs | [Intern, System Validation](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1cb21713b0deb) | San Jose, CA, United States | $50 to $60/hour | 2026-11-11 |  |
 | Addepar | [Product Design Intern - Summer 2027](https://job-boards.greenhouse.io/addepar1/jobs/8927595002) · Summer 2027 | New York, NY | $39/hour | 2026-11-11 | no visa sponsorship |
-| AECOM | [Interior Design Intern](https://jobs.smartrecruiters.com/AECOM2/744000160953659-interior-design-intern) | Roanoke, VA, us |  | 2026-11-11 | no visa sponsorship, US citizens/persons only |
 | AECOM | [Archaeological Collections & Curation Intern](https://jobs.smartrecruiters.com/AECOM2/744000160944370-archaeological-collections-curation-intern) | Raleigh, NC, us |  | 2026-11-11 |  |
 | Entegris | [Global Service Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Global-Service-Intern_REQ-15854) · Summer 2027 | Billerica, MA | $20 to $30/hour | 2026-11-11 |  |
 | Entegris | [Continuous Improvement Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Continuous-Improvement-Intern_REQ-15861) · Summer 2027 | Billerica, MA | $20 to $30/hour | 2026-11-11 |  |
@@ -651,7 +650,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Advanced Agrilytics | [Illinois Field Specialist Intern - (Summer 2027)](https://jobs.lever.co/advancedagrilytics/de6bf9d4-8eaa-4347-b0dc-5578a8e6c19a) · Summer 2027 | Illinois (remote) |  | 2026-11-05 |  |
 | Advanced Agrilytics | [Indiana Field Specialist Intern - (Summer 2027)](https://jobs.lever.co/advancedagrilytics/11fa3d9c-0194-440a-9f49-019e3a83c220) · Summer 2027 | Indiana (remote) |  | 2026-11-05 |  |
 | TKDA | [2027 Summer Intern - Architecture](https://jobs.lever.co/tkda/04fde366-f913-40cb-bc85-8233ee6a90b6) · Summer 2027 | Bloomington, Minnesota |  | 2026-11-05 |  |
-| Bethel University | [Student Worker: Campus Ministries](https://ats.rippling.com/bethel-university-students/jobs/f22b7db1-ad8c-4e84-9cc7-6e7cf741f191) | Saint Paul, MN |  | 2026-11-05 | no visa sponsorship |
 | Changing Lives Productions LLC | [Shorts Production Intern](https://dharmannstudios.bamboohr.com/careers/802) | Burbank, California, United States |  | 2026-11-05 |  |
 | BGE, Inc | [ATLANTA - Land/Site Development, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5417905008) | 245 TownPark Drive, Suite 470, Kennesaw, Georgia 30144 |  | 2026-11-05 |  |
 | Crest Industries | [2027 Internships - All Disciplines](https://jobs.lever.co/crestoperations/4ad7d2f7-7775-4819-94c8-45627a11e66e) | Pineville, Louisiana |  | 2026-11-05 |  |
@@ -756,3 +754,5 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Journey Church | [Journey Internship](https://myjourneychurch.bamboohr.com/careers/26) | Lake Worth, Florida, United States |  | 2026-11-05 |  |
 | Civitech | [General--Interested in future (Intern) opportunities?](https://jobs.lever.co/civitech/8fb8b8fa-d38a-44d8-b987-2cff9f75648e) | Austin, TX or Remote |  | 2026-11-05 |  |
 | AeroVect | [Autonomy Intern](https://jobs.smartrecruiters.com/AeroVect/743999725988642-autonomy-intern) | San Francisco, CA, us |  | 2026-11-05 |  |
+| Stoss | [Internship--Landscape Architecture + Urbanism](https://stoss-inc.breezy.hr/p/0c097b3f0ae1-internship-landscape-architecture-urbanism) | Boston, MA |  | 2026-11-05 |  |
+| Integrated Resources INC | [Intern](https://jobs.smartrecruiters.com/IntegratedResourcesINC/93063390-intern) | Philadelphia, PA, us |  | 2026-11-05 |  |

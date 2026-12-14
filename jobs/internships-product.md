@@ -1,6 +1,6 @@
 # Internships and co-ops: Product, program and project management
 
-272 open, newest first (by the date the scraper first saw them), updated 2026-12-13.
+272 open, newest first (by the date the scraper first saw them), updated 2026-12-14.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -28,7 +28,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | apexanalytix | [Project Management Intern](https://ats.rippling.com/apexanalytix-careers/jobs/a8bfeeca-64f4-4408-b37d-f0c251f6067e) | Greensboro, NC |  | 2026-12-03 |  |
 | Trimble | [Product Management Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295) | US - CO, Westminster | $22.69 to $34.04/hour | 2026-12-03 | no visa sponsorship |
 | Trimble | [Product Management Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296) | US - CO, Westminster | $22.69 to $34.04/hour | 2026-12-03 | no visa sponsorship |
-| Entrusted Contracting | [Project Manager Apprentice](https://jobs.gem.com/entrusted-contracting/am9icG9zdDpm_iLfx694lNfhnqkVosek) | West Palm Beach, FL, Jupiter, FL, Stuart, FL | $45,000 | 2026-12-03 |  |
+| Entrusted Contracting | [Project Manager Apprentice](https://jobs.gem.com/entrusted-contracting/am9icG9zdDpm_iLfx694lNfhnqkVosek) | Jupiter, FL, West Palm Beach, FL, Stuart, FL | $45,000 | 2026-12-03 |  |
 | Lennox | [Product Management Intern](https://globalcareers-lennox.icims.com/jobs/59838/product-management-intern/job) | Richardson, TX | $22.50 to $25/hour | 2026-12-02 |  |
 | Lenovo | [Product Management Intern - Summer 2027](https://jobs.lenovo.com/en_US/careers/JobDetail/Product-Management-Intern/84554) · Summer 2027 | United States of America, Illinois, Chicago |  | 2026-12-02 |  |
 | Microsoft | [Senior Program Manager, Intern Program Innovation](https://apply.careers.microsoft.com/careers/job/1970393557075895) | Redmond, WA, US | $116,900 to $222,600 | 2026-12-02 |  |

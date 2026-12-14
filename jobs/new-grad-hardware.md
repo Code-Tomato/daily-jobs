@@ -1,11 +1,12 @@
 # New grad and entry level: Hardware, chips and embedded
 
-1,131 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,108 open, newest first (by the date the scraper first saw them), updated 2026-12-14. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| SpaceX | [Wet Etch Process Engineer, Solar Cells (Starlink)](https://boards.greenhouse.io/spacex/jobs/8981618002?gh_jid=8981618002) | Bastrop, TX |  | 2026-12-14 | US citizens/persons only |
 | National Vision | [EXPERIENCED Optical Lab Techs (F/T 3-day schedule)](https://jobs.smartrecruiters.com/NationalVision1/744000166817575-experienced-optical-lab-techs-f-t-3-day-schedule-) | Plano, TX, us |  | 2026-12-13 |  |
 | National Vision | [Licensed Optician - Optical Specialist](https://jobs.smartrecruiters.com/NationalVision1/744000166817394-licensed-optician-optical-specialist) | Estero, FL, us |  | 2026-12-13 |  |
 | National Vision | [Licensed Optician - Optical Specialist](https://jobs.smartrecruiters.com/NationalVision1/744000166817519-licensed-optician-optical-specialist) | Tucson, AZ, us |  | 2026-12-13 |  |
@@ -99,10 +100,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SpaceX | [Integration & Test Engineer (Falcon)](https://boards.greenhouse.io/spacex/jobs/8974629002?gh_jid=8974629002) | Hawthorne, CA | $100,000 to $160,000 | 2026-12-08 | US citizens/persons only |
 | SpaceX | [New Graduate Engineer, Electrical - '26/'27 (Starlink/Starmind)](https://boards.greenhouse.io/spacex/jobs/8930370002?gh_jid=8930370002) | Bastrop, TX |  | 2026-12-08 | US citizens/persons only |
 | Matrix Technologies | [Electrical Engineer](https://matrix-technologies-inc.breezy.hr/p/6ae236581001-electrical-engineer) | Overland Park, KS (hybrid) | $69,000 to $90,000 | 2026-12-07 | no visa sponsorship |
-| National Vision | [Sales Associate - Optical Specialist](https://jobs.smartrecruiters.com/NationalVision1/744000165527370-sales-associate-optical-specialist) | Springfield, MO, us |  | 2026-12-06 |  |
 | National Vision | [Sales Associate - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000165527469-sales-associate-optical-specialist-part-time) | Walker, MI, us |  | 2026-12-06 |  |
 | National Vision | [Sales Associate - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000165527409-sales-associate-optical-specialist-part-time) | Indianapolis, IN, us |  | 2026-12-06 |  |
-| National Vision | [Sales Associate - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000165526566-sales-associate-optical-specialist-part-time) | Mesa, AZ, us |  | 2026-12-06 |  |
 | National Vision | [Sales Associate - Optical Specialist](https://jobs.smartrecruiters.com/NationalVision1/744000165526734-sales-associate-optical-specialist) | Walker, MI, us |  | 2026-12-06 |  |
 | National Vision | [Sales Associate - Optical Specialist - Part Time - Bilingual Spanish](https://jobs.smartrecruiters.com/NationalVision1/744000165526129-sales-associate-optical-specialist-part-time-bilingual-spanish) | Fort Myers, FL, us |  | 2026-12-06 |  |
 | National Vision | [Sales Associate - Optical Specialist](https://jobs.smartrecruiters.com/NationalVision1/744000165526089-sales-associate-optical-specialist) | Lexington, KY, us |  | 2026-12-06 |  |
@@ -114,7 +113,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | DH Pace | [Commercial Entry Door Installers (Hollow Metal, Wood, Frames & Hardware)](https://job-boards.greenhouse.io/dhpace/jobs/5503095008) | Jacksonville FL |  | 2026-12-05 |  |
 | Ford | [VEV Test Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75179) | Dearborn, MI, United States | $73,892.16 to $192,850.08 | 2026-12-05 |  |
 | Mission Critical Group | [Electrical Assembler 1](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017249716-electrical-assembler-1) | Bay Saint Louis, Mississippi, us |  | 2026-12-05 |  |
-| RR Donnelley | [Process Engineer (Entry-Level)](https://jobs.smartrecruiters.com/RRDonnelley/744000165311089-process-engineer-entry-level-) | Houston, TX, us | $64,000 to $98,400 | 2026-12-05 |  |
 | SpaceX | [Design Verification Engineer (Irvine)](https://boards.greenhouse.io/spacex/jobs/8971677002?gh_jid=8971677002) | Irvine, CA | $125,000 to $195,000 | 2026-12-05 | US citizens/persons only |
 | Zap Energy | [Associate Electrical Engineer](https://ats.rippling.com/zap-energy-careers/jobs/f17ebfa7-6915-471d-b2a7-16a4a07ec344) | Everett, WA | $90,000 to $110,000 | 2026-12-05 |  |
 | PALS, Inc. | [Direct Support Professional (DSP)](https://palsworks.bamboohr.com/careers/120) | HAWTHORNE, California, United States |  | 2026-12-05 | clearance |
@@ -127,8 +125,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Gotion, Inc. | [Electrical Technician (2nd shift)](https://job-boards.greenhouse.io/gotion/jobs/8971164002) | Manteno, Illinois | $30 to $42/hour | 2026-12-04 |  |
 | Gotion, Inc. | [Electrical Technician (3rd shift)](https://job-boards.greenhouse.io/gotion/jobs/8971353002) | Manteno, Illinois | $30 to $42/hour | 2026-12-04 |  |
 | National Vision | [Sales Associate - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000165087279-sales-associate-optical-specialist-part-time) | Arvada, CO, us |  | 2026-12-04 |  |
-| National Vision | [Sales Associate - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000165086664-sales-associate-optical-specialist-part-time) | Palm Beach Gardens, FL, us |  | 2026-12-04 |  |
-| National Vision | [Licensed Optician - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000165068824-licensed-optician-optical-specialist-part-time) | Jacksonville, FL, us |  | 2026-12-04 |  |
 | SpaceX | [Combo Welder (Starship Launch Hardware) - Day Shift](https://boards.greenhouse.io/spacex/jobs/8971770002?gh_jid=8971770002) | Cape Canaveral, FL |  | 2026-12-04 | US citizens/persons only |
 | SpaceX | [Combo Welder (Starship Launch Hardware) - Night Shift](https://boards.greenhouse.io/spacex/jobs/8971775002?gh_jid=8971775002) | Cape Canaveral, FL |  | 2026-12-04 | US citizens/persons only |
 | SpaceX | [Design Verification Engineer (Silicon Engineering)](https://boards.greenhouse.io/spacex/jobs/8971638002?gh_jid=8971638002) | Austin, TX |  | 2026-12-04 | US citizens/persons only |
@@ -183,12 +179,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Microchip | [Engineer I- Yield Enhancement](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Engineer-I--Yield-Enhancement_R23-26) | AZ - Chandler |  | 2026-12-01 |  |
 | National Vision | [Sales Associate - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000164408240-sales-associate-optical-specialist-part-time) | Carrollwood, FL, us |  | 2026-12-01 |  |
 | National Vision | [Sales Associate - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000164408959-sales-associate-optical-specialist-part-time) | Pittsburgh (North Fayette/Robinson), PA, us |  | 2026-12-01 |  |
-| National Vision | [Sales Associate - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000164408320-sales-associate-optical-specialist-part-time) | Plainfield, IN, us |  | 2026-12-01 |  |
 | NVIDIA | [Optical Package Test Engineer - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Optical-Package-Test-Engineer---New-College-Grad-2027_JR2029525) | US, CA, Santa Clara |  | 2026-12-01 |  |
 | Seagate | [Wafer Sustaining Engineer - Early Career](https://seagatecareers.com/job/Bloomington-Wafer-Sustaining-Engineer-Early-Career-MN/1454437700/) | Normandale, United States | $66,000 to $79,000 | 2026-12-01 |  |
 | SpaceX | [Automation & Controls Engineer, Data Center Facilities](https://boards.greenhouse.io/spacex/jobs/8962536002?gh_jid=8962536002) | Memphis, TN |  | 2026-12-01 | US citizens/persons only |
-| SpaceX | [Wireless Firmware Engineer (Starlink Mobile)](https://boards.greenhouse.io/spacex/jobs/8965830002?gh_jid=8965830002) | Palo Alto, CA | $135,000 to $210,000 | 2026-12-01 | US citizens/persons only |
 | SpaceX | [Wireless Firmware Engineer (Starlink Mobile)](https://boards.greenhouse.io/spacex/jobs/8965841002?gh_jid=8965841002) | Redmond, WA | $125,000 to $200,000 | 2026-12-01 | US citizens/persons only |
+| SpaceX | [Wireless Firmware Engineer (Starlink Mobile)](https://boards.greenhouse.io/spacex/jobs/8965830002?gh_jid=8965830002) | Palo Alto, CA | $135,000 to $210,000 | 2026-12-01 | US citizens/persons only |
 | Texas Instruments | [Digital Design Development Program](https://careers.ti.com/en/sites/CX_1/job/25020440) | Tucson, AZ, United States |  | 2026-12-01 |  |
 | Zebra Technologies | [RF Engineer I](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/RF-Engineer-I_JR104046) | Holtsville, New York | $68,400 to $102,600 | 2026-12-01 |  |
 | Nomad GCS | [Electrical Technician](https://nomadgcs.bamboohr.com/careers/134) | Libby, Montana, United States |  | 2026-12-01 | no visa sponsorship, US citizens/persons only |
@@ -203,7 +198,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SBT Global, Inc. | [Data Circuit Manager (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990014230186-data-circuit-manager-korean-bilingual-) | Plano, TX, us |  | 2026-11-30 |  |
 | SBT Global, Inc. | [Data Circuit Manager](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990014049266-data-circuit-manager-) | Plano, TX, us |  | 2026-11-30 |  |
 | SBT Global, Inc. | [Data Circuit Manager](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990013968765-data-circuit-manager-) | Plano, TX, us |  | 2026-11-30 |  |
-| National Vision | [Licensed Optician - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000164167899-licensed-optician-optical-specialist-part-time) | Lady Lake, FL, us |  | 2026-11-29 |  |
 | National Vision | [Sales Associate - Optical Specialist - Part Time - Bilingual Spanish](https://jobs.smartrecruiters.com/NationalVision1/744000164166029-sales-associate-optical-specialist-part-time-bilingual-spanish) | Draper, UT, us |  | 2026-11-29 |  |
 | BAYADA Home Health Care | [Direct Support Professional - DSP](https://jobs.bayada.com/en/jobs?gh_jid=8964363002) | Gastonia, NC 28052 / 35.242596459 / -81.216807095 | $16/hour | 2026-11-28 |  |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8964401002) | Wilmington, DE 19805 / 39.743586198 / -75.580892813 | $17.50 to $18/hour | 2026-11-28 |  |
@@ -242,14 +236,12 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Astranis | [PCB Librarian](https://job-boards.greenhouse.io/astranis/jobs/4351487006) | San Francisco | $100,000 to $150,000 | 2026-11-25 | US citizens/persons only |
 | SpaceX | [Test Engineer (Falcon Test)](https://boards.greenhouse.io/spacex/jobs/8951723002?gh_jid=8951723002) | McGregor, TX |  | 2026-11-24 | US citizens/persons only |
 | Applied Materials | [New College Grad Test Engineer I (Bachelors - Gloucester, MA)](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/New-College-Grad-Test-Engineer-I---Bachelors---Gloucester--MA-_R2632406) | Gloucester,MA | $65,500 to $90,000 | 2026-11-24 |  |
-| Eurofins | [Analytical Laboratory Instrumentation Technician](https://jobs.smartrecruiters.com/Eurofins/744000163278319-analytical-laboratory-instrumentation-technician-) | Indianapolis, IN, us |  | 2026-11-24 |  |
 | Eye Care Partners | [Optical Technician / Optician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8959055002) | Ladue, MO |  | 2026-11-24 |  |
 | GlobalFoundries | [Photolithography Track Equipment Engineer (2027 New College Graduate)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Photolithography-Track-Equipment-Engineer--2027-New-College-Graduate-_JR-2606514) | USA - New York - Malta | $58,400 to $100,800 | 2026-11-24 |  |
 | Intel | [Packaging Module Development Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Packaging-Module-Development-Engineer_JR0288500) | US, Arizona, Phoenix | $133,800 to $188,890 | 2026-11-24 |  |
 | Surgery Partners | [Insurance Verification Specialist - The Surgery Center of Columbus](https://job-boards.greenhouse.io/surgerypartners/jobs/4515280009) | Columbus, Georgia, United States |  | 2026-11-24 |  |
 | UnitedHealth Group | [Insurance Verification Specialist I - Kelsey Seybold - Pearland TX](https://careers.unitedhealthgroup.com/job/pearland/insurance-verification-specialist-i-kelsey-seybold-pearland-tx/34088/103691379664) | Pearland, Texas | $16 to $29/hour | 2026-11-24 |  |
 | National Vision | [Sales Associate - Optical Specialist - Part Time - Bilingual Spanish](https://jobs.smartrecruiters.com/NationalVision1/744000163087320-sales-associate-optical-specialist-part-time-bilingual-spanish) | Estero, FL, us |  | 2026-11-24 |  |
-| National Vision | [Sales Associate - Optical Specialist - Part Time - Bilingual Spanish](https://jobs.smartrecruiters.com/NationalVision1/744000163087529-sales-associate-optical-specialist-part-time-bilingual-spanish) | Cape Coral, FL, us |  | 2026-11-24 |  |
 | National Vision | [Licensed Optician - Optical Specialist](https://jobs.smartrecruiters.com/NationalVision1/744000163085660-licensed-optician-optical-specialist) | Ocala, FL, us |  | 2026-11-24 |  |
 | National Vision | [2nd Shift Entry Level Optical Manufacturing](https://jobs.smartrecruiters.com/NationalVision1/744000163086509-2nd-shift-entry-level-optical-manufacturing-) | St. Cloud, MN, us |  | 2026-11-24 |  |
 | National Vision | [3rd shift Entry Level Optical Manufacturing](https://jobs.smartrecruiters.com/NationalVision1/744000163086449-3rd-shift-entry-level-optical-manufacturing) | St. Cloud, MN, us |  | 2026-11-24 |  |
@@ -260,7 +252,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SpaceX | [New Graduate Engineer, Electrical (Starfall)](https://boards.greenhouse.io/spacex/jobs/8957873002?gh_jid=8957873002) | Hawthorne, CA | $105,000 to $140,000 | 2026-11-24 | US citizens/persons only |
 | SpaceX | [Supplier Development Engineer, Electrical (SpaceXSI)](https://boards.greenhouse.io/spacex/jobs/8957661002?gh_jid=8957661002) | Bastrop, TX |  | 2026-11-24 | US citizens/persons only |
 | General Matter | [Chemical Process Engineer (New Grad)](https://job-boards.greenhouse.io/generalmatter/jobs/5434674008) | Los Angeles, CA | $96,000 to $106,000 | 2026-11-24 | clearance |
-| Cintel Inc | [Junior SOC Operations Analyst](https://cintel.bamboohr.com/careers/473) | Huntsville, Alabama, United States |  | 2026-11-24 | clearance |
 | Impulse Space | [Propulsion Test Engineer](https://impulsespace.pinpointhq.com/en/postings/3abb08f9-ecbf-4f21-8c44-a4a2a1e516ef) | Redondo Beach, California |  | 2026-11-24 | US citizens/persons only |
 | Impulse Space | [Development Test Engineer (All Levels)](https://impulsespace.pinpointhq.com/en/postings/a3f9c1ec-0cdd-4687-ac20-01651ae22e49) | Redondo Beach, California |  | 2026-11-24 | US citizens/persons only |
 | Siemens Energy | [High Voltage Test Engineer I – Power Transformers](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/High-Voltage-Test-Engineer-I-Power-Transformers/308102) | Charlotte, North Carolina, United States |  | 2026-11-24 |  |
@@ -270,8 +261,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Anduril Industries | [RF Integration Systems Engineer, Early Career](https://boards.greenhouse.io/andurilindustries/jobs/5303550007?gh_jid=5303550007) | Costa Mesa, California, United States | $117,000 to $150,000 | 2026-11-21 | clearance |
 | BAYADA Home Health Care | [Caregiver/DSP (Direct Support Professional)](https://jobs.bayada.com/en/jobs?gh_jid=8956235002) | Beaver Falls, PA 15010 / 40.766473698 / -80.341664384 | $19/hour | 2026-11-21 |  |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8956544002) | Mooresville, NC 28117 / 35.576141271 / -80.885217822 |  | 2026-11-21 |  |
-| National Vision | [Sales Associate - Optical Specialist](https://jobs.smartrecruiters.com/NationalVision1/744000162762740-sales-associate-optical-specialist) | Orem, UT, us |  | 2026-11-21 |  |
-| National Vision | [Sales Associate - Optical Specialist](https://jobs.smartrecruiters.com/NationalVision1/744000162763909-sales-associate-optical-specialist) | Jacksonville, FL, us |  | 2026-11-21 |  |
 | Opportunity Development Centers Inc | [Direct Support Professional (DSP) -Community Support Mentor-Day Services](https://odcinc.bamboohr.com/careers/593) | Marshfield, Wisconsin, United States |  | 2026-11-21 |  |
 | Prairie View A&M University | [Laboratory Coordinator I (Electrical Engineering)](https://tamus.wd1.myworkdayjobs.com/PVAMU_External/job/Prairie-View-TX/Laboratory-Coordinator-I--Electrical-Engineering-_R-099051) | Prairie View, TX |  | 2026-11-21 |  |
 | Rocket Lab | [RF Radar Design Engineer I](https://job-boards.greenhouse.io/rocketlab/jobs/8203624003) | Long Beach, CA | $88,000 to $132,000 | 2026-11-21 | US citizens/persons only, clearance |
@@ -293,7 +282,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | HPE | [VLSI ASIC Logic Design Engineer](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/VLSI-ASIC-Logic-Design-Engineer_1218744-2) | Ft. Collins, Colorado, United States of America | $115,000 to $218,000 | 2026-11-20 |  |
 | Intel | [Mechanical or Electrical Tool Install Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Mechanical-or-Electrical-Tool-Install-Engineer_JR0289188) | US, Oregon, Hillsboro (hybrid) | $89,010 to $170,630 | 2026-11-20 |  |
 | Intel | [Oregon Advanced Packaging Module Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Oregon-Advanced-Packaging-Module-Engineer_JR0289276) | US, Oregon, Hillsboro | $99,030 to $146,440 | 2026-11-20 |  |
-| LMR Technical Group | [Electronic Flight Bag / Electronic Knee Board (EFB/EKB) Manager](https://lmrtechnicalgroup.bamboohr.com/careers/1753) | Moody AFB, Georgia, United States |  | 2026-11-20 | no visa sponsorship, US citizens/persons only, clearance |
+| LMR Technical Group | [Electronic Flight Bag / Electronic Knee Board (EFB/EKB) Manager.](https://lmrtechnicalgroup.bamboohr.com/careers/1753) | Moody AFB, Georgia, United States |  | 2026-11-20 | no visa sponsorship, US citizens/persons only, clearance |
 | National Vision | [Licensed Optician - Optical Specialist](https://jobs.smartrecruiters.com/NationalVision1/744000162609882-licensed-optician-optical-specialist) | Naples, FL, us |  | 2026-11-20 |  |
 | Panasonic North America | [Controls Engineer I](https://careers.na.panasonic.com/careers-home/jobs/51095) | Sparks, Nevada |  | 2026-11-20 |  |
 | Sopra Steria | [FPGA Verification Engineer (Entry Level)](https://jobs.smartrecruiters.com/SopraSteria1/744000162563965-fpga-verification-engineer-entry-level-) | Platteville, WI, us |  | 2026-11-20 | US citizens/persons only |
@@ -317,7 +306,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CMTS LLC | [Mechanical Electrical Plumbing Inspector – Aviation & Infrastructure – PA/MD/NJ/DE](https://cmtsllc.bamboohr.com/careers/1427) | Philadelphia, Pennsylvania, United States | $85,000 to $105,000 | 2026-11-19 |  |
 | DABS, Inc. | [Direct Support Professional (DSP)](https://jobs.lever.co/dabsinc/1da119dd-eec4-47bb-8e26-d65b7460b59c) | Santa Rosa, CA | $17 to $26/hour | 2026-11-19 |  |
 | National Vision | [Sales Associate - Optical Specialist](https://jobs.smartrecruiters.com/NationalVision1/744000162395849-sales-associate-optical-specialist) | Draper, UT, us |  | 2026-11-19 |  |
-| National Vision | [Sales Associate - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000162395349-sales-associate-optical-specialist-part-time) | Daytona Beach, FL, us |  | 2026-11-19 |  |
 | National Vision | [Sales Associate - Optical Specialist](https://jobs.smartrecruiters.com/NationalVision1/744000162377661-sales-associate-optical-specialist) | Knoxville, TN, us |  | 2026-11-19 |  |
 | National Vision | [Sales Associate - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000162375919-sales-associate-optical-specialist-part-time) | Goodyear, AZ, us |  | 2026-11-19 |  |
 | SpaceX | [Facilities Electrical Engineer](https://boards.greenhouse.io/spacex/jobs/8950263002?gh_jid=8950263002) | Starbase, TX |  | 2026-11-19 | US citizens/persons only |
@@ -334,7 +322,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | General Matter | [Process Engineer (New Grad)](https://job-boards.greenhouse.io/generalmatter/jobs/5485524008) | Los Angeles, CA | $96,000 to $106,000 | 2026-11-18 | clearance |
 | GM | [Casting Process Engineer – Development Program](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Saginaw-Michigan-United-States-of-America/Casting-Process-Engineer---Development-Program_JR-202614031) | Saginaw, Michigan, United States of America |  | 2026-11-18 | no visa sponsorship |
 | K2 Space | [Hardware Reliability Engineer](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5478655008) | Los Angeles, CA |  | 2026-11-18 | US citizens/persons only |
-| Lilac Solutions | [Associate Process Engineer, Lithium Extraction](https://ats.rippling.com/lilac-solutions/jobs/fe08a926-1276-4da2-8f8a-5ed7c761adc2) | Berkeley, CA | $95,000 to $125,000 | 2026-11-18 |  |
 | SpaceX | [Avionics Integration & Test Engineer (Starshield)](https://boards.greenhouse.io/spacex/jobs/8945224002?gh_jid=8945224002) | Hawthorne, CA | $115,000 to $170,000 | 2026-11-18 | US citizens/persons only, clearance |
 | SpaceX | [Avionics Test Engineer, HASS (Starshield)](https://boards.greenhouse.io/spacex/jobs/8945243002?gh_jid=8945243002) | Hawthorne, CA | $115,000 to $170,000 | 2026-11-18 | US citizens/persons only, clearance |
 | SpaceX | [Battery Test Engineer, Satellites (Starlink)](https://boards.greenhouse.io/spacex/jobs/8943765002?gh_jid=8943765002) | Redmond, WA | $100,000 to $165,000 | 2026-11-18 | US citizens/persons only |
@@ -367,7 +354,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Frequency Electronics, Inc | [Electronics Assembler](https://fei.breezy.hr/p/4622b0036d62-electronics-assembler) | Uniondale, NY | $45,000 to $48,000 | 2026-11-17 |  |
 | Astranis | [RF Design Engineer](https://job-boards.greenhouse.io/astranis/jobs/4017308006) | San Francisco | $115,000 to $180,000 | 2026-11-17 | US citizens/persons only |
 | National Vision | [Sales Associate - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000161669605-sales-associate-optical-specialist-part-time) | Pittsburgh, PA, us |  | 2026-11-15 |  |
-| National Vision | [Licensed Optician - Optical Specialist](https://jobs.smartrecruiters.com/NationalVision1/744000161669279-licensed-optician-optical-specialist) | Cape Coral, FL, us |  | 2026-11-15 |  |
 | National Vision | [Sales Associate - Optical Specialist - Part Time - Bilingual Spanish](https://jobs.smartrecruiters.com/NationalVision1/744000161669229-sales-associate-optical-specialist-part-time-bilingual-spanish) | Port Saint Lucie, FL, us |  | 2026-11-15 |  |
 | National Vision | [Licensed Optician - Optical Specialist](https://jobs.smartrecruiters.com/NationalVision1/744000161668619-licensed-optician-optical-specialist) | Alcoa, TN, us |  | 2026-11-15 |  |
 | National Vision | [Sales Associate - Optical Specialist - Keyholder](https://jobs.smartrecruiters.com/NationalVision1/744000161668169-sales-associate-optical-specialist-keyholder) | Pittsburgh (Robinson Township/North Fayette area), PA, us |  | 2026-11-15 |  |
@@ -417,7 +403,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Eye Care Partners | [Optical Technician / Optician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8935141002) | Fayetteville, NC |  | 2026-11-10 |  |
 | Intel | [IP Design Verification Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/IP-Design-Verification-Engineer_JR0288395) | US, California, Santa Clara (hybrid) | $105,650 to $149,150 | 2026-11-10 | no visa sponsorship |
 | Intel | [NM Silicon Photonics Lithography Process Development Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-New-Mexico-Albuquerque/NM-Silicon-Photonics-Lithography-Process-Development-Engineer_JR0289004) | US, New Mexico, Albuquerque | $99,030 to $188,890 | 2026-11-10 |  |
-| National Vision | [Licensed Optician - Optical Specialist](https://jobs.smartrecruiters.com/NationalVision1/744000160685189-licensed-optician-optical-specialist) | Jacksonville, FL, us |  | 2026-11-10 |  |
 | Outset Medical | [Design Verification/Reliability Tester](https://job-boards.greenhouse.io/outsetmedical/jobs/8927866002) | San Jose, California | $31 to $42/hour | 2026-11-10 |  |
 | Republic Services | [Computer Hardware Technician](https://jobs.republicservices.com/us/en/job/R-187890) | Crestwood, Illinois, United States of America | $62,100 to $85,350 | 2026-11-10 |  |
 | Space Kinetic | [Electrical Design Engineer (Entry Level)](https://job-boards.greenhouse.io/spacekinetic/jobs/5476158008) | El Segundo, California |  | 2026-11-10 | US citizens/persons only |
@@ -431,11 +416,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Cornerstone Detention Products | [Electronics Technician](https://cornerstonedetention.bamboohr.com/careers/183) | Garner, North Carolina, United States |  | 2026-11-09 |  |
 | Mesotech International, Inc. | [Electronic Systems Engineer (Entry-Level)](https://jobs.smartrecruiters.com/MesotechInternationalInc/744000085097170-electronic-systems-engineer-entry-level-) | Rancho Cordova, CA, us |  | 2026-11-09 | US citizens/persons only |
 | Cornerstone Detention Products | [Electronics Technician](https://cornerstonedetention.bamboohr.com/careers/118) | Greenville, Wisconsin, United States |  | 2026-11-09 |  |
-| National Vision | [EXPERIENCED Optical Lab Techs (F/T 3-day schedule)](https://jobs.smartrecruiters.com/NationalVision1/744000160480081-experienced-optical-lab-techs-f-t-3-day-schedule-) | Plano, TX, us |  | 2026-11-08 |  |
-| National Vision | [Licensed Optician - Optical Specialist](https://jobs.smartrecruiters.com/NationalVision1/744000160480490-licensed-optician-optical-specialist) | Tucson, AZ, us |  | 2026-11-08 |  |
-| National Vision | [Sales Associate - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000160480329-sales-associate-optical-specialist-part-time) | Rockford, IL, us |  | 2026-11-08 |  |
-| National Vision | [Licensed Optician - Optical Specialist](https://jobs.smartrecruiters.com/NationalVision1/744000160479109-licensed-optician-optical-specialist) | Estero, FL, us |  | 2026-11-08 |  |
-| National Vision | [Licensed Optician - Optical Specialist - Bilingual Spanish](https://jobs.smartrecruiters.com/NationalVision1/744000160477959-licensed-optician-optical-specialist-bilingual-spanish) | Kissimmee, FL, us |  | 2026-11-08 |  |
 | Sigma Defense | [1454 - RF Electrical Engineer](https://apply.workable.com/j/DAEA691E19) | Huntsville, Alabama, United States | $65,000 to $85,000 | 2026-11-07 | US citizens/persons only, clearance |
 | Base Power | [Electronics Design Engineer](https://jobs.ashbyhq.com/base-power/617e05a6-a617-4223-9e50-1fc12a12c95d) | Austin, TX |  | 2026-11-07 |  |
 | Base Power | [Battery Safety & Abuse Test Engineer](https://jobs.ashbyhq.com/base-power/a2915462-a9de-49c7-9062-826f3405210f) | Austin, TX |  | 2026-11-07 |  |
@@ -636,7 +616,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CRB | [Electrical Designer I](https://jobs.smartrecruiters.com/CRB/744000151443369-electrical-designer-i) | Kansas City, MO, us |  | 2026-11-04 |  |
 | Anduril Industries | [2027 Early Career Firmware Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5246141007?gh_jid=5246141007) | Costa Mesa, California, United States | $112,000 to $149,000 | 2026-11-04 | US citizens/persons only |
 | Anduril Industries | [2027 Early Career Flight Test Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5246225007?gh_jid=5246225007) | Costa Mesa, California, United States | $86,000 to $114,000 | 2026-11-04 | US citizens/persons only |
-| CRB | [Electrical Engineer I](https://jobs.smartrecruiters.com/CRB/744000151102504-electrical-engineer-i) | Denver, CO, us |  | 2026-11-04 |  |
 | Eye Care Partners | [Optical Sales](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8830591002) | Hilliard, OH |  | 2026-11-04 |  |
 | CRB | [Electrical Engineer I](https://jobs.smartrecruiters.com/CRB/744000150692159-electrical-engineer-i) | Rockville, MD, us |  | 2026-11-04 |  |
 | Eye Care Partners | [Optical Technician / Optician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8827075002) | Albertville, AL |  | 2026-11-04 |  |
@@ -644,8 +623,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Eye Care Partners | [Optical Technician / Optician - Paid Training](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8814315002) | Northfield, OH |  | 2026-11-04 |  |
 | Verista, Inc. | [6518 - Service Order CQV Engineer / Validation Engineer](https://job-boards.greenhouse.io/veristainc/jobs/5425663008) | Indianapolis, IN | $70,491 to $102,623 | 2026-11-04 |  |
 | Eye Care Partners | [Optical Technician - Training Provided](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8805383002) | Conyers, GA |  | 2026-11-04 |  |
-| BlueWave | [Electrical Engineer I](https://ats.rippling.com/bluewave/jobs/a7b6c9dc-ffe3-4cdc-9114-a2648b81b9b7) | Boston - Hybrid |  | 2026-11-04 |  |
-| CRB | [Process Engineer I](https://jobs.smartrecruiters.com/CRB/744000149016214-process-engineer-i) | Rockville, MD, us |  | 2026-11-04 |  |
 | CRB | [Process Engineer I](https://jobs.smartrecruiters.com/CRB/744000148761159-process-engineer-i) | Irvine, CA, us |  | 2026-11-04 |  |
 | CRB | [Electrical Engineer I](https://jobs.smartrecruiters.com/CRB/744000148759489-electrical-engineer-i) | Irvine, CA, us |  | 2026-11-04 |  |
 | Observable Space | [Optical Technician](https://jobs.ashbyhq.com/observable-space/5c3952b2-9533-46d7-97c2-a0c4fa1a90b1) | Los Angeles, CA (hybrid) |  | 2026-11-04 |  |
@@ -756,3 +733,26 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Applied Medical | [Electrical Technician I](https://careers.appliedmedical.com/careers-home/jobs/15338) | Rancho Santa Margarita, California | $22 to $25/hour | 2026-10-29 |  |
 | Bank of America | [Analyst/ Associate - Equity Research, IT Hardware & Technology Supply Chain](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/New-York/Associate--VP---Equity-Research--IT-Hardware---Technology-Supply-Chain_26020844) | New York | $130,000 to $225,000 | 2026-10-29 |  |
 | GM | [Controls Engineer - (Off Shift) - Lockport](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Lockport-New-York-United-States-of-America/Controls-Engineer----Off-Shift----Lockport_JR-202622428) | Lockport, New York, United States of America | $90,000 to $139,000 | 2026-10-29 | no visa sponsorship |
+| HPE | [Site Planning Engineer - Onsite in Chippewa Falls, WI](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Site-Planning-Engineer---Onsite-in-Chippewa-Falls--WI_1213713-2) | Chippewa Falls, Wisconsin, United States of America | $95,800 to $220,500 | 2026-10-29 | clearance |
+| Panasonic North America | [Process Engineer I](https://careers.na.panasonic.com/careers-home/jobs/51951) | De Soto, Kansas |  | 2026-10-29 |  |
+| Rocket Lab | [RF Phased Array Engineer I](https://job-boards.greenhouse.io/rocketlab/jobs/8056063003) | Long Beach, CA | $88,000 to $132,000 | 2026-10-29 | US citizens/persons only |
+| SpaceX | [Automation & Controls Engineer, PCB (Starlink/Starmind)](https://boards.greenhouse.io/spacex/jobs/8904356002?gh_jid=8904356002) | Bastrop, TX |  | 2026-10-29 | US citizens/persons only |
+| SpaceX | [Automation & Controls Engineer, Solar Cell Factory (Starlink)](https://boards.greenhouse.io/spacex/jobs/8922021002?gh_jid=8922021002) | Bastrop, TX |  | 2026-10-29 | US citizens/persons only |
+| SpaceX | [Test Engineer (Dragon)](https://boards.greenhouse.io/spacex/jobs/8922066002?gh_jid=8922066002) | McGregor, TX |  | 2026-10-29 | US citizens/persons only |
+| Fluor | [Associate Design Engineer I- Electrical New Graduate](https://careers.fluor.com/careers/job/1099556043928) | Houston, US-TX, United States | $53,500 to $99,500 | 2026-10-29 |  |
+| NVIDIA | [Formal Verification Engineer - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Formal-Verification-Engineer---New-College-Grad-2027_JR2028554) | US, CA, Santa Clara |  | 2026-10-28 |  |
+| Panasonic North America | [Electrical Aircraft Integration Engineer I](https://careers.na.panasonic.com/careers-home/jobs/51762) | Bothell, Washington | $82,000 to $138,000 | 2026-10-28 |  |
+| Panasonic North America | [Process Engineer I](https://careers.na.panasonic.com/careers-home/jobs/51889) | De Soto, Kansas |  | 2026-10-28 |  |
+| SambaNova | [Design Verification Engineer, New Grad](https://sambanova.ai/sambanova-available-positions/?gh_jid=6236595004) | San Jose, California, United States | $120,000 to $150,000 | 2026-10-28 |  |
+| SambaNova | [Physical Design Engineer, New Grad](https://sambanova.ai/sambanova-available-positions/?gh_jid=6236609004) | San Jose, California, United States | $120,000 to $150,000 | 2026-10-28 |  |
+| SambaNova | [Post-Silicon Validation Engineer, New Grad](https://sambanova.ai/sambanova-available-positions/?gh_jid=6236619004) | San Jose, California, United States | $120,000 to $150,000 | 2026-10-28 |  |
+| Siemens Energy | [Electrical Engineer- II](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Electrical-Engineer-II/298357) | Richland, Mississippi, United States; Houston, Texas, United States; D |  | 2026-10-28 |  |
+| Venture Global | [Associate Engineer, Electrical](https://venturegloballng.wd108.myworkdayjobs.com/External_Careers/job/Plaquemines-Parish-LA/Associate-Engineer--Electrical_JR938) | Plaquemines Parish, LA |  | 2026-10-27 |  |
+| SpaceX | [Electrical Engineer (Starship Avionics)](https://boards.greenhouse.io/spacex/jobs/8882529002?gh_jid=8882529002) | Starbase, TX |  | 2026-10-27 | US citizens/persons only |
+| Motorola Solutions | [Junior Process Engineer](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Junior-Process-Engineer_R69923) | Los Angeles, CA | $30 to $36/hour | 2026-10-27 | US citizens/persons only |
+| Siemens | [Electrical Assembler- 2nd Shift](https://jobs.siemens.com/en_US/externaljobs/JobDetail/527139) | Wendell, North Carolina, United States of America |  | 2026-10-27 |  |
+| SpaceX | [Automation & Controls Engineer (Facilities)](https://boards.greenhouse.io/spacex/jobs/8911675002?gh_jid=8911675002) | Hawthorne, CA | $100,000 to $160,000 | 2026-10-27 | US citizens/persons only |
+| SpaceX | [Production Scheduler (SMT & Microelectronics)](https://boards.greenhouse.io/spacex/jobs/8912402002?gh_jid=8912402002) | Redmond, WA | $82,000 to $135,000 | 2026-10-27 | US citizens/persons only |
+| Intel | [Module Engineering - Day Shift 5 or 7](https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Module-Engineering---Day-Shift-5-or-7_JR0288497) | US, Arizona, Phoenix | $85,200 to $162,500 | 2026-10-24 | no visa sponsorship |
+| GlobalFoundries | [New Product Development Test Engineer (2027 New College Graduate)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Sr-Engineer-Design_JR-2604139) | USA - Texas - Richardson | $86,000 to $148,000 | 2026-10-24 |  |
+| SpaceX | [PCB Process Technician (Starlink)](https://boards.greenhouse.io/spacex/jobs/8671126002?gh_jid=8671126002) | Bastrop, TX |  | 2026-10-24 | US citizens/persons only |

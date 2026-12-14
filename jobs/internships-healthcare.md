@@ -1,6 +1,6 @@
 # Internships and co-ops: Healthcare
 
-3,180 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,175 open, newest first (by the date the scraper first saw them), updated 2026-12-14. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -23,7 +23,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Compass Health Center | [Group Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/7544314003) | Brookfield, Wisconsin, United States |  | 2026-12-12 |  |
 | Compass Health Center | [Group Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/5855727003) | Silver Spring, Maryland, United States |  | 2026-12-12 |  |
 | Munson Healthcare | [Medical Assistant Apprenticeship - Family Practice Center](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017386736-medical-assistant-apprenticeship-family-practice-center) | Traverse City, Michigan, us | $17.01 to $17.26/hour | 2026-12-11 |  |
-| Henry Ford Health | [Pharmacy Tech Apprentice](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017371349-pharmacy-tech-apprentice) | Saint Clair Shores, MI, us |  | 2026-12-11 |  |
 | Personal Growth Counseling Services | [Clinical Intern](https://personalgrowthcs.bamboohr.com/careers/198) | Toledo, Ohio, United States |  | 2026-12-11 |  |
 | Veterinary Emergency Group (VEG) | [Veterinary Technician Student Externship - Woodbury, MN](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/5721889004?gh_jid=5721889004) | Woodbury, Minnesota, United States |  | 2026-12-11 |  |
 | DNV | [Global Marketing Intern, Healthcare](https://ecyq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8139) | Houston, TX, United States |  | 2026-12-10 | no visa sponsorship |
@@ -100,7 +99,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Cabarrus Rowan Community Health Centers | [Medical Assistant Apprenticeship Program](https://crchc.bamboohr.com/careers/635) | Concord, North Carolina, United States |  | 2026-12-01 |  |
 | Christus Health | [Nurse Extern I - Acute MedSurgical B](https://careers.christushealth.org/opportunity/nurse-extern-i-acute-medsurgical-b-362526) | Sulphur Springs, TX, US |  | 2026-12-01 |  |
 | Continental Group Sector ContiTech | [CO-OP EHS (Environmental Health & Safety)](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000164348375-co-op-ehs-environmental-health-safety-) | Marysville, Ohio, us |  | 2026-12-01 |  |
-| Kittitas Valley Healthcare | [Clinic Medical Assistant Apprentice - Full Time (40 hours/week)](https://jobs.smartrecruiters.com/KittitasValleyHealthcare/744000164395754-clinic-medical-assistant-apprentice-full-time-40-hours-week-) | Ellensburg, WA, us | $20.16 to $30.56/hour | 2026-12-01 |  |
 | UnitedHealth Group | [Clinical Remediation Nurse Intern](https://careers.unitedhealthgroup.com/job/eden-prairie/clinical-remediation-nurse-intern/34088/104002115696) | Eden Prairie, Minnesota | $18 to $24/hour | 2026-12-01 | no visa sponsorship |
 | UTMB Health | [Medication Aide Student Trainee - Skyview Unit](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2605478&lang=en) | United States-Texas-Rusk | $16.25/hour | 2026-12-01 | clearance |
 | Veterinary Emergency Group (VEG) | [Veterinary Technician Student Externship - Santa Clarita, CA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6274036004?gh_jid=6274036004) | Santa Clarita, California, United States |  | 2026-12-01 |  |
@@ -756,3 +754,5 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105642) | 15800 87TH ST NE, Otsego, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105592) | 3066 STATE RT. 160, Gallipolis, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105720) | 4961 ROBERTS ROAD, Hilliard, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
+| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105708) | 3883 PARK MILL RUN DRIVE, Hilliard, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
+| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105710) | 201 MACCORKLE AVENUE, Saint Albans, West Virginia,United States | $20 to $23.75/hour | 2026-11-16 |  |

@@ -1,11 +1,22 @@
 # New grad and entry level: Healthcare
 
-13,366 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+13,184 open, newest first (by the date the scraper first saw them), updated 2026-12-14. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Baylor Scott & White Health | [Certified Medical Assistant Float](https://jobs.bswhealth.com/us/en/job/26022510) | Fort Worth, Texas, United States |  | 2026-12-14 |  |
+| Molina Healthcare | [Pharmacy Customer Service, Remote *Must Reside in NM*](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040540) | NM, United States (remote) |  | 2026-12-14 |  |
+| Texas Health Resources | [Registered Nurse RN Fulltime Day Shift PACU](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013163&lang=en) | Fort Worth |  | 2026-12-14 |  |
+| UnitedHealth Group | [Licensed Practical Nurse LPN](https://careers.unitedhealthgroup.com/job/dublin/licensed-practical-nurse-lpn/34088/104582727536) | Dublin, Ohio | $24.87 to $44.77/hour | 2026-12-14 |  |
+| Baylor Scott & White Health | [Rad Tech NIGHTS Weekends 10k sign on](https://jobs.bswhealth.com/us/en/job/26022575) | Fort Worth, Texas, United States |  | 2026-12-14 |  |
+| Baylor Scott & White Health | [Patient Services Specialist 1](https://jobs.bswhealth.com/us/en/job/26022276) | Round Rock, Texas, United States |  | 2026-12-14 |  |
+| Dungarvin | [Caregiver Float - $1500 Sign-on Bonus](https://jobs.smartrecruiters.com/Dungarvin/744000166829716-caregiver-float-1500-sign-on-bonus) | Flora, IN, us |  | 2026-12-14 |  |
+| Monarch Communities | [Certified Nursing Assistant (HHA/PCA/Caregiver)](https://jobs.smartrecruiters.com/MonarchCommunities/744000166832179-certified-nursing-assistant-hha-pca-caregiver-) | Tuckahoe, NY, us | $19.50 to $21/hour | 2026-12-14 |  |
+| Texas Health Resources | [Registered Nurse RN Fulltime Day Shift PACU](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013162&lang=en) | Fort Worth |  | 2026-12-14 |  |
+| Texas Health Resources | [Registered Nurse RN PRN Day Shift PACU](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012028&lang=en) | Fort Worth |  | 2026-12-14 |  |
+| UT Dallas | [Licensed Vocational Nurse](https://jobs.utdallas.edu/postings/33429) | Richardson, TX | $46,000 | 2026-12-14 |  |
 | Texas Children's Hospital | [Occupational Health Nurse - Employee Health Clinic](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429544) | Austin, TX, United States |  | 2026-12-13 |  |
 | Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5466389008) | EXAMPLES: Remote - United States / Remote - Washington / Tacoma, WA /  |  | 2026-12-13 | no visa sponsorship |
 | Northwestern Memorial Healthcare | [Registered Nurse-Neurology Infusion Full Time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166794309-registered-nurse-neurology-infusion-full-time-days) | Lake Forest, IL, us |  | 2026-12-13 |  |
@@ -217,8 +228,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Henry Ford Health | [Medical Assistant - Eastside Cardiovascular](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017401238-medical-assistant-eastside-cardiovascular-) | Rochester Hills, MI, us |  | 2026-12-12 |  |
 | Henry Ford Health | [Front Desk Clerk- Outpatient Infusion Clinic](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017398016-front-desk-clerk-outpatient-infusion-clinic) | Grosse Pointe Woods, MI, us |  | 2026-12-12 |  |
 | Henry Ford Health | [Registered Nurse- 5 East Orthopedics- Warren](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017397686-registered-nurse-5-east-orthopedics-warren) | Warren, MI, us |  | 2026-12-12 |  |
-| Henry Ford Health | [Nurse Assistant - Ortho/Trauma](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017397626-nurse-assistant-ortho-trauma) | Novi, MI, us |  | 2026-12-12 |  |
-| Henry Ford Health | [Patient Care Technician - Emergency Department](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017396776-patient-care-technician-emergency-department) | Novi, MI, us |  | 2026-12-12 |  |
 | Henry Ford Health | [Advance Pharmacy Technician (Chemotherapy) – Henry Ford Hospital](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017393586-advance-pharmacy-technician-chemotherapy-henry-ford-hospital) | Detroit, MI, us |  | 2026-12-12 |  |
 | International SOS Government Medical Services | [Pediatrician](https://jobs.smartrecruiters.com/InternationalSOSGovernmentMedicalServices/744000166693970-pediatrician) | Suffolk, VA, us |  | 2026-12-12 |  |
 | International SOS Government Medical Services | [Pediatrician](https://jobs.smartrecruiters.com/InternationalSOSGovernmentMedicalServices/744000166693985-pediatrician) | Chesapeake, VA, us |  | 2026-12-12 |  |
@@ -246,7 +255,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | National Vision | [Remote Optometrist](https://jobs.smartrecruiters.com/NationalVision1/744000166702590-remote-optometrist) | Louisville, KY, us (remote) |  | 2026-12-12 |  |
 | Nest Health | [Medical Assistant & Family Advocate- Bullhead City](https://jobs.ashbyhq.com/nest-health/8b4e0127-b6e5-403c-8a72-58b8cc68e16e) | Bullhead City, Arizona |  | 2026-12-12 |  |
 | Nest Health | [Medical Assistant & Family Advocate (Office)- Greensboro](https://jobs.ashbyhq.com/nest-health/4747361a-9dc7-413f-93f5-72a184d20c50) | Greensboro, North Carolina |  | 2026-12-12 |  |
-| Northwestern Memorial Healthcare | [Clinic Assistant RMG Primary Care Full-time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166745120-clinic-assistant-rmg-primary-care-full-time-days) | Orland Park, IL, us |  | 2026-12-12 |  |
 | Northwestern Memorial Healthcare | [Registered Nurse Neurosurgery Full Time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166729608-registered-nurse-neurosurgery-full-time-days) | Palos Heights, IL, us |  | 2026-12-12 |  |
 | Northwestern Memorial Healthcare | [CT Technologist-Imaging Full Time Nights Sign On Bonus Eligible](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166710477-ct-technologist-imaging-full-time-nights-sign-on-bonus-eligible) | Palos Heights, IL, us |  | 2026-12-12 |  |
 | Northwestern Memorial Healthcare | [Health Unit Coordinator CDH ED Part-time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166703729-health-unit-coordinator-cdh-ed-part-time-days) | Winfield, IL, us |  | 2026-12-12 |  |
@@ -493,16 +501,13 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Great Falls Hospital | [Anesthesia Technician](https://job-boards.greenhouse.io/greatfallshospital/jobs/4533199009) | Great Falls, Montana, United States |  | 2026-12-11 |  |
 | Harris Health | [Environmental Service Floor Tech II-Correctional Health -($25K Retention Bonus))](https://jobs.harrishealth.org/environmental-service-floor-tech-ii-correctional-health-25k-retention-bonus/job/2E2897B2A2E4987F640030067DBCE265) | Houston, TX, US |  | 2026-12-11 |  |
 | Harris Health | [Registered Nurse II- LBJ Hospital- 4C Oncology- Full-time](https://jobs.harrishealth.org/registered-nurse-ii-lbj-hospital-4c-oncology-full-time/job/82AD041F8E44EC6BAD5D243DA46EECEB) | Houston, TX, US |  | 2026-12-11 |  |
-| Henry Ford Health | [Medical Assistant - Eastside Cardiovascular](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017383366-medical-assistant-eastside-cardiovascular-) | Rochester Hills, MI, us |  | 2026-12-11 |  |
 | Henry Ford Health | [Nurse Assistant - 4W Acute Care](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017381906-nurse-assistant-4w-acute-care) | Warren, MI, us |  | 2026-12-11 |  |
 | Henry Ford Health | [Nurse Assistant Float Staffing](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017381846-nurse-assistant-float-staffing) | Warren, MI, us |  | 2026-12-11 |  |
 | Henry Ford Health | [Nurse Practitioner / Physician Assistant / Neurology/Stroke / Days](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017380746-nurse-practitioner-physician-assistant-neurology-stroke-days) | Clinton Township, MI, us |  | 2026-12-11 |  |
 | Henry Ford Health | [Nurse Assistant-Neuroscience](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017378446-nurse-assistant-neuroscience) | Detroit, MI, us |  | 2026-12-11 |  |
-| Henry Ford Health | [Patient Care Technician - Emergency Department](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017378396-patient-care-technician-emergency-department) | Novi, MI, us |  | 2026-12-11 |  |
 | Henry Ford Health | [Oncology Infusion Advanced Pharmacy Technician](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017376531-oncology-infusion-advanced-pharmacy-technician) | Warren, MI, us |  | 2026-12-11 |  |
 | Henry Ford Health | [Intake & Referral Counselor](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017374916-intake-referral-counselor) | Jackson, MI, us |  | 2026-12-11 |  |
 | Henry Ford Health | [Medical Assistant - Osborn High School](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017372786-medical-assistant-osborn-high-school) | Detroit, MI, us |  | 2026-12-11 |  |
-| Henry Ford Health | [Nurse Assistant- CV- ICU- PCU](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017367792-nurse-assistant-cv-icu-pcu) | Clinton Township, MI, us |  | 2026-12-11 |  |
 | Henry Ford Health | [Medical Assistant- Family Practice- Full Time](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017367821-medical-assistant-family-practice-full-time) | Troy, MI, us |  | 2026-12-11 |  |
 | Henry Ford Health | [Nurse Assistant-Observation](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017367156-nurse-assistant-observation) | Detroit, MI, us |  | 2026-12-11 |  |
 | Henry Ford Health | [Nursing Staffing Scheduler](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017365948-nursing-staffing-scheduler) | Clinton Township, MI, us |  | 2026-12-11 |  |
@@ -510,7 +515,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Henry Ford Health | [Nurse Assistant-Nephrology](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017365676-nurse-assistant-nephrology) | Detroit, MI, us |  | 2026-12-11 |  |
 | Home Sweet Home Health Agency | [Home Health Registered Nurse](https://job-boards.greenhouse.io/homesweethomehealth/jobs/5508428008) | Mesa, AZ | $127,400 | 2026-12-11 |  |
 | Integrity Rehab Group | [Occupational Therapist - Hand Therapist - Northwest Orthopaedic Specialists](https://job-boards.greenhouse.io/integrityrehabgroup/jobs/5323729007) | Spokane, WA | $85,000 to $105,000 | 2026-12-11 |  |
-| Intuitive Health | [Patient Access Advocate, Full Time Days, Temple](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017370882-patient-access-advocate-full-time-days-temple-) | Temple, TX, us |  | 2026-12-11 |  |
 | Jane Pauley Community Health Center, Inc. | [Certified Medical Assistant - Float](https://job-boards.greenhouse.io/thejanepauleycommunityhealthcenterinc/jobs/4546668009) | Indianapolis, Indiana, United States |  | 2026-12-11 |  |
 | Jane Pauley Community Health Center, Inc. | [Triage RN](https://job-boards.greenhouse.io/thejanepauleycommunityhealthcenterinc/jobs/4541303009) | Indianapolis, Indiana, United States |  | 2026-12-11 |  |
 | KIPP | [26-27 School Social Worker](https://jobs.smartrecruiters.com/KIPP/744000166535723-26-27-school-social-worker) | Camden, NJ, us |  | 2026-12-11 |  |
@@ -635,10 +639,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Baylor Scott & White Health | [Multimodality Technologist Nights](https://jobs.bswhealth.com/us/en/job/26022472) | Pflugerville, Texas, United States |  | 2026-12-10 |  |
 | Baylor Scott & White Health | [Multimodality Tech Clinic](https://jobs.bswhealth.com/us/en/job/26022014) | Georgetown, Texas, United States |  | 2026-12-10 |  |
 | Cigna | [Patient Care Coordinator- Evernorth- Remote](https://jobs.thecignagroup.com/us/en/job/26015079) | Remote, US |  | 2026-12-10 |  |
-| City of New York | [Junior Public Health Nurse, Bureau of School Health](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017362226-junior-public-health-nurse-bureau-of-school-health) | Long Island City, NY, us |  | 2026-12-10 |  |
 | City of New York | [Phlebotomist, Bureau of Public Health Clinics](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017361601-phlebotomist-bureau-of-public-health-clinics) | New York City, NY, us |  | 2026-12-10 |  |
 | City of New York | [Phlebotomist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017361776-phlebotomist) | New York City, NY, us |  | 2026-12-10 |  |
 | City of New York | [Administrative Support, Bureau of Mental Health](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017361756-administrative-support-bureau-of-mental-health) | Long Island City, NY, us |  | 2026-12-10 |  |
+| Family Resource Home Care | [Caregiver Manager](https://family-resource-home-care.breezy.hr/p/5ce5ae567e73-caregiver-manager) | Bend, OR | $45,000 to $52,000 | 2026-12-10 |  |
 | Harris Health | [Registered Nurse II- LBJ Hospital- 2C IMU/Med Surg/Tele- Full-time- Days](https://jobs.harrishealth.org/registered-nurse-ii-lbj-hospital-2c-imu-med-surg-tele-full-time-days/job/609DD32D181CC826F63964B25AE412B9) | Houston, TX, US |  | 2026-12-10 |  |
 | Loma Linda University Health | [Clinical Nurse-Angio Specialty](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18512) | Loma Linda, CA, United States |  | 2026-12-10 |  |
 | Northwestern Memorial Healthcare | [Unit Secretary Health Unit Coordinator Surgical Care Center Part time Evenings](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166429799-unit-secretary-health-unit-coordinator-surgical-care-center-part-time-evenings-) | Winfield, IL, us |  | 2026-12-10 |  |
@@ -752,7 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Henry Ford Health | [Nursing Assistant (CNA) - Med/Surg - Joint Replacement Center](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017335876-nursing-assistant-cna-med-surg-joint-replacement-center) | Jackson, MI, us |  | 2026-12-10 |  |
 | Henry Ford Health | [Nursing Assistant (CNA) - 7 East Secured MDOC Unit](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017335652-nursing-assistant-cna-7-east-secured-mdoc-unit) | Jackson, MI, us |  | 2026-12-10 |  |
 | Henry Ford Health | [Nurse Assistant-MICU](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017335321-nurse-assistant-micu) | Detroit, MI, us |  | 2026-12-10 |  |
-| Houston Methodist | [Insurance Authorization Specialist- Neurosurgery (Medical Center)](https://houstonmethodist.wd12.myworkdayjobs.com/GTI/job/HM-Texas-Medical-Center---Scurlock-Tower/Insurance-Authorization-Specialist--Neurosurgery--Medical-Center-_JR-19500-1) | HM Texas Medical Center - Scurlock Tower |  | 2026-12-10 |  |
-| Integrated Management Strategies | [Certified Medical Assistant (sign-on and retention bonus)](https://ats.rippling.com/imstrat/jobs/0768e737-a72b-4abc-b305-127e37b2a434) | Ft Hood, TX |  | 2026-12-10 |  |
-| Integrated Management Strategies | [Registered Nurse (sign-on and retention bonus)](https://ats.rippling.com/imstrat/jobs/276ad491-7f08-47ee-9d6e-b67b94c1083a) | Ft Hood, TX |  | 2026-12-10 |  |
-| International SOS Government Medical Services | [Physical Therapist (PT) – Pain Management](https://jobs.smartrecruiters.com/InternationalSOSGovernmentMedicalServices/744000166271759-physical-therapist-pt-pain-management) | Portsmouth, VA, us |  | 2026-12-10 | US citizens/persons only |

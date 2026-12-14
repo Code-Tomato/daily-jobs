@@ -1,11 +1,12 @@
 # Internships and co-ops: Sales, marketing and communications
 
-1,118 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,108 open, newest first (by the date the scraper first saw them), updated 2026-12-14. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Eight Sleep | [Design Intern (New York)](https://jobs.ashbyhq.com/eightsleep/7a4e9c54-8d46-4577-922a-8f7398b711aa) | New York City |  | 2026-12-14 |  |
 | S&P Global | [Summer intern, Marketing](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Summer-intern--Marketing_332677) · Summer 2027 | New York, NY |  | 2026-12-13 |  |
 | S&P Global | [Summer intern, Inside Sales](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Summer-intern--Inside-Sales_332676-1) · Summer 2027 | New York, NY |  | 2026-12-13 |  |
 | S&P Global | [Summer Intern, Americas Client Coverage](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Commercial-Intern_332673-1) · Summer 2026 | New York, NY |  | 2026-12-13 |  |
@@ -61,7 +62,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | tarte cosmetics | [Spring 2027 Social Media Intern to Founder & CEO](https://apply.workable.com/j/804E4DA45A) · Spring 2027 | Miami, Florida, United States | $21/hour | 2026-12-09 |  |
 | Veolia Environnement SA | [Territory Support Intern-Water Technologies](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166057769-territory-support-intern-water-technologies) | Dallas, TX, us |  | 2026-12-09 |  |
 | Proofpoint | [Customer Success Manager Intern](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Draper-UT/Customer-Success-Manager-Intern_R15097) · Summer 2027 | Draper, UT |  | 2026-12-09 |  |
-| STCU | [Community Engagement Intern](https://jobs.smartrecruiters.com/STCU1/744000165898919-community-engagement-intern) | Liberty Lake, WA, us |  | 2026-12-08 |  |
 | Attain Sports | [Marketing Intern, Chesapeake Baysox](https://job-boards.greenhouse.io/attainsports/jobs/5504474008) | Bowie, MD |  | 2026-12-08 |  |
 | Attain Sports | [Sales Intern, Chesapeake Baysox](https://job-boards.greenhouse.io/attainsports/jobs/5504483008) | Bowie, MD |  | 2026-12-08 |  |
 | Babbel | [Social Media & Content Intern](https://jobs.ashbyhq.com/babbel/1dfd1dba-c224-44e1-b575-44965f9bc0bd) | New York | $18/hour | 2026-12-08 |  |
@@ -110,6 +110,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | HTO EMP LLC | [Marketing Intern](https://HTOemp.bamboohr.com/careers/219) · Winter 2026 | Fort Worth, Texas, United States |  | 2026-12-04 |  |
 | MetLife | [Group Benefits Sales Intern - Chicago, IL](https://www.metlifecareers.com/en_US/ml/JobDetail/Group-Benefits-Sales-Intern-Chicago-IL/20628) | Chicago, United States |  | 2026-12-04 |  |
 | TikTok | [Creator Marketing Project Intern (TikTok Shop - US Operation) - 2027 Start](https://lifeattiktok.com/search/7714962359157082421) | Los Angeles, California, United States of America |  | 2026-12-04 |  |
+| J Street | [Communications Intern](https://jstreet.bamboohr.com/careers/262) | Washington, District of Columbia, United States | $19/hour | 2026-12-03 |  |
 | A.N. Publishing | [Graphic Design & Social Media Intern (Intern)](https://jobs.smartrecruiters.com/ANPublishing1/744000164947809-graphic-design-social-media-intern-intern-) | New York, NY, us |  | 2026-12-03 |  |
 | Bose | [Copywriter Co-op](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Copywriter-Co-op_R29365) | US, MA - Framingham | $22 to $28/hour | 2026-12-03 |  |
 | JCC Greater Boston | [2027 Summer Day Camp Photographer/Social Media Intern, Camp Grossman](https://apply.workable.com/j/77FA274252) · Summer 2027 | Dover, Massachusetts, United States | $16 to $17/hour | 2026-12-03 |  |
@@ -124,7 +125,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Nasdaq | [Presales Coordination & Business Support - 2027 Summer Internship](https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/USA---New-York-City---New-York/Presales-Coordination---Business-Support---2027-Summer-Internship_R0027218) · Summer 2027 | USA - New York City - New York |  | 2026-12-03 |  |
 | Veolia Environnement SA | [Field Service Representative -Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164837212-field-service-representative-intern) | Atlanta, GA, us |  | 2026-12-03 |  |
 | Boston Scientific | [Commercial Sales & Marketing Intern - Endoscopy](https://bostonscientific.eightfold.ai/careers/job/563602813673975) · Winter 2027 | US | $60,216 to $75,816 | 2026-12-03 | no visa sponsorship |
-| J Street | [Communications Intern](https://jstreet.bamboohr.com/careers/262) | Washington, District of Columbia, United States | $19/hour | 2026-12-03 |  |
 | Cisco | [Amplify Marketing Specialist I (Intern) - United States](https://careers.cisco.com/global/en/job/2028393) | San Jose, California, United States of America | $44,000 to $185,000 | 2026-12-02 |  |
 | Golden Hippo | [Copywriter Intern - Spring 2027](https://www.golden-careers.com/jobs/4759796005?gh_jid=4759796005) · Spring 2027 | Remote | $18 to $20/hour | 2026-12-02 |  |
 | hello82 | [Customer Experience Intern](https://ats.rippling.com/hello82-careers/jobs/153dcd76-4240-4828-b234-012ecc8a9dac) | Los Angeles, CA |  | 2026-12-02 |  |
@@ -225,7 +225,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | The Brand Guild | [PR Intern: Spirits Team](https://thebrandguild.bamboohr.com/careers/270) | Washington, District of Columbia, United States |  | 2026-11-25 |  |
 | The Brand Guild | [Social Media Intern](https://thebrandguild.bamboohr.com/careers/271) | Washington, District of Columbia, United States |  | 2026-11-25 |  |
 | The Brand Guild | [PR Intern: Food, Beverage and Hospitality](https://thebrandguild.bamboohr.com/careers/276) | Washington, District of Columbia, United States |  | 2026-11-25 |  |
-| The Tech Interactive | [STEM Impact & Data Reporting Intern](https://ats.rippling.com/the-tech/jobs/1681a3cc-c0d0-4161-8fcc-6edac78f0475) | San Jose, CA |  | 2026-11-25 |  |
 | SurePoint | [Inside Sales and Support Internship](https://surepoint.bamboohr.com/careers/119) | Atwood, Kansas, United States |  | 2026-11-25 |  |
 | CME Group | [Client Development & Sales Intern - Summer 2027](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Client-Development---Sales-Intern---Summer-2027_35059-1) · Summer 2027 | Chicago - 20 S. Wacker | $21.68 to $36.10/hour | 2026-11-24 | no visa sponsorship |
 | Endeavor | [Internal Communications Internship / Undergraduate or Graduate - Summer 2027](https://careers.endeavor.org/jobs/8783053-internal-communications-internship-undergraduate-or-graduate-summer-2027) · Summer 2027 | New York, United States (hybrid) | $17/hour | 2026-11-24 |  |
@@ -252,9 +251,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Dow | [Local College Co-op- Remediation & Restoration Admin Support](https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Local-College-Co-op--Remediation---Restoration-Admin-Support_R2069671) | Midland (MI, USA) |  | 2026-11-21 | no visa sponsorship |
 | FieldPulse | [Customer Success Internship](https://ats.rippling.com/fieldpulse/jobs/d8f74abd-be99-4d57-8bd4-b5aa4f25303a) · Summer 2027 | Dallas, TX |  | 2026-11-21 |  |
 | FieldPulse | [Customer Success Operation & Automations Internship](https://ats.rippling.com/fieldpulse/jobs/9cacb903-b43e-445a-8e03-8f184f96ae1e) | Dallas, TX |  | 2026-11-21 |  |
-| FieldPulse | [Data Migrations Internship](https://ats.rippling.com/fieldpulse/jobs/a409a953-f958-495b-b021-8a90ef7adb3f) | Dallas, TX |  | 2026-11-21 |  |
 | FieldPulse | [Digital Enablement Internship](https://ats.rippling.com/fieldpulse/jobs/3a5fdad9-cbe6-4a6b-bd55-5c9004db5d41) | Dallas, TX |  | 2026-11-21 |  |
-| FieldPulse | [Technical Solutions Internship](https://ats.rippling.com/fieldpulse/jobs/9dbcf1f1-489a-47d1-a458-d692a9203066) · Summer 2027 | Dallas, TX |  | 2026-11-21 |  |
 | Goldbug | [Merchandising Internship](https://goldbugtrial.bamboohr.com/careers/274) | Denver, Colorado, United States |  | 2026-11-21 |  |
 | NVIDIA | [Product Marketing Intern, DGX Products - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Marketing-Intern--DGX-Products---Summer-2027_JR2029456-1) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-21 |  |
 | REEKON Tools | [Design Intern](https://jobs.lever.co/reekon-tools/0c5b8ec8-0ee0-41aa-84e1-8749d8c7e117) | Boston, MA |  | 2026-11-21 |  |
@@ -329,7 +326,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | NBCUniversal | [Focus Features Publicity & Marketing Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000161879639-focus-features-publicity-marketing-internships-summer-2027) · Summer 2027 | Universal City, CA, us | $19/hour | 2026-11-17 | no visa sponsorship |
 | Stand Together | [KIP Spring 2027 - Communications Intern - Sutherland Institute](https://jobs.lever.co/standtogether/8a9406fe-976b-4a66-98eb-6f41da365dfa) · Spring 2027 | Salt Lake City, Utah |  | 2026-11-17 |  |
 | Stand Together | [KIP Spring 2027 - Policy Research & TikTok Content Intern - Sutherland Institute](https://jobs.lever.co/standtogether/b592294a-453f-42b5-a51e-f8d93e9010a3) · Spring 2027 | Salt Lake City, Utah |  | 2026-11-17 |  |
-| Veolia Environnement SA | [Field Service Representative -Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000161862130-field-service-representative-intern) | Pottstown, PA, us |  | 2026-11-17 |  |
 | Xometry | [Sales Intern](https://job-boards.greenhouse.io/xometry/jobs/5296555007) | North Bethesda, MD | $22/hour | 2026-11-17 |  |
 | Xometry | [Sales Intern](https://job-boards.greenhouse.io/xometry/jobs/5296559007) | Lexington, KY | $22/hour | 2026-11-17 |  |
 | NCFC Youth | [Intern- Marketing and Development](https://ncfcyouth.bamboohr.com/careers/114) | Raleigh, North Carolina, United States |  | 2026-11-17 |  |
@@ -404,8 +400,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Townsquare Media | [Part-Time Radio & Digital Media Internship – NYS Broadcaster](https://careers.townsquaremedia.com/job-details/?gh_jid=8374136) | Albany, NY | $16/hour | 2026-11-11 |  |
 | UnitedHealth Group | [Corporate, Communications Intern - Eden Prairie, MN](https://careers.unitedhealthgroup.com/job/eden-prairie/corporate-communications-intern-eden-prairie-mn/34088/101043725328) | Eden Prairie, Minnesota | $18 to $32/hour | 2026-11-11 | no visa sponsorship |
 | UnitedHealth Group | [Enterprise Partnerships Internship - PBDP - Walnut Creek, CA](https://careers.unitedhealthgroup.com/job/eden-prairie/enterprise-partnerships-internship-pbdp-walnut-creek-ca/34088/103120836992) | Eden Prairie, Minnesota | $18 to $32/hour | 2026-11-11 | no visa sponsorship |
-| Walmart Global Tech | [Summer 2027 Corporate Intern: Back to College Marketing Intern](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Upstream-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Corporate-Intern_R-2697381) · Summer 2027 | (USA) Upstream Building AR Bentonville Home Office | $21 to $40/hour | 2026-11-10 |  |
 | Beli | [Growth Intern - School Year](https://beli.breezy.hr/p/bdb9a1531d83-growth-intern-school-year) | New York, NY |  | 2026-11-10 |  |
+| Walmart Global Tech | [Summer 2027 Corporate Intern: Back to College Marketing Intern](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Upstream-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Corporate-Intern_R-2697381) · Summer 2027 | (USA) Upstream Building AR Bentonville Home Office | $21 to $40/hour | 2026-11-10 |  |
 | Intuitive Surgical | [Marketing Events Intern](https://jobs.smartrecruiters.com/Intuitive/744000160748558-marketing-events-intern) | Sunnyvale, CA, us |  | 2026-11-10 |  |
 | Lowe's | [Industrial Design (Global Merchandising) - Undergrad Internship - Summer 2027](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mooresville-NC-SSC-1999/Industrial-Design--Global-Merchandising----Undergrad-Internship---Summer-2027_JR-02700515) · Summer 2027 | Mooresville, NC (SSC) 1999 |  | 2026-11-10 |  |
 | Adaptive Security | [GTM Intern - Winter/Spring](https://jobs.ashbyhq.com/adaptivesecurity/65a632db-db1a-47ae-9d10-1057c5640c24) · Winter | LA | $35/hour | 2026-11-10 |  |
@@ -634,7 +630,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Jomboy Media | [Content Research Intern- Spring 2027](https://job-boards.greenhouse.io/jomboymedia/jobs/4478123009) · Spring 2027 | New York, New York, United States |  | 2026-11-04 |  |
 | Jomboy Media | [Content Research Intern- Summer 2027](https://job-boards.greenhouse.io/jomboymedia/jobs/4478121009) · Summer 2027 | New York, New York, United States |  | 2026-11-04 |  |
 | Motorola Solutions | [Presales Business Manager - Internship 2027](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Presales-Business-Manager---Internship-2027_R70094) | Allen, TX (TX139) (hybrid) |  | 2026-11-04 |  |
-| OTTO Engineering | [Multimedia Design Intern - Summer 2027](https://otto-engineering-inc.breezy.hr/p/dfdf70676491-multimedia-design-intern-summer-2027) · Summer 2027 | Carpentersville, IL | $16/hour | 2026-11-04 | no visa sponsorship |
+| OTTO Engineering | [Multimedia Design Intern - Summer 2027](https://otto-engineering-inc.breezy.hr/p/dfdf70676491-multimedia-design-intern-summer-2027) · Summer 2027 | Carpentersville, IL | $18/hour | 2026-11-04 | no visa sponsorship |
 | PTC | [Training Content Creator Intern (Summer 2027)](https://ptc.wd1.myworkdayjobs.com/PTC/job/Boston-MA-USA/Training-Content-Creator-Intern_JR112942-1) · Summer 2027 | Boston, MA, USA | $28 to $32/hour | 2026-11-04 | no visa sponsorship |
 | Reporters Committee for Freedom of the Press | [Summer 2027 Communications Internship](https://jobs.smartrecruiters.com/ReportersCommitteeForFreedomOfThePress/744000159402876-summer-2027-communications-internship) · Summer 2027 | Washington, DC, us |  | 2026-11-04 |  |
 | Teradyne | [Technical Writer Co-Op, Spring 2027, (Teradyne, North Reading, MA)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Technical-Writer-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1447301800/) · Spring 2027 | North Reading, MA, US | $25.50 to $47/hour | 2026-11-04 | no visa sponsorship |
@@ -670,7 +666,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Alaska Wildlife Conservation Center | [Social Media & Content Creation Internship](https://awcc.bamboohr.com/careers/92) · Summer 2027 | Girdwood, Alaska, United States | $15/hour | 2026-11-04 |  |
 | Storage Scholars | [Inside Sales Representative (Part Time Internship)](https://storage-scholars.breezy.hr/p/2d9409d72b94-inside-sales-representative-part-time-internship) | Winston-Salem, NC (hybrid) |  | 2026-11-04 |  |
 | Tenstorrent University | [GTM (FAE & Customer Success) and Product Intern](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5274249007) | Santa Clara, California, United States; Toronto, Ontario, Canada |  | 2026-11-04 |  |
-| Avery Dennison | [Marketing Communications Intern Summer 2027](https://jobs.smartrecruiters.com/AveryDennison/744000158046379-marketing-communications-intern-summer-2027) · Summer 2027 | Mentor, OH, us | $22 to $27/hour | 2026-11-04 | no visa sponsorship |
 | Center for Strategic and International Studies, Inc. | [Intern, Communications (Spring 2027)](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4467776009) · Spring 2027 | Washington, D.C. | $18.40 to $20.40/hour | 2026-11-04 |  |
 | EquipmentShare | [Intern: Fleet Corporate Sales](https://www.equipmentshare.com/careers/openings/?gh_jid=8327152) | Columbia, MO (Headquarters) |  | 2026-11-04 |  |
 | Inch & Co | [Marketing & Content Creation Internship](https://inchandco.bamboohr.com/careers/502) · Summer 2027 | York, Pennsylvania, United States |  | 2026-11-04 |  |
@@ -692,7 +687,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Syngenta Group | [Customer Experience Specialist Intern - East USA](https://jobs.smartrecruiters.com/SyngentaGroup/744000156336351-customer-experience-specialist-intern-east-usa) | West Palm Beach, Florida, us | $20 to $45/hour | 2026-11-04 |  |
 | Ursa Major | [2027 Summer Marketing & Communications Intern](https://ursamajor.com/careers/?gh_jid=4744833005) · Summer 2027 | Berthoud, Colorado | $30/hour | 2026-11-04 | US citizens/persons only |
 | Avery Dennison | [Sales Excellence Intern - Summer 2027](https://jobs.smartrecruiters.com/AveryDennison/744000156046639-sales-excellence-intern-summer-2027) · Summer 2027 | Mentor, OH, us | $22 to $27/hour | 2026-11-04 | no visa sponsorship |
-| German American Chambers of Commerce | [[BESTAR] Commercial Sales Intern](https://german-american-chambers-of-commerce.breezy.hr/p/7027b416d92c-bestar-commercial-sales-intern) | Atlanta, GA |  | 2026-11-04 |  |
 | RR Donnelley | [Sales Intern](https://jobs.smartrecruiters.com/RRDonnelley/744000156075839-sales-intern) | Seattle, WA, us | $22.14/hour | 2026-11-04 |  |
 | AMOREPACIFIC US, INC | [Global Marketing & Social Intelligence Intern, LA HQ](https://job-boards.greenhouse.io/amorepacificusinc/jobs/4453302009) | Los Angeles (hybrid) | $18 to $21/hour | 2026-11-04 |  |
 | Anchor Home | [Content Creation & Marketing Intern - Spring 2027](https://ats.rippling.com/anchorhome/jobs/0b54c593-2925-40ad-8eaf-1d050e60a790) · Spring 2027 | Timonium, MD | $17/hour | 2026-11-04 |  |
@@ -707,7 +701,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Carlisle | [Marketing Intern](https://jobs.smartrecruiters.com/Carlisle/3743990016096316-marketing-intern) | Carlisle, Pennsylvania, us |  | 2026-11-04 |  |
 | Carlisle | [Project Data & Specification Sales Intern](https://jobs.smartrecruiters.com/Carlisle/3743990016096286-project-data-specification-sales-intern) | Portland, Maine, us |  | 2026-11-04 |  |
 | EFI Foundation | [Communications Intern or Fellow, Spring 2027](https://efifoundation.bamboohr.com/careers/42) · Spring 2027 | Washington, District of Columbia, United States (hybrid) | $20 to $27/hour | 2026-11-04 |  |
-| AECOM | [Communications Intern – Hiring Event with AECOM – Atlanta, GA](https://jobs.smartrecruiters.com/AECOM2/744000155034840-communications-intern-hiring-event-with-aecom-atlanta-ga) · Summer 2027 | Atlanta, GA, us |  | 2026-11-04 | no visa sponsorship |
 | Louis Dreyfus Company | [Merchandising Intern](https://jobs.smartrecruiters.com/LouisDreyfusCompany/744000154913889-merchandising-intern) | Grand Junction, IA, us |  | 2026-11-04 |  |
 | Renewal by Andersen Metro & Midwest | [Sales and Marketing Intern](https://job-boards.greenhouse.io/mooreholdingsllc/jobs/4367204009) | Indianapolis, IN | $18/hour | 2026-11-04 |  |
 | Advanced Space | [2026-2027 Technical Growth and Capture Intern/Co-op](https://job-boards.greenhouse.io/advancedspace/jobs/4444656009) | Westminster, CO | $21 to $27/hour | 2026-11-04 | US citizens/persons only |
@@ -730,7 +723,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Katapult Network | [Sales & Marketing Internship (Summer 2027)](https://katapult.breezy.hr/p/ef3570031815-sales-marketing-internship-summer-2027) · Summer 2027 | Bloomington, MN | $16/hour | 2026-11-04 |  |
 | TEGNA Inc. | [2027 Summer News Intern / Multiple Locations](https://boards.greenhouse.io/tegnainc/jobs/5249414007?gh_jid=5249414007) · Summer 2027 | Any TEGNA Station Location ; Tysons, Virginia, United States | $15 to $21.30/hour | 2026-11-04 |  |
 | Pencor Services | [Social Media Internship](https://pencor.bamboohr.com/careers/1098) | Lehighton, Pennsylvania, United States |  | 2026-11-04 |  |
-| Pilot Company | [Program Intern, Salesforce - SC Fuels](https://jobs.smartrecruiters.com/PilotCompany/744000151650014-program-intern-salesforce-sc-fuels) | Orange, CA, us | $18.50 to $29.50/hour | 2026-11-04 |  |
 | Clinton Foundation | [2027 Spring Communications Intern (Onsite)](https://www.clintonfoundation.org/careers/apply/?gh_jid=8004013003) · Spring 2027 | Little Rock, Arkansas |  | 2026-11-04 |  |
 | Clinton Foundation | [2027 Spring Philanthropy and Partnerships Intern](https://www.clintonfoundation.org/careers/apply/?gh_jid=8004015003) · Spring 2027 | Little Rock, Arkansas |  | 2026-11-04 |  |
 | Avery Dennison | [Sales Intern - Summer 2027](https://jobs.smartrecruiters.com/AveryDennison/744000150153603-sales-intern-summer-2027) · Summer 2027 | Mentor, OH, us | $22 to $27/hour | 2026-11-04 |  |
@@ -756,3 +748,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | RF-SMART | [SaaS Sales Internship - Summer 2027](https://job-boards.greenhouse.io/rfsmart/jobs/5409028008) · Summer 2027 | Jacksonville, Florida, United States | $20/hour | 2026-11-04 | no visa sponsorship |
 | AMOREPACIFIC US, INC | [Laneige PR Intern](https://job-boards.greenhouse.io/amorepacificusinc/jobs/4158316009) | New York, NY | $18 to $21/hour | 2026-11-04 |  |
 | AKS Internships | [2027 AKS Marketing Internship Program](https://job-boards.greenhouse.io/aks-internships/jobs/4395456009) | Tualatin, Oregon, United States; Vancouver, Washington, United States | $19 to $25/hour | 2026-11-04 |  |
+| Symphony Communication Services | [Intern, Customer Success](https://symphony.com/company/apply?gh_jid=8125850) | New York | $30/hour | 2026-11-04 |  |
+| Dynamic Catholic | [Internship - Email Marketing](https://jobs.lever.co/dynamiccatholic/09f21913-6fc3-461f-83d2-0e931f7e2495) | Erlanger, Kentucky |  | 2026-11-04 |  |
+| Dynamic Catholic | [Internship - Writer](https://jobs.lever.co/dynamiccatholic/e68a1cce-60c3-4820-a512-a2b4dc627484) | Erlanger, Kentucky |  | 2026-11-04 |  |
+| Hexagroup | [Marketing Intern](https://jobs.smartrecruiters.com/Hexagroup/744000146591538-marketing-intern) | Houston, TX, us |  | 2026-11-04 |  |
+| Hexagroup | [Marketing Copywriter Intern](https://jobs.smartrecruiters.com/Hexagroup/744000146587141-marketing-copywriter-intern) | Houston, TX, us |  | 2026-11-04 |  |
+| Legna Software | [Marketing Intern](https://legna-software.breezy.hr/p/d1006b70099a-marketing-intern) | WINSTON-SALEM, NC |  | 2026-11-04 |  |
+| Pensive | [Growth Intern (Fall 2026)](https://jobs.ashbyhq.com/pensive/d8c792b9-75dc-4793-9d51-fd7677c2a6e5) · Fall 2026 | San Francisco |  | 2026-11-04 |  |
+| OpenSesame | [Year-Round Internship - Partnerships Team](https://boards.greenhouse.io/opensesame/jobs/8166817?gh_jid=8166817) | Remote | $18/hour | 2026-11-04 |  |

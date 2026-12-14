@@ -1,11 +1,15 @@
 # New grad and entry level: Finance, accounting and banking
 
-2,806 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+2,794 open, newest first (by the date the scraper first saw them), updated 2026-12-14. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Huntington Bank | [Customer Experience Banker - Ashtabula (32-35 hrs/wk - Full Benefits Eligibility)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Ashtabula-OH/Customer-Experience-Banker---Ashtabula--32-35-hrs-wk---Full-Benefits-Eligibility-_R0078565) | Ashtabula, OH |  | 2026-12-14 | no visa sponsorship |
+| Jobgether | [Claims Processing Assistant Neurosurgery](https://jobs.lever.co/jobgether/1cb9ed46-93f4-4e5f-9c1d-8b3f8beb5961) | US | $36,940 to $66,643 | 2026-12-14 |  |
+| JPMorgan Chase | [Relationship Banker - Elizabeth North Broad - Elizabeth, NJ (Bilingual Spanish/English Required)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814244) | Elizabeth, NJ, United States |  | 2026-12-14 |  |
+| ONEOK | [Financial Analyst I - Financial Planning](https://oneok.wd1.myworkdayjobs.com/ONEOK/job/Tulsa-OK/Financial-Analyst-I---Financial-Planning_R9317) | Tulsa, OK | $60,000 to $90,000 | 2026-12-14 |  |
 | City of New York | [Portfolio Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413726-portfolio-specialist) | New York City, NY, us |  | 2026-12-12 |  |
 | Aeroseal | [FP&A Specialist I](https://aeroseal.breezy.hr/p/8689fd992887-fp-a-specialist-i) | Miamisburg, OH |  | 2026-12-12 |  |
 | Capital One | [Associate, Financial Planning & Analysis - Capital One Auto](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Associate--Financial-Planning---Analysis---Capital-One-Auto_R1005233-1) | Plano, TX (hybrid) |  | 2026-12-12 | no visa sponsorship |
@@ -76,7 +80,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Liberty Mutual | [Field Property Claims Adjuster](https://searchjobs.libertymutualgroup.com/careers/job/618521308870) | Baton Rouge, Louisiana, United States |  | 2026-12-11 |  |
 | Liberty Mutual | [Field Property Claims Adjuster](https://searchjobs.libertymutualgroup.com/careers/job/618521308884) | Renton, Washington, United States |  | 2026-12-11 |  |
 | Liberty Mutual | [Field Property Claims Adjuster](https://searchjobs.libertymutualgroup.com/careers/job/618521308881) | Dupont, Washington, United States |  | 2026-12-11 |  |
-| Louis Dreyfus Company | [Food Ingredients Trader Trainee](https://jobs.smartrecruiters.com/LouisDreyfusCompany/744000166543959-food-ingredients-trader-trainee) | Wilton, CT, us |  | 2026-12-11 | no visa sponsorship |
 | NielsenIQ | [Sales Coordinator, Financial Services Team](https://jobs.smartrecruiters.com/NielsenIQ/744000166445429-sales-coordinator-financial-services-team) | New York, NY, us | $41,000 to $65,000 | 2026-12-11 |  |
 | Packard Culligan Water | [Billings/Laurel, MT Install Technician](https://job-boards.greenhouse.io/packardculliganwater/jobs/8231840003) | Billings/Laurel, MT | $24/hour | 2026-12-11 |  |
 | Pinnacol Assurance | [Bilingual Claims Representative II](https://job-boards.greenhouse.io/pinnacolassurance/jobs/8449900) | United States | $65,300 to $80,000 | 2026-12-11 |  |
@@ -166,6 +169,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | JPMorgan Chase | [Relationship Banker - Park Ave and 55th St. - New York, NY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814958) | New York, NY, United States |  | 2026-12-09 |  |
 | JPMorgan Chase | [Relationship Banker - Chinatown - New York, NY - English/Cantonese Required.](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815163) | New York, NY, United States |  | 2026-12-09 |  |
 | JPMorgan Chase | [Relationship Banker - (New Build) Holmes Ave and Monroe, Huntsville, AL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815193) | Huntsville, AL, United States |  | 2026-12-09 |  |
+| Katapult Network | [Accounting Assistant (Entry-Level)](https://katapult.breezy.hr/p/dfc50769051d-accounting-assistant-entry-level) | Minneapolis, MN |  | 2026-12-09 |  |
 | NextEra Energy | [Associate Trading Analyst - NextEra](https://jobs.nexteraenergy.com/job/Juno-Beach-Associate-Trading-Analyst-NextEra-FL-33408/1456944800/) | Juno Beach, FL, US |  | 2026-12-09 |  |
 | NielsenIQ | [Sales Coordinator, Financial Services Team](https://jobs.smartrecruiters.com/NielsenIQ/744000165993617-sales-coordinator-financial-services-team) | Boston, MA, us | $41,000 to $65,000 | 2026-12-09 |  |
 | Optimal Care | [Billing Specialist](https://job-boards.greenhouse.io/optimalcare/jobs/5501473008) | Bingham Farms, MI | $20 to $24/hour | 2026-12-09 |  |
@@ -298,7 +302,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Regions Financial | [Relationship Banker II - East Nashville Branch](https://careers.regions.com/us/en/job/R108100) | Nashville, Tennessee, United States of America | $46,120.20 to $55,160 | 2026-12-05 |  |
 | Regions Financial | [Relationship Banker I - Hanley Rd](https://careers.regions.com/us/en/job/R108101) | Brentwood, Missouri, United States of America | $39,601.10 to $46,880 | 2026-12-05 |  |
 | Smiths Group | [Accounts Payable Clerk](https://jobs.smartrecruiters.com/SmithsGroup2/744000165241645-accounts-payable-clerk-) | 93 Lexington Drive, Laconia, NEW HAMPSHIRE, us |  | 2026-12-05 |  |
-| Steelcase Inc. | [Financial Analyst](https://jobs.smartrecruiters.com/SteelcaseInc/3743990017251926-financial-analyst) | Grand Rapids, Michigan, us |  | 2026-12-05 |  |
 | Truist | [Treasury Sales Analyst](https://careers.truist.com/us/en/job/R0122366) | Dallas, Texas, USA |  | 2026-12-05 |  |
 | Truist | [Wealth Business Analyst](https://careers.truist.com/us/en/job/R0121501) | Atlanta, Georgia, USA |  | 2026-12-05 |  |
 | UnitedHealth Group | [Actuarial Analyst - ALDP - 2406078](https://careers.unitedhealthgroup.com/job/minnetonka/actuarial-analyst-aldp-2406078/34088/104177150784) | Minnetonka, Minnesota | $104,370 to $107,100 | 2026-12-05 |  |
@@ -335,7 +338,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | The Quality Group | [Business Operations Controller (gn) – Production Business Partnering](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5058977101) | Hamburg (hybrid) |  | 2026-12-04 |  |
 | The Quality Group GmbH | [Business Operations Controller (gn) – Production Business Partnering](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5058976101) | Hamburg (hybrid) |  | 2026-12-04 |  |
 | Worley | [Document Controller I](https://jobs.worley.com/careers/job/1133917273435) | Navi Mumbai, MH, IN; Kuala Lumpur, Federal Territory of Kuala Lumpur,  |  | 2026-12-04 |  |
-| AIR Communities | [Analyst, Portfolio Insights](https://jobs.smartrecruiters.com/AIRCommunities/744000165101270--analyst-portfolio-insights) | Chicago, IL, us | $85,000 to $95,000 | 2026-12-04 |  |
 | Black & Veatch | [Payroll Clerk - Kingston](https://careers.bv.com/BVCI/job/Harriman-Payroll-Clerk-Kingston-TN-37748/1463194633/) | Harriman, TN, US |  | 2026-12-04 |  |
 | Freddie Mac | [Multifamily Asset Management Analyst](https://careers.freddiemac.com/us/en/job/JR17824) | McLean, Virginia, United States of America | $62,000 to $94,000 | 2026-12-04 |  |
 | Grant Thornton | [Finance Transformation Experienced Associate](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/116439) | Philadelphia, PA, United States | $92,000 to $111,090 | 2026-12-04 |  |
@@ -368,7 +370,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | JPMorgan Chase | [Associate Relationship Banker - Denver metro, CO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813108) | Denver, CO, United States |  | 2026-12-03 |  |
 | Kiewit | [Finance Analyst 1 - Kiewit Offshore Services](https://kiewitcareers.kiewit.com/job/Ingleside-Finance-Analyst-1-Kiewit-Offshore-Services-TX/1427527900/) | Ingleside, TX, US |  | 2026-12-03 | no visa sponsorship |
 | Propelus | [Financial Planning Analyst (Hybrid - Jacksonville, FL, USA)](https://jobs.ashbyhq.com/propelus/5346433c-cc3e-4432-91f5-4d5ceb9b733e) | Hybrid - Jacksonville, FL |  | 2026-12-03 |  |
-| Public Storage | [Indirect Tax Analyst I](https://jobs.smartrecruiters.com/PublicStorage/744000164918519-indirect-tax-analyst-i) | Frisco, TX, us |  | 2026-12-03 | no visa sponsorship |
 | The Quality Group | [Business Operations Controller (gn) – Product Costing & Inventory Valuation](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5057265101) | Hamburg (hybrid) |  | 2026-12-03 |  |
 | The Quality Group GmbH | [Business Operations Controller (gn) – Product Costing & Inventory Valuation](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5057264101) | Hamburg (hybrid) |  | 2026-12-03 |  |
 | AgWest Farm Credit | [Loan Specialist](https://job-boards.greenhouse.io/agwestfarmcredit/jobs/4526416009) | Pasco, WA | $44,200 to $72,600 | 2026-12-03 | no visa sponsorship |
@@ -669,7 +670,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | M&T Bank | [Universal Banker](https://mtb.wd5.myworkdayjobs.com/MTB/job/Dover-DE/Universal-Banker_R92268) | Dover, DE | $18.68 to $31.14/hour | 2026-11-26 |  |
 | M&T Bank | [Universal Banker](https://mtb.wd5.myworkdayjobs.com/MTB/job/Clifton-Park-NY/Universal-Banker_R92452) | Clifton Park, NY | $18.68 to $31.14/hour | 2026-11-26 |  |
 | NextEra Energy | [Financial Analyst I](https://jobs.nexteraenergy.com/job/Juno-Beach-Financial-Analyst-I-FL-33408/1453774300/) | Juno Beach, FL, US |  | 2026-11-26 |  |
-| Public Storage | [Real Estate Financial Analyst](https://jobs.smartrecruiters.com/PublicStorage/744000163746459-real-estate-financial-analyst) | Frisco, TX, us |  | 2026-11-26 | no visa sponsorship |
 | Regions Financial | [Relationship Banker I - Trussville Marketplace Branch - Trussville AL](https://careers.regions.com/us/en/job/R107917) | Trussville, Alabama, United States of America | $39,601.10 to $46,880 | 2026-11-26 |  |
 | Regions Financial | [Mortgage Loan Officer - Texas - Multiple Locations](https://careers.regions.com/us/en/job/R107934) | Houston, Texas, United States of America |  | 2026-11-26 |  |
 | Regions Financial | [Mortgage Loan Officer - North Carolina - Multiple Locations](https://careers.regions.com/us/en/job/R107922) | Raleigh, North Carolina, United States of America |  | 2026-11-26 |  |
@@ -720,7 +720,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BNY | [2027 BNY Analyst Program – Credit and Trading - (New York, NY)](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84368) | New York, NY, United States | $52,000 to $95,000 | 2026-11-25 | no visa sponsorship |
 | BNY | [2027 BNY Analyst Program – Credit and Trading - (Pittsburgh, PA)](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84372) | Pittsburgh, PA, United States | $52,000 to $95,000 | 2026-11-25 | no visa sponsorship |
 | Cardinal Health | [Jr. Analyst , Finance Ops (Chargebacks)](https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/PR-Guaynabo-Bldg-10/Jr-Analyst---Finance-Ops--Chargebacks-_20191717) | PR-Guaynabo-Bldg 10 |  | 2026-11-25 |  |
-| City and County of San Francisco | [Tax Auditor-Appraiser - Office of the Assessor-Recorder (4220)](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017068606-tax-auditor-appraiser-office-of-the-assessor-recorder-4220-) | San Francisco, CA, us |  | 2026-11-25 |  |
 | eBay | [Accounting Associate – Goldin](https://ebay.wd5.myworkdayjobs.com/apply/job/Runnemede/Accounting-Associate---Goldin_R0077558) | Runnemede | $65,000 to $70,000 | 2026-11-25 |  |
 | FIGS | [Accounts Payable Specialist](https://job-boards.greenhouse.io/figs15/jobs/8960083002) | Santa Monica, CA | $70,000 to $72,500 | 2026-11-25 |  |
 | Huntington Bank | [Customer Experience Banker - Broadview Hts, OH](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Broadview-Heights-OH/Customer-Experience-Banker---Broadview-Hts--OH_R0078134) | Broadview Heights, OH |  | 2026-11-25 | no visa sponsorship |
@@ -756,3 +755,4 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Regions Financial | [Relationship Banker II - Tradewinds Branch - Clarksville TN](https://careers.regions.com/us/en/job/R107898) | Clarksville, Tennessee, United States of America | $41,508.18 to $49,644 | 2026-11-25 |  |
 | Regions Financial | [Relationship Banker I - Oxford Quintard Ave Branch - Oxford AL](https://careers.regions.com/us/en/job/R107872) | Oxford, Alabama, United States of America | $37,621.05 to $44,536 | 2026-11-25 |  |
 | Regions Financial | [Relationship Banker I - Theodore Hamilton Blvd. Branch - Mobile AL](https://careers.regions.com/us/en/job/R107885) | Theodore, Alabama, United States of America | $37,621.05 to $44,536 | 2026-11-25 |  |
+| Regions Financial | [Relationship Banker II - Glenwood Branch](https://careers.regions.com/us/en/job/R107873) | Raleigh, North Carolina, United States of America | $48,426.21 to $57,918 | 2026-11-25 |  |

@@ -1,6 +1,6 @@
 # New grad and entry level: Product, program and project management
 
-274 open, newest first (by the date the scraper first saw them), updated 2026-12-13.
+269 open, newest first (by the date the scraper first saw them), updated 2026-12-14.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
@@ -32,7 +32,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Positive Energy Solar | [Internal Hire - Commercial & Service Junior Project Manager](https://positiveenergysolar.bamboohr.com/careers/246) | Albuquerque , New Mexico, United States | $58,000 | 2026-12-04 |  |
 | City of New York | [Associate Project Manager - Technical Reviewer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017211036-associate-project-manager-technical-reviewer) | Corona, NY, us |  | 2026-12-03 |  |
 | Ford | [Product Manager](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73744) | Dearborn, MI, United States | $72,480 to $162,120 | 2026-12-03 | no visa sponsorship |
-| REXEL | [Project Manager](https://jobs.smartrecruiters.com/REXEL1/744000164817579-project-manager) | Sacramento, CA, us | $23 to $34/hour | 2026-12-03 |  |
 | Sharp HealthCare | [Product Manager I - Digital Marketing - Day Shift - Full Time](https://sharp.wd1.myworkdayjobs.com/External/job/Virtual/Product-Manager-I---Digital-Marketing---Day-Shift---Full-Time_JR211933) | Virtual (remote) | $55.31 to $79.92/hour | 2026-12-03 |  |
 | St. Joseph Center | [Licensed ICMS Program Manager - Care Campus](https://jobs.smartrecruiters.com/STJOSEPHCENTER/744000164671479-licensed-icms-program-manager-care-campus) | Los Angeles, CA, us |  | 2026-12-02 |  |
 | Black & Veatch | [Design Build Project Manager](https://careers.bv.com/job/Blue-Ash-Design-Build-Project-Manager-OH/1462319133/) | Blue Ash, OH, US |  | 2026-12-02 |  |
@@ -63,13 +62,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Black & Veatch | [Distribution Project Manager](https://careers.bv.com/job/Cary-Distribution-Project-Manager-NC/1458986733/) | Orlando, FL, US |  | 2026-11-21 |  |
 | Black & Veatch | [Project Manager - St. George, Utah](https://careers.bv.com/job/Project-Manager-St_-George%2C-Utah-UT/1459054733/) | UT, US |  | 2026-11-21 |  |
 | Southwest Research Institute | [ASSOCIATE SPECIALIST - SPECIALIST - SIGINT Solutions Project Management](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=16-01576) | San Antonio, Texas |  | 2026-11-21 | US citizens/persons only |
-| City of New York | [Project Manager Modernization Program](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016990396-project-manager-modernization-program) | New York, NY, us |  | 2026-11-20 |  |
 | City of New York | [BOB - Associate Project Manager 3](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016990166-bob-associate-project-manager-3) | New York City, NY, us |  | 2026-11-20 | clearance |
 | Curtin Maritime | [Associate Project Manager](https://curtinmaritime.bamboohr.com/careers/412) | Long Beach, California, United States |  | 2026-11-20 |  |
 | Eating Recovery Center | [Child and Adolescent Program Manager](https://job-boards.greenhouse.io/erc8585757pathlight53t353/jobs/4515615009) | IL-Northbrook | $66,000 to $77,900 | 2026-11-20 |  |
 | TikTok | [TikTok Local Services - Merchant & Listings Governance Program Manager](https://lifeattiktok.com/search/7626137712793569589) | Los Angeles, California, United States of America |  | 2026-11-19 |  |
 | City of New York | [BOB - Associate Project Manager II](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016930046-bob-associate-project-manager-ii) | New York City, NY, us |  | 2026-11-18 |  |
-| Create Music Group | [Operations Project Manager](https://ats.rippling.com/createmusicgroup/jobs/30f10eec-dc07-4807-bc41-98e888fca1d8) | Atlanta, GA | $26.44 to $28.84/hour | 2026-11-18 |  |
 | Primoris | [Transmission Project Manager I](https://prim.wd108.myworkdayjobs.com/Primoris/job/Denton-TX/Transmission-Project-Manager-I_JR103366) | Denton, TX |  | 2026-11-18 |  |
 | Black & Veatch | [Regional Planner Project Manager - Water/Wastewater](https://careers.bv.com/job/Austin-Regional-Planner-Project-Manager-WaterWastewater-TX-73301/1457787533/) | Milwaukee, WI, US |  | 2026-11-18 |  |
 | TikTok | [Logistics Product Manager Graduate (Supply Chain and Logistics) - 2027 Start (MBA)](https://lifeattiktok.com/search/7704910847553931573) | Seattle, Washington, United States of America |  | 2026-11-18 |  |
@@ -158,13 +155,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Construction Resources | [Project Manager - Field Operations](https://job-boards.greenhouse.io/constructionresources/jobs/5455263008) | 196 Rio Circle, Decatur, GA, 30030 |  | 2026-11-04 |  |
 | City of New York | [Deputy Commissioner, Bureau of Water & Sewer Operations - Administrative Project Manager M7](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016140236-deputy-commissioner-bureau-of-water-sewer-operations-administrative-project-manager-m7) | Queens, NY, us |  | 2026-11-04 |  |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016139926-project-manager) | New York City, NY, us |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
-| City of New York | [EV Program Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016040446-ev-program-manager) | Queens, NY, us |  | 2026-11-04 |  |
 | Verse | [Product Manager, Fleet Telemetry, Controls & Optimization](https://job-boards.greenhouse.io/verse/jobs/5448559008) | San Francisco, CA | $130,000 to $200,000 | 2026-11-04 |  |
 | Guidepoint | [Associate Project Manager](https://job-boards.greenhouse.io/guidepoint/jobs/8836428002) | Phoenix, Arizona, United States (hybrid) | $65,000 | 2026-11-04 |  |
 | IXL Learning | [Associate Product Manager, New Grad](https://www.ixl.com/company/jobs?gh_jid=8862211002) | San Mateo, CA |  | 2026-11-04 |  |
 | ARCO Companies | [Project Manager (New Grad 2026)](https://job-boards.greenhouse.io/arco/jobs/4434892009) | Fort Myers, FL, US |  | 2026-11-04 |  |
 | ARCO/Murray Construction Company | [Project Manager (New Grad 2026)](https://job-boards.greenhouse.io/amcc/jobs/4434957009) | Fort Myers, FL, US |  | 2026-11-04 |  |
-| Equus | [Program Manager, Supportive Services](https://jobs.smartrecruiters.com/Equus/744000153829979-program-manager-supportive-services-) | Providence, RI, us |  | 2026-11-04 |  |
 | ProSidian Consulting, LLC | [International Development Program/Project Manager (PILAB009)](https://jobs.smartrecruiters.com/prosidianconsulting/744000153376709-international-development-program-project-manager-pilab009-) | Washington, DC, us |  | 2026-11-04 |  |
 | EliseAI | [Associate Product Manager / Housing](https://jobs.ashbyhq.com/EliseAI/f0c8d0af-8021-4a04-b0f9-de1baff48ee4) | New York City | $150,000 to $220,000 | 2026-11-04 |  |
 | AmeriPharma | [Product Manager I (On-site in Laguna Hills, CA)](https://ameripharma.bamboohr.com/careers/817) | Laguna Hills, California, United States |  | 2026-11-04 |  |

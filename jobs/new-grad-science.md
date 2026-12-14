@@ -1,11 +1,14 @@
 # New grad and entry level: Science and research
 
-835 open, newest first (by the date the scraper first saw them), updated 2026-12-13. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+807 open, newest first (by the date the scraper first saw them), updated 2026-12-14. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Dioxycle | [Lab Operations Technician](https://jobs.lever.co/Dioxycle/7384f9e1-ba20-42a5-bf79-e8453e189ead) | San Francisco |  | 2026-12-14 |  |
+| UT Health San Antonio | [Hospital - Clinical Lab Assistant (Entry Level)](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8663) | San Antonio, TX, United States |  | 2026-12-14 |  |
+| Actian Corporation | [Ontologist [gn] / Actian Ontology Lab](https://jobs.lever.co/actian/827764f2-f1e6-43b3-b4f6-af792887fa50) | US-Remote |  | 2026-12-14 |  |
 | National Vision | [Lab Maintenance Technician I](https://jobs.smartrecruiters.com/NationalVision1/744000166814514-lab-maintenance-technician-i) | Salt Lake City, UT, us | $17.05/hour | 2026-12-13 |  |
 | Nabla Bio | [Scientist (Entry Level) - Antibody Engineering](https://jobs.gem.com/nabla-bio/am9icG9zdDpXeFMfJi4w9Cn4bk7oNuEu) | Boston, MA |  | 2026-12-13 |  |
 | Nabla Bio | [Scientist (Entry Level) - Protein Production](https://jobs.gem.com/nabla-bio/am9icG9zdDql1AIkfYBO-vpvzxLSHFuG) | Boston, MA |  | 2026-12-13 |  |
@@ -45,7 +48,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | UTRGV | [Graduate Research Assistant - Philosophy](https://careers.utrgv.edu/postings/53353) | Brownsville, Texas |  | 2026-12-11 |  |
 | Rady Children's Health San Diego | [Medical Lab Assistant II - Lab - Administration](https://jobs.rchsd.org/job/san-diego/medical-lab-assistant-ii-lab-administration/1717/104469708336) | San Diego, California | $27.31 to $38/hour | 2026-12-11 |  |
 | Ora | [Clinical Research Associate I](https://job-boards.greenhouse.io/ora/jobs/4432227006) | Remote - US |  | 2026-12-11 |  |
-| City of New York | [Laboratory Associate, Bureau of the Public Health Laboratory](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017361636-laboratory-associate-bureau-of-the-public-health-laboratory) | New York, NY, us |  | 2026-12-10 |  |
 | Eurofins | [Laboratory Technician I - GC SVOA (M-F 11a-8p shift) Eurofins Environment Testing Southwest - Calscience, Tust](https://jobs.smartrecruiters.com/Eurofins/744000166350982-laboratory-technician-i-gc-svoa-m-f-11a-8p-shift-eurofins-environment-testing-southwest-calscience-tustin-ca) | Tustin, CA, us | $20 to $24/hour | 2026-12-10 | no visa sponsorship |
 | Eurofins | [Laboratory Technician I - Organic Prep (Multiple Shifts) Eurofins Environment Testing Southwest, Calscience, T](https://jobs.smartrecruiters.com/Eurofins/744000166350454-laboratory-technician-i-organic-prep-multiple-shifts-eurofins-environment-testing-southwest-calscience-tustin-ca) | Tustin, CA, us | $20 to $24/hour | 2026-12-10 |  |
 | AECOM | [Entry-Level Geologist/Geophysicist](https://jobs.smartrecruiters.com/AECOM2/744000166239754-entry-level-geologist-geophysicist) | Germantown, MD, us |  | 2026-12-10 | US citizens/persons only |
@@ -92,7 +94,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Baylor Scott & White Health | [Lab Tech II](https://jobs.bswhealth.com/us/en/job/26020696) | Lakeway, Texas, United States |  | 2026-12-08 |  |
 | Eurofins | [GMP Analytical Chemist](https://jobs.smartrecruiters.com/Eurofins/744000165858269-gmp-analytical-chemist) | Andover, MA, us |  | 2026-12-08 |  |
 | Eurofins | [AP Specialist](https://jobs.smartrecruiters.com/Eurofins/744000165834490-ap-specialist) | St. Louis, MO, us |  | 2026-12-08 |  |
-| Eurofins | [Laboratory Technician I (Entry-Level) - Eurofins Environment Testing Northeast - North Kingstown, RI](https://jobs.smartrecruiters.com/Eurofins/744000165808458-laboratory-technician-i-entry-level-eurofins-environment-testing-northeast-north-kingstown-ri) | North Kingstown, RI, us | $18 to $20/hour | 2026-12-08 |  |
 | Eurofins | [Bioanalytical Scientist](https://jobs.smartrecruiters.com/Eurofins/744000165786189-bioanalytical-scientist) | Spring House, PA, us |  | 2026-12-08 |  |
 | Extremity Care | [Laboratory Technician](https://extremitycare.bamboohr.com/careers/585) | San Antonio, Texas, United States |  | 2026-12-08 |  |
 | Manifold Bio | [Scientist, Assay Development (Oligonucleotide Conjugates)](https://job-boards.greenhouse.io/manifoldbio/jobs/5318995007) | Boston | $118,000 to $138,000 | 2026-12-08 |  |
@@ -108,18 +109,13 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CommonSpirit Health (St. Luke's Health) | [RN Cath Lab](https://www.commonspirit.careers/job/houston/rn-cath-lab/35300/104172593488) | HOUSTON, TX |  | 2026-12-05 |  |
 | Eurofins | [Clinical Laboratory Scientist I](https://jobs.smartrecruiters.com/Eurofins/744000165327066-clinical-laboratory-scientist-i) | Marietta, GA, us | $28 to $33/hour | 2026-12-05 |  |
 | Rady Children's Health Orange County (CHOC) | [Clinical Research Coordinator I - Endocrinology](https://rch.wd108.myworkdayjobs.com/Careers/job/Main-Campus---Orange/Clinical-Research-Coordinator-I---Endocrinology_R-33928) | Main Campus - Orange | $29.48 to $48.61/hour | 2026-12-05 |  |
-| AbbVie | [Clinical Research Associate II - Rheumatology (San Francisco, CA)](https://jobs.smartrecruiters.com/AbbVie/3743990017234076-clinical-research-associate-ii-rheumatology-san-francisco-ca-) | San Francisco, CA, us |  | 2026-12-04 |  |
 | AECOM | [Entry-Level Biologist – Hiring Event with AECOM – Coral Gables, FL](https://jobs.smartrecruiters.com/AECOM2/744000165109725-entry-level-biologist-hiring-event-with-aecom-coral-gables-fl) | Orlando, FL, us |  | 2026-12-04 | no visa sponsorship, US citizens/persons only |
 | AECOM | [Entry-Level Biologist – Hiring Event with AECOM – Coral Gables, FL](https://jobs.smartrecruiters.com/AECOM2/744000165111710-entry-level-biologist-hiring-event-with-aecom-coral-gables-fl) | Tampa, FL, us |  | 2026-12-04 | no visa sponsorship, US citizens/persons only |
 | AECOM | [Entry-Level Biologist – Hiring Event with AECOM – Coral Gables, FL](https://jobs.smartrecruiters.com/AECOM2/744000165111613-entry-level-biologist-hiring-event-with-aecom-coral-gables-fl) | Coral Gables, FL, us |  | 2026-12-04 | no visa sponsorship, US citizens/persons only |
 | Baylor Scott & White Health | [Lab Tech II PRN](https://jobs.bswhealth.com/us/en/job/26020910) | Frisco, Texas, United States |  | 2026-12-04 |  |
 | Baylor Scott & White Health | [Lab Tech II](https://jobs.bswhealth.com/us/en/job/26021868) | Grapevine, Texas, United States |  | 2026-12-04 |  |
-| Eurofins | [Associate Scientist - Biochemistry](https://jobs.smartrecruiters.com/Eurofins/744000165122829-associate-scientist-biochemistry) | Lancaster, PA, us |  | 2026-12-04 |  |
 | Eurofins | [Quality Control (QC) Laboratory Technician I - Tues to Sat 3:00 pm - 11:30 pm](https://jobs.smartrecruiters.com/Eurofins/744000165099645-quality-control-qc-laboratory-technician-i-tues-to-sat-3-00-pm-11-30-pm) | Louisville, KY, us |  | 2026-12-04 |  |
-| Eurofins | [Laboratory Technician I - Organic Prep (Multiple Shifts) Eurofins Environment Testing Southwest, Calscience, T](https://jobs.smartrecruiters.com/Eurofins/744000165098899-laboratory-technician-i-organic-prep-multiple-shifts-eurofins-environment-testing-southwest-calscience-tustin-ca) | Tustin, CA, us | $18 to $22/hour | 2026-12-04 |  |
-| Eurofins | [Accounts Receivable Specialist](https://jobs.smartrecruiters.com/Eurofins/744000165079170-accounts-receivable-specialist) | St. Louis, MO, us |  | 2026-12-04 |  |
 | Eurofins | [Bioassay Scientist I/II](https://jobs.smartrecruiters.com/Eurofins/744000165064889-bioassay-scientist-i-ii) | Columbia, MO, us |  | 2026-12-04 | no visa sponsorship |
-| Eurofins | [2nd shift Entry Level Associate Scientist - Cell & Molecular Biology](https://jobs.smartrecruiters.com/Eurofins/744000165045350-2nd-shift-entry-level-associate-scientist-cell-molecular-biology) | Lancaster, PA, us |  | 2026-12-04 |  |
 | Headlands Research | [Clinical Research Coordinator II](https://job-boards.greenhouse.io/headlandsresearch/jobs/4532766009) | Escondido, California | $73,000 to $80,000 | 2026-12-04 |  |
 | M3USA | [Clinical Research Coordinator (On-site)](https://jobs.smartrecruiters.com/M3USA/744000165130590-clinical-research-coordinator-on-site-) | Raleigh, NC, us |  | 2026-12-04 |  |
 | Personalis, Inc | [Clinical Lab Scientist 1](https://job-boards.greenhouse.io/personalisinc/jobs/7753600003) | Fremont, CA | $56.25 to $66/hour | 2026-12-04 |  |
@@ -129,15 +125,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Ultima Genomics | [Technician I, Surface Chemistry](https://job-boards.greenhouse.io/ultimagenomics/jobs/6277069004) | Fremont, California, United States | $25 to $27/hour | 2026-12-03 |  |
 | Adams Clinical | [Clinical Research Coordinator](https://job-boards.greenhouse.io/adamsclinical/jobs/4525346009) | Philadelphia, PA | $25 to $36/hour | 2026-12-03 |  |
 | AECOM | [Entry-Level Geologist](https://jobs.smartrecruiters.com/AECOM2/744000164838571-entry-level-geologist) | Charlotte, NC, us |  | 2026-12-03 | no visa sponsorship, US citizens/persons only, clearance |
-| Analyte Health | [Laboratory Accessioner](https://ats.rippling.com/analyte-health-careers/jobs/49a08ce7-ffda-4b10-8736-6233b7657442) | Houston, TX |  | 2026-12-03 |  |
 | August Bioservices | [Microbiologist I–III (Weekend Night Shift)](https://jobs.lever.co/AugustBioservices/a93bf9c9-dd6e-450e-b7dd-e2ec72cf3b25) | Nashville, Tennessee |  | 2026-12-03 |  |
 | Eurofins | [Laboratory Technician I - 2nd Shift (Full-Time)](https://jobs.smartrecruiters.com/Eurofins/744000164912071-laboratory-technician-i-2nd-shift-full-time-) | Lancaster, PA, us |  | 2026-12-03 |  |
 | Eurofins | [Laboratory Technician I - 2nd Shift (Tuesday-Saturday)](https://jobs.smartrecruiters.com/Eurofins/744000164912124-laboratory-technician-i-2nd-shift-tuesday-saturday-) | Lancaster, PA, us |  | 2026-12-03 |  |
 | Eurofins | [Laboratory Technician I - 2nd Shift (Monday- Friday)](https://jobs.smartrecruiters.com/Eurofins/744000164911899-laboratory-technician-i-2nd-shift-monday-friday-) | Lancaster, PA, us |  | 2026-12-03 |  |
 | Eurofins | [Laboratory Technician I - 2nd Shift](https://jobs.smartrecruiters.com/Eurofins/744000164911217-laboratory-technician-i-2nd-shift) | Lancaster, PA, us |  | 2026-12-03 |  |
-| Harvard University | [Research Assistant](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017192292-research-assistant) | Cambridge, MA, us | $58,232 to $59,000 | 2026-12-03 | no visa sponsorship |
-| Henry Ford Health | [Registered Nurse - Cardiac Cath Lab (Southfield)](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017183606-registered-nurse-cardiac-cath-lab-southfield-) | Southfield, MI, us |  | 2026-12-03 |  |
-| Henry Ford Health | [Registered Nurse - Cardiac Cath Lab (Novi)](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017183466-registered-nurse-cardiac-cath-lab-novi-) | Novi, MI, us |  | 2026-12-03 |  |
 | Northwestern Memorial Healthcare | [Sleep Lab Technologist Outpatient Full Time Nights Sign on Bonus Eligible](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164901295-sleep-lab-technologist-outpatient-full-time-nights-sign-on-bonus-eligible) | Grayslake, IL, us |  | 2026-12-03 |  |
 | Northwestern Memorial Healthcare | [Clinical Lab Assistant II-Full-time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164899322-clinical-lab-assistant-ii-full-time-days-) | Warrenville, IL, us |  | 2026-12-03 |  |
 | Northwestern Memorial Healthcare | [Clinical Medical Physicist - Radiation Oncology, Full-Time, Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164899660-clinical-medical-physicist-radiation-oncology-full-time-days) | Orland Park, IL, us |  | 2026-12-03 |  |
@@ -154,7 +146,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Baylor Scott & White Health | [Lab Tech 2](https://jobs.bswhealth.com/us/en/job/26021154) | Dallas, Texas, United States |  | 2026-12-02 |  |
 | Eurofins | [Entry Level Scientist- Viral Clearance](https://jobs.smartrecruiters.com/Eurofins/744000164645753-entry-level-scientist-viral-clearance) | Lancaster, PA, us |  | 2026-12-02 | no visa sponsorship |
 | Eurofins | [Scientist, Atomic Force Microscopy (AFM)/ Nanoindentation](https://jobs.smartrecruiters.com/Eurofins/744000164639939-scientist-atomic-force-microscopy-afm-nanoindentation) | Sunnyvale, CA, us |  | 2026-12-02 | US citizens/persons only |
-| Eurofins | [Entry Level Chemist - Lipids - 2nd shift](https://jobs.smartrecruiters.com/Eurofins/744000164638217-entry-level-chemist-lipids-2nd-shift-) | Madison, WI, us |  | 2026-12-02 |  |
 | Eurofins | [Scientist I/II: Bioassay](https://jobs.smartrecruiters.com/Eurofins/744000164591982-scientist-i-ii-bioassay) | Columbia, MO, us |  | 2026-12-02 |  |
 | Eurofins | [Downstream Purification Process Scientist](https://jobs.smartrecruiters.com/Eurofins/744000164579760-downstream-purification-process-scientist) | Andover, MA, us |  | 2026-12-02 |  |
 | Forge Biologics | [Associate Scientist I, QC Analytical (2nd shift)](https://boards.greenhouse.io/forgebiologics/jobs/6266500004?gh_jid=6266500004) | Columbus, Ohio |  | 2026-12-02 |  |
@@ -171,11 +162,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | UT Southwestern | [Clinical Research Coordinator I, Internal Medicine](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=989018&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-12-02 |  |
 | Harvard University | [Research Assistant II Non-Lab](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017147046-research-assistant-ii-non-lab) | Cambridge, MA, us | $33/hour | 2026-12-01 | no visa sponsorship |
 | IQVIA | [Clinical Research Coordinator - Boulder, CO](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Boulder-CO/Clinical-Research-Coordinator---Boulder--CO_R1571524) | Boulder, CO |  | 2026-12-01 | no visa sponsorship |
-| AbbVie | [Clinical Research Associate II - Oncology (Chicago, IL)](https://jobs.smartrecruiters.com/AbbVie/3743990017139216-clinical-research-associate-ii-oncology-chicago-il-) | Chicago, IL, us |  | 2026-12-01 |  |
-| AbbVie | [Clinical Research Associate II - Oncology (Kansas City, MO)](https://jobs.smartrecruiters.com/AbbVie/3743990017139176-clinical-research-associate-ii-oncology-kansas-city-mo-) | Kansas City, MO, us |  | 2026-12-01 |  |
 | Baylor Scott & White Health | [Lab Tech 1 (Float)](https://jobs.bswhealth.com/us/en/job/26020945) | Round Rock, Texas, United States |  | 2026-12-01 |  |
 | Eurofins | [Associate Formulations Scientist](https://jobs.smartrecruiters.com/Eurofins/744000164389187-associate-formulations-scientist) | San Diego, CA, us | $52,000 to $56,000 | 2026-12-01 |  |
-| Eurofins | [Laboratory Support Technician-(entry-level), Eurofins Environment Testing, Earth City , MO](https://jobs.smartrecruiters.com/Eurofins/744000164383219-laboratory-support-technician-entry-level-eurofins-environment-testing-earth-city-mo) | Earth City, MO, us | $15/hour | 2026-12-01 | no visa sponsorship |
 | IQVIA | [Clinical Research Associate 2, IQVIA](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Durham-North-Carolina-United-States-of-America/Clinical-Research-Associate-2--IQVIA_R1570550) | Durham, North Carolina, United States of America | $74,500 to $197,500 | 2026-12-01 |  |
 | IQVIA | [Clinical Research Associate 2, IQVIA](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Durham-North-Carolina-United-States-of-America/Clinical-Research-Associate-2--IQVIA_R1570541) | Durham, North Carolina, United States of America | $74,500 to $197,500 | 2026-12-01 |  |
 | IQVIA | [CRA 2, Oncology, IQVIA Biotech](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Durham-North-Carolina-United-States-of-America/CRA-2--Oncology--IQVIA-Biotech_R1567556) | Durham, North Carolina, United States of America | $74,500 to $175,100 | 2026-12-01 |  |
@@ -210,11 +198,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Ascension | [Registered Nurse Catheterization Lab Travel](https://jobs.ascension.org/us/en/job/35681) | WACO, TX, US | $3,571/week | 2026-11-25 |  |
 | Ascension | [Registered Nurse Catheterization Lab Travel](https://jobs.ascension.org/us/en/job/35671) | BARTLESVILLE, OK, US | $2,858/week | 2026-11-25 |  |
 | City of Hope | [Histotechnologist - Immunohistochemistry](https://www.cityofhopejobs.org/job/12645/histotechnologist-immunohistochemistry-pathology-clinical-laboratory-us-ca-duarte/) | Duarte, CA, US | $38.16 to $57.25/hour | 2026-11-25 |  |
-| Eurofins | [Laboratory Analyst I, Eurofins Environment Testing Northern California - Air Toxics, Folsom, CA](https://jobs.smartrecruiters.com/Eurofins/744000163558000-laboratory-analyst-i-eurofins-environment-testing-northern-california-air-toxics-folsom-ca) | Folsom, CA, us | $22 to $24/hour | 2026-11-25 |  |
-| Eurofins | [Scientist I (GCMS) - Eurofins Drinking Water and Wastewater West, LLC - Pomona, CA](https://jobs.smartrecruiters.com/Eurofins/744000163547399-scientist-i-gcms-eurofins-drinking-water-and-wastewater-west-llc-pomona-ca) | Pomona, CA, us | $22.20 to $27/hour | 2026-11-25 |  |
 | Eurofins | [Full-Time Laboratory Technician I](https://jobs.smartrecruiters.com/Eurofins/744000163529309-full-time-laboratory-technician-i) | DeSoto, TX, us | $18 to $19/hour | 2026-11-25 |  |
-| Eurofins | [Laboratory Analyst](https://jobs.smartrecruiters.com/Eurofins/744000163521399-laboratory-analyst) | Barberton, OH, us | $18 to $20/hour | 2026-11-25 |  |
-| Eurofins | [Laboratory Analyst, 2nd Shift](https://jobs.smartrecruiters.com/Eurofins/744000163521319-laboratory-analyst-2nd-shift-) | Barberton, OH, us | $22 to $24/hour | 2026-11-25 |  |
 | Eurofins | [Laboratory Technician I](https://jobs.smartrecruiters.com/Eurofins/744000163490869-laboratory-technician-i) | Philadelphia, PA, us | $20/hour | 2026-11-25 |  |
 | Guidehouse | [Laboratory Technician](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---MD-Baltimore/Laboratory-Technician_46877) | US - MD, Baltimore | $49,000 to $81,000 | 2026-11-25 |  |
 | Lakeshore Learning Materials, LLC | [Temporary In-House Lab Technician (On-site)](https://jobs.smartrecruiters.com/Lakeshore/744000163552379-temporary-in-house-lab-technician-on-site-) | Carson, CA, us | $22.35 to $24.50/hour | 2026-11-25 |  |
@@ -252,7 +236,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Arc Institute | [Scientist, Arrayed Screening, Alzheimer's Disease Initiative](https://job-boards.greenhouse.io/arcinstitute/jobs/6266317004) | Palo Alto, CA | $128,500 to $159,000 | 2026-11-20 |  |
 | City of Hope | [Research Associate I - Hematology Research](https://www.cityofhopejobs.org/job/12583/research-associate-i-hematology-research-research-us-ca-duarte/) | Duarte, CA, US |  | 2026-11-20 |  |
 | Core Laboratories | [Laboratory Technician I](https://corelab.wd12.myworkdayjobs.com/CLB/job/Corpus-Christi-Texas/Laboratory-Technician-I_R874) | Corpus Christi, Texas |  | 2026-11-20 |  |
-| Eurofins | [Laboratory Technician I - GC SVOA (M-F 11a-8p shift) Eurofins Environment Testing Southwest - Calscience, Tust](https://jobs.smartrecruiters.com/Eurofins/744000162602689-laboratory-technician-i-gc-svoa-m-f-11a-8p-shift-eurofins-environment-testing-southwest-calscience-tustin-ca) | Tustin, CA, us | $18 to $22/hour | 2026-11-20 | no visa sponsorship |
 | Flagship Pioneering, Inc. | [Research Associate I/II, Cryo-EM](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8950924002?gh_jid=8950924002) | Cambridge, MA USA | $65,000 to $93,500 | 2026-11-20 |  |
 | Forge Biologics | [Associate Scientist I, AD](https://boards.greenhouse.io/forgebiologics/jobs/6254822004?gh_jid=6254822004) | Columbus, Ohio |  | 2026-11-20 |  |
 | IQVIA | [Associate Scientist, Lab Operations](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Valencia-CA-United-States-of-America/Associate-Scientist--Lab-Operations_R1574289) | Valencia, CA, United States of America | $42,700 to $89,000 | 2026-11-20 |  |
@@ -290,8 +273,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CommonSpirit Health (St. Luke's Health) | [Lab Technician Southwest Facility](https://www.commonspirit.careers/job/bakersfield/lab-technician-southwest-facility/35300/103437615024) | BAKERSFIELD, CA |  | 2026-11-18 |  |
 | Eurofins | [QC Analytical Chemist](https://jobs.smartrecruiters.com/Eurofins/744000162153789-qc-analytical-chemist) | Albany, NY, us |  | 2026-11-18 |  |
 | Eurofins | [QC Analytical Chemist - 3rd Shift](https://jobs.smartrecruiters.com/Eurofins/744000162153439-qc-analytical-chemist-3rd-shift) | Albany, NY, us |  | 2026-11-18 |  |
-| Eurofins | [Laboratory Support Associate Scientist](https://jobs.smartrecruiters.com/Eurofins/744000162114429-laboratory-support-associate-scientist-) | St. Louis, MO, us |  | 2026-11-18 |  |
-| Eurofins | [Research Associate Scientist - Bioassay](https://jobs.smartrecruiters.com/Eurofins/744000162113249-research-associate-scientist-bioassay) | St. Louis, MO, us |  | 2026-11-18 |  |
 | Terray Therapeutics, Inc. | [Scientist, Medicinal Chemistry](https://ats.rippling.com/terraytx/jobs/3ca54dae-de31-4e63-b528-6414d56fe60f) | Monrovia, CA | $120,000 to $175,000 | 2026-11-18 |  |
 | Texas A&M University | [Research Assistant](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Research-Assistant_R-098800-1) | College Station, TX |  | 2026-11-18 |  |
 | Texas Health Resources | [Endoscopic Retrograde Cholangiopancreatography Technician (ERCP) - Endo/GI Lab (PRN/Rotating)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=25010443&lang=en) | Plano |  | 2026-11-18 |  |
@@ -299,7 +280,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Air Liquide | [Quality Control Lab Technician I](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Upper-Mount-Bethel-PA---Advanced-materials---UMB/Quality-Control-Lab-Technician-I_R10104944) | Upper Mount Bethel, PA - Advanced materials - UMB | $28/hour | 2026-11-17 |  |
 | City of New York | [Associate Laboratory Microbiologist, Bureau of the Public Health Laboratory](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016898871-associate-laboratory-microbiologist-bureau-of-the-public-health-laboratory) | New York City, NY, us |  | 2026-11-17 |  |
 | City of New York | [Associate Laboratory Microbiologist, Bureau of the Public Health Laboratory](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016898796-associate-laboratory-microbiologist-bureau-of-the-public-health-laboratory) | New York City, NY, us |  | 2026-11-17 |  |
-| Harvard University | [Research Assistant I Lab](https://jobs.smartrecruiters.com/HarvardUniversity/3743990016897076-research-assistant-i-lab) | Boston, MA, us |  | 2026-11-17 | no visa sponsorship |
 | A-TEK Inc. | [Associate Scientist I Tampa](https://job-boards.greenhouse.io/atek/jobs/5481553008) | Tampa, FL |  | 2026-11-17 | US citizens/persons only |
 | Abbott | [Research Associate – Chemistry/Biochemistry](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---California---San-Diego/Research-Associate---Chemistry-Biochemistry_31167729-1) | United States - California - San Diego | $73,900 to $116,000 | 2026-11-17 |  |
 | Cedars-Sinai | [Biomedical Technician - Genomics Core](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21842) | West Hollywood, CA, United States |  | 2026-11-17 |  |
@@ -363,7 +343,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Tenet Healthcare | [Medical Lab Tech](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028562) | San Antonio, TX, United States |  | 2026-11-10 |  |
 | Harvard University | [Research Assistant II - Lab](https://jobs.smartrecruiters.com/HarvardUniversity/3743990016722501-research-assistant-ii-lab) | Boston, MA, us |  | 2026-11-09 | no visa sponsorship |
 | Harvard University | [Research Assistant II](https://jobs.smartrecruiters.com/HarvardUniversity/3743990016720266-research-assistant-ii) | Boston, MA, us |  | 2026-11-09 | no visa sponsorship |
-| National Vision | [Lab Maintenance Technician I](https://jobs.smartrecruiters.com/NationalVision1/744000160477100-lab-maintenance-technician-i) | Salt Lake City, UT, us | $17.05/hour | 2026-11-08 |  |
 | Harvard University | [Laboratory Technician](https://jobs.smartrecruiters.com/HarvardUniversity/3743990016717386-laboratory-technician) | Cambridge, MA, us |  | 2026-11-08 | no visa sponsorship |
 | RDI | [Clinical Research Coordinator](https://apply.workable.com/j/D8C1E9CD20) | Van Nuys, California, United States |  | 2026-11-07 |  |
 | Cedars-Sinai | [Research Associate II - Heart Institute - Ciullo Lab](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20378) | Los Angeles, CA, United States |  | 2026-11-07 |  |
@@ -379,7 +358,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Sapsol Technologies Inc | [Lab Technician](https://apply.workable.com/j/1B19D6E08F) | San Francisco, California, United States |  | 2026-11-07 |  |
 | Middlebury College | [CNS Graduate Research Assistant (Spring 2027 C91155)](https://apply.workable.com/j/02294CE760) · Spring 2027 | Monterey, California, United States | $17.45/hour | 2026-11-07 |  |
 | START Center for Cancer Research | [Clinical Laboratory Scientist](https://startresearch.bamboohr.com/careers/417) | Los Angeles, California, United States | $50 to $59/hour | 2026-11-06 |  |
-| Harvard University | [Research Assistant II](https://jobs.smartrecruiters.com/HarvardUniversity/3743990016684406-research-assistant-ii) | Boston, MA, us |  | 2026-11-06 | no visa sponsorship |
 | LLNL | [Center for Global Security Research (CGSR) Graduate Research Associate - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990016680626-center-for-global-security-research-cgsr-graduate-research-associate-summer-2027) · Summer 2027 | Livermore, CA, us (hybrid) |  | 2026-11-06 | clearance |
 | Cedars-Sinai | [Clinical Research Associate II](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21505) | Los Angeles, CA, United States |  | 2026-11-06 |  |
 | City of Hope | [Open Rank Physicist (Master's degree or PhD) - New Grads Welcome](https://www.cityofhopejobs.org/job/12494/open-rank-physicist-masters-degree-new-grads-welcome-allied-health-us-ca-duarte/) | Duarte, CA, US | $237,577 to $380,140 | 2026-11-06 |  |
@@ -525,14 +503,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | IQVIA | [Clinical Research Coordinator - Wyomissing, PA](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Wyomissing-PA/Clinical-Research-Coordinator---Wyomissing--PA_R1577997) | Wyomissing, PA | $35 to $42/hour | 2026-11-04 | no visa sponsorship |
 | Rovia Clinical Research | [Clinical Research Phlebotomist](https://ats.rippling.com/rovia/jobs/f18be3a4-5715-4ac8-a32c-5997f757d665) | West Monroe, LA |  | 2026-11-04 |  |
 | Tenet Healthcare | [Lab Assistant II](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603026911) | San Antonio, TX, United States |  | 2026-11-04 |  |
-| AbbVie | [Scientist I, Biotherapeutics Expression](https://jobs.smartrecruiters.com/AbbVie/3743990016553466-scientist-i-biotherapeutics-expression) | North Chicago, IL, us |  | 2026-11-04 |  |
-| Eurofins | [Associate Scientist I](https://jobs.smartrecruiters.com/Eurofins/744000159237309-associate-scientist-i) | River Falls, WI, us |  | 2026-11-04 |  |
 | Eurofins | [Laboratory Technician I](https://jobs.smartrecruiters.com/Eurofins/744000159227549-laboratory-technician-i) | Des Moines, IA, us |  | 2026-11-04 |  |
 | Prolific Machines | [Research Associate I, Analytical Chemistry](https://jobs.lever.co/prolific-machines/1cee8a83-d225-47a5-b519-499ebcdbbe77) | Emeryville, California |  | 2026-11-04 |  |
 | BillionToOne | [Reporting Clinical Laboratory Scientist (contractor)](https://job-boards.greenhouse.io/billiontoone/jobs/4747272005) | Union City, CA (hybrid) | $65/hour | 2026-11-04 |  |
 | GenScript | [Cell Culture Associate Scientist](https://job-boards.greenhouse.io/genscript/jobs/5278288007) | Piscataway, New Jersey, United States | $60,000 | 2026-11-04 |  |
 | Sanguine Biosciences, Inc. | [Laboratory Technician I](https://ats.rippling.com/sanguine-biosciences-inc/jobs/e631016c-b856-4ca8-b097-03cc4a2c3d32) | San Diego, CA |  | 2026-11-04 |  |
-| Eurofins | [Entry Level Associate Bioassay Scientist](https://jobs.smartrecruiters.com/Eurofins/744000158141678-entry-level-associate-bioassay-scientist) | Columbia, MO, us |  | 2026-11-04 |  |
 | Alamar Biosciences | [Associate Scientist II – Technology Access Program](https://job-boards.greenhouse.io/alamarbiosciences/jobs/6233589004) | Fremont, California |  | 2026-11-04 |  |
 | BillionToOne | [Research Associate](https://job-boards.greenhouse.io/billiontoone/jobs/4747864005) | Menlo Park, CA | $76,155 to $87,034 | 2026-11-04 |  |
 | Eurofins | [Lab Technician I - Monday-Thursday](https://jobs.smartrecruiters.com/Eurofins/744000157881209-lab-technician-i-monday-thursday) | Centennial, CO, us |  | 2026-11-04 |  |
@@ -540,10 +515,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Eurofins | [Purification Associate Scientist - HPLC](https://jobs.smartrecruiters.com/Eurofins/744000157540370-purification-associate-scientist-hplc) | Boston, MA, us |  | 2026-11-04 | no visa sponsorship |
 | Eurofins | [Laboratory Sample Management Support - Multiple Shifts Available](https://jobs.smartrecruiters.com/Eurofins/744000157500529-laboratory-sample-management-support-multiple-shifts-available-) | Lancaster, PA, us |  | 2026-11-04 |  |
 | Eurofins | [Laboratory Sample Support](https://jobs.smartrecruiters.com/Eurofins/744000157496890-laboratory-sample-support-) | Lancaster, PA, us |  | 2026-11-04 |  |
-| Eurofins | [Sample Storage Specialist -3rd shift](https://jobs.smartrecruiters.com/Eurofins/744000157493466-sample-storage-specialist-3rd-shift) | Lancaster, PA, us |  | 2026-11-04 |  |
 | Eurofins | [Entry-Level In Vivo Scientist](https://jobs.smartrecruiters.com/Eurofins/744000157464977-entry-level-in-vivo-scientist) | South Brunswick Township, NJ, us | $21 to $25/hour | 2026-11-04 |  |
 | Iterative Health | [Clinical Research Coordinator I - Memphis, TN](https://job-boards.greenhouse.io/iterativehealth/jobs/4719994006) | Memphis, TN |  | 2026-11-04 |  |
-| Eurofins | [Experienced Laboratory Analyst - Eurofins Built Environment Testing East - Fort Lauderdale, FL](https://jobs.smartrecruiters.com/Eurofins/744000156624349-experienced-laboratory-analyst-eurofins-built-environment-testing-east-fort-lauderdale-fl) | Fort Lauderdale, FL, us |  | 2026-11-04 |  |
 | Eurofins | [Entry Level Laboratory Data Review](https://jobs.smartrecruiters.com/Eurofins/744000156401491-entry-level-laboratory-data-review) | Columbia, MO, us |  | 2026-11-04 |  |
 | SGS | [Chemist](https://jobs.smartrecruiters.com/SGS/744000156416009-chemist) | Port Arthur, TX, us |  | 2026-11-04 |  |
 | Helix | [Clinical Laboratory Technician I](https://jobs.gem.com/helix/am9icG9zdDrJVv0JK6WMl4MsWEpgexPb) | San Diego, CA |  | 2026-11-04 |  |
@@ -603,7 +576,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SGS | [Lab Technician I - Metals](https://jobs.smartrecruiters.com/SGS/744000136877780-lab-technician-i-metals) | South Brunswick Township, NJ, us | $20/hour | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Engineering Geologist](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302938009) | Milwaukee, WI |  | 2026-11-04 |  |
 | DUG Technology (Australia) Pty Ltd | [Junior Geophysicist](https://dug.breezy.hr/p/da6c43c3da50-junior-geophysicist) | Houston, TX |  | 2026-11-04 |  |
-| Eurofins | [Laboratory Technician](https://jobs.smartrecruiters.com/Eurofins/744000132492909-laboratory-technician) | Barberton, OH, us | $18 to $20/hour | 2026-11-04 |  |
 | The GEL Group, Inc. | [Laboratory Analyst](https://ats.rippling.com/the-gel-group-inc/jobs/add9bf72-87de-4570-bd6e-919751ac6c34) | Charleston, SC |  | 2026-11-04 |  |
 | Tabula Bio | [Research Assistant - Phage & Bacterial R&D](https://jobs.ashbyhq.com/tabulabio/93688a3f-1365-4060-a948-c72415995a78) | Madison Lab | $25 to $37/hour | 2026-11-04 |  |
 | Eye Care Partners | [Clinical Research Coordinator - Ophthalmology](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8533332002) | Blue Ash, Ohio |  | 2026-11-04 |  |
@@ -756,3 +728,31 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CommonSpirit Health (St. Luke's Health) | [Cath Lab RN](https://www.commonspirit.careers/job/houston/cath-lab-rn/35300/101056185824) | HOUSTON, TX |  | 2026-10-20 |  |
 | CommonSpirit Health (St. Luke's Health) | [Cath Lab Technologist II](https://www.commonspirit.careers/job/houston/cath-lab-technologist-ii/35300/101056185760) | HOUSTON, TX |  | 2026-10-20 |  |
 | Southwest Research Institute | [POSTDOCTORAL RESEARCHER - Lucy Mission Spectral Investigations - Boulder, Co](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=19-00198) | Boulder, Colorado |  | 2026-10-20 |  |
+| City of Hope | [Research Associate I - Precision Oncology of Gastrointestinal Cancers](https://www.cityofhopejobs.org/job/12098/research-associate-i-precision-oncology-of-gastrointestinal-cancers-research-us-ca-monrovia/) | Monrovia, CA, US |  | 2026-10-20 |  |
+| Texas Health Resources | [Endoscopic Retrograde Cholangiopancreatography Technician (ERCP) - Endo/GI Lab](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26009818&lang=en) | Plano |  | 2026-10-20 |  |
+| Perplexity | [Perplexity Research Fellowship](https://jobs.ashbyhq.com/Perplexity/ab076e26-adf1-414f-a006-7b1bdc9247c8) | San Francisco |  | 2026-10-20 |  |
+| Tenet Healthcare | [Medical Lab Scientist - Weekend nights 12-hour shifts ED](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603023403) | Fort Mill, SC, United States |  | 2026-10-20 |  |
+| Cedars-Sinai | [Research Associate II - Center for Autonomous Robotic Surgery](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20183) | West Hollywood, CA, United States |  | 2026-10-20 |  |
+| CommonSpirit Health (St. Luke's Health) | [Cath Lab RN](https://www.commonspirit.careers/job/lake-jackson/cath-lab-rn/35300/100682663040) | LAKE JACKSON, TX |  | 2026-10-20 |  |
+| Tenet Healthcare | [Medical Lab Tech](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603016150) | San Antonio, TX, United States |  | 2026-10-20 |  |
+| UTRGV | [Graduate Research Assistant in Computer Science](https://careers.utrgv.edu/postings/52515) | Edinburg, Texas |  | 2026-10-20 |  |
+| Tenet Healthcare | [Medical Lab Scientist - Evenings](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603022124) | Rock Hill, SC, United States |  | 2026-10-20 |  |
+| Cedars-Sinai | [Research Associate II - Spinal Outcomes Research Lab - Department of Neurosurgery](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19635) | Los Angeles, CA, United States |  | 2026-10-20 |  |
+| Jane Street | [Graduate Research Fellowship (GRF) 2026](https://job-boards.greenhouse.io/jshiddenevents/jobs/8782559002) | New York |  | 2026-10-20 |  |
+| Christus Health | [Cytologist - Pathology](https://careers.christushealth.org/opportunity/cytologist-pathology-379686) | Tyler, TX, US |  | 2026-10-20 |  |
+| SLB | [Chemist](https://careers.slb.com/jobdescription.aspx?id=WDR00136434) | Odessa, United States |  | 2026-10-20 | no visa sponsorship |
+| City of Hope | [Clinical Laboratory Scientist - Histocompatibility Laboratory](https://www.cityofhopejobs.org/job/11935/mud-search-technologist-hla-pathology-clinical-laboratory-us-ca-irwindale/) | Irwindale, CA, US |  | 2026-10-20 |  |
+| UC Irvine | [Hospital Assistant I- Outreach/Referral Lab- PT Evening Shift](https://jobs.uci.edu/careers-home/jobs/150179) | Orange, California |  | 2026-10-20 |  |
+| Cedars-Sinai | [Clinical Lab Scientist I, Core Laboratory - FT - Evening](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20035) | Los Angeles, CA, United States |  | 2026-10-20 |  |
+| Rice University | [Research Technician I](https://emdz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/6153) | Houston, TX, United States | $18 to $21.19/hour | 2026-10-20 |  |
+| Cedars-Sinai | [Postdoctoral Scientist – Radiation Oncology, Shiao Lab](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18898) | Los Angeles, CA, United States |  | 2026-10-20 |  |
+| Christus Health | [MLT, Medical Lab Technician I - General Lab](https://careers.christushealth.org/opportunity/mlt-medical-lab-technician-i-general-lab-379939) | Longview, TX, US |  | 2026-10-20 |  |
+| UT Southwestern | [Clinical Research Coordinator I](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=958478&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-10-20 |  |
+| Cedars-Sinai | [Research Associate II – Spatial Biology (Core)](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18667) | Los Angeles, CA, United States |  | 2026-10-20 |  |
+| Natera | [Medical Lab Scientist I](https://job-boards.greenhouse.io/natera/jobs/6141320004) | Austin, TX |  | 2026-10-20 |  |
+| Cedars-Sinai | [Heart Institute - Research Nurse I, Dr. Susan Cheng Lab](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19754) | Los Angeles, CA, United States |  | 2026-10-20 |  |
+| Christus Health | [CLS, Clinical Lab Scientist - General Lab](https://careers.christushealth.org/opportunity/cls-clinical-lab-scientist-general-lab-377830) | Bossier City, LA, US |  | 2026-10-20 |  |
+| Cedars-Sinai | [Clinical Lab Scientist I, SSB Clinical Laboratories - FT - Night](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19727) | Los Angeles, CA, United States |  | 2026-10-20 |  |
+| Scripps Research | [RESEARCH ASSISTANT I - P. Wu Lab](https://recruiting2.ultipro.com/SCR1003TSRI/JobBoard/98759e7d-7ede-4c0b-ac7b-2c6293c7b522/OpportunityDetail?opportunityId=e59a795f-faba-4938-858d-e11655a1f993) | San Diego, CA, USA | $20.67 to $25.06/hour | 2026-10-20 | no visa sponsorship |
+| Tenet Healthcare | [Registered Nurse (RN) - Cath Lab](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603015152) | Tucson, AZ, United States |  | 2026-10-20 |  |
+| Cedars-Sinai | [Clinical Research Coordinator I - Heart Institute - Bairey-Merz Lab](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19569) | Los Angeles, CA, United States |  | 2026-10-20 |  |

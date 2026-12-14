@@ -1,11 +1,12 @@
 # New grad and entry level: Design and creative
 
-193 open, newest first (by the date the scraper first saw them), updated 2026-12-13.
+190 open, newest first (by the date the scraper first saw them), updated 2026-12-14.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Clera | [Founding Product Designer](https://jobs.ashbyhq.com/Clera/a0889d9c-79da-4ac1-b8bd-28c93d6284e3) | San Francisco | $150,000 to $250,000 | 2026-12-14 |  |
 | Target | [UX Designer - Guest](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/UX-Designer---Guest_R0000481680) | 1000 Nicollet Mall, Minneapolis,MN 55403-2542 | $75,400 to $135,700 | 2026-12-12 |  |
 | UTHealth Houston | [Data Visualization Specialist I in Information Technology](https://careers.uth.tmc.edu/us/en/job/260002KM) | Texas Medical Center-Houston, Texas, United States (hybrid) |  | 2026-12-11 |  |
 | Abramson Labor Group | [Law and Motion Attorney](https://jobs.smartrecruiters.com/AbramsonLaborGroup/3743990017383076-law-and-motion-attorney) | Burbank, CA, us | $110,000 to $130,000 | 2026-12-11 |  |
@@ -18,12 +19,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Fanatics Collectibles | [Junior Packaging Designer](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4528562009) | New York, NY, United States | $58,000 to $70,000 | 2026-12-10 |  |
 | Fanatics Commerce | [Headwear Graphic Designer I](https://job-boards.greenhouse.io/fanaticscommerce/jobs/4480419009) | Tampa, FL, United States |  | 2026-12-10 |  |
 | Allied Maker | [Junior Interior Designer](https://job-boards.greenhouse.io/alliedmaker/jobs/4376551009) | Glen Cove, New York | $75,000 to $85,000 | 2026-12-10 |  |
-| Bohler | [Landscape Designer](https://jobs.gem.com/bohler-/am9icG9zdDp-ICFxDHcFG5XNX_f52uYc) | CT - West Hartford |  | 2026-12-09 | no visa sponsorship, US citizens/persons only |
 | Chariot | [Designer](https://jobs.ashbyhq.com/chariot/6ed346dc-c94b-4749-b166-38b868fee7ec) | New York City |  | 2026-12-09 |  |
-| McCall-Thomas Engineering | [Field Designer I](https://mctengineering.bamboohr.com/careers/313) | Orangeburg, South Carolina, United States |  | 2026-12-09 | no visa sponsorship |
 | Baisch Engineering | [Process Drafter/Designer (Entry-Level)](https://baisch-engineering.breezy.hr/p/adc410df37ef-process-drafter-designer-entry-level) | Kaukauna, WI |  | 2026-12-09 |  |
 | Konrad | [UI/UX Designer](https://www.konrad.com/careers/job/8227189003?gh_jid=8227189003) | New York | $80,000 to $100,000 | 2026-12-08 |  |
 | Navy Federal Credit Union | [Multimedia Designer I (Training)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/35074) | Pensacola, FL, United States |  | 2026-12-08 |  |
+| Online Labels Group | [Flexographic Press Operator](https://online-labels.breezy.hr/p/c48eef079e25-flexographic-press-operator) | 2001 E Lake Mary Blvd Sanford, FL |  | 2026-12-08 |  |
 | Front Office Sports | [Creative Strategist](https://careers.frontofficesports.com/en/postings/0c4c0e1e-230d-4279-b147-3d6bd58ad429) | New York, New York |  | 2026-12-08 |  |
 | Quarks Tech | [Junior Creative Motion Designer (Part-time)](https://jobs.ashbyhq.com/quarks-tech/e59ce78f-5223-46b3-9749-670a8652fec9) | Remote |  | 2026-12-07 |  |
 | Snappy Kraken | [Junior Web Designer](https://ats.rippling.com/snappy-kraken-careers/jobs/505e01a7-11e1-46b0-b540-c2147a944754) | Remote (United States) | $45,000 to $50,000 | 2026-12-07 |  |
@@ -33,7 +33,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CompTech Computer Technologies | [Technical Illustrator, Jr.](https://job-boards.greenhouse.io/comptechcomputertechnologies/jobs/5501923008) | Warner Robins, GA |  | 2026-12-04 | clearance |
 | Macy's | [Manager, Visual Creative - Apparel](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/95151) | New York, NY, United States |  | 2026-12-04 |  |
 | University of Notre Dame | [Temporary / Graphic Designer](https://jobs.smartrecruiters.com/UniversityOfNotreDame/3743990017230196-temporary-graphic-designer) | Notre Dame, IN, us | $25/hour | 2026-12-04 |  |
-| AECOM | [Entry-Level Transportation Designer](https://jobs.smartrecruiters.com/AECOM2/744000164928562-entry-level-transportation-designer) | New York, NY, us |  | 2026-12-03 | no visa sponsorship |
 | Chemistry | [Studio Designer](https://ats.rippling.com/chemistry-careers/jobs/711afdaa-2f72-4b75-bb95-3d00d1ea7a24) | Boston, MA |  | 2026-12-03 |  |
 | Intersection | [Production Designer](https://ats.rippling.com/intersection/jobs/c393129d-88a1-42c6-9975-6714cd21dd63) | New York, NY (hybrid) | $65,000 to $75,000 | 2026-12-03 |  |
 | Motorola Solutions | [Video Surveillance Technician](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Las-Vegas-NV-NV07/Video-Surveillance-Technician_R71068) | Las Vegas, NV (NV07) | $18.33/hour | 2026-12-01 | no visa sponsorship |
@@ -85,7 +84,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Panasonic North America | [Technician I Visual Inspection, Rotating Days / C-Shift / 7AM-7PM](https://careers.na.panasonic.com/careers-home/jobs/51991) | Sparks, Nevada |  | 2026-11-11 |  |
 | AccuWeather | [Weather Graphics Production Artist](https://job-boards.greenhouse.io/accuweather/jobs/8367396) | State College, PA |  | 2026-11-10 |  |
 | Online Labels Group | [Flexographic Press Operator](https://online-labels.breezy.hr/p/0a3c014235e6-flexographic-press-operator) | 12177 28th Street N St. Petersburg, FL |  | 2026-11-07 |  |
-| Online Labels Group | [Flexographic Press Operator](https://online-labels.breezy.hr/p/ce599aad1ae7-flexographic-press-operator) | 2001 E Lake Mary Blvd Sanford, FL |  | 2026-11-07 |  |
 | OHM Advisors | [Plumbing Designer](https://apply.workable.com/j/879A49B21C) | St. Petersburg, Florida, United States |  | 2026-11-07 |  |
 | RTM Business Group | [Junior Producer](https://apply.workable.com/j/C95C318714) | Georgia, United States (hybrid) | $50,000 to $70,000 | 2026-11-07 |  |
 | F. Schumacher & Co. | [Junior Graphic Designer](https://job-boards.greenhouse.io/fschumacherco/jobs/5474520008) | New York, NY | $55,000 to $60,000 | 2026-11-06 |  |
@@ -140,7 +138,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | The Quality Group GmbH | [Packaging Designer (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/4967675101) | Hamburg (hybrid) |  | 2026-11-04 |  |
 | Virtualitics, Inc | [Product Designer](https://jobs.lever.co/virtualitics/1a10e5a8-1127-4e6e-a7a0-56f800398d19) | Remote |  | 2026-11-04 |  |
 | Tecovas | [Junior Designer, Men's Footwear](https://job-boards.greenhouse.io/tecovas/jobs/8756968002) | Austin, TX |  | 2026-11-04 |  |
-| Abramson Labor Group | [Law and Motion Attorney](https://jobs.smartrecruiters.com/AbramsonLaborGroup/3743990014860606-law-and-motion-attorney) | Burbank, CA, us | $110,000 to $180,000 | 2026-11-04 |  |
 | Patriot Growth Insurance Services, LLC | [Commercial Lines Producer](https://job-boards.greenhouse.io/patriotgrowthinsuranceservicesllc/jobs/4370621009) | Waterloo, IA | $55,000 to $260,000 | 2026-11-04 |  |
 | CannonDesign | [Designer - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8652909002) | St. Louis, MO |  | 2026-11-04 |  |
 | Metropolis | [Learning Experience Designer](https://job-boards.greenhouse.io/metropolis/jobs/7782384003) | New York, New York, United States | $80,000 to $90,000 | 2026-11-04 |  |
