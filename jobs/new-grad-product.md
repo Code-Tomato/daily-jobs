@@ -1,17 +1,23 @@
 # New grad and entry level: Product, program and project management
 
-269 open, newest first (by the date the scraper first saw them), updated 2026-12-14.
+272 open, newest first (by the date the scraper first saw them), updated 2026-12-15.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of New York | [BUREAU OF BRIDGES-Associate Project Manager III](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017447896-bureau-of-bridges-associate-project-manager-iii) | New York City, NY, us |  | 2026-12-15 |  |
+| City of New York | [BOB-Associate Project Manager III](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017447821-bob-associate-project-manager-iii) | New York City, NY, us |  | 2026-12-15 |  |
+| Google | [Technical Program Manager I, Data Center, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/93211091051389638) | Atlanta, GA, USA | $116,000 to $165,000 | 2026-12-15 |  |
+| Black & Veatch | [Project Manager - Substation and Transmission](https://careers.bv.com/job/Chicago-Project-Manager-Substation-and-Transmission-IL-60290/1466090133/) | Overland Park, KS, US |  | 2026-12-15 |  |
+| CesiumAstro | [Material Program Manager I](https://jobs.lever.co/CesiumAstro/c29fa9d1-1702-4afa-92ff-75c9b9c1b083) | Westminster, CO |  | 2026-12-15 | US citizens/persons only |
+| Pennsylvania Environmental Council | [Program Manager, Trails and Outdoor Recreation](https://pecpa.bamboohr.com/careers/7) | Pittsburgh, Pennsylvania, United States | $50,000 to $60,000 | 2026-12-15 |  |
+| Hunter Douglas | [Product Manager I](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8223609003?gh_jid=8223609003) | Broomfield, CO, United States |  | 2026-12-15 |  |
 | City of New York | [Project Manager (Environmental)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413376-project-manager-environmental-) | New York City, NY, us |  | 2026-12-12 |  |
 | City of New York | [PROJECT MANAGER](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389556-project-manager) | New York, NY, us |  | 2026-12-11 |  |
 | City of New York | [Bureau of Bridges-Associate Project Manager III](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389496-bureau-of-bridges-associate-project-manager-iii) | New York City, NY, us |  | 2026-12-11 |  |
 | Google | [Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Comp](https://www.google.com/about/careers/applications/jobs/results/105901087323497158) | Papillion, NE, USA / Austin, TX, USA / Midlothian, TX, USA | $116,000 to $165,000 | 2026-12-11 |  |
 | ICF | [Program Manager, Public Sector](https://careers.icf.com/us/en/job/R2603161) | Los Angeles, California, United States of America | $108,006 to $183,610 | 2026-12-11 | no visa sponsorship |
-| ClinChoice | [Associate Project Manager](https://job-boards.eu.greenhouse.io/clinchoice/jobs/5006493101) | United States |  | 2026-12-11 |  |
 | Google | [Technical Program Manager, Data Center, Risk and Compliance, CSRM](https://www.google.com/about/careers/applications/jobs/results/123380298548159174) | Moncks Corner, SC, USA | $116,000 to $165,000 | 2026-12-10 |  |
 | Group O | [Technical Project Manager](https://groupo.pinpointhq.com/en/postings/dc786d6d-520a-434a-8a74-d937d8154a6e) | Los Angeles, California (Remote) |  | 2026-12-10 |  |
 | Siemens Energy | [Project Manager for Turbomachinery Repairs](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Project-Manager-for-Turbomachinery-Repairs/308944) | Horsham, Pennsylvania, United States |  | 2026-12-10 |  |
@@ -48,7 +54,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | JPMorgan Chase | [Retail Real Estate Project Manager II Design Operations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782831) | Columbus, OH, United States |  | 2026-11-26 |  |
 | Kikoff | [Product Operations Specialist](https://job-boards.greenhouse.io/kikoff/jobs/4524378009) | San Francisco | $103,000 to $122,000 | 2026-11-26 |  |
 | Fin | [Associate Product Manager - Compliance](https://jobs.ashbyhq.com/fin/cfee7b88-324b-4244-8f06-f4d18d202f53) | New York, NY |  | 2026-11-25 |  |
-| Triumvirate Environmental | [Program Manager](https://job-boards.greenhouse.io/triumvirateenvironmental/jobs/4731723006) | Astoria, NY |  | 2026-11-25 | no visa sponsorship |
 | Funnel Leasing | [Associate Product Manager](https://apply.workable.com/j/29F2E095A4) | United States | $85,000 to $105,000 | 2026-11-25 |  |
 | Telnyx | [Associate Technical Project Manager](https://job-boards.greenhouse.io/telnyx54/jobs/8040550003) | Remote |  | 2026-11-24 |  |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017021796-project-manager) | New York City, NY, us |  | 2026-11-21 |  |
@@ -135,17 +140,16 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | City of New York | [ASSISTANT PROJECT MANAGER](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016542846-assistant-project-manager) | Valhalla, NY, us |  | 2026-11-04 |  |
 | City of New York | [ASSISTANT PROJECT MANAGER](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016542826-assistant-project-manager) | Valhalla, NY, us |  | 2026-11-04 |  |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016488561-project-manager) | New York City, NY, us |  | 2026-11-04 | no visa sponsorship |
-| Indigo Research | [Program Manager](https://indigoresearch.teamtailor.com/jobs/8636709-program-manager) | San Francisco, United States; London, United Kingdom; Gurugram, India; |  | 2026-11-04 |  |
 | Pleasant Valley Corporation | [Associate Project Manager, Parking Lot Solutions](https://pleasant-valley-corporation.breezy.hr/p/aa9e01892321-associate-project-manager-parking-lot-solutions) | Medina, OH |  | 2026-11-04 |  |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016455876-project-manager) | New York City, NY, us |  | 2026-11-04 |  |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016455616-project-manager) | New York City, NY, us |  | 2026-11-04 |  |
 | AECOM | [Entry-Level Deputy Project Manager](https://jobs.smartrecruiters.com/AECOM2/744000157843708-entry-level-deputy-project-manager) | Philadelphia, PA, us |  | 2026-11-04 | no visa sponsorship |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464240008) | Olathe KS |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464244008) | Atlanta GA |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464229008) | Nashville TN |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464242008) | Omaha NE |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464244008) | Atlanta GA |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464243008) | Port St. Lucie FL |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464229008) | Nashville TN |  | 2026-11-04 |  |
 | iCapital | [Product Manager - Analyst / Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8907186002) | Colorado Springs, Colorado, United States | $60,000 to $90,000 | 2026-11-04 |  |
 | Pleasant Valley Corporation | [Project Manager, Parking Lot Solutions](https://pleasant-valley-corporation.breezy.hr/p/ed5f415fafa0-project-manager-parking-lot-solutions) | Medina, OH |  | 2026-11-04 |  |
 | REI Engineers | [Project Manager- Building Enclosure](https://rei.bamboohr.com/careers/83) | Raleigh, North Carolina, United States |  | 2026-11-04 |  |
@@ -170,7 +174,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SunEnergy1 | [Assistant Project Manager – Scheduling](https://sunenergy1.breezy.hr/p/ee74fb6e3291-assistant-project-manager-scheduling) | Bethel, NC |  | 2026-11-04 |  |
 | EliseAI | [Associate Product Manager / Housing](https://jobs.ashbyhq.com/EliseAI/85db5edc-d93e-4b7b-be46-3895046f1dab) | San Francisco | $150,000 to $220,000 | 2026-11-04 |  |
 | Eurofins | [Project Management Associate](https://jobs.smartrecruiters.com/Eurofins/744000146219840-project-management-associate) | Louisville, KY, us |  | 2026-11-04 |  |
-| Inizio Evoke | [Project Manager](https://www.inizioevoke.com/vacancy/inizioevoke/8159525?gh_jid=8159525) | New York, New York | $60,000 to $85,000 | 2026-11-04 |  |
 | Solace | [Associate Product Manager (College Grad 2027)](https://jobs.ashbyhq.com/Solace/ee8ee239-ad20-4c1e-868d-3357799589ea) | Redwood City, CA |  | 2026-11-04 |  |
 | Construction Resources | [Associate Project Manager, Sales](https://job-boards.greenhouse.io/constructionresources/jobs/5391838008) | 9735 Patriot Blvd, North Charleston, SC, 29456 |  | 2026-11-04 |  |
 | iCapital | [Product Manager - Analyst / Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8738666002) | Salt Lake City, Utah, United States | $60,000 to $90,000 | 2026-11-04 |  |

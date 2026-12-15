@@ -1,16 +1,27 @@
 # Internships and co-ops: Data, ML and AI
 
-1,414 open, newest first (by the date the scraper first saw them), updated 2026-12-14. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,416 open, newest first (by the date the scraper first saw them), updated 2026-12-15. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Red Bull | [2027 Internship, Summer - Data Science](https://jobs.smartrecruiters.com/RedBull/744000167090889-2027-internship-summer-data-science) · Summer | Morristown, NJ, us |  | 2026-12-15 |  |
+| Microsoft | [Research Intern - Data Accelerator Pathfinding](https://apply.careers.microsoft.com/careers/job/1970393557138196) | Hillsboro, OR, US; Mountain View, CA, US | $6,810 to $14,610/month | 2026-12-15 |  |
+| Mistral | [Applied Scientist (Internship)](https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e) | San Francisco |  | 2026-12-15 |  |
+| National Laboratory of the Rockies (NREL) | [Graduate Intern (Summer) Agrivoltaics Modeling](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Summer--Agrivoltaics-Modeling_R14692) · Summer | Golden, CO | $51,200 to $81,900 | 2026-12-15 |  |
+| Panasonic North America | [Data Analytics Internal Audit Intern](https://careers.na.panasonic.com/careers-home/jobs/56139) | Newark, New Jersey |  | 2026-12-15 |  |
+| Panasonic North America | [Legal Technology & AI Intern](https://careers.na.panasonic.com/careers-home/jobs/56136) | Newark, New Jersey | $17 to $38/hour | 2026-12-15 |  |
+| Plurilock | [Cyber R&D Intern — AI Attack Emulation & Deception](https://plurilock.bamboohr.com/careers/119) | Remote |  | 2026-12-15 |  |
+| Salesforce | [Summer 2027 Intern - AI Builder](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1) · Summer 2027 | New York - New York | $47 to $57/hour | 2026-12-15 |  |
+| SLAC National Accelerator Laboratory | [Undergraduate Research Intern: AI for Superconducting Quantum Computing](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/CX_1001/job/202014) | Menlo Park, CA, United States |  | 2026-12-15 |  |
+| State Street | [State Street Enterprise Risk Management - AI Risk Governance - Summer Internship 2027](https://careers.statestreet.com/global/en/job/R-802324) · Summer | Boston, Massachusetts, United States of America | $41,600 to $65,000 | 2026-12-15 |  |
+| Synopsys | [AI Engineering Summer 2027 Internship](https://synopsys.avature.net/careers/JobDetail/AI-Engineering-Intern-20050/20050) · Summer 2027 | Sunnyvale |  | 2026-12-15 |  |
+| Red Ventures | [2027 Launch Program: Data Science Intern](https://www.redventures.com/careers/positions/open?gh_jid=8233284) · Winter 2027 | Charlotte, NC |  | 2026-12-15 | no visa sponsorship |
+| Tahoe Therapeutics | [Machine Learning Research Intern (Summer 2027)](https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336) · Summer 2027 | South San Francisco |  | 2026-12-15 |  |
 | National Laboratory of the Rockies (NREL) | [Graduate Intern (Year Round) Grid Planning Modeling](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--One-Year--Grid-Planning-Modeling_R14651) | Golden, CO | $44,500 to $71,200 | 2026-12-14 |  |
 | S&P Global | [Machine Learning Engineer - Summer Intern 2027](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Cambridge-MA/Machine-Learning-Engineer---Summer-Intern-2027_331714-1) · Summer | Cambridge, MA |  | 2026-12-13 |  |
-| ATOMS Careers page | [AI Research Intern (BS/MS)](https://job-boards.greenhouse.io/cssmerge/jobs/8982023002) | Mountain View, CA | $70/hour | 2026-12-12 |  |
 | ATOMS Careers page | [AI Research Intern (PhD)](https://job-boards.greenhouse.io/cssmerge/jobs/8982022002) | San Francisco, CA | $70/hour | 2026-12-12 |  |
-| Atoms | [AI Research Intern (BS/MS)](https://job-boards.greenhouse.io/atoms/jobs/8980560002) | Mountain View, CA | $70/hour | 2026-12-12 |  |
 | Atoms | [AI Research Intern (PhD)](https://job-boards.greenhouse.io/atoms/jobs/8980507002) | San Francisco, CA | $70/hour | 2026-12-12 |  |
 | Charles Schwab | [2027 Treasury Modeling Intern](https://www.schwabjobs.com/job/lone-tree/2027-treasury-modeling-intern/33727/103752584240) · Fall 2027 | Lone Tree, Colorado |  | 2026-12-12 |  |
 | Gerresheimer | [Business Analyst Intern - Digital Transformation and AI](https://jobs.smartrecruiters.com/Gerresheimer/744000166691199-business-analyst-intern-digital-transformation-and-ai) | Peachtree City, Georgia, us |  | 2026-12-12 |  |
@@ -413,7 +424,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | TransUnion | [Data Analysis Internship - Summer 2027](https://transunion.wd5.myworkdayjobs.com/TransUnion/job/Chicago-Illinois/Data-Analysis-Internship---Summer-2027_19042654) · Summer 2027 | Chicago, Illinois (hybrid) |  | 2026-11-17 |  |
 | Duetti | [2027 Summer Internship - Data](https://jobs.lever.co/duetti/9db49695-8ec8-40ad-b780-c73bb4594567) · Summer 2027 | New York, NY | $48,000 to $67,200 | 2026-11-17 |  |
 | Lightmatter | [Data & AI Platform, Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5474807008?gh_jid=5474807008) · Summer 2027 | Boston, MA | $50 to $55/hour | 2026-11-17 |  |
-| ExodusPoint | [Quant Credit Intern - PA (Hybrid) - December 2026](https://job-boards.greenhouse.io/exoduspoint/jobs/8806119002) | Wynnewood, PA (hybrid) |  | 2026-11-17 |  |
 | TikTok | [Al Safety Research Intern (TikTok-LLM Alignment & Agent Safety) - 2027 Start (PhD)](https://lifeattiktok.com/search/7703923326767483141) | San Jose, California, United States of America |  | 2026-11-17 |  |
 | TikTok | [Client Security & Data Foundation Machine Learning Engineer - Intern (TikTok BRIC) - 2027 Start (PhD)](https://lifeattiktok.com/search/7708750900450134325) | San Jose, California, United States of America |  | 2026-11-17 |  |
 | Fanatics Collectibles | [Summer 2027 Internship - Manufacturing Planning & Analytics Intern](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507789009) · Summer 2027 | Sunnyvale, TX, United States |  | 2026-11-16 |  |
@@ -475,6 +485,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | GM | [2027 Summer Intern – Machine Learning Engineer, AV/AI Platform](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Engineer--AV-AI-Platform_JR-202621695) · Summer 2027 | Sunnyvale, California, United States of America | $8,100 to $11,800/month | 2026-11-11 |  |
 | Hook Music | [AI Music Research Intern](https://jobs.ashbyhq.com/hookmusic/f5791be2-0884-43cd-b872-dfe7bca13fe4) | Remote |  | 2026-11-11 |  |
 | Hook Music | [Machine Learning Engineering Intern, Recommendation Systems](https://jobs.ashbyhq.com/hookmusic/d95c6fa3-68b3-4ad4-b228-f44228a4f2c6) | Remote |  | 2026-11-11 |  |
+| Judi Health | [AI Solutions Intern](https://job-boards.greenhouse.io/judihealth/jobs/5477146008) | New York, New York, United States | $22 to $40/hour | 2026-11-11 |  |
 | Parspec | [Product Management Intern, Agentic AI](https://jobs.ashbyhq.com/parspec/aa7b7f63-b31f-47fa-a711-b76d93028e56) | Hybrid - San Mateo, California |  | 2026-11-11 |  |
 | Riot Games | [Data Engineering Intern - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716) · Summer 2027 | Los Angeles, USA | $53.41 to $69.28/hour | 2026-11-11 | no visa sponsorship |
 | Salesforce | [Summer 2027 Intern - AI Research Incubator](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Foundry-Incubation_JR366655) · Summer 2027 | California - Palo Alto | $54 to $70/hour | 2026-11-11 |  |
@@ -565,7 +576,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Thomson Reuters | [Research Scientist Intern](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Research-Scientist-Intern_JREQ205119) | United States of America, Eagan, Minnesota |  | 2026-11-05 |  |
 | Toyota Research Institute | [Automated Driving Advanced Development Intern, Machine Learning Research (Explainable AI)](https://jobs.lever.co/tri/e7cc38d2-2b08-4349-b322-4d56cac9fb1b) · Summer 2027 | Los Altos, CA | $40 to $70/hour | 2026-11-05 |  |
 | Toyota Research Institute | [Human-Centered AI Research Intern, Human Language Models](https://jobs.lever.co/tri/d4184c04-b963-489a-9a0b-91bc57d6267e) · Summer 2027 | Los Altos, CA | $45 to $70/hour | 2026-11-05 |  |
-| Quincy Institute | [Middle East Research Internship](https://jobs.lever.co/quincyinst/ca448c40-00f1-428e-b2f8-7bd61b5db4aa) · Spring 2027 | Remote or Washington, D.C. |  | 2026-11-05 |  |
 | Terranova | [AI Intern — Part-Time, Temporary (In Person)](https://jobs.ashbyhq.com/Terranova/b6ce03c4-07b6-45e1-94e9-24b3ec17d942) | Berkeley |  | 2026-11-05 |  |
 | Firework | [Data Engineer Intern](https://jobs.lever.co/fireworkhq/36722fbd-2705-4beb-83aa-1884068eaa09) | San Mateo, California |  | 2026-11-05 |  |
 | Hive Financial Systems | [Analytics Internship 2027](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5277475007) · Summer 2027 | Atlanta, Georgia |  | 2026-11-05 |  |
@@ -576,7 +586,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Simbe Robotics | [Data Analytics & Data Science Intern — Spring & Summer 2027](https://jobs.lever.co/SimbeRobotics/96ee45fb-f094-4751-a43d-3e376f32667f) · Summer 2027 | San Francisco Bay Area |  | 2026-11-05 |  |
 | Acadian Asset Management LLC | [Quantitative Investment Internship Program - Summer 2027](https://www.acadian-asset.com/careers/open-positions?gh_jid=4720681006) · Summer 2027 | Boston, Massachusetts, United States | $50 to $65/hour | 2026-11-05 |  |
 | GenBio AI | [Research Scientist Intern, AI Molecular Design (Winter/Spring)](https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604) · Winter | Palo Alto, CA |  | 2026-11-05 |  |
-| Stand Together | [KIP Spring 2027 - Free Speech America Intern - Media Research Center](https://jobs.lever.co/standtogether/c306f91b-b2d8-4201-aa06-a9a590fcbfc1) · Spring 2027 | Virginia |  | 2026-11-05 |  |
 | Passion For Life | [Internship - Data Analyst](https://mypassion4life.bamboohr.com/careers/52) | United States (Remote) |  | 2026-11-05 |  |
 | Kitware | [AI Research Internship](https://jobs.lever.co/kitware/ff25a349-a362-45d2-b1e4-2487c1df4f75) | Clifton Park, New York |  | 2026-11-05 | US citizens/persons only |
 | Kitware | [Physics-Based Modeling Research Internship](https://jobs.lever.co/kitware/db050983-7500-4b6d-96f5-19b75d5d7515) | Carrboro, North Carolina |  | 2026-11-05 | US citizens/persons only |
@@ -597,7 +606,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Voxelcloud | [Data Engineer Intern](https://jobs.smartrecruiters.com/Voxelcloud/743999818466505-data-engineer-intern) | Los Angeles, CA, us |  | 2026-11-05 |  |
 | TikTok | [Research Scientist Intern (Monetization Technology - Ads Core) - 2027 Start (PhD)](https://lifeattiktok.com/search/7703777085291415813) | San Jose, California, United States of America |  | 2026-11-05 |  |
 | Stevens Capital Management LP | [Quantitative Research Analyst Internship](https://job-boards.greenhouse.io/scm/jobs/721895) | Radnor, PA |  | 2026-11-04 |  |
-| Metamorphic | [Research and Engineering Intern (Summer 2027)](https://jobs.ashbyhq.com/metamorphic/cf518648-4e65-4f7d-aa05-f01066d8bd8a) · Summer 2027 | Palo Alto |  | 2026-11-04 |  |
+| Metamorphic | [Research and Engineering PhD Intern (Summer 2027)](https://jobs.ashbyhq.com/metamorphic/cf518648-4e65-4f7d-aa05-f01066d8bd8a) · Summer 2027 | Palo Alto |  | 2026-11-04 |  |
 | NinjaHoldings | [Data Science Intern](https://ninjaholdings.breezy.hr/p/85be8c78a2ba-data-science-intern) | Chicago, IL |  | 2026-11-04 |  |
 | Beli | [Data Science Intern - Summer 2027](https://beli.breezy.hr/p/7faefc00059e-data-science-intern-summer-2027) · Summer 2027 | New York, NY |  | 2026-11-04 |  |
 | Constellation Energy | [2027 Summer Load Forecasting & Analytics Intern (Baltimore, MD)](https://jobs.constellationenergy.com/careers-home/jobs/139493) · Summer 2027 | Baltimore, Maryland |  | 2026-11-04 |  |
@@ -623,8 +632,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Realm Labs | [Machine Learning Research Intern (Winter/Spring 2027)](https://jobs.gem.com/realm-labs/am9icG9zdDr3lWZf8Bc5OYsQA2x6p-Dl) · Spring 2027 | Sunnyvale, CA |  | 2026-11-04 |  |
 | andrenam.com | [Perception Engineer Intern (Summer 2027)](https://jobs.gem.com/andrenam/am9icG9zdDrwkvbZ1U6wyYHQvIWC4p7e) · Summer 2027 | Torrance | $30 to $40/hour | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | Bertelsmann | [Data Science Intern](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000157546634-data-science-intern) | New York, New York (NY), us | $19/hour | 2026-11-04 |  |
-| Flagship Pioneering Co-Op Program | [ProFound Therapeutics: AI/ML Engineering - SAGE Platform Co-Op](https://job-boards.greenhouse.io/fspco-op012325/jobs/8911276002) | Cambridge, MA USA (hybrid) | $25 to $35/hour | 2026-11-04 |  |
-| Flagship Pioneering Co-Op Program | [ProFound Therapeutics: Bioinformatics Data Engineering Co-Op](https://job-boards.greenhouse.io/fspco-op012325/jobs/8911245002) | Cambridge, MA USA (hybrid) | $25 to $35/hour | 2026-11-04 |  |
 | Hook Music | [Data Intern](https://jobs.ashbyhq.com/hookmusic/47054fff-7117-4c31-9298-7698c79999af) | New York City |  | 2026-11-04 | no visa sponsorship |
 | IDMe University | [Summer Intern 2027 - Analytics Engineer Intern](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/8041991003) · Summer | Mountain View, CA |  | 2026-11-04 |  |
 | Trace | [Robot Learning Research Intern](https://jobs.ashbyhq.com/tracelabs/68034b74-c6d1-4f10-afb4-b3912efe7e96) | NYC |  | 2026-11-04 |  |
@@ -634,13 +641,12 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Julius AI | [Investment Banking - AI Research (MBA Intern)](https://jobs.ashbyhq.com/julius/8e228c39-4a79-4202-bdbf-dddb703693cc) | Remote |  | 2026-11-04 |  |
 | Sygaldry Technologies | [Internship/Research Engineer](https://jobs.ashbyhq.com/sygaldry-technologies/97918981-2ef3-4f17-96e1-1ad379f7dab1) | Ann Arbor |  | 2026-11-04 |  |
 | Illumio | [Security Research, Intern](https://jobs.ashbyhq.com/illumio/09d4895b-6de4-4d22-bbc3-aa45f2b24260) · Winter 2027 | Sunnyvale, California - HQ |  | 2026-11-04 | no visa sponsorship |
-| Legend Biotech US | [Intern, FFBA Analytical Development](https://job-boards.greenhouse.io/legendcareers/jobs/4745128005) | Somerset, New Jersey, United States |  | 2026-11-04 |  |
 | Legend Biotech US | [Intern, FFBA Analytical Development](https://job-boards.greenhouse.io/legendcareers/jobs/4745147005) | Somerset, New Jersey, United States |  | 2026-11-04 |  |
+| Legend Biotech US | [Intern, FFBA Analytical Development](https://job-boards.greenhouse.io/legendcareers/jobs/4745128005) | Somerset, New Jersey, United States |  | 2026-11-04 |  |
 | Amplify | [Summer 2027: AI Scientist Intern](https://jobs.ashbyhq.com/amplify/bb45b7f6-dd7e-40e5-84e6-52e21650a7b8) · Summer 2027 | Remote - United States |  | 2026-11-04 |  |
 | Legend Biotech US | [Data Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4745118005) | Bridgewater, New Jersey, United States |  | 2026-11-04 |  |
 | Nubank | [Nu AI Core Summer PhD Research Internship](https://jobs.ashbyhq.com/nubank/3835ec58-5e5a-4bd4-a076-4a8f89490011) · Summer | Palo Alto |  | 2026-11-04 |  |
 | Syngenta Group | [Vegetable Seed Field Production Research Intern](https://jobs.smartrecruiters.com/SyngentaGroup/744000156341708-vegetable-seed-field-production-research-intern) | Pasco, Washington, us | $20 to $45/hour | 2026-11-04 |  |
-| TPG Careers Page | [Y Analytics, Responsible Investing, Summer Research Assistant, Internship](https://job-boards.greenhouse.io/tpgcareers/jobs/8036208003) · Summer | Remote | $22.50/hour | 2026-11-04 | no visa sponsorship |
 | Eulerity | [AI Intern - Office of CEO & Head of Product](https://job-boards.greenhouse.io/eulerity/jobs/4722871006) | New York, NY | $18 to $20/hour | 2026-11-04 |  |
 | QuEra Computing, Inc. | [QPU Build Co-Op – Optics & Data Analysis](https://job-boards.greenhouse.io/queracomputinginc/jobs/5455950008) | Boston, MA, USA |  | 2026-11-04 |  |
 | Expedition Technology | [Summer 2027 Internship in Digital Signal Processing and Machine Learning - R148](https://jobs.gem.com/expedition-technology/am9icG9zdDri3N9docy-I-dggpeia5wk) · Summer 2027 | Herndon, VA | $35/hour | 2026-11-04 | US citizens/persons only, clearance |
@@ -719,7 +725,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Gritt Robotics | [Robotics Perception Engineer Intern](https://jobs.ashbyhq.com/gritt/26af4e71-339d-4aa3-9f22-91574c1166b9) | South San Francisco |  | 2026-11-04 |  |
 | Center for AI Safety (CAIS) | [Research Engineer Intern](https://job-boards.greenhouse.io/centerforartificialintelligencesafetyinc/jobs/4308524009) | San Francisco |  | 2026-11-04 |  |
 | Center for Strategic and International Studies, Inc. | [Research Intern - Economics Program (Fall 2026)](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4314577009) · Fall 2026 | Washington, D.C. | $18 to $20/hour | 2026-11-04 |  |
-| Pika | [Research Intern (BS/MS/PhD)](https://jobs.ashbyhq.com/pika/e135acb1-2a0b-47b4-81b2-3cb0f787657a) | Palo Alto HQ |  | 2026-11-04 |  |
 | Calpion/Plutus Health | [AI Engineering Intern (Python & Agentic AI)](https://calpionplutus.bamboohr.com/careers/310) | Dallas, Texas, United States |  | 2026-11-04 |  |
 | Quadrillion Labs | [Research Intern](https://jobs.ashbyhq.com/quadrillion-labs/579cef88-1dbf-45b5-a938-7ddc23505765) | New York City |  | 2026-11-04 |  |
 | QuEra Computing, Inc. | [Scientific Intern](https://job-boards.greenhouse.io/queracomputinginc/jobs/5255320008) | Boston, MA, USA |  | 2026-11-04 |  |
@@ -751,8 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | RevNet LLC | [Data Entry Intern](https://jobs.smartrecruiters.com/RevNetLLC/743999852365651-data-entry-intern) | Pompano Beach, FL, us | $22/hour | 2026-11-04 |  |
 | RevNet LLC | [Data Analyst Intern](https://jobs.smartrecruiters.com/RevNetLLC/743999849653690-data-analyst-intern) | Pompano Beach, FL, us | $27.50/hour | 2026-11-04 |  |
 | ProSidian Consulting, LLC | [Apprenticeship Data Analyst](https://jobs.smartrecruiters.com/prosidianconsulting/743999686536316-apprenticeship-data-analyst) | Charlotte, NC, us |  | 2026-11-04 |  |
-| Ekimetrics | [6 months Internship in Strategy & Data Science / New York](https://jobs.lever.co/ekimetrics/d8f0b664-ad5b-4111-a1dc-a8143934bf24) | New York |  | 2026-11-04 |  |
-| The Aparecio Foundation, NFP | [Data Entry Volunteer/Intern](https://jobs.smartrecruiters.com/TheAparecioFoundationNFP/86096317-data-entry-volunteer-intern) | Chicago, IL, us |  | 2026-11-04 |  |
-| The Aparecio Foundation, NFP | [Market Research and Data Analysis Intern/Volunteer](https://jobs.smartrecruiters.com/TheAparecioFoundationNFP/86096195-market-research-and-data-analysis-intern-volunteer) | Chicago, IL, us |  | 2026-11-04 |  |
-| ByteDance | [Research Scientist - Intern (Video and Edge, Multimedia Lab) - 2027 Start](https://joinbytedance.com/search/7701477754169968901) | San Diego, California, United States of America |  | 2026-11-04 |  |
-| TikTok | [Machine Learning Engineer - Intern (TikTok BRIC) - 2027 Start (PhD)](https://lifeattiktok.com/search/7703899923206867205) | San Jose, California, United States of America |  | 2026-11-04 |  |

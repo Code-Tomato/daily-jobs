@@ -1,11 +1,14 @@
 # Internships and co-ops: Design and creative
 
-185 open, newest first (by the date the scraper first saw them), updated 2026-12-14.
+185 open, newest first (by the date the scraper first saw them), updated 2026-12-15.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Siemens | [Strategic Student Program: 3D Visualization & Rendering Intern (PES, Summer 2027)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/532918) · Summer 2027 | Costa Mesa, California, United States of America | $18 to $50/hour | 2026-12-15 | no visa sponsorship |
+| Anchor Home | [Graphic Design Internship](https://ats.rippling.com/anchorhome/jobs/840b35ea-6c1d-4543-a35b-629194a72e02) | Timonium, MD | $17/hour | 2026-12-15 |  |
+| Internship Program at Reproductive Freedom for All | [Spring 2027 Graphic Design Intern](https://job-boards.greenhouse.io/reprofreedomforallinternships/jobs/5303625007) · Spring 2027 | Remote | $19.61/hour | 2026-12-15 |  |
 | Eight Sleep | [Creative Producer Intern 2027 (New York)](https://jobs.ashbyhq.com/eightsleep/27512baf-ad6f-4ad4-87e8-53e32e877d6a) | New York City |  | 2026-12-14 |  |
 | Hyundai Motor America | [HDC - Visualization Design Intern (Internship - Summer 2027)](https://careers-americas.hyundai.com/hatci/job/Irvine-HDC-Visualization-Design-Intern-%28Internship-Summer-2027%29-CA-92618/1458248700/) · Summer 2027 | Irvine, CA, US | $34 to $36/hour | 2026-12-14 |  |
 | Activision | [Activision 2027 Summer Internships - UI/UX Tech Design](https://careers.activision.com/us/en/job/R028072) · Summer 2027 | Middleton, Wisconsin, United States of America | $20 to $50/hour | 2026-12-12 |  |
@@ -49,7 +52,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Ogilvy | [2027 Ogilvy Creative Summer Internship](https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005) · Summer | New York, New York | $20 to $25/hour | 2026-11-24 |  |
 | Trinidad Benham | [Intern - UI/UX Design Intern](https://trinidadbenham.pinpointhq.com/en/postings/ad797849-e0b7-402a-b3d5-816383ffcfe0) | Greenwood Village, Colorado (hybrid) |  | 2026-11-24 |  |
 | Feyen Zylstra | [Digital Media Intern (Videography Focus)](https://fz.bamboohr.com/careers/259) · Summer 2027 | Grand Rapids, Michigan, United States |  | 2026-11-21 |  |
-| Phillips Auctioneers LLC | [Spring Photographs Internship](https://phillipsauctioneers.bamboohr.com/careers/601) · Spring | New York, New York, United States | $17.50/hour | 2026-11-21 |  |
 | Blizzard Entertainment | [Blizzard 2027 Summer Internships - Game Design (Card Design)](https://careers.blizzard.com/global/en/job/R028379) · Summer 2027 | Irvine, California, United States of America | $20 to $50/hour | 2026-11-20 |  |
 | Adobe | [2027 Intern - Video Production](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Video-Production_R173409) | San Francisco | $25 to $30/hour | 2026-11-20 |  |
 | Blizzard Entertainment | [Blizzard 2027 Summer Internships - Game Design (Systems Design)](https://careers.blizzard.com/global/en/job/R028377) · Summer 2027 | Irvine, California, United States of America | $20 to $50/hour | 2026-11-20 |  |
@@ -93,9 +95,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | LV Collective | [Video Production Intern Spring 2027](https://apply.workable.com/j/4A6F867C9F) · Spring 2027 | Austin, Texas, United States |  | 2026-11-07 |  |
 | Match Group | [User Experience Research Intern](https://jobs.lever.co/matchgroup/e2747122-5e35-4230-9d54-8d274dd0a713) | Los Angeles, California (hybrid) |  | 2026-11-06 |  |
 | SharkNinja | [Summer 2027: Industrial Design Intern (May through August)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720355006) · Summer 2027 | Needham, MA, United States | $28 to $34/hour | 2026-11-05 |  |
-| Twelve NYC | [Industrial Design Intern](https://twelvenyc.bamboohr.com/careers/197) | Brooklyn, New York, United States | $22/hour | 2026-11-05 |  |
 | Road Commission for Oakland County | [Geographic Information Systems Internship](https://rcoc.bamboohr.com/careers/314) · Summer 2027 | Oakland County, Michigan, United States |  | 2026-11-05 |  |
-| SS Digital Media | [Oakland University Internship - Creative](https://ssdigitalmedia.bamboohr.com/careers/93) | Troy, Michigan, United States |  | 2026-11-05 |  |
 | One Tree Planted | [Photo & Video Intern](https://onetreeplanted.bamboohr.com/careers/122) | Remote, New York, United States (Remote) |  | 2026-11-05 |  |
 | Epicosity | [2027 Graphic Design Intern](https://epicosity.bamboohr.com/careers/35) | Sioux Falls, South Dakota, United States |  | 2026-11-05 |  |
 | AP Corp | [Apprenticeship Program - Window Film & Graphics Install](https://apcorp.recruitee.com/o/apprenticeship-program-window-film-graphics-install-1) | Sykesville, MD, US | $16 to $26/hour | 2026-11-05 |  |
@@ -118,8 +118,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Golden Hippo | [Visual Design Intern - Spring 2027](https://www.golden-careers.com/jobs/4748701005?gh_jid=4748701005) · Spring 2027 | Remote | $18 to $20/hour | 2026-11-04 |  |
 | SharkNinja | [Spring 2027: HW UX/UI Design Co-op (January through June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721298006) · Spring 2027 | Needham, MA, United States | $28 to $34/hour | 2026-11-04 |  |
 | Pencor Services | [Spring Creative News Internship](https://pencor.bamboohr.com/careers/1093) · Spring | Lehighton, Pennsylvania, United States |  | 2026-11-04 |  |
-| SharkNinja | [Spring 2027: Industrial Design Co-op (January through June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006) · Spring 2027 | New York, New York, United States | $30 to $36/hour | 2026-11-04 |  |
 | SharkNinja | [Spring 2027: Industrial Design Co-op (January through June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720208006) · Spring 2027 | Needham, MA, United States | $28 to $34/hour | 2026-11-04 |  |
+| SharkNinja | [Spring 2027: Industrial Design Co-op (January through June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006) · Spring 2027 | New York, New York, United States | $30 to $36/hour | 2026-11-04 |  |
 | Crystal Dynamics | [Game Design Intern [Spring 2027]](https://job-boards.greenhouse.io/crystaldynamics/jobs/4747682005) · Spring 2027 | Remote/Flexible - United States | $21 to $24/hour | 2026-11-04 |  |
 | Iris North America | [Motion Design Intern](https://job-boards.greenhouse.io/iris/jobs/8319399) | Atlanta, GA (hybrid) | $18/hour | 2026-11-04 |  |
 | Nex | [Summer 2027 / UI Motion Artist Intern](https://job-boards.greenhouse.io/nex/jobs/5461373008) · Summer 2027 | San Jose, California | $25 to $35/hour | 2026-11-04 |  |

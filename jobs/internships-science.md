@@ -1,11 +1,26 @@
 # Internships and co-ops: Science and research
 
-132 open, newest first (by the date the scraper first saw them), updated 2026-12-14.
+145 open, newest first (by the date the scraper first saw them), updated 2026-12-15.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Eurofins | [Laboratory Intern](https://jobs.smartrecruiters.com/Eurofins/744000167043184-laboratory-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
+| Eurofins | [Laboratory Intern](https://jobs.smartrecruiters.com/Eurofins/744000167044339-laboratory-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
+| Eurofins | [Chemistry Intern](https://jobs.smartrecruiters.com/Eurofins/744000167039619-chemistry-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
+| Eurofins | [Stability Intern](https://jobs.smartrecruiters.com/Eurofins/744000167039189-stability-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
+| Eurofins | [BioSafety Intern](https://jobs.smartrecruiters.com/Eurofins/744000167036920-biosafety-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
+| Eurofins | [BioSafety Intern](https://jobs.smartrecruiters.com/Eurofins/744000167035203-biosafety-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
+| Eurofins | [Chemistry Intern](https://jobs.smartrecruiters.com/Eurofins/744000167030169-chemistry-intern-) | Lancaster, PA, us |  | 2026-12-15 |  |
+| Eurofins | [Sample Storage Internship](https://jobs.smartrecruiters.com/Eurofins/744000167017179-sample-storage-internship) | Lancaster, PA, us |  | 2026-12-15 |  |
+| Eurofins | [Microbiology Laboratory Intern](https://jobs.smartrecruiters.com/Eurofins/744000167015349-microbiology-laboratory-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
+| Eurofins | [Chemistry Method Development & Validation Intern](https://jobs.smartrecruiters.com/Eurofins/744000167013696-chemistry-method-development-validation-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
+| HP Hood | [Research & Development 2027 Summer Internship (Scientist Team)](https://job-boards.greenhouse.io/hoodhp/jobs/5506584008) · Summer 2027 | Wilmington, MA | $27/hour | 2026-12-15 |  |
+| Interlune | [Lunar Science Intern - Experimental Geochemistry](https://interlune.breezy.hr/p/c0c9eb50d79c-lunar-science-intern-experimental-geochemistry) | Houston, TX |  | 2026-12-15 |  |
+| LLNL | [Biosciences and Biotechnology Division Graduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017440726-biosciences-and-biotechnology-division-graduate-intern-summer-2027) · Summer 2027 | Livermore, CA, us |  | 2026-12-15 | clearance |
+| LLNL | [Biosciences and Biotechnology Division Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017440616-biosciences-and-biotechnology-division-undergraduate-intern-summer-2027) · Summer 2027 | Livermore, CA, us | $23.26 to $31.62/hour | 2026-12-15 | clearance |
+| LLNL | [Biosciences and Biotechnology Division Graduate Intern - Winter/Spring 2027](https://jobs.smartrecruiters.com/LLNL/3743990017440566-biosciences-and-biotechnology-division-graduate-intern-winter-spring-2027) · Spring 2027 | Livermore, CA, us |  | 2026-12-15 | clearance |
 | General Proximity | [Research Associate Intern, Assay Development & Cell Biology](https://job-boards.greenhouse.io/generalproximity/jobs/6290542004) | San Francisco, CA | $30/hour | 2026-12-12 |  |
 | RE/SPEC Inc. | [Student Geology/Engineering Intern](https://jobs.smartrecruiters.com/RESPECInc/744000166718589-student-geology-engineering-intern) | Cheyenne, WY, us |  | 2026-12-12 |  |
 | Constellation Energy | [Summer 2027 Chemical Engineering Intern - Byron, IL](https://jobs.constellationenergy.com/careers-home/jobs/138592) · Summer 2027 | Byron, Illinois |  | 2026-12-11 |  |
@@ -42,7 +57,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Amgen | [Grad Intern – Biophysical Assay Technology Development (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Grad-Intern---Biophysical-Assay-Technology-Development--Summer-2027-_R-261996) · Summer 2027 | US - California - South San Francisco | $35.34 to $41.20/hour | 2026-11-20 |  |
 | Analog Devices | [Biomedical Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Biomedical-Engineering-Intern_R267570) · Summer 2027 | US, MA, Wilmington | $22 to $41/hour | 2026-11-20 |  |
 | Nike | [NIKE Inc. Nike Sports Research Lab, Innovation, Researcher Graduate Internship](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/NIKE-Inc-Nike-Sports-Research-Lab--Innovation--Researcher-Graduate-Internship_R-97644) | Beaverton, Oregon |  | 2026-11-20 |  |
-| Stand Together | [KIP Spring 2027 - Education Entrepreneurship Lab Intern - Foundation for Economic Education](https://jobs.lever.co/standtogether/86ebdcec-ebf6-4a32-96bb-9a0ee0f75bbe) · Spring 2027 | Georgia |  | 2026-11-20 |  |
 | EFI Foundation | [Research Intern or Research Fellow, Spring 2027](https://efifoundation.bamboohr.com/careers/43) · Spring 2027 | Washington, District of Columbia, United States (hybrid) | $20 to $27/hour | 2026-11-19 |  |
 | Cresilon, Inc. | [Summer Biotechnology Internship 2027](https://apply.workable.com/j/744A9866BA) · Summer | Brooklyn, New York, United States | $30/hour | 2026-11-18 |  |
 | Amgen | [Grad Intern – Lead Discovery Lab (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Grad-Intern---Lead-Discovery-Lab--Summer-2027-_R-261941) · Summer 2027 | US - California - South San Francisco | $35.34 to $41.20/hour | 2026-11-18 |  |
@@ -71,7 +85,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BillionToOne | [Research Associate Intern](https://jobs.ashbyhq.com/billiontoone/9aaeac68-f686-4aa7-b6ab-6dbc8dd65fa3) · Fall 2027 | Menlo Park - Base Building | $25/hour | 2026-11-05 |  |
 | Foth | [Geology Intern (Summer 2027)](https://jobs.lever.co/foth/3f136255-1052-4b7b-abc4-0aa0c7f354c3) · Summer 2027 | Green Bay, Wisconsin |  | 2026-11-05 |  |
 | ANS | [Lab Engineer (Intern)](https://jobs.lever.co/ans/3700266c-cbf2-4735-893a-f73d34be5862) · Fall 2025 | Alvarado, TX |  | 2026-11-05 |  |
-| Porch Light Health | [Laboratory Internship](https://frontrangeclinic.bamboohr.com/careers/359) | Fort Collins, Colorado, United States |  | 2026-11-05 |  |
 | University of Pikeville | [WS - Spring Term INTERNSHIP - Biology Agricultural Research Technologist - FWS](https://upike.bamboohr.com/careers/564) · Spring | Pikeville, Kentucky, United States |  | 2026-11-05 |  |
 | University of Pikeville | [WS - NSF Biology Student Researcher - IWS](https://upike.bamboohr.com/careers/476) | Pikeville, Kentucky, United States | $10.50/hour | 2026-11-05 |  |
 | University of Pikeville | [WS - NSF Biology Student Researcher - IWS](https://upike.bamboohr.com/careers/477) | Pikeville, Kentucky, United States | $10.50/hour | 2026-11-05 |  |

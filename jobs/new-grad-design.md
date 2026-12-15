@@ -1,11 +1,15 @@
 # New grad and entry level: Design and creative
 
-190 open, newest first (by the date the scraper first saw them), updated 2026-12-14.
+188 open, newest first (by the date the scraper first saw them), updated 2026-12-15.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Konrad | [UI/UX Designer](https://www.konrad.com/careers/job/8234873003?gh_jid=8234873003) | New York | $80,000 to $100,000 | 2026-12-15 |  |
+| Small Potato Trucking | [UX: CDL-A Night Shift Driver – No-Touch Regional Freight](https://small-potato-trucking.breezy.hr/p/6e05ba2ce27a-ux-cdl-a-night-shift-driver-no-touch-regional-freight) | Chesterfield, MO | $1,400/week | 2026-12-15 |  |
+| ReviveRX and Ways2Well | [Visual Inspector I](https://jobs.lever.co/reviverx/977e361c-e3df-4812-9e9f-9209dbf643be) | Houston, TX |  | 2026-12-15 |  |
+| Smithsonian Institution | [Visual Information Specialist (Graphic Design), IS-1084-11](https://trustcareers.si.edu/en/postings/b7881ab9-aff8-4e6a-b3cc-f6791b9da93c) | Washington, DC |  | 2026-12-15 |  |
 | Clera | [Founding Product Designer](https://jobs.ashbyhq.com/Clera/a0889d9c-79da-4ac1-b8bd-28c93d6284e3) | San Francisco | $150,000 to $250,000 | 2026-12-14 |  |
 | Target | [UX Designer - Guest](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/UX-Designer---Guest_R0000481680) | 1000 Nicollet Mall, Minneapolis,MN 55403-2542 | $75,400 to $135,700 | 2026-12-12 |  |
 | UTHealth Houston | [Data Visualization Specialist I in Information Technology](https://careers.uth.tmc.edu/us/en/job/260002KM) | Texas Medical Center-Houston, Texas, United States (hybrid) |  | 2026-12-11 |  |
@@ -21,7 +25,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Allied Maker | [Junior Interior Designer](https://job-boards.greenhouse.io/alliedmaker/jobs/4376551009) | Glen Cove, New York | $75,000 to $85,000 | 2026-12-10 |  |
 | Chariot | [Designer](https://jobs.ashbyhq.com/chariot/6ed346dc-c94b-4749-b166-38b868fee7ec) | New York City |  | 2026-12-09 |  |
 | Baisch Engineering | [Process Drafter/Designer (Entry-Level)](https://baisch-engineering.breezy.hr/p/adc410df37ef-process-drafter-designer-entry-level) | Kaukauna, WI |  | 2026-12-09 |  |
-| Konrad | [UI/UX Designer](https://www.konrad.com/careers/job/8227189003?gh_jid=8227189003) | New York | $80,000 to $100,000 | 2026-12-08 |  |
 | Navy Federal Credit Union | [Multimedia Designer I (Training)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/35074) | Pensacola, FL, United States |  | 2026-12-08 |  |
 | Online Labels Group | [Flexographic Press Operator](https://online-labels.breezy.hr/p/c48eef079e25-flexographic-press-operator) | 2001 E Lake Mary Blvd Sanford, FL |  | 2026-12-08 |  |
 | Front Office Sports | [Creative Strategist](https://careers.frontofficesports.com/en/postings/0c4c0e1e-230d-4279-b147-3d6bd58ad429) | New York, New York |  | 2026-12-08 |  |
@@ -44,7 +47,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CannonDesign | [Interior Designer - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8962298002) | Dallas, TX |  | 2026-11-29 |  |
 | Rapt Studio | [Designer (Interior Design/Architecture)](https://jobs.lever.co/RaptStudio/ef5ab49b-6757-42fe-98d6-a3a60a35a050) | New York, NY | $50,000 to $80,000 | 2026-11-26 |  |
 | Hadley Designs | [Junior Product Illustrator](https://apply.workable.com/j/75CB36F111) | United States (remote) |  | 2026-11-25 |  |
-| Ore Designs, Inc | [Jr. Graphic Designer](https://oredesigns.bamboohr.com/careers/370) | Woods Cross, Utah, United States | $20 to $24/hour | 2026-11-25 |  |
 | Texas A&M University | [CEHD - Graphic Designer I](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/CEHD---Graphic-Designer-I_R-099151-1) | College Station, TX |  | 2026-11-25 |  |
 | AECOM | [Entry-Level Architecture Designer](https://jobs.smartrecruiters.com/AECOM2/744000163519669-entry-level-architecture-designer) | North Charleston, SC, us |  | 2026-11-25 | no visa sponsorship, US citizens/persons only |
 | Farmers District 40 | [Agent in Training](https://jobs.ashbyhq.com/farmersd40/dbfd6646-c837-4add-bf74-0f040cc8a1a9) | Ben Smith Agency - Culver City | $17 to $24/hour | 2026-11-25 |  |
@@ -63,7 +65,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | KLA | [Product UX/UI Designer](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Product-UX-UI-Designer_2642334-1) | Ann Arbor, MI | $105,900 to $180,000 | 2026-11-20 |  |
 | CentralReach | [Instructional Designer I](https://job-boards.greenhouse.io/centralreach/jobs/4511461009) | Fort Lauderdale, Florida, United States, Holmdel, New Jersey, United S | $65,000 to $80,000 | 2026-11-19 |  |
 | EOS | [Tier 2 Audio Visual Field Technician](https://eosits.com/company/careers/?gh_jid=8950481002) | Los Angeles, California, United States | $32 to $41/hour | 2026-11-19 |  |
-| RugsUSA | [Junior Graphic Designer](https://ats.rippling.com/rugsusa/jobs/efc4e656-fd84-4746-bd05-527f6e65844a) | New York, NY |  | 2026-11-19 |  |
 | RVi Planning + Landscape Architecture | [Landscape Designer (Bonita Springs, FL)](https://job-boards.greenhouse.io/rvi/jobs/5296320007) | Bonita Springs, Florida, United States | $64,000 to $75,000 | 2026-11-19 |  |
 | RVi Planning + Landscape Architecture | [Landscape Designer (Tampa, FL)](https://job-boards.greenhouse.io/rvi/jobs/5296334007) | Tampa, Florida, United States | $64,000 to $75,000 | 2026-11-19 |  |
 | NetEase Games | [User Researcher](https://job-boards.greenhouse.io/neteasegames/jobs/5299255007) | Bothell - Onsite; Irvine - Onsite; Mountain View-Onsite |  | 2026-11-18 |  |
@@ -89,10 +90,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | F. Schumacher & Co. | [Junior Graphic Designer](https://job-boards.greenhouse.io/fschumacherco/jobs/5474520008) | New York, NY | $55,000 to $60,000 | 2026-11-06 |  |
 | ConsumerAffairs | [Video Producer](https://apply.workable.com/j/45BACC36FD) | Tulsa, Oklahoma, United States |  | 2026-11-06 |  |
 | Airrack | [Junior Producer](https://apply.workable.com/j/BE04CD0080) | Los Angeles, California, United States |  | 2026-11-06 |  |
+| NewSpring Church | [Children's Ministry Designer-Illustrator](https://newspring.bamboohr.com/careers/97) | Anderson, South Carolina, United States |  | 2026-11-05 |  |
 | ARC'TERYX | [Colour Designer 1, Footwear](https://jobs.lever.co/arcteryx.com/d13eb8f4-c1a1-42a5-b27c-6326ac92a8a5) | Portland, Oregon | $70,000 to $92,000 | 2026-11-05 |  |
 | Lasko Products | [Industrial Designer I](https://job-boards.greenhouse.io/laskoproducts/jobs/5272267007) | West Chester, PA |  | 2026-11-05 |  |
 | Hive | [UI / UX Designer](https://jobs.lever.co/hive/b0c66b0f-6f18-443c-818a-8633c356163e) | San Francisco | $60,000 to $100,000 | 2026-11-05 |  |
-| NewSpring Church | [KidSpring Designer-Illustrator](https://newspring.bamboohr.com/careers/97) | Anderson, South Carolina, United States |  | 2026-11-05 |  |
 | EBizCharge | [Graphic Designer I](https://ats.rippling.com/ebizcharge/jobs/7413e1ae-6d98-4a26-b478-e1bc2f67ba82) | Irvine, CA |  | 2026-11-05 |  |
 | WRJ Design Associates, LTD | [Interior Designer (Salt Lake City)](https://wrjdesign.bamboohr.com/careers/123) | Salt Lake City, Utah, United States |  | 2026-11-05 |  |
 | WRJ Design Associates, LTD | [Interior Designer (Jackson Hole)](https://wrjdesign.bamboohr.com/careers/124) | Jackson, Wyoming, United States |  | 2026-11-05 |  |
@@ -113,7 +114,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Aerial Canvas | [Creative Specialist - Contractor (Sacramento)](https://aerialcanvas.bamboohr.com/careers/50) | Sacramento, California, United States |  | 2026-11-05 |  |
 | Jobs for Lebanon | [Freelance Graphic Designer](https://jobs.smartrecruiters.com/JobsForLebanon/743999930230516-freelance-graphic-designer) | Remote, OR, us |  | 2026-11-05 |  |
 | Stoss | [Landscape Designer - Boston, MA & Los Angeles, CA](https://stoss-inc.breezy.hr/p/d4fcbdb5b7ec-landscape-designer-boston-ma-los-angeles-ca) | Boston, MA |  | 2026-11-05 |  |
-| The Evoke Agency | [JR Videographer](https://theevokeagency.bamboohr.com/careers/66) | Madison, Wisconsin, United States |  | 2026-11-05 |  |
 | AP on AP Media | [Audio Producer](https://jobs.smartrecruiters.com/APOnAPMedia/743999721386886-audio-producer) | Brooklyn, NY, us |  | 2026-11-05 |  |
 | Rice University | [Producer of Broadcast Services](https://emdz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/6356) | United States |  | 2026-11-04 |  |
 | Jackson Spalding | [Junior Designer](https://ats.rippling.com/jackson-spalding/jobs/787c5542-0e88-47aa-8fe5-713212367328) | Atlanta, GA |  | 2026-11-04 |  |
@@ -140,8 +140,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Tecovas | [Junior Designer, Men's Footwear](https://job-boards.greenhouse.io/tecovas/jobs/8756968002) | Austin, TX |  | 2026-11-04 |  |
 | Patriot Growth Insurance Services, LLC | [Commercial Lines Producer](https://job-boards.greenhouse.io/patriotgrowthinsuranceservicesllc/jobs/4370621009) | Waterloo, IA | $55,000 to $260,000 | 2026-11-04 |  |
 | CannonDesign | [Designer - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8652909002) | St. Louis, MO |  | 2026-11-04 |  |
-| Metropolis | [Learning Experience Designer](https://job-boards.greenhouse.io/metropolis/jobs/7782384003) | New York, New York, United States | $80,000 to $90,000 | 2026-11-04 |  |
-| Metropolis | [Learning Experience Designer](https://job-boards.greenhouse.io/metropolis/jobs/7782388003) | Los Angeles, California, United States | $80,000 to $90,000 | 2026-11-04 |  |
 | DLR Group | [Designer, Justice & Civic](https://job-boards.greenhouse.io/dlrgroup/jobs/5366446008) | Phoenix, Arizona, United States (hybrid) |  | 2026-11-04 |  |
 | PMG | [Graduate Leadership Program - Creative Motion Designer](https://job-boards.greenhouse.io/pmg/jobs/8594740002) | Dallas, Texas |  | 2026-11-04 |  |
 | PMG | [Graduate Leadership Program - Junior Designer](https://job-boards.greenhouse.io/pmg/jobs/8594731002) | Dallas, Texas |  | 2026-11-04 |  |

@@ -1,11 +1,78 @@
 # New grad and entry level: Sales, marketing and communications
 
-2,612 open, newest first (by the date the scraper first saw them), updated 2026-12-14. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+2,629 open, newest first (by the date the scraper first saw them), updated 2026-12-15. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Alls Well | [Entry Level Independent Living Support Specialist](https://allswell.bamboohr.com/careers/338) | Fremont, California, United States | $18.05 to $22/hour | 2026-12-15 |  |
+| Google | [Global Ads Marketing, Growth Marketing Specialist, Media](https://www.google.com/about/careers/applications/jobs/results/139021143511048902) | San Francisco, CA, USA / Mountain View, CA, USA | $95,000 to $135,000 | 2026-12-15 |  |
+| Red Points | [Sales Development Representative (SDR)](https://jobs.smartrecruiters.com/RedPoints1/744000167086840-sales-development-representative-sdr-) | New York, NY, us |  | 2026-12-15 |  |
+| Siteline | [Sales Development Representative (SDR), Inbound](http://siteline.com/careers-listing?gh_jid=4736437006) | Remote | $55,000 to $95,000 | 2026-12-15 |  |
+| Zachry Group | [Expeditor Field Supply](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16834) | Plaquemine, LA, United States |  | 2026-12-15 |  |
+| Alls Well | [Entry Level Direct Care and Community Support Specialist](https://allswell.bamboohr.com/careers/332) | San Marcos, California, United States | $16.90 to $20/hour | 2026-12-15 |  |
+| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/090f0f93-4c92-4e17-903b-6afbe6f0b80d) | Rawlins, Wyoming (remote) |  | 2026-12-15 |  |
+| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/6c5ea021-0396-4f0a-9522-48ad18072be5) | Springdale, Arkansas (remote) |  | 2026-12-15 |  |
+| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/e70e6013-5409-4e81-8683-e611aa5478d0) | Columbus, Nebraska (remote) |  | 2026-12-15 |  |
+| AVE by Korman Communities | [Sales Development Representative](https://job-boards.greenhouse.io/avebykormancommunities/jobs/4764414005) | United States | $60,000 to $80,000 | 2026-12-15 |  |
+| Bynder | [Sales Development Representative](https://jobs.ashbyhq.com/bynder/9ebb9044-6fff-4a4c-8c3c-8efceb81af96) | San Carlos, CA |  | 2026-12-15 |  |
+| Charles Schwab | [Client Relationship Specialist - Fremont, CA](https://www.schwabjobs.com/job/fremont/client-relationship-specialist-fremont-ca/33727/104598186592) | Fremont, California |  | 2026-12-15 |  |
+| Clera | [Inside Sales Representative](https://jobs.ashbyhq.com/Clera/eec86cc4-bfef-4ac8-803f-1a60b963b2e3) | The Woodlands (remote) | $80,000 to $115,000 | 2026-12-15 |  |
+| DH Pace | [Detailer - Entry Door Systems](https://job-boards.greenhouse.io/dhpace/jobs/5508990008) | Seattle WA |  | 2026-12-15 |  |
+| DH Pace | [Project Detailer - Entry Door Systems](https://job-boards.greenhouse.io/dhpace/jobs/5510067008) | Albuquerque NM |  | 2026-12-15 |  |
+| Due' Cucina | [Cold Line Cook / Food Expeditor](https://ats.rippling.com/duecucina/jobs/b8e20ef7-0bcb-4988-84ab-e9898ba0eb54) | Dallas, TX | $16 to $22.30/hour | 2026-12-15 |  |
+| Huntington Bank | [Area Customer Experience Specialist Non-NMLS](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Gahanna-OH/Area-Customer-Experience-Specialist-Non-NMLS_R0078594-1) | Gahanna, OH |  | 2026-12-15 | no visa sponsorship |
+| IDT | [Retail Sales Specialist](https://jobs.lever.co/idt/54d9e825-d8fd-42e9-8a6d-d57dac080469) | Providence, Rhode Island Area | $33,500 to $100,000 | 2026-12-15 |  |
+| Jobgether | [Email Deliverability Specialist](https://jobs.lever.co/jobgether/46d213a8-f3c2-467e-b811-d251917b1860) | US |  | 2026-12-15 |  |
+| Jobgether | [Member Support Specialist](https://jobs.lever.co/jobgether/ce0de0ca-4b99-4e08-9c84-dca2ba64e7f9) | US | $24/hour | 2026-12-15 |  |
+| Macy's | [Seasonal Bartender - Walnut Room Restaurant, State Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/REQ_831455) | Chicago, IL, United States |  | 2026-12-15 |  |
+| Mom's Meals | [Customer Service Representative](https://jobs.lever.co/momsmeals/a7b67b25-d7eb-4083-9433-b77f85dadaff) | Ankeny, IA | $17/hour | 2026-12-15 |  |
+| NBCUniversal | [Multiplatform Content Producer, NBC & Telemundo Miami](https://jobs.smartrecruiters.com/NBCUniversal3/744000166993382-multiplatform-content-producer-nbc-telemundo-miami) | Miramar, Florida, us |  | 2026-12-15 |  |
+| ONE Gas | [Line Locator Entry - IBEW, Customer Service Field](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/job/10577) | Leavenworth, KS, United States |  | 2026-12-15 |  |
+| Pearce Services | [Project Support Specialist](https://job-boards.greenhouse.io/pearceservices/jobs/5507316008) | United States | $25 to $30/hour | 2026-12-15 |  |
+| POWERX Edge | [Commissioning Support Specialist](https://job-boards.greenhouse.io/powerxedge/jobs/4552461009) | Phoenix, Arizona |  | 2026-12-15 |  |
+| Premier Truck Group | [Parts Counter Sales](https://jobs.lever.co/premiertruck/675a0640-e346-45ee-b0b1-630fcf29ce54) | Midland, TX |  | 2026-12-15 |  |
+| Red Bull | [Sales Trainee](https://jobs.smartrecruiters.com/RedBull/744000167020524-sales-trainee) | Raleigh, NC, us |  | 2026-12-15 |  |
+| Red Bull | [Sales Trainee](https://jobs.smartrecruiters.com/RedBull/744000167017029-sales-trainee) | Harrisburg, PA, us |  | 2026-12-15 |  |
+| Red Bull | [Sales Trainee - Bronx, NY](https://jobs.smartrecruiters.com/RedBull/744000167017018-sales-trainee-bronx-ny) | New York, NY, us | $20.35 to $30.53/hour | 2026-12-15 |  |
+| Red Bull | [Sales Trainee](https://jobs.smartrecruiters.com/RedBull/744000167011589-sales-trainee) | Salt Lake City, UT, us |  | 2026-12-15 |  |
+| Revalize | [Sales Development Representative](https://jobs.smartrecruiters.com/Revalize/744000167029969-sales-development-representative) | Reston, Virginia, us | $55,000 to $70,000 | 2026-12-15 |  |
+| Rose Roofing & Restoration | [Entry Level Canvasser](https://rose-roofing-restoration.breezy.hr/p/f150e3e974ef-entry-level-canvasser) | Bedford, PA | $15 to $200/hour | 2026-12-15 |  |
+| Rose Roofing & Restoration | [Entry Level Sales Representative](https://rose-roofing-restoration.breezy.hr/p/f684e7ee90f4-entry-level-sales-representative) | Bedford, PA |  | 2026-12-15 |  |
+| S&P Global | [Sales Development Representative](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Sales-Development-Representative_333293-1) | New York, NY | $59,212 to $80,000 | 2026-12-15 |  |
+| Sonic Automotive | [eSales Agent - Mountain States Toyota](https://jobs.smartrecruiters.com/SonicAutomotive/744000166975649-esales-agent-mountain-states-toyota) | Denver, CO, us |  | 2026-12-15 |  |
+| Sonic Automotive | [eSales - Town and Country Ford](https://jobs.smartrecruiters.com/SonicAutomotive/744000166972100-esales-town-and-country-ford) | Charlotte, NC, us |  | 2026-12-15 |  |
+| Steer | [Sales Development Representative - Entry Level!](https://job-boards.greenhouse.io/steercrm/jobs/5326041007) | Waltham, Massachusetts, United States (hybrid) | $60,000 to $85,000 | 2026-12-15 |  |
+| Texas Direct Roofing & Construction | [Entry-Level Roofing Sales - Full Training - Uncapped Commission](https://txdroofing.bamboohr.com/careers/50) | Haltom City, Texas, United States | $5,000 to $8,000/month | 2026-12-15 |  |
+| Texas Instruments | [Field Applications Engineer / Mid Market](https://careers.ti.com/en/sites/CX_1/job/25016650) | Waltham, MA, United States |  | 2026-12-15 | no visa sponsorship |
+| Verizon | [Business Account Specialist - SLED Sales](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/New-York-New-York/Business-Account-Specialist---SLED-Sales_R-1104905-1) | New York, New York | $42,000 to $68,600 | 2026-12-15 |  |
+| Westgate Resorts | [Junior Copywriter](https://jobs.smartrecruiters.com/WestgateResorts/744000167043799-junior-copywriter) | Ocoee, FL, us |  | 2026-12-15 |  |
+| Oscar Health | [Customer Service Representative](https://oscarhealth.com/careers/jobs?gh_jid=8484227) | Florida, United States (remote) | $19 to $21/hour | 2026-12-15 |  |
+| Oscar Health | [Customer Service Representative](https://oscarhealth.com/careers/jobs?gh_jid=8484228) | Georgia, United States (remote) | $19 to $21/hour | 2026-12-15 |  |
+| Oscar Health | [Customer Service Representative](https://oscarhealth.com/careers/jobs?gh_jid=8484226) | Arizona, United States (remote) | $19 to $21/hour | 2026-12-15 |  |
+| Oscar Health | [Customer Service Representative](https://oscarhealth.com/careers/jobs?gh_jid=8484229) | Texas, United States (remote) | $19 to $21/hour | 2026-12-15 |  |
+| Liberty Mutual | [Customer Onboarding Specialist](https://searchjobs.libertymutualgroup.com/careers/job/618521289329) | Remote, Remote, United States |  | 2026-12-15 |  |
+| FiscalNote, Inc. | [Committees Reporter](https://ats.rippling.com/fiscalnote-careers/jobs/b8e520e4-cccd-442b-a696-97ddc1cf70bd) | Washington, DC |  | 2026-12-15 |  |
+| Monograph | [Sales Development Representative](https://monograph.com/careers-post?gh_jid=6284291004) | Phoenix, Arizona | $60,000 | 2026-12-15 |  |
+| Trace3 | [Inside Sales Representative](https://job-boards.greenhouse.io/trace3/jobs/8412809?gh_jid=8412809) | Irvine, CA | $65,000 to $85,000 | 2026-12-15 |  |
+| CaptiveAire | [Technical Inside Sales Engineer](https://www.captiveaire.com/Careers/Opening.asp?id=8843419002&gh_jid=8843419002) | Tampa, FL |  | 2026-12-15 |  |
+| AppsFlyer | [Sales Development Representative Manager](https://careers.appsflyer.com/jobs/position/8705357002?gh_jid=8705357002) | San Francisco | $160,000 to $220,000 | 2026-12-15 |  |
+| RUE GILT GROUPE | [Remote Member Services Agent](https://careers.ruegiltgroupe.com/?gh_jid=8050767) | Las Vegas, NV (remote) | $18/hour | 2026-12-15 | no visa sponsorship |
+| nitra | [Sales Development Representative](https://jobs.lever.co/nitra/a5acf5c8-4ea1-449d-9ca3-6e1cb23fc5da) | Washington, District of Columbia, USA | $115,000 to $125,000 | 2026-12-15 |  |
+| nitra | [Sales Development Representative](https://jobs.lever.co/nitra/e1d44e17-3fab-4544-bd0c-c595d5460fb5) | New York, New York, USA | $115,000 to $125,000 | 2026-12-15 |  |
+| iGo | [In-House Security System Sales Agent](https://igopeople.bamboohr.com/careers/94) | Tyrone, Pennsylvania, United States |  | 2026-12-15 |  |
+| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/e7feb956-37bf-4389-98c0-b324a95135c5) | Cherry Hill, New Jersey |  | 2026-12-15 |  |
+| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/e30fa537-c608-4b2e-a522-149270304952) | Ridley Park, Pennsylvania |  | 2026-12-15 |  |
+| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/b8015113-dfe2-48e2-940e-11de3902c2b9) | Edison, New Jersey |  | 2026-12-15 |  |
+| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/3decc2ad-0688-4d6a-abb7-2e19aaff9067) | Hockessin, Delaware |  | 2026-12-15 |  |
+| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/5152bbdc-e29d-4281-9266-5a8d70042179) | Doylestown, Pennsylvania |  | 2026-12-15 |  |
+| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/8fef6c89-ce73-4433-8ff6-8f751d1cd686) | Sparta, New Jersey |  | 2026-12-15 |  |
+| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/fcff079d-e923-4053-9778-036b42bb8d85) | Swedesboro, New Jersey |  | 2026-12-15 |  |
+| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/67dc1d0d-24e5-4ae4-ba66-707ad57ec062) | Freehold, New Jersey |  | 2026-12-15 |  |
+| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/2fc74abe-d6b3-40c4-a7a0-b478491caf7e) | Montclair, New Jersey |  | 2026-12-15 |  |
+| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/03b810e1-975c-423f-a247-51412f27e57c) | Levittown, Pennsylvania |  | 2026-12-15 |  |
+| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/66d07ed8-b41c-471d-a78e-542444e6a83c) | Phoenixville, Pennsylvania |  | 2026-12-15 |  |
 | Keepit | [Junior Sales Development Representative (SDR)](https://careers.keepit.com/jobs/8879726-junior-sales-development-representative-sdr) | Dallas, United States |  | 2026-12-14 |  |
 | AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/27c4fa7f-96c3-4b7f-bc69-ad77d08c3fb7) | Elsmere, Delaware (remote) |  | 2026-12-14 |  |
 | AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/9ee81259-4603-4375-85b3-0784ee6bcfd9) | Deming, New Mexico (remote) |  | 2026-12-14 |  |
@@ -23,7 +90,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | 360 Legal (A Family of Brands) | [Account Manager, Partnerships (Swyft Filings)](https://swyft-filings.breezy.hr/p/d236befc3816-account-manager-partnerships-swyft-filings) | Remote | $55,000 to $70,000 | 2026-12-12 |  |
 | 360 Legal (A Family of Brands) | [Account Manager, Partnerships (Trademark Engine)](https://swyft-filings.breezy.hr/p/457a9e148785-account-manager-partnerships-trademark-engine) | Remote | $55,000 to $70,000 | 2026-12-12 |  |
 | Affirm | [Social Media Specialist - Community, Early Career (SF)](https://job-boards.greenhouse.io/affirm/jobs/8228810003) · Spring 2027 | San Francisco, California, United States (remote) | $84,000 | 2026-12-12 | no visa sponsorship |
-| AlphaSense | [Digital Customer Success Manager, Corporate](https://job-boards.greenhouse.io/alphasense/jobs/8973850002) | Remote - United States | $70,000 to $88,000 | 2026-12-12 |  |
+| AlphaSense | [Digital Customer Success Manager, Corporate](https://job-boards.greenhouse.io/alphasense/jobs/8973850002) | Remote - United States | $75,000 to $88,000 | 2026-12-12 |  |
 | AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/1992cc89-c305-45ed-8909-f755c667af69) | Nicholasville, Kentucky (remote) |  | 2026-12-12 |  |
 | AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/7a713835-a3d3-4b84-be1f-d2e3231a1cfe) | Harrisburg, South Dakota (remote) |  | 2026-12-12 |  |
 | California Trout | [Communications Specialist](https://caltrout.bamboohr.com/careers/90) | San Francisco, California, United States | $70,000 to $85,000 | 2026-12-12 |  |
@@ -141,22 +208,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Window Nation | [Canvasser - Canton, OH (Cleveland area)](https://jobs.lever.co/windownation/e969769e-6f7f-48a3-a65f-124de1c81123) | Canton, OH | $16.75/hour | 2026-12-11 | no visa sponsorship |
 | Premier Truck Group | [Parts Counter Sales](https://jobs.lever.co/premiertruck/7739cdf4-ca25-47a9-b2cb-5fcb815a8c2d) | Tulsa, OK |  | 2026-12-11 |  |
 | Codes Health | [Strategic Sales Development Representative](https://jobs.ashbyhq.com/codes-health/d7a01141-27a8-4d2f-bb65-690d6aa800ce) | New York |  | 2026-12-11 |  |
-| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/df143844-f006-4649-83e6-af71ddd7e306) | Ringwood, New Jersey |  | 2026-12-11 |  |
-| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/03c1da2d-8641-4114-86ca-159bf565193e) | Mt Holly, New Jersey |  | 2026-12-11 |  |
-| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/7a51c81c-1356-4d4f-99b3-8fe7ed03a454) | Lansdale, Pennsylvania |  | 2026-12-11 |  |
-| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/b3e38b2e-a012-4c03-a94e-2072fb1bbb87) | Summit, New Jersey |  | 2026-12-11 |  |
-| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/bd068306-8fc7-4f55-a239-73f0b5465f27) | Brick Township, New Jersey |  | 2026-12-11 |  |
-| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/96fb0e72-20c9-409a-b936-6756efc60026) | West Deptford, NJ, New Jersey |  | 2026-12-11 |  |
-| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/8e2bf27d-43f2-47ce-ac9e-23f07b76956a) | Princeton, New Jersey |  | 2026-12-11 |  |
-| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/eccfc12c-e711-4002-b197-00e08c7753a3) | Hopatcong, New Jersey |  | 2026-12-11 |  |
-| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/dac443dd-9aed-4e04-8e38-c028a83313ea) | Boyertown, Pennsylvania |  | 2026-12-11 |  |
-| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/0b81a0f0-de65-4043-8e03-9269db090c1c) | West Chester, Pennsylvania |  | 2026-12-11 |  |
-| Green Star Exteriors | [Entry Level Sales (Base Pay + Benefits)](https://greenstarexteriors.pinpointhq.com/en/postings/c126ca1b-0c11-4873-b74a-3fdf5d9b7299) | Old Bridge, New Jersey |  | 2026-12-11 |  |
 | Awin | [Junior Account Manager (f/m/d)](https://boards.greenhouse.io/awin/jobs/8231413003?gh_jid=8231413003) | Chicago, Illinois, United States | $51,000 to $56,000 | 2026-12-10 |  |
 | Base Power | [Sales Development Representative](https://jobs.ashbyhq.com/base-power/2d187af3-8c98-453f-a97c-a5410c42fee2) | Austin, TX |  | 2026-12-10 |  |
 | Base Power | [Member Experience (New Grad)](https://jobs.ashbyhq.com/base-power/92fa7a4e-cf9f-47f6-834b-037d047d376a) | Austin, TX |  | 2026-12-10 |  |
 | Base Power | [Member Experience Specialist (Bilingual)](https://jobs.ashbyhq.com/base-power/7c81f8aa-d784-409d-8def-49687122f5e3) | Austin, TX |  | 2026-12-10 |  |
-| Clera | [Inside Sales Representative](https://jobs.ashbyhq.com/Clera/653b943a-498f-4af4-88b6-f1265127379a) | Houston |  | 2026-12-10 |  |
 | Huntington Bank | [Area Customer Experience Specialist - Atlanta Midtown GA](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Atlanta-GA/Area-Customer-Experience-Specialist---Atlanta-Midtown-GA_R0078398-1) | Atlanta, GA |  | 2026-12-10 | no visa sponsorship |
 | Huntington Bank | [Area Customer Experience Specialist - Macon Hartley Bridge GA](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Macon-GA/Area-Customer-Experience-Specialist---Macon-Hartley-Bridge-GA_R0078399) | Macon, GA |  | 2026-12-10 | no visa sponsorship |
 | Huntington Bank | [Area Customer Experience Specialist - Perry](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Perry-GA/Area-Customer-Experience-Specialist---Perry_R0078400) | Perry, GA |  | 2026-12-10 | no visa sponsorship |
@@ -180,14 +235,14 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Disruptive Advertising | [Social Media Specialist](https://disruptive-advertising.breezy.hr/p/e202f4420f91-social-media-specialist) | Pleasant Grove, UT | $20 to $25/hour | 2026-12-10 |  |
 | Esri | [Customer Service Representative](https://www.esri.com/careers/5322305007?gh_jid=5322305007) | Redlands, CA | $19.10 to $33/hour | 2026-12-10 | no visa sponsorship |
 | Esri | [Customer Success Advocate](https://www.esri.com/careers/5322307007?gh_jid=5322307007) | Redlands, CA | $19.10 to $33/hour | 2026-12-10 | no visa sponsorship |
-| Formlabs | [Sales Representative](https://careers.formlabs.com/job/8469411/apply/?gh_jid=8469411) | Milwaukee, WI | $92,000 to $105,000 | 2026-12-10 |  |
 | Formlabs | [Sales Representative](https://careers.formlabs.com/job/8469381/apply/?gh_jid=8469381) | Somerville, MA | $92,000 to $105,000 | 2026-12-10 |  |
-| Formlabs | [Technical Sales Representative](https://careers.formlabs.com/job/8447644/apply/?gh_jid=8447644) | Somerville, MA | $92,000 to $105,000 | 2026-12-10 |  |
-| Formlabs | [Technical Sales Representative](https://careers.formlabs.com/job/8447626/apply/?gh_jid=8447626) | Milwaukee, WI | $92,000 to $105,000 | 2026-12-10 |  |
-| Formlabs | [Technical Sales Representative](https://careers.formlabs.com/job/8469407/apply/?gh_jid=8469407) | Milwaukee, WI | $92,000 to $105,000 | 2026-12-10 |  |
+| Formlabs | [Sales Representative](https://careers.formlabs.com/job/8469411/apply/?gh_jid=8469411) | Milwaukee, WI | $92,000 to $105,000 | 2026-12-10 |  |
 | Formlabs | [Technical Sales Representative](https://careers.formlabs.com/job/8469386/apply/?gh_jid=8469386) | Somerville, MA | $92,000 to $105,000 | 2026-12-10 |  |
-| Formlabs | [Technical Sales Representative (0-5 years experience)](https://careers.formlabs.com/job/8469388/apply/?gh_jid=8469388) | Somerville, MA | $92,000 to $105,000 | 2026-12-10 |  |
+| Formlabs | [Technical Sales Representative](https://careers.formlabs.com/job/8469407/apply/?gh_jid=8469407) | Milwaukee, WI | $92,000 to $105,000 | 2026-12-10 |  |
+| Formlabs | [Technical Sales Representative](https://careers.formlabs.com/job/8447626/apply/?gh_jid=8447626) | Milwaukee, WI | $92,000 to $105,000 | 2026-12-10 |  |
+| Formlabs | [Technical Sales Representative](https://careers.formlabs.com/job/8447644/apply/?gh_jid=8447644) | Somerville, MA | $92,000 to $105,000 | 2026-12-10 |  |
 | Formlabs | [Technical Sales Representative (0-5 years experience)](https://careers.formlabs.com/job/8469413/apply/?gh_jid=8469413) | Milwaukee, WI | $92,000 to $105,000 | 2026-12-10 |  |
+| Formlabs | [Technical Sales Representative (0-5 years experience)](https://careers.formlabs.com/job/8469388/apply/?gh_jid=8469388) | Somerville, MA | $92,000 to $105,000 | 2026-12-10 |  |
 | Formlabs | [Technical Sales Representative (December 2026 Grad)](https://careers.formlabs.com/job/8469392/apply/?gh_jid=8469392) | Somerville, MA | $92,000 to $105,000 | 2026-12-10 |  |
 | Formlabs | [Technical Sales Representative (December 2026 Grad)](https://careers.formlabs.com/job/8469422/apply/?gh_jid=8469422) | Milwaukee, WI | $92,000 to $105,000 | 2026-12-10 |  |
 | Formlabs | [Technical Sales Solutions Specialist](https://careers.formlabs.com/job/8469423/apply/?gh_jid=8469423) | Milwaukee, WI | $92,000 to $105,000 | 2026-12-10 |  |
@@ -204,8 +259,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Ora | [Proposal Writer II](https://job-boards.greenhouse.io/ora/jobs/4735234006) | Remote - US |  | 2026-12-10 |  |
 | Pacific Health Group | [Digital Marketer](https://apply.workable.com/j/7805299D9C) | San Diego, California, United States | $70,400 to $78,800 | 2026-12-10 |  |
 | Paychex | [Sales Development Representative](https://careers.paychex.com/careers-home/jobs/54722) | Rochester, New York | $40,000 to $60,000 | 2026-12-10 |  |
-| Phoenix Contact | [Technical Sales Trainee](https://job-boards.greenhouse.io/phoenixcontact/jobs/8221563003) | Boston, Massachusetts |  | 2026-12-10 |  |
 | Phoenix Contact | [Technical Sales Trainee](https://job-boards.greenhouse.io/phoenixcontact/jobs/8221642003) | East Houston, Texas |  | 2026-12-10 |  |
+| Phoenix Contact | [Technical Sales Trainee](https://job-boards.greenhouse.io/phoenixcontact/jobs/8221563003) | Boston, Massachusetts |  | 2026-12-10 |  |
 | Phoenix Contact | [Technical Sales Trainee](https://job-boards.greenhouse.io/phoenixcontact/jobs/8221644003) | Utah |  | 2026-12-10 |  |
 | Red Bull | [Sales Trainee](https://jobs.smartrecruiters.com/RedBull/744000166298160-sales-trainee) | Irwindale, CA, us | $21.62 to $23.96/hour | 2026-12-10 |  |
 | Red Bull | [Sales Trainee](https://jobs.smartrecruiters.com/RedBull/744000166286115-sales-trainee) | Raleigh, NC, us |  | 2026-12-10 |  |
@@ -296,7 +351,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Member Access Processing | [Client Services Specialist I](https://ats.rippling.com/member-access-processing/jobs/04f541c3-75e7-4891-adaa-50b7aee5a896) | Remote (United States) |  | 2026-12-08 |  |
 | Northmarq | [Systems Support Specialist I](https://job-boards.greenhouse.io/northmarq/jobs/5504323008) | Minneapolis, Minnesota, United States | $24.04 to $28.85/hour | 2026-12-08 | no visa sponsorship |
 | OneAZ Credit Union | [Business Services Support Specialist](https://job-boards.greenhouse.io/oneazcreditunion/jobs/4539482009) | 2355 W Pinnacle Peak Rd, Phoenix, AZ 85027 | $27.32 to $34.15/hour | 2026-12-08 |  |
-| Pure Storage | [Customer Services Specialist (Shift: Mon - Fri, 3pm - 12am MST)](https://job-boards.greenhouse.io/purestorage/jobs/8433747) | Lehi, Utah | $22.50 to $27.50/hour | 2026-12-08 |  |
 | Quince | [Manager, Merch - Men's Woven & Knit Tops](https://job-boards.greenhouse.io/quince/jobs/5504158008) | San Francisco, California, United States | $113,000 to $160,000 | 2026-12-08 |  |
 | Red Bull | [Sales Trainee](https://jobs.smartrecruiters.com/RedBull/744000165837870-sales-trainee) | Worcester, MA, us |  | 2026-12-08 |  |
 | Red Bull | [Sales Trainee](https://jobs.smartrecruiters.com/RedBull/744000165827279-sales-trainee) | Tampa, FL, us |  | 2026-12-08 |  |
@@ -327,9 +381,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Super Dispatch | [Sales Development Representative](https://superdispatch.breezy.hr/p/3723eeafbe18-sales-development-representative) | United States (remote) |  | 2026-12-07 | US citizens/persons only |
 | Digital Strike | [Content Strategist](https://digitalstrike.bamboohr.com/careers/25) | Webster Groves, Missouri, United States |  | 2026-12-07 |  |
 | Makersite GmbH | [Sales Development Representative - US (m/f/x)](https://makersite.io/o/sales-development-representative-us-mfx) | Chicago, IL, US |  | 2026-12-07 |  |
-| Teaching.com | [Small Accounts Manager](https://ats.rippling.com/teachingcom/jobs/7749c45b-9121-49e3-be25-0df6bf234b6b) | Remote (United States) |  | 2026-12-07 |  |
 | Fuku | [Catering & Events Manager](https://ats.rippling.com/eatfuku/jobs/a88190d7-17c9-4cd4-901d-1e0d8c133afa) | West Palm Beach, FL |  | 2026-12-07 |  |
-| Sonar Software | [Technical Support Specialist](https://ats.rippling.com/sonar-software/jobs/aea2c891-1c8a-4dfd-aab6-2ab611d890a1) | United States (Remote) |  | 2026-12-07 |  |
 | Seattle Food Tech | [Junior Food Service Account Manager](https://seattlefoodtech.bamboohr.com/careers/109) | Remote, Washington, United States (Remote) | $65,000 | 2026-12-07 |  |
 | Home Genius Exteriors | [Entry Level Sales Representative](https://home-genius-exteriors.breezy.hr/p/ca5a4ac07852-entry-level-sales-representative) | Glen Allen, VA |  | 2026-12-07 |  |
 | Harmony | [Sales Development Representative](https://jobs.ashbyhq.com/harmony/7e53c27a-a9be-4f52-8b58-d06d6cf744ea) | New York City |  | 2026-12-07 |  |
@@ -337,7 +389,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/438410dc-c262-4428-a125-eb2fe1ec693d) | Portsmouth, Virginia (remote) |  | 2026-12-06 |  |
 | Huntington Bank | [Customer Experience Non NMLS; Petal, MS (Petal Central)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Petal-MS/Customer-Experience-Non-NMLS--Petal--MS--Petal-Central-_R0078381) | Petal, MS |  | 2026-12-06 | no visa sponsorship |
 | PeakMade Real Estate | [Marketing Manager](https://apply.workable.com/j/F5DEDF5C7A) | Ithaca, New York, United States | $65,000 | 2026-12-06 |  |
-| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/be2f9b11-fac9-4b0d-b217-da48754e88a5) | Brooklyn Park, Minnesota (remote) |  | 2026-12-05 |  |
 | City of New York | [Mediator and Intake Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267146-mediator-and-intake-specialist) | New York City, NY, us |  | 2026-12-05 |  |
 | GR0 | [Campaign Manager, SEO (Canada)](https://jobs.lever.co/gr0/686b884e-514b-4e67-9688-9837533dcff3) | REMOTE | $65,000 to $78,000 | 2026-12-05 |  |
 | RIVO Holdings, LLC | [Inside Sales Representative](https://jobs.smartrecruiters.com/RIVOHoldingsLLC/744000165345488-inside-sales-representative) | San Diego, CA, us | $20/hour | 2026-12-05 |  |
@@ -375,7 +426,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ZipRecruiter | [Inside Sales - MidMarket Account Manager](https://job-boards.greenhouse.io/ziprecruiter/jobs/8164838) | Phoenix, Arizona | $50,000 | 2026-12-05 |  |
 | Hiring at N2 | [Sales Development Representative](https://job-boards.greenhouse.io/n2company/jobs/4550510008) | Remote |  | 2026-12-05 |  |
 | The N2 Company | [Sales Development Representative](https://job-boards.greenhouse.io/n2co/jobs/4550508008) | Remote |  | 2026-12-05 |  |
-| SpartanX LLC | [Entry-Level Solar Sales Rep](https://ats.rippling.com/spartanx-llc/jobs/73c804c7-2077-4dc8-bf51-3a880c974e17) | Columbus |  | 2026-12-04 |  |
 | Airtable | [Junior Sales and Account Manager](https://job-boards.greenhouse.io/airtable/jobs/8970447002) | Austin, TX (hybrid) | $85,000 | 2026-12-04 |  |
 | Boston Scientific | [Cardiac Diagnostics Sales Representative - St. Louis, MO](https://bostonscientific.eightfold.ai/careers/job/563602814053048) | St. Louis, MO, US | $70,000 | 2026-12-04 |  |
 | Cardless | [Customer Support Team Member (New Grad)](https://jobs.ashbyhq.com/cardless/306e823d-4645-49b9-87c8-fedb1938857f) | Remote (USA) | $28/hour | 2026-12-04 |  |
@@ -394,19 +444,16 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Paul Davis | [Cleaner - Idaho Falls, ID](https://pauldavis.bamboohr.com/careers/1775) | Idaho Falls, Idaho, United States | $18 to $20/hour | 2026-12-04 |  |
 | RealPage | [Account Rep I](https://careers-realpagepms.icims.com/jobs/15959/account-rep-i/job) | Boston, MA | $23.32 to $39.66/hour | 2026-12-04 |  |
 | Red Bull | [Sales Trainee](https://jobs.smartrecruiters.com/RedBull/744000165096839-sales-trainee) | Denver, CO, us | $19.95 to $22.05/hour | 2026-12-04 |  |
-| Redirect Health Inc | [Customer Service Representative](https://ats.rippling.com/redirect-health-careers/jobs/3ad0e0d7-770a-4cee-a3e9-4e9d44a1f7c4) | Phoenix, AZ | $16.67 to $20/hour | 2026-12-04 | no visa sponsorship |
+| Redirect Health Inc | [Customer Service Representative (Hybrid)](https://ats.rippling.com/redirect-health-careers/jobs/3ad0e0d7-770a-4cee-a3e9-4e9d44a1f7c4) | Phoenix, AZ (hybrid) | $16.67 to $20/hour | 2026-12-04 | no visa sponsorship |
 | Renuity | [Brand Ambassador - Boca Raton, FL](https://jobs.ashbyhq.com/renuity/eb651300-1fc9-47f6-a2a4-f186c2650bd2) | Boca Raton, FL | $50,000 to $60,000 | 2026-12-04 |  |
 | Renuity | [Brand Ambassador - Pompano Beach, FL](https://jobs.ashbyhq.com/renuity/e4e72a38-614b-4bde-a9fe-7f63c42b2cea) | Pompano Beach, FL | $50,000 to $60,000 | 2026-12-04 |  |
 | Silver Star | [Customer Success Specialist I](https://silverstar.bamboohr.com/careers/339) | Rexburg, Idaho, United States |  | 2026-12-04 |  |
 | SnapLogic | [Account Development Representative](https://jobs.lever.co/snaplogic/d80b7936-c3be-47b2-91ed-018db88098cb) | Lehi, UT (hybrid) |  | 2026-12-04 |  |
 | SpyCloud | [Sales Development Representative](https://job-boards.greenhouse.io/spycloud/jobs/8222617003) | Remote - Texas | $60,000 to $90,000 | 2026-12-04 |  |
-| Strive Pharmacy | [Customer Success Manager - East Coast](https://job-boards.greenhouse.io/strivepharmacy/jobs/5316276007) | Remote - East Coast | $65,000 to $85,000 | 2026-12-04 |  |
 | Swoogo | [Sales Development Representative (SDR)](https://swoogo.events/careers/job-listing/4760289005/?gh_jid=4760289005) | Remote - United States |  | 2026-12-04 |  |
 | Teal | [Tier 1 Support Specialist](https://teal.breezy.hr/p/ac1f4e702f83-tier-1-support-specialist) | Alexandria, VA (remote) |  | 2026-12-04 |  |
-| Trusted Results Therapy Group | [Behavioral Support Specialist](https://trustedresultstg.bamboohr.com/careers/212) | Orangeburg, South Carolina, United States | $20 to $22/hour | 2026-12-04 |  |
 | Uber Freight | [Account Manager II, Intermodal](https://job-boards.greenhouse.io/uberfreight/jobs/5446576008) | Chicago, IL 60607, United States | $47,000 to $62,000 | 2026-12-04 |  |
 | Stem, Inc. | [Tier 2 Support Specialist](https://ats.rippling.com/stem-inc/jobs/0489d812-3664-4c3d-910d-035e797820fc) | Broomfield, CO |  | 2026-12-04 |  |
-| Group O | [Quality Representative (Marketing)](https://groupo.pinpointhq.com/en/postings/4d28849d-ae32-4898-be20-d9adc4dd435c) | Milan, Illinois |  | 2026-12-04 |  |
 | NRG Energy | [Retention Marketing Manager](https://careers.nrgenergy.com/SMARTHOMES/job/Lehi-Retention-Marketing-Manager-UT-84043/1455841700/) | Lehi, UT, US |  | 2026-12-04 |  |
 | Box | [Manager, Sales Development](https://job-boards.greenhouse.io/boxinc/jobs/8439336) | New York, NY, United States | $170,000 to $200,000 | 2026-12-03 |  |
 | HoYoverse | [Marketing Specialist, Publishing - Varsapura](https://jobs.ashbyhq.com/hoyoverse/78e8e784-30ec-45c6-938c-4f50a65851ad) | Los Angeles | $80,000 to $120,000 | 2026-12-03 |  |
@@ -446,6 +493,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Financial Statement Services, Inc | [Client Services Representative (Account Management)](https://apply.workable.com/j/5D83B7CF78) | Orlando, Florida, United States | $27 to $28/hour | 2026-12-03 |  |
 | 3 Day Blinds (Sales) | [Sales Trainee](https://job-boards.greenhouse.io/3dayblindssales/jobs/7986766003) | San Diego, CA, United States |  | 2026-12-03 |  |
 | Sila Services | [Customer Service Representative](https://jobs.lever.co/sila/64efd762-e4db-4d4e-b4a0-0daa2c9c0469) | Buffalo, NY | $20/hour | 2026-12-03 |  |
+| Phillip Jeffries | [Showroom Sales (Dallas Showroom)](https://phillipj.bamboohr.com/careers/961) | Dallas, Texas, United States | $60,000 to $68,000 | 2026-12-02 |  |
 | City and County of San Francisco | [Communications Dispatcher I - Street Environmental Services - Public Works (1704)](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017174246-communications-dispatcher-i-street-environmental-services-public-works-1704-) | San Francisco, CA, us |  | 2026-12-02 | clearance |
 | Garmin | [Internal Communications Specialist](https://careers.garmin.com/careers-home/jobs/22612) | Olathe, Kansas |  | 2026-12-02 |  |
 | Novo | [Founder Content Producer](https://jobs.ashbyhq.com/novo/cd098a34-4948-4935-968f-c4ce7d7be084) | New York |  | 2026-12-02 |  |
@@ -469,11 +517,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Macy's | [Seasonal Bartender - Walnut Room Restaurant, State Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/REQ_828991) | Chicago, IL, United States |  | 2026-12-02 |  |
 | Maxima | [Marketing Manager](https://jobs.ashbyhq.com/Maxima/79122d13-abf0-47c8-8a6e-5043b8cffd82) | San Mateo |  | 2026-12-02 |  |
 | Mercer Advisors | [National Client Service Specialist](https://job-boards.greenhouse.io/merceradvisors/jobs/5485586008) | Remote, USA |  | 2026-12-02 |  |
-| Mom's Meals | [Bilingual Customer Service Representative](https://jobs.lever.co/momsmeals/015b52ac-81df-45f9-ba58-b1c017dd9675) | Ankeny, IA | $18/hour | 2026-12-02 |  |
-| Mom's Meals | [Customer Service Representative](https://jobs.lever.co/momsmeals/bf3f39de-e4c2-4ebf-beaa-b6b9cf3f487b) | Ankeny, IA | $17/hour | 2026-12-02 |  |
 | Oldcastle BuildingEnvelope | [Will Call Customer Service Rep (CRL)](https://job-boards.greenhouse.io/oldcastlebuildingenvelope/jobs/4519668009) | Denver, CO | $22.60 to $24/hour | 2026-12-02 |  |
 | Phantom | [Junior Brand Designer](https://jobs.ashbyhq.com/phantom/e9b7f265-ea29-40f9-91df-f38950d64526) | Remote-US |  | 2026-12-02 |  |
-| Phillip Jeffries | [Showroom Sales (Dallas Showroom)](https://phillipj.bamboohr.com/careers/961) | Dallas, Texas, United States | $60,000 to $68,000 | 2026-12-02 |  |
 | Red Bull | [Sales Trainee](https://jobs.smartrecruiters.com/RedBull/744000164649133-sales-trainee) | Denver, CO, us | $19.95 to $22.05/hour | 2026-12-02 |  |
 | Red Bull | [Sales Trainee](https://jobs.smartrecruiters.com/RedBull/744000164640424-sales-trainee) | Loveland, CO, us | $19.95 to $22.05/hour | 2026-12-02 |  |
 | Red Bull | [Sales Trainee - Bronx, NY](https://jobs.smartrecruiters.com/RedBull/744000164636108-sales-trainee-bronx-ny) | New York, NY, us | $20.35 to $30.53/hour | 2026-12-02 |  |
@@ -535,7 +580,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Vic.ai | [Sales Development Representative](https://jobs.ashbyhq.com/Vic.ai/564f53c9-cf01-497c-9b05-c98bd3134094) | Raleigh, North Carolina |  | 2026-12-01 |  |
 | Window Nation | [Outside Sales Representative - Greater Austin](https://jobs.lever.co/windownation/2031300b-7812-4240-b9cf-222e179a75a6) | Austin, TX | $2,700/month | 2026-12-01 | no visa sponsorship |
 | Genios AI Inc | [Account Development Representative](https://ats.rippling.com/genios-ai/jobs/a1a30be4-4819-480c-ab67-e43796008cb0) | New York, NY | $60,000 | 2026-12-01 |  |
-| Eye Care Partners | [Corp/Technical Support Specialist I (IT Help Desk)](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8935023002) | St Louis, MO |  | 2026-12-01 |  |
 | Moss Consulting | [Social Media & Affiliate Content Specialist](https://job-boards.greenhouse.io/mossconsulting/jobs/4486622009) | Prosper, TX (hybrid) | $65,000 | 2026-12-01 |  |
 | Nemetschek SE2 | [Sales Development Representative](https://jobs.smartrecruiters.com/NemetschekSE2/744000159926859-sales-development-representative-) | Dallas, Texas, us |  | 2026-12-01 |  |
 | BD | [Procedural Sales Specialist - MN / IA / ND / SD](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-GA---Covington-BMD/Procedural-Sales-Specialist---MN---IA---ND---SD_R-554581-1) | USA GA - Covington BMD |  | 2026-12-01 |  |
@@ -564,7 +608,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | VEGA Americas Internal Applications | [Technical Sales Representative - Spokane, WA](https://job-boards.greenhouse.io/vegaamericasinternalapplications/jobs/4729954006) | Remote | $65,000 to $90,000 | 2026-11-30 |  |
 | VEGA Americas Internal Applications | [Technical Sales Representative - San Fernando/Pasadena, CA](https://job-boards.greenhouse.io/vegaamericasinternalapplications/jobs/4727118006) | Remote |  | 2026-11-30 |  |
 | Monroe Tractor | [Service Writer](https://job-boards.greenhouse.io/monroetractor/jobs/5471090008) | Westborough, Massachusetts, United States | $19 to $28/hour | 2026-11-30 |  |
-| Hearst | [Corporate Services Support Specialist](https://job-boards.greenhouse.io/hearst/jobs/4466454009) | Dallas, TX, United States |  | 2026-11-30 | no visa sponsorship |
 | Hearst | [Local News Anchor Reporter](https://job-boards.greenhouse.io/hearst/jobs/4466218009) | South Burlington, VT, United States | $45,000 | 2026-11-30 |  |
 | VEGA Americas Internal Applications | [Technical Sales Representative - Dallas, TX](https://job-boards.greenhouse.io/vegaamericasinternalapplications/jobs/4724936006) | Remote |  | 2026-11-30 |  |
 | VEGA Americas Internal Applications | [Technical Sales Representative - Houston (Shipping Channel)](https://job-boards.greenhouse.io/vegaamericasinternalapplications/jobs/4724931006) | Remote |  | 2026-11-30 |  |
@@ -630,25 +673,25 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Paychex | [Client HR Business Advisor I](https://careers.paychex.com/careers-home/jobs/51952) | Allentown, Pennsylvania |  | 2026-11-25 |  |
 | Pronghorn Initiative Holdings LLC | [Combo Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/86688c5b-df90-4d79-832d-d0b7cc7876b9) | San Antonio, TX |  | 2026-11-25 |  |
 | Pronghorn Initiative Holdings LLC | [Combo Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/27ec4299-41fd-4ab1-b902-79aaf8b79eed) | Columbus, OH |  | 2026-11-25 |  |
-| Pronghorn Initiative Holdings LLC | [Combo Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/877a1181-e88d-42c4-a894-0c6969feec6e) | Huntsville, AL |  | 2026-11-25 |  |
-| Pronghorn Initiative Holdings LLC | [Combo Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/8e5a03fc-a107-43b7-a2e8-363f411f2b7b) | New York, NY |  | 2026-11-25 |  |
 | Pronghorn Initiative Holdings LLC | [Combo Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/7880885a-ca2c-4d66-93aa-85aec0377000) | Tallahassee, FL |  | 2026-11-25 |  |
-| Pronghorn Initiative Holdings LLC | [Combo Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/efa65f85-da8b-491f-a9f3-1cc65e27591d) | New Albany, IN |  | 2026-11-25 |  |
+| Pronghorn Initiative Holdings LLC | [Combo Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/8e5a03fc-a107-43b7-a2e8-363f411f2b7b) | New York, NY |  | 2026-11-25 |  |
+| Pronghorn Initiative Holdings LLC | [Combo Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/877a1181-e88d-42c4-a894-0c6969feec6e) | Huntsville, AL |  | 2026-11-25 |  |
 | Pronghorn Initiative Holdings LLC | [Combo Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/8e145ab4-fbe1-433d-b6b3-d14d1cded432) | Green Bay, WI |  | 2026-11-25 |  |
+| Pronghorn Initiative Holdings LLC | [Combo Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/efa65f85-da8b-491f-a9f3-1cc65e27591d) | New Albany, IN |  | 2026-11-25 |  |
 | Pronghorn Initiative Holdings LLC | [Combo Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/a12a9ec2-6ac3-40e7-8757-99fb64f21c80) | Gainesville, FL |  | 2026-11-25 |  |
+| Pronghorn Initiative Holdings LLC | [Off-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/bef411b8-8b02-4e33-a6fc-eccbf5f59ebf) | Newark, NJ | $80,000 to $100,000 | 2026-11-25 |  |
 | Pronghorn Initiative Holdings LLC | [Off-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/097c33cc-c1dd-4477-a4a0-ad8a131d0e41) | Sacramento, CA | $80,000 to $110,000 | 2026-11-25 |  |
-| Pronghorn Initiative Holdings LLC | [Off-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/002f3ca1-de12-421c-b7fc-ceb745556686) | Fort Wayne, IN | $75,000 to $100,000 | 2026-11-25 |  |
 | Pronghorn Initiative Holdings LLC | [Off-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/07aaba2d-3a12-40a9-9958-89766e629f32) | Fort Wayne, IN | $70,000 to $100,000 | 2026-11-25 |  |
 | Pronghorn Initiative Holdings LLC | [Off-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/95a3d1ab-95a5-412c-b563-517a18470cdf) | Chicago, IL | $65,000 to $90,000 | 2026-11-25 |  |
-| Pronghorn Initiative Holdings LLC | [Off-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/bef411b8-8b02-4e33-a6fc-eccbf5f59ebf) | Newark, NJ | $80,000 to $100,000 | 2026-11-25 |  |
+| Pronghorn Initiative Holdings LLC | [Off-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/002f3ca1-de12-421c-b7fc-ceb745556686) | Fort Wayne, IN | $75,000 to $100,000 | 2026-11-25 |  |
 | Pronghorn Initiative Holdings LLC | [Off-Premise Key Accounts Manager (BS)](https://ats.rippling.com/pronghorn-careers/jobs/476d72c6-aaa4-4328-81aa-53809830ed22) | San Francisco, CA | $80,000 to $110,000 | 2026-11-25 |  |
 | Pronghorn Initiative Holdings LLC | [Off-Premise Regional Chains Manager](https://ats.rippling.com/pronghorn-careers/jobs/a7b2571b-9320-4a30-be5c-c224e0aabfe2) | Las Vegas, NV | $80,000 to $90,000 | 2026-11-25 |  |
-| Pronghorn Initiative Holdings LLC | [On-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/c74f95f2-a5d0-412f-a6f0-dfd482f96b63) | San Antonio, TX | $65,000 to $92,000 | 2026-11-25 |  |
-| Pronghorn Initiative Holdings LLC | [On-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/07040ca7-bb1b-444d-91c0-237710651504) | Manhattan, NY | $70,000 to $100,000 | 2026-11-25 |  |
-| Pronghorn Initiative Holdings LLC | [On-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/675eb194-a2d0-4f91-ba0a-b6b5f476b437) | Colorado Springs, CO | $90,000 to $110,000 | 2026-11-25 |  |
-| Pronghorn Initiative Holdings LLC | [On-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/b8badcb7-12b5-42ff-a08e-7d7dc9c9c431) | Berkeley, CA | $80,000 to $110,000 | 2026-11-25 |  |
+| Pronghorn Initiative Holdings LLC | [On-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/b8badcb7-12b5-42ff-a08e-7d7dc9c9c431) | Napa, CA | $80,000 to $110,000 | 2026-11-25 |  |
 | Pronghorn Initiative Holdings LLC | [On-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/ca9c8625-123b-482a-be96-46fff4a29297) | Austin, TX | $65,000 to $95,000 | 2026-11-25 |  |
 | Pronghorn Initiative Holdings LLC | [On-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/dc20867d-efdd-4a7e-8873-de7ef7198145) | Dallas, TX | $65,000 to $92,000 | 2026-11-25 |  |
+| Pronghorn Initiative Holdings LLC | [On-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/675eb194-a2d0-4f91-ba0a-b6b5f476b437) | Colorado Springs, CO | $90,000 to $110,000 | 2026-11-25 |  |
+| Pronghorn Initiative Holdings LLC | [On-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/07040ca7-bb1b-444d-91c0-237710651504) | Manhattan, NY | $70,000 to $100,000 | 2026-11-25 |  |
+| Pronghorn Initiative Holdings LLC | [On-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/c74f95f2-a5d0-412f-a6f0-dfd482f96b63) | San Antonio, TX | $65,000 to $92,000 | 2026-11-25 |  |
 | Pronghorn Initiative Holdings LLC | [On-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/94de3be9-7487-4385-9047-f105932d5e52) | Wilmington, NC | $80,000 to $90,000 | 2026-11-25 |  |
 | Regions Financial | [Client Services Specialist - Hoover, AL](https://careers.regions.com/us/en/job/R107505) | Hoover, Alabama, United States of America | $37,750 to $44,940 | 2026-11-25 |  |
 | Retell AI | [Sales Development Representative (Outbound)](https://jobs.ashbyhq.com/retell-ai/41a990dc-111a-4227-b561-ebe0d742f755) | San Francisco Bay Area |  | 2026-11-25 |  |
@@ -680,9 +723,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Appian Corporation | [Field Marketing Specialist](https://job-boards.greenhouse.io/appian/jobs/8412529) | McLean, Virginia |  | 2026-11-24 |  |
 | Appspace | [Junior Sales Engineer](https://job-boards.greenhouse.io/appspace/jobs/6268604004) | United States Remote |  | 2026-11-24 |  |
 | CaptiveAire | [Customer Support Specialist](https://www.captiveaire.com/Careers/Opening.asp?id=8959365002&gh_jid=8959365002) | Eagan, MN |  | 2026-11-24 |  |
+| CaptiveAire | [Customer Support Specialist](https://www.captiveaire.com/Careers/Opening.asp?id=8959360002&gh_jid=8959360002) | St. George, UT |  | 2026-11-24 |  |
 | CaptiveAire | [Customer Support Specialist](https://www.captiveaire.com/Careers/Opening.asp?id=8959358002&gh_jid=8959358002) | Bedford, PA |  | 2026-11-24 |  |
 | CaptiveAire | [Customer Support Specialist](https://www.captiveaire.com/Careers/Opening.asp?id=8959362002&gh_jid=8959362002) | Denver, CO |  | 2026-11-24 |  |
-| CaptiveAire | [Customer Support Specialist](https://www.captiveaire.com/Careers/Opening.asp?id=8959360002&gh_jid=8959360002) | St. George, UT |  | 2026-11-24 |  |
 | Comp Ai | [Sales Development Representative - Outbound (SDR)](https://ats.rippling.com/comp-ai/jobs/ebd96188-35c2-4289-9159-bfe59a28054c) | New York, NY | $100,000 to $130,000 | 2026-11-24 |  |
 | F. Schumacher & Co. | [Junior Account Manager - Rugs](https://job-boards.greenhouse.io/fschumacherco/jobs/5492983008) | New York, New York, United States | $70,000 to $75,000 | 2026-11-24 |  |
 | Fanatics Commerce | [Marketing Specialist, Paid Search](https://job-boards.greenhouse.io/fanaticscommerce/jobs/4472888009) | Redwood City, CA, United States | $60,000 to $80,000 | 2026-11-24 |  |
@@ -713,46 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Veridian Service Partners | [Inside Sales Representative](https://ats.rippling.com/veridian-service-partners/jobs/fe11458f-2a9c-4237-a36c-abdca2e1ca14) | Dallas, TX |  | 2026-11-24 |  |
 | Vesper | [Sales Development Representative - U.S. Market](https://jobs.vespertool.com/o/sales-development-representative-us-market) | Chicago, IL, US | $50,000 to $65,000 | 2026-11-24 | no visa sponsorship |
 | Vultr | [Customer Service Representative](https://jobs.ashbyhq.com/Vultr/5bfa9a41-fb77-40df-aa6a-23b339d11cb5) | Remote - United States | $20 to $25/hour | 2026-11-24 |  |
-| Usasurveyjob | [Client Support Representative - Remote Data Entry Clerk](https://jobs.lever.co/usasurveyjob/1435e37d-c7ae-4c95-83d7-e88fbae654f0) | Riverside, California (remote) | $35/hour | 2026-11-24 |  |
-| Renuity | [Brand Ambassador -York, Maine](https://jobs.ashbyhq.com/renuity/0430a5d7-5c21-4f78-b5b7-9252fe114e97) | York, Maine | $18/hour | 2026-11-24 |  |
-| Renuity | [Brand Ambassador -Wells, Maine](https://jobs.ashbyhq.com/renuity/54616e03-b57e-4503-8922-a3058547571c) | Wells, Maine | $18/hour | 2026-11-24 |  |
-| Teradyne | [Customer Production Support Engineer (Global Customer Service) - San Jose, CA](https://jobs.teradyne.com/Teradyne/job/San-Jose-Customer-Production-Support-Engineer-%28Global-Customer-Service%29-San-Jose%2C-CA-CA-95101/1452817100/) | San Jose, CA, US | $73,200 to $117,100 | 2026-11-24 | no visa sponsorship |
-| Usasurveyjob | [Customer Service Representative - Remote Data Entry Clerk](https://jobs.lever.co/usasurveyjob/bacec46f-2666-43d3-af42-18453bbbf08e) | Memphis, Tennessee (remote) |  | 2026-11-24 |  |
-| St. Joe County Public Library | [Social Media Marketing Specialist](https://apply.workable.com/j/BE0229B412) | South Bend, Indiana, United States | $18.90 to $26.46/hour | 2026-11-24 |  |
-| Truist | [Client Care Servicing Specialist-Sheffield](https://careers.truist.com/us/en/job/R0121916) | Orlando, Florida, USA |  | 2026-11-24 |  |
-| Human Interest | [Client Relationship Manager I](https://job-boards.greenhouse.io/humaninterest/jobs/8357729) | United States, Remote | $70,000 to $75,000 | 2026-11-24 |  |
-| Raising Cane's | [Growth Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000154203849-growth-restaurant-manager) | Forest Hills, NY, us |  | 2026-11-24 |  |
-| Home Genius Exteriors | [Entry Level Sales Representative](https://home-genius-exteriors.breezy.hr/p/a38462fd0e19-entry-level-sales-representative) | New Britain, CT |  | 2026-11-24 |  |
-| Thorne | [Sales Enablement Support Specialist](https://thorne.pinpointhq.com/en/postings/bfedd667-f61a-4e52-ad57-0dc886aa5dd4) | Remote, South Carolina (Remote) |  | 2026-11-24 |  |
-| Horizon3 | [Sales Development Representative, LATAM](https://jobs.ashbyhq.com/horizon3ai/aabe88cc-4ac4-4213-a353-a78b28c94ec4) | Chicago, Illinois (hybrid) | $85,000 to $90,000 | 2026-11-21 |  |
-| Bank of America | [Client Services Representative II-Small Business Deposits](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Phoenix/Client-Services-Representative-II-Small-Business-Deposits_26039144) | Phoenix |  | 2026-11-21 |  |
-| 3MG Roofing & Solar | [Junior Roofing Sales Representative](https://job-boards.greenhouse.io/3mgroofing/jobs/4516731009) | Orlando, FL | $34,000 to $90,000 | 2026-11-21 |  |
-| AccorHotel | [Group Sales Manager (The Dominick)](https://jobs.smartrecruiters.com/AccorHotel/744000162824779-group-sales-manager-the-dominick-) | New York, NY, us |  | 2026-11-21 |  |
-| Allstate | [Direct Sales Agent Specialist ( 1334)](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Selma-1334-Ngr/Direct-Sales-Agent-Specialist---1334-_R37294) | Selma 1334 Ngr | $20/hour | 2026-11-21 |  |
-| Allstate | [Direct Sales Agent Specialist (1435)](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Dunn-1435-Ngr/Direct-Sales-Agent-Specialist--1435-_R37293-1) | Dunn 1435 Ngr | $20/hour | 2026-11-21 |  |
-| Allstate | [Direct Sales Agent Specialist (1533)](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Grenada-1533-Ngr/Direct-Sales-Agent-Specialist--1533-_R37280) | Grenada 1533 Ngr | $20/hour | 2026-11-21 |  |
-| Bonusly | [Sales Development Representative (Inbound)](https://ats.rippling.com/bonusly/jobs/91b80491-0ec0-4dce-a5e6-92defdf1e509) | Boston, MA | $20,000 | 2026-11-21 |  |
-| Buck Mason | [Sales Manager (Fashion Island)](https://jobs.lever.co/buckmason/d31a43f1-cb8b-4865-a96e-cb9b4f560313) | Newport Beach, CA |  | 2026-11-21 |  |
-| Circle Logistics | [Carrier Sales Rep- Entry Level](https://jobs.smartrecruiters.com/CircleLogistics1/3743990017016196-carrier-sales-rep-entry-level) | Fort Wayne, IN, us |  | 2026-11-21 |  |
-| City National Bank | [Client Services Professional I](https://careers.cnb.com/careers-home/jobs/15326) | Phoenix, Arizona | $18.39 to $27.62/hour | 2026-11-21 |  |
-| Cogent Talent Solutions | [Service Writer - Diesel Shop](https://jobs.lever.co/cogentanalytics/3cd5f084-ca4b-428c-8e77-778ebf596693) | Des Moines, IA |  | 2026-11-21 |  |
-| Cottonwood Residential | [Customer Experience Specialist at Norden Range Apartments](https://job-boards.greenhouse.io/cottonwoodresidential/jobs/6266838004) | Wisconsin - Oconomowoc |  | 2026-11-21 |  |
-| Expeditors | [Sales Trainee](https://jobs.smartrecruiters.com/Expeditors/744000162763749-sales-trainee) | Salt Lake City, UT, us |  | 2026-11-21 |  |
-| Fox Corporation | [On-Campus Multiplatform Video Producer/Editor (Purdue) - Big Ten Network](https://fox.wd1.myworkdayjobs.com/Domestic/job/USA---IN---Remote/On-Campus-Multiplatform-Video-Producer-Editor--Purdue----Big-Ten-Network_R50034360) | USA - IN - Remote | $19.50 to $27.89/hour | 2026-11-21 |  |
-| Hilltop Holdings | [Teller/Customer Service Representative](https://ejlu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/HilltopHoldingsAllJobs/job/32304) | Frisco, TX, United States |  | 2026-11-21 |  |
-| Paychex | [Client HR Business Advisor I](https://careers.paychex.com/careers-home/jobs/49714) | Phoenix, Arizona |  | 2026-11-21 |  |
-| Playbook | [Venue Sales Manager](https://jobs.lever.co/playbook/6307365f-b8ed-4223-8284-abc29cb18f40) | Phoenix, AZ | $86,000 | 2026-11-21 |  |
-| Quanta Services | [Environmental Support Specialist](https://careers-quanta.icims.com/jobs/22111/environmental-support-specialist/job) | Rancho Cucamonga, CA | $70,000 to $90,000 | 2026-11-21 |  |
-| Red Bull | [Sales Trainee - Bronx, NY](https://jobs.smartrecruiters.com/RedBull/744000162776058-sales-trainee-bronx-ny) | New York, NY, us | $20.35 to $30.53/hour | 2026-11-21 |  |
-| Regions Financial | [Ascentium Vendor Sales Account Manager](https://careers.regions.com/us/en/job/R107813) | Scottsdale, Arizona, United States of America | $300,000 | 2026-11-21 |  |
-| Rippling | [Manager, SMB Account Management (PEO/HRS)](https://ats.rippling.com/rippling/jobs/463b459c-1043-4420-8729-1a3867e40888) | San Francisco, CA |  | 2026-11-21 |  |
-| UnitedHealth Group | [Medicaid Marketing Representative - New Jersey](https://careers.unitedhealthgroup.com/job/east-brunswick/medicaid-marketing-representative-new-jersey/34088/103567656064) | East Brunswick, New Jersey | $29 to $52/hour | 2026-11-21 |  |
-| UnitedHealth Group | [Bilingual Account Manager, Field Based](https://careers.unitedhealthgroup.com/job/new-york/bilingual-account-manager-field-based/34088/93527587680) | New York, New York | $19.23 to $38.46/hour | 2026-11-21 |  |
-| Verizon | [Account Specialist -SLED Sales](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Denver-Colorado/Account-Specialist--SLED-Sales_R-1099167-1) | Denver, Colorado | $42,000 to $68,600 | 2026-11-21 |  |
-| Charter Communications | [Business Sales Customer Solutions Representative (Bilingual English/Spanish)](https://jobs.spectrum.com/job/charlotte/business-sales-customer-solutions-representative-bilingual-english-spanish/4673/103572402848) | Charlotte, North Carolina | $18/hour | 2026-11-21 | no visa sponsorship |
-| Service Corporation International | [Sales Professional - Outside Sales](https://sci.wd5.myworkdayjobs.com/SCI/job/CA---Bonita/Sales-Professional---Outside-Sales_Req169269) | CA - Bonita | $50,000 to $150,000 | 2026-11-21 |  |
-| Connexus Hub | [Customer Service / Data Entry Representative (Multiple Openings)](https://connexushub.bamboohr.com/careers/249) | Washington, DC, District of Columbia, United States | $19.11 to $24.20/hour | 2026-11-21 |  |
-| WarriorBabe | [Inbound Appointment Setter](https://ats.rippling.com/warriorbabe-careers/jobs/a52384a7-2b51-4487-b551-ea1664a1f08d) | Remote (United States) | $20/hour | 2026-11-21 |  |
-| Gaudin Motor Company | [Sales Brand Ambassador - Porsche Henderson](https://gaudinmotorcompany.bamboohr.com/careers/82) | Henderson, Nevada, United States |  | 2026-11-21 |  |
-| Alteryx | [Sales Development Representative (Remote USA based)](https://alteryx.wd108.myworkdayjobs.com/AlteryxCareers/job/US---Remote/Sales-Development-Representative--Remote-USA--based-_R12511) | US - Remote | $50,000 | 2026-11-20 |  |
-| Verizon | [Account Manager - SMB Sales](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Brooklyn-New-York/Account-Manager---SMB-Sales_R-1104138-2) | Brooklyn, New York | $37,000 to $64,000 | 2026-11-20 |  |

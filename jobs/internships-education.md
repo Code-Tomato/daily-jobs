@@ -1,11 +1,15 @@
 # Internships and co-ops: Education
 
-70 open, newest first (by the date the scraper first saw them), updated 2026-12-14.
+72 open, newest first (by the date the scraper first saw them), updated 2026-12-15.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| One Acadiana, Inc. | [Intern, Business & Education Connections](https://oneacadiana.bamboohr.com/careers/30) | Lafayette, Louisiana, United States | $10/hour | 2026-12-15 |  |
+| The Wonderful Company | [Wonderful Education Internship, High School Success](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167042833-wonderful-education-internship-high-school-success) | Shafter, CA, us | $19/hour | 2026-12-15 | clearance |
+| The Wonderful Company | [Wonderful Education Internship, Preschool](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167031599-wonderful-education-internship-preschool) | Lost Hills, CA, us | $19/hour | 2026-12-15 |  |
+| The Menta Education Group | [Teacher Internship -Paid](https://jobs.lever.co/menta/f1711740-475b-486e-92d4-5109a232e3c9) | Casa Grande, AZ |  | 2026-12-15 |  |
 | Parkland Health | [High School Intern Summer 2027 PRN](https://wd12.myworkdaysite.com/recruiting/parklandhospital/Parkland_Careers/job/Moody-Outpatient-Center-5th-Floor/High-School-Intern-Summer-2027-PRN_991454) · Summer 2027 | Moody Outpatient Center 5th Floor |  | 2026-12-14 |  |
 | The Wonderful Company | [Wonderful Scholar Summer Internship, High School Success](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166730526-wonderful-scholar-summer-internship-high-school-success) · Summer | Shafter, CA, us | $19/hour | 2026-12-12 | clearance |
 | The Menta Education Group | [Special Education Teacher Internship -Paid](https://jobs.lever.co/menta/4d177939-45e0-4e4b-b66e-f14ddd61441e) | Phoenix, AZ - Maryvale Village |  | 2026-12-12 |  |
@@ -38,8 +42,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Strada Education Foundation | [Strada Education Foundation: Information Technology Intern](https://jobs.lever.co/stradaeducation/d9d6301a-3fac-4389-b820-3115dfe20a13) | Indianapolis, Indiana | $22.75 to $25/hour | 2026-11-05 |  |
 | Strada Education Foundation | [Strada Education Foundation Internship: Communication Intern](https://jobs.lever.co/stradaeducation/91b84789-7d6d-4009-a5a3-13bbf90dc7d4) | Indianapolis, Indiana | $22.75 to $25/hour | 2026-11-05 |  |
 | Strada Education Foundation | [Strada Education Foundation Internship: Employer Alignment/Institute for the Future of Work Intern](https://jobs.lever.co/stradaeducation/407e6cd0-5789-4366-9449-23461c5e77bb) | Washington, DC | $22.75 to $25/hour | 2026-11-05 |  |
-| Virginia Moca | [Education Internship Spring 2027](https://virginiamoca.bamboohr.com/careers/46) · Spring 2027 | Virginia Beach, Virginia, United States | $15/hour | 2026-11-05 |  |
-| Stand Together | [KIP Spring 2027 - Training and Education Intern - Atlas Network](https://jobs.lever.co/standtogether/4544fd5a-2854-40db-9e4d-a3b7da8cad3a) · Spring 2027 | Arlington, Virginia |  | 2026-11-05 |  |
 | Safe Harbor | [Education Intern – Spring 2027 (Unpaid)](https://safeharborsc.bamboohr.com/careers/229) · Spring 2027 | Greenville, South Carolina, United States |  | 2026-11-05 |  |
 | The Paley Center for Media | [Peter Roth Internship 2027](https://paleycenter.bamboohr.com/careers/227) | New York, New York, United States | $17/hour | 2026-11-05 |  |
 | Blue Ridge Montessori Inc. | [Classroom Intern / Volunteer](https://brms.bamboohr.com/careers/47) | Lynchburg, Virginia, United States |  | 2026-11-05 |  |

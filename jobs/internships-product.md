@@ -1,11 +1,15 @@
 # Internships and co-ops: Product, program and project management
 
-272 open, newest first (by the date the scraper first saw them), updated 2026-12-14.
+273 open, newest first (by the date the scraper first saw them), updated 2026-12-15.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Adobe | [2027 Intern - Design Program Manager, Internal Communications](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-Intern---Design-Program-Manager--Internal-Communications_R173608) | Seattle | $45 to $55/hour | 2026-12-15 |  |
+| AECOM | [Program & Project Management Intern](https://jobs.smartrecruiters.com/AECOM2/744000167011630-program-project-management-intern) | New York, NY, us |  | 2026-12-15 | no visa sponsorship |
+| AECOM | [Program & Project Management Intern](https://jobs.smartrecruiters.com/AECOM2/744000166961372-program-project-management-intern) | Austin, TX, us |  | 2026-12-15 | US citizens/persons only |
+| Intercontinental Exchange | [Summer Internship Program 2027 - Product Management Intern](https://careers.ice.com/careers-home/jobs/14065) · Summer | Atlanta, Georgia |  | 2026-12-15 |  |
 | Boston Scientific | [Project Management Business Process Intern (IO&E)](https://bostonscientific.eightfold.ai/careers/job/563602813674045) · Fall 2027 | Maple Grove, MN, US | $43,368 to $73,736 | 2026-12-12 | no visa sponsorship |
 | Dell | [ISG Product Management Graduate Internship](https://jobs.dell.com/en/sites/CX_1/job/297775) | Round Rock, TX, United States | $46.33 to $50.60/hour | 2026-12-12 |  |
 | Pinterest | [Product Manager Intern 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | San Francisco, CA, US |  | 2026-12-12 |  |
@@ -17,6 +21,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | UX Woman | [Entry Level Product Manager Apprenticeship](https://ux-woman.breezy.hr/p/a20596efa239-entry-level-product-manager-apprenticeship) | Philadelphia, PA |  | 2026-12-10 |  |
 | UX Woman | [Entry Level Product Manager Apprenticeship](https://ux-woman.breezy.hr/p/9ee4a806d775-entry-level-product-manager-apprenticeship) | Philadelphia, PA |  | 2026-12-10 |  |
 | Panasonic North America | [Product Management Intern- Device Solutions](https://careers.na.panasonic.com/careers-home/jobs/55377) | Newark, New Jersey | $17 to $38/hour | 2026-12-09 |  |
+| Vital Chemicals USA LLC | [Technical Project Management Intern](https://vitalchemicalsusa.bamboohr.com/careers/219) | Bowling Green, Ohio, United States |  | 2026-12-08 |  |
 | JPMorgan Chase | [Early Careers Intern Program Management - Program Manager, Senior Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814327) | Jersey City, NJ, United States |  | 2026-12-07 |  |
 | Somos, Inc. | [Intern, Scrum Master](https://ats.rippling.com/somos-inc/jobs/281f3cc8-3a94-4d4d-aa11-c6ea2f007b6c) · Summer 2027 | East Brunswick, NJ | $30 to $35/hour | 2026-12-07 |  |
 | Sierra Space | [2027 Summer Internship - Program Management (Power & Precision Systems)](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Durham-NC/XMLNAME-2027-Summer-Internship---Program-Management--Power---Precision-Systems-_R26631-1) · Summer 2027 | Durham, NC | $29.75 to $38.50/hour | 2026-12-06 | US citizens/persons only |
@@ -34,7 +39,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Microsoft | [Senior Program Manager, Intern Program Innovation](https://apply.careers.microsoft.com/careers/job/1970393557075895) | Redmond, WA, US | $116,900 to $222,600 | 2026-12-02 |  |
 | Rivian and Volkswagen Group Technologies | [Technical Program Management Intern (Summer 2027)](https://jobs.ashbyhq.com/rivianvw.tech/7dabfc30-b9b7-4227-a6f8-38f169f599aa) · Summer 2027 | Palo Alto, California |  | 2026-12-02 |  |
 | University of Pikeville | [WS - Spring Term - INTERNSHIP – Tech Installation Project Management & Estimation Assistant – IWS](https://upike.bamboohr.com/careers/635) · Spring | Pikeville, Kentucky, United States |  | 2026-12-02 |  |
-| ARCO Companies | [Controls Project Management Intern (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4526755009) · Summer 2027 | Downers Grove, IL, US | $27 to $28/hour | 2026-12-01 |  |
 | Centene | [Business Operations/Project Management Summer 2027 Intern (Undergraduate)](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Business-Operations-Summer-2027-Intern--Undergraduate-_1660516) · Summer 2027 | Remote-MO | $21 to $26/hour | 2026-12-01 | no visa sponsorship |
 | Fessler and Bowman, Inc. | [Project Management Intern](https://jobs.lever.co/fesslerbowman/fe6736ae-776e-421f-9f6a-8bb5954b5c9a) | Knoxville, TN |  | 2026-12-01 |  |
 | Sony | [Intern, PX Project Management](https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/New-York/Intern--PX-Project-Management_JR-119965) | New York | $18/hour | 2026-12-01 |  |
@@ -64,8 +68,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Regent | [Program Management Intern](https://jobs.ashbyhq.com/REGENT/eb8397a4-ec2a-4287-bda1-6db4bbf821cf) | North Kingstown, Rhode Island, USA |  | 2026-11-21 |  |
 | iCapital | [Product Management - Summer 2027 Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8944694002) · Summer 2027 | New York, New York, United States |  | 2026-11-21 |  |
 | Jack Henry | [Go-To-Market Product Manager, Apprentice](https://careers.jackhenry.com/job/allen/go-to-market-product-manager-apprentice/42859/103579758240) | Allen, Texas | $25/hour | 2026-11-21 | no visa sponsorship |
-| Method, a GlobalLogic company | [Residency Internship Program - Product Management](https://job-boards.greenhouse.io/method/jobs/8207585003) · Summer 2027 | Charlotte, New York, Santa Clara, Remote - US, Canada | $20/hour | 2026-11-21 |  |
-| Method, a GlobalLogic company | [Residency Internship Program - Program Management](https://job-boards.greenhouse.io/method/jobs/8207684003) | Charlotte, New York, Santa Clara, Remote - US, Canada | $20/hour | 2026-11-21 |  |
 | Samsung Semiconductor | [Product Management Tools and Automation Intern](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Product-Management-Tools-and-Automation-Intern_R122022) | 6555 Excellence Way, Plano, TX, USA |  | 2026-11-21 | no visa sponsorship |
 | Walmart Global Tech | [Summer 2027 MBA Intern: APD Product Manager - MBA](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-MBA-Intern--APD-Product-Manager---MBA_R-2630166) · Summer 2027 | (USA) Together Building AR Bentonville Home Office | $26 to $51/hour | 2026-11-21 |  |
 | State Street | [State Street Product Management Team - Business Analyst - Summer Internship 2027](https://careers.statestreet.com/global/en/job/R-801339) · Summer | Boston, Massachusetts, United States of America |  | 2026-11-20 |  |
@@ -136,7 +138,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SharkNinja | [Spring 2027:Technical Project Management Co-op (January to June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721697006) · Spring 2027 | Needham, MA, United States |  | 2026-11-04 |  |
 | USAFacts | [Technical Product Manager Intern](https://job-boards.greenhouse.io/usafacts/jobs/4478253009) | Bellevue, WA (hybrid) | $33/hour | 2026-11-04 |  |
 | Teamworks | [Product Management MBA Intern](https://jobs.ashbyhq.com/teamworks/13cc2066-5dfe-45ec-8064-3d7a20d9fc06) | United States |  | 2026-11-04 | no visa sponsorship |
-| ARCO/Murray National Construction | [Controls Project Management Intern (Summer 2027)](https://job-boards.greenhouse.io/amn/jobs/4469761009) · Summer 2027 | Downers Grove, IL, US | $27 to $28/hour | 2026-11-04 |  |
 | Parallel Systems | [Product Management Intern](https://boards.greenhouse.io/parallel/jobs/5275719007?gh_jid=5275719007) | Los Angeles, CA |  | 2026-11-04 |  |
 | Tenstorrent University | [Business Operations & Program Management Intern](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5271796007) | Austin, Texas, United States; Santa Clara, California, United States;  | $24 to $70/hour | 2026-11-04 |  |
 | OneEthos | [Product Management Intern (Fall 2026/Spring- Summer 2027)](https://job-boards.greenhouse.io/oneethos/jobs/4459298009) · Fall 2026 | United States - Remote |  | 2026-11-04 |  |
