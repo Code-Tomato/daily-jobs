@@ -8,7 +8,8 @@ lingering on, it runs without a login session):
    finds anything, reverted if the tests fail),
 3. parses the scanner's store (`<scanner checkout>/postings`) into `~/.local/state/daily-jobs/build/`,
 4. rebuilds `jobs/*.md` and the README stats, commits and pushes `main`,
-5. publishes release `data-YYYY-MM-DD` and deletes all but the newest 7.
+5. builds a patch against the most recent published index, with the complete snapshot still available for new clients,
+6. publishes release `data-YYYY-MM-DD` and deletes all but the newest 7.
 
 A failure leaves the maintainer a note (`note`, when installed) with the error. Paths default to
 `~/projects/job-fit-board`; override with `JOBBOARD_SRC` and `JOBBOARD_STORE`.

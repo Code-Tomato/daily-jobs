@@ -1,9 +1,56 @@
 # daily-jobs
 
-Every US job posting from more than 14,000 companies, scraped fresh every day, plus a Claude skill that reads your
-resume and finds the ones you actually qualify for. The companies are the career sites of about 1,000 large employers
-(Workday, Oracle, iCIMS, Phenom and others) plus every company we could find on the job-board systems with open APIs:
-Greenhouse, Lever, Ashby, SmartRecruiters, Workable, BambooHR, Breezy, Rippling, Recruitee, Teamtailor, Pinpoint and Gem.
+Search US jobs from employer career sites, refreshed daily. Browse the lists, build a private board on your computer, or pull the data into your own app.
+
+**[Internships](jobs/internships.md) · [New grad and entry level](jobs/new-grad.md) · [Latest data](https://github.com/Code-Tomato/daily-jobs/releases/latest) · [Data format](skills/find-jobs/references/data.md)**
+
+## Make your own board
+
+You'll need Git and Python 3.9 or newer. No account or API key required. Put your resume outside this repo and change the path in the last command. Text, Markdown and DOCX work out of the box. PDF needs `pdftotext` from Poppler.
+
+```sh
+git clone --depth 1 https://github.com/Code-Tomato/daily-jobs
+cd daily-jobs/skills/find-jobs/scripts
+python3 jobs.py setup --resume ~/resume.txt --family software,data --level intern,new-grad,entry --open
+```
+
+The first run downloads the index and opens your top 30 matches. Click a title to read the employer's posting. Each card shows the terms your resume shares with the job. Check the requirements yourself before applying.
+
+**Next time**, from the same scripts folder, run one command. It checks for a new release, downloads any changes, rereads your resume and rebuilds your board.
+
+```sh
+python3 jobs.py refresh --open
+```
+
+**Track an application** by replacing `JOB_ID` with the ID on the card. Refresh the browser tab to see the change. The default view hides jobs you've applied to. Choose *Everything* or a specific status to see them.
+
+```sh
+python3 jobs.py track 'JOB_ID' applied
+```
+
+Other statuses include `saved`, `interviewing`, `offer`, `rejected` and `not-interested`. Use `clear` to remove a status.
+
+<details><summary>Customize your matches and keep your data local</summary>
+
+Rerun `setup` with your full set of preferences to replace a search. Your application history and manual reviews stay intact.
+
+```sh
+# Hardware internships in Texas or remote
+python3 jobs.py setup --resume ~/resume.docx --family hardware --level intern --state TX --or-remote --open
+
+# Early-career roles with a location, sponsorship and experience filter
+python3 jobs.py setup --resume ~/resume.txt --level entry,new-grad --state CA,WA --needs-sponsorship --max-years 2 --open
+```
+
+Use `--limit 10` for a smaller list, `--since 7d` for recent postings, or `--no-staffing` to skip staffing agencies. See `python3 jobs.py --help` for fields and filters.
+
+The script applies your filters and compares resume keywords to titles and departments. It checks the top candidates against requirements excerpts and ranks them by shared terms. Check eligibility directly with the employer. Missing fields can pass filters. A review you enter with `verdict` takes precedence over automatic matches.
+
+`setup` and `refresh` only download public job data. Your resume stays where it is. The saved resume path and filters, board, recommendations and tracking history live in `~/job-search`. Keep that folder private. To separate searches, pass the same `--workspace DIR` on every command. The shared download cache is in `~/.cache/daily-jobs`.
+
+</details>
+
+## Today's listings
 
 <!-- stats -->
 **659,457 US job postings from 20,468 companies**, updated 2026-12-16 (11,285 first seen that day).
@@ -37,17 +84,20 @@ Greenhouse, Lever, Ashby, SmartRecruiters, Workable, BambooHR, Breezy, Rippling,
 
 1,029 companies are a curated list; 19,439 more were found on the job-board systems with open APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, BambooHR and others) and are checked daily (25 failed on their last check).
 
-Curated boards that failed or looked wrong on their last check (their older postings are kept): 7-Eleven, AEP, AIG, AT&T, Abbott, Academy Sports + Outdoors, Accenture, Adobe, Air Liquide, Air Products, Airbus, Albertsons, Alcon, Allstate, Ally Financial, Altera, American Express, American Family Insurance, Ameriprise Financial, Amgen, Analog Devices, Applied Materials, Aptiv, Argonne National Laboratory, Arrive Logistics, Ascension, Autodesk, Axiom Space, BD, Bank of America, Barclays, Bentley Systems, Blue Origin, Bose, Boston Dynamics, Broadcom, Broadridge, CME Group, CNA Insurance, CVS Health, Cadence, Calpine, Canva, Capital Group, Cardinal Health, Caterpillar, Cboe, Centene, Chewy, Chipotle, Citi, Clear Channel Outdoor, Cohesity, Cook Children's, Corebridge Financial, Covestro, Cox Enterprises, CrowdStrike, Cursor, DNOW, Danaher, Deloitte, Deutsche Bank, Dexcom, Dick's Sporting Goods, Disney, Dow, East Texas A&M University, Elevance Health, Enbridge, Entegris, Equifax, F5, FICO, FIS, Fannie Mae, Federal Reserve System, Fidelity Investments, Fifth Third Bank, Flowserve, Fluence Energy, FormFactor, Fox Corporation, Fractal Analytics, GE Aerospace, GE HealthCare, GEICO, GM, Gap Inc., Gartner, Gilead Sciences, Global Payments, GlobalFoundries, GoodRx, Guardian Life, Guidehouse, HCSC, HP Inc, HPE, Harman, Headspace, Home Depot, Humana, Huntsman, Huron, IQVIA, Insulet, Intel, Invesco, Jain Global, JetZero, John Hancock (Manulife), Johnson & Johnson, KLA, KeyBank, Kimberly-Clark, Kyndryl, LPL Financial, Lattice Semiconductor, Lowe's, M&T Bank, MD Anderson, MKS Instruments, MUFG Americas, Marathon Petroleum, Marsh McLennan, Marvell, MassMutual, Mastercard, Mazda North American Operations, McKesson, Medtronic, MetLife, Methodist Health System, Microchip, Micron, Microsoft, Mizuho Americas, Morgan Stanley, Morningstar, Motorola Solutions, NVIDIA, NXP, Nationwide, New York Life, Nielsen, Nike, Northern Trust, Northwestern Mutual, ONEOK, Occidental University Recruiting, Old Mission, Onto Innovation, PIMCO, PNC, PTC, Palo Alto Networks, PayPal, Prairie View A&M University, Proofpoint, Protiviti, PwC, Qorvo, Quantiphi, RELX, RSM US, Raymond James, Renesas, Repsol, Republic Services, ResMed, RingCentral, Rockwell Automation, Sabre, Samsung Semiconductor, Santander US, Service Corporation International, ServiceNow, ServiceTitan, Sharp HealthCare, Shell, SiFive, Sierra Space, Snap, Sonos, Sony, Southwest Airlines, Spotify, Stryker, Synchrony, T-Mobile, T. Rowe Price, TC Energy, TD Bank, TIAA, Tarleton State University, Tempus, Texas A&M International University, Texas A&M University, The Hartford, Thermo Fisher Scientific, Thomson Reuters, Thoughtworks, Thrivent, Tokyo Electron, Trafigura, TransUnion, Travelers, Trimble, U.S. Bank, UCAR / NCAR, USAA, Universal Music Group, University of Chicago, University of Texas at Austin, Unum, Valaris, Vanguard, Viavi Solutions, Visa, Vistra, Waste Connections, Wells Fargo, Westlake, Williams, Wood Mackenzie, Workday, Xcel Energy, Zillow, bp, eBay, iHeartMedia, xAI.
+<details><summary>Boards with failed or unusual results (older listings kept)</summary>
+
+7-Eleven, AEP, AIG, AT&T, Abbott, Academy Sports + Outdoors, Accenture, Adobe, Air Liquide, Air Products, Airbus, Albertsons, Alcon, Allstate, Ally Financial, Altera, American Express, American Family Insurance, Ameriprise Financial, Amgen, Analog Devices, Applied Materials, Aptiv, Argonne National Laboratory, Arrive Logistics, Ascension, Autodesk, Axiom Space, BD, Bank of America, Barclays, Bentley Systems, Blue Origin, Bose, Boston Dynamics, Broadcom, Broadridge, CME Group, CNA Insurance, CVS Health, Cadence, Calpine, Canva, Capital Group, Cardinal Health, Caterpillar, Cboe, Centene, Chewy, Chipotle, Citi, Clear Channel Outdoor, Cohesity, Cook Children's, Corebridge Financial, Covestro, Cox Enterprises, CrowdStrike, Cursor, DNOW, Danaher, Deloitte, Deutsche Bank, Dexcom, Dick's Sporting Goods, Disney, Dow, East Texas A&M University, Elevance Health, Enbridge, Entegris, Equifax, F5, FICO, FIS, Fannie Mae, Federal Reserve System, Fidelity Investments, Fifth Third Bank, Flowserve, Fluence Energy, FormFactor, Fox Corporation, Fractal Analytics, GE Aerospace, GE HealthCare, GEICO, GM, Gap Inc., Gartner, Gilead Sciences, Global Payments, GlobalFoundries, GoodRx, Guardian Life, Guidehouse, HCSC, HP Inc, HPE, Harman, Headspace, Home Depot, Humana, Huntsman, Huron, IQVIA, Insulet, Intel, Invesco, Jain Global, JetZero, John Hancock (Manulife), Johnson & Johnson, KLA, KeyBank, Kimberly-Clark, Kyndryl, LPL Financial, Lattice Semiconductor, Lowe's, M&T Bank, MD Anderson, MKS Instruments, MUFG Americas, Marathon Petroleum, Marsh McLennan, Marvell, MassMutual, Mastercard, Mazda North American Operations, McKesson, Medtronic, MetLife, Methodist Health System, Microchip, Micron, Microsoft, Mizuho Americas, Morgan Stanley, Morningstar, Motorola Solutions, NVIDIA, NXP, Nationwide, New York Life, Nielsen, Nike, Northern Trust, Northwestern Mutual, ONEOK, Occidental University Recruiting, Old Mission, Onto Innovation, PIMCO, PNC, PTC, Palo Alto Networks, PayPal, Prairie View A&M University, Proofpoint, Protiviti, PwC, Qorvo, Quantiphi, RELX, RSM US, Raymond James, Renesas, Repsol, Republic Services, ResMed, RingCentral, Rockwell Automation, Sabre, Samsung Semiconductor, Santander US, Service Corporation International, ServiceNow, ServiceTitan, Sharp HealthCare, Shell, SiFive, Sierra Space, Snap, Sonos, Sony, Southwest Airlines, Spotify, Stryker, Synchrony, T-Mobile, T. Rowe Price, TC Energy, TD Bank, TIAA, Tarleton State University, Tempus, Texas A&M International University, Texas A&M University, The Hartford, Thermo Fisher Scientific, Thomson Reuters, Thoughtworks, Thrivent, Tokyo Electron, Trafigura, TransUnion, Travelers, Trimble, U.S. Bank, UCAR / NCAR, USAA, Universal Music Group, University of Chicago, University of Texas at Austin, Unum, Valaris, Vanguard, Viavi Solutions, Visa, Vistra, Waste Connections, Wells Fargo, Westlake, Williams, Wood Mackenzie, Workday, Xcel Energy, Zillow, bp, eBay, iHeartMedia, xAI.
+
+</details>
 <!-- /stats -->
 
-## Three ways to use it
+## More ways to use the data
 
 ### 1. Ask Claude (the skill)
 
 The `find-jobs` skill downloads the day's data, asks about what you want (roles, internship term or years, places,
-visa needs), filters ~260k postings down to a shortlist, reads each one's requirements against your resume, and writes
-you a board of strong, good and stretch matches with links. Next time it only shows what's new. No API keys, no
-accounts; it runs on your machine with Python 3.9+.
+visa needs), filters the listings down to a shortlist, reads each one's requirements against your resume, and writes
+you a board of strong, good and stretch matches with links. Next time it only shows what's new. The search script runs on your machine with Python 3.9+.
 
 **Claude Code:**
 
@@ -86,6 +136,8 @@ newest first, rebuilt every day. Each row links to the posting and flags "no vis
 
 ### 3. Use the data
 
+[Download the full index](https://github.com/Code-Tomato/daily-jobs/releases/latest/download/jobs.jsonl.gz) or [pull changes since the previous release](https://github.com/Code-Tomato/daily-jobs/releases/latest/download/changes.jsonl.gz). See the [incremental update instructions](skills/find-jobs/references/data.md#incremental-updates) for keeping a database in sync.
+
 Each day's data is a [release](https://github.com/Code-Tomato/daily-jobs/releases/latest): `jobs.jsonl.gz` has one
 posting per line with fields parsed from its text (level, minimum years, degree, internship term, pay, remote, states,
 job family, sponsorship / citizenship / clearance flags, deadline, minimum GPA).
@@ -93,7 +145,11 @@ job family, sponsorship / citizenship / clearance flags, deadline, minimum GPA).
 ```python
 import gzip, json, urllib.request
 urllib.request.urlretrieve("https://github.com/Code-Tomato/daily-jobs/releases/latest/download/jobs.jsonl.gz", "jobs.jsonl.gz")
-jobs = [json.loads(line) for line in gzip.open("jobs.jsonl.gz", "rt")]
+with gzip.open("jobs.jsonl.gz", "rt", encoding="utf-8") as rows:
+    for line in rows:
+        job = json.loads(line)
+        if job.get("level") == "intern":
+            print(job["title"], job["url"])
 ```
 
 Fields and formats: [skills/find-jobs/references/data.md](skills/find-jobs/references/data.md).

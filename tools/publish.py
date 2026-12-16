@@ -13,7 +13,7 @@ text in ~/.local/state/daily-jobs/facts.sqlite3, so a day only parses what is ne
 excerpts.bin is one raw-deflate stream per posting, compressed against the shared dictionary excerpts.dict (zlib zdict);
 each row of jobs.jsonl.gz has "x": [offset, length] into it, so a client fetches any one excerpt with an HTTP range request.
 """
-import fcntl, gzip, hashlib, json, os, re, shutil, sqlite3, subprocess, sys, time, zlib
+import fcntl, gzip, hashlib, json, os, re, shutil, sqlite3, subprocess, sys, tempfile, time, zlib
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
 from datetime import date, datetime, timedelta
@@ -21,6 +21,7 @@ from datetime import date, datetime, timedelta
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(REPO, "skills", "find-jobs", "scripts"))
+import changes  # noqa: E402
 import signals  # noqa: E402
 import functools  # noqa: E402
 import ats  # noqa: E402  (the synced scrapers: the same US rules the scrape applied)
@@ -223,8 +224,7 @@ def export(store, out, workers=4):
             "postings": len(written), "companies": len(counts), "new_today": new_today,
             "excerpts": {"file": "excerpts.bin", "dict": "excerpts.dict", "format": "raw deflate per posting, zlib preset dictionary"},
             "levels": dict(levels.most_common()), "families": dict(families.most_common()), "boards": dict(sorted(boards.items()))}
-    with open(os.path.join(out, "meta.json"), "w") as f:
-        json.dump(meta, f, separators=(",", ":"))  # one entry per company: tens of thousands since the discovered boards
+    write_meta(out, meta)
     log(f"exported {len(written)} postings from {len(counts)} companies ({new_today} new today); excerpts {offset / 1e6:.0f} MB")
     return meta
 
@@ -324,7 +324,7 @@ def lists(out, repo=REPO):
              + (f"\n\n{len(meta['boards']) - len(found):,} companies are a curated list; {len(found):,} more were found on the job-board systems "
                 f"with open APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, BambooHR and others) and are checked daily"
                 + (f" ({found_failed:,} failed on their last check)" if found_failed else "") + "." if found else "")
-             + (f"\n\nCurated boards that failed or looked wrong on their last check (their older postings are kept): {', '.join(failed)}." if failed else ""))
+             + (f"\n\n<details><summary>Boards with failed or unusual results (older listings kept)</summary>\n\n{', '.join(failed)}.\n\n</details>" if failed else ""))
     readme = os.path.join(repo, "README.md")
     text = open(readme).read()
     new = re.sub(r"(<!-- stats -->).*?(<!-- /stats -->)", lambda m: m.group(1) + "\n" + block + "\n" + m.group(2), text, flags=re.S)
@@ -344,8 +344,36 @@ def gh(*args, check=True):
     return r
 
 
+def write_meta(out, meta):
+    # The local board watches for today's metadata. Expose it only after the index is complete.
+    path = os.path.join(out, "meta.json")
+    with open(path + ".tmp", "w") as f:
+        json.dump(meta, f, separators=(",", ":"))
+    os.replace(path + ".tmp", path)
+
+
+def add_changes(out, meta):
+    """Use the last *published* snapshot, even after a dry run, failed upload or same-day rerun."""
+    meta.pop("changes", None)
+    previous = gh("release", "view", "--json", "tagName", check=False)
+    if previous.returncode:
+        log("No previous release available. Publishing the full snapshot only.")
+        return None
+    base = json.loads(previous.stdout)["tagName"]
+    path = os.path.join(out, "changes.jsonl.gz")
+    with tempfile.TemporaryDirectory() as tmp:
+        gh("release", "download", base, "--pattern", "jobs.jsonl.gz", "--dir", tmp)
+        info = changes.build(os.path.join(tmp, "jobs.jsonl.gz"), os.path.join(out, "jobs.jsonl.gz"),
+                             path + ".tmp", base, meta["tag"])
+        os.replace(path + ".tmp", path)
+    meta["changes"] = info
+    log(f"changes since {base}: {info['counts']}")
+    return path
+
+
 def release(out, keep=7):
-    meta = json.load(open(os.path.join(out, "meta.json")))
+    with open(os.path.join(out, "meta.json")) as f:
+        meta = json.load(f)
     tag = meta["tag"]
     assets = [os.path.join(out, n) for n in ("meta.json", "jobs.jsonl.gz", "excerpts.dict", "excerpts.bin")]
     notes = (f"{meta['postings']:,} US postings from {meta['companies']:,} companies, {meta['new_today']:,} first seen on {meta['date']}.\n\n"
@@ -364,8 +392,18 @@ def release(out, keep=7):
                 n += 1
             tag = f"{tag}-{n}"
             meta["tag"] = tag
-            with open(os.path.join(out, "meta.json"), "w") as f:
-                json.dump(meta, f, separators=(",", ":"))
+    try:
+        patch = add_changes(out, meta)
+    except (RuntimeError, OSError, ValueError, EOFError, KeyError, zlib.error) as exc:
+        # An unavailable previous asset must not prevent today's complete release.
+        message = f"Could not build incremental update. Publishing full snapshot only. {exc}"
+        log(message)
+        leave_note("daily-jobs incremental update skipped", message)
+        patch = None
+    if patch:
+        assets.append(patch)
+        notes += f"\n\nIncremental update from {meta['changes']['base']} in `changes.jsonl.gz`."
+    write_meta(out, meta)
     for attempt in range(3):  # GitHub's API fails now and then; the release is a draft until every asset is up
         r = gh("release", "create", tag, "--title", f"Jobs {meta['date']}", "--notes", notes, "--draft", "--target", "main", check=False)
         if r.returncode == 0:

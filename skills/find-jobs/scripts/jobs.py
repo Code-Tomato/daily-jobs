@@ -3,6 +3,8 @@
 
 Usage: python3 jobs.py <command> [options]          (Python 3.9+, standard library only)
 
+  setup --resume PATH [filters] [--open]   save a local search and rank matches by resume keywords (no paid API)
+  refresh [--open]          update the data, rerank the saved search and rebuild your board
   update [--force]          download the newest dataset (a few tens of MB) when there is one
   status                    dataset date and counts, cache folder, workspace files
   search [filters]          postings that pass every filter, newest first (filters below; --count for the funnel)
@@ -41,12 +43,13 @@ Output: --limit N (default 60) | --all, --sort seen|posted|company|pay|rank (Jev
 Files: the dataset is cached in ~/.cache/daily-jobs ($DAILY_JOBS_CACHE). Your verdicts, statuses and board live in the
 workspace, ~/job-search ($JOBS_WORKSPACE, or --workspace DIR before or after the command). Data: https://github.com/Code-Tomato/daily-jobs ($DAILY_JOBS_REPO).
 """
-import gzip, html, http.client, json, os, re, shutil, sys, tempfile, time, urllib.error, urllib.parse, urllib.request, webbrowser, zlib
+import gzip, hashlib, html, http.client, json, os, re, shutil, sys, tempfile, time, urllib.error, urllib.parse, urllib.request, webbrowser, zlib
 from collections import Counter
 from datetime import date, datetime, timedelta
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import changes  # noqa: E402
 import signals  # noqa: E402
 import jev  # noqa: E402
 
@@ -175,12 +178,39 @@ def update(args):
             print("Every excerpt is on this machine now; show reads them without the network.")
         return
     base = f"https://github.com/{REPO}/releases/download/{latest['tag']}"
-    for name in files:
-        _download(f"{base}/{name}", os.path.join(CACHE, name), name)
-    _unpack()
-    with open(os.path.join(CACHE, "meta.json.tmp"), "w") as f:
-        json.dump(latest, f)
-    os.replace(os.path.join(CACHE, "meta.json.tmp"), os.path.join(CACHE, "meta.json"))
+    # Stage both files before touching the working cache. A failed patch or missing
+    # dictionary must leave the old index usable with its own release's excerpts.
+    info = latest.get("changes", {})
+    with tempfile.TemporaryDirectory(dir=CACHE) as stage:
+        index = os.path.join(stage, "jobs.jsonl.gz")
+        patched = False
+        if (have and have.get("tag") and not flag(args, "--force")
+                and info.get("base", have["tag"]) == have["tag"]
+                and os.path.isfile(os.path.join(CACHE, "jobs.jsonl.gz"))):
+            try:
+                patch = os.path.join(stage, "changes.jsonl.gz")
+                _download(f"{base}/changes.jsonl.gz", patch, "changes.jsonl.gz")
+                digest = changes.apply(_unpack(), patch, index, have["tag"], latest["tag"], latest["postings"])
+                if digest != info.get("sha256", digest):
+                    raise ValueError("Snapshot digest mismatch")
+                patched = True
+                print(f"Applied changes since {have['tag']}.")
+            except (OSError, ValueError, EOFError, KeyError, IndexError, TypeError, OverflowError, zlib.error, http.client.HTTPException) as exc:
+                print(f"Incremental update unavailable ({exc}). Downloading full snapshot.", file=sys.stderr)
+        if not patched:
+            _download(f"{base}/jobs.jsonl.gz", index, "jobs.jsonl.gz")
+        _download(f"{base}/excerpts.dict", os.path.join(stage, "excerpts.dict"), "excerpts.dict")
+        digest = hashlib.sha256()
+        with gzip.open(index, "rb") as src, open(os.path.join(stage, "jobs.jsonl"), "wb") as plain:
+            for block in iter(lambda: src.read(1 << 20), b""):
+                digest.update(block)
+                plain.write(block)
+        if info.get("sha256") and digest.hexdigest() != info["sha256"]:
+            raise Fail("Snapshot digest mismatch. Kept the previous dataset.")
+        with open(os.path.join(stage, "meta.json"), "w") as f:
+            json.dump(latest, f)
+        for name in (*files, "jobs.jsonl", "meta.json"):
+            os.replace(os.path.join(stage, name), os.path.join(CACHE, name))
     for n in os.listdir(CACHE):  # excerpts fetched for an older release no longer match its offsets
         if n.startswith("excerpts-") and latest["tag"] not in n:
             os.remove(os.path.join(CACHE, n))
@@ -1030,18 +1060,133 @@ def verdict(args):
     print(f"Recorded {len(items)} verdict{'s' * (len(items) != 1)} ({', '.join(f'{n} {t}' for t, n in c.items())}) in {ws}/verdicts.jsonl")
 
 
+# --- local matching --------------------------------------------------------------------------------------------------
+
+# Keep these recommendations separate from the person's own verdicts. Refresh replaces
+# the shortlist, while reviewed jobs and the application log survive any filter change.
+PROFILE_FLAGS = SEARCH_FLAGS - {"--all", "--text", "--not-text", "--ids", "--unjudged", "--graded", "--ungraded",
+                                "--min-fit", "--min-eligible", "--sort", "--count", "--json", "--ids-only", "--workspace"}
+STOP = set("""the and for with from have has that this your their our you are will can was may who work working team
+           job role position years year intern internship summer fall spring graduate grad new entry level senior junior
+           experience skills knowledge ability required requirements preferred strong including using used related degree
+           bachelors bachelor masters master university college engineering engineer engineers developer development
+           full time part remote hybrid location based best good must should plus other about into projects project
+           business company companies opportunity responsibilities qualifications apply all any such more well also
+           support within across through build building high highly looking seeking technical student students""".split())
+
+
+def terms(text):
+    return {t for t in re.findall(r"[a-z][a-z0-9]*(?:\+\+|#)?", text.lower())
+            if (len(t) >= 3 or t in {"ai", "ml", "ux", "ui", "go", "c#", "hr", "qa"}) and t not in STOP}
+
+
+def personal(args, *, setup=False):
+    import heapq
+    import subprocess
+    import zipfile
+    ws = workspace(args)
+    config = os.path.join(ws, "search.json")
+    if setup:
+        check_flags(args, PROFILE_FLAGS | {"--open", "--workspace", "--resume"})
+        filters = []
+        resume = None
+        it = iter(args)
+        for key in it:
+            if key == "--open":
+                continue
+            if key in BOOL_FLAGS:
+                filters.append(key)
+                continue
+            value = next(it, "")
+            if not key.startswith("--") or not value or value.startswith("--"):
+                raise Fail(f"Expected an option and value at {key}. See jobs.py --help.")
+            if key == "--resume":
+                resume = os.path.abspath(os.path.expanduser(value))
+            elif key != "--workspace":
+                filters.extend([key, value])
+        if not resume:
+            raise Fail("Give a local resume, e.g. setup --resume ~/resume.txt --family software --level intern")
+        profile = {"resume": resume, "filters": filters}
+    else:
+        check_flags(args, {"--workspace", "--open"})
+        try:
+            with open(config) as f:
+                profile = json.load(f)
+        except (OSError, ValueError):
+            raise Fail("No saved search. Run setup --resume PATH with your filters first.")
+    filters = profile["filters"]
+    try:
+        limit = int(opt(filters, "--limit", "30"))
+        rules = build_filters(filters, ws)
+    except ValueError as exc:
+        raise Fail(f"Invalid search value: {exc}")
+    if not 1 <= limit <= 100:
+        raise Fail("--limit must be between 1 and 100")
+    try:
+        resume_terms = terms(jev.read_resume(profile["resume"]))
+    except (jev.JevError, subprocess.SubprocessError, zipfile.BadZipFile, KeyError, OSError) as exc:
+        raise Fail(f"Could not read resume: {exc}")
+    update([])
+    reviewed, tracked = verdicts(ws), statuses(ws)
+
+    def candidates():
+        for r in rows(prefilter(filters)):
+            if r["id"] in reviewed or r["id"] in tracked or not all(test(r) for _, test in rules):
+                continue
+            title = terms(r["title"]) & resume_terms
+            dept = (terms(r.get("category") or "") & resume_terms) - title
+            yield (3 * len(title) + min(2, len(dept)), r.get("seen") or "", r, title, dept)
+
+    pool = heapq.nlargest(2 * limit, candidates(), key=lambda item: item[:2])
+    print(f"Checking requirements for {len(pool)} candidates locally.", flush=True)
+    try:
+        descriptions = excerpts([r for _, _, r, _, _ in pool])
+    except (Fail, OSError, http.client.HTTPException, zlib.error):
+        print("Could not download excerpts. Ranking by title and department only.", file=sys.stderr)
+        descriptions = {}
+    picks = []
+    for score, _, r, title, dept in pool:
+        details = (terms(descriptions.get(r["id"], "")) & resume_terms) - title - dept
+        score += min(len(details), 10)
+        matches = (sorted(title) + sorted(dept) + sorted(details))[:8]
+        why = "Shared resume terms: " + ", ".join(matches) if matches else "Passes your filters. No shared terms found."
+        if not descriptions.get(r["id"]):
+            why += " No requirements excerpt available."
+        picks.append(dict(id=r["id"], **_posting_fields(r), score=score, why=why,
+                          tier="strong" if score >= 9 else "good" if score >= 4 else "stretch"))
+    picks.sort(key=lambda v: (v["score"], v.get("seen") or ""), reverse=True)
+    if setup:
+        with tempfile.NamedTemporaryFile("w", dir=ws, delete=False) as f:
+            json.dump(profile, f, indent=2)
+        os.replace(f.name, config)
+    path = os.path.join(ws, "recommendations.jsonl")
+    with open(path + ".tmp", "w") as f:
+        for pick in picks[:limit]:
+            f.write(json.dumps(pick) + "\n")
+    os.replace(path + ".tmp", path)
+    if not picks:
+        print("No new candidates. Try rerunning setup with broader filters.")
+    board(args)
+
+
+def setup(args):
+    personal(args, setup=True)
+
+
 def track(args):
     ws = workspace(args)
     pos = positional(args)
     if len(pos) != 2 or pos[1] not in STATUSES + ("clear",):
         raise Fail(f"track ID STATUS, STATUS one of {', '.join(STATUSES)} or clear")
     jid, status = pos
-    known = verdicts(ws).get(jid)
+    known = verdicts(ws).get(jid) or statuses(ws).get(jid)
     if not known:
         known = _posting_fields(get_rows([jid])[0])
     with open(os.path.join(ws, "tracking.jsonl"), "a") as f:
         f.write(json.dumps({"id": jid, "status": status, "note": opt(args, "--note"), "at": datetime.now().isoformat(timespec="seconds"),
                             **{k: known.get(k) for k in ("company", "title", "url")}}, ensure_ascii=False) + "\n")
+    if os.path.isfile(os.path.join(ws, "search.json")):
+        board(args)
     print(f"{jid}: status cleared" if status == "clear" else f"{jid}: {status}")
 
 
@@ -1053,7 +1198,7 @@ main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}h1{font-size:22px;mar
 .bar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.bar input,.bar select{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
 .bar input[type=search]{flex:1;min-width:200px}h2{font-size:16px;margin:26px 0 8px;display:flex;gap:8px;align-items:baseline}h2 small{color:var(--muted);font-weight:400}
 .job{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:0 0 8px}
-.job .top{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap}.job a{color:var(--fg);font-weight:600;text-decoration:none}.job a:hover{text-decoration:underline}
+.job code{overflow-wrap:anywhere}.job .top{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap}.job a{color:var(--fg);font-weight:600;text-decoration:none}.job a:hover{text-decoration:underline}
 .co{color:var(--muted)}.why{margin:6px 0 0}.gaps{margin:4px 0 0;color:var(--stretch)}.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .chip{background:var(--chip);border-radius:999px;padding:1px 9px;font-size:13px;color:var(--muted)}.st{font-weight:600;color:var(--fg)}
 .tier-strong h2{color:var(--strong)}.tier-good h2{color:var(--good)}.tier-stretch h2{color:var(--stretch)}.hide{display:none}
@@ -1064,7 +1209,10 @@ function run(){const t=q.value.toLowerCase(),s=st.value;document.querySelectorAl
 const okT=!t||j.dataset.text.includes(t);const js=j.dataset.status;
 const okS=s==='all'||(s==='open'&&!['applied','interviewing','offer','rejected','not-interested'].includes(js))||js===s;
 j.classList.toggle('hide',!(okT&&okS))});document.querySelectorAll('section').forEach(sec=>{
-const n=sec.querySelectorAll('.job:not(.hide)').length;sec.querySelector('.n').textContent=n;sec.classList.toggle('hide',n===0)})}
+const n=sec.querySelectorAll('.job:not(.hide)').length;sec.querySelector('.n').textContent=n;sec.classList.toggle('hide',n===0)});empty.hidden=!!document.querySelector('.job:not(.hide)')}
+const empty=document.createElement('p');empty.className='sub';
+empty.textContent='No matches in this view. Try Everything or change your search filters.';
+document.querySelector('main').appendChild(empty);
 q.addEventListener('input',run);st.addEventListener('change',run);run();
 """
 
@@ -1072,9 +1220,14 @@ q.addEventListener('input',run);st.addEventListener('change',run);run();
 def board(args):
     ws = workspace(args)
     vs, ss = verdicts(ws), statuses(ws)
+    local = {v["id"]: v for v in read_jsonl(os.path.join(ws, "recommendations.jsonl"))}
+    for i, record in ss.items():
+        local.setdefault(i, dict(record, tier="tracked", why="Tracked locally."))
+    vs = {**local, **vs}
     current = {}
     try:
-        live, have_data = {r["id"]: r for r in rows() if r["id"] in vs}, True
+        found, _ = get_rows(list(vs), partial=True) if vs else ([], [])
+        live, have_data = {r["id"]: r for r in found}, True
     except Fail:
         live, have_data = {}, False
     for i, v in vs.items():
@@ -1082,14 +1235,15 @@ def board(args):
             continue
         r = live.get(i)
         current[i] = {**v, **(_posting_fields(r) if r else {}), "gone": r is None and have_data}
-    order = {t: n for n, t in enumerate(TIERS)}
+    groups = (*TIERS[:3], "tracked")
+    order = {t: n for n, t in enumerate(groups)}
     jobs = sorted(current.values(), key=lambda v: (order[v["tier"]], -(v.get("score") if v.get("score") is not None else 50),
                                                     -(int((v.get("seen") or "0000-00-00").replace("-", "")))))
     m = meta() or {}
     e = html.escape
     sections = []
-    labels = {"strong": "Strong matches", "good": "Good matches", "stretch": "Stretches"}
-    for tier in TIERS[:3]:
+    labels = {"strong": "Strong matches", "good": "Good matches", "stretch": "Stretches", "tracked": "Your tracked jobs"}
+    for tier in groups:
         cards = []
         for v in (j for j in jobs if j["tier"] == tier):
             s = ss.get(v["id"], {}).get("status", "")
@@ -1098,17 +1252,22 @@ def board(args):
                                  f"deadline {v['deadline']}" if v.get("deadline") else None, f"first seen {v['seen']}" if v.get("seen") else None,
                                  "posting gone" if v.get("gone") else None) if x]
             text = " ".join(str(x) for x in (v.get("company"), v.get("title"), v.get("location"), v.get("why"), v.get("gaps"))).lower()
+            job_id = e(v["id"])
             cards.append(
                 f'<div class="job" data-status="{e(s)}" data-text="{e(text)}"><div class="top"><div><a href="{e(v.get("url") or "#")}" target="_blank" rel="noopener">'
                 f'{e(v.get("title") or "")}</a> <span class="co">· {e(v.get("company") or "")}</span></div>'
                 + (f'<span class="chip st">{e(s)}</span>' if s else "") + "</div>"
                 f'<p class="why">{e(v.get("why") or "")}</p>' + (f'<p class="gaps">Gap: {e(v["gaps"])}</p>' if v.get("gaps") else "")
+                + f'<p class="sub">Job ID <code>{job_id}</code></p>'
                 + '<div class="meta">' + "".join(f'<span class="chip">{e(str(c))}</span>' for c in chips) + "</div></div>")
         sections.append(f'<section class="tier-{tier}"><h2>{labels[tier]} <small><span class="n">{len(cards)}</span></small></h2>{"".join(cards)}</section>')
+    hint = ('<p class="sub">Local matches use resume keywords. Check eligibility on the employer’s site. '
+            'To track a job, run <code>python3 jobs.py track JOB_ID applied</code> in your terminal.</p>'
+            if os.path.isfile(os.path.join(ws, "search.json")) else "")
     page = (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f"<title>Job matches</title><style>{BOARD_CSS}</style></head><body><main><h1>Job matches</h1>"
-            f'<p class="sub">{len(jobs)} postings judged worth a look, from the daily-jobs data of {e(m.get("date", "?"))}. '
-            f"Built {datetime.now():%Y-%m-%d %H:%M}.</p>"
+            f'<p class="sub">{len(jobs)} matches and tracked jobs, from the daily-jobs data of {e(m.get("date", "?"))}. '
+            f"Built {datetime.now():%Y-%m-%d %H:%M}.</p>{hint}"
             '<div class="bar"><input id="q" type="search" placeholder="Filter by company, title, place, reason"><select id="st">'
             '<option value="open">Not applied yet</option><option value="all">Everything</option>'
             + "".join(f'<option value="{s}">{s}</option>' for s in STATUSES) + "</select></div>"
@@ -1130,7 +1289,7 @@ def board(args):
     with open(path, "w") as f:
         f.write(page)
     md = [f"# Job matches ({m.get('date', '?')})", ""]
-    for tier in TIERS[:3]:
+    for tier in groups:
         group = [j for j in jobs if j["tier"] == tier]
         if group:
             md += [f"## {labels[tier]} ({len(group)})", ""]
@@ -1146,9 +1305,10 @@ def board(args):
                for r, g in picks]
     with open(os.path.join(ws, "matches.md"), "w") as f:
         f.write("\n".join(md))
-    print(f"Wrote {path} and matches.md ({len(jobs)} judged matches" + (f", {len(picks)} Jev picks" if picks else "") + ")")
+    print(f"Wrote {path} and matches.md ({len(jobs)} matches" + (f", {len(picks)} Jev picks" if picks else "") + ")")
     if flag(args, "--open"):
-        webbrowser.open("file://" + path)
+        from pathlib import Path
+        webbrowser.open(Path(path).resolve().as_uri())
 
 
 def jev_picks(ws, vs, limit=150):
@@ -1540,7 +1700,7 @@ def jev_cmd(args):
         print("Next: python3 jobs.py search --graded --min-eligible 0.5 --min-fit 2 --sort rank")
 
 
-COMMANDS = {"update": update, "status": status, "search": search, "show": show, "check": check, "verdict": verdict, "track": track, "board": board,
+COMMANDS = {"setup": setup, "refresh": personal, "update": update, "status": status, "search": search, "show": show, "check": check, "verdict": verdict, "track": track, "board": board,
             "companies": companies, "scrape": scrape, "find-board": find_board, "jev": jev_cmd}
 
 
@@ -1557,7 +1717,7 @@ def main(argv):
     try:
         ACTIVE_WS = workspace(argv[cmd + 1:] + argv[:cmd])
         COMMANDS[argv[cmd]](argv[cmd + 1:] + argv[:cmd])  # options given before the command still count
-    except Fail as e:
+    except (Fail, OSError, EOFError, http.client.HTTPException) as e:
         print(e, file=sys.stderr)
         return 1
     except KeyboardInterrupt:

@@ -6,8 +6,31 @@ newest is always `releases/latest`). `jobs.py update` downloads it; you can also
 | asset | what |
 |---|---|
 | `meta.json` | date, counts, levels and families, and every company's board status (`ok`, `failed`, `suspicious`) and last full refresh |
-| `jobs.jsonl.gz` | one posting per line (fields below), ~25 MB |
+| `jobs.jsonl.gz` | one posting per line (fields below), ~32 MB |
+| `changes.jsonl.gz` | incremental update from the previous release, when available |
 | `excerpts.bin`, `excerpts.dict` | each posting's eligibility excerpt, compressed one by one; a row's `x: [offset, length]` locates it |
+
+## Incremental updates
+
+Use `python3 jobs.py update` to maintain a local copy. It skips unchanged releases, checks the reconstructed index against a SHA-256 digest and falls back to the full file after a missed release or a bad patch. Use `--force` to start over. To export matching rows from that cache, run `python3 jobs.py search --family software --level intern --all --json`.
+
+For your own importer, read [the latest metadata](https://github.com/Code-Tomato/daily-jobs/releases/latest/download/meta.json) and compare its `tag` to your saved tag. Tags can have a suffix for a second release on the same day. Download assets from `https://github.com/Code-Tomato/daily-jobs/releases/download/<tag>/` so the files all come from the same release.
+
+- Start with `jobs.jsonl.gz`. Key your records by `id`. Store application history separately.
+- If `changes.base` matches your saved tag, download `changes.jsonl.gz`. The first patch (December 16, 2026) has its base in the patch header only. If no compatible patch exists, replace the listings with a fresh snapshot.
+- Process the gzip file as UTF-8 JSON Lines. Verify the header and the final record before saving the new tag. Commit the rows and tag together.
+
+| `op` | Contents |
+|---|---|
+| `header` | `version` (1), `base` (your tag) and `target` (the new tag) |
+| `added`, `changed` | `job` contains the complete current row. Insert or replace by `job.id`. |
+| `removed` | `id` left the snapshot. Keep any personal history attached to it. |
+| `copy` | Unchanged posting fields. Ignore this for a listings-only database that discards `x`. |
+| `end` | Counts by operation and `sha256` of the exact uncompressed target index |
+
+A listing counts as changed if its index fields other than `x` change. Changes to excerpt text alone don't count. An ID can return after an absence, so the added count may differ from the first-seen count.
+
+If you use excerpts, **never reuse old offsets**. [The reference client](../scripts/changes.py) rebuilds the index in target order. Each `copy` starts at zero-based line `start` of the old index and gives the new compressed excerpt `lengths` of consecutive rows. The new offset is the sum of all earlier lengths in the target, including added and changed rows. Fetch the new dictionary and use only excerpts for the new tag.
 
 ## Posting fields
 
@@ -39,10 +62,14 @@ the posting are the authority.
 
 ```python
 import gzip, json, urllib.request
-base = "https://github.com/Code-Tomato/daily-jobs/releases/latest/download"
+releases = "https://github.com/Code-Tomato/daily-jobs/releases"
+with urllib.request.urlopen(f"{releases}/latest/download/meta.json") as resp:
+    tag = json.load(resp)["tag"]
+base = f"{releases}/download/{tag}"
 urllib.request.urlretrieve(f"{base}/jobs.jsonl.gz", "jobs.jsonl.gz")
-rows = [json.loads(l) for l in gzip.open("jobs.jsonl.gz", "rt")]
-interns = [r for r in rows if r.get("level") == "intern" and "TX" in r.get("states", [])]
+with gzip.open("jobs.jsonl.gz", "rt", encoding="utf-8") as lines:
+    rows = map(json.loads, lines)
+    interns = [r for r in rows if r.get("level") == "intern" and "TX" in r.get("states", [])]
 ```
 
 pandas: `pd.read_json("jobs.jsonl.gz", lines=True)`.

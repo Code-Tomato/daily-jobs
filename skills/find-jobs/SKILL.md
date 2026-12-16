@@ -32,6 +32,13 @@ small nonprofits and companies on custom career sites are thin. When the person 
 first with `jobs.py companies "name|name"`; if one is missing, `find-board` and `scrape` can fetch it live, and say in
 your final answer which ones the data doesn't cover.
 
+## Local setup without an agent
+
+For a personal board someone can maintain on their own, run `jobs.py setup --resume PATH` with their search filters.
+Use `jobs.py refresh` on later visits. Both commands fetch daily updates, rank matches locally by keyword overlap
+and write the board without calling a model. Explain the difference between keyword matches and a manual review.
+Keep the person's resume and workspace outside the repository. Use `jobs.py track ID STATUS` to log their updates.
+
 ## 1. Get the data
 
 ```sh
