@@ -49,7 +49,10 @@ Present only when they say something (missing means unknown, false or empty):
 | `remote` | remote, hybrid, onsite | the location and title, then clear sentences in the text |
 | `states` | ["TX", "CA"] | state codes, state names and well-known cities in the location |
 | `family` | software, data, hardware, mechanical, civil, science, healthcare, finance, product, business, sales, design, people, education, trades, engineering (other engineering) | the title (first matching family wins, then broader fallback words), else the category |
-| `student_work` | array of CPT, OPT, STEM OPT or international students | Explicit welcome in the posting. Some employers have additional conditions. |
+| `student_work` | string array | Routes mentioned positively or conditionally. Values include CPT, OPT, pre-completion OPT, post-completion OPT, STEM OPT and international students. A general invitation alone does not establish a specific route. |
+| `student_condition` | string | Short clause from the posting explaining a route. Read the full posting for all requirements. |
+| `student_excluded` | string array | Explicitly excluded routes. The same listing can accept CPT and exclude OPT. |
+| `h1b_history` | object | Matched employer name (`employer`), count of certified H-1B labor condition applications (`cases`) and reporting `period`. No inference of student eligibility, current sponsorship, approved visas or hires. |
 | `visa_sponsorship` | true | Positive language such as “we sponsor visas” or “visa sponsorship may be available”. Confirm the specific position with the employer. |
 | `defense` | true | Known defense-linked employer or matching job title. A mixed employer can offer civilian work. This list is incomplete and separate from clearance. |
 | `no_sponsor` | true | "will not sponsor", "without sponsorship now or in the future", "not eligible for visa sponsorship" |
@@ -97,3 +100,10 @@ text = zlib.decompressobj(-15, zdict=zdict).decompress(urllib.request.urlopen(re
   `suspicious` in `meta.json`.
 - Not covered: Amazon (terms forbid automated extraction), sites behind bot walls (Meta, Tesla, Citadel, IBM...),
   and companies outside both `scripts/companies.json` and `scripts/companies-found.json`.
+
+
+## Interpreting student work and employer history
+
+For `--student-status`, a positive route with a matched condition is `conditional`. Other positive matches are `accepted`. Without a positive route, a detected exclusion, citizenship requirement or clearance requirement is `restricted`. Everything else is `unknown`. Each category describes text matches. Confirm eligibility with the employer. A prohibition on sponsorship does not by itself exclude practical training.
+
+Employer history uses the [Department of Labor disclosure files](https://www.dol.gov/agencies/eta/foreign-labor/performance) for FY2026. The importer keeps the last reported disposition for each case number across the four quarterly files, then counts certified H-1B cases only. Name matching ignores capitalization, commas, periods and common legal suffixes. It skips short names and ambiguous matches. This can miss subsidiaries and can conflate employers with identical names. Check the legal employer before relying on a match. The data is a fixed annual snapshot.

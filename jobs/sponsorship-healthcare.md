@@ -6,4 +6,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
-| Integrated Resources INC | [Occupational Therapist](https://jobs.smartrecruiters.com/IntegratedResourcesINC/81502377-occupational-therapist) | Edison, NJ, us |  | 2026-11-05 | visa sponsorship possible |
+| Integrated Resources INC | [Occupational Therapist](https://jobs.smartrecruiters.com/IntegratedResourcesINC/81502377-occupational-therapist) | Edison, NJ, us |  | 2026-11-05 | FY2026 H-1B LCAs (8), visa sponsorship possible |

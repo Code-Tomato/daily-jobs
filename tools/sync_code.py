@@ -7,7 +7,7 @@ Usage: python3 tools/sync_code.py [--from DIR] [--check]
 What is copied, into skills/find-jobs/scripts/:
   ats.py, probe.py, detect_ats.py, adapters/*.py   verbatim
   companies.json                                    companies.json + companies.d/*.json merged, one board per line,
-                                                    minus EXCLUDED_ATS, without the private "store_only" flag
+                                                    minus EXCLUDED_ATS, without private flags or discovery notes
   companies-found.json                              wide/boards.json (discover.py's boards), same shape
 Nothing is copied when a file trips the leak scan (home paths, e-mail addresses, API keys, private keys, and the
 words listed in ~/.config/daily-jobs/private-words, which stays off the repo); the findings are printed, exit code 2.
@@ -18,7 +18,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DEST = os.path.join(HERE, "..", "skills", "find-jobs", "scripts")
 CODE = ["ats.py", "probe.py", "detect_ats.py"]
 EXCLUDED_ATS = {"amazon", "neogov"}  # amazon.jobs terms forbid automated extraction; NEOGOV's robots.txt admits only search engines
-DROP_KEYS = {"store_only", "wide"}
+DROP_KEYS = {"store_only", "wide", "source"}  # free-form discovery notes can contain personal details
 
 LEAKS = [
     (r"/home/[a-z]", "home path"), (r"/Users/[A-Za-z]", "home path"), (r"[\w.+-]+@(?:gmail|utexas|icloud|yahoo|outlook|hotmail)\.\w+", "e-mail"),

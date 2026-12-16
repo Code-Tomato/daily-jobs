@@ -91,10 +91,11 @@ A few companies post dozens of near-identical roles (TikTok, ByteDance, big bank
 one and give its siblings the same verdict. Use `--no-defense` to hide flagged employers and titles, or `--defense` to focus on them.
 The flag is incomplete. Review mixed employers and specific roles against the person's preferences.
 
-For international students, start with `--international-student` for explicit welcomes, then run a separate
-`--sponsors` search for possible visa sponsorship. Report the two groups separately. A posting can accept CPT or OPT
-and decline sponsorship. Check for conditions in the posting. Use `--needs-sponsorship` to broaden the search to
-unknowns, and never imply that missing information means eligibility.
+For international students, start with `--international-student`. Use `--cpt`, `--opt` or `--stem-opt` to look for a specific route.
+Read `student_condition` and `student_excluded` and explain any degree, date or authorization limits.
+Use `--student-status accepted|conditional|restricted|unknown` for a single category. Report possible current sponsorship
+(`--sponsors`) separately. Broaden to `--sponsor-history --student-status unknown --needs-sponsorship` for leads based
+on prior H-1B filings. This is an employer name match only. Never imply that a past filing or missing information establishes eligibility.
 
 Save each search command under "Searches" in `profile.md` as soon as it works; later runs reuse them.
 

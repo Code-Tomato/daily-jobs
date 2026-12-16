@@ -24,6 +24,9 @@ All of these are heuristics over free text. They are right most of the time and 
 the final call: read the posting (or its excerpt) before telling someone they qualify.
 """
 import re
+import json
+from pathlib import Path
+from functools import lru_cache
 from datetime import date
 
 # --- text helpers -----------------------------------------------------------------------------------------------------
@@ -285,6 +288,7 @@ _WELCOME = re.compile(
 _SPONSORS = re.compile(
     r"\b(?:we (?:do |can |will |also )?(?:offer|provide|support) (?:employment[- ]based |work |h-?1b )?visa sponsorship"
     r"|we (?:do |can |will |also )?sponsor (?:work |employment |h-?1b )?visas?"
+    r"|(?:we are|we're) happy to sponsor international candidates"
     r"|(?:visa|h-?1b) sponsorship\s*:?\s*(?:is |may be |can be |will be )?(?:available|provided|offered|yes))\b"
     r"(?!\s*[:–-]?\s*(?:no\b|only outside|outside|except|excluding|for non[- ]us))", re.I)
 _NEGATIVE = re.compile(r"\b(?:no|not|cannot|can't|unable to|without|won't|never|don't|doesn't|isn't|aren't|ineligible|excluding)\b", re.I)
@@ -304,23 +308,84 @@ _DEFENSE = re.compile(
 _DEFENSE_TITLE = re.compile(r"\b(?:department of defense|dod|defense (?:tech|programs?|systems?|sector)|aerospace (?:and|&) defense)\b", re.I)
 
 
+# Match only affirmative clauses, never a bare acronym. Keep the matched condition
+# short and attached to the posting so a client can show why it was selected.
+_STUDENT_ROUTES = re.compile(
+    r"\b(?:F-?1 students are eligible if they are using (?:curricular practical training|CPT)"
+    r"|including (?:eligible )?F-?1 students (?:using (?:CPT, )?OPT(?: or STEM(?: OPT)?)?"
+    r"|who obtain appropriate CPT or OPT authorization,? may be considered)"
+    r"|applicants should use CPT(?: and must submit official verification of eligibility within \d+ days)?"
+    r"|(?:students on an? F-?1 visa with )?CPT(?: work authorization)? (?:may|can) be accommodated"
+    r"|F-?1 visa on CPT accepted only for master'?s-level students"
+    r"|authorized to work through F-?1 curricular practical training \(CPT\) approved by their school"
+    r"|work authorization \(including approved CPT"
+    r"|(?:including through|international students authorized to work under|F-?1 student visa with) CPT or OPT"
+    r"|(?:ability to use|can support H-?1B transfers and|consider those on a temporary visa, such as an) OPT"
+    r"|eligible to work in the U[.]S[.] under optional practical training"
+    r"|may be eligible to work in the U[.]S[.] during the OPT"
+    r"|(?:able to obtain CPT \(curricular practical training\) approval|offer competitive pay and support CPT)"
+    r"|(?:happy to )?sponsor international candidates \(e[.]g[.],? STEM OPT, OPT"
+    r"|international students: eligible if enrolled at an [^.]{1,65} and authorized to work in the United States"
+    r"|international students must have all visas and employment authorizations before the start of the internship"
+    r"|for F visa students accepted [^.]{1,60}, CPT work authorization issued through .{1,95}? or OPT"
+    r"|ability to obtain J-1/F-1 visa)\b", re.I)
+_DENIED = re.compile(
+    r"\b(?:not eligible for|ineligible for|do not accept|does not accept|not considering|unable to (?:accept|support|consider)"
+    r"|not available to individuals working under|do(?:es)? not (?:participate in|support)) (?:F-?1 )?"
+    r"(?P<denied>" + _STUDENTS + r")\b|\b(?P<subject>" + _STUDENTS + r")\b"
+    r"(?: (?:applicants|holders|students|candidates))? (?:are |is )?(?:not (?:eligible|accepted|allowed|supported)|ineligible)\b", re.I)
+_MS_EXCEPTION = re.compile(r"or be an MS student with work authorization \(F-?1 Visa on CPT accepted only for masters-level students\)", re.I)
+
+
+def student_terms(s):
+    for term in re.findall(_STUDENT, s, re.I):
+        t = term.lower()
+        if t.startswith("international"):
+            yield "international students"
+        elif t.startswith("stem"):
+            yield "STEM OPT"
+        elif t in ("cpt", "curricular practical training"):
+            yield "CPT"
+        elif t.startswith("pre-"):
+            yield "pre-completion OPT"
+        elif t.startswith("post-"):
+            yield "post-completion OPT"
+        else:
+            yield "OPT"
+
+
+@lru_cache(maxsize=1)
+def sponsor_history():
+    path = Path(__file__).with_name("h1b-fy2026.json")
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
 def access(row, known):
     """Fields recomputed even on cached postings. An absent flag means unknown."""
     out = {}
     if (row.get("company") in {"Orbis", "Integrate"} or _DEFENSE.search(row.get("company") or "")
             or _DEFENSE_TITLE.search(row.get("title") or "")):
         out["defense"] = True
-    if known.get("citizen") or known.get("clearance"):
-        return out
+    history = sponsor_history().get(row.get("company"))
+    if history:
+        out["h1b_history"] = {"employer": history[0], "cases": history[1], "period": "FY2026"}
     raw = "\n".join(filter(None, (row.get("basic"), row.get("preferred"), row.get("description"))))
     low = raw.lower()
-    student = "cpt" in low or "OPT" in raw or "international student" in low or "practical training" in low
+    student = "cpt" in low or "OPT" in raw or "international student" in low or "practical training" in low or "f-1 visa" in low
     sponsor = "sponsor" in low and ("visa" in low or "h1b" in low or "h-1b" in low)
     if not (student or sponsor):
         return out
     text = re.sub(r"\s+", " ", raw.replace("’", "'"))
+    exception = bool(known.get("citizen") and _MS_EXCEPTION.search(text) and not known.get("clearance"))
+    blocked = known.get("clearance") or (known.get("citizen") and not exception)
+    if exception:
+        out["citizen"] = False  # explicitly has an alternative route
     def positive(m):
-        prefix = re.split(r"[.!?;:]", text[max(0, m.start()-60):m.start()])[-1]
+        prefix = re.split(r"[.!?;:]", text[max(0, m.start()-75):m.start()])[-1]
+        if prefix.lower().endswith(", or who will be ") and m[0].lower().startswith("authorized to work through"):
+            prefix = ""
+        if prefix.endswith("(") and re.match(r"students on an? F-?1 visa with CPT", m[0], re.I):
+            prefix = ""
         return not _NEGATIVE.search(prefix) and not re.match(r"\s*(?:\?|only for non-US)", text[m.end():], re.I)
     if sponsor:
         if re.search(r"\b(?:visa sponsorship (?:and relocation )?is unavailable|visa sponsorship available\s*:?\s*no\b|"
@@ -331,33 +396,52 @@ def access(row, known):
             return positive(m) and not re.match(
                 r"\s*(?:transfers?\b|(?:for |in |to |only in |only for )(?:transfers? only|germany|the uk|canada|"
                 r"europe|london|australia|full.time positions|full.time roles)|\(transfers? only)", tail, re.I)
-        if not (known.get("no_sponsor") or out.get("no_sponsor")) and any(sponsor_offer(m) for m in _SPONSORS.finditer(text)):
+        if not (blocked or known.get("no_sponsor") or out.get("no_sponsor")) and any(sponsor_offer(m) for m in _SPONSORS.finditer(text)):
             out["visa_sponsorship"] = True
     if student:
         accepted = set()
+        denied = {t for m in _DENIED.finditer(text) for t in student_terms(m["denied"] or m["subject"])}
+        if denied:
+            out["student_excluded"] = sorted(denied)
+        if blocked:
+            return out
         for m in _WELCOME.finditer(text):
             if not positive(m) or re.match(r"[- ]out\b| (?:codes?|coding|billing|certification)\b", text[m.end():], re.I):
                 continue
             if m["before"] and m["before"].lower().startswith("international student") and "support" in m[0].lower():
                 continue
-            for term in re.findall(_STUDENT, m["before"] or m["after"], re.I):
-                if term.lower().startswith("international"):
-                    accepted.add("international students")
-                elif term.lower().startswith("stem"):
-                    accepted.add("STEM OPT")
-                elif term.lower() in ("cpt", "curricular practical training"):
-                    accepted.add("CPT")
-                else:
-                    accepted.add("OPT")
+            accepted.update(student_terms(m["before"] or m["after"]))
+        for m in _STUDENT_ROUTES.finditer(text):
+            if not positive(m) or re.match(r" (?:not|are not|is not|will not)\b", text[m.end():], re.I):
+                continue
+            terms = set(student_terms(m[0])) or {"international students"}
+            accepted.update(terms)
+            out["student_condition"] = m[0].rstrip(",") + (")" if m[0].count("(") > m[0].count(")") else "")
+        accepted -= denied
+        if "OPT" in denied:
+            accepted -= {"pre-completion OPT", "post-completion OPT"}
         if accepted:
             out["student_work"] = sorted(accepted)
+        else:
+            out.pop("student_condition", None)
     return out
+
+
+def student_status(r):
+    if r.get("student_work"):
+        return "conditional" if r.get("student_condition") else "accepted"
+    return "restricted" if r.get("student_excluded") or r.get("citizen") or r.get("clearance") else "unknown"
 
 
 def access_labels(r):
     labels = ["defense-linked"] if r.get("defense") else []
     if r.get("student_work"):
-        labels.append("welcomes " + " / ".join(r["student_work"]))
+        labels.append(("conditional " if r.get("student_condition") else "welcomes ") + " / ".join(r["student_work"]))
+    if r.get("student_excluded"):
+        labels.append("excludes " + " / ".join(r["student_excluded"]))
+    if r.get("h1b_history"):
+        history = r["h1b_history"]
+        labels.append(f"{history['period']} H-1B LCAs ({history['cases']:,})")
     if r.get("visa_sponsorship"):
         labels.append("visa sponsorship possible")
     return labels

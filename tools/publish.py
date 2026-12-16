@@ -234,11 +234,16 @@ def export(store, out, workers=4):
 
 LISTS = [  # (file, title, blurb, predicate)
     ("international-students", "International students and practical training",
-     "Postings explicitly welcoming international students, CPT or OPT. Check dates, degree requirements and future sponsorship separately.",
+     "Includes conditional routes for students. Read each condition and confirm timing, degree and future sponsorship. H-1B history is a name match to past filings.",
      lambda r: bool(r.get("student_work"))),
     ("sponsorship", "Early careers with possible visa sponsorship",
      "Internships, entry-level and new grad roles with positive sponsorship language. Confirm terms with the employer.",
      lambda r: bool(r.get("visa_sponsorship")) and r.get("level") in ("intern", "entry", "new-grad")),
+    ("sponsor-history", "Early careers at employers with H-1B filing history",
+     "Employer name matches a certified US Department of Labor H-1B labor condition application from FY2026. "
+     "These are leads only. The posting may have other restrictions. Verify the hiring entity and terms.",
+     lambda r: r.get("h1b_history") and r.get("level") in ("intern", "entry", "new-grad")
+     and not any(r.get(k) for k in ("citizen", "clearance", "no_sponsor", "student_excluded"))),
     ("internships", "Internships and co-ops", "Every open internship, co-op and apprenticeship in the data, newest first.",
      lambda r: r.get("level") == "intern"),
     ("new-grad", "New grad and entry level", "New grad programs, rotational programs and entry-level roles (titled junior, associate, "
@@ -255,7 +260,9 @@ def _cell(s):
 
 
 def _md_row(r):
-    flags = signals.access_labels(r)
+    flags = [_cell(label) for label in signals.access_labels(r)]
+    if r.get("student_condition"):
+        flags.append(_cell(r["student_condition"]))
     if r.get("no_sponsor"):
         flags.append("no visa sponsorship")
     if r.get("citizen"):

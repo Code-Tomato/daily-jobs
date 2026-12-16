@@ -6,6 +6,7 @@ import fcntl, glob, json, os, re, signal, socket, sys, threading, time, urllib.p
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from html import unescape
+from email.utils import parsedate_to_datetime
 
 UA = {"User-Agent": "Mozilla/5.0", "Accept": "application/json", "Content-Type": "application/json"}
 
@@ -85,23 +86,88 @@ def is_us(location):
         return True
     return any(re.search(rf"\b{s}\b", location) for s in _US_STATES)  # ponytail: a US town not in the lists is the false-negative risk
 
+def retry_after(value):
+    """Seconds to wait for either HTTP Retry-After format."""
+    if value and value.strip().isdigit():
+        return int(value.strip())
+    if value:
+        try:
+            return max(0, (parsedate_to_datetime(value) - datetime.now(timezone.utc)).total_seconds())
+        except (TypeError, ValueError, OverflowError):
+            pass
+    return 0
+
+
+WORKDAY_INTERVAL = 0.4
+
+
+def workday_slot(cluster, cooldown=None, success=False):
+    """Space list, detail and retry starts across threads and scanner processes on one Workday cluster."""
+    cache = os.path.join(os.environ.get("XDG_CACHE_HOME") or os.path.expanduser("~/.cache"), "daily-jobs", "pace")
+    os.makedirs(cache, mode=0o700, exist_ok=True)
+    path = os.path.join(cache, cluster)
+    while True:
+        with open(path, "a+") as f:
+            fcntl.flock(f, fcntl.LOCK_EX)
+            f.seek(0)
+            try:
+                next_at, failures = json.load(f)
+            except (ValueError, TypeError):
+                next_at, failures = 0, 0
+            now = time.time()
+            wait = next_at - now
+            if success and (not failures or next_at > now + WORKDAY_INTERVAL):
+                return  # a late success must not cancel another worker's cooldown
+            if cooldown is not None or success or wait <= 0:
+                if cooldown is not None:
+                    failures += 1
+                    if failures >= 3:
+                        cooldown = max(cooldown, 900)  # pause this cluster, leave other boards running
+                    next_at = max(next_at, now + cooldown)
+                elif success:
+                    failures = 0
+                else:
+                    next_at = now + WORKDAY_INTERVAL
+                f.seek(0)
+                f.truncate()
+                json.dump([next_at, failures], f)
+                return
+        if wait > 300 or failures >= 3:
+            raise RuntimeError(f"Workday HTTP 429 cooldown on {cluster}, retry in {int(wait)+1}s")
+        time.sleep(wait)  # release the lock, then check for a newer server cooldown
+
+
 def get_text(url, data=None, headers=None, opener=None):
     """GET (or POST `data`: dict -> JSON body, str/bytes -> raw) with retries; returns the body as str.
     `headers` are merged over UA; `opener` (urllib OpenerDirector) lets an adapter reuse cookies."""
     body = None if data is None else (json.dumps(data).encode() if isinstance(data, (dict, list)) else data if isinstance(data, bytes) else str(data).encode())
     req = urllib.request.Request(url, data=body, headers={**UA, **(headers or {})})
     open_ = opener.open if opener else urllib.request.urlopen
+    match = re.search(r"(?:^|\.)(wd\d+\.myworkdayjobs\.com|myworkdaysite\.com)$", req.host.lower())
+    cluster = match.group(1) if match else None
     for attempt in range(5):
+        if cluster:
+            workday_slot(cluster)
         try:
             with open_(req, timeout=60) as r:
-                return r.read().decode("utf-8", "replace")
+                data = r.read().decode("utf-8", "replace")
+                if cluster:
+                    workday_slot(cluster, success=True)
+                return data
         except urllib.error.HTTPError as e:
-            if e.code not in (429, 500, 502, 503, 504) or attempt == 4:
+            if e.code == 429:
+                backoff = 10 * (2 ** attempt if cluster else attempt + 1)
+                delay = max(backoff, retry_after(e.headers.get("Retry-After") if e.headers else None))
+                if cluster:
+                    workday_slot(cluster, cooldown=delay)
+                if attempt == 4 or delay > 300:
+                    raise  # retain the previous snapshot during long cooldowns
+                if not cluster:
+                    time.sleep(delay)
+            elif e.code in (500, 502, 503, 504) and attempt < 4:
+                time.sleep(2 ** attempt)
+            else:
                 raise
-            wait = e.headers.get("Retry-After") if e.code == 429 and e.headers else None
-            if wait and wait.isdigit() and int(wait) > 300:
-                raise  # a block for hours (a spent daily quota): waiting here helps nothing
-            time.sleep(10 * (attempt + 1) if e.code == 429 else 2 ** attempt)
         except Exception:
             if attempt == 4:
                 raise
@@ -258,13 +324,12 @@ def workday(cfg, known=()):
                 raise
             print(f"{cfg['company']}: removed posting {jid(p)} (404)", file=sys.stderr)
             return None
-        time.sleep(0.5)
         if not info.get("jobDescription"):  # one blank posting must not fail the whole board
             print(f"{cfg['company']}: skipped {jid(p)} (no job description)", file=sys.stderr)
             return None
         return row(cfg, "workday", jid(p), info.get("title") or p["title"], info.get("location") or p.get("locationsText"), "",
                    posted(p), info.get("externalUrl") or f"https://{cfg['host']}/{cfg['site']}{p['externalPath']}", strip(info.get("jobDescription")))
-    return detail_map(cfg, known, items, jid, one, workers=2)  # ponytail: Workday 429s above ~4 req/s
+    return detail_map(cfg, known, items, jid, one, workers=2)  # get_text coordinates all workers on this cluster
 
 def lock():
     """One pipeline run at a time: overlapping daily/fetch/grade runs overwrite each other's jobs.jsonl and graded.jsonl.

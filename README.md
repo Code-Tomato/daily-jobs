@@ -6,16 +6,24 @@ Search US jobs from employer career sites, refreshed daily. Browse the lists, bu
 
 ## International students
 
-**[Openings that welcome international students, CPT or OPT](jobs/international-students.md)** · **[Early-career openings with possible visa sponsorship](jobs/sponsorship.md)**
+Start with **[student work options](jobs/international-students.md)**. These postings describe routes for international students, including conditional offers. Check the listed conditions for timing, degree requirements and school approval. A role may accept CPT while excluding OPT or future sponsorship.
 
-These lists use statements in individual job postings. An internship can welcome CPT or OPT and still rule out future sponsorship. Check the full posting for conditions such as degree, start date and program length. If an employer says nothing, the answer is unknown.
+For longer-term options, check **[possible visa sponsorship](jobs/sponsorship.md)**. For a wider search, browse **[early-career jobs at past H-1B filers](jobs/sponsor-history.md)**. That list uses employer name matches in [FY2026 Department of Labor data](https://www.dol.gov/agencies/eta/foreign-labor/performance) and skips detected restrictions. A past filing cannot establish eligibility for a specific posting. [See how matching works](skills/find-jobs/references/data.md#interpreting-student-work-and-employer-history).
 
-From the scripts folder below, try these searches after `python3 jobs.py update`. The same filters work with `setup`.
+Run `git pull --ff-only` in the clone to pick up new filters. From `skills/find-jobs/scripts`, try these searches. The filters also work with `setup`.
 
 ```sh
-python3 jobs.py search --international-student --all
+python3 jobs.py update
+python3 jobs.py search --international-student --level intern,new-grad,entry
+python3 jobs.py search --cpt --level intern --no-defense
+python3 jobs.py search --opt --level new-grad,entry
+python3 jobs.py search --stem-opt
+python3 jobs.py search --student-status conditional
 python3 jobs.py search --sponsors --level intern,new-grad,entry --no-clearance
+python3 jobs.py search --sponsor-history --student-status unknown --needs-sponsorship --level intern,new-grad,entry
 ```
+
+Choose one of `accepted`, `conditional`, `restricted` or `unknown` for `--student-status`. The labels describe what the parser found. Verify the actual terms, especially when the posting is silent. The OPT search includes pre- and post-completion OPT. STEM OPT requires its own explicit mention.
 
 Jobs labeled **defense-linked** have an employer with defense programs or a title that explicitly indicates defense work. Mixed employers can have civilian roles. Use `--no-defense` to hide flagged listings or `--defense` to see only those listings. The list of employers is incomplete. A security clearance is a separate flag.
 
@@ -68,10 +76,11 @@ The script applies your filters and compares resume keywords to titles and depar
 ## Today's listings
 
 <!-- stats -->
-**663,256 US job postings from 20,626 companies**, updated 2026-12-16 (15,084 first seen that day).
+**663,260 US job postings from 20,627 companies**, updated 2026-12-16 (15,088 first seen that day).
 
-- [International students and practical training](jobs/international-students.md): 78 open, 8 new this week
-- [Early careers with possible visa sponsorship](jobs/sponsorship.md): 44 open, 8 new this week
+- [International students and practical training](jobs/international-students.md): 182 open, 20 new this week
+- [Early careers with possible visa sponsorship](jobs/sponsorship.md): 45 open, 8 new this week
+- [Early careers at employers with H-1B filing history](jobs/sponsor-history.md): 11,288 open, 1,181 new this week
 - [Internships and co-ops](jobs/internships.md): 17,333 open, 1,367 new this week
 - [New grad and entry level](jobs/new-grad.md): 52,573 open, 5,060 new this week
 
@@ -94,12 +103,12 @@ The script applies your filters and compares resume keywords to titles and depar
 | HR, legal and policy | 14,274 |
 | Other engineering | 9,823 |
 | Education | 9,092 |
-| Science and research | 7,892 |
+| Science and research | 7,896 |
 | Design and creative | 5,186 |
 
 </details>
 
-1,187 companies are a curated list; 19,439 more were found on the job-board systems with open APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, BambooHR and others) and are checked daily (25 failed on their last check).
+1,188 companies are a curated list; 19,439 more were found on the job-board systems with open APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, BambooHR and others) and are checked daily (25 failed on their last check).
 
 <details><summary>Boards with failed or unusual results (older listings kept)</summary>
 

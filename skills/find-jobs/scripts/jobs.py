@@ -33,7 +33,8 @@ Search filters (all optional, combined with AND; REGEX is case-insensitive; repe
   --max-years N (stated minimum experience; postings that state none pass)   --degree hs|associate|bs|ms|phd (the person's
   highest; postings that require more are dropped)   --term "summer 2027" (season and/or year; postings that state
   no term pass unless --strict-term)
-  --international-student (explicit welcome for international students, CPT or OPT)   --sponsors (positive visa sponsorship language)
+  --international-student (positive or conditional language)   --cpt   --opt   --stem-opt
+  --student-status accepted|conditional|restricted|unknown   --sponsor-history (past H-1B filings)   --sponsors (positive visa sponsorship language)
   --no-defense (hide flagged employers and roles)   --defense (only flagged employers and roles)
   --needs-sponsorship (drop no-sponsorship and citizens-only postings)   --no-citizen-only   --no-clearance
   --min-pay N (yearly; hourly x 2,080; a range passes when its top reaches N; postings without pay pass unless --has-pay)   --since DATE|Nd (first seen)   --posted-since DATE|Nd
@@ -81,7 +82,7 @@ def flag(args, name):
     return name in args
 
 
-ACCESS_FLAGS = {"--international-student", "--sponsors", "--no-defense", "--defense"}
+ACCESS_FLAGS = {"--cpt", "--opt", "--stem-opt", "--sponsor-history", "--international-student", "--sponsors", "--no-defense", "--defense"}
 BOOL_FLAGS = ACCESS_FLAGS | {"--help", "-h", "--include-expired", "--no-staffing", "--full", "--with-excerpts", "--force", "--count", "--json", "--ids-only", "--all", "--remote", "--or-remote", "--strict-term", "--needs-sponsorship",
               "--no-citizen-only", "--no-clearance", "--no-staffing", "--has-pay", "--unjudged", "--open", "--keep-non-us", "--graded", "--ungraded",
               "--check", "--yes"}
@@ -100,7 +101,7 @@ def positional(args):
     return out
 
 
-SEARCH_FLAGS = ACCESS_FLAGS | {"--title", "--not-title", "--company", "--not-company", "--category", "--location", "--state", "--level", "--family",
+SEARCH_FLAGS = ACCESS_FLAGS | {"--student-status", "--title", "--not-title", "--company", "--not-company", "--category", "--location", "--state", "--level", "--family",
                 "--or-title", "--place", "--max-years", "--degree", "--term", "--min-pay", "--since", "--posted-since", "--ids", "--min-fit",
                 "--min-eligible", "--workspace", "--or-remote", "--remote", "--strict-term", "--needs-sponsorship", "--no-citizen-only",
                 "--no-clearance", "--no-staffing", "--has-pay", "--include-expired", "--unjudged", "--graded", "--ungraded", "--limit", "--all", "--sort",
@@ -575,6 +576,17 @@ def build_filters(args, ws):
         f.append(("term", lambda r: _term_ok(want, _season_year(r["term"])) if r.get("term") else not strict))
     if flag(args, "--international-student"):
         f.append(("international-student", lambda r: bool(r.get("student_work"))))
+    for option, terms in (("--cpt", {"CPT"}), ("--opt", {"OPT", "pre-completion OPT", "post-completion OPT"}),
+                          ("--stem-opt", {"STEM OPT"})):
+        if flag(args, option):
+            f.append((option[2:], lambda r, terms=terms: not terms.isdisjoint(r.get("student_work") or ())))
+    if flag(args, "--student-status"):
+        status = opt(args, "--student-status")
+        if status not in ("accepted", "conditional", "restricted", "unknown"):
+            raise Fail("--student-status takes accepted, conditional, restricted or unknown")
+        f.append(("student-status", lambda r: signals.student_status(r) == status))
+    if flag(args, "--sponsor-history"):
+        f.append(("sponsor-history", lambda r: bool(r.get("h1b_history"))))
     if flag(args, "--sponsors"):
         f.append(("sponsors", lambda r: bool(r.get("visa_sponsorship"))))
     if flag(args, "--no-defense") and flag(args, "--defense"):
@@ -665,6 +677,8 @@ def remote_states(r):
 
 def flags_of(r):
     out = signals.access_labels(r)
+    if r.get("student_condition"):
+        out.append(r["student_condition"])
     if r.get("no_sponsor"):
         out.append("no-sponsorship")
     if r.get("citizen"):
@@ -1032,7 +1046,7 @@ def check(args):
 
 def _posting_fields(r):
     return {k: r.get(k) for k in ("company", "title", "location", "url", "posted", "seen", "level", "pay", "term", "deadline", "remote",
-                                     "student_work", "visa_sponsorship", "defense", "no_sponsor", "citizen", "clearance")}
+                                     "student_work", "student_condition", "student_excluded", "h1b_history", "visa_sponsorship", "defense", "no_sponsor", "citizen", "clearance")}
 
 
 def verdict(args):
