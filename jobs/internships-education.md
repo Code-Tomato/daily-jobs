@@ -1,11 +1,14 @@
 # Internships and co-ops: Education
 
-72 open, newest first (by the date the scraper first saw them), updated 2026-12-15.
+75 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Middle Tennessee School of Anesthesia | [Admissions Department Intern](https://mtsa.bamboohr.com/careers/69) | Madison, Tennessee, United States |  | 2026-12-16 |  |
+| Olympus Property | [Spring 2027 High School Internship: Make Ready/Maintenance Technician - Phoenix, Arizona](https://job-boards.greenhouse.io/olympusproperty/jobs/8236465003) · Spring 2027 | Phoenix, AZ |  | 2026-12-16 |  |
+| The Wonderful Company | [Wonderful Education Internship, High School Success](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167315278-wonderful-education-internship-high-school-success) | Shafter, CA, us | $19/hour | 2026-12-16 | clearance |
 | One Acadiana, Inc. | [Intern, Business & Education Connections](https://oneacadiana.bamboohr.com/careers/30) | Lafayette, Louisiana, United States | $10/hour | 2026-12-15 |  |
 | The Wonderful Company | [Wonderful Education Internship, High School Success](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167042833-wonderful-education-internship-high-school-success) | Shafter, CA, us | $19/hour | 2026-12-15 | clearance |
 | The Wonderful Company | [Wonderful Education Internship, Preschool](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167031599-wonderful-education-internship-preschool) | Lost Hills, CA, us | $19/hour | 2026-12-15 |  |

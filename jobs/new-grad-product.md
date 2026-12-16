@@ -1,11 +1,18 @@
 # New grad and entry level: Product, program and project management
 
-272 open, newest first (by the date the scraper first saw them), updated 2026-12-15.
+277 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of New York | [BUREAU OF BRIDGES-Associate Project Manager III](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017477066-bureau-of-bridges-associate-project-manager-iii) | New York City, NY, us |  | 2026-12-16 |  |
+| City of New York | [Bureau of Bridges-Associate Project Manager III](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017477046-bureau-of-bridges-associate-project-manager-iii) | New York City, NY, us |  | 2026-12-16 |  |
+| City of New York | [BOB-Associate Project Manager III](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017476944-bob-associate-project-manager-iii) | New York City, NY, us |  | 2026-12-16 |  |
+| Google | [Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Comp](https://www.google.com/about/careers/applications/jobs/results/132824583739712198) | Moncks Corner, SC, USA | $116,000 to $165,000 | 2026-12-16 |  |
+| Cook Systems | [Digital Product Owner III](https://job-boards.greenhouse.io/cooksys/jobs/5511227008) | San Antonio, Texas |  | 2026-12-16 |  |
+| DH Pace | [Project Manager - Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5511909008) | Dallas TX |  | 2026-12-16 |  |
+| Pacific Health Group | [Enhanced Care Management Program Manager](https://apply.workable.com/j/B19228E682) | El Dorado County, California, United States | $85,000 to $90,000 | 2026-12-16 |  |
 | City of New York | [BUREAU OF BRIDGES-Associate Project Manager III](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017447896-bureau-of-bridges-associate-project-manager-iii) | New York City, NY, us |  | 2026-12-15 |  |
 | City of New York | [BOB-Associate Project Manager III](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017447821-bob-associate-project-manager-iii) | New York City, NY, us |  | 2026-12-15 |  |
 | Google | [Technical Program Manager I, Data Center, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/93211091051389638) | Atlanta, GA, USA | $116,000 to $165,000 | 2026-12-15 |  |
@@ -58,7 +65,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Telnyx | [Associate Technical Project Manager](https://job-boards.greenhouse.io/telnyx54/jobs/8040550003) | Remote |  | 2026-11-24 |  |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017021796-project-manager) | New York City, NY, us |  | 2026-11-21 |  |
 | DH Pace | [Entry level Project Manager](https://job-boards.greenhouse.io/dhpace/jobs/5490676008) | Olathe KS |  | 2026-11-21 |  |
-| DH Pace | [Project Manager - Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5490609008) | Dallas TX |  | 2026-11-21 |  |
 | Kikoff | [Associate Program Manager, Customer Experience](https://job-boards.greenhouse.io/kikoff/jobs/4517998009) | San Francisco | $103,000 to $155,000 | 2026-11-21 |  |
 | myKaarma | [Associate Product Manager, Payments](https://ats.rippling.com/mykaarma/jobs/85e4538a-7178-41e0-9a03-8a9f1630ddc5) | Long Beach, CA |  | 2026-11-21 | no visa sponsorship |
 | Onbe | [Associate Product Manager](https://job-boards.greenhouse.io/onbe/jobs/4731257006) | Plano, Texas, United States (hybrid) |  | 2026-11-21 |  |
@@ -98,7 +104,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Honda | [Technical Project Manager](https://careers.honda.com/us/en/job/13329) | Raymond, Ohio, United States |  | 2026-11-10 |  |
 | JPMorgan Chase | [Project Management Associate I](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807257) | Columbus, OH, United States |  | 2026-11-09 |  |
 | J.C. Cannistraro LLC | [Assistant Project Manager](https://cannistraro.bamboohr.com/careers/679) | Waltham, Massachusetts, United States |  | 2026-11-09 |  |
-| Pacific Health Group | [Enhanced Care Management Program Manager](https://apply.workable.com/j/AE8FFD20CE) | Nevada County, California, United States | $80,000 to $85,000 | 2026-11-07 |  |
+| Pacific Health Group | [Enhanced Care Management Program Manager](https://apply.workable.com/j/AE8FFD20CE) | Nevada County, California, United States | $85,000 to $90,000 | 2026-11-07 |  |
 | City of New York | [Project Manager, Flood Risk](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016686021-project-manager-flood-risk) | New York City, NY, us |  | 2026-11-06 |  |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016685566-project-manager) | New York City, NY, us |  | 2026-11-06 |  |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016685556-project-manager) | New York City, NY, us |  | 2026-11-06 |  |
@@ -169,7 +175,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | AmeriPharma | [Product Manager I (On-site in Laguna Hills, CA)](https://ameripharma.bamboohr.com/careers/817) | Laguna Hills, California, United States |  | 2026-11-04 |  |
 | Garner Health | [Product Manager II](https://job-boards.greenhouse.io/garnerhealth/jobs/6200765004) | New York City, New York | $143,000 to $170,000 | 2026-11-04 | no visa sponsorship |
 | AECOM | [Entry-Level Deputy Project Managers - Hiring Event with AECOM - Boston](https://jobs.smartrecruiters.com/AECOM2/744000150216610-entry-level-deputy-project-managers-hiring-event-with-aecom-boston) | Boston, MA, us |  | 2026-11-04 | no visa sponsorship |
-| HexArmor | [Technical Project Manager](https://job-boards.greenhouse.io/hexarmor/jobs/7994586003) | Grand Rapids, Michigan, United States |  | 2026-11-04 |  |
 | Canam | [Project Management Assistant](https://jobs.smartrecruiters.com/GroupeCanam/744000148851569-project-management-assistant) | Glendale, AZ, us (hybrid) |  | 2026-11-04 |  |
 | SunEnergy1 | [Assistant Project Manager – Scheduling](https://sunenergy1.breezy.hr/p/ee74fb6e3291-assistant-project-manager-scheduling) | Bethel, NC |  | 2026-11-04 |  |
 | EliseAI | [Associate Product Manager / Housing](https://jobs.ashbyhq.com/EliseAI/85db5edc-d93e-4b7b-be46-3895046f1dab) | San Francisco | $150,000 to $220,000 | 2026-11-04 |  |

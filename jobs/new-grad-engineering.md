@@ -1,11 +1,14 @@
 # New grad and entry level: Other engineering
 
-443 open, newest first (by the date the scraper first saw them), updated 2026-12-15.
+444 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Woodard & Curran | [2027 Entry-level Industrial Water Engineer (Chesterbrook, PA)](https://jobs.lever.co/woodardcurran/8107520b-1180-4fc0-a282-859876eca72c) | Chesterbrook, PA |  | 2026-12-16 | no visa sponsorship |
+| Woodard & Curran | [2027 Entry-level Wastewater Engineer (Tampa, FL)](https://jobs.lever.co/woodardcurran/29d9a055-c1c8-418a-ae4b-c4cc33d2b096) | Tampa, FL |  | 2026-12-16 | no visa sponsorship |
+| Podium | [Technical Support Engineer](https://job-boards.greenhouse.io/podium81/jobs/8172144) | Lehi, Utah |  | 2026-12-16 |  |
 | Excelerate Energy | [Process Improvement Engineer](https://excelerateenergy.wd503.myworkdayjobs.com/ExcelerateEnergy/job/United-States---TX---The-Woodlands/Process-Improvement-Engineer_JR100181) | United States - TX - The Woodlands |  | 2026-12-15 | no visa sponsorship |
 | Forward | [Productivity Engineer](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228839003) | Santa Clara | $100,000 to $165,000 | 2026-12-15 |  |
 | Westgate Resorts | [Engineering Tech II](https://jobs.smartrecruiters.com/WestgateResorts/744000167043620-engineering-tech-ii) | Gatlinburg, TN, us |  | 2026-12-15 |  |
@@ -108,8 +111,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Microchip | [Engineer I - Design](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/NY---Hauppauge/Engineer-I---Design_R4658-26) | NY - Hauppauge | $70,304 to $143,000 | 2026-11-21 |  |
 | Micron | [New College Grad - ENGINEER, TD IE OPS](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---ENGINEER--TD-IE-OPS_JR117346) | Boise, ID - Main Site |  | 2026-11-21 |  |
 | SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945916002?gh_jid=8945916002) | Hawthorne, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
-| SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945874002?gh_jid=8945874002) | Washington, DC | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8941647002?gh_jid=8941647002) | Palo Alto, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
+| SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945874002?gh_jid=8945874002) | Washington, DC | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | UPS | [Aircraft Engineer Level 1](https://www.jobs-ups.com/us/en/job/R26042826) | LOUISVILLE, Kentucky, United States of America |  | 2026-11-21 | no visa sponsorship |
 | Qualcomm | [Test Support Engineers (QGOV)](https://careers.qualcomm.com/careers/job/446722225089) | San Diego, CA, US | $35.10 to $52.60/hour | 2026-11-20 | clearance |
 | Symbotic | [Site Engineer](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmer-TX/Site-Engineer_R8544) | USA Wilmer, TX | $69,000 to $101,200 | 2026-11-20 |  |
@@ -183,7 +186,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | PhoenixAI | [Support Engineer (open to New Grad)](https://ats.rippling.com/celerdataopenroles/jobs/c2f3baa4-ea22-40c1-9a91-b9bce899fa1e) | Menlo Park, CA | $80,000 to $100,000 | 2026-11-05 |  |
 | Wind Energy Transmission Texas | [Jr. Metering Engineer](https://windenergyoftexas.bamboohr.com/careers/149) | Austin, Texas, United States |  | 2026-11-05 |  |
 | EHS Support, LLC | [Entry-Level Engineer](https://ats.rippling.com/ehs-support-llc/jobs/b9aadfd8-937c-4467-8a62-44acbd371305) | Los Angeles, CA |  | 2026-11-05 |  |
-| BillionToOne | [Automation Service Engineer I/II, Oncology](https://jobs.ashbyhq.com/billiontoone/25c03c50-c29c-4bb2-b9be-ce9aa088e8ff) | Menlo Park - Base Building |  | 2026-11-05 |  |
+| BillionToOne | [Automation Service Engineer I/II, Oncology](https://jobs.ashbyhq.com/billiontoone/25c03c50-c29c-4bb2-b9be-ce9aa088e8ff) | Menlo Park |  | 2026-11-05 |  |
 | Nexus Engineering Group | [Substation Engineer](https://jobs.lever.co/nexuse-group/5e147152-d780-4a08-a438-2365aaadd98a) | Columbus, OH |  | 2026-11-05 |  |
 | Alston Construction | [Commissioning Engineer - Mission Critical](https://alstonco.bamboohr.com/careers/1298) | Dallas, Texas, United States |  | 2026-11-05 |  |
 | Branco Enterprises, Inc. | [Pre-Engineered Metal Building (PEMB) Specialist](https://branco.bamboohr.com/careers/113) | Neosho, Missouri, United States |  | 2026-11-05 |  |
@@ -247,9 +250,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Clera | [Founding Engineer](https://jobs.ashbyhq.com/Clera/a0aaad7e-8282-49fd-b580-2ea0abda78df) | San Francisco | $150,000 to $250,000 | 2026-11-04 |  |
 | Clera | [Founding Engineer](https://jobs.ashbyhq.com/Clera/2d6220a9-5c2d-4848-8763-03dd50b559f6) | San Francisco | $150,000 to $220,000 | 2026-11-04 | no visa sponsorship |
 | Clera | [Founding Engineer](https://jobs.ashbyhq.com/Clera/92549653-5f67-498e-9adf-c2bacb89089f) | San Francisco | $120,000 to $250,000 | 2026-11-04 | no visa sponsorship |
+| CaptiveAire | [Application Engineer](https://www.captiveaire.com/Careers/Opening.asp?id=8560942002&gh_jid=8560942002) | Eagan,MN |  | 2026-11-04 |  |
 | CaptiveAire | [Application Engineer](https://www.captiveaire.com/Careers/Opening.asp?id=8560958002&gh_jid=8560958002) | East Petersburg, PA |  | 2026-11-04 |  |
 | CaptiveAire | [Application Engineer](https://www.captiveaire.com/Careers/Opening.asp?id=8560951002&gh_jid=8560951002) | Raleigh, NC |  | 2026-11-04 |  |
-| CaptiveAire | [Application Engineer](https://www.captiveaire.com/Careers/Opening.asp?id=8560942002&gh_jid=8560942002) | Eagan,MN |  | 2026-11-04 |  |
 | AECOM | [Entry-Level Fire Protection Engineer](https://jobs.smartrecruiters.com/AECOM2/744000121053274-entry-level-fire-protection-engineer) | Arlington, VA, us |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | ASM | [Engineer, Field Service- Early Career](https://www.asm.com/open-vacancies/?gh_jid=4501039101) | US > Arizona > Phoenix |  | 2026-11-04 | no visa sponsorship |
 | ASM | [Engineer, Field Service- "Early Career"](https://www.asm.com/open-vacancies/?gh_jid=4806787101) | US > Idaho > Boise |  | 2026-11-04 | no visa sponsorship |
@@ -376,7 +379,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | LangChain | [Deployed Engineer (Early Career- SF)](https://jobs.ashbyhq.com/langchain/0f35c8e1-9318-411d-929b-04c60e6d8522) | San Francisco, CA |  | 2026-10-20 |  |
 | Garmin | [Author](https://careers.garmin.com/careers-home/jobs/20276) | Olathe, Kansas |  | 2026-10-20 |  |
 | Seagate | [Channel Development Senior Engineer (Early Career)](https://seagatecareers.com/job/Longmont-Channel-Development-Senior-Engineer-%28Early-Career%29-CO-80501/1436966700/) | Longmont, United States | $94,140 to $134,626 | 2026-10-20 |  |
-| Beta Technologies | [Stress Engineer, Advanced Concepts](https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4425495009) | Plattsburgh, New York, United States; Raleigh, North Carolina, United  (hybrid) | $85,000 to $120,000 | 2026-10-20 | US citizens/persons only |
 | Seagate | [Senior Development Engineer - Early Career](https://seagatecareers.com/job/Bloomington-Senior-Development-Engineer-Early-Career-MN/1436216400/) | Normandale, United States | $94,000 to $118,000 | 2026-10-20 |  |
 | Rivian | [Early Career - Attributes Method Engineer](https://careers.rivian.com/careers-home/jobs/34080) | Irvine, California | $105,100 to $131,400 | 2026-10-20 | no visa sponsorship |
 | Infineon | [Graduate - Application Engineer](https://jobs.infineon.com/careers/job/563808972041604) | Andover, MA, US | $70,960 to $88,700 | 2026-10-20 | US citizens/persons only |
@@ -405,7 +407,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Constellation Energy | [Stationary Engineer I-Fort Detrick](https://jobs.constellationenergy.com/careers-home/jobs/137702) | Fort Detrick, Maryland | $38.46 to $48/hour | 2026-10-20 | clearance |
 | Lam Research | [Field Service Engineer - Early Career Opportunity](https://careers.lamresearch.com/careers/job/1099554765641) | Austin, TX, US |  | 2026-10-20 |  |
 | Garmin | [Field Application Engineer 1](https://careers.garmin.com/careers-home/jobs/18918) | Olathe, Kansas |  | 2026-10-20 |  |
-| Astera Labs | [Product Applications Engineer (NCG 2026)](https://job-boards.greenhouse.io/asteralabs/jobs/4597484005) | San Jose, California, United States | $140,000 to $150,000 | 2026-10-20 |  |
 | Emerson (NI) | [Application Engineer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26005779) | Farmington Hills, MI, United States |  | 2026-10-20 |  |
 | Vast | [Dynamics Engineer](https://boards.greenhouse.io/vast/jobs/4677103006?gh_jid=4677103006) | Long Beach, California, United States | $86,100 to $230,472 | 2026-10-20 |  |
 | Lam Research | [Field Service Engineer - Early Career Opportunity](https://careers.lamresearch.com/careers/job/1099553138186) | Chandler, AZ, US | $53,000 to $111,000 | 2026-10-20 |  |

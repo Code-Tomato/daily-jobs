@@ -1,14 +1,15 @@
 # New grad and entry level: Design and creative
 
-188 open, newest first (by the date the scraper first saw them), updated 2026-12-15.
+187 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| American Giant | [Junior Graphic Designer](https://americangiant.bamboohr.com/careers/87) | Brooklyn, New York, United States | $55,000 to $65,000 | 2026-12-16 |  |
+| Target | [UX Designer - Search & Recommendations](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/UX-Designer---Search---Recommendations_R0000475220-1) | 1000 Nicollet Mall, Minneapolis,MN 55403-2542 | $75,400 to $135,700 | 2026-12-16 |  |
 | Konrad | [UI/UX Designer](https://www.konrad.com/careers/job/8234873003?gh_jid=8234873003) | New York | $80,000 to $100,000 | 2026-12-15 |  |
 | Small Potato Trucking | [UX: CDL-A Night Shift Driver – No-Touch Regional Freight](https://small-potato-trucking.breezy.hr/p/6e05ba2ce27a-ux-cdl-a-night-shift-driver-no-touch-regional-freight) | Chesterfield, MO | $1,400/week | 2026-12-15 |  |
-| ReviveRX and Ways2Well | [Visual Inspector I](https://jobs.lever.co/reviverx/977e361c-e3df-4812-9e9f-9209dbf643be) | Houston, TX |  | 2026-12-15 |  |
 | Smithsonian Institution | [Visual Information Specialist (Graphic Design), IS-1084-11](https://trustcareers.si.edu/en/postings/b7881ab9-aff8-4e6a-b3cc-f6791b9da93c) | Washington, DC |  | 2026-12-15 |  |
 | Clera | [Founding Product Designer](https://jobs.ashbyhq.com/Clera/a0889d9c-79da-4ac1-b8bd-28c93d6284e3) | San Francisco | $150,000 to $250,000 | 2026-12-14 |  |
 | Target | [UX Designer - Guest](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/UX-Designer---Guest_R0000481680) | 1000 Nicollet Mall, Minneapolis,MN 55403-2542 | $75,400 to $135,700 | 2026-12-12 |  |
@@ -21,7 +22,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | JCC Greater Boston | [Photographer, School Break Camps](https://apply.workable.com/j/217C2FA988) | Newton, Massachusetts, United States | $18/hour | 2026-12-10 |  |
 | JCC Greater Boston | [Videographer, Camp Kaleidoscope, Summer Day Camp 2027](https://apply.workable.com/j/948BFE85BC) | Newton, Massachusetts, United States | $20/hour | 2026-12-10 |  |
 | Fanatics Collectibles | [Junior Packaging Designer](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4528562009) | New York, NY, United States | $58,000 to $70,000 | 2026-12-10 |  |
-| Fanatics Commerce | [Headwear Graphic Designer I](https://job-boards.greenhouse.io/fanaticscommerce/jobs/4480419009) | Tampa, FL, United States |  | 2026-12-10 |  |
 | Allied Maker | [Junior Interior Designer](https://job-boards.greenhouse.io/alliedmaker/jobs/4376551009) | Glen Cove, New York | $75,000 to $85,000 | 2026-12-10 |  |
 | Chariot | [Designer](https://jobs.ashbyhq.com/chariot/6ed346dc-c94b-4749-b166-38b868fee7ec) | New York City |  | 2026-12-09 |  |
 | Baisch Engineering | [Process Drafter/Designer (Entry-Level)](https://baisch-engineering.breezy.hr/p/adc410df37ef-process-drafter-designer-entry-level) | Kaukauna, WI |  | 2026-12-09 |  |
@@ -31,7 +31,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Quarks Tech | [Junior Creative Motion Designer (Part-time)](https://jobs.ashbyhq.com/quarks-tech/e59ce78f-5223-46b3-9749-670a8652fec9) | Remote |  | 2026-12-07 |  |
 | Snappy Kraken | [Junior Web Designer](https://ats.rippling.com/snappy-kraken-careers/jobs/505e01a7-11e1-46b0-b540-c2147a944754) | Remote (United States) | $45,000 to $50,000 | 2026-12-07 |  |
 | Aspen Custom Electronics, Inc. | [Audio Visual Technician](https://ats.rippling.com/aspen-custom-electronics-inc/jobs/5304e548-0e2d-4f01-99d3-69dff4693e9f) | Remote (Oklahoma City, Oklahoma, US) |  | 2026-12-07 |  |
-| Saronic | [3D Generalist / Visualization Designer](https://jobs.ashbyhq.com/saronic/0783226b-e1bf-4723-a1e5-6d6317f65546) | Austin, TX |  | 2026-12-07 | US citizens/persons only |
 | Lam Research | [Technical Game Designer 1](https://careers.lamresearch.com/careers/job/1099557480223) | Fremont, CA, US | $84,000 to $136,500 | 2026-12-05 |  |
 | CompTech Computer Technologies | [Technical Illustrator, Jr.](https://job-boards.greenhouse.io/comptechcomputertechnologies/jobs/5501923008) | Warner Robins, GA |  | 2026-12-04 | clearance |
 | Macy's | [Manager, Visual Creative - Apparel](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/95151) | New York, NY, United States |  | 2026-12-04 |  |

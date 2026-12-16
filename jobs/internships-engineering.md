@@ -1,11 +1,27 @@
 # Internships and co-ops: Other engineering
 
-464 open, newest first (by the date the scraper first saw them), updated 2026-12-15.
+477 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| HUD | [GTM Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/hud/85307abc-060e-4dd1-9b49-d5e018da2b70) · Summer 2027 | San Francisco |  | 2026-12-16 |  |
+| Albers Aerospace | [Summer 2027 Engineering Internship Program](https://ats.rippling.com/albers-aersopace/jobs/d012f535-6856-42de-8ddd-b87c1bce4d95) · Summer 2027 | McKinney, TX |  | 2026-12-16 |  |
+| Anchor QEA | [Internship - Coastal Engineering](https://anchorqea.bamboohr.com/careers/884) | Corpus Christi, Texas, United States | $23/hour | 2026-12-16 |  |
+| BorgWarner | [Engineering Intern - Powdered Metal Manfacturing](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Livonia---Michigan---USA/Engineering-Intern---Powdered-Metal-Manfacturing_R2026-4874) | Livonia - Michigan - USA |  | 2026-12-16 |  |
+| Clarity Innovations | [VR/RE Engineer Intern](https://job-boards.greenhouse.io/clarityinnovates/jobs/5327575007) | Herndon, VA |  | 2026-12-16 |  |
+| Constellation Energy | [Summer 2027 Engineering Intern - NMP](https://jobs.constellationenergy.com/careers-home/jobs/138666) · Summer 2027 | Oswego, New York |  | 2026-12-16 |  |
+| Constellation Energy | [Summer 2027 Engineering Intern - Ginna](https://jobs.constellationenergy.com/careers-home/jobs/138653) · Summer 2027 | Ontario, New York |  | 2026-12-16 |  |
+| Keysight | [Wireless Engineer, Intern](https://jobs.keysight.com/careers-home/jobs/63869) | San Diego, California | $32.03/hour | 2026-12-16 |  |
+| Keysight | [Wireless Engineer, Intern](https://jobs.keysight.com/careers-home/jobs/63868) | Santa Clara, California | $35.14/hour | 2026-12-16 |  |
+| Keysight | [Wireless Engineer, Intern](https://jobs.keysight.com/careers-home/jobs/63867) | Santa Rosa, California | $32.03/hour | 2026-12-16 |  |
+| Keysight | [Wireless Engineer, Intern](https://jobs.keysight.com/careers-home/jobs/63504) | Santa Rosa, California | $32.03/hour | 2026-12-16 |  |
+| Nokia | [TRX Engineer Co-op](https://jobs.nokia.com/en/sites/CX_1/job/42616) | United States |  | 2026-12-16 |  |
+| POWERX Edge | [Engineering Intern](https://job-boards.greenhouse.io/powerxedge/jobs/4555554009) | Atlanta, Georgia |  | 2026-12-16 |  |
+| Texas Instruments | [Applications Engineering Intern](https://careers.ti.com/en/sites/CX_1/job/25017537) | Dallas, TX, United States |  | 2026-12-16 | no visa sponsorship |
+| Westmag | [Engineering Intern - Summer 2027](https://jobs.ashbyhq.com/westmag/1c62e2e5-5943-49c2-8bf1-031c71d73a54) · Summer 2027 | South San Francisco |  | 2026-12-16 |  |
+| ZEDEDA Inc | [Early Career & Internships (Opportunistic)](https://ats.rippling.com/zededa/jobs/ab1cfcd1-b531-4c3b-9d5b-e0da72dbd7a8) · Summer 2027 | San Jose, CA |  | 2026-12-16 |  |
 | Constellation Energy | [Summer 2027 Engineering Intern - NMP](https://jobs.constellationenergy.com/careers-home/jobs/138663) · Summer 2027 | Oswego, New York |  | 2026-12-15 |  |
 | Seagate | [Engineering Intern - Technical Storage Product Analysis (Summer 2027)](https://seagatecareers.com/job/Shakopee-Engineering-Intern-Technical-Storage-Product-Analysis-%28Summer-2027%29-MN/1458316600/) · Summer 2027 | Shakopee, United States, Longmont, United States | $20 to $35/hour | 2026-12-14 |  |
 | AECOM | [Rail Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000166735427-rail-engineering-intern) · Summer 2027 | Chicago, IL, us |  | 2026-12-12 | no visa sponsorship |
@@ -60,7 +76,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Pacific Northwest National Laboratory | [Undergraduate Technical Intern - Chemical & Bio Processing](https://careers.pnnl.gov/careers-home/jobs/14738) | Richland, Washington | $17.13 to $27.02/hour | 2026-12-03 | US citizens/persons only, clearance |
 | Panasonic North America | [Intern - Doors Engineering](https://careers.na.panasonic.com/careers-home/jobs/54651) | Bridgeton, Missouri |  | 2026-12-03 |  |
 | Diamond Foundry | [Engineering Intern](https://jobs.lever.co/diamondfoundry/b1099358-52d2-42e6-b49b-b55f84a1cf8a) | Bay Area, California |  | 2026-12-03 |  |
-| Nokia | [Engineering Support Co-op](https://jobs.nokia.com/en/sites/CX_1/job/42004) · Fall 2026 | United States |  | 2026-12-02 |  |
 | NOV | [Engineering Intern (Oil & Gas Industry)](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/45917) | Midland, TX, United States |  | 2026-12-02 |  |
 | WM (Waste Management) | [Engineering / Environmental Intern](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356282) | Nashville, TN, United States |  | 2026-12-02 |  |
 | Siemens | [Strategic Student Program: Simulation Engineering Internship (Spring 2027, SIM)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/520106) · Spring 2027 | Costa Mesa, California, United States of America |  | 2026-12-02 | no visa sponsorship |
@@ -98,7 +113,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | KLA | [Product Development Engineer Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineer-Intern_2643570-1) | Milpitas, CA |  | 2026-11-20 |  |
 | Analog Devices | [Process Sustaining Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Alpha/Process-Sustaining-Engineering-Intern_R269554-1) | US, MA, Chelmsford, Alpha | $22 to $41/hour | 2026-11-20 |  |
 | Skyworks | [BAW Engineering Summer/Fall Co-Op (June - Dec '27)](https://careers.skyworksinc.com/job/Irvine-BAW-Engineering-SummerFall-Co-Op-%28June-Dec-'27%29-CA-92617/1452400400/) · Summer | Irvine, CA, US | $23 to $49/hour | 2026-11-20 |  |
-| SharkNinja | [Spring 2027: Cost Engineering Co-op (January to June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730253006) · Spring 2027 | Needham, MA, United States |  | 2026-11-19 |  |
 | Axogen | [Intern, New Product Development (R&D)](https://www.axogeninc.com/about-axogen/careers/?gh_jid=8853157002) · Spring 2027 | Tampa, Florida, United States | $18 to $20/hour | 2026-11-19 |  |
 | US Internships Public Careers Site | [Service Reliability Intern - Undergraduate](https://job-boards.greenhouse.io/usinternshipspubliccareerssite/jobs/6264738004) · Spring 2026 | United States, Aliso Viejo, CA | $45.75/hour | 2026-11-19 | no visa sponsorship |
 | Wade Trim | [Engineer Summer Intern - #3085.12](https://jobs.lever.co/wadetrim/06a4a1b1-466a-4d9d-8419-4ff50cb4a0cc) · Summer | Palm Bay, FL |  | 2026-11-19 |  |
@@ -163,7 +177,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Lumentum | [Internship - Field Application Engineer](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Field-Application-Engineer_20261645) | USA - CA - San Jose (Ridder) | $23.75 to $54.30/hour | 2026-11-06 |  |
 | Lumentum | [Internship - Field Application Engineer](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Field-Application-Engineer_20261646) | USA - CA - San Jose (Ridder) | $23.75 to $54.30/hour | 2026-11-06 |  |
 | Geoprobe Systems® | [Engineering Intern](https://apply.workable.com/j/540C0AE19A) | Salina, Kansas, United States |  | 2026-11-06 |  |
-| Geoprobe Systems® | [Pre-Engineering Intern (Summer 2027)](https://apply.workable.com/j/BDEBAD96C4) · Summer 2027 | Salina, Kansas, United States |  | 2026-11-06 |  |
 | Geoprobe Systems® | [Pre-Engineering Intern (Year-Round)](https://apply.workable.com/j/C6F7E74DFA) | Salina, Kansas, United States |  | 2026-11-06 |  |
 | Constellation Energy | [Summer 2027 Risk Management Engineering Internship - Kennett Square, PA](https://jobs.constellationenergy.com/careers-home/jobs/138681) · Summer 2027 | Kennett Square, Pennsylvania |  | 2026-11-05 |  |
 | Lennox | [Engineering Intern - Summer 2027](https://globalcareers-lennox.icims.com/jobs/56083/engineering-intern---summer-2027/job) · Summer 2027 | West Columbia, SC | $22.50 to $25/hour | 2026-11-05 |  |
@@ -198,9 +211,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | 42dot | [Internship, Foundation Models](https://jobs.ashbyhq.com/42dot/da2487a2-afa1-464e-9f08-bf448e2b2f3b) | Sunnyvale, United States |  | 2026-11-04 |  |
 | EraDrive | [Engineering Intern](https://jobs.ashbyhq.com/eradrive/2e859dab-3dfa-4d27-b0ab-67f70f0412ec) | Palo Alto |  | 2026-11-04 |  |
 | HP IQ | [Engineering Intern, Wireless Automation and Test (Summer 2027)](https://job-boards.greenhouse.io/hpiq/jobs/6114741004) · Summer 2027 | San Francisco, CA | $40 to $50/hour | 2026-11-04 |  |
-| Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5462676008) | Denver, Colorado, United States | $20 to $30/hour | 2026-11-04 |  |
 | Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5462623008) | Allen, Texas, United States | $20 to $30/hour | 2026-11-04 |  |
 | Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5462641008) | Denver, Colorado, United States | $20 to $30/hour | 2026-11-04 |  |
+| Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5462676008) | Denver, Colorado, United States | $20 to $30/hour | 2026-11-04 |  |
 | SOCOTEC | [Life Safety – Fire & Life Safety Engineering Intern](https://jobs.smartrecruiters.com/Socotec/744000157922529-life-safety-fire-life-safety-engineering-intern) | Worcester, MA, us |  | 2026-11-04 |  |
 | SOCOTEC | [Life Safety – Fire & Life Safety Engineering Intern](https://jobs.smartrecruiters.com/Socotec/744000157921000-life-safety-fire-life-safety-engineering-intern) | Coral Gables, FL, us |  | 2026-11-04 |  |
 | SOCOTEC | [Life Safety – Fire & Life Safety Engineering Intern](https://jobs.smartrecruiters.com/Socotec/744000157922330-life-safety-fire-life-safety-engineering-intern) | Boston, MA, us |  | 2026-11-04 |  |

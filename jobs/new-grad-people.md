@@ -1,11 +1,28 @@
 # New grad and entry level: HR, legal and policy
 
-575 open, newest first (by the date the scraper first saw them), updated 2026-12-15.
+584 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/39c6ee96-0028-4475-94a0-ef46de5db6a2) | Flint, Michigan (remote) |  | 2026-12-16 |  |
+| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/c8f94772-1874-4f0d-83ea-42637d4e6408) | Chesapeake, Virginia (remote) |  | 2026-12-16 |  |
+| Equus | [Bilingual (Spanish) Talent Engagement Specialist/Intake/Reception](https://jobs.smartrecruiters.com/Equus/744000167271299-bilingual-spanish-talent-engagement-specialist-intake-reception) | Chicago, IL, us | $18 to $24/hour | 2026-12-16 |  |
+| Law Offices of Sabrina Li | [Immigration Law Clerk (Mandarin & English)](https://apply.workable.com/j/F8A9C3A1E5) | Santa Ana, California, United States |  | 2026-12-16 |  |
+| Surge Staffing | [Talent Advisor](https://surge.breezy.hr/p/2df84c7f9369-talent-advisor) | Anderson, IN |  | 2026-12-16 |  |
+| Terac | [Professional Researchers: Interview on Daily Workflows and Project Evolution](https://jobs.ashbyhq.com/terac/ae055795-a0aa-4fa6-89fc-19ff1a211a4d) | United States | $15/hour | 2026-12-16 |  |
+| WM (Waste Management) | [CDL Truck Driver - Class A - Container (Home Daily, Benefits Day 1)](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356881) | Chardon, OH, United States |  | 2026-12-16 |  |
+| WM (Waste Management) | [CDL Driver - Roll off - Benefits day ONE!](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357001) | Ladson, SC, United States | $24/hour | 2026-12-16 |  |
+| WM (Waste Management) | [Heavy Equipment Operator Benefits Day 1, Stable Hours, 401K Match](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357023) | Temple, TX, United States | $22/hour | 2026-12-16 |  |
+| WM (Waste Management) | [Heavy Equipment Mechanic Benefits Day 1, Stable Hours, 401K](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357032) | Marana, AZ, United States |  | 2026-12-16 |  |
+| WM (Waste Management) | [Heavy Equipment Operator Benefits Day 1, Stable Hours, 401K Match](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357085) | San Antonio, TX, United States | $22/hour | 2026-12-16 |  |
+| WM (Waste Management) | [Swing, Driver- Benefits Day One](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357193) | West Sunbury, PA, United States |  | 2026-12-16 |  |
+| WM (Waste Management) | [CDL Truck Driver - Commercial - Benefits Day ONE and More!](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357234) | Little Rock, AR, United States | $25.50/hour | 2026-12-16 |  |
+| WM (Waste Management) | [CDL Truck Driver - Roll Off - Benefits Day ONE!](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357238) | South Bend, IN, United States | $25/hour | 2026-12-16 |  |
+| OOS Management Corp. | [Entry Level Remote BCBA, Virginia: $55-$70/hr, New BCBAs Welcome](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4555423009) | Remote, Virginia; Virginia (Hybrid) | $55 to $70/hour | 2026-12-16 |  |
+| Plata Card | [Test](https://plata.careers/vacancy/details?id=5183985008&gh_jid=5183985008) | Worldwide |  | 2026-12-16 |  |
+| Koley Jessen P.C., L.L.O | [Employment & Benefits Attorney (1-4 Years)](https://job-boards.greenhouse.io/koleyjessen/jobs/4908531008) | Omaha, Nebraska, United States |  | 2026-12-16 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/1b0dbd7b-be1a-46cd-aba4-3361c148f507) | Green River, Wyoming (remote) |  | 2026-12-15 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/5d9c3de5-3fe9-42d1-a39b-12b7098ee9ab) | Avondale, Arizona (remote) |  | 2026-12-15 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/75cdb2f0-ba2f-41c8-91df-464de035cadd) | Grand Island, Nebraska (remote) |  | 2026-12-15 |  |
@@ -100,11 +117,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | True Zero Technologies | [Jr Recruiter Specialist I (R-00293)](https://jobs.lever.co/truezerotech/14d978af-f9b7-4f3b-a027-aa1747e6cffe) | United States |  | 2026-12-08 |  |
 | VisionQuest | [Human Resources Representative](https://ats.rippling.com/vq-career-page/jobs/d567e2be-0512-44b0-99d7-ee6cd0754d23) | Tucson, AZ |  | 2026-12-08 |  |
 | ALTEN Technology USA | [Engineering Recruiter](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5242427007) | Greensboro, NC |  | 2026-12-08 |  |
-| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/4b2eaf82-5028-4842-90db-83fd8b972c4d) | Vermillion, South Dakota (remote) |  | 2026-12-07 |  |
-| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/5edc11e4-604b-4bfc-a4e7-2c86a45a8469) | Elizabethtown, Kentucky (remote) |  | 2026-12-07 |  |
 | EarthRights International | [Legal Fellowship](https://earthrightsinternational.bamboohr.com/careers/67) | Washington, District of Columbia, United States (Remote) |  | 2026-12-07 |  |
 | Oil Change International | [Asia Legal Campaigner](https://oilchange.pinpointhq.com/en/postings/893c14f7-6724-49e5-b7c0-c242ebec2518) | Washington, DC (Remote) |  | 2026-12-07 |  |
-| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/7755e488-ce28-4195-b0de-01c941977ad5) | Alexandria, Virginia (remote) |  | 2026-12-06 |  |
 | Prosync | [Security Compliance Specialist I](https://apply.workable.com/j/9922E21081) | Naval Support Activity Crane, Indiana, United States |  | 2026-12-06 | clearance |
 | AVTECH Global | [People Compliance Specialist I](https://aviation-technology-associates-llc.breezy.hr/p/ace548136013-people-compliance-specialist-i) | Savannah, GA |  | 2026-12-05 |  |
 | Evolution | [Entry-Level On-Camera Game Host (21+) – From $17/hr + Tips & Bonus (On Site)](https://jobs.smartrecruiters.com/Evolution/744000165337259-entry-level-on-camera-game-host-21-from-17-hr-tips-bonus-on-site-) | Grand Rapids, MI, us | $17/hour | 2026-12-05 |  |
@@ -159,13 +173,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | GTS Transportation | [Driver Recruiter](https://ats.rippling.com/gts-transportation/jobs/f64e3c68-5be2-401d-a2df-d6a5727ea953) | BURR RIDGE, IL | $39,000 to $65,000 | 2026-11-25 |  |
 | Smiths Group | [Human Resources Generalist](https://jobs.smartrecruiters.com/SmithsGroup2/744000163471299-human-resources-generalist) | Elmwood Park, NJ, us |  | 2026-11-25 |  |
 | The Lisinski Law Firm | [Immigration Attorney - TX Court](https://ats.rippling.com/lisinski-law-firm/jobs/afc6b69a-b17b-4b30-9fed-acb549f2ef27) | San Antonio, TX |  | 2026-11-25 |  |
-| Law Offices of Sabrina Li | [Immigration Law Clerk](https://apply.workable.com/j/988DBBBD2E) | Dallas, Texas, United States |  | 2026-11-25 |  |
 | Next Level Exchange | [Recruiter](https://nlh.hiring.com/o/recruiter-39) | Solon, OH, US |  | 2026-11-24 |  |
 | SpaceX | [Technical Recruiter (Cape Canaveral)](https://boards.greenhouse.io/spacex/jobs/8959015002?gh_jid=8959015002) | Cape Canaveral, FL |  | 2026-11-24 | US citizens/persons only |
 | Raising Cane's | [Hourly Restaurant Manager (Starting at $21/hr)](https://jobs.smartrecruiters.com/RaisingCanes/744000160671909-hourly-restaurant-manager-starting-at-21-hr-) | Jackson, TN, us |  | 2026-11-24 |  |
 | Appian Corporation | [Enablement Specialist (December 2026 and May 2027 Grads)](https://job-boards.greenhouse.io/appian/jobs/8400562) | McLean, Virginia |  | 2026-11-21 |  |
 | Eurofins | [Talent Acquisition Specialist - Des Moines, IA](https://jobs.smartrecruiters.com/Eurofins/744000162766560-talent-acquisition-specialist-des-moines-ia) | Des Moines, IA, us |  | 2026-11-21 |  |
-| Law Offices of Sabrina Li | [Bilingual Immigration Law Clerk (Mandarin)](https://apply.workable.com/j/15D466F2F2) | Santa Ana, California, United States |  | 2026-11-21 |  |
 | Revecore | [Contract Attorney](https://jobs.ashbyhq.com/Revecore/dc8e803d-ee72-4a03-9ee4-b86e2cd38da2) | US-Remote |  | 2026-11-21 |  |
 | WM (Waste Management) | [Heavy Equipment Technician Day 1 Benefits](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356020) | Naples, FL, United States | $28 to $32/hour | 2026-11-21 |  |
 | Barnes & Thornburg LLP | [Intellectual Property Technical Specialist – Life Sciences](https://jobs.ashbyhq.com/barnes/317e77da-8b56-4216-ac51-b3c4129436c9) | Indianapolis |  | 2026-11-20 |  |
@@ -203,8 +215,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Cgsfederal | [Paralegal (Top Secret Clearance Required)](https://jobs.lever.co/cgsfederal/8c66c496-011f-4b8b-9922-62c2e827834e) | Chantilly, VA |  | 2026-11-11 |  |
 | Cgsfederal | [Paralegal (Top Secret Clearance Required)](https://jobs.lever.co/cgsfederal/90cc2cb7-6266-40ab-a281-0ad03d8ca7e0) | Baltimore, MD |  | 2026-11-11 |  |
 | SpaceX | [Regulatory Affairs Engineer](https://boards.greenhouse.io/spacex/jobs/8934255002?gh_jid=8934255002) | Hawthorne, CA | $100,000 to $160,000 | 2026-11-11 | US citizens/persons only |
-| SpaceX | [Talent Sourcer, SG&A](https://boards.greenhouse.io/spacex/jobs/8930966002?gh_jid=8930966002) | Hawthorne, CA | $85,000 to $135,000 | 2026-11-11 | US citizens/persons only |
 | SpaceX | [Talent Sourcer, SG&A](https://boards.greenhouse.io/spacex/jobs/8930513002?gh_jid=8930513002) | Bastrop, TX |  | 2026-11-11 | US citizens/persons only |
+| SpaceX | [Talent Sourcer, SG&A](https://boards.greenhouse.io/spacex/jobs/8930966002?gh_jid=8930966002) | Hawthorne, CA | $85,000 to $135,000 | 2026-11-11 | US citizens/persons only |
 | Mindly | [Legal Counsel](https://jobs.ashbyhq.com/mindly/d0052ecd-a74a-4a65-a0f0-c2d6c62c003c) | Remote |  | 2026-11-10 |  |
 | ABC Legal Services | [Remote Recruiter](https://www.abclegal.com/job-openings/job?id=8199526003&gh_jid=8199526003) | US, Remote |  | 2026-11-10 |  |
 | Think Academy US | [Junior HRBP](https://job-boards.greenhouse.io/thinkacademyus/jobs/8199585003) | Seattle | $75,000 to $90,000 | 2026-11-10 |  |
@@ -212,7 +224,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Pphp | [Human Resources Recruiter (Generalist)](https://jobs.lever.co/pphp/bd71e8ea-5b10-4c0d-b713-19e124272a41) | Smithtown, New York |  | 2026-11-09 |  |
 | Trucking Group UTAH | [100% Zero-Touch + Up to $28.50/Hr: Troutdale OR](https://rodriguez.breezy.hr/p/c3eea2146616-100-zero-touch-up-to-28-50-hr-troutdale-or) | Gresham, OR | $1,500/week | 2026-11-08 |  |
 | SpaceX | [Talent Sourcer - Temporary](https://boards.greenhouse.io/spacex/jobs/8934430002?gh_jid=8934430002) | Hawthorne, CA | $85,000 to $120,000 | 2026-11-08 | US citizens/persons only |
-| Libra Solutions | [Trust and Estates Litigation Attorney (In-House)](https://apply.workable.com/j/DEB3FE316A) | White Plains, New York, United States (hybrid) | $175,000 | 2026-11-07 |  |
 | Weekday AI | [Junior Transactional Attorney](https://apply.workable.com/j/4B71DEEBCD) | United States |  | 2026-11-07 |  |
 | Pacific Health Group | [Talent Engagement Specialist](https://apply.workable.com/j/ED38D69017) | Santa Clara, California, United States (hybrid) | $30 to $33/hour | 2026-11-07 |  |
 | PerformYard | [Corporate Recruiter](https://apply.workable.com/j/97F752DCB8) | Arlington, Virginia, United States (remote) |  | 2026-11-07 |  |
@@ -226,7 +237,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Nebius | [Data Center Technician (Early Talent)](https://careers.nebius.com/?gh_jid=5015607101) | Minnesota, United States | $48,000 to $72,000 | 2026-11-06 |  |
 | Collective | [Seasonal Corporate Compliance Specialist](https://jobs.ashbyhq.com/collective/64dbfdb8-8dbb-4074-a3b1-14f932dc9812) | United States |  | 2026-11-06 |  |
 | JGM | [Jr. Talent Acquisition Specialist (Contract)](https://jgmusa.bamboohr.com/careers/344) | Coatesville, Pennsylvania, United States |  | 2026-11-06 |  |
-| Morgan & Morgan, P.A. | [Seeking Paralegal New Grads!](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6250785004) | Fort Lauderdale, Florida, United States |  | 2026-11-06 |  |
 | Runway | [Commercial Counsel Fellowship](https://jobs.ashbyhq.com/runway-ml/f4aa3f24-a6ff-4168-97ef-7e9d140ee19e) | Hybrid |  | 2026-11-06 |  |
 | WM (Waste Management) | [Heavy Equipment Operator, Day Shift, Day 1 Benefits](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355610) | Charleston, SC, United States | $20 to $23/hour | 2026-11-06 |  |
 | RSM US | [Manager, Risk and Compliance](https://rsm.wd1.myworkdayjobs.com/RSMCareers/job/Chicago/Manager--Risk-and-Comliance_JR120193) | Chicago | $111,200 to $190,300 | 2026-11-06 | no visa sponsorship |
@@ -394,8 +404,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CEO Lawyer | [MI Personal Injury Attorney](https://ats.rippling.com/ceo-lawyer/jobs/46652514-d13b-4793-a10a-e35b14cf1959) | Grand Rapids, MI | $100,000 to $150,000 | 2026-11-04 |  |
 | CEO Lawyer | [NJ Personal Injury Attorney](https://ats.rippling.com/ceo-lawyer/jobs/c33beb3f-c4d1-4f29-bc67-1cafa83ce21e) | Camden, NJ | $100,000 to $150,000 | 2026-11-04 |  |
 | Morgan & Morgan, P.A. | [Person Injury Pre-Suit Attorney](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6241975004) | West Palm Beach, Florida, United States |  | 2026-11-04 |  |
-| SpaceX | [Technical Recruiter, SG&A](https://boards.greenhouse.io/spacex/jobs/8928300002?gh_jid=8928300002) | Palo Alto, CA | $85,000 to $135,000 | 2026-11-04 | US citizens/persons only |
 | SpaceX | [Technical Recruiter, SG&A](https://boards.greenhouse.io/spacex/jobs/8928299002?gh_jid=8928299002) | Cape Canaveral, FL |  | 2026-11-04 | US citizens/persons only |
+| SpaceX | [Technical Recruiter, SG&A](https://boards.greenhouse.io/spacex/jobs/8928300002?gh_jid=8928300002) | Palo Alto, CA | $85,000 to $135,000 | 2026-11-04 | US citizens/persons only |
 | Morgan & Morgan, P.A. | [Seeking Paralegal New Grads!](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6239422004) | West Palm Beach, Florida, United States |  | 2026-11-04 |  |
 | The Lisinski Law Firm | [Immigration Attorney - FL Court](https://ats.rippling.com/lisinski-law-firm/jobs/6801fa51-499f-447a-b853-7a496c6de026) | FL |  | 2026-11-04 |  |
 | Morgan & Morgan, P.A. | [Seeking Paralegal New Grads!](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6238307004) | Marietta, Georgia, United States |  | 2026-11-04 |  |
@@ -417,10 +427,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | TransPerfect | [Freelance Legal Interpreter - Immigration Proceedings](https://transperfect.com/o/freelance-legal-interpreter-immigration-proceedings) | Philadelphia, PA, US (Remote) |  | 2026-11-04 |  |
 | Wilson Elser - Business & Legal Professionals | [Discovery Paralegal](https://job-boards.greenhouse.io/wilsonelser/jobs/5445688008) | Miami, Florida |  | 2026-11-04 |  |
 | Wilson Elser - Business & Legal Professionals | [Discovery Paralegal](https://job-boards.greenhouse.io/wilsonelser/jobs/5445689008) | Denver, Colorado | $70,000 to $75,000 | 2026-11-04 |  |
-| Wilson Elser - Business & Legal Professionals | [Discovery Paralegal](https://job-boards.greenhouse.io/wilsonelser/jobs/5445687008) | Phoenix, Arizona |  | 2026-11-04 |  |
-| Wilson Elser - Business & Legal Professionals | [Discovery Paralegal](https://job-boards.greenhouse.io/wilsonelser/jobs/5445686008) | Seattle, Washington | $70,000 to $80,000 | 2026-11-04 |  |
-| Wilson Elser - Business & Legal Professionals | [Discovery Paralegal](https://job-boards.greenhouse.io/wilsonelser/jobs/5445685008) | Chicago, Illinois | $70,000 to $80,000 | 2026-11-04 |  |
 | Wilson Elser - Business & Legal Professionals | [Discovery Paralegal](https://job-boards.greenhouse.io/wilsonelser/jobs/5445684008) | New York, New York | $70,000 to $80,000 | 2026-11-04 |  |
+| Wilson Elser - Business & Legal Professionals | [Discovery Paralegal](https://job-boards.greenhouse.io/wilsonelser/jobs/5445685008) | Chicago, Illinois | $70,000 to $80,000 | 2026-11-04 |  |
+| Wilson Elser - Business & Legal Professionals | [Discovery Paralegal](https://job-boards.greenhouse.io/wilsonelser/jobs/5445686008) | Seattle, Washington | $70,000 to $80,000 | 2026-11-04 |  |
+| Wilson Elser - Business & Legal Professionals | [Discovery Paralegal](https://job-boards.greenhouse.io/wilsonelser/jobs/5445687008) | Phoenix, Arizona |  | 2026-11-04 |  |
 | Flex | [Counsel](https://jobs.lever.co/Flex/5a094e6a-2984-4986-b4d3-a9bf5002a975) | Remote / USA |  | 2026-11-04 |  |
 | Morgan & Morgan, P.A. | [Personal Injury Pre Suit Attorney](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6217321004) | Palm Harbor, Florida, United States |  | 2026-11-04 |  |
 | Marshall Dennehey | [Entry Level Paralegal – Litigation / Casualty Defense – Mount Laurel, NJ / Hybrid Schedule](https://marshall-dennehey.breezy.hr/p/63bf295806fa-entry-level-paralegal-litigation-casualty-defense-mount-laurel-nj-hybrid-schedule) | Mt. Laurel, NJ (hybrid) | $40,000 to $50,000 | 2026-11-04 |  |
@@ -436,7 +446,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Nexus Management | [Community Campaigns Organizer - Syracuse](https://nexusmanagement.bamboohr.com/careers/283) | Syracuse, New York, United States | $64,405 to $68,619 | 2026-11-04 |  |
 | Appian Corporation | [University Talent Acquisition Specialist](https://job-boards.greenhouse.io/appian/jobs/8207756) | McLean, Virginia |  | 2026-11-04 |  |
 | Nexus Management | [Community Campaigns Organizer - NYC](https://nexusmanagement.bamboohr.com/careers/282) | New York, New York, United States | $64,405 to $68,619 | 2026-11-04 |  |
-| Morgan & Morgan, P.A. | [Workers Comp Attorney](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6189587004) | Cincinnati, Ohio, United States |  | 2026-11-04 |  |
 | The Quality Group | [Referendar Wahlstation Legal (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/4971793101) | Deutschland, remote; Hamburg (hybrid) |  | 2026-11-04 |  |
 | The Quality Group GmbH | [Referendar Wahlstation Legal (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/4971764101) | Deutschland, remote; Hamburg (hybrid) |  | 2026-11-04 |  |
 | IDMe University | [Summer 2027 - General Program (New Grad)](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986696003) · Summer 2027 | Mountain View, CA |  | 2026-11-04 |  |
@@ -571,8 +580,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | TikTok | [Long-term Incentive Partner Graduate (Performance and Incentives) - 2027 Start](https://lifeattiktok.com/search/7668571364609476917) | San Jose, California, United States of America |  | 2026-10-20 |  |
 | Micron | [University Recruiter (Contract Role)](https://micron.wd1.myworkdayjobs.com/External/job/Syracuse-NY---Downtown-Office/University-Recruiter--Contract-Role-_JR114652) | Syracuse, NY - Downtown Office | $71,000 to $121,000 | 2026-10-19 |  |
 | Micron | [University Recruiter (Contract Role)](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/University-Recruiter--Contract-Role-_JR114651) | Boise, ID - Main Site |  | 2026-10-19 |  |
-| SpaceX | [Technical Recruiter, SG&A](https://boards.greenhouse.io/spacex/jobs/8883358002?gh_jid=8883358002) | Bastrop, TX |  | 2026-10-19 | US citizens/persons only |
 | SpaceX | [Technical Recruiter, SG&A](https://boards.greenhouse.io/spacex/jobs/8880126002?gh_jid=8880126002) | Hawthorne, CA | $85,000 to $135,000 | 2026-10-19 | US citizens/persons only |
+| SpaceX | [Technical Recruiter, SG&A](https://boards.greenhouse.io/spacex/jobs/8883358002?gh_jid=8883358002) | Bastrop, TX |  | 2026-10-19 | US citizens/persons only |
 | SpaceX | [Recruiting Specialist](https://boards.greenhouse.io/spacex/jobs/8796069002?gh_jid=8796069002) | Starbase, TX |  | 2026-10-19 | US citizens/persons only |
 | SpaceX | [HR Generalist](https://boards.greenhouse.io/spacex/jobs/8788674002?gh_jid=8788674002) | Redmond, WA (hybrid) | $80,500 to $95,000 | 2026-10-19 | US citizens/persons only |
 | Texas Instruments | [Human Resources Development Program](https://careers.ti.com/en/sites/CX_1/job/25017704) | United States |  | 2026-10-19 | no visa sponsorship |

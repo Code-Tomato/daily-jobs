@@ -1,11 +1,15 @@
 # Internships and co-ops: Science and research
 
-145 open, newest first (by the date the scraper first saw them), updated 2026-12-15.
+148 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AbbVie | [2027 Peptide Process Chemistry Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017462826-2027-peptide-process-chemistry-intern-phd-) | North Chicago, IL, us |  | 2026-12-16 |  |
+| Infleqtion | [Summer 2027 Quantum Physicist Intern](https://apply.workable.com/j/084601DB2C) · Summer 2027 | Madison, Wisconsin, United States | $25 to $35/hour | 2026-12-16 |  |
+| National Laboratory of the Rockies (NREL) | [Undergraduate/Graduate Intern (year-round) –Chemical Engineering/Biomass conversion/Catalytic upgrading/Organi](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergraduate-Graduate-Intern--year-round---Chemical-Engineering-Biomass-conversion-Catalytic-upgrading-Organic-Chemistry_R14725) | Golden, CO | $51,200 to $81,900 | 2026-12-16 |  |
+| National Laboratory of the Rockies (NREL) | [Post-Undergraduate Intern (Year-Round) Chemist](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Post-Undergraduate-Intern--Year-Round--Chemist_R14699) | Golden, CO | $39,600 to $63,400 | 2026-12-16 |  |
 | Eurofins | [Laboratory Intern](https://jobs.smartrecruiters.com/Eurofins/744000167043184-laboratory-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
 | Eurofins | [Laboratory Intern](https://jobs.smartrecruiters.com/Eurofins/744000167044339-laboratory-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
 | Eurofins | [Chemistry Intern](https://jobs.smartrecruiters.com/Eurofins/744000167039619-chemistry-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
@@ -53,7 +57,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Capable Labs | [Chemistry Intern](https://jobs.ashbyhq.com/Capable/845ee46b-33f0-45fe-abcd-aee369f512b1) | San Francisco |  | 2026-11-21 |  |
 | JPMorgan Chase | [2027 Applied Research Associate - Summer Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809359) · Summer | New York, NY, United States |  | 2026-11-21 |  |
 | NVIDIA | [Technical Marketing Engineering Intern, Digital Biology and Scientific Computing - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--Digital-Biology-and-Scientific-Computing---Summer-2027_JR2029793) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-21 |  |
-| Focused | [Working Student – Laser Lab & Cleanroom Operations (f/m/d)](https://jobs.ashbyhq.com/focused/5795f547-b39c-43ef-81cc-9e8301821b56) | Darmstadt, DE |  | 2026-11-20 |  |
 | Amgen | [Grad Intern – Biophysical Assay Technology Development (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Grad-Intern---Biophysical-Assay-Technology-Development--Summer-2027-_R-261996) · Summer 2027 | US - California - South San Francisco | $35.34 to $41.20/hour | 2026-11-20 |  |
 | Analog Devices | [Biomedical Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Biomedical-Engineering-Intern_R267570) · Summer 2027 | US, MA, Wilmington | $22 to $41/hour | 2026-11-20 |  |
 | Nike | [NIKE Inc. Nike Sports Research Lab, Innovation, Researcher Graduate Internship](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/NIKE-Inc-Nike-Sports-Research-Lab--Innovation--Researcher-Graduate-Internship_R-97644) | Beaverton, Oregon |  | 2026-11-20 |  |
@@ -82,7 +85,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | BLANKSLATE Partners | [Chemistry/Chemical Engineering Intern - Ionomr Innovations](https://apply.workable.com/j/43CFBEFFDB) | Boston, Massachusetts, United States | $23 to $27/hour | 2026-11-06 |  |
 | Amgen | [Grad Intern – R&D Translational Immunology (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Grad-Intern---R-D-Translational-Immunology--Summer-2027-_R-260620) · Summer 2027 | US - California - South San Francisco | $35.34 to $41.20/hour | 2026-11-05 |  |
 | Rasirc | [Chemical Engineering Intern (R&D)](https://rasirc.bamboohr.com/careers/120) | San Diego, California, United States | $20 to $25/hour | 2026-11-05 | US citizens/persons only |
-| BillionToOne | [Research Associate Intern](https://jobs.ashbyhq.com/billiontoone/9aaeac68-f686-4aa7-b6ab-6dbc8dd65fa3) · Fall 2027 | Menlo Park - Base Building | $25/hour | 2026-11-05 |  |
+| BillionToOne | [Research Associate Intern](https://jobs.ashbyhq.com/billiontoone/9aaeac68-f686-4aa7-b6ab-6dbc8dd65fa3) · Fall 2027 | Menlo Park | $25/hour | 2026-11-05 |  |
 | Foth | [Geology Intern (Summer 2027)](https://jobs.lever.co/foth/3f136255-1052-4b7b-abc4-0aa0c7f354c3) · Summer 2027 | Green Bay, Wisconsin |  | 2026-11-05 |  |
 | ANS | [Lab Engineer (Intern)](https://jobs.lever.co/ans/3700266c-cbf2-4735-893a-f73d34be5862) · Fall 2025 | Alvarado, TX |  | 2026-11-05 |  |
 | University of Pikeville | [WS - Spring Term INTERNSHIP - Biology Agricultural Research Technologist - FWS](https://upike.bamboohr.com/careers/564) · Spring | Pikeville, Kentucky, United States |  | 2026-11-05 |  |

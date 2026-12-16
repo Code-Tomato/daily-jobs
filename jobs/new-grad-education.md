@@ -1,11 +1,15 @@
 # New grad and entry level: Education
 
-380 open, newest first (by the date the scraper first saw them), updated 2026-12-15.
+382 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| The Arc of the Capital Area | [Substitute Community Program Instructor – Central Texas](https://arcaustin.bamboohr.com/careers/77) | Austin, Texas, United States |  | 2026-12-16 |  |
+| UC San Diego | [Graduate Academic Affairs Advisor - 142450](https://employment.ucsd.edu/graduate-academic-affairs-advisor-142450/job/CF11152A7245DB83697585BECCAAECA1) | San Diego, CA, US | $35 to $37/hour | 2026-12-16 |  |
+| Parallel | [Speech-Language Pathologist – California (26-27 School Year)](https://job-boards.greenhouse.io/parallellearning/jobs/4764768005) | United States | $52 to $66/hour | 2026-12-16 |  |
+| Texas State University | [Academic Advisor I - Science Advising](https://jobs.hr.txstate.edu/postings/59561) | San Marcos, TX |  | 2026-12-16 |  |
 | KIPP | [Elementary Art Teacher](https://jobs.smartrecruiters.com/KIPP/744000167007330-elementary-art-teacher) | Columbus, OH, us |  | 2026-12-15 |  |
 | Revolution Prep | [Professional Online Tutor – SAT/ACT English & Academics](https://ats.rippling.com/revolution-prep-careers/jobs/856c73ca-032d-4cc3-9d67-61117a36841c) | MI | $25 to $29/hour | 2026-12-15 |  |
 | Revolution Prep | [Professional Online Tutor – SAT/ACT Math & Academics](https://ats.rippling.com/revolution-prep-careers/jobs/40408731-c3b2-4693-b711-8879932bc32e) | FL | $25 to $29/hour | 2026-12-15 |  |
@@ -68,7 +72,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Senior Resource Group, LLC | [Fitness Instructor - The Village at Sherman Oaks](https://jobs.smartrecruiters.com/SeniorResourceGroupLLC/744000164867530-fitness-instructor-the-village-at-sherman-oaks) | Los Angeles, CA, us |  | 2026-12-03 |  |
 | Texas Health Resources | [Admissions Specialist-Full-Time Night's](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012822&lang=en) | Fort Worth |  | 2026-12-03 |  |
 | Magical Beginnings | [Preschool Teacher- PAID WINTER BREAK](https://jobs.lever.co/magicalbeginningslc/77848195-778b-4d55-9630-84ce1421fedc) | Kingston, MA |  | 2026-12-03 |  |
-| Green Tree School & Services | [Special Education Paraprofessional](https://jobs.ashbyhq.com/Green-Tree-School-and-Services/84c69e9c-0278-403b-a35b-921fb45ef262) | Philadelphia, PA |  | 2026-12-02 |  |
 | The Arc of the Capital Area | [Part Time Substitute Program Instructor](https://arcaustin.bamboohr.com/careers/72) | Austin, Texas, United States | $18.75 to $20.50/hour | 2026-12-01 |  |
 | Capitol Language Services | [After-School Dance Instructor](https://capitollanguageservices.bamboohr.com/careers/71) | Washington, District of Columbia, United States | $85/hour | 2026-12-01 |  |
 | Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/aab8e0fb64d7-after-school-educator) | Weehawken, NJ | $21/hour | 2026-12-01 |  |
@@ -126,7 +129,6 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Uncommon Schools | [High School ELA Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000161375219-high-school-ela-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-13 |  |
 | UT Health San Antonio | [Research Services Librarian](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8437) | San Antonio, TX, United States |  | 2026-11-13 |  |
 | CSC Generation | [Seasonal Chef Instructor (Sur La Table)](https://jobs.lever.co/cscgeneration-2/d02d9a5a-787c-4448-bf57-f16641e278d9) | Westlake, OH |  | 2026-11-12 |  |
-| Playbook | [Yoga Instructor (Contractor)](https://jobs.lever.co/playbook/4b273521-6abb-4e6f-b8e0-bd3038549477) | Redwood City, CA | $50 to $65/hour | 2026-11-12 |  |
 | Studyfetch | [Tutors](https://ats.rippling.com/studyfetch/jobs/f7a32366-8db5-4928-9c14-b60b5ddf2d65) | Beverly Hills, CA | $200 to $250/hour | 2026-11-12 |  |
 | BelovED Community & Empowerment Academy Charter Schools | [High School STEM Support Teacher/ TA](https://apply.workable.com/j/BF8771DC17) | Jersey City, New Jersey, United States | $44,000 to $59,000 | 2026-11-12 |  |
 | Brella | [Teacher - Pasadena](https://brella.breezy.hr/p/4ff105a72e15-teacher-pasadena) | Pasadena, CA |  | 2026-11-11 |  |

@@ -1,11 +1,22 @@
 # Internships and co-ops: Healthcare
 
-3,173 open, newest first (by the date the scraper first saw them), updated 2026-12-15. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,184 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags come from the posting text and can be wrong. Check the posting before you apply.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Genesis Orthopedics & Sports Medicine | [Gap Year Medical Assistant Intern (2027 Cohort)](https://apply.workable.com/j/3E93F1EE7B) | Aurora, Illinois, United States |  | 2026-12-16 |  |
+| Anchor QEA | [Internship - Health & Safety](https://anchorqea.bamboohr.com/careers/883) | Houston, Texas, United States | $23/hour | 2026-12-16 |  |
+| Christus Health | [Student Clinical - Nursing Internship](https://careers.christushealth.org/opportunity/student-clinical-nursing-internship-398548) | Lake Charles, LA, US |  | 2026-12-16 |  |
+| Corcept Therapeutics | [Clinical Development (Neurology) Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290510004) | Redwood City, California, United States | $27 to $33/hour | 2026-12-16 |  |
+| Corcept Therapeutics | [Clinical Development (Oncology) Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290524004) | Redwood City, California, United States | $27 to $33/hour | 2026-12-16 |  |
+| Corcept Therapeutics | [Clinical Operations Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6292418004) | Redwood City, California, United States | $27 to $33/hour | 2026-12-16 |  |
+| Corcept Therapeutics | [Clinical Trial Safety Operations Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290456004) | Redwood City, California, United States | $27 to $33/hour | 2026-12-16 |  |
+| Corcept Therapeutics | [Oncology Medical Affairs Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6292401004) | Redwood City, California, United States | $27 to $33/hour | 2026-12-16 |  |
+| Grace Health | [Medical Assistant - CCMA Apprenticeship Program](https://grace-health.breezy.hr/p/d399c583eafd-medical-assistant-ccma-apprenticeship-program) | Battle Creek, MI | $17/hour | 2026-12-16 |  |
+| Home Market Foods | [R&D Co-Op Food Technologist](https://job-boards.greenhouse.io/homemarketfoods/jobs/5327711007) | Norwood, MA | $25/hour | 2026-12-16 | no visa sponsorship |
+| TTUHSC | [Student Assistant - Graduate Medical Education](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5284&PageType=JobDetails&jobid=930417) | Lubbock, TX | $100,000 | 2026-12-16 |  |
 | Milliman | [Healthcare Policy Analyst – Intern (NYATL Health)](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=e9c83197-5ad7-4a34-93f9-c32ad55bbe13) | New York, NY, USA | $19 to $43/hour | 2026-12-15 |  |
 | UTHealth Houston | [Administrative Intern in Medical Writing](https://careers.uth.tmc.edu/us/en/job/260002OI) | Texas Medical Center-Houston, Texas, United States |  | 2026-12-15 |  |
 | Alliance Animal Health | [DVM Student Externship - Ocala Veterinary Hospital](https://jobs.smartrecruiters.com/AllianceAnimalHealth/744000166999545-dvm-student-externship-ocala-veterinary-hospital) | Ocala, FL, us |  | 2026-12-15 |  |
@@ -745,14 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105354) | 8468 TAMARACK BAY, Woodbury, Minnesota,United States | $30 to $42/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105308) | 2150 EAGLE CREEK LN., Woodbury, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105546) | 1515 COUNTY ROAD B W, Roseville, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105483) | 41 EAST CALHOUN STREET, Sumter, South Carolina,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105543) | 353 E. MAIN ST., Jackson, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105494) | 1300 STATE HIGHWAY 55 NE, Buffalo, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105256) | 2620 WEST BREESE ROAD, Lima, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105632) | 205 EAST MAIN ST, Circleville, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105604) | 2730 COUNTY ROAD E, White Bear Lake, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105279) | 2021 MARKET DR, Stillwater, Minnesota,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105869) | 1127 N. BRIDGE STREET, Elkin, North Carolina,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105660) | 3575 BROADWAY, Grove City, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105642) | 15800 87TH ST NE, Otsego, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105592) | 3066 STATE RT. 160, Gallipolis, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
