@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Finance, accounting and banking
 
-479 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+478 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -88,7 +88,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | M&T Bank | [Universal Banker](https://mtb.wd5.myworkdayjobs.com/MTB/job/Dover-DE/Universal-Banker_R92268) | Dover, DE | $18.68 to $31.14/hour | 2026-11-26 | FY2026 H-1B LCAs (52) |
 | M&T Bank | [Universal Banker](https://mtb.wd5.myworkdayjobs.com/MTB/job/Clifton-Park-NY/Universal-Banker_R92452) | Clifton Park, NY | $18.68 to $31.14/hour | 2026-11-26 | FY2026 H-1B LCAs (52) |
 | M&T Bank | [Universal Banker](https://mtb.wd5.myworkdayjobs.com/MTB/job/Jericho-NY/Universal-Banker_R92396) | Jericho, NY | $22.79 to $37.99/hour | 2026-11-25 | FY2026 H-1B LCAs (52) |
-| Milliman | [Actuarial Intern - Milliman Property and Casualty Practices - Summer 2027 - remote, hybrid, or onsite](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=be167a54-bc63-4ff5-b21a-9e843f8c4612) · Summer 2027 | Wakefield, MA, USA; South Burlington, VT, USA; Brookfield, WI, USA; Ch (hybrid) | $21 to $46/hour | 2026-11-25 | FY2026 H-1B LCAs (15) |
 | Accenture | [Customer Service Associate - Group Insurance](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/San-Antonio-10931-Laureate-Drive-OPS/Customer-Service-Associate---Group-Insurance_R00374694) | San Antonio, 10931 Laureate Drive, OPS | $21.68 to $40.53/hour | 2026-11-25 | FY2026 H-1B LCAs (1,991) |
 | Bank of America | [Financial Center Manager - Hillsdale Financial Center](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/San-Mateo/Financial-Center-Manager---Hillsdale-Financial-Center_26043371-2) | San Mateo | $76,500 to $109,200 | 2026-11-25 | FY2026 H-1B LCAs (2) |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Capital Market](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Austin/Merrill-Advisor-Development-Program---Financial-Advisor--Capital-Market_26043683) | Austin |  | 2026-11-25 | FY2026 H-1B LCAs (2) |

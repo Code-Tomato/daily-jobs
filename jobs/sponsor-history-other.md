@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Other
 
-566 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+562 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -279,7 +279,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Symbotic | [New Grad- BIM Modeler](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/New-Grad--BIM-Modeler_R8435) | USA Wilmington, MA - HQ | $79,500 to $116,600 | 2026-11-06 | FY2026 H-1B LCAs (63) |
 | Toyota Research Institute | [Accelerated Science Intern, Multi-Agent Learning and Coordination](https://jobs.lever.co/tri/86e6a285-bb0a-4e84-8bf9-bd498d45c33d) | Los Altos, CA | $45 to $70/hour | 2026-11-06 | FY2026 H-1B LCAs (21) |
 | Baylor Scott & White Health | [Collector 1](https://jobs.bswhealth.com/us/en/job/26015010) | Temple, Texas, United States |  | 2026-11-06 | FY2026 H-1B LCAs (13) |
-| NVIDIA | [VLSI Timing Methodology Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-Timing-Methodology-Intern---Summer-2027_JR2026798) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-05 | FY2026 H-1B LCAs (2,985) |
 | Guidehouse | [Admitting Representative - onsite](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---CA-Ventura/Admitting-Representative---onsite_46389) | US - CA, Ventura | $38,000 to $63,000 | 2026-11-05 | FY2026 H-1B LCAs (24) |
 | Natera | [Shipping Specialist - Pleasanton, CA (Mid Shift)](https://job-boards.greenhouse.io/natera/jobs/6241512004) | Pleasanton, CA | $17.09 to $22/hour | 2026-11-05 | FY2026 H-1B LCAs (71) |
 | Hive Financial Systems | [HFA Internship 2027](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5283228007) · Summer 2027 | Atlanta, Georgia |  | 2026-11-05 | FY2026 H-1B LCAs (4) |
@@ -331,7 +330,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bertelsmann | [Inventory Control Clerk](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000159676920-inventory-control-clerk) | Louisville, Kentucky (KY), us |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Center for Strategic and International Studies, Inc. | [Spring Intern, Asia Maritime Transparency Initiative](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4476570009) · Spring | Washington, D.C. | $18.40 to $20.40/hour | 2026-11-04 | FY2026 H-1B LCAs (8) |
 | Center for Strategic and International Studies, Inc. | [Spring Intern, Center for the Industrial Base](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4474425009) · Spring | Washington, D.C. | $18.40 to $20.40/hour | 2026-11-04 | FY2026 H-1B LCAs (8) |
-| Aspen Skiing Company | [Concierge - Limelight Mammoth - Winter](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000159492029-concierge-limelight-mammoth-winter) | Mammoth Lakes, CA, us |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Ayar Labs | [Intern, Laser Die Validation](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a19e0f78b5051e) | San Jose, CA, United States | $50 to $60/hour | 2026-11-04 | FY2026 H-1B LCAs (18) |
 | Baylor Scott & White Health | [PRN Chaplain 1](https://jobs.bswhealth.com/us/en/job/26019977) | Dallas, Texas, United States |  | 2026-11-04 | FY2026 H-1B LCAs (13) |
 | Baylor Scott & White Health | [CRNA Temple Memorial](https://jobs.bswhealth.com/us/en/job/26020418) | Temple, Texas, United States |  | 2026-11-04 | FY2026 H-1B LCAs (13) |
@@ -344,7 +342,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Kronospan | [Production Trainee, MDF](https://jobs.smartrecruiters.com/Kronospan/744000159248459-production-trainee-mdf) | Anniston, Alabama, us |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Covista | [Student Support Liaison](https://jobs.smartrecruiters.com/Covista/744000158529849-student-support-liaison) | Indianapolis, IN, us | $23 to $25/hour | 2026-11-04 | FY2026 H-1B LCAs (8) |
 | Center for a New American Security | [Development Intern](https://cnas.bamboohr.com/careers/139) | Washington, District of Columbia, United States | $1,900/month | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| Center for Strategic and International Studies, Inc. | [Spring Intern, Freeman Chair in China Studies](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4469684009) · Spring | Washington, D.C. | $18.40 to $20.40/hour | 2026-11-04 | FY2026 H-1B LCAs (8) |
 | Center for Strategic and International Studies, Inc. | [Spring Intern, Japan Chair](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4464393009) · Spring | Washington, D.C. | $18.40 to $20.40/hour | 2026-11-04 | FY2026 H-1B LCAs (8) |
 | Baylor Scott & White Health | [Guest Services Concierge – Full Time, Evenings & Weekends](https://jobs.bswhealth.com/us/en/job/26018524) | Waco, Texas, United States |  | 2026-11-04 | FY2026 H-1B LCAs (13) |
 | Equinox | [Licensed Esthetician, San Ramon](https://jobs.smartrecruiters.com/Equinox/744000158112894-licensed-esthetician-san-ramon) | San Ramon, CA, us | $16.90 to $76/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
@@ -477,7 +474,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Baylor Scott & White Health | [Access Services Rep 1](https://jobs.bswhealth.com/us/en/job/26012598) | Irving, Texas, United States |  | 2026-10-22 | FY2026 H-1B LCAs (13) |
 | Baylor Scott & White Health | [Access Services Representative I - PRN, Days (5a-7p)](https://jobs.bswhealth.com/us/en/job/26019607) | Mckinney, Texas, United States |  | 2026-10-22 | FY2026 H-1B LCAs (13) |
 | Chevron | [Field Specialist](https://careers.chevron.com/job/carlsbad/field-specialist/38138/102254955280) | Carlsbad, New Mexico |  | 2026-10-22 | FY2026 H-1B LCAs (12) |
-| Elevance Health | [Crisis & Referral Specialist- NEVADA](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/NV-LAS-VEGAS-9133-W-RUSSELL-RD/Crisis---Referral-Specialist--NEVADA_JR210658) | NV-LAS VEGAS, 9133 W RUSSELL RD | $23.11 to $36.40/hour | 2026-10-21 | FY2026 H-1B LCAs (233) |
 | Kiewit | [Quality Specialist 1 - Kiewit Water Facilities South](https://kiewitcareers.kiewit.com/job/Point-Pleasant-Quality-Specialist-1-Kiewit-Water-Facilities-South-WV/1442184400/) | Abilene, TX, US |  | 2026-10-21 | FY2026 H-1B LCAs (17) |
 | Baylor Scott & White Health | [Access Services IV Spec 1](https://jobs.bswhealth.com/us/en/job/26018728) | Duncanville, Texas, United States |  | 2026-10-21 | FY2026 H-1B LCAs (13) |
 | Core Laboratories | [Inspector Trainee](https://corelab.wd12.myworkdayjobs.com/CLB/job/Corpus-Christi-Texas/Inspector-Trainee_R1501) | Corpus Christi, Texas |  | 2026-10-21 | FY2026 H-1B LCAs (3) |

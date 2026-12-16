@@ -1,6 +1,6 @@
 # New grad and entry level: Civil, construction and environmental
 
-846 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+843 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -444,7 +444,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Trilon Group | [Entry-Level Transportation Engineer](https://trilongroup.pinpointhq.com/en/postings/e489ba9b-57c9-4dbf-8a9e-a978bd6fd5b5) | Glen Allen, Virginia |  | 2026-11-05 | no visa sponsorship |
 | Curtin Maritime | [Project Engineer - Nationwide (Travel Required)](https://curtinmaritime.bamboohr.com/careers/369) | Houston, Texas, United States |  | 2026-11-04 |  |
 | Curtin Maritime | [Project Engineer - Nationwide (Travel Required)](https://curtinmaritime.bamboohr.com/careers/375) | Jacksonville, Florida, United States |  | 2026-11-04 |  |
-| NVIDIA | [GPU System and Scheduling Architect – New College Grad 2026](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/GPU-System-and-Scheduling-Architect---New-College-Grad-2026_JR2028824) | US, CA, Santa Clara |  | 2026-11-04 | FY2026 H-1B LCAs (2,985) |
 | The Hill Group | [Construction Project Engineer - Metal Enclosures](https://hillgrp.bamboohr.com/careers/290) | Franklin Park, Illinois, United States |  | 2026-11-04 |  |
 | KPFF Consulting Engineers | [Transportation Engineering Designer](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990016630576-transportation-engineering-designer-) | Coeur d'Alene, ID, us | $80,000 to $100,000 | 2026-11-04 |  |
 | City of Gulfport | [GSE I - Traffic Control](https://city-of-gulfport.breezy.hr/p/4982cc182ab6-gse-i-traffic-control) | Gulfport, MS | $14.26/hour | 2026-11-04 |  |
@@ -756,3 +755,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Trilon Group | [Construction Inspector](https://trilongroup.pinpointhq.com/en/postings/2674ae2b-2082-44bb-a796-25d23117d47f) | Blacksburg, Virginia |  | 2026-11-04 | no visa sponsorship |
 | Trilon Group | [Junior Inspector - Construction Services (CEI)](https://trilongroup.pinpointhq.com/en/postings/2851be3f-ad70-4e0b-acc9-385397c61079) | Columbia, South Carolina |  | 2026-11-04 |  |
 | Trilon Group | [Project Engineer (EIT/EI) - Land Development](https://trilongroup.pinpointhq.com/en/postings/9716d326-acfb-4b45-8acc-243403ce97f6) | Linthicum Heights, Maryland |  | 2026-11-04 |  |
+| Trilon Group | [Civil Analyst I](https://trilongroup.pinpointhq.com/en/postings/17b7f7ed-8a32-4b6a-b72a-ae017e49ce4f) | Baton Rouge, Louisiana (hybrid) |  | 2026-11-04 |  |

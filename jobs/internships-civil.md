@@ -1,6 +1,6 @@
 # Internships and co-ops: Civil, construction and environmental
 
-689 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+687 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -265,8 +265,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | McGuire & Hester | [Project Engineer Intern](https://mcguire-hester.breezy.hr/p/99d5b4e4245d-project-engineer-intern) | Bay Area, CA | $26.50 to $30.50/hour | 2026-11-05 |  |
 | Charles F. Evans Company | [Union Construction Roofing Apprentice Local 203](https://chasf.bamboohr.com/careers/43) | Elmira, New York, United States |  | 2026-11-05 |  |
 | econstruct | [Junior Structural Engineer Intern](https://jobs.lever.co/econstruct/29303db4-8187-40e6-b9a4-989cef41b28c) | Raleigh, NC |  | 2026-11-05 |  |
-| Jobs for Lebanon | [Architectural Intern](https://jobs.smartrecruiters.com/JobsForLebanon/743999984403181-architectural-intern) | Washington, DC, us |  | 2026-11-05 |  |
-| Jobs for Lebanon | [Architectural Intern](https://jobs.smartrecruiters.com/JobsForLebanon/743999984393803-architectural-intern) | Washington, DC, us |  | 2026-11-05 |  |
 | ALLY Construction Services | [Construction Management Intern/Co-Op](https://allyconstruction.bamboohr.com/careers/32) | Lansdale, Pennsylvania, United States |  | 2026-11-05 |  |
 | HUSH | [Intern: Architectural Design](https://jobs.lever.co/hush/eaa27df1-c9f2-43ee-9aab-94556d57ac8e) | Brooklyn, NY |  | 2026-11-05 |  |
 | Athena Engineering, Inc. | [Internship - Construction, Building Automation or Business Development](https://athenaengineering.bamboohr.com/careers/27) | San Dimas, California, United States |  | 2026-11-05 | FY2026 H-1B LCAs (1) |

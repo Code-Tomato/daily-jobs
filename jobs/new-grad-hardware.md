@@ -1,6 +1,6 @@
 # New grad and entry level: Hardware, chips and embedded
 
-1,162 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,141 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -264,7 +264,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Microchip | [Engineer I- Yield Enhancement](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Engineer-I--Yield-Enhancement_R23-26) | AZ - Chandler |  | 2026-12-01 |  |
 | National Vision | [Sales Associate - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000164408240-sales-associate-optical-specialist-part-time) | Carrollwood, FL, us |  | 2026-12-01 |  |
 | National Vision | [Sales Associate - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000164408959-sales-associate-optical-specialist-part-time) | Pittsburgh (North Fayette/Robinson), PA, us |  | 2026-12-01 |  |
-| NVIDIA | [Optical Package Test Engineer - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Optical-Package-Test-Engineer---New-College-Grad-2027_JR2029525) | US, CA, Santa Clara |  | 2026-12-01 | FY2026 H-1B LCAs (2,985) |
 | Seagate | [Wafer Sustaining Engineer - Early Career](https://seagatecareers.com/job/Bloomington-Wafer-Sustaining-Engineer-Early-Career-MN/1454437700/) | Normandale, United States | $66,000 to $79,000 | 2026-12-01 |  |
 | SpaceX | [Automation & Controls Engineer, Data Center Facilities](https://boards.greenhouse.io/spacex/jobs/8962536002?gh_jid=8962536002) | Memphis, TN |  | 2026-12-01 | US citizens/persons only |
 | SpaceX | [Wireless Firmware Engineer (Starlink Mobile)](https://boards.greenhouse.io/spacex/jobs/8965841002?gh_jid=8965841002) | Redmond, WA | $125,000 to $200,000 | 2026-12-01 | US citizens/persons only |
@@ -396,7 +395,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Microsoft | [Memory Circuit Design Engineer](https://apply.careers.microsoft.com/careers/job/1970393557074579) | Raleigh, NC, US | $85,400 to $183,700 | 2026-11-18 | FY2026 H-1B LCAs (6,067) |
 | MKS Instruments | [Optics Coater 2](https://mksinst.wd1.myworkdayjobs.com/MKSCareersAmericas/job/Rochester-NY/Optics-Coater-2_R23870) | Rochester, NY | $18.89 to $31.49/hour | 2026-11-18 | US citizens/persons only |
 | Analog Devices | [Analog Design Engineer - Summer 2027 Start](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Analog-Design-Engineer---Summer-2027-Start_R265973-1) · Summer 2027 | US, AZ, Chandler, East Elliot |  | 2026-11-18 | FY2026 H-1B LCAs (233) |
-| Applied Materials | [New College Grad - Process Engineer III - PhD (2027 Summer Cohort)](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/New-College-Grad---Process-Engineer-III---PhD--2027-Summer-Cohort-_R2627920) · Summer 2027 | Santa Clara,CA | $124,000 to $171,000 | 2026-11-18 |  |
 | BAYADA Home Health Care | [Direct Support Professional - DSP](https://jobs.bayada.com/en/jobs?gh_jid=8948198002) | Canonsburg, PA 15317 / 40.269759023 / -80.15689207 | $18/hour | 2026-11-18 | FY2026 H-1B LCAs (1) |
 | General Matter | [Process Engineer (New Grad)](https://job-boards.greenhouse.io/generalmatter/jobs/5485524008) | Los Angeles, CA | $96,000 to $106,000 | 2026-11-18 | clearance |
 | GM | [Casting Process Engineer – Development Program](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Saginaw-Michigan-United-States-of-America/Casting-Process-Engineer---Development-Program_JR-202614031) | Saginaw, Michigan, United States of America |  | 2026-11-18 | no visa sponsorship |
@@ -597,7 +595,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Astrolab | [PCB Designer (All Levels)](https://astrolab.pinpointhq.com/en/postings/80da9cd0-c752-4756-9e71-d15ae552517d) | Hawthorne, CA |  | 2026-11-05 |  |
 | Smithsonian Institution | [Electronics Engineer,(IS-855-12)](https://trustcareers.si.edu/en/postings/2ab4b90f-2086-4169-a680-ba937c037053) | Cambridge, MA |  | 2026-11-05 | FY2026 H-1B LCAs (3) |
 | Northwood Space | [Lifecycle Electrical Engineer (Prism) - New Grad](https://jobs.ashbyhq.com/northwoodspace/ca559bda-f67e-4bbd-a9d8-4737b5fe02e0) | Torrance, CA | $105,000 to $145,000 | 2026-11-04 | US citizens/persons only |
-| NVIDIA | [PCIe Post-Silicon Validation Engineer - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PCIe-Post-Silicon-Validation-Engineer---New-College-Grad-2027_JR2029108) | US, CA, Santa Clara |  | 2026-11-04 | FY2026 H-1B LCAs (2,985) |
 | IB Abel Inc | [Electrical Engineer - Entry Level](https://ibabel.bamboohr.com/careers/526) | York, Pennsylvania, United States |  | 2026-11-04 |  |
 | Micron | [New College Grad - AMHS Equipment Engineer - ID1](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AMHS-Equipment-Engineer---ID1_JR115382) | Boise, ID - ID1 |  | 2026-11-04 |  |
 | AHRC NYC | [DSP Complex Needs - Brooklyn](https://jobs.smartrecruiters.com/AHRCNYC1/744000159624339-dsp-complex-needs-brooklyn) | Brooklyn, New York, us | $22/hour | 2026-11-04 | FY2026 H-1B LCAs (12) |
@@ -756,3 +753,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Fuse | [Electrical Engineer](https://jobs.ashbyhq.com/Fuse/3332486a-dd5d-40db-b745-e92017642ebc) | San Leandro, California |  | 2026-11-04 | US citizens/persons only |
 | Jobs for Humanity | [Electrical Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000039429295-electrical-engineer) | San Francisco, CA, us |  | 2026-11-04 |  |
 | Verista, Inc. | [CQV/Process Engineer (New Grad)](https://job-boards.greenhouse.io/veristainc/jobs/4502643008) | Kalamazoo, MI |  | 2026-11-04 |  |
+| The Boring Company | [Electrical Integration Technician](https://jobs.gem.com/the-boring-company/77663c99-21e3-4810-945e-b6b80651e953) | Bastrop, TX |  | 2026-11-04 | no visa sponsorship |
+| Mussett Nicholas & Associates | [Electrical Controls Engineer (New Grad)](https://mussett-nicholas-associates.breezy.hr/p/298135c67910-electrical-controls-engineer-new-grad) | Indianapolis, IN |  | 2026-11-04 |  |
+| The Boring Company | [Electrical Engineer](https://jobs.gem.com/the-boring-company/bb939331-84dc-4f52-9825-87cf3aeed87d) | Bastrop, TX |  | 2026-11-04 |  |

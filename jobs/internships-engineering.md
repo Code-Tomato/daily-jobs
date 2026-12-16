@@ -1,6 +1,6 @@
 # Internships and co-ops: Other engineering
 
-487 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+484 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -95,7 +95,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Keysight | [Signal Monitoring & Signal Intelligence Internship](https://jobs.keysight.com/careers-home/jobs/59379) | Santa Rosa, California | $38.31 to $41.25/hour | 2026-12-01 | no visa sponsorship |
 | Rivian | [Engineering Intern - Design for Reliability (Spring 2027 Co-Op)](https://careers.rivian.com/careers-home/jobs/33705) · Spring 2027 | Irvine, California | $26 to $45/hour | 2026-12-01 | no visa sponsorship |
 | SyberJet Aircraft | [Engineering Intern](https://syberjet.bamboohr.com/careers/124) | Chandler, Arizona, United States |  | 2026-11-30 |  |
-| Hearst | [WMUR Engineering and Production Intern](https://job-boards.greenhouse.io/hearst/jobs/4466180009) | Manchester, NH, United States |  | 2026-11-30 |  |
 | FSH Technologies | [Engineer - Intern](https://jobs.ashbyhq.com/FSH/baa9ae85-a578-4017-a41a-fc4999a4e077) | Philadelphia |  | 2026-11-30 |  |
 | BETA Technologies Summer 2027 Internships | [Aircraft Design & Engineering Internships - Summer 2027](https://job-boards.greenhouse.io/summer2027/jobs/4398138009) · Summer 2027 | South Burlington, Vermont, United States | $22 to $32/hour | 2026-11-30 |  |
 | Elveo | [Engineering Internship](https://jobs.ashbyhq.com/Elveo/8d009d59-e18d-4771-80ed-ccaca41e86ef) | Chantilly, VA |  | 2026-11-30 | US citizens/persons only |
@@ -157,7 +156,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Riot Games | [Anti-Cheat Engineering Intern (Masters/PhD) - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356789?gh_jid=8356789) · Summer 2027 | Los Angeles, USA | $80.77/hour | 2026-11-12 | FY2026 H-1B LCAs (74), no visa sponsorship |
 | Seagate | [Development Engineer Internship](https://seagatecareers.com/job/Bloomington-Development-Engineer-Internship-MN/1450018100/) | Normandale, United States | $27 to $31/hour | 2026-11-12 |  |
 | Wade Trim | [Engineer Summer Intern - #3083](https://jobs.lever.co/wadetrim/4369ca95-c13b-4687-a29a-8bd93fcbd0f3) · Summer | Pittsburgh, PA |  | 2026-11-12 |  |
-| NVIDIA | [Performance Engineering Intern, Platform Performance and Power - Spring 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Performance-Engineering-Intern--Platform-Performance-and-Power----Spring-2027_JR2029541) · Spring 2027 | US, CA, Santa Clara |  | 2026-11-11 | FY2026 H-1B LCAs (2,985) |
 | Blizzard Entertainment | [Blizzard 2027 Summer Internships - Animation & Cinematic Tools Engineering](https://careers.blizzard.com/global/en/job/R028350) · Summer 2027 | Irvine, California, United States of America | $20 to $50/hour | 2026-11-11 | FY2026 H-1B LCAs (46) |
 | Entegris | [New Product Introduction Engineering Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Colorado-Springs-CO/New-Product-Introduction-Engineering-Intern_REQ-15880) · Summer 2027 | Colorado Springs, CO | $20 to $30/hour | 2026-11-11 | FY2026 H-1B LCAs (29) |
 | Entegris | [R&D Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Franklin-MA/R-D-Intern_REQ-15857-1) · Summer 2027 | Franklin, MA | $20 to $30/hour | 2026-11-11 | FY2026 H-1B LCAs (29) |
@@ -460,7 +458,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Quanta Services | [Engineer Intern](https://careers-quanta.icims.com/jobs/18589/engineer-intern/job) | Spokane Valley, WA | $19/hour | 2026-10-20 |  |
 | Constellation Energy | [Summer 2027 Enviromental Engineering Internship - Kennett Square, PA](https://jobs.constellationenergy.com/careers-home/jobs/138705) · Summer 2027 | Kennett Square, Pennsylvania |  | 2026-10-20 |  |
 | Garmin | [Aviation Human Factors Intern](https://careers.garmin.com/careers-home/jobs/20158) | Olathe, Kansas |  | 2026-10-20 |  |
-| Western Digital | [Summer/Fall 2027 Co-Op: Channel Integration](https://jobs.smartrecruiters.com/WesternDigital/744000149106240-summer-fall-2027-co-op-channel-integration) · Fall 2027 | Rochester, MN, us |  | 2026-10-20 |  |
 | Keysight | [IC Test Intern](https://jobs.keysight.com/careers-home/jobs/54259) | Santa Rosa, California | $39.53 to $51.43/hour | 2026-10-20 | no visa sponsorship |
 | Quanta Services | [Quanta Services Internship(s) -Engineering / Summer 2027](https://careers-quanta.icims.com/jobs/18320/quanta-services-internship%28s%29--engineering-%7c-summer-2027/job) · Summer 2027 | Houston, TX |  | 2026-10-20 |  |
 | Bosch | [Service Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000148246120-service-engineer-intern) | Lincolnshire, IL, us | $18 to $28/hour | 2026-10-20 |  |

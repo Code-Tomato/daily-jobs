@@ -1,6 +1,6 @@
 # Internships and co-ops: Science and research
 
-155 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+154 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -63,7 +63,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Cell Signaling Technology | [Lab Internship](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4730880006) | DANVERS, MA |  | 2026-11-24 | no visa sponsorship |
 | Capable Labs | [Chemistry Intern](https://jobs.ashbyhq.com/Capable/845ee46b-33f0-45fe-abcd-aee369f512b1) | San Francisco |  | 2026-11-21 | visa sponsorship possible |
 | JPMorgan Chase | [2027 Applied Research Associate - Summer Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809359) · Summer | New York, NY, United States |  | 2026-11-21 |  |
-| NVIDIA | [Technical Marketing Engineering Intern, Digital Biology and Scientific Computing - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--Digital-Biology-and-Scientific-Computing---Summer-2027_JR2029793) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-21 | FY2026 H-1B LCAs (2,985) |
 | Amgen | [Grad Intern – Biophysical Assay Technology Development (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Grad-Intern---Biophysical-Assay-Technology-Development--Summer-2027-_R-261996) · Summer 2027 | US - California - South San Francisco | $35.34 to $41.20/hour | 2026-11-20 |  |
 | Analog Devices | [Biomedical Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Biomedical-Engineering-Intern_R267570) · Summer 2027 | US, MA, Wilmington | $22 to $41/hour | 2026-11-20 | FY2026 H-1B LCAs (233) |
 | Nike | [NIKE Inc. Nike Sports Research Lab, Innovation, Researcher Graduate Internship](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/NIKE-Inc-Nike-Sports-Research-Lab--Innovation--Researcher-Graduate-Internship_R-97644) | Beaverton, Oregon |  | 2026-11-20 |  |

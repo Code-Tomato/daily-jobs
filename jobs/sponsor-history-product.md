@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Product, program and project management
 
-157 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+153 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -35,7 +35,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Telnyx | [Associate Technical Project Manager](https://job-boards.greenhouse.io/telnyx54/jobs/8040550003) | Remote |  | 2026-11-24 | FY2026 H-1B LCAs (7) |
 | Kikoff | [Associate Program Manager, Customer Experience](https://job-boards.greenhouse.io/kikoff/jobs/4517998009) | San Francisco | $103,000 to $155,000 | 2026-11-21 | FY2026 H-1B LCAs (25) |
 | Eating Recovery Center | [Child and Adolescent Program Manager](https://job-boards.greenhouse.io/erc8585757pathlight53t353/jobs/4515615009) | IL-Northbrook | $66,000 to $77,900 | 2026-11-20 | FY2026 H-1B LCAs (4) |
-| NVIDIA | [Product Management MBA Intern, GenAI Data Strategy - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-20 | FY2026 H-1B LCAs (2,985) |
 | Trimble | [Program Management Analyst Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Program-Management-Analyst-Intern_R58472) | US - CO, Westminster | $19.62 to $29.47/hour | 2026-11-20 | FY2026 H-1B LCAs (56) |
 | CrowdStrike | [MBA Product Manager Intern](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/MBA-Product-Manager-Intern_R30957) · Spring 2027 | USA - Sunnyvale, CA | $38 to $45/hour | 2026-11-20 | FY2026 H-1B LCAs (99) |
 | Kinder Morgan | [2027 BOLT Intern – Engineering (Integrity-OSG)](https://careers.kindermorgan.com/careers-home/jobs/7190) | HOUSTON, Texas |  | 2026-11-20 | FY2026 H-1B LCAs (5) |
@@ -51,7 +50,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Alarm.com | [Product Manager](https://job-boards.greenhouse.io/alarmcom/jobs/8916792002) | Tysons, Virginia | $90,000 to $110,000 | 2026-11-12 | FY2026 H-1B LCAs (8) |
 | IXL Learning | [IXL Associate Product Manager](https://www.ixl.com/company/jobs?gh_jid=8936808002) | San Mateo, CA |  | 2026-11-12 | FY2026 H-1B LCAs (27) |
 | TikTok | [Project Manager Graduate (Linehaul Management) - 2027 Start](https://lifeattiktok.com/search/7706600831827085621) | Middlesex, New Jersey, United States of America |  | 2026-11-11 | FY2026 H-1B LCAs (409) |
-| NVIDIA | [Product Management Space Compute MBA Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-Space-Compute-MBA-Intern---Summer-2027_JR2029628) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-10 | FY2026 H-1B LCAs (2,985) |
 | City and County of San Francisco | [Capital & Planning Division - Student Intern Program, Summer 2027 – Open Space Planning & Project Management -](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016745446-capital-planning-division-student-intern-program-summer-2027-open-space-planning-project-management-recreation-park-dept-5380-) · Summer 2027 | San Francisco, CA, us | $37.95/hour | 2026-11-10 | FY2026 H-1B LCAs (7) |
 | TikTok | [Product Operations Intern (SoundOn) - 2027 Start](https://lifeattiktok.com/search/7704784971953916213) | Los Angeles, California, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
 | TikTok | [GEO Content Product Manager Intern (TikTok Local Services) - 2027 Start](https://lifeattiktok.com/search/7696000178264361269) | San Jose, California, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
@@ -90,8 +88,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [Product Manager Graduate (TikTok LIVE - Platform Trust And Ecosystem) - 2027 Start](https://lifeattiktok.com/search/7680761598014015797) | San Jose, California, United States of America |  | 2026-10-26 | FY2026 H-1B LCAs (409) |
 | TikTok | [Product Manager Project Intern (GMPT Sales and Operations Management Platform) - 2026 Start (BS/ MS)](https://lifeattiktok.com/search/7620569902743406901) | San Jose, California, United States of America |  | 2026-10-22 | FY2026 H-1B LCAs (409) |
 | TikTok | [Product-Led-Growth Product Manager Project Intern (Product Lead Growth) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7655421207605889333) | San Jose, California, United States of America |  | 2026-10-22 | FY2026 H-1B LCAs (409) |
-| NVIDIA | [Product Management MBA Intern, Data Center GPU - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Data-Center-GPU---Summer-2027_JR2025670-1) · Summer 2027 | US, CA, Santa Clara |  | 2026-10-20 | FY2026 H-1B LCAs (2,985) |
-| NVIDIA | [Product Management MBA Intern, Laptop - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Laptop---Summer-2027_JR2025905) · Summer 2027 | US, CA, Santa Clara |  | 2026-10-20 | FY2026 H-1B LCAs (2,985) |
 | Dick's Sporting Goods | [Product Management - Summer 2027 Corporate Internship](https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Product-Management---Summer-2027-Corporate-Internship_202608791-1) · Summer 2027 | Customer Support Center (hybrid) |  | 2026-10-20 | FY2026 H-1B LCAs (15) |
 | Danaher | [Product Management & Marketing Intern (Summer 2027 Intern)](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Logan-Utah-United-States/Product-Management---Marketing-Intern--Summer-2027-Intern-_R1317692) · Summer 2027 | Logan, Utah, United States |  | 2026-10-20 | FY2026 H-1B LCAs (1) |
 | Bedrock Robotics | [2027 Internship Product Intern](https://jobs.ashbyhq.com/bedrock-robotics/e199e72a-0361-40dc-8fd3-e02e534af85a) | San Francisco, CA |  | 2026-10-20 | FY2026 H-1B LCAs (3) |

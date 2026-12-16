@@ -1,6 +1,6 @@
 # Internships and co-ops: Other
 
-1,566 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,551 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -173,7 +173,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Sierra Space | [2027 Summer Internship - Real Estate](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Real-Estate_R26628-1) · Summer 2027 | Louisville, CO | $27 to $38.50/hour | 2026-12-06 | US citizens/persons only |
 | AbbVie | [2027 mRNA Process Development Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017248506-2027-mrna-process-development-intern) | North Chicago, IL, us |  | 2026-12-05 | FY2026 H-1B LCAs (178) |
 | Circle Logistics | [Summer Internship 2027](https://jobs.smartrecruiters.com/CircleLogistics1/3743990017255956-summer-internship-2027) · Summer | Fort Wayne, IN, us | $15/hour | 2026-12-05 | FY2026 H-1B LCAs (1) |
-| El Paso Electric | [INTERN-GRID](https://ibrvjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2805) | El Paso, TX, United States | $15 to $20/hour | 2026-12-05 |  |
 | Front Row Group | [Internship Spring 2027 - Influencer + Creator Focus](https://frontrowgroup.teamtailor.com/jobs/8845119-internship-spring-2027-influencer-creator-focus) · Spring 2027 | San Diego, United States |  | 2026-12-05 | FY2026 H-1B LCAs (1) |
 | Infineon | [Internship - DC/DC Power Supply Application](https://jobs.infineon.com/careers/job/563808972471139) | El Segundo, CA, US | $21.50 to $39/hour | 2026-12-05 |  |
 | McWane, Inc. | [Tyler Union - CMMS Intern](https://jobs.smartrecruiters.com/McWaneInc/3743990017245387-tyler-union-cmms-intern) | Anniston, AL, us |  | 2026-12-05 | FY2026 H-1B LCAs (2) |
@@ -279,7 +278,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Children's Health (Dallas) | [Summer 2027 Graduate Internship](https://jobsearch.childrens.com/us/en/job/34151) · Summer 2027 | Dallas, TX, US |  | 2026-11-30 |  |
 | SAP IT Business Systeme | [SAP iXp Intern - NA Campaign Advisory & Execution](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000163541279-sap-ixp-intern-na-campaign-advisory-execution) | Alpharetta, Georgia, us |  | 2026-11-30 |  |
 | Hearst | [Audience Intern - Summer 2027](https://job-boards.greenhouse.io/hearst/jobs/4466419009) · Summer 2027 | Houston, TX, United States | $15/hour | 2026-11-30 |  |
-| Hearst | [Audience Intern - Summer 2027](https://job-boards.greenhouse.io/hearst/jobs/4466386009) · Summer 2027 | Houston, TX, United States | $15/hour | 2026-11-30 |  |
 | Hearst | [Intern](https://job-boards.greenhouse.io/hearst/jobs/4466478009) · Spring 2027 | Winter Park, FL, United States |  | 2026-11-30 |  |
 | Hextronics | [Intern](https://jobs.ashbyhq.com/hextronics/44760e14-d563-4d05-9486-48dc7cc937ee) · Summer 2027 | Miami |  | 2026-11-30 |  |
 | General Intuition & Medal | [Technical Interns and New Grads](https://jobs.ashbyhq.com/generalintuition-medal/69448319-5261-4828-a5c2-af35dc8c42b0) | New York City |  | 2026-11-30 |  |
@@ -322,9 +320,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | KLA | [Service Support Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Phoenix-AZ/Service-Support-Intern_2643372-1) | Phoenix, AZ |  | 2026-11-25 |  |
 | KLA | [Field Service Internship](https://kla.wd1.myworkdayjobs.com/Search/job/Chandler-AZ/Field-Service-Internship_2643395-1) | Chandler, AZ | $20.80 to $27.20/hour | 2026-11-25 |  |
 | LCRA | [Occupational Safety Intern](https://careers.lcra.org/careers-home/jobs/4474) | Austin, Texas |  | 2026-11-25 |  |
-| Midwest Dairy | [Internship - Farmer Relations (IL)](https://midwestdairy.bamboohr.com/careers/56) | Springfield, Illinois, United States (Remote) |  | 2026-11-25 |  |
-| Midwest Dairy | [Internship - Farmer Relations (MN)](https://midwestdairy.bamboohr.com/careers/57) | Minneapolis, Minnesota, United States (Remote) |  | 2026-11-25 |  |
-| Midwest Dairy | [Internship - Trust Partnership (Consumer Markets)](https://midwestdairy.bamboohr.com/careers/58) | Minneapolis, Minnesota, United States (Remote) |  | 2026-11-25 |  |
 | Morrison-Maierle | [Land Survey Internship](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4520425009) | Billings, MT; Bozeman, MT; Kalispell, MT | $25 to $28/hour | 2026-11-25 |  |
 | Q2 | [2027 Summer Internship - Product Design](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/XMLNAME-2027-Summer-Internship---Product-Design_REQ-12991) · Summer 2027 | Austin, TX |  | 2026-11-25 | no visa sponsorship |
 | Red Bull | [2027 Internship, Spring - Academy Strength & Conditioning](https://jobs.smartrecruiters.com/RedBull/744000163504069-2027-internship-spring-academy-strength-conditioning) · Spring | Morristown, NJ, us |  | 2026-11-25 |  |
@@ -521,7 +516,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | FieldPulse | [Product Intern](https://ats.rippling.com/fieldpulse/jobs/c62a858b-8eea-47e8-b481-07b9363d509f) | Dallas, TX |  | 2026-11-14 |  |
 | IMA Financial Group | [Commercial Lines Intern - Summer 2027](https://imacorp.com/careers/openings/5275126007?gh_jid=5275126007) · Summer 2027 | Dallas, TX |  | 2026-11-14 |  |
 | Nabors | [Intern - RigLINE](https://jobs.nabors.com/en/sites/nabors-careers/job/1002007) | Houston, TX, United States |  | 2026-11-14 |  |
-| Passion for Life, Inc. | [eLearning/ Training Specialist Internship (Volunteer, Atlanta, GA)](https://jobs.smartrecruiters.com/PassionForLifeInc/744000161547960-elearning-training-specialist-internship-volunteer-atlanta-ga-) | Atlanta, GA, us |  | 2026-11-14 |  |
 | Reliable Robotics | [System Integration & Test Intern (Summer 2027)](https://jobs.ashbyhq.com/reliable-robotics/f4324206-46a8-460d-b674-53d6e0c4423a) · Summer 2027 | Mountain View, CA |  | 2026-11-14 |  |
 | Strand Therapeutics | [Co-op, LNP Discovery](https://job-boards.greenhouse.io/strandtherapeutics/jobs/6254091004) | Boston, Massachusetts | $25 to $28/hour | 2026-11-14 |  |
 | Trace3 | [Security Intern](https://job-boards.greenhouse.io/trace3/jobs/8274792?gh_jid=8274792) | Irvine, CA, United States | $18 to $28/hour | 2026-11-14 | FY2026 H-1B LCAs (1) |
@@ -656,7 +650,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | GOLFTEC Intellectual Property LLC | [GOLFTEC Coach Internship](https://apply.workable.com/j/4E94C1ABD5) | Englewood, Colorado, United States | $18 to $24/hour | 2026-11-06 |  |
 | Cal Farley's Boys Ranch | [Youth Ministry Intern (Residential)](https://apply.workable.com/j/9A26018D07) | Boys Ranch, Texas, United States |  | 2026-11-06 |  |
 | Father Nature Landscapes | [Summer Internship 2027](https://fathernaturelandscapes.bamboohr.com/careers/92) · Summer | Birmingham, Alabama, United States | $15/hour | 2026-11-05 |  |
-| NVIDIA | [VLSI Timing Methodology Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-Timing-Methodology-Intern---Summer-2027_JR2026798) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-05 | FY2026 H-1B LCAs (2,985) |
 | Creative Speech Solutions | [2027 Camp PAL Volunteer Summer Intern](https://creativespeechsolutions.bamboohr.com/careers/112) · Summer | Summit, New Jersey, United States |  | 2026-11-05 |  |
 | HCSC | [Early Careers - Experience Researcher Senior Intern](https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/IL---Chicago/Early-Careers---Experience-Researcher-Senior-Intern_R0056315) | IL - Chicago | $22.54 to $40.31/hour | 2026-11-05 | no visa sponsorship |
 | BGE, Inc | [NASHVILLE - Land/Site Development, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5473735008) | Nashville, Tennessee, United States |  | 2026-11-05 |  |
@@ -693,7 +686,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Rycon Construction | [JR169 Internship](https://rycon.bamboohr.com/careers/876) | Multiple Cities, Pennsylvania, United States |  | 2026-11-05 | FY2026 H-1B LCAs (3) |
 | Houston Engineering, Inc. | [Survey Intern](https://jobs.smartrecruiters.com/HoustonEngineeringInc/744000153763429-survey-intern) | Fargo, ND, us |  | 2026-11-05 |  |
 | The Evoke Agency | [Internship - Spring 2027](https://theevokeagency.bamboohr.com/careers/136) · Spring 2027 | Madison, Wisconsin, United States |  | 2026-11-05 |  |
-| Hemlock Public School District | [Internship](https://hemlockps.bamboohr.com/careers/317) | Hemlock, Michigan, United States |  | 2026-11-05 |  |
 | Bauer Design Build | [Summer Intern 2027](https://bauerdesignbuild.bamboohr.com/careers/121) · Summer | Plymouth , Minnesota, United States | $20 to $22/hour | 2026-11-05 |  |
 | Passion For Life | [Internship- eLearning Specialist](https://mypassion4life.bamboohr.com/careers/49) | Atlanta, Georgia, United States |  | 2026-11-05 |  |
 | Safe Harbor | [Helpline Intern (Unpaid/Spring 2027)](https://safeharborsc.bamboohr.com/careers/226) · Spring 2027 | Greenville, South Carolina, United States |  | 2026-11-05 | FY2026 H-1B LCAs (3) |
@@ -701,10 +693,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Safe Harbor | [Prevention Intern (Unpaid/Spring 2027)](https://safeharborsc.bamboohr.com/careers/228) · Spring 2027 | Greenville, South Carolina, United States |  | 2026-11-05 | FY2026 H-1B LCAs (3) |
 | Safe Harbor | [Development Intern (Unpaid/Spring 2027)](https://safeharborsc.bamboohr.com/careers/230) · Spring 2027 | Greenville, South Carolina, United States |  | 2026-11-05 | FY2026 H-1B LCAs (3) |
 | Studios Architecture | [2027 Spring Co-Op](https://studios.bamboohr.com/careers/88) · Spring 2027 | Washington, District of Columbia, United States |  | 2026-11-05 | FY2026 H-1B LCAs (13) |
-| TrailRunner International | [New York City 2027 Internship - Summer 2027](https://trailrunner.bamboohr.com/careers/147) · Summer 2027 | New York, New York, United States |  | 2026-11-05 |  |
-| TrailRunner International | [Dallas / Fort Worth Internship - Summer 2027](https://trailrunner.bamboohr.com/careers/148) · Summer 2027 | Dallas, Texas, United States |  | 2026-11-05 |  |
-| TrailRunner International | [Nashville Internship - Summer 2027](https://trailrunner.bamboohr.com/careers/149) · Summer 2027 | Nashville, Tennessee, United States |  | 2026-11-05 |  |
-| TrailRunner International | [Truckee CA Internship - Summer 2027](https://trailrunner.bamboohr.com/careers/150) · Summer 2027 | Truckee, California, United States |  | 2026-11-05 |  |
 | Spokane Sports | [Intern](https://spokanesports.bamboohr.com/careers/47) | Spokane, Washington, United States |  | 2026-11-05 |  |
 | SurePoint | [General SurePoint Internship](https://surepoint.bamboohr.com/careers/114) | Atwood, Kansas, United States |  | 2026-11-05 |  |
 | Advanced Agrilytics | [Illinois Field Specialist Intern - (Summer 2027)](https://jobs.lever.co/advancedagrilytics/de6bf9d4-8eaa-4347-b0dc-5578a8e6c19a) · Summer 2027 | Illinois (remote) |  | 2026-11-05 |  |
@@ -756,3 +744,15 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Third City Christian Church | [12-Month Internship](https://thirdcitychristianchurch.bamboohr.com/careers/27) · Fall 2027 | Grand Island, Nebraska, United States |  | 2026-11-05 |  |
 | JR's Landscape Services | [Internships - Now Accepting Applications](https://jrslandscapeservices.bamboohr.com/careers/34) | Groveland, Illinois, United States |  | 2026-11-05 |  |
 | Bethel University | [Dining Services Student Employee](https://ats.rippling.com/bethel-university-students/jobs/498daa08-3f79-4edd-abee-0c79ce76d452) · Fall 2026 | Saint Paul, MN |  | 2026-11-05 |  |
+| Pneu-Dart | [Interested in Other Jobs / Internship Opportunities at Pneu-Dart?](https://pneudart.bamboohr.com/careers/121) | Williamsport, Pennsylvania, United States |  | 2026-11-05 |  |
+| Shields Asphalt Paving | [Dispatch Intern](https://shieldsasphaltpaving.bamboohr.com/careers/38) | Bakerstown, Pennsylvania, United States |  | 2026-11-05 |  |
+| Zionsville Fellowship | [Pastoral Internship for M.Div Students](https://zionsvillefellowship.bamboohr.com/careers/33) | Zionsville, Indiana, United States | $20,000 | 2026-11-05 |  |
+| PATH Inc. | [Student Field Placement (Practicum/Internship)](https://pathcrisis.bamboohr.com/careers/67) | Bloomington, Illinois, United States |  | 2026-11-05 |  |
+| Chinburg | [General Internship Application](https://chinburg.bamboohr.com/careers/48) | Newmarket, New Hampshire, United States |  | 2026-11-05 |  |
+| NAI Northern California | [NAI NorCal - Commercial Real Estate - DoD Skillbridge Internship](https://jobs.lever.co/nainnorcal/c798af0d-d2ba-47b6-b94b-835fefdec40a) | San Jose, California |  | 2026-11-05 | defense-linked |
+| PacRim Marketing Group, Inc. | [Internship](https://pacrimmarketing.bamboohr.com/careers/9) · Spring 2026 | Honolulu, Hawaii, United States |  | 2026-11-05 |  |
+| Smileland Dental | [Internship](https://smileland-dental.breezy.hr/p/9aed0792cae6-internship) | Bakersfield, CA |  | 2026-11-05 |  |
+| Spotsylvania Animal Hospital | [Spotsylvania Animal Hospital - DVM/VMD Student Extern](https://job-boards.greenhouse.io/spotsylvaniaanimalhospital/jobs/5020566008) | Spotsylvania, Virginia, United States |  | 2026-11-05 |  |
+| Animal Care Center - Princeton | [Animal Care Center Princeton - DVM/VMD Extern](https://job-boards.greenhouse.io/animalcarecenterprinceton/jobs/4988842008) | Princeton, West Virginia, United States |  | 2026-11-05 |  |
+| Community Animal Hospital | [Community Animal Hospital - DVM/VMD Extern](https://job-boards.greenhouse.io/communityanimalhospital/jobs/4993583008) | Easton, Maryland, United States |  | 2026-11-05 |  |
+| Woodlake Animal Hospital | [Woodlake Animal Hospital - DVM/VMD Extern](https://job-boards.greenhouse.io/woodlakeanimalhospital/jobs/4997261008) | Midlothian, Virginia, United States |  | 2026-11-05 |  |

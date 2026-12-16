@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Education
 
-70 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+68 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -69,8 +69,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Red Rabbit | [Food Service Worker/Packer , In-School - Washinton D.C.](https://red-rabbit.breezy.hr/p/9e21ccf451d1-food-service-worker-packer-in-school-washinton-d-c) | Washington, DC | $18 to $20/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Wonderschool | [Part-Time Substitute Teacher (Up to $144 daily)](https://job-boards.greenhouse.io/wonderschool/jobs/7778218003) | North Carolina, USA | $14 to $144/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | BattleCreek Church | [Part Time Teacher (BattleCreek Kids PM Ministry)](https://ats.rippling.com/battlecreekchurch/jobs/17101a24-b3e5-4489-b533-4765c25e3934) | Broken Arrow, OK | $16/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| NVIDIA | [Math Libraries Intern, cuEST - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-03 | FY2026 H-1B LCAs (2,985) |
-| NVIDIA | [Sparse Linear Algebra Libraries Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Sparse-Linear-Algebra-Libraries-Intern---Summer-2027_JR2027429) · Summer 2027 | US, CA, Santa Clara |  | 2026-10-20 | FY2026 H-1B LCAs (2,985) |
 | East Texas A&M University | [Adjunct Faculty - Music (Specific Positions)](https://tamus.wd1.myworkdayjobs.com/ETAMU_External/job/Commerce-TX/Adjunct-Faculty---Music--Specific-Positions-_R-084144) | Commerce, TX |  | 2026-10-20 | FY2026 H-1B LCAs (7) |
 | Texas Children's Hospital | [Diabetes Educator II](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/427793) | Houston, TX, United States |  | 2026-10-20 | FY2026 H-1B LCAs (15) |
 | Texas Health Resources | [Admissions Specialist-ER-PRN](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26008277&lang=en) | Fort Worth |  | 2026-10-20 | FY2026 H-1B LCAs (6) |

@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Skilled trades, service and retail
 
-778 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+774 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -136,8 +136,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Group O | [Yard Jockey Driver](https://groupo.pinpointhq.com/en/postings/c35b10ca-7b7c-4c51-aeec-d11095000bb4) | Mansfield, Texas |  | 2026-12-04 | FY2026 H-1B LCAs (1) |
 | Kinder Morgan | [Network Control Technician](https://careers.kindermorgan.com/careers-home/jobs/8510) | HOUSTON, Texas |  | 2026-12-03 | FY2026 H-1B LCAs (5) |
 | Nordstrom | [Facilities Technician 1 - 2nd Shift - West Coast Omni Center](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Riverside-CA/Facilities-Technician-1---2nd-Shift---West-Coast-Omni-Center_R-897868) | Riverside, CA | $23.75 to $41.25/hour | 2026-12-03 | FY2026 H-1B LCAs (163) |
-| Aspen Skiing Company | [Cook - Limelight Snowmass - Winter](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000164905770-cook-limelight-snowmass-winter) | Snowmass Village, CO, us | $21 to $25/hour | 2026-12-03 | FY2026 H-1B LCAs (1) |
-| Aspen Skiing Company | [Jr. Sous Chef - Limelight Aspen](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000164897294-jr-sous-chef-limelight-aspen) | Aspen, CO, us |  | 2026-12-03 | FY2026 H-1B LCAs (1) |
 | Avery Dennison | [Print Machine Operator I - Xeikon](https://jobs.smartrecruiters.com/AveryDennison/744000164855489-print-machine-operator-i-xeikon) | Charlotte, NC, us | $22/hour | 2026-12-03 | FY2026 H-1B LCAs (16) |
 | Intuitive Surgical | [Material Handler 2](https://jobs.smartrecruiters.com/Intuitive/744000164860779-material-handler-2) | Peachtree Corners, GA, us |  | 2026-12-03 | FY2026 H-1B LCAs (19) |
 | Northwestern Memorial Healthcare | [Housekeeper Part time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164907060-housekeeper-part-time-days-) | Winfield, IL, us |  | 2026-12-03 | FY2026 H-1B LCAs (69) |
@@ -342,7 +340,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Vinmar International | [Facility Technician I](https://apply.workable.com/j/088D685055) | Pleasanton, Texas, United States |  | 2026-11-14 | FY2026 H-1B LCAs (2) |
 | Republic Services | [Field Service Technician I](https://jobs.republicservices.com/us/en/job/R-188471) | Norfolk, Massachusetts, United States of America | $20.30 to $27.87/hour | 2026-11-13 | FY2026 H-1B LCAs (17) |
 | AbbVie | [Production Technician I / Operator (Days - 3rd Shift)](https://jobs.smartrecruiters.com/AbbVie/3743990016817556-production-technician-i-operator-days-3rd-shift-) | Tempe, AZ, us |  | 2026-11-13 | FY2026 H-1B LCAs (178) |
-| Aspen Skiing Company | [Maintenance Engineer I - Limelight Denver](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000161347555-maintenance-engineer-i-limelight-denver) | Denver, CO, us | $24.65 to $26.80/hour | 2026-11-13 | FY2026 H-1B LCAs (1) |
 | Carlisle | [Seasonal (Now-March) Machine Operator I-ISO-CCM](https://jobs.smartrecruiters.com/Carlisle/3743990016817855-seasonal-now-march-machine-operator-i-iso-ccm) | Puyallup, Washington, us | $26.33 to $27.33/hour | 2026-11-13 | FY2026 H-1B LCAs (1) |
 | HP Hood | [Transportation Driver](https://job-boards.greenhouse.io/hoodhp/jobs/5471424008) | Agawam, MA |  | 2026-11-13 | FY2026 H-1B LCAs (4) |
 | Humble Robotics | [Entry Lever Operator](https://jobs.lever.co/humble-robotics/d69d730d-c201-4a31-9d5d-4d763dc003ae) | San Francisco |  | 2026-11-13 | FY2026 H-1B LCAs (2) |
@@ -756,3 +753,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Siemens | [Fitter/Welder I](https://jobs.siemens.com/en_US/externaljobs/JobDetail/524088) | Sacramento, California, United States of America | $23.01/hour | 2026-10-20 | FY2026 H-1B LCAs (68) |
 | Intuitive Surgical | [Jr Engineering Technician - Day Shift](https://jobs.smartrecruiters.com/Intuitive/744000151487620-jr-engineering-technician-day-shift) | Sunnyvale, CA, us |  | 2026-10-20 | FY2026 H-1B LCAs (19) |
 | Kinder Morgan | [Corrosion Technician CO2 Level 1-5 (Midland/Denver City, TX)](https://careers.kindermorgan.com/careers-home/jobs/6234) | MIDLAND, Texas |  | 2026-10-20 | FY2026 H-1B LCAs (5) |
+| Natera | [Histotechnician I](https://job-boards.greenhouse.io/natera/jobs/6183580004) | Austin, TX |  | 2026-10-20 | FY2026 H-1B LCAs (71) |
+| Siemens | [Material Handler I (2ndShift)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/522731) | Lexington, North Carolina, United States of America | $17 to $20.74/hour | 2026-10-20 | FY2026 H-1B LCAs (68) |
+| Siemens | [Fire Alarm Systems Technician Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/521896) | Maryland Heights, Missouri, United States of America | $22 to $24/hour | 2026-10-20 | FY2026 H-1B LCAs (68) |

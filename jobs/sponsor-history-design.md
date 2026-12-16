@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Design and creative
 
-69 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+68 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -29,7 +29,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Texas A&M University | [CEHD - Graphic Designer I](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/CEHD---Graphic-Designer-I_R-099151-1) | College Station, TX |  | 2026-11-25 | FY2026 H-1B LCAs (160) |
 | Motorola Solutions | [UX Researcher](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Georgia-Remote-Work/UX-Researcher_R69427) | Georgia Remote Work | $90,000 to $100,000 | 2026-11-24 | FY2026 H-1B LCAs (143) |
 | Olsson | [Controls Revit Designer – Data Center](https://job-boards.greenhouse.io/olsson/jobs/5489888008) | Dallas, TX; Denver, CO; Fort Worth, TX; Lincoln, NE; North Kansas City |  | 2026-11-24 | FY2026 H-1B LCAs (11) |
-| Texas State University | [Website & UX Specialist - Temporary](https://jobs.hr.txstate.edu/postings/59337) | Other - Remote, TX |  | 2026-11-24 | FY2026 H-1B LCAs (34) |
 | Ironclad | [Junior Production Designer](https://jobs.ashbyhq.com/ironcladhq/ef2767b4-566d-4685-a136-aca0a756bf62) | San Francisco |  | 2026-11-21 | FY2026 H-1B LCAs (19) |
 | Blizzard Entertainment | [Blizzard 2027 Summer Internships - Game Design (Card Design)](https://careers.blizzard.com/global/en/job/R028379) · Summer 2027 | Irvine, California, United States of America | $20 to $50/hour | 2026-11-20 | FY2026 H-1B LCAs (46) |
 | Blizzard Entertainment | [Blizzard 2027 Summer Internships - Game Design (Systems Design)](https://careers.blizzard.com/global/en/job/R028377) · Summer 2027 | Irvine, California, United States of America | $20 to $50/hour | 2026-11-20 | FY2026 H-1B LCAs (46) |

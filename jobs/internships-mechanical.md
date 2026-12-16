@@ -1,6 +1,6 @@
 # Internships and co-ops: Mechanical, aerospace and manufacturing
 
-1,140 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,135 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -258,7 +258,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | National Laboratory of the Rockies (NREL) | [Spring Semester Undergraduate Intern – Vehicle Infrastructure Analysis](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Spring-Semester-Undergraduate-Intern---Vehicle-Infrastructure-Analysis_R14639) · Spring | Golden, CO | $34,800 to $55,700 | 2026-12-01 |  |
 | Panasonic North America | [Security & Risk Intern](https://careers.na.panasonic.com/careers-home/jobs/51294) | De Soto, Kansas |  | 2026-12-01 | no visa sponsorship |
 | Sierra Air | [HVAC Install Apprentice](https://job-boards.greenhouse.io/sierraair/jobs/5496824008) | Reno, NV | $48,000 to $60,000 | 2026-12-01 |  |
-| TIAA | [2027 Intern, Energy Infrastructure Credit](https://tiaa.wd1.myworkdayjobs.com/Search/job/New-York-NY---730-Third-Avenue/XMLNAME-2027-Intern--Energy-Infrastructure-Credit_R261000336-1) | New York, NY - 730 Third Avenue | $22 to $30/hour | 2026-12-01 |  |
 | Toyota Research Institute | [Robotics Intern, Mobile Manipulation](https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72) | Los Altos, CA | $45 to $70/hour | 2026-12-01 | FY2026 H-1B LCAs (21) |
 | Trimble | [Mechanical Engineering Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Mechanical-Engineering-Intern_R58158) | US - OH, Dayton | $21.39 to $26.73/hour | 2026-12-01 | FY2026 H-1B LCAs (56) |
 | Veolia Environnement SA | [Mechanical Engineer Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164380730-mechanical-engineer-intern) | Beaumont, TX, us | $20 to $25/hour | 2026-12-01 | no visa sponsorship |
@@ -352,7 +351,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Lucid Motors | [Intern, ADAS Systems, Summer 2027](https://lucidmotors.com/careers/search/5290790007?gh_jid=5290790007) · Summer 2027 | Newark, CA | $53 to $72/hour | 2026-11-20 |  |
 | Neptune Medical | [Robotics Product Development Engineering Co-op](https://job-boards.greenhouse.io/neptunemedical/jobs/4756286005) | Burlingame, California, United States | $38 to $45/hour | 2026-11-20 | FY2026 H-1B LCAs (4) |
 | North Point Technology | [Manufacturing Engineer Co-Op](https://job-boards.greenhouse.io/northpointtechnology/jobs/8955840002) | Fort Wayne, Indiana, United States |  | 2026-11-20 | clearance |
-| NVIDIA | [Cost Accountant Intern, Global Operations and Manufacturing - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Cost-Accountant-Intern--Global-Operations-and-Manufacturing---Summer-2027_JR2028934-1) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-20 | FY2026 H-1B LCAs (2,985) |
 | Pivotal | [Internship, GNC Engineering (Summer 2027)](https://jobs.lever.co/pivotal/2c5e6abf-3244-4e46-9c18-fab3fc1c050d) · Summer 2027 | Palo Alto, CA |  | 2026-11-20 | US citizens/persons only |
 | Pivotal | [Internship, Quality (Summer 2027)](https://jobs.lever.co/pivotal/b834685e-f5b7-4d70-a25a-b7c7510f530b) · Summer 2027 | Palo Alto, CA |  | 2026-11-20 |  |
 | Scout Space | [GNC and Astrodynamics Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/scoutspace/jobs/5489233008) · Summer 2027 | Reston, VA - Remote | $30/hour | 2026-11-20 | US citizens/persons only |
@@ -756,3 +754,5 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Applied Materials | [2027 Summer Mechanical Engineer Intern - BS or MS (Austin, TX)](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/XMLNAME-2027-Summer-Mechanical-Engineer-Intern---BS-or-MS--Austin--TX-_R2630826) · Summer 2027 | Austin,TX | $31 to $41/hour | 2026-10-28 |  |
 | Applied Materials | [2027 Summer Additive Manufacturing Intern - BS or MS (Gloucester, MA)](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Additive-Manufacturing-Intern---BS-or-MS--Gloucester--MA-_R2632032) · Summer 2027 | Gloucester,MA | $31 to $41/hour | 2026-10-28 |  |
 | Commonwealth Fusion Systems | [Intern - Systems Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/32e62a79-eff5-4a58-83fd-51a60eb57707) · Summer 2027 | Devens, MA |  | 2026-10-28 |  |
+| HPE | [Mechanical Design Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Roseville-California-United-States-of-America/Mechanical-Design-Engineering-Intern_1214065) | Roseville, California, United States of America | $35 to $41/hour | 2026-10-28 |  |
+| Waymo | [2027 Summer Intern, MS/PhD, Sensor Performance Engineer Intern](https://careers.withwaymo.com/jobs?gh_jid=8319171) · Summer 2027 | Mountain View, CA, USA | $70 to $85/hour | 2026-10-28 |  |

@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Sales, marketing and communications
 
-505 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+497 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -111,7 +111,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Syntax | [Product Marketing Intern, Indices and Syntax Direct](https://jobs.lever.co/syntax/ef96708d-142c-47d0-9d8f-645d933cb149) | New York City |  | 2026-12-01 | FY2026 H-1B LCAs (4) |
 | Syntax | [Product Marketing Intern, Private Markets Data](https://jobs.lever.co/syntax/f530148a-9d6c-4638-88e6-496a37202e7e) | New York City |  | 2026-12-01 | FY2026 H-1B LCAs (4) |
 | Northwestern Memorial Healthcare | [Mammography Tech-Immediate Care Centers Part-time](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164372019-mammography-tech-immediate-care-centers-part-time) | Winfield, IL, us |  | 2026-12-01 | FY2026 H-1B LCAs (69) |
-| NVIDIA | [Retail Intelligence Marketing Intern, Retail Marketing - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Retail-Intelligence-Marketing-Intern--Retail-Marketing---Summer-2027_JR2030619) · Summer 2027 | US, CA, Santa Clara |  | 2026-12-01 | FY2026 H-1B LCAs (2,985) |
 | Republic Services | [Account Manager](https://jobs.republicservices.com/us/en/job/R-189105) | Clinton, New Jersey, United States of America | $64,900 to $89,200 | 2026-12-01 | FY2026 H-1B LCAs (17) |
 | Snowflake | [Sales Development Representative Intern (Summer 2027, Atlanta)](https://jobs.ashbyhq.com/snowflake/5aabf6e6-22e2-43c3-89f7-b3202e2d655b) · Summer 2027 | US-GA-Atlanta |  | 2026-12-01 | FY2026 H-1B LCAs (513) |
 | Genios AI Inc | [Account Development Representative](https://ats.rippling.com/genios-ai/jobs/a1a30be4-4819-480c-ab67-e43796008cb0) | New York, NY | $60,000 | 2026-12-01 | FY2026 H-1B LCAs (3) |
@@ -131,14 +130,12 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Circle Logistics | [Entry Level Inside Sales](https://jobs.smartrecruiters.com/CircleLogistics1/3743990017061186-entry-level-inside-sales) | Whiteland, IN, us |  | 2026-11-25 | FY2026 H-1B LCAs (1) |
 | DigiCert | [Sales Development Representative](https://www.digicert.com/careers/?gh_jid=8959229002) | US UT Lehi | $22,500 to $80,000 | 2026-11-25 | FY2026 H-1B LCAs (4) |
 | Northwestern Memorial Healthcare | [Recovery Support Specialist-Full Time Day Shift](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000163492219-recovery-support-specialist-full-time-day-shift) | DeKalb, IL, us |  | 2026-11-25 | FY2026 H-1B LCAs (69) |
-| NVIDIA | [Influencer Marketing MBA Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Influencer-Marketing-MBA-Intern---Summer-2027_JR2030055-1) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-25 | FY2026 H-1B LCAs (2,985) |
 | Appian Corporation | [Field Marketing Specialist](https://job-boards.greenhouse.io/appian/jobs/8412529) | McLean, Virginia |  | 2026-11-24 | FY2026 H-1B LCAs (22) |
 | FloSports, Inc. | [Spring Internship - Social Media](https://jobs.ashbyhq.com/flosports/05a2d7f1-9202-4b26-bcae-ab73c8d42d19) · Spring | Austin, TX | $18/hour | 2026-11-24 | FY2026 H-1B LCAs (1) |
 | Bank of America | [Client Services Representative II-Small Business Deposits](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Phoenix/Client-Services-Representative-II-Small-Business-Deposits_26039144) | Phoenix |  | 2026-11-21 | FY2026 H-1B LCAs (2) |
 | Bedrock Robotics | [2027 Internship Marketing Intern](https://jobs.ashbyhq.com/bedrock-robotics/4a2a5456-92c4-4d25-bdff-662ff27da790) | San Francisco, CA |  | 2026-11-21 | FY2026 H-1B LCAs (3) |
 | Circle Logistics | [Carrier Sales Rep- Entry Level](https://jobs.smartrecruiters.com/CircleLogistics1/3743990017016196-carrier-sales-rep-entry-level) | Fort Wayne, IN, us |  | 2026-11-21 | FY2026 H-1B LCAs (1) |
 | City National Bank | [Client Services Professional I](https://careers.cnb.com/careers-home/jobs/15326) | Phoenix, Arizona | $18.39 to $27.62/hour | 2026-11-21 | FY2026 H-1B LCAs (72) |
-| NVIDIA | [Product Marketing Intern, DGX Products - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Marketing-Intern--DGX-Products---Summer-2027_JR2029456-1) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-21 | FY2026 H-1B LCAs (2,985) |
 | REEKON Tools | [Design Intern](https://jobs.lever.co/reekon-tools/0c5b8ec8-0ee0-41aa-84e1-8749d8c7e117) | Boston, MA |  | 2026-11-21 | FY2026 H-1B LCAs (1) |
 | Salesforce | [Summer 2027 Intern - Field Marketing, Missionforce](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Summer-2027-Intern---Field-Marketing--Missionforce_JR369144-1) · Summer 2027 | Virginia - Mclean | $31/hour | 2026-11-21 | FY2026 H-1B LCAs (2,057) |
 | Trace3 | [Social Media Intern](https://job-boards.greenhouse.io/trace3/jobs/8274822?gh_jid=8274822) | Irvine, CA or Grand Rapids, MI | $19 to $24/hour | 2026-11-21 | FY2026 H-1B LCAs (1) |
@@ -167,7 +164,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Cohesity | [Inside Sales Intern (Summer 2027)](https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Heathrow-FL---USA-Office/Inside-Sales-Intern--Summer-2027-_R04825-1) · Summer 2027 | Heathrow, FL - USA (Office) |  | 2026-11-18 | FY2026 H-1B LCAs (110) |
 | Leland | [Growth & Ops Intern, Academy](https://jobs.ashbyhq.com/leland/2e275d33-31df-4e75-915d-d393b8815773) | Leland HQ - Lehi, UT (Hybrid) |  | 2026-11-18 | FY2026 H-1B LCAs (1) |
 | Republic Services | [Account Manager](https://jobs.republicservices.com/us/en/job/R-188692) | Sun Valley, California, United States of America | $70,304 to $89,200 | 2026-11-18 | FY2026 H-1B LCAs (17) |
-| NVIDIA | [Enterprise Sales Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Enterprise-Sales-Intern---Summer-2027_JR2029682) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-17 | FY2026 H-1B LCAs (2,985) |
 | Republic Services | [Account Manager](https://jobs.republicservices.com/us/en/job/R-188457) | Ft Worth, Texas, United States of America |  | 2026-11-17 | FY2026 H-1B LCAs (17) |
 | Commure | [SDR Manager](https://jobs.ashbyhq.com/Commure/98c7bcc6-7f3c-4b22-8ba0-dea03697a6aa) | Lehi, UT |  | 2026-11-17 | FY2026 H-1B LCAs (50) |
 | Constellation Software, Inc. | [Customer Success Specialist](https://job-boards.greenhouse.io/constellationsoftwareinc/jobs/4729851006) | New York, New York | $70,000 to $80,000 | 2026-11-17 | FY2026 H-1B LCAs (6) |
@@ -225,7 +221,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ODK Media | [Community / SEO Intern (Unpaid)](https://apply.workable.com/j/69427BE919) | Irvine, California, United States |  | 2026-11-07 | FY2026 H-1B LCAs (2) |
 | TikTok | [Music Partnerships Intern (SoundOn) - 2027 Start](https://lifeattiktok.com/search/7704742226007787781) | Los Angeles, California, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
 | TikTok | [Travel Partnerships Intern (TikTok Local Services) - 2027 Start](https://lifeattiktok.com/search/7678596145308748085) | Seattle, Washington, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
-| NVIDIA | [Strategic Partnerships MBA Intern, Enterprise GTM - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Strategic-Partnerships-MBA-Intern--Enterprise-GTM---Summer-2027_JR2028530) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-06 | FY2026 H-1B LCAs (2,985) |
 | CaseGuard | [Client Information Technology Support Specialist](https://job-boards.greenhouse.io/caseguard/jobs/5474593008) | Arlington, VA | $65,000 to $75,000 | 2026-11-06 | FY2026 H-1B LCAs (11) |
 | CrowdStrike | [Sales Tech Internship- Summer 2027](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Sales-Tech-Internship--Summer-2027_R30806) · Summer 2027 | USA - Arlington, VA | $28 to $32/hour | 2026-11-06 | FY2026 H-1B LCAs (99) |
 | Datadog | [Sales Development Representative - Summer 2027 Graduates (Denver)](https://careers.datadoghq.com/detail/8285486/?gh_jid=8285486) · Summer 2027 | Denver, Colorado, USA | $50,000 | 2026-11-06 | FY2026 H-1B LCAs (75) |
@@ -420,8 +415,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CrowdStrike | [Manager, Corporate Sales (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-TX/Manager--Corporate-Sales--Remote-_R30183-1) | USA - Remote, TX | $74,000 to $115,000 | 2026-10-20 | FY2026 H-1B LCAs (99) |
 | CrowdStrike | [Manager, Corporate Sales (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-TX/Manager--Corporate-Sales--Remote-_R30182-1) | USA - Remote, TX | $74,000 to $115,000 | 2026-10-20 | FY2026 H-1B LCAs (99) |
 | ONE Gas | [Summer 2027 Communications Intern](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/job/10028) · Summer 2027 | Tulsa, OK, United States |  | 2026-10-20 | FY2026 H-1B LCAs (2) |
-| NVIDIA | [Product Marketing Management MBA Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Marketing-Management-MBA-Intern---Summer-2027_JR2025672) · Summer 2027 | US, CA, Santa Clara |  | 2026-10-20 | FY2026 H-1B LCAs (2,985) |
-| NVIDIA | [Enterprise Platform Technical Marketing Engineer Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Enterprise-Platform-Technical-Marketing-Engineer-Intern---Summer-2027_JR2025907) · Summer 2027 | US, CA, Santa Clara |  | 2026-10-20 | FY2026 H-1B LCAs (2,985) |
 | Commure | [Mid-Market Sales Development Representative (Utah)](https://jobs.ashbyhq.com/Commure/acbaac88-2c5f-4249-ae6a-790991ebc358) | Lehi, UT |  | 2026-10-20 | FY2026 H-1B LCAs (50) |
 | Monolithic Power Systems | [Product Marketing Engineer Intern](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose-CA/Product-Marketing-Engineer-Intern--Server-Telecom_R-1965-1) | San Jose, CA |  | 2026-10-20 | FY2026 H-1B LCAs (24) |
 | Republic Services | [Account Manager](https://jobs.republicservices.com/us/en/job/R-185985) | Winder, Georgia, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
@@ -445,7 +438,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Republic Services | [Account Manager](https://jobs.republicservices.com/us/en/job/R-185198) | Huntsville, Alabama, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Rubrik | [Product Growth Intern (MBA), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8224424?gh_jid=8224424) · Summer 2027 | Palo Alto, CA |  | 2026-10-20 | FY2026 H-1B LCAs (111) |
 | Kinder Morgan | [2027 BOLT Internship- Public Affairs](https://careers.kindermorgan.com/careers-home/jobs/6224) | HOUSTON, Texas |  | 2026-10-20 | FY2026 H-1B LCAs (5) |
-| Milliman | [Client Engineer I (MedInsight)](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=15f57ffc-5a1e-4431-8c7b-b7177171d600) | Seattle, WA, USA; Brookfield, WI, USA (hybrid) | $59,200 to $109,020 | 2026-10-20 | FY2026 H-1B LCAs (15) |
 | Datadog | [Manager, Business Recruiting - Enterprise Sales](https://careers.datadoghq.com/detail/8223858/?gh_jid=8223858) | Boston, Massachusetts, USA; New York, New York, USA | $143,000 to $190,000 | 2026-10-20 | FY2026 H-1B LCAs (75) |
 | Base Power | [Organic Social Content Intern](https://jobs.ashbyhq.com/base-power/c52ee85f-368f-4fdf-ad6d-b44b5c4a9977) | Austin, TX |  | 2026-10-20 | FY2026 H-1B LCAs (12) |
 | City National Bank | [Client Services Professional I](https://careers.cnb.com/careers-home/jobs/13866) | Phoenix, Arizona | $18.39 to $27.62/hour | 2026-10-20 | FY2026 H-1B LCAs (72) |

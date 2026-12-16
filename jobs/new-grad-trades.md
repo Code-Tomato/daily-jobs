@@ -1,6 +1,6 @@
 # New grad and entry level: Skilled trades, service and retail
 
-5,337 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+5,317 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -515,7 +515,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | United Community Action Partnership, Inc | [Bus Driver - Redwood County - Redwood Falls (#1226L)](https://unitedcapmn.bamboohr.com/careers/471) | Redwood Falls, Minnesota, United States | $17.45 to $26.55/hour | 2026-12-10 |  |
 | United Community Action Partnership, Inc | [Bus Driver - Lyon County - Marshall (Part Time) (#1226M)](https://unitedcapmn.bamboohr.com/careers/472) | Marshall, Minnesota, United States | $17.45 to $26.55/hour | 2026-12-10 |  |
 | United Community Action Partnership, Inc | [Bus Driver - Pipestone County - Pipestone (Part Time) (#1226N)](https://unitedcapmn.bamboohr.com/careers/473) | Pipestone, Minnesota, United States | $17.45 to $26.55/hour | 2026-12-10 |  |
-| Vericast | [Industrial Maintenance Technician I - 3rd shift](https://jobs.smartrecruiters.com/Vericast/744000166312528-industrial-maintenance-technician-i-3rd-shift) | High Point, NC, us | $23 to $32/hour | 2026-12-10 |  |
 | WM (Waste Management) | [Heavy Equipment Operator Landfill](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356394) | Fairburn, GA, United States | $20 to $24/hour | 2026-12-10 |  |
 | WM (Waste Management) | [Small Equipment Operator-MRF Processing](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356795) | Indianapolis, IN, United States | $23/hour | 2026-12-10 |  |
 | WM (Waste Management) | [CDL Roll Off Driver](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356829) | Sandpoint, ID, United States | $29.30/hour | 2026-12-10 |  |
@@ -756,3 +755,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Waste Connections | [CDL Route Driver](https://wasteconnections.wd1.myworkdayjobs.com/Careers/job/3050-Papillion-Sanitation/CDL-Route-Driver_R-105438) | 3050-Papillion Sanitation | $18 to $26/hour | 2026-12-06 |  |
 | Waste Connections | [Residential Route Driver - Local CDL B](https://wasteconnections.wd1.myworkdayjobs.com/Careers/job/3300-Phoenix-West-Valley-Hauling/Residential-Route-Driver---Local-CDL-B_R-105968) | 3300-Phoenix West Valley Hauling |  | 2026-12-06 |  |
 | Waste Connections | [Residential Driver - Local CDL B](https://wasteconnections.wd1.myworkdayjobs.com/Careers/job/3305-RAD-Tucson-Hauling/Residential-Driver---Local-CDL-B_R-106030) | 3305-RAD Tucson Hauling | $22/hour | 2026-12-06 |  |
+| Waste Connections | [Residential Route Driver - Local CDL B](https://wasteconnections.wd1.myworkdayjobs.com/Careers/job/3305-RAD-Tucson-Hauling/Residential-Route-Driver---Local-CDL-B_R-106031) | 3305-RAD Tucson Hauling | $22/hour | 2026-12-06 |  |

@@ -1,6 +1,6 @@
 # Internships and co-ops: Education
 
-76 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+71 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -47,7 +47,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Strada Education Foundation | [Strada Education Foundation Internship: Communication Intern](https://jobs.lever.co/stradaeducation/91b84789-7d6d-4009-a5a3-13bbf90dc7d4) | Indianapolis, Indiana | $22.75 to $25/hour | 2026-11-05 |  |
 | Strada Education Foundation | [Strada Education Foundation Internship: Employer Alignment/Institute for the Future of Work Intern](https://jobs.lever.co/stradaeducation/407e6cd0-5789-4366-9449-23461c5e77bb) | Washington, DC | $22.75 to $25/hour | 2026-11-05 |  |
 | Safe Harbor | [Education Intern – Spring 2027 (Unpaid)](https://safeharborsc.bamboohr.com/careers/229) · Spring 2027 | Greenville, South Carolina, United States |  | 2026-11-05 | FY2026 H-1B LCAs (3) |
-| The Paley Center for Media | [Peter Roth Internship 2027](https://paleycenter.bamboohr.com/careers/227) | New York, New York, United States | $17/hour | 2026-11-05 |  |
 | Blue Ridge Montessori Inc. | [Classroom Intern / Volunteer](https://brms.bamboohr.com/careers/47) | Lynchburg, Virginia, United States |  | 2026-11-05 |  |
 | Wr | [English Conversation Partners Intern- 2025850](https://jobs.lever.co/wr/47d70596-4d17-47da-9a5c-8884948ec4ce) | Sacramento, CA (hybrid) |  | 2026-11-05 |  |
 | Wr | [ESL Class Support Intern- 2025851](https://jobs.lever.co/wr/4d5cdf61-4aa2-4c6d-b9f4-fa71399a63fb) | Sacramento, CA (hybrid) |  | 2026-11-05 |  |
@@ -66,19 +65,15 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Seattle Sounders FC & Seattle Reign FC | [2027 Athletic Training Internship (Educational) - Sounders FC](https://job-boards.greenhouse.io/seattlesoundersfc/jobs/4741536005) · Spring 2027 | Renton, WA |  | 2026-11-04 |  |
 | Seattle Sounders FC & Seattle Reign FC | [2027 Performance Internship (Educational) - Sounders FC](https://job-boards.greenhouse.io/seattlesoundersfc/jobs/4741544005) | Renton, WA |  | 2026-11-04 | no visa sponsorship |
 | Clinton Foundation | [2027 Spring Education Programs Intern (onsite)](https://www.clintonfoundation.org/careers/apply/?gh_jid=8004025003) · Spring 2027 | Little Rock, Arkansas |  | 2026-11-04 |  |
-| Seattle Sounders FC & Seattle Reign FC | [2027 Athletic Training Student Intern (Educational Internship) - Seattle Reign FC](https://job-boards.greenhouse.io/seattlesoundersfc/jobs/4731415005) | Tukwila, WA |  | 2026-11-04 | no visa sponsorship |
 | World Wildlife Fund, Inc. | [WWF Legacy Library Intern](https://jobs.smartrecruiters.com/WorldWildlifeFundInc1/744000145825919-wwf-legacy-library-intern) | Washington D.C., us |  | 2026-11-04 | no visa sponsorship |
-| Advocates for Children - Interns and Volunteers | [Summer Law Student Intern Program in Education Advocacy](https://job-boards.greenhouse.io/afcvolunteers/jobs/5213859007) · Summer | New York, NY (hybrid) |  | 2026-11-04 |  |
 | Essex District Attorney's Office | [Law School Internship](https://ecdao.bamboohr.com/careers/33) | Salem, Massachusetts, United States |  | 2026-11-04 |  |
 | Potomac Institute for Policy Studies | [Potomac Institute Internship Program (Spring Semester Due Date: November 10, 2026)](https://potomacinstitute.bamboohr.com/careers/31) · Spring | Arlington, Virginia, United States |  | 2026-11-04 | US citizens/persons only |
 | The Menta Education Group | [Teacher Internship -Paid](https://jobs.lever.co/menta/aaea5987-985d-44ed-b83c-bf5625ae007f) | Phoenix, AZ - South of Airport |  | 2026-11-04 |  |
 | The Aparecio Foundation, NFP | [Volunteer / Intern High School Mentor Liaison](https://jobs.smartrecruiters.com/TheAparecioFoundationNFP/743999659123361-volunteer-intern-high-school-mentor-liaison) | Chicago, IL, us |  | 2026-11-04 |  |
 | The Aparecio Foundation, NFP | [Arts & Culture Curriculum Intern/Volunteer](https://jobs.smartrecruiters.com/TheAparecioFoundationNFP/86096847-arts-culture-curriculum-intern-volunteer) | Chicago, IL, us |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Early Education Apprentice](https://ymcaboston.pinpointhq.com/en/postings/6e9b7868-9cb7-47e7-bd61-b5ae3bba400a) | Boston, Massachusetts |  | 2026-11-04 |  |
-| NVIDIA | [Math Libraries Intern, cuEST - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-03 | FY2026 H-1B LCAs (2,985) |
 | Amgen | [Grad Intern – Amgen Library (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Grad-Intern---Amgen-Library--Summer-2027-_R-259871) · Summer 2027 | United States - Remote | $35.34 to $42.20/hour | 2026-11-03 |  |
 | NASA JPL | [Business Admin (Academic Part Time Intern)](https://www.jpl.jobs/us/en/job/R6200) | Pasadena, California, United States of America | $21 to $22.50/hour | 2026-11-03 |  |
-| NVIDIA | [Sparse Linear Algebra Libraries Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Sparse-Linear-Algebra-Libraries-Intern---Summer-2027_JR2027429) · Summer 2027 | US, CA, Santa Clara |  | 2026-10-20 | FY2026 H-1B LCAs (2,985) |
 | Federal Reserve System | [Summer 2027 Intern - Information and Library Science](https://rb.wd5.myworkdayjobs.com/FRS/job/Chicago-IL/Summer-2027-Intern---Information-and-Library-Science_R-0000033639-1) · Summer 2027 | Chicago, IL | $20/hour | 2026-10-20 | no visa sponsorship |
 | NASA JPL | [Academic Part Time Intern](https://www.jpl.jobs/us/en/job/R6089) | Pasadena, California, United States of America | $21 to $22.50/hour | 2026-10-20 |  |
 | Blue Origin | [Summer 2027 Education Programs and Outreach Intern - Undergraduate](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Summer-2027-Education-Programs-and-Outreach-Intern---Undergraduate_R71515) · Summer 2027 | Greater Seattle Area | $28/hour | 2026-10-19 | US citizens/persons only |

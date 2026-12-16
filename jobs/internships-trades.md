@@ -1,6 +1,6 @@
 # Internships and co-ops: Skilled trades, service and retail
 
-641 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+636 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -46,7 +46,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Chipotle | [Apprentice Hourly](https://chipotle.wd5.myworkdayjobs.com/ChipotleCareers/job/2515---Ormond-Beach/Apprentice-Hourly_JR-2026-01526183) | 2515 - Ormond Beach |  | 2026-12-11 |  |
 | Chipotle | [Apprentice Hourly](https://chipotle.wd5.myworkdayjobs.com/ChipotleCareers/job/3190---Deland/Apprentice-Hourly_JR-2026-01526180) | 3190 - Deland |  | 2026-12-11 |  |
 | SALT Service Co. | [Apprentice Plumber](https://salt-home-services.breezy.hr/p/c11c2b0f7fcf-apprentice-plumber) | Hutto, TX | $40,000 to $60,000 | 2026-12-11 |  |
-| CenterPoint Energy | [LCL227 Service Apprentice - Cypress](https://careers.centerpointenergy.com/job/Cypress-LCL227-Service-Apprentice-Cypress-TX-77429/1457570300/) | Cypress, TX, US |  | 2026-12-10 |  |
 | Kroger | [Summer 2027 Store Management/Leadership Essentials Intern - King Soopers](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/258953) · Summer 2027 | Denver, CO, United States |  | 2026-12-10 |  |
 | Avanath | [Maintenance Apprentice - The Terraces](https://job-boards.greenhouse.io/communitymanager/jobs/5321632007) | Escondido, California, United States | $19 to $21/hour | 2026-12-10 |  |
 | Twelve NYC | [Product Intern, Retail Kitting](https://twelvenyc.bamboohr.com/careers/205) | Brooklyn, New York, United States | $22/hour | 2026-12-10 |  |
@@ -110,8 +109,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Hearst | [Apprentice Pressperson](https://job-boards.greenhouse.io/hearst/jobs/4466326009) | Albany, NY, United States | $22.43/hour | 2026-12-02 | no visa sponsorship |
 | Entergy | [Substation Apprentice 2nd Year - Technician](https://jobs.entergy.com/job/Conroe-Substation-Apprentice-2nd-Year-Technician-Texa/1453804300/) | Conroe, Texas, United States |  | 2026-12-02 | no visa sponsorship |
 | Entergy | [Apprentice 3rd Step - Journeyman Lineman](https://jobs.entergy.com/job/Winnie-Apprentice-3rd-Step-Journeyman-Lineman-Texa/1453824000/) | Winnie, Texas, United States |  | 2026-12-02 | no visa sponsorship |
-| CenterPoint Energy | [LCL702 Meter Specialist Apprentice](https://careers.centerpointenergy.com/job/Evansville-LCL702-Meter-Specialist-Apprentice-IN-47711/1454553900/) | Evansville, IN, US |  | 2026-12-01 |  |
-| Enbridge | [Field Metering Services (FMS) Apprentice UWUA Local G-555](https://enbridge.wd3.myworkdayjobs.com/enbridge_careers/job/Cleveland-OH-USA/Field-Metering-Services--FMS--Apprentice-UWUA-Local-G-555_73644-1) | Cleveland, OH, USA |  | 2026-12-01 |  |
 | Ericsson | [Networks CNS Intern](https://jobs.ericsson.com/careers/job/563121777071349) · Summer 2027 | Plano, TX, US |  | 2026-12-01 | FY2026 H-1B LCAs (74), no visa sponsorship |
 | GlobalFoundries | [Litho Maintenance Technician Apprenticeship Nights](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Litho-Maintenance-Technician-Apprenticeship-Nights_JR-2606581) | USA - New York - Malta | $36,200 to $59,200 | 2026-12-01 |  |
 | GlobalFoundries | [Maintenance Technician Apprenticeship-Day Shift](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Maintenance-Technician-Apprenticeship-Day-Shift_JR-2606422) | USA - New York - Malta | $36,200 to $59,200 | 2026-12-01 |  |
@@ -247,7 +244,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Landscape Solutions | [Apprentice - Northern Beaches](https://landscapesolutions.bamboohr.com/careers/546) | Remote |  | 2026-11-09 |  |
 | Pete's RV Center | [RV Service Technician-Apprentice](https://apply.workable.com/j/F984E0C6B7) | Saco, Maine, United States | $42,000 | 2026-11-07 |  |
 | Reliant Mission | [Mercy Church Apprenticeship](https://reliantinternships.breezy.hr/p/e0a04ac719ed-mercy-church-apprenticeship) | Charlotte, NC |  | 2026-11-06 |  |
-| East West Hospitality | [Food & Beverage Internship / Viceroy Snowmass](https://ats.rippling.com/east-west-hospitality/jobs/29f4c80d-97aa-4131-9fb0-89c7d87215f0) | Snowmass Village, CO | $15.16/hour | 2026-11-06 |  |
 | O-I | [Maintenance Apprentice (Journeyman)](https://jobs.smartrecruiters.com/O-I/744000159927240-maintenance-apprentice-journeyman-) | Toano, VA, us | $34.54/hour | 2026-11-06 |  |
 | Spark Power | [Electrician Apprentice](https://spark-power.breezy.hr/p/53647c706ea001-electrician-apprentice) | Atlanta, GA |  | 2026-11-06 |  |
 | Spark Power | [Electrician Apprentice](https://spark-power.breezy.hr/p/de77747e161f01-electrician-apprentice) | Santa Teresa, NM |  | 2026-11-06 |  |
@@ -634,7 +630,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Entergy | [Apprentice 1st Step - Journeyman Serviceman](https://jobs.entergy.com/job/Baton-Rouge-Apprentice-1st-Step-Journeyman-Serviceman-Loui/1432786300/) | Baton Rouge, Louisiana, United States |  | 2026-10-20 | no visa sponsorship |
 | Entergy | [Student, Intern, Production Technician, Summer 2027](https://jobs.entergy.com/job/Lake-Charles-Student%2C-Intern%2C-Production-Technician%2C-Summer-2027-Loui/1439246500/) · Summer 2027 | Lake Charles, Louisiana, United States |  | 2026-10-20 | no visa sponsorship |
 | Entergy | [2nd year Relay Apprentice - Technician](https://jobs.entergy.com/job/Conroe-2nd-year-Relay-Apprentice-Technician-Texa/1397051200/) | Conroe, Texas, United States |  | 2026-10-20 |  |
-| Entergy | [Substation Apprentice - Technician](https://jobs.entergy.com/job/Scott-Substation-Apprentice-Technician-Loui/1425171600/) | Scott, Louisiana, United States |  | 2026-10-20 | no visa sponsorship |
 | Entergy | [Substation Apprentice 3rd Yr - T](https://jobs.entergy.com/job/Beaumont-Substation-Apprentice-3rd-Yr-T-Texa/1430551400/) | Beaumont, Texas, United States |  | 2026-10-20 |  |
 | Impulse Space | [Information Technology Intern, Service Delivery (Summer 2027)](https://impulsespace.pinpointhq.com/en/postings/6ca1131c-5fc0-4f79-ade9-245d225f0f8e) · Summer 2027 | Redondo Beach, California |  | 2026-10-20 | US citizens/persons only |
 | Skyworks | [Product Development Assembly/Tuning Co-Op (Summer/Fall 2027)](https://careers.skyworksinc.com/job/San-Jose-Product-Development-AssemblyTuning-Co-Op-%28SummerFall-2027%29-CA-95134/1420023100/) · Fall 2027 | San Jose, CA, US | $23 to $49/hour | 2026-10-20 |  |

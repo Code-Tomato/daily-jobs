@@ -1,6 +1,6 @@
 # New grad and entry level: Science and research
 
-844 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+843 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -249,7 +249,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Eurofins | [Laboratory Technician I](https://jobs.smartrecruiters.com/Eurofins/744000163490869-laboratory-technician-i) | Philadelphia, PA, us | $20/hour | 2026-11-25 |  |
 | Guidehouse | [Laboratory Technician](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---MD-Baltimore/Laboratory-Technician_46877) | US - MD, Baltimore | $49,000 to $81,000 | 2026-11-25 | FY2026 H-1B LCAs (24) |
 | Natera | [Clinical Lab Operator I](https://job-boards.greenhouse.io/natera/jobs/6203762004) | Austin, TX |  | 2026-11-25 | FY2026 H-1B LCAs (71) |
-| Phillips 66 | [Lab Tester 2, Billings Refinery](https://careers.phillips66.com/job/Billings-Lab-Tester-2%2C-Billings-Refinery-MT-59101/1453403500/) | Billings, MT, US | $41.07 to $54.11/hour | 2026-11-25 | US citizens/persons only |
 | SGS | [Analyst I - Wet Chemistry](https://jobs.smartrecruiters.com/SGS/744000163544669-analyst-i-wet-chemistry) | Fairfield, NJ, us |  | 2026-11-25 |  |
 | BigHat Biosciences | [Research Associate I, CFPS Production](https://bighatbiosciences.pinpointhq.com/en/postings/0767a763-ce20-4a2d-9e91-d44e17be65c2) | San Mateo, CA |  | 2026-11-25 | FY2026 H-1B LCAs (2) |
 | IQVIA | [Clinical Research Coordinator - San Antonio, TX](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/San-Antonio-TX/Clinical-Research-Coordinator---San-Antonio--TX_R1581804) | San Antonio, TX | $35 to $42/hour | 2026-11-24 | no visa sponsorship |
@@ -756,3 +755,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | UT Southwestern | [Clinical Research Coordinator I, Lab Trivedi](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=976648&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-10-20 |  |
 | UT Southwestern | [Clinical Research Coordinator I, Pediatric Emergency Medicine](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=976149&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-10-20 |  |
 | Tenet Healthcare | [Registered Nurse (RN) - Cath Lab](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603023911) | Rock Hill, SC, United States |  | 2026-10-20 |  |
+| Cedars-Sinai | [Clinical Lab Scientist I, Cytogenetics - FT - Day](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20761) | Beverly Hills, CA, United States |  | 2026-10-20 |  |

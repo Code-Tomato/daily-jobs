@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Civil, construction and environmental
 
-209 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+206 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -132,7 +132,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Athena Engineering, Inc. | [Internship - Construction, Building Automation or Business Development](https://athenaengineering.bamboohr.com/careers/27) | San Dimas, California, United States |  | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | Integrated Resources INC | [Civil Engineer](https://jobs.smartrecruiters.com/IntegratedResourcesINC/743999657480326-civil-engineer) | Plainsboro Township, NJ, us |  | 2026-11-05 | FY2026 H-1B LCAs (8) |
 | Integrated Resources INC | [CIVIL ENGINEER](https://jobs.smartrecruiters.com/IntegratedResourcesINC/743999655888274-civil-engineer) | South Plainfield, NJ, us |  | 2026-11-05 | FY2026 H-1B LCAs (8) |
-| NVIDIA | [GPU System and Scheduling Architect – New College Grad 2026](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/GPU-System-and-Scheduling-Architect---New-College-Grad-2026_JR2028824) | US, CA, Santa Clara |  | 2026-11-04 | FY2026 H-1B LCAs (2,985) |
 | Ayar Labs | [Intern, Architect - Link Architecture and Analysis](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a19e095cfd0260) | San Jose, CA, United States | $50 to $60/hour | 2026-11-04 | FY2026 H-1B LCAs (18) |
 | Trimble | [Civil/Geo Applications Engineer - Rotational Development Program (July 2027)](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Rotational---Applications-Engineer_R57668) | US - CO, Westminster | $67,700 to $93,200 | 2026-11-04 | FY2026 H-1B LCAs (56) |
 | SOCOTEC | [Junior Lab Technician - Construction Testing](https://jobs.smartrecruiters.com/Socotec/744000158810279-junior-lab-technician-construction-testing) | Farmingdale, NY, us | $18 to $22/hour | 2026-11-04 | FY2026 H-1B LCAs (3) |
@@ -188,13 +187,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Kiewit | [Structural Engineer Intern (Summer 2027) - Kiewit OGC Engineering](https://kiewitcareers.kiewit.com/job/Houston-Structural-Engineer-Intern-%28Summer-2027%29-Kiewit-OGC-Engineering-TX-77001/1443853800/) · Summer 2027 | Houston, TX, US |  | 2026-10-27 | FY2026 H-1B LCAs (17) |
 | Kiewit | [Field/Office Engineer - Weeks Marine Construction (Hawaii)](https://kiewitcareers.kiewit.com/Weeks/job/Aiea-FieldOffice-Engineer-Weeks-Marine-Construction-%28Hawaii%29-HI/1443509200/) | Kapolei, HI, US | $75,000 to $90,000 | 2026-10-26 | FY2026 H-1B LCAs (17) |
 | Kiewit | [Field Engineer Intern - Kiewit Water Facilities South - Summer 2027](https://kiewitcareers.kiewit.com/job/Westlake-Field-Engineer-Intern-Kiewit-Water-Facilities-South-Summer-2027-TX/1412876900/) · Summer 2027 | Santa Teresa, NM, US |  | 2026-10-23 | FY2026 H-1B LCAs (17) |
-| NVIDIA | [Power Architect - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Power-Architect---New-College-Grad-2027_JR2027718) | US, CA, Santa Clara |  | 2026-10-21 | FY2026 H-1B LCAs (2,985) |
 | Kiewit | [Field Engineer - Kiewit Underground District](https://kiewitcareers.kiewit.com/job/Omaha-Field-Engineer-Kiewit-Underground-District-NE-68046/1414922500/) | San Jose, CA, US | $85,000 to $86,580 | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Kiewit | [Kiewit Energy - OGC Field Engineer 1](https://kiewitcareers.kiewit.com/job/Houston-Kiewit-Energy-OGC-Field-Engineer-1-TX-77001/1425306600/) | Houston, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Kiewit | [Kiewit Building Group - Field Engineer (Entry-Level)](https://kiewitcareers.kiewit.com/job/Omaha-Kiewit-Building-Group-Field-Engineer-%28Entry-Level%29-NE-68046/1424545500/) | El Paso, TX, US | $80,000 to $90,000 | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Kiewit | [Field Engineer- Weeks Marine Construction-NY, NJ, CT](https://kiewitcareers.kiewit.com/Weeks/job/Cranford-Field-Engineer-Weeks-Marine-Construction-NY%2C-NJ%2C-CT-NJ/1434010100/) | Jersey City, NJ, US | $66,000 to $77,000 | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Kiewit | [Field Engineer- Weeks Marine Construction-Houston, TX 1](https://kiewitcareers.kiewit.com/Weeks/job/Houston-Field-Engineer-Weeks-Marine-Construction-Houston%2C-TX-1-TX-77001/1434065200/) | Houston, TX, US | $66,000 to $77,000 | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| NVIDIA | [GPU PCIe and Boot Architect - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/GPU-PCIe-and-Boot-Architect---New-College-Grad-2027_JR2026276) | US, CA, Santa Clara |  | 2026-10-20 | FY2026 H-1B LCAs (2,985) |
 | Kiewit | [Entry-Level Field Engineer - McNally Tunnelling - Cleveland, OH - 2027](https://kiewitcareers.kiewit.com/McNally/job/Cleveland-Entry-Level-Field-Engineer-McNally-Tunnelling-Cleveland%2C-OH-2027-OH-44101/1431986100/) | Cleveland, OH, US |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Kiewit | [McNally - Field Engineer Intern - Summer 2027](https://kiewitcareers.kiewit.com/McNally/job/Cleveland-McNally-Field-Engineer-Intern-Summer-2027-OH-44101/1431987300/) · Summer 2027 | Cleveland, OH, US | $20 to $24/hour | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Kiewit | [Field Engineer 1 - Northern California District](https://kiewitcareers.kiewit.com/job/Fairfield-Field-Engineer-1-Northern-California-District-CA-94533/1421354200/) | Sacramento, CA, US | $87,000 to $96,000 | 2026-10-20 | FY2026 H-1B LCAs (17) |

@@ -1,6 +1,6 @@
 # New grad and entry level: Mechanical, aerospace and manufacturing
 
-1,740 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,734 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -364,7 +364,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Senior plc | [Manufacturing Engineering Technician](https://jobs.smartrecruiters.com/SeniorPlc1/3743990017197106-manufacturing-engineering-technician) | Burbank, California, us | $52,000 | 2026-12-03 | US citizens/persons only |
 | SLB | [WL Performance Live Engineer](https://careers.slb.com/jobdescription.aspx?id=EF23342-en_US%201) | Houston, United States |  | 2026-12-03 | no visa sponsorship |
 | SpaceX | [Receiving Inspector (Starship)](https://boards.greenhouse.io/spacex/jobs/8968704002?gh_jid=8968704002) | Cape Canaveral, FL |  | 2026-12-03 | US citizens/persons only |
-| University of Notre Dame | [Assistant Hazardous Materials Chemist](https://jobs.smartrecruiters.com/UniversityOfNotreDame/3743990017199316-assistant-hazardous-materials-chemist) | Notre Dame, IN, us | $65,000 | 2026-12-03 |  |
 | Wabtec | [Mechanical Engineer I](https://jobs.smartrecruiters.com/Wabtec/3743990017190256-mechanical-engineer-i) | Buffalo Grove, IL, us | $55,900 to $74,100 | 2026-12-03 |  |
 | SWAN Denver | [HVAC Maintenance Technician](https://job-boards.greenhouse.io/swandenver/jobs/5490051008) | Denver, CO | $20 to $25/hour | 2026-12-03 |  |
 | Siemens Energy | [Installation Mechanical Technical Field Advisor (TFA)](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Installation-Mechanical-Technical-Field-Advisor-TFA/308672) | Orlando, Florida, United States | $97,370 to $132,860 | 2026-12-03 | FY2026 H-1B LCAs (88) |
@@ -477,7 +476,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | United Airlines | [Flight Attendant (Italian Speakers Only)](https://careers.united.com/us/en/job/FA2026-LQ-ITA-4) | Newark, New Jersey, United States | $38.21 to $100.13/hour | 2026-11-26 | FY2026 H-1B LCAs (17) |
 | United Airlines | [Flight Attendant (Hebrew Speakers Only)](https://careers.united.com/us/en/job/FA2026-LQ-HEB-4) | Newark, New Jersey, United States | $38.21 to $100.13/hour | 2026-11-26 | FY2026 H-1B LCAs (17) |
 | United Airlines | [Flight Attendant (Dutch Speakers Only)](https://careers.united.com/us/en/job/FA2026-LQ-DUT-4) | Newark, New Jersey, United States | $38.21 to $100.13/hour | 2026-11-26 | FY2026 H-1B LCAs (17) |
-| United Airlines | [Flight Attendant](https://careers.united.com/us/en/job/FA2026-6) | Houston, Texas, United States | $38.21 to $100.13/hour | 2026-11-26 | FY2026 H-1B LCAs (17) |
 | United Airlines | [Flight Attendant (German Speakers Only)](https://careers.united.com/us/en/job/FA2026-LQ-GER-4) | Newark, New Jersey, United States | $38.21 to $100.13/hour | 2026-11-26 | FY2026 H-1B LCAs (17) |
 | United Airlines | [Flight Attendant (Greek Speakers Only)](https://careers.united.com/us/en/job/FA2026-LQ-GRE-4) | Newark, New Jersey, United States | $38.21 to $100.13/hour | 2026-11-26 | FY2026 H-1B LCAs (17) |
 | Rocket Lab | [Spacecraft Propulsion Components Engineer I](https://job-boards.greenhouse.io/rocketlab/jobs/8058356003) | Long Beach, CA | $82,400 to $123,600 | 2026-11-26 | US citizens/persons only, clearance |
@@ -756,3 +754,5 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633553) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
 | Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633554) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
 | Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633560) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
+| Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633561) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
+| Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633564) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |

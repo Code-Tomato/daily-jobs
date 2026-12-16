@@ -1,6 +1,6 @@
 # New grad and entry level: Sales, marketing and communications
 
-2,681 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+2,677 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -612,7 +612,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Alls Well | [Entry Level Residential Support Specialist](https://allswell.bamboohr.com/careers/322) | Fremont, California, United States | $18.05 to $22/hour | 2026-12-01 |  |
 | Alphabe Insight Inc | [Entry Level Marketing Specialist](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164447688-entry-level-marketing-specialist) | Austin, TX, us |  | 2026-12-01 |  |
 | City of New York | [Customer Service Representative](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017149046-customer-service-representative) | New York City, NY, us |  | 2026-12-01 |  |
-| TIAA | [Client Retention Manager](https://tiaa.wd1.myworkdayjobs.com/Search/job/Dallas-TX-USA/Client-Retention-Manager_R261000303-2) | Dallas, TX, USA |  | 2026-12-01 |  |
 | Alls Well | [Entry Level Direct Care and Community Support Specialist](https://allswell.bamboohr.com/careers/313) | San Marcos, California, United States | $16.90 to $20/hour | 2026-12-01 |  |
 | Ceros | [Sales Development Representative](https://www.ceros.com/jobs?gh_jid=8430644) | Remote US | $60,000 to $85,000 | 2026-12-01 |  |
 | Comply | [Customer Support Representative - West Coast Hours (PST)](https://ats.rippling.com/complycareers/jobs/717782e9-b1d6-4d85-a598-712f1c2d0368) | Remote (United States) | $49,500 to $55,000 | 2026-12-01 | no visa sponsorship |
@@ -663,7 +662,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SpaceX | [Sales Development Representative - San Francisco](https://boards.greenhouse.io/spacex/jobs/8946452002?gh_jid=8946452002) | San Francisco, CA | $70,000 to $84,000 | 2026-11-30 | US citizens/persons only |
 | YuJa Inc. | [Account Manager - Client Success & Growth](https://yuja.bamboohr.com/careers/543) | San Jose, California, United States | $63,000 to $72,000 | 2026-11-30 |  |
 | Allied Roofing Partners | [Roofing Outside Sales Trainee](https://alliedroofingpartners.bamboohr.com/careers/213) | Santa Rosa, California, United States | $40,000 | 2026-11-30 |  |
-| University of Notre Dame | [Policy & Partnerships Manager / AIM for Scale (Limited-Term)](https://jobs.smartrecruiters.com/UniversityOfNotreDame/3743990016973216-policy-partnerships-manager-aim-for-scale-limited-term-) | Notre Dame, IN, us | $65,000 to $75,000 | 2026-11-30 | no visa sponsorship |
 | VEGA Americas Internal Applications | [Technical Sales Representative - Odessa, TX](https://job-boards.greenhouse.io/vegaamericasinternalapplications/jobs/4730637006) | Remote |  | 2026-11-30 |  |
 | Concourse | [Biz Ops, Growth](https://jobs.ashbyhq.com/concoursetech/4f6def1b-78e1-480d-a336-f3bb9da87650) | New York City |  | 2026-11-30 |  |
 | VEGA Americas Internal Applications | [Technical Sales Representative - Houston (Shipping Channel)](https://job-boards.greenhouse.io/vegaamericasinternalapplications/jobs/4730012006) | Remote |  | 2026-11-30 |  |
@@ -756,3 +754,5 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Pronghorn Initiative Holdings LLC | [On-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/c74f95f2-a5d0-412f-a6f0-dfd482f96b63) | San Antonio, TX | $65,000 to $92,000 | 2026-11-25 |  |
 | Pronghorn Initiative Holdings LLC | [On-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/94de3be9-7487-4385-9047-f105932d5e52) | Wilmington, NC | $80,000 to $90,000 | 2026-11-25 |  |
 | Regions Financial | [Client Services Specialist - Hoover, AL](https://careers.regions.com/us/en/job/R107505) | Hoover, Alabama, United States of America | $37,750 to $44,940 | 2026-11-25 |  |
+| Retell AI | [Sales Development Representative (Outbound)](https://jobs.ashbyhq.com/retell-ai/41a990dc-111a-4227-b561-ebe0d742f755) | San Francisco Bay Area |  | 2026-11-25 |  |
+| Service Corporation International | [Sales Professional - Inside Sales](https://sci.wd5.myworkdayjobs.com/SCI/job/TX---Robstown/Sales-Professional---Inside-Sales_Req169515-1) | TX - Robstown | $50,000 to $150,000 | 2026-11-25 |  |

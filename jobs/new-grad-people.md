@@ -1,6 +1,6 @@
 # New grad and entry level: HR, legal and policy
 
-587 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+586 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -518,7 +518,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Canonical | [Graduate HR Generalist - Americas](https://job-boards.greenhouse.io/canonical/jobs/7048263) | Home Based - Americas |  | 2026-11-04 |  |
 | Alliance Defending Freedom | [Legal Counsel](https://job-boards.greenhouse.io/alliancedefendingfreedom/jobs/4738219008?gh_jid=4738219008) | Lansdowne, VA; Scottsdale, AZ; Dallas, TX | $115,000 to $190,000 | 2026-11-04 |  |
 | The Virga Law Firm, P.A. | [Family Law Paralegal](https://virgalawfirm.bamboohr.com/careers/31) | Panama City Beach, Florida, United States | $50,000 to $60,000 | 2026-11-04 |  |
-| Jobs for Humanity | [Human Resources Managers](https://jobs.smartrecruiters.com/JobsForHumanity/744000016295593-human-resources-managers) | Coalinga, CALIFORNIA, us | $16/hour | 2026-11-04 |  |
 | Jobs for Humanity | [Human Resources Generalists](https://jobs.smartrecruiters.com/JobsForHumanity/744000016279983-human-resources-generalists) | Chanhassen, Minnesota, us | $50,000 to $60,000 | 2026-11-04 |  |
 | Rocket Lawyer | [Freelance Attorney: Legal Pro](https://job-boards.greenhouse.io/rocketlawyer/jobs/4054618008) | United States (remote) |  | 2026-11-04 | FY2026 H-1B LCAs (3) |
 | O2EPCM, Inc. dba O2 Engineering, Projects & Construction Management | [Junior Scheduler](https://job-boards.greenhouse.io/o2epcminc/jobs/4376045007) | Los Angeles, CA | $93,407 to $100,880 | 2026-11-04 |  |

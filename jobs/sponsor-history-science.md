@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Science and research
 
-351 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+350 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -112,7 +112,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Baylor Scott & White Health | [Lab Tech 2](https://jobs.bswhealth.com/us/en/job/26021396) | Austin, Texas, United States |  | 2026-11-21 | FY2026 H-1B LCAs (13) |
 | Baylor Scott & White Health | [Lab Tech 1](https://jobs.bswhealth.com/us/en/job/26020959) | Dallas, Texas, United States |  | 2026-11-21 | FY2026 H-1B LCAs (13) |
 | City Therapeutics | [Scientist, Conjugation Chemistry](https://job-boards.greenhouse.io/citytherapeutics/jobs/5490688008) | Cambridge, MA | $117,000 to $130,000 | 2026-11-21 | FY2026 H-1B LCAs (4) |
-| NVIDIA | [Technical Marketing Engineering Intern, Digital Biology and Scientific Computing - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--Digital-Biology-and-Scientific-Computing---Summer-2027_JR2029793) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-21 | FY2026 H-1B LCAs (2,985) |
 | Plasmidsaurus | [R&D Research Associate](https://jobs.ashbyhq.com/plasmidsaurus/e09f7f31-8ddf-416b-9a3c-926259fc300e) | San Francisco |  | 2026-11-21 | FY2026 H-1B LCAs (6) |
 | Prolific Machines | [Scientist, Protein Engineering & High-Throughput Screening](https://jobs.lever.co/prolific-machines/80db353b-0bc1-4672-b9b4-1cd6a84eb3d2) | Emeryville, California |  | 2026-11-21 | FY2026 H-1B LCAs (1) |
 | Revolution Medicines | [Safety Scientist](https://www.revmed.com/careers-list/?gh_jid=8208896003) | Redwood City, California, United States | $143,000 to $178,000 | 2026-11-21 | FY2026 H-1B LCAs (31) |

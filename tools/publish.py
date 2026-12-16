@@ -288,6 +288,8 @@ def lists(out, repo=REPO):
     since = (date.fromisoformat(meta["date"]) - timedelta(days=NEW_DAYS - 1)).isoformat()
     groups = {name: {} for name, *_ in LISTS}
     for r in read_index(out):
+        if r.get("deadline") and r["deadline"] < meta["date"]:
+            continue  # match jobs.py search while preserving the complete archive
         for name, _, _, pred in LISTS:
             if pred(r):
                 groups[name].setdefault(r.get("family") or "other", []).append(r)

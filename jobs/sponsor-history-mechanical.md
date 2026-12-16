@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Mechanical, aerospace and manufacturing
 
-467 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+463 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -124,7 +124,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | United Airlines | [Flight Attendant (Italian Speakers Only)](https://careers.united.com/us/en/job/FA2026-LQ-ITA-4) | Newark, New Jersey, United States | $38.21 to $100.13/hour | 2026-11-26 | FY2026 H-1B LCAs (17) |
 | United Airlines | [Flight Attendant (Hebrew Speakers Only)](https://careers.united.com/us/en/job/FA2026-LQ-HEB-4) | Newark, New Jersey, United States | $38.21 to $100.13/hour | 2026-11-26 | FY2026 H-1B LCAs (17) |
 | United Airlines | [Flight Attendant (Dutch Speakers Only)](https://careers.united.com/us/en/job/FA2026-LQ-DUT-4) | Newark, New Jersey, United States | $38.21 to $100.13/hour | 2026-11-26 | FY2026 H-1B LCAs (17) |
-| United Airlines | [Flight Attendant](https://careers.united.com/us/en/job/FA2026-6) | Houston, Texas, United States | $38.21 to $100.13/hour | 2026-11-26 | FY2026 H-1B LCAs (17) |
 | United Airlines | [Flight Attendant (German Speakers Only)](https://careers.united.com/us/en/job/FA2026-LQ-GER-4) | Newark, New Jersey, United States | $38.21 to $100.13/hour | 2026-11-26 | FY2026 H-1B LCAs (17) |
 | United Airlines | [Flight Attendant (Greek Speakers Only)](https://careers.united.com/us/en/job/FA2026-LQ-GRE-4) | Newark, New Jersey, United States | $38.21 to $100.13/hour | 2026-11-26 | FY2026 H-1B LCAs (17) |
 | Beta Technologies | [Junior CNC Operator, Composites](https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4465283009) | South Burlington, Vermont, United States | $26 to $30/hour | 2026-11-25 | FY2026 H-1B LCAs (5) |
@@ -165,7 +164,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Medtronic | [Quality Engineer I - Design Quality (Surgical)](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/North-Haven-Connecticut-United-States-of-America/Quality-Engineer-I---Design-Quality--Surgical-_R82018-1) | North Haven, Connecticut, United States of America | $66,400 to $99,600 | 2026-11-20 | FY2026 H-1B LCAs (229) |
 | Neptune Medical | [Robotics Product Development Engineering Co-op](https://job-boards.greenhouse.io/neptunemedical/jobs/4756286005) | Burlingame, California, United States | $38 to $45/hour | 2026-11-20 | FY2026 H-1B LCAs (4) |
 | Northwestern Memorial Healthcare | [Supply Chain Specialist I - Materials Management Full Time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000162567390-supply-chain-specialist-i-materials-management-full-time-days) | Huntley, IL, us |  | 2026-11-20 | FY2026 H-1B LCAs (69) |
-| NVIDIA | [Cost Accountant Intern, Global Operations and Manufacturing - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Cost-Accountant-Intern--Global-Operations-and-Manufacturing---Summer-2027_JR2028934-1) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-20 | FY2026 H-1B LCAs (2,985) |
 | Pure Storage | [Associate Systems Engineer](https://job-boards.greenhouse.io/purestorage/jobs/8393948) | Chicago, Illinois; Lehi, Utah; Raleigh, North Carolina | $90,450 to $110,550 | 2026-11-20 | FY2026 H-1B LCAs (47) |
 | Qualcomm | [Support Engineer (Lab Support and Mechanical Engineering)](https://careers.qualcomm.com/careers/job/446722220888) | San Diego, CA, US | $35.10 to $52.60/hour | 2026-11-20 | FY2026 H-1B LCAs (45) |
 | Texas Instruments | [Systems Engineering Intern - MEMS](https://careers.ti.com/en/sites/CX_1/job/25016340) | Santa Clara, CA, United States |  | 2026-11-20 | FY2026 H-1B LCAs (165) |
@@ -377,8 +375,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Kiewit | [Structural Design Intern - Kiewit Nuclear Solutions (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lenexa-Structural-Design-Intern-Kiewit-Nuclear-Solutions-%28Summer-2027%29-KS/1425394800/) · Summer 2027 | Oak Ridge, TN, US |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Baylor Scott & White Health | [Nuclear Med Tech PRN](https://jobs.bswhealth.com/us/en/job/25021619) | Plano, Texas, United States |  | 2026-10-20 | FY2026 H-1B LCAs (13) |
 | NVIDIA | [NVIDIA 2027 Internships: Autonomous Vehicles and Robotics](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496) | US, CA, Santa Clara |  | 2026-10-20 | FY2026 H-1B LCAs (2,985) |
-| NVIDIA | [PhD Research Intern, Robotics - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Intern--Robotics---Summer-2027_JR2025647) · Summer 2027 | US, WA, Seattle |  | 2026-10-20 | FY2026 H-1B LCAs (2,985) |
-| NVIDIA | [Applied Systems Engineering Rotation Engineer - New College Graduate 2026](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Systems-Engineering-Rotation-Engineer---New-College-Graduate-2026_JR2024713) | US, CA, Santa Clara |  | 2026-10-20 | FY2026 H-1B LCAs (2,985) |
 | Trimble | [Warehouse Materials Handler](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Warehouse-Materials-Handler_R57649) | US - OH, Dayton | $17.21 to $21.54/hour | 2026-10-20 | FY2026 H-1B LCAs (56) |
 | Entegris | [Mechanical Engineer Co-Op](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Round-Rock-TX/Mechanical-Engineer-Co-Op_REQ-14675) · Spring 2027 | Round Rock, TX |  | 2026-10-20 | FY2026 H-1B LCAs (29) |
 | Kiewit | [Mechanical Designer - Kiewit Industrial & Water Engineering](https://kiewitcareers.kiewit.com/job/Lenexa-Mechanical-Designer-Kiewit-Industrial-&-Water-Engineering-KS/1412123700/) | Lenexa, KS, US |  | 2026-10-20 | FY2026 H-1B LCAs (17) |

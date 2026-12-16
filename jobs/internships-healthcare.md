@@ -1,6 +1,6 @@
 # Internships and co-ops: Healthcare
 
-3,188 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,180 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -330,7 +330,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1110689) | 2600 ELIDA RD, Lima, Ohio,United States | $20 to $23.75/hour | 2026-11-20 |  |
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1109785) | 1127 N. BRIDGE STREET, Elkin, North Carolina,United States | $30 to $42/hour | 2026-11-20 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1110496) | 59 GEORGE ST., Charleston, South Carolina,United States | $20 to $23.75/hour | 2026-11-20 |  |
-| UTMB Health | [Certified Nursing Assistant (CNA) Apprenticeship Program](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2607075&lang=en) | United States-Texas-Galveston; United States-Texas-League City, United | $15/hour | 2026-11-20 |  |
 | Ascension | [Nursing Intern](https://jobs.ascension.org/us/en/job/32262) | Franklin, WI, US |  | 2026-11-20 |  |
 | Ascension | [Youth Apprentice Certified Nursing Assistant](https://jobs.ascension.org/us/en/job/32261) | Franklin, WI, US |  | 2026-11-20 |  |
 | Re:Build Manufacturing | [Environmental, Health & Safety (EHS) Co-Op](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4755765005) | Rochester, NY | $20 to $25/hour | 2026-11-20 |  |
@@ -756,3 +755,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105934) | 4656 EXCELSIOR BLVD., Saint Louis Park, Minnesota,United States | $30 to $42/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105716) | 2070 THUNDERING HERD RD, Barboursville, West Virginia,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105342) | 300 CLYDESDALE TRL, Medina, Minnesota,United States | $30 to $42/hour | 2026-11-16 |  |
+| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105528) | 1744 SUBURBAN AVE, Saint Paul, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |

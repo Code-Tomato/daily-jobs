@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Business, consulting and operations
 
-1,730 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,725 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -403,7 +403,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | LG Energy Solution Arizona | [Material Inventory Coordinator](https://job-boards.greenhouse.io/lgenergyaz/jobs/5491798008) | Queen Creek, Arizona |  | 2026-11-25 | FY2026 H-1B LCAs (13) |
 | M&T Bank | [Operations Associate (Document Vault)](https://mtb.wd5.myworkdayjobs.com/MTB/job/Buffalo-NY/Operations-Associate--Document-Vault-_R92236) | Buffalo, NY | $18 to $28.31/hour | 2026-11-25 | FY2026 H-1B LCAs (52) |
 | Nordstrom | [Seasonal Asset Protection - Coordinator - Pentagon City](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Arlington-VA/Seasonal-Asset-Protection---Coordinator---Pentagon-City_R-900776) | Arlington, VA | $23.35 to $24.30/hour | 2026-11-25 | FY2026 H-1B LCAs (163) |
-| Prairie View A&M University | [K-12 Graduate Assistant](https://tamus.wd1.myworkdayjobs.com/PVAMU_External/job/Prairie-View-TX/K-12-Graduate-Assistant_R-099094) | Prairie View, TX |  | 2026-11-25 | FY2026 H-1B LCAs (10) |
 | Rebel Athletic LLC | [Junior NetSuite Administrator](https://ats.rippling.com/rebel-athletic/jobs/9ebc2b54-dcbb-411c-99ed-4698c8751d2a) | Carrollton, TX (hybrid) | $80,000 to $85,000 | 2026-11-25 | FY2026 H-1B LCAs (4) |
 | Texas A&M AgriLife Research | [Non-Affiliated Student Assistant](https://tamus.wd1.myworkdayjobs.com/AgriLife_Research_External/job/Beeville-TX/Non-Affiliated-Student-Assistant_R-099022-2) | Beeville, TX |  | 2026-11-25 | FY2026 H-1B LCAs (39) |
 | Texas A&M University | [Graduate Program Coordinator I](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Graduate-Program-Coordinator-I_R-099004-1) | College Station, TX |  | 2026-11-25 | FY2026 H-1B LCAs (160) |
@@ -544,7 +543,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Kiewit | [Field/Office Engineer - Eastern District (KS, MO)](https://kiewitcareers.kiewit.com/job/Lenexa-FieldOffice-Engineer-Eastern-District-%28KS%2C-MO%29-KS/1451135100/) | Kansas City, KS, US | $85,020 to $100,000 | 2026-11-17 | FY2026 H-1B LCAs (17) |
 | Kiewit | [Field/Office Engineer - Eastern District (WV, OH)](https://kiewitcareers.kiewit.com/job/Portsmouth-FieldOffice-Engineer-Eastern-District-%28WV%2C-OH%29-OH-45662/1451142500/) | Point Pleasant, WV, US | $85,020 to $100,000 | 2026-11-17 | FY2026 H-1B LCAs (17) |
 | Kinder Morgan | [Operations Specialist, Level 1-4](https://careers.kindermorgan.com/careers-home/jobs/6827) | CLIFTON SPRINGS, New York | $30.17 to $41.97/hour | 2026-11-17 | FY2026 H-1B LCAs (5) |
-| Kinder Morgan | [Operations Specialist, Level 1-4 (Bennett, CO)](https://careers.kindermorgan.com/careers-home/jobs/6861) | BENNETT, Colorado | $32 to $45/hour | 2026-11-17 | FY2026 H-1B LCAs (5) |
 | Momentic Studios | [Sales Associate](https://job-boards.greenhouse.io/momentic/jobs/5483921008) | Santa Monica, California | $19/hour | 2026-11-17 | FY2026 H-1B LCAs (1) |
 | Symbotic | [Shift Manager](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Centralia-WA/Shift-Manager_R8518) | USA Centralia, WA | $69,000 to $101,200 | 2026-11-17 | FY2026 H-1B LCAs (63) |
 | Tanium | [Commercial Account Executive](https://job-boards.greenhouse.io/tanium/jobs/8369394) | Addison, TX | $72,000 to $110,000 | 2026-11-17 | FY2026 H-1B LCAs (1) |
@@ -626,7 +624,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Accenture | [Tech Support Analyst - NYC (onsite)](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/New-York-One-Manhattan-West-Corp/Tech-Support-Analyst---NYC--onsite-_R00333803) | New York, One Manhattan West, Corp | $26.39 to $63.13/hour | 2026-11-12 | FY2026 H-1B LCAs (1,991) |
 | TikTok | [Platform User Operations Specialist Project Intern (TikTok-Platform Responsibility-User Feedback Operations) -](https://lifeattiktok.com/search/7706845403284801797) | San Jose, California, United States of America |  | 2026-11-12 | FY2026 H-1B LCAs (409) |
 | TikTok | [Category Management Project Intern (TikTok Shop - US Operation) - 2026 Start](https://lifeattiktok.com/search/7706761187966404869) | Seattle, Washington, United States of America |  | 2026-11-12 | FY2026 H-1B LCAs (409) |
-| NVIDIA | [Corporate Development MBA Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Corporate-Development-MBA-Intern---Summer-2027_JR2029532-1) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-11 | FY2026 H-1B LCAs (2,985) |
 | Accenture | [Case Study Proctor Associate - NYC](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/New-York-One-Manhattan-West-Corp/Case-Study-Proctor-Associate---NYC_R00371489) | New York, One Manhattan West, Corp | $19.11 to $29.11/hour | 2026-11-11 | FY2026 H-1B LCAs (1,991) |
 | East Texas A&M University | [Graduate Program Coordinator](https://tamus.wd1.myworkdayjobs.com/ETAMU_External/job/Commerce-TX/Graduate-Program-Coordinator_R-098747-1) | Commerce, TX |  | 2026-11-11 | FY2026 H-1B LCAs (7) |
 | Bank of America | [Operations Analyst](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Plano/Operations-Analyst_26040015) | Plano |  | 2026-11-11 | FY2026 H-1B LCAs (2) |
@@ -756,3 +753,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | REGENXBIO | [People Intern](https://jobs.lever.co/regenxbio/4669880d-7813-47ec-ad05-159129ae7d3a) | Rockville, Maryland | $22 to $24/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | Sequoia Services | [Summer 2027 College Internship](https://seqserv.bamboohr.com/careers/326) · Summer 2027 | Raleigh, North Carolina, United States |  | 2026-11-05 | FY2026 H-1B LCAs (3) |
 | PingWind | [Operations Research Analyst I](https://jobs.lever.co/pingwind/d66b021d-f5a7-47d6-9ec4-b8ab954e67bb) | Remote |  | 2026-11-05 | FY2026 H-1B LCAs (1) |
+| Safe Harbor | [Volunteer Engagement Intern (Unpaid/Spring 2027)](https://safeharborsc.bamboohr.com/careers/225) · Spring 2027 | Greenville, South Carolina, United States |  | 2026-11-05 | FY2026 H-1B LCAs (3) |
+| AlphaSights | [Coordinator, Campus Recruitment](https://www.alphasights.com/careers/open-roles?gh_jid=8179804) | New York | $75,000 | 2026-11-05 | FY2026 H-1B LCAs (10) |
+| Mainspring Energy | [Cost Engineer](https://jobs.lever.co/mainspringenergy/2b26d35c-f262-43fd-ac0c-02c14c06a5c3) | Menlo Park, CA |  | 2026-11-05 | FY2026 H-1B LCAs (21) |

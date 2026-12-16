@@ -1,4 +1,7 @@
 import os
+import json
+import tempfile
+from pathlib import Path
 import sys
 import unittest
 from unittest.mock import patch
@@ -140,3 +143,19 @@ class StudentRoutes(unittest.TestCase):
             self.assertTrue(dict(jobs.build_filters(["--sponsor-history"], "."))["sponsor-history"](row))
             history_list = next(pred for name, _, _, pred in publish.LISTS if name == "sponsor-history")
             self.assertFalse(history_list(dict(row, level="intern")))
+
+    def test_published_lists_cut_off_at_snapshot_date(self):
+        rows = [dict(company="Employer", title=title, level="intern", family="software", student_work=["CPT"],
+                     deadline=deadline, h1b_history={"cases": 2, "period": "FY2026"})
+                for title, deadline in [("Expired", "2026-01-01"), ("Last day", "2026-01-02"), ("Unspecified", None)]]
+        with tempfile.TemporaryDirectory() as root, patch.object(publish, "read_index", return_value=rows):
+            folder = Path(root)
+            (folder / "meta.json").write_text(json.dumps(dict(date="2026-01-02", postings=3, companies=1,
+                                                             new_today=0, boards={}, families={})))
+            (folder / "README.md").write_text("<!-- stats -->\n<!-- /stats -->")
+            publish.lists(root, repo=root)
+            for name in ("international-students", "sponsor-history", "internships"):
+                page = (folder / "jobs" / (name + "-software.md")).read_text()
+                self.assertNotIn("Expired", page)
+                self.assertIn("Last day", page)
+                self.assertIn("Unspecified", page)
