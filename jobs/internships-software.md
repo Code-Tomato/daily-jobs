@@ -1,6 +1,6 @@
 # Internships and co-ops: Software engineering
 
-1,525 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,530 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -42,6 +42,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CarMax | [Software Engineering Intern - Pay Platform](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---Pay-Platform_JR-191446) | Corporate - Richmond | $23 to $35/hour | 2026-12-16 | no visa sponsorship |
 | Charta Health | [Software Engineer (FDE / Platform) - Intern](https://jobs.ashbyhq.com/chartahealth/0c76d54d-0ca8-4ab6-b360-c2dbae7b17cf) | San Francisco | $45 to $65/hour | 2026-12-16 |  |
 | Johns Hopkins Applied Physics Laboratory | [2027 Internship - Software Development - Multi-Mission Planning Development](https://careers.jhuapl.edu/careers-home/jobs/59843) | Laurel, Maryland | $22.60 to $47.95/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| T-Mobile | [Summer 2027 FinTech Platforms Software Engineer Internship](https://careers.t-mobile.com/summer-2027-fintech-platforms-software-engineer-internship/job/9BF4B9F66F66BB8E27FD39213CAD49D4) · Summer 2027 | Frisco, TX, US | $27 to $50/hour | 2026-12-16 |  |
+| T-Mobile | [Summer 2027 Site Reliability Engineering Intern](https://careers.t-mobile.com/summer-2027-site-reliability-engineering-intern/job/413B271C16ED1A468F78A07282A6E00A) · Summer 2027 | Atlanta, GA, US | $27 to $50/hour | 2026-12-16 |  |
+| T-Mobile | [Summer 2027 Software Engineering Internship](https://careers.t-mobile.com/summer-2027-software-engineering-internship/job/02AD841DA5348E47AADDF8BDD84F7F14) · Summer 2027 | Frisco, TX, US | $27 to $50/hour | 2026-12-16 |  |
+| T-Mobile | [Summer 2027 Software Engineering Internship](https://careers.t-mobile.com/summer-2027-software-engineering-internship/job/15193C3E4CF757F4BDDCEC657DF25B66) · Summer 2027 | Overland Park, KS, US | $27 to $50/hour | 2026-12-16 |  |
+| T-Mobile | [Summer 2027 Software Engineering Internship](https://careers.t-mobile.com/summer-2027-software-engineering-internship/job/4659B17D3B0D8D92A59B650976E7DBED) · Summer 2027 | Atlanta, GA, US | $27 to $50/hour | 2026-12-16 |  |
 | Until | [Robotics & Software Intern](https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c) | Bay Area |  | 2026-12-16 |  |
 | Winklevoss Capital Management | [Software Engineering Intern](https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28) · Summer 2027 | New York City |  | 2026-12-16 |  |
 | Philo Labs | [Member of Technical Staff, Intern](https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8) | San Francisco |  | 2026-12-16 | FY2026 H-1B LCAs (1) |
@@ -751,8 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | INFICON | [Information Technology Intern](https://jobs.smartrecruiters.com/INFICON2/744000153618979-information-technology-intern) | East Syracuse, NY, us | $18/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Relling | [Robotics Software Engineering Intern](https://jobs.ashbyhq.com/Relling/fd72719f-24d6-4b1c-9e34-285d6a575e3e) | San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Partly | [Solutions Engineer Intern, US](https://jobs.ashbyhq.com/partly.com/842283ee-99bd-4dc0-bc9e-9a9567487217) | Austin, Texas |  | 2026-11-04 |  |
-| Range | [Software Engineering Intern](https://jobs.ashbyhq.com/range/5fe3697d-b5b3-4772-9de4-1551cb726718) | McLean, VA |  | 2026-11-04 |  |
-| Hermeus | [Flight Software Engineering Intern (Simulation/Hardware-In-The-Loop) - Spring & Summer 2027](https://jobs.lever.co/hermeus/78008094-ca81-4a0c-9a18-93b30f932acd) · Summer 2027 | Los Angeles, CA |  | 2026-11-04 | defense-linked, US citizens/persons only |
-| Keenfinity | [Software Engineering Intern](https://jobs.smartrecruiters.com/Keenfinity/744000152241469-software-engineering-intern) | Lincoln, NE, us | $25 to $27/hour | 2026-11-04 | no visa sponsorship |
-| QuEra Computing, Inc. | [Internship - Scientific Software and Compilation](https://job-boards.greenhouse.io/queracomputinginc/jobs/5435902008) | Boston, MA, USA |  | 2026-11-04 |  |
-| Rivian and Volkswagen Group Technologies | [Embedded Systems Software Engineering Intern at UIUC Research Park (January- August 2027)](https://jobs.ashbyhq.com/rivianvw.tech/f421a524-72da-4dd6-a549-bbee9e98622e) | Champaign, Illinois |  | 2026-11-04 | FY2026 H-1B LCAs (133) |

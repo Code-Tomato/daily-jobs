@@ -1,6 +1,6 @@
 # Internships and co-ops: Business, consulting and operations
 
-2,380 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+2,381 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -25,6 +25,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | University of Pikeville | [WS - Spring Term INTERNSHIP – Pike County Department of Public Advocacy - Pikeville Trials Office - Legal Assi](https://upike.bamboohr.com/careers/648) · Spring | Pikeville, Kentucky, United States |  | 2026-12-16 | FY2026 H-1B LCAs (1) |
 | University of Pikeville | [WS - Spring Term - INTERNSHIP - Pikeville United Methodist Church - Vocal or Instrumental Assistant 3 - IWS](https://upike.bamboohr.com/careers/649) · Spring | Pikeville, Kentucky, United States |  | 2026-12-16 | FY2026 H-1B LCAs (1) |
 | Johns Hopkins Applied Physics Laboratory | [2027 Internship - Information Technology - System Administrator Assistant](https://careers.jhuapl.edu/careers-home/jobs/61481) | Laurel, Maryland | $22.60 to $47.95/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| T-Mobile | [Summer 2027 Network Build Standards & Vendor Management Internship](https://careers.t-mobile.com/summer-2027-network-build-standards-vendor-management-internship/job/8EFEFA1EEDDC07C06391BC3BFD0AD184) · Summer 2027 | Frisco, TX, US; Overland Park, KS, US | $27 to $50/hour | 2026-12-16 |  |
 | Johns Hopkins Applied Physics Laboratory | [2027 Internship - Business Analyst](https://careers.jhuapl.edu/careers-home/jobs/61478) | Laurel, Maryland | $17.40 to $33.50/hour | 2026-12-16 | defense-linked, US citizens/persons only |
 | Johns Hopkins Applied Physics Laboratory | [2027 Internship - Knowledge Management Analyst](https://careers.jhuapl.edu/careers-home/jobs/61477) | Laurel, Maryland | $17.40 to $33.50/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | Johns Hopkins Applied Physics Laboratory | [2027 Internship - Security Analyst](https://careers.jhuapl.edu/careers-home/jobs/61407) | Laurel, Maryland | $17.40 to $33.50/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
@@ -755,4 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Samsung Semiconductor | [Customer Experience Strategy & Transformation Intern](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Customer-Experience-Strategy---Transformation-Intern_R121929) | 6625 Excellence Way, Plano, TX, USA |  | 2026-11-07 | FY2026 H-1B LCAs (151), no visa sponsorship |
 | Monadnock Construction | [Internship Program - Summer 2027](https://apply.workable.com/j/615DBACD22) · Summer 2027 | Brooklyn, New York, United States | $25/hour | 2026-11-07 | FY2026 H-1B LCAs (2) |
 | Kobalt Music | [Intern, Contract Administration](https://apply.workable.com/j/EC40D49498) | Nashville, Tennessee, United States |  | 2026-11-07 |  |
-| Clark Art Institute | [Rodgers' Spring Intern- Director's Office](https://clarkart.bamboohr.com/careers/61) · Spring 2027 | Williamstown, Massachusetts, United States |  | 2026-11-07 |  |

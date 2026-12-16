@@ -1,13 +1,13 @@
 # New grad and entry level
 
-New grad programs, rotational programs and entry-level roles (titled junior, associate, level I, or asking for at most one year of experience), newest first. Updated 2026-12-16: **52,340** open, **5,057** first seen in the last 7 days.
+New grad programs, rotational programs and entry-level roles (titled junior, associate, level I, or asking for at most one year of experience), newest first. Updated 2026-12-16: **52,341** open, **5,058** first seen in the last 7 days.
 
 | Field | Open | New this week |
 |---|---:|---:|
 | [Software engineering](new-grad-software.md) | 1,702 | 163 |
 | [Data, ML and AI](new-grad-data.md) | 1,615 | 121 |
 | [Hardware, chips and embedded](new-grad-hardware.md) | 1,141 | 149 |
-| [Mechanical, aerospace and manufacturing](new-grad-mechanical.md) | 1,734 | 219 |
+| [Mechanical, aerospace and manufacturing](new-grad-mechanical.md) | 1,735 | 220 |
 | [Civil, construction and environmental](new-grad-civil.md) | 843 | 65 |
 | [Science and research](new-grad-science.md) | 843 | 109 |
 | [Healthcare](new-grad-healthcare.md) | 13,432 | 1,421 |

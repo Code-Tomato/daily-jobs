@@ -1,6 +1,6 @@
 # Internships and co-ops: Finance, accounting and banking
 
-802 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+803 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -14,6 +14,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CarMax | [Technology Intern-CarMax Auto Finance Credit](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Technology-Intern-CarMax-Auto-Finance-Credit_JR-191465) | Corporate - Richmond | $23 to $35/hour | 2026-12-16 | no visa sponsorship |
 | Austin Sensing Company | [Finance Intern](https://jobs.ashbyhq.com/austinsensing/a027cff6-a1ac-4938-9453-8e0c23e44d61) | Austin, TX |  | 2026-12-16 | defense-linked |
 | Austin Sensing Company | [Finance & Business Operations, MBA Intern](https://jobs.ashbyhq.com/austinsensing/07d8cf6d-e626-4eb9-87a2-2d55e64a96ab) | Austin, TX |  | 2026-12-16 | defense-linked |
+| T-Mobile | [Summer 2027 Finance Internship](https://careers.t-mobile.com/summer-2027-finance-internship/job/7BABB43D5B137DAAA8A6AA3274EE930C) · Summer 2027 | Bellevue, WA, US; Overland Park, KS, US; Frisco, TX, US | $27 to $50/hour | 2026-12-16 |  |
 | Emerson Collective | [Summer Intern, Finance](https://jobs.lever.co/emersoncollective/36b6fde7-959c-42d4-8040-255923060a39) · Summer | San Francisco, CA | $25/hour | 2026-12-16 | FY2026 H-1B LCAs (1) |
 | ICONIQ Handshake | [2027 Tax Intern](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391969) | New York, New York | $45/hour | 2026-12-16 | no visa sponsorship |
 | ICONIQ Handshake | [2027 Fund Accounting Intern](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386627) · Spring 2028 | New York, New York | $45/hour | 2026-12-16 | no visa sponsorship |
@@ -755,4 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Deloitte | [Audit & Assurance – Intern – Financial Statement Audit (Japanese Services Group) – Summer 2027](https://apply.deloitte.com/en_US/careers/JobDetail/Audit-Assurance-Intern-Financial-Statement-Audit-Japanese-Services-Group-Summer-2027/361864) · Summer 2027 | Chicago, Illinois, United States; Detroit, Michigan, United States; Lo | $28.23 to $56.67/hour | 2026-10-20 | FY2026 H-1B LCAs (8) |
 | TransMarket Group | [Algorithmic Trader Intern](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151581007?gh_jid=5151581007) · Spring 2028 | Chicago, Illinois, United States |  | 2026-10-20 |  |
 | Deloitte | [Audit & Assurance – Intern – Financial Statement Audit – Winter 2028](https://apply.deloitte.com/en_US/careers/JobDetail/Audit-Assurance-Intern-Financial-Statement-Audit-Winter-2028/361295) · Winter 2028 | Honolulu, Hawaii, United States | $28.23 to $56.67/hour | 2026-10-20 | FY2026 H-1B LCAs (8) |
-| New York Life | [2027 Group Benefit Solutions (GBS) Underwriting Summer Internship Program (Overland Park, KS)](https://careers.newyorklife.com/careers/job/43598350) · Summer | Overland Park, Kansas, United States |  | 2026-10-20 |  |

@@ -1,6 +1,6 @@
 # Internships and co-ops: Hardware, chips and embedded
 
-998 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+999 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -18,6 +18,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Internships at Echodyne | [Summer Intern - Radar Electrical Engineering](https://job-boards.greenhouse.io/echodyneinternships/jobs/4732133006) · Summer | Kirkland, WA | $38 to $44/hour | 2026-12-16 | defense-linked |
 | Johns Hopkins Applied Physics Laboratory | [2027 Internship – Electrical & Computer Engineer - Miniature Device Technologies](https://careers.jhuapl.edu/careers-home/jobs/59993) | Laurel, Maryland | $22.60 to $47.95/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | Until | [Hardware Intern, Instrument Fabrication](https://jobs.lever.co/until/42ef2e0b-9320-40f6-80fd-dfd87bb90d46) | Bay Area |  | 2026-12-16 |  |
+| T-Mobile | [Summer 2027 RF Deployment Internship](https://careers.t-mobile.com/summer-2027-rf-deployment-internship/job/47BA2A78BBFB9B67A5D76832A7F4905F) · Summer 2027 | Charlotte, NC, US | $27 to $50/hour | 2026-12-16 |  |
 | Castelion Corporation | [Development Test Engineering Intern](https://job-boards.greenhouse.io/castelioncorporation/jobs/4545121009) | Torrance, CA |  | 2026-12-16 | defense-linked, US citizens/persons only |
 | Austin Sensing Company | [Radio frequency (RF) Intern](https://jobs.ashbyhq.com/austinsensing/98987d83-d479-4df6-9a5c-5e85dbbe3bab) | Austin, TX |  | 2026-12-16 | defense-linked |
 | Austin Sensing Company | [Electrical Engineering Intern](https://jobs.ashbyhq.com/austinsensing/b0945ce8-1064-40c1-9715-2ea9cee12e4f) | Austin, TX |  | 2026-12-16 | defense-linked |
@@ -755,4 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | HPE | [Hardware Tools and Libraries Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Hardware-Tools-and-Libraries-Intern_1214085) | Sunnyvale, California, United States of America | $35 to $41/hour | 2026-10-20 |  |
 | HPE | [ASIC Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Durham-North-Carolina-United-States-of-America/ASIC-Engineering-Intern_1214213) | Durham, North Carolina, United States of America | $35 to $41/hour | 2026-10-20 |  |
 | HPE | [Electrical Hardware Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Hardware-Engineering-Intern_1213421) | Spring, Texas, United States of America | $35 to $41/hour | 2026-10-20 |  |
-| HPE | [Pre-Silicon Diagnostics Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/Pre-Silicon-Diagnostics-Intern_1213394) | Ft. Collins, Colorado, United States of America | $35 to $40.25/hour | 2026-10-20 |  |

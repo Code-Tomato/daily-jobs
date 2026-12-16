@@ -76,30 +76,30 @@ The script applies your filters and compares resume keywords to titles and depar
 ## Today's listings
 
 <!-- stats -->
-**663,260 US job postings from 20,627 companies**, updated 2026-12-16 (15,088 first seen that day).
+**663,274 US job postings from 20,627 companies**, updated 2026-12-16 (15,102 first seen that day).
 
 - [International students and practical training](jobs/international-students.md): 181 open, 20 new this week
 - [Early careers with possible visa sponsorship](jobs/sponsorship.md): 45 open, 8 new this week
 - [Early careers at employers with H-1B filing history](jobs/sponsor-history.md): 11,167 open, 1,181 new this week
-- [Internships and co-ops](jobs/internships.md): 17,145 open, 1,366 new this week
-- [New grad and entry level](jobs/new-grad.md): 52,340 open, 5,057 new this week
+- [Internships and co-ops](jobs/internships.md): 17,158 open, 1,379 new this week
+- [New grad and entry level](jobs/new-grad.md): 52,341 open, 5,058 new this week
 
 <details><summary>Postings by field</summary>
 
 | Field | Postings |
 |---|---:|
-| Business, consulting and operations | 134,268 |
+| Business, consulting and operations | 134,269 |
 | Healthcare | 106,209 |
 | Skilled trades, service and retail | 71,434 |
 | Sales, marketing and communications | 57,354 |
-| Software engineering | 53,223 |
+| Software engineering | 53,228 |
 | Other | 49,174 |
-| Finance, accounting and banking | 38,522 |
-| Mechanical, aerospace and manufacturing | 27,812 |
-| Data, ML and AI | 27,800 |
-| Hardware, chips and embedded | 18,796 |
+| Finance, accounting and banking | 38,523 |
+| Mechanical, aerospace and manufacturing | 27,813 |
+| Data, ML and AI | 27,804 |
+| Hardware, chips and embedded | 18,797 |
 | Civil, construction and environmental | 16,810 |
-| Product, program and project management | 15,587 |
+| Product, program and project management | 15,588 |
 | HR, legal and policy | 14,274 |
 | Other engineering | 9,823 |
 | Education | 9,092 |

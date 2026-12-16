@@ -219,6 +219,8 @@ def export(store, out, workers=4):
         st = status.get(co, {})
         boards[co] = {"rows": n, "status": st.get("status") or "ok", "full_refresh": (st.get("full") or "")[:10] or None,
                       "checked": (st.get("at") or "")[:10] or None, **({"found": True} if st.get("by") == "wide" else {})}
+        if st.get("supplement"):
+            boards[co]["supplement_checked"] = st["supplement"][:10]
     for name in ("jobs.jsonl.gz", "excerpts.bin", "excerpts.dict"):
         os.replace(os.path.join(out, name + ".tmp"), os.path.join(out, name))
     meta = {"schema": SCHEMA, "tag": f"data-{today}", "date": today, "generated": datetime.now().astimezone().isoformat(timespec="seconds"),

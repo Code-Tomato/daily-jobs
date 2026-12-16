@@ -1,11 +1,12 @@
 # New grad and entry level: Mechanical, aerospace and manufacturing
 
-1,734 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,735 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| HPE | [Mechanical Engineer – PhD/MS New Graduate](https://careers.hpe.com/us/en/job/1208347/Mechanical-Engineer-PhD-MS-New-Graduate) | Sunnyvale, California, United States of America | $84,200 to $170,300 | 2026-12-16 |  |
 | Boston Scientific | [Manufacturing Material Handler I](https://bostonscientific.eightfold.ai/careers/job/563602814135496) | Johns Creek, GA, US |  | 2026-12-16 | no visa sponsorship |
 | Carvana | [Automotive Rim Repair Technician - San Antonio, TX - 2nd shift](https://www.carvana.com/careers/apply?gh_jid=8487429) | San Antonio, TX |  | 2026-12-16 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | Carvana | [Entry-Level Automotive Detailer / Lot Attendant (2nd Shift)](https://www.carvana.com/careers/apply?gh_jid=8488633) | Greenfield, IN | $16/hour | 2026-12-16 | FY2026 H-1B LCAs (28), no visa sponsorship |
@@ -755,4 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633554) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
 | Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633560) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
 | Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633561) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
-| Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633564) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |

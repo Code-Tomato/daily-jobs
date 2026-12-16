@@ -1,6 +1,6 @@
 # Internships and co-ops: Product, program and project management
 
-274 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+275 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -9,6 +9,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Anduril Industries | [2027 Program Manager Intern](https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007) · Summer 2027 | Honolulu, Hawaii, United States |  | 2026-12-16 | defense-linked, US citizens/persons only |
 | Idea Peddler | [Spring 2027 Creative Project Management Intern](https://idea-peddler.breezy.hr/p/544f60f9ffce-spring-2027-creative-project-management-intern) · Spring 2027 | Austin, TX (hybrid) |  | 2026-12-16 |  |
 | Oscar Health | [Technical Product Manager Intern](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | New York, New York, United States | $52/hour | 2026-12-16 |  |
+| T-Mobile | [Summer 2027 Project Manager, Development Internship](https://careers.t-mobile.com/summer-2027-project-manager-development-internship/job/C2122D94E0C813D79363EF197F658033) · Summer 2027 | Norton, MA, US | $27 to $50/hour | 2026-12-16 |  |
 | Smartsheet (University) | [Product Management Internship - vsActual Team](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) | Bellevue | $40 to $45/hour | 2026-12-16 |  |
 | Shield AI | [Program Manager, Intern Experience](https://jobs.ashbyhq.com/shield/af061c1a-f291-4540-be30-2df5adc22cc5) | Seattle, WA, US |  | 2026-12-16 | defense-linked, FY2026 H-1B LCAs (2) |
 | Astera Labs Early Career - North America 2027 | [Workplace Strategy & Project Management Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732446005) | San Jose, CA | $38 to $46/hour | 2026-12-16 |  |

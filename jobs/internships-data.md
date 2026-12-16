@@ -1,6 +1,6 @@
 # Internships and co-ops: Data, ML and AI
 
-1,453 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,457 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -12,6 +12,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | HUD | [Research Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6) · Summer 2027 | San Francisco |  | 2026-12-16 |  |
 | Molina Healthcare | [Data Analytics Internship (Remote) – Summer 2027 (Undergraduate)](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040160) · Summer 2027 | United States (remote) |  | 2026-12-16 | FY2026 H-1B LCAs (43) |
 | Nokia | [Nokia Bell Labs RFIC Research Co-op](https://jobs.nokia.com/en/sites/CX_1/job/42879) | United States |  | 2026-12-16 |  |
+| T-Mobile | [Summer 2027 AI Engineering Intern](https://careers.t-mobile.com/summer-2027-ai-engineering-intern/job/DF06A8FA37E96433F730BD70E7F92B66) · Summer 2027 | Overland Park, KS, US | $27 to $50/hour | 2026-12-16 |  |
+| T-Mobile | [Summer 2027 AI Product Innovation Internship](https://careers.t-mobile.com/summer-2027-ai-product-innovation-internship/job/CC7EE45133237104FEED699F5462413D) · Summer 2027 | Bellevue, WA, US | $27 to $50/hour | 2026-12-16 |  |
 | AbbVie | [2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017463056-2027-global-patient-safety-advanced-capabilities-ai-acceleration-intern) | North Chicago, IL, us |  | 2026-12-16 | FY2026 H-1B LCAs (178) |
 | Angi | [Data Engineering Intern](https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531) | Remote - United States | $25 to $30/hour | 2026-12-16 |  |
 | apexanalytix | [AI Engineer Intern](https://ats.rippling.com/apexanalytix-careers/jobs/bf0a87a4-6760-454e-adad-3c6164cfacc7) | Greensboro, NC |  | 2026-12-16 |  |
@@ -30,6 +32,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Silna Health | [Applied AI Engineer Intern](https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f) · Summer 2027 | NYC |  | 2026-12-16 |  |
 | Farm Credit Bank of Texas | [Data Engineer Intern - Cloud Data Platform, ML & AI](https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009) | Austin, TX |  | 2026-12-16 | conditional OPT, FY2026 H-1B LCAs (12), eligible to work in the U.S. under Optional Practical Training |
 | Johns Hopkins Applied Physics Laboratory | [2027 Internship - Quantum Computing Research](https://careers.jhuapl.edu/careers-home/jobs/61483) | Laurel, Maryland | $22.60 to $47.95/hour | 2026-12-16 | defense-linked, US citizens/persons only |
+| T-Mobile | [Summer 2027 AI Engineering Internship](https://careers.t-mobile.com/summer-2027-ai-engineering-internship/job/3823BCD82C00960DCEAAF95A7078E26C) · Summer 2027 | Bellevue, WA, US | $26 to $47/hour | 2026-12-16 | no visa sponsorship |
+| T-Mobile | [Summer 2027 AI Engineering Internship](https://careers.t-mobile.com/summer-2027-ai-engineering-internship/job/E480F2133AB16E2EAEFA3C60E92C4DDC) · Summer 2027 | Bellevue, WA, US | $26 to $47/hour | 2026-12-16 | no visa sponsorship |
 | Virginia Green | [Applications & Analytics Intern](https://jobs.lever.co/virginiagreen/3cdb9dc4-7bbf-4bb7-a04b-e2636404abfd) | Corporate- Richmond, VA |  | 2026-12-16 |  |
 | Internships at Echodyne | [Summer Intern - Security](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734266006) · Summer | Kirkland, WA | $38 to $44/hour | 2026-12-16 | defense-linked |
 | Johns Hopkins Applied Physics Laboratory | [2027 Internship - Artificial Intelligence and Complex Systems](https://careers.jhuapl.edu/careers-home/jobs/60935) | Laurel, Maryland | $22.60 to $47.95/hour | 2026-12-16 | defense-linked, US citizens/persons only |
@@ -752,7 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Ibotta | [Data Engineering Intern](https://jobs.ashbyhq.com/ibotta/666cac72-9e06-46ee-aea0-576f766338b2) · Summer 2027 | Hybrid - Denver |  | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | National Life Insurance Company | [Market Research Intern – Summer 2027](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403863009) · Summer 2027 | Addison, TX; Montpelier, VT | $19 to $28/hour | 2026-11-04 | FY2026 H-1B LCAs (5), no visa sponsorship |
 | AfterQuery | [AI/ML Research Intern](https://jobs.ashbyhq.com/AfterQuery/00cd591f-6894-4259-83b6-36c999351dde) | San Francisco |  | 2026-11-04 |  |
-| SESCO | [Quantitative Research and Trading Intern](https://job-boards.greenhouse.io/sesco/jobs/4284446009) | Pittsburgh |  | 2026-11-04 |  |
-| Veeam Software | [AI/ML Intern Summer 2027](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971207101) · Summer 2027 | San Jose, CA, USA | $40 to $50/hour | 2026-11-04 | FY2026 H-1B LCAs (6) |
-| Barnes & Thornburg LLP | [2027 BT RISE Internship - Information Technology Data Intern](https://jobs.ashbyhq.com/barnes/1881dbc0-846e-4805-968f-4e27d663f7b0) | Indianapolis |  | 2026-11-04 | FY2026 H-1B LCAs (3) |
-| Cylake, Inc | [Security Research Intern (2027 Masters/PhD)](https://jobs.ashbyhq.com/cylake-inc/9cf7d73e-84cf-4bf6-aaae-75c58f72e56d) | Sunnyvale |  | 2026-11-04 | FY2026 H-1B LCAs (3), no visa sponsorship |

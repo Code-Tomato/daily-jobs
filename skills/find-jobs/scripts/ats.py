@@ -101,6 +101,10 @@ def retry_after(value):
 WORKDAY_INTERVAL = 0.4
 
 
+class WorkdayPaused(RuntimeError):
+    """A local wait, distinct from a new server response."""
+
+
 def workday_slot(cluster, cooldown=None, success=False):
     """Space list, detail and retry starts across threads and scanner processes on one Workday cluster."""
     cache = os.path.join(os.environ.get("XDG_CACHE_HOME") or os.path.expanduser("~/.cache"), "daily-jobs", "pace")
@@ -133,7 +137,7 @@ def workday_slot(cluster, cooldown=None, success=False):
                 json.dump([next_at, failures], f)
                 return
         if wait > 300 or failures >= 3:
-            raise RuntimeError(f"Workday HTTP 429 cooldown on {cluster}, retry in {int(wait)+1}s")
+            raise WorkdayPaused(f"Workday HTTP 429 cooldown on {cluster}, retry in {int(wait)+1}s")
         time.sleep(wait)  # release the lock, then check for a newer server cooldown
 
 
@@ -147,7 +151,12 @@ def get_text(url, data=None, headers=None, opener=None):
     cluster = match.group(1) if match else None
     for attempt in range(5):
         if cluster:
-            workday_slot(cluster)
+            try:
+                workday_slot(cluster)
+            except WorkdayPaused as exc:
+                if attempt:  # distinguish a failed request from a board we did not contact
+                    raise RuntimeError(str(exc)) from exc
+                raise
         try:
             with open_(req, timeout=60) as r:
                 data = r.read().decode("utf-8", "replace")
@@ -296,8 +305,10 @@ def rippling(cfg, known=()):
                    det.get("createdOn"), j["url"], strip(desc))
     return detail_map(cfg, known, get(base), lambda j: j["uuid"], one)
 
-def workday(cfg, known=()):
+def workday(cfg, known=(), *, quick=False, cached=None):
     """cfg: host (e.g. nvidia.wd5.myworkdayjobs.com), tenant, site, optional facets {} and searchText.
+    quick: an append-only look at the first two listing pages. A complete scan never uses this limit.
+    cached: scheduled reconciliations can reuse recent details for an unchanged path and title.
     Optional prefilter_us: drop list entries whose locationsText is clearly non-US before the per-job detail call. For worldwide
     boards with no country facet (HPE: 1440 postings -> 669 detail calls on 2026-10-05, after a 403 on the full run). "N Locations" is
     kept; fetch.py's client_us filter still drops non-US rows by the detail location."""
@@ -305,18 +316,46 @@ def workday(cfg, known=()):
     items, offset, total = [], 0, None
     while True:
         d = get(f"{base}/jobs", {"appliedFacets": cfg.get("facets", {}), "limit": 20, "offset": offset, "searchText": cfg.get("searchText", "")})
-        items += [p for p in d.get("jobPostings", []) if p.get("externalPath")]; offset += 20
-        total = total or d.get("total", 0)  # only the first page carries total
-        if offset >= total or not d.get("jobPostings"):
+        page = d["jobPostings"]
+        if total is None:
+            total = int(d["total"])  # subsequent pages may report zero
+        if not isinstance(page, list) or any(not p.get("externalPath") for p in page):
+            raise ValueError("Malformed Workday listing page")
+        items.extend(page)
+        offset += 20
+        if len(items) >= total or (quick and offset >= 40):
             break
+        if not page or offset >= total:
+            raise ValueError(f"Incomplete Workday listing: {len(items)}/{total}")
+    if not quick and len({p["externalPath"] for p in items}) < total:
+        raise ValueError(f"Incomplete Workday listing: expected {total} distinct paths")
     if cfg.get("prefilter_us"):
         items = [p for p in items if re.fullmatch(r"\d+ Locations", p.get("locationsText") or "") or is_us(p.get("locationsText"))]
-    jid = lambda p: p["externalPath"].rsplit("_", 1)[-1]
+    prefix = cfg["company"].lower().replace(" ", "-") + ":"
+    def jid(p):
+        key = p["externalPath"].rsplit("_", 1)[-1]
+        # These two employers also publish unsuffixed requisition numbers on their careers sites.
+        if cfg["company"] in ("T-Mobile", "HPE"):
+            canonical = re.sub(r"-\d+$", "", key)
+            if prefix + canonical in known or (cached and prefix + canonical in cached):
+                return canonical
+        return key
+    reusable = {}
+    if cached:
+        cutoff = (date.today() - timedelta(days=28)).isoformat()
+        for p in items:
+            old = cached.get(prefix + jid(p))
+            if (old and old.get("description") and old.get("title") == p.get("title")
+                    and urllib.parse.urlsplit(old.get("url", "")).path.endswith(p["externalPath"])
+                    and (old.get("_detail_date") or old.get("seen") or "") > cutoff):
+                reusable[jid(p)] = old
     def posted(p):  # "Posted Today" / "Posted Yesterday" / "Posted 3 Days Ago" / "Posted 30+ Days Ago"
         m = re.search(r"(\d+)", p.get("postedOn", "")); t = p.get("postedOn", "").lower()
         days = 0 if "today" in t else 1 if "yesterday" in t else int(m.group(1)) if m else 0
         return (date.today() - timedelta(days=days)).isoformat()
     def one(p):
+        if jid(p) in reusable:
+            return reusable[jid(p)]
         try:
             info = get(base + p["externalPath"]).get("jobPostingInfo", {})
         except urllib.error.HTTPError as e:
@@ -327,8 +366,11 @@ def workday(cfg, known=()):
         if not info.get("jobDescription"):  # one blank posting must not fail the whole board
             print(f"{cfg['company']}: skipped {jid(p)} (no job description)", file=sys.stderr)
             return None
-        return row(cfg, "workday", jid(p), info.get("title") or p["title"], info.get("location") or p.get("locationsText"), "",
+        result = row(cfg, "workday", jid(p), info.get("title") or p["title"], info.get("location") or p.get("locationsText"), "",
                    posted(p), info.get("externalUrl") or f"https://{cfg['host']}/{cfg['site']}{p['externalPath']}", strip(info.get("jobDescription")))
+        if cached is not None:
+            result["_detail_date"] = date.today().isoformat()
+        return result
     return detail_map(cfg, known, items, jid, one, workers=2)  # get_text coordinates all workers on this cluster
 
 def lock():

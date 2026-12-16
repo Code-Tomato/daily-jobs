@@ -107,3 +107,10 @@ text = zlib.decompressobj(-15, zdict=zdict).decompress(urllib.request.urlopen(re
 For `--student-status`, a positive route with a matched condition is `conditional`. Other positive matches are `accepted`. Without a positive route, a detected exclusion, citizenship requirement or clearance requirement is `restricted`. Everything else is `unknown`. Each category describes text matches. Confirm eligibility with the employer. A prohibition on sponsorship does not by itself exclude practical training.
 
 Employer history uses the [Department of Labor disclosure files](https://www.dol.gov/agencies/eta/foreign-labor/performance) for FY2026. The importer keeps the last reported disposition for each case number across the four quarterly files, then counts certified H-1B cases only. Name matching ignores capitalization, commas, periods and common legal suffixes. It skips short names and ambiguous matches. This can miss subsidiaries and can conflate employers with identical names. Check the legal employer before relying on a match. The data is a fixed annual snapshot.
+
+
+## Board freshness
+
+In `meta.json`, look up `boards[company]`. The primary board's `checked` date describes the latest attempt and `full_refresh` records the last complete scan for closed postings. Scheduled Workday checks usually scan up to two pages and keep previously known rows. A deferred check leaves the previous dates in place. A failed or suspicious primary scan keeps the last usable listings.
+
+An optional `supplement_checked` date records the last successful check of an employer's separate student job feed. For HPE and T-Mobile these are public careers sitemaps with structured job pages. This limited check can add postings while the primary board remains stale. It cannot certify that every older job is still open.
