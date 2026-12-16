@@ -58,7 +58,10 @@ narrow a big result or to browse. `--category REGEX` matches the board's own dep
 
 ## Work authorization and clearance
 
-- Needs sponsorship now or later (F-1 OPT, H-1B...): `--needs-sponsorship` drops "won't sponsor" and citizens/US-persons-only postings.
+- `--international-student` looks for explicit welcomes for international students, CPT, OPT or STEM OPT. Pair it with `--level intern` for internships.
+- `--sponsors` requires positive visa sponsorship language. Check for role-specific conditions. Use a separate search for CPT or OPT.
+- `--no-defense` hides flagged roles while `--defense` selects them. Clearance has its own filter.
+- For a broader search including unknowns, `--needs-sponsorship` drops "won't sponsor" and citizens/US-persons-only postings.
   Many postings say nothing either way; those stay in. The parser misses some wordings, so a posting without the flag
   can still refuse sponsorship: check the excerpt.
 - Permanent resident: `--no-citizen-only` is too strict for ITAR "US person" roles (residents qualify); judge those by reading.

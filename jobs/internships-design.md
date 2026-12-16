@@ -1,11 +1,13 @@
 # Internships and co-ops: Design and creative
 
-181 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+183 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
-Flags come from the posting text and can be wrong. Check the posting before you apply.
+Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Engramme | [Product & Motion Design (Co-op / extended internship)](https://jobs.ashbyhq.com/engramme/92c1ef96-bd2c-4dee-adbf-898ba574b438) | San Francisco |  | 2026-12-16 |  |
+| MIT Lincoln Laboratory | [Summer Research Program 2027, Graphic Artist Intern, ISR Systems & Architectures (Group 10-01)](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-2027%2C-Graphic-Artist-Intern%2C-ISR-Systems-&-Architectures-%28Group-10-01%29-MA-02420/1437796400/) · Fall 2027 | Lexington, MA, US | $25.50 to $43.50/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | Siemens | [Strategic Student Program: 3D Visualization & Rendering Intern (PES, Summer 2027)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/532918) · Summer 2027 | Costa Mesa, California, United States of America | $18 to $50/hour | 2026-12-15 | no visa sponsorship |
 | Anchor Home | [Graphic Design Internship](https://ats.rippling.com/anchorhome/jobs/840b35ea-6c1d-4543-a35b-629194a72e02) | Timonium, MD | $17/hour | 2026-12-15 |  |
 | Eight Sleep | [Creative Producer Intern 2027 (New York)](https://jobs.ashbyhq.com/eightsleep/27512baf-ad6f-4ad4-87e8-53e32e877d6a) | New York City |  | 2026-12-14 |  |
@@ -88,7 +90,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Red Edge | [Design/Graphics Intern](https://red-edge.breezy.hr/p/3d448bae3fbd-design-graphics-intern) | Arlington, VA |  | 2026-11-09 |  |
 | Red Edge | [Video Production Intern](https://red-edge.breezy.hr/p/48e4c560bb3f-video-production-intern) | Arlington, VA |  | 2026-11-09 |  |
 | Deeplocal | [Creative Technology Intern- Summer 2027](https://job-boards.greenhouse.io/deeplocal/jobs/8360330) · Summer 2027 | Pittsburgh | $29 to $37/hour | 2026-11-07 |  |
-| Skydio | [UX Product Design Intern](https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1) | San Mateo, California, United States | $47 to $70/hour | 2026-11-07 |  |
+| Skydio | [UX Product Design Intern](https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1) | San Mateo, California, United States | $47 to $70/hour | 2026-11-07 | defense-linked |
 | Kids in the Game | [Photography & Videography Internship](https://apply.workable.com/j/14254D42AA) · Fall 2026 | New York, New York, United States |  | 2026-11-07 |  |
 | LV Collective | [Video Production Intern Spring 2027](https://apply.workable.com/j/4A6F867C9F) · Spring 2027 | Austin, Texas, United States |  | 2026-11-07 |  |
 | Match Group | [User Experience Research Intern](https://jobs.lever.co/matchgroup/e2747122-5e35-4230-9d54-8d274dd0a713) | Los Angeles, California (hybrid) |  | 2026-11-06 |  |
@@ -122,7 +124,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Iris North America | [Motion Design Intern](https://job-boards.greenhouse.io/iris/jobs/8319399) | Atlanta, GA (hybrid) | $18/hour | 2026-11-04 |  |
 | Nex | [Summer 2027 / UI Motion Artist Intern](https://job-boards.greenhouse.io/nex/jobs/5461373008) · Summer 2027 | San Jose, California | $25 to $35/hour | 2026-11-04 |  |
 | Nominal | [Product Designer - Internship (Summer 2027)](https://jobs.gem.com/nominal/am9icG9zdDoPXJ5iXKNTyqm8k7nUAyu4) · Summer 2027 | New York, NY, Los Angeles, CA, Austin, TX |  | 2026-11-04 | US citizens/persons only |
-| Anduril Industries | [2027 Product Designer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5265097007?gh_jid=5265097007) · Summer 2027 | Costa Mesa, California, United States | $34 to $42/hour | 2026-11-04 | US citizens/persons only |
+| Anduril Industries | [2027 Product Designer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5265097007?gh_jid=5265097007) · Summer 2027 | Costa Mesa, California, United States | $34 to $42/hour | 2026-11-04 | defense-linked, US citizens/persons only |
 | DLR Group | [Audiovisual Systems Design Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5441252008) · Summer 2027 | Cleveland, Ohio, United States; Los Angeles, California, United States | $20 to $26/hour | 2026-11-04 | no visa sponsorship |
 | National Life Insurance Company | [Graphic Design Intern – Summer 2027](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4404976009) · Summer 2027 | Addison, TX; Montpelier, VT | $19 to $28/hour | 2026-11-04 | no visa sponsorship |
 | Timmons Group | [Landscape Designer Internship - Summer 2027](https://jobs.smartrecruiters.com/TimmonsGroup1/744000148861879-landscape-designer-internship-summer-2027) · Summer 2027 | Charlottesville, VA, us | $25/hour | 2026-11-04 |  |
@@ -130,21 +132,21 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Dynamic Catholic | [Internship - Videographer](https://jobs.lever.co/dynamiccatholic/ccbc8f9a-ea32-477a-ab54-6901c7ad7ca2) | Erlanger, Kentucky |  | 2026-11-04 |  |
 | DMS International | [UI/UX Design Intern](https://dms-international.breezy.hr/p/01e49142535e-ui-ux-design-intern) | Silver Spring, MD |  | 2026-11-04 |  |
 | Rilla | [Product Designer, Internship](https://jobs.ashbyhq.com/rilla/c15fc0ad-6da3-4bab-9c64-f8288453b2ae) | New York City | $1,500/month | 2026-11-04 |  |
-| Palantir Technologies | [Product Designer, Internship - US Government](https://jobs.lever.co/palantir/9db71277-3a9a-481b-a2a3-25c3125b0e8a) | Palo Alto, CA | $8,500/month | 2026-11-04 | clearance |
+| Palantir Technologies | [Product Designer, Internship - US Government](https://jobs.lever.co/palantir/9db71277-3a9a-481b-a2a3-25c3125b0e8a) | Palo Alto, CA | $8,500/month | 2026-11-04 | defense-linked, clearance |
 | Claim Health | [Visual Design Intern](https://jobs.ashbyhq.com/claim-health/b0180c40-f6a2-4946-b272-d61e9655d6ca) | New York City |  | 2026-11-04 |  |
 | Newform | [Creative Production Intern](https://jobs.ashbyhq.com/newform/ae7b1b6e-2a72-4186-ae5f-bf25bd95e656) | New York City |  | 2026-11-04 |  |
 | CT United FC | [Fan Activation & Promotions Intern [Fall]](https://ct-united-fc.breezy.hr/p/77277682fe55-fan-activation-promotions-intern-fall) · Fall | Stamford, US |  | 2026-11-04 |  |
 | CT United FC | [Fan Activation & Promotions Intern [Summer]](https://ct-united-fc.breezy.hr/p/cc17ad9c6970-fan-activation-promotions-intern-summer) · Summer | Stamford, US |  | 2026-11-04 |  |
 | MBJ Network | [Lead Graphic Designer - Intern / Remote](https://jobs.smartrecruiters.com/MBJNetwork/744000097967235-lead-graphic-designer-intern-remote) | Lombard, IL, us (remote) |  | 2026-11-04 |  |
 | C.A.C. INDUSTRIES, INC. | [Graphic Design & Proposal Intern](https://cacindinc.bamboohr.com/careers/61) | Long Island City, New York, United States |  | 2026-11-04 |  |
-| Palantir Technologies | [Product Designer, Internship - US Government](https://jobs.lever.co/palantir/8f7bbffa-92aa-4d25-9586-943b3322a27d) | New York, NY | $8,500/month | 2026-11-04 | clearance |
+| Palantir Technologies | [Product Designer, Internship - US Government](https://jobs.lever.co/palantir/8f7bbffa-92aa-4d25-9586-943b3322a27d) | New York, NY | $8,500/month | 2026-11-04 | defense-linked, clearance |
 | Grace Church of Arvada | [Grace Creative Team Intern](https://gracechurchco.bamboohr.com/careers/71) | Arvada, Colorado, United States |  | 2026-11-04 |  |
 | Grace Church of Arvada | [Grace Creative Team Video Intern](https://gracechurchco.bamboohr.com/careers/68) | Arvada, Colorado, United States |  | 2026-11-04 |  |
-| Palantir Technologies | [Product Designer, Internship - US Government](https://jobs.lever.co/palantir/fa060d94-f85d-4d02-be58-b81787fe57e5) | Washington, D.C. | $8,500/month | 2026-11-04 | clearance |
+| Palantir Technologies | [Product Designer, Internship - US Government](https://jobs.lever.co/palantir/fa060d94-f85d-4d02-be58-b81787fe57e5) | Washington, D.C. | $8,500/month | 2026-11-04 | defense-linked, clearance |
 | Moonsail North | [Graphic Design Intern](https://moonsailnorth.bamboohr.com/careers/32) | Lansing, Michigan, United States |  | 2026-11-04 |  |
 | CASE Agency | [Intern, Graphic / Packaging Design](https://job-boards.greenhouse.io/caseagency/jobs/4025148007) | New York, New York, United States | $16 to $17/hour | 2026-11-04 |  |
 | PRISM Bags | [Graphic Design Intern](https://jobs.smartrecruiters.com/PRISMBags/743999835211846-graphic-design-intern) | Los Angeles, CA, us | $15/hour | 2026-11-04 |  |
-| Palantir Technologies | [Product Designer, Internship](https://jobs.lever.co/palantir/1a935143-e857-480c-bc5a-ad625d754eb6) | New York, NY | $8,500/month | 2026-11-04 |  |
+| Palantir Technologies | [Product Designer, Internship](https://jobs.lever.co/palantir/1a935143-e857-480c-bc5a-ad625d754eb6) | New York, NY | $8,500/month | 2026-11-04 | defense-linked |
 | CulinaryLocal | [Graphic Designer/Multimedia Designer UNPAID INTERNSHIP](https://jobs.smartrecruiters.com/CulinaryLocal/743999678929380-graphic-designer-multimedia-designer-unpaid-internship) | Atlanta, GA, us |  | 2026-11-04 |  |
 | The Aparecio Foundation, NFP | [Graphic Designer Volunteer/Intern](https://jobs.smartrecruiters.com/TheAparecioFoundationNFP/743999658214477-graphic-designer-volunteer-intern) | Chicago, IL, us |  | 2026-11-04 |  |
 | The Aparecio Foundation, NFP | [Graphic Design Volunteer/ Intern](https://jobs.smartrecruiters.com/TheAparecioFoundationNFP/102511142--graphic-design-volunteer-intern) | Chicago, IL, us |  | 2026-11-04 |  |

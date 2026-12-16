@@ -191,7 +191,7 @@ def lever(cfg, known=()):
     return out
 
 def ashby(cfg, known=()):
-    d = get(f"https://api.ashbyhq.com/posting-api/job-board/{cfg['slug']}")
+    d = get(f"https://api.ashbyhq.com/posting-api/job-board/{urllib.parse.quote(cfg['slug'], safe='')}")
     return [row(cfg, "ashby", j["id"], j["title"], j.get("location"), " / ".join(filter(None, [j.get("department"), j.get("team")])),
                 j.get("publishedAt"), j["jobUrl"], j.get("descriptionPlain") or strip(j.get("descriptionHtml"))) for j in d["jobs"] if j.get("isListed", True)]
 

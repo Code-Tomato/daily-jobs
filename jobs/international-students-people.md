@@ -1,0 +1,13 @@
+# International students and practical training: HR, legal and policy
+
+5 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+
+Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
+
+| Company | Role | Location | Pay | First seen | Flags |
+|---|---|---|---|---|---|
+| DensityAI | [Legal Counsel, Commercial](https://job-boards.greenhouse.io/densityai/jobs/4548057009) | Mountain View, CA | $220,000 to $275,000 | 2026-12-12 | welcomes OPT / STEM OPT |
+| Airbnb | [Legal Intern, General Counsel](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) · Summer 2027 | United States |  | 2026-12-02 | welcomes CPT / OPT, no visa sponsorship |
+| Airbnb | [Legal Intern, Privacy](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) · Summer 2027 | United States |  | 2026-12-02 | welcomes CPT / OPT, no visa sponsorship |
+| DensityAI | [Technical Recruiter](https://job-boards.greenhouse.io/densityai/jobs/4465494009) | Mountain View, CA | $150,000 to $175,000 | 2026-11-18 | welcomes OPT / STEM OPT |
+| DensityAI | [Commercial Contracts Manager](https://job-boards.greenhouse.io/densityai/jobs/4435507009) | Palo Alto, CA | $300,000 to $365,000 | 2026-11-04 | welcomes OPT / STEM OPT |

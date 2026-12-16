@@ -1,8 +1,8 @@
 # New grad and entry level: Sales, marketing and communications
 
-2,659 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+2,681 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
-Flags come from the posting text and can be wrong. Check the posting before you apply.
+Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
@@ -50,8 +50,30 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Westgate Resorts | [Junior Copywriter](https://jobs.smartrecruiters.com/WestgateResorts/744000167234146-junior-copywriter) | Ocoee, FL, us |  | 2026-12-16 |  |
 | Yellow Brick Road | [Enrollment Specialist](https://job-boards.greenhouse.io/yellowbrickroad/jobs/4555034009) | Iowa; Nebraska (hybrid) | $40,000 to $43,000 | 2026-12-16 |  |
 | RainFocus | [Jr. On-Site Badging Specialist (Part Time)](https://jobs.lever.co/rainfocus/ab611fe0-b22d-45ed-b35d-6110f4f4eeca) | Lindon, UT |  | 2026-12-16 |  |
+| Rocket EMS | [Production Expeditor (Second Shift)](https://job-boards.greenhouse.io/rocketems/jobs/4548213009) | Carson City, NV | $20 to $25/hour | 2026-12-16 |  |
+| Rocket EMS | [Production Expeditor](https://job-boards.greenhouse.io/rocketems/jobs/4540745009) | Carson City, NV | $20 to $25/hour | 2026-12-16 |  |
+| Genius AI | [Customer Support Expert - New Grad](https://jobs.ashbyhq.com/geniusai/2e753e6b-7250-4a5a-ba5f-2c2a5f95c5ee) | USA |  | 2026-12-16 |  |
 | Precisely US | [Sales Engineer](https://www.precisely.com/careers-and-culture/us-jobs/job/4755771005?gh_jid=4755771005) | United States (remote) |  | 2026-12-16 |  |
+| RoadRunner Recycling Inc. | [Sales Development Representative (CST)](https://job-boards.greenhouse.io/roadrunner/jobs/4506879009) | Remote | $50,000 to $60,000 | 2026-12-16 | no visa sponsorship |
+| RoadRunner Recycling Inc. | [Sales Development Representative (EST)](https://job-boards.greenhouse.io/roadrunner/jobs/4506493009) | Remote | $50,000 to $60,000 | 2026-12-16 | no visa sponsorship |
 | ‎ConnectWise | [B2B SaaS Sales Development Representative](https://job-boards.greenhouse.io/connectwise/jobs/4749576005) | Tampa, FL |  | 2026-12-16 |  |
+| Spectral Labs | [Junior SDR](https://jobs.ashbyhq.com/Spectral%20Labs/d568a942-e899-4ed7-a63f-34dec08e928a) | San Francisco | $60 to $70/hour | 2026-12-16 | no visa sponsorship |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate – Wireless Communications Engineer – Wireless Cyber Capabilities](https://careers.jhuapl.edu/careers-home/jobs/59922) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| AgentDynamics | [BDR](https://jobs.ashbyhq.com/agentdynamics/dc5b6dc2-2d9f-45e6-b925-d5a582c4c3d1) | United States |  | 2026-12-16 |  |
+| WebFX | [Jr. Social Media Advertising Strategist](https://jobs.ashbyhq.com/webfx/99a0299a-c95e-49a7-9ca2-4a72864303c3) | Harrisburg, PA | $51,500 to $54,500 | 2026-12-16 |  |
+| WebFX | [Jr. Digital Communications Account Manager](https://jobs.ashbyhq.com/webfx/61b5b346-52c4-4fbc-9b5a-5265b2be7089) | Harrisburg, PA | $51,500 to $54,500 | 2026-12-16 |  |
+| WebFX | [Jr. Internet Marketing Specialist](https://jobs.ashbyhq.com/webfx/959058bb-5180-4fd3-8b92-34442a75c25f) | Harrisburg, PA | $51,500 to $54,500 | 2026-12-16 |  |
+| WebFX | [Jr. Inside Sales Strategist](https://jobs.ashbyhq.com/webfx/1d2b5565-8943-42fc-88a9-d0bdf2a4bb87) | Harrisburg, PA | $50,000 to $62,000 | 2026-12-16 |  |
+| WebFX | [Jr. Digital Communications Account Manager](https://jobs.ashbyhq.com/webfx/0e3a9593-7785-44da-93ab-19a22dcffad6) | Lancaster, PA | $51,500 to $54,500 | 2026-12-16 |  |
+| WebFX | [Jr. Digital Marketing Account Manager](https://jobs.ashbyhq.com/webfx/a0601c41-1cbe-4a47-89e8-5ef0edf746a6) | York, PA | $51,500 to $54,500 | 2026-12-16 |  |
+| WebFX | [Jr. Digital Media Public Relations Specialist](https://jobs.ashbyhq.com/webfx/9d9a971b-bb71-4856-a7fc-41473b62f96f) | Harrisburg, PA | $47,500 to $49,500 | 2026-12-16 |  |
+| WebFX | [Jr. Marketing Sales Strategist](https://jobs.ashbyhq.com/webfx/ec8f6e37-8bb4-43b0-853e-675c5e911fe7) | Harrisburg, PA | $50,000 to $62,000 | 2026-12-16 |  |
+| WebFX | [Jr. Paid Social Media Marketing Specialist](https://jobs.ashbyhq.com/webfx/48bd6af5-569a-44d2-bd6e-3b30ef234191) | Harrisburg, PA | $51,500 to $54,500 | 2026-12-16 |  |
+| WebFX | [Jr. Managing Editor of Client Content](https://jobs.ashbyhq.com/webfx/6136476b-e6da-48d2-a8e6-4a4d72b50997) | Harrisburg, PA | $50,000 to $52,500 | 2026-12-16 |  |
+| WebFX | [Jr. Digital Marketing Specialist](https://jobs.ashbyhq.com/webfx/f59ed80b-4ba9-4923-89ba-94faf94b3114) | Lancaster, PA | $51,500 to $54,500 | 2026-12-16 |  |
+| WebFX | [Jr. Digital Communications Account Manager - Saint Petersburg, FL](https://jobs.ashbyhq.com/webfx/6c0dc6be-382d-435b-82ff-6f08e20fc57c) | St. Petersburg, FL | $54,000 to $56,500 | 2026-12-16 |  |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate – Signal Processing/Communications Engineer](https://careers.jhuapl.edu/careers-home/jobs/59526) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate – Wireless Communications Engineer – Wireless Cyber Capabilities](https://careers.jhuapl.edu/careers-home/jobs/59842) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | Empowerly | [Admissions Sales Development Representative (SDR)](https://ats.rippling.com/empowerly/jobs/3b00fff0-57a1-4da1-ae02-7a5324dc795a) | Remote, United States | $65,000 to $90,000 | 2026-12-16 | no visa sponsorship |
 | Cannabiscareers | [Dispensary Agent](https://cannabiscareers.pinpointhq.com/en/postings/e686e818-2d40-497f-9bb5-e79ace787baa) | Fremont, Ohio |  | 2026-12-16 |  |
 | Alls Well | [Entry Level Independent Living Support Specialist](https://allswell.bamboohr.com/careers/338) | Fremont, California, United States | $18.05 to $22/hour | 2026-12-15 |  |
@@ -501,7 +523,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Tapcheck | [Tier 2 Custom Support Agent](https://jobs.ashbyhq.com/tapcheck/65e0b52d-db17-4cfd-be51-55c7790629e3) | Plano, TX Office (hybrid) |  | 2026-12-03 | no visa sponsorship |
 | Teradyne | [Customer Production Support Engineer (Global Customer Service - GCS) - Austin, TX](https://jobs.teradyne.com/Teradyne/job/Austin-Customer-Production-Support-Engineer-%28Global-Customer-Service-GCS%29-Austin%2C-TX-TX-73301/1455452800/) | Austin, TX, US | $66,500 to $106,400 | 2026-12-03 | no visa sponsorship |
 | 84.51° | [Client Success Manager - Activation (P4444)](https://job-boards.greenhouse.io/8451/jobs/8960191002) | Cincinnati, OH; Chicago, IL | $65,000 to $80,000 | 2026-12-03 |  |
-| Accenture Federal Services | [Cloud Support Specialist](https://boards.greenhouse.io/accenturefederalservices/jobs/4733358006?gh_jid=4733358006) | Suitland, MD |  | 2026-12-03 | clearance |
+| Accenture Federal Services | [Cloud Support Specialist](https://boards.greenhouse.io/accenturefederalservices/jobs/4733358006?gh_jid=4733358006) | Suitland, MD |  | 2026-12-03 | defense-linked, clearance |
 | ApartmentIQ | [Sales Development Representative](https://job-boards.greenhouse.io/apartmentiq/jobs/8438713) | Remote |  | 2026-12-03 | no visa sponsorship |
 | AVE by Korman Communities | [Leasing Specialist (Part-Time)](https://job-boards.greenhouse.io/avebykormancommunities/jobs/4760057005) | Malvern, Pennsylvania | $20 to $25/hour | 2026-12-03 |  |
 | Buck Mason | [Sales Manager (Tysons Corner)](https://jobs.lever.co/buckmason/c99f79d3-96a8-4dd1-bf89-4504b1823b90) | Tysons Corner, VA |  | 2026-12-03 |  |
@@ -734,25 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Pronghorn Initiative Holdings LLC | [On-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/c74f95f2-a5d0-412f-a6f0-dfd482f96b63) | San Antonio, TX | $65,000 to $92,000 | 2026-11-25 |  |
 | Pronghorn Initiative Holdings LLC | [On-Premise Key Accounts Manager](https://ats.rippling.com/pronghorn-careers/jobs/94de3be9-7487-4385-9047-f105932d5e52) | Wilmington, NC | $80,000 to $90,000 | 2026-11-25 |  |
 | Regions Financial | [Client Services Specialist - Hoover, AL](https://careers.regions.com/us/en/job/R107505) | Hoover, Alabama, United States of America | $37,750 to $44,940 | 2026-11-25 |  |
-| Retell AI | [Sales Development Representative (Outbound)](https://jobs.ashbyhq.com/retell-ai/41a990dc-111a-4227-b561-ebe0d742f755) | San Francisco Bay Area |  | 2026-11-25 |  |
-| Service Corporation International | [Sales Professional - Inside Sales](https://sci.wd5.myworkdayjobs.com/SCI/job/TX---Robstown/Sales-Professional---Inside-Sales_Req169515-1) | TX - Robstown | $50,000 to $150,000 | 2026-11-25 |  |
-| Service Corporation International | [Sales Professional](https://sci.wd5.myworkdayjobs.com/SCI/job/VA---Falls-Church/Sales-Professional_Req168980) | VA - Falls Church |  | 2026-11-25 |  |
-| Service Corporation International | [Sales Professional- Outside](https://sci.wd5.myworkdayjobs.com/SCI/job/VA---Falls-Church/Sales-Professional--Outside_Req168981-1) | VA - Falls Church |  | 2026-11-25 |  |
-| Topstep | [Brand Marketing Specialist, Brokerage](https://job-boards.greenhouse.io/topsteptrader/jobs/8207751003) | United States |  | 2026-11-25 |  |
-| Truist | [SHF Client Solutions Specialist I](https://careers.truist.com/us/en/job/R0121032) | Lumberton, North Carolina, USA |  | 2026-11-25 |  |
-| CloudShare | [Sales Development Representative (SDR)](https://apply.workable.com/j/4B8C95BD28) | Denver, Colorado, United States |  | 2026-11-25 |  |
-| Huntington Bank | [Area Customer Experience Specialist (float) Based out of Grosse Pointe Woods, MI](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Grosse-Pointe-Woods-MI/Area-Customer-Experience-Specialist--float--Based-out-of-Grosse-Pointe-Woods--MI_R0078061) | Grosse Pointe Woods, MI |  | 2026-11-25 | no visa sponsorship |
-| Huntington Bank | [Area Customer Experience Specialist (float) based out of New Center - Detroit, MI](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Detroit-MI/Area-Customer-Experience-Specialist--float--based-out-of-New-Center---Detroit--MI_R0078011) | Detroit, MI |  | 2026-11-25 | no visa sponsorship |
-| Foodsmart | [Provider Partnerships Representative, Northern California](https://jobs.lever.co/foodsmart/b4480f1f-c274-4c82-b04f-24c96fbe4e05) | California (remote) |  | 2026-11-25 |  |
-| Cottonwood Residential | [Customer Experience Specialist at Antero Apartments](https://job-boards.greenhouse.io/cottonwoodresidential/jobs/6261745004) | Colorado - Colorado Springs |  | 2026-11-25 |  |
-| Toro TMS | [Sales Development Representative (Feb 2027 Start Date)](https://job-boards.greenhouse.io/torotms/jobs/4477800009) | Chicago | $50,000 to $70,000 | 2026-11-25 |  |
-| Window Nation | [Canvasser - Greater Cleveland Area (Mentor, OH)](https://jobs.lever.co/windownation/dc4b410a-8718-4a88-8ea3-8c635a7d869f) | Mentor, OH |  | 2026-11-25 | no visa sponsorship |
-| Home Genius Exteriors | [Field Marketing Manager](https://home-genius-exteriors.breezy.hr/p/ca0c945fa321-field-marketing-manager) | Dover, DE | $80,000 to $100,000 | 2026-11-25 |  |
-| Toro TMS | [Sales Development Representative (June 2027 Start Date)](https://job-boards.greenhouse.io/torotms/jobs/4332653009) | Chicago | $50,000 to $70,000 | 2026-11-25 |  |
-| City of New York | [Editor of the Zoning Resolution](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017054461-editor-of-the-zoning-resolution) | New York, NY, us |  | 2026-11-24 |  |
-| Experian | [Bilingual Spanish Customer Support Specialist](https://jobs.smartrecruiters.com/Experian/744000163460624-bilingual-spanish-customer-support-specialist) | Allen, TX, us (remote) |  | 2026-11-24 |  |
-| Jobs for Humanity | [Remote Customer Service Representative](https://jobs.smartrecruiters.com/JobsForHumanity/744000163415809-remote-customer-service-representative) | Chicago, IL, us (remote) |  | 2026-11-24 | US citizens/persons only |
-| 3 Day Blinds (Sales) | [Sales Trainee](https://job-boards.greenhouse.io/3dayblindssales/jobs/8214623003) | Fort Lee, NJ |  | 2026-11-24 |  |
-| 3 Day Blinds (Sales) | [Sales Trainee](https://job-boards.greenhouse.io/3dayblindssales/jobs/8214635003) | Princeton, NJ |  | 2026-11-24 |  |
-| 3 Day Blinds (Sales) | [Sales Trainee](https://job-boards.greenhouse.io/3dayblindssales/jobs/8214253003) | Deland, FL |  | 2026-11-24 |  |
-| 3 Day Blinds (Sales) | [Sales Trainee](https://job-boards.greenhouse.io/3dayblindssales/jobs/8214621003) | Cherry Hill, NJ |  | 2026-11-24 |  |

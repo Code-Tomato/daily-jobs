@@ -1,14 +1,15 @@
 # Internships and co-ops: Education
 
-75 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+76 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
-Flags come from the posting text and can be wrong. Check the posting before you apply.
+Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
 | Middle Tennessee School of Anesthesia | [Admissions Department Intern](https://mtsa.bamboohr.com/careers/69) | Madison, Tennessee, United States |  | 2026-12-16 |  |
 | Olympus Property | [Spring 2027 High School Internship: Make Ready/Maintenance Technician - Phoenix, Arizona](https://job-boards.greenhouse.io/olympusproperty/jobs/8236465003) · Spring 2027 | Phoenix, AZ |  | 2026-12-16 |  |
 | The Wonderful Company | [Wonderful Education Internship, High School Success](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167315278-wonderful-education-internship-high-school-success) | Shafter, CA, us | $19/hour | 2026-12-16 | clearance |
+| Emerson Collective | [Summer Intern, XQ Institute: Education Programming](https://jobs.lever.co/emersoncollective/0f25cff3-9909-4ed2-a01a-f4b49dd4c56e) · Summer | Oakland, CA | $25/hour | 2026-12-16 |  |
 | One Acadiana, Inc. | [Intern, Business & Education Connections](https://oneacadiana.bamboohr.com/careers/30) | Lafayette, Louisiana, United States | $10/hour | 2026-12-15 |  |
 | The Wonderful Company | [Wonderful Education Internship, High School Success](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167042833-wonderful-education-internship-high-school-success) | Shafter, CA, us | $19/hour | 2026-12-15 | clearance |
 | The Wonderful Company | [Wonderful Education Internship, Preschool](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167031599-wonderful-education-internship-preschool) | Lost Hills, CA, us | $19/hour | 2026-12-15 |  |
@@ -35,7 +36,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SiriusXM | [Spring Intern, Music Library - Part-Time](https://careers.siriusxm.com/careers-home/jobs/17678) · Spring | New York, New York | $18/hour | 2026-11-13 |  |
 | Clark Art Institute | [Rodgers' Spring Intern- Community and Family Programs](https://clarkart.bamboohr.com/careers/64) · Spring | Williamstown, Massachusetts, United States |  | 2026-11-12 |  |
 | Ace Electric | [Apprenticeship Instructor (Bilingual)](https://aceelectric.bamboohr.com/careers/1089) | VALDOSTA, Georgia, United States |  | 2026-11-11 |  |
-| Black & Veatch | [Sr Apprentice Training Instructor (Bird Electric)](https://careers.bv.com/BirdElectric/job/Midland-Sr-Apprentice-Training-Instructor-%28Bird-Electric%29-TX-79701/1455770633/) | Midland, TX, US |  | 2026-11-10 |  |
+| Black & Veatch | [Sr Apprentice Training Instructor (Bird Electric)](https://careers.bv.com/BirdElectric/job/Midland-Sr-Apprentice-Training-Instructor-%28Bird-Electric%29-TX-79701/1455770633/) | Midland, TX, US |  | 2026-11-10 | no visa sponsorship |
 | 7AM Enfant Inc. | [Academic Fashion Design Internship](https://7am-enfant-inc.breezy.hr/p/1909a68063a8-academic-fashion-design-internship) | New York, NY |  | 2026-11-09 |  |
 | Chubb | [Agency Education and Development Intern](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38424) · Summer 2027 | Chicago, IL, United States | $18 to $24/hour | 2026-11-07 |  |
 | Strategic HR Client | [CACFP Childcare Centers and Afterschool/Summer Program Specialist I](https://job-boards.greenhouse.io/strategichr/jobs/8197868003) · Summer | Cleveland, Ohio (hybrid) | $20 to $24/hour | 2026-11-07 |  |
@@ -58,9 +59,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Motorola Solutions | [Global Education Intern (Summer 2027 Internship)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Global-Education-Intern--Summer-2027-Internship-_R70403) · Summer 2027 | Chicago, IL |  | 2026-11-04 |  |
 | UCAR / NCAR | [2027 CISL Outreach, Development & Education Intern (CODE)](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-CISL-Outreach--Development---Education-Intern--CODE-_REQ-2026-229-1) · Summer 2027 | Boulder, CO | $28.32/hour | 2026-11-04 | no visa sponsorship |
 | REXEL | [High School Co-op](https://jobs.smartrecruiters.com/REXEL1/744000159204609-high-school-co-op) | East Providence, RI, us | $16.50/hour | 2026-11-04 |  |
-| Anduril Industries | [2027 Library Science Intern](https://boards.greenhouse.io/andurilindustries/jobs/5278662007?gh_jid=5278662007) · Summer 2027 | Santa Ana, California, United States | $24 to $40/hour | 2026-11-04 | US citizens/persons only |
+| Anduril Industries | [2027 Library Science Intern](https://boards.greenhouse.io/andurilindustries/jobs/5278662007?gh_jid=5278662007) · Summer 2027 | Santa Ana, California, United States | $24 to $40/hour | 2026-11-04 | defense-linked, US citizens/persons only |
 | Seaway Valley Prevention Council | [Prevention Intern](https://svpc.bamboohr.com/careers/83) | Ogdensburg, New York, United States |  | 2026-11-04 |  |
-| LLNL | [Predictive Science Academic Alliance Program IV Student Intern (PSAAP IV)](https://jobs.smartrecruiters.com/LLNL/3743990016225626-predictive-science-academic-alliance-program-iv-student-intern-psaap-iv-) | Livermore, CA, us |  | 2026-11-04 | clearance |
+| LLNL | [Predictive Science Academic Alliance Program IV Student Intern (PSAAP IV)](https://jobs.smartrecruiters.com/LLNL/3743990016225626-predictive-science-academic-alliance-program-iv-student-intern-psaap-iv-) | Livermore, CA, us |  | 2026-11-04 | defense-linked, clearance |
 | Alaska Wildlife Conservation Center | [Naturalist- Internship](https://awcc.bamboohr.com/careers/89) | Girdwood, Alaska, United States |  | 2026-11-04 |  |
 | Seattle Sounders FC & Seattle Reign FC | [2027 Athletic Training Internship (Educational) - Sounders FC](https://job-boards.greenhouse.io/seattlesoundersfc/jobs/4741536005) · Spring 2027 | Renton, WA |  | 2026-11-04 |  |
 | Seattle Sounders FC & Seattle Reign FC | [2027 Performance Internship (Educational) - Sounders FC](https://job-boards.greenhouse.io/seattlesoundersfc/jobs/4741544005) | Renton, WA |  | 2026-11-04 | no visa sponsorship |

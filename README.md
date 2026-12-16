@@ -4,6 +4,21 @@ Search US jobs from employer career sites, refreshed daily. Browse the lists, bu
 
 **[Internships](jobs/internships.md) · [New grad and entry level](jobs/new-grad.md) · [Latest data](https://github.com/Code-Tomato/daily-jobs/releases/latest) · [Data format](skills/find-jobs/references/data.md)**
 
+## International students
+
+**[Openings that welcome international students, CPT or OPT](jobs/international-students.md)** · **[Early-career openings with possible visa sponsorship](jobs/sponsorship.md)**
+
+These lists use statements in individual job postings. An internship can welcome CPT or OPT and still rule out future sponsorship. Check the full posting for conditions such as degree, start date and program length. If an employer says nothing, the answer is unknown.
+
+From the scripts folder below, try these searches after `python3 jobs.py update`. The same filters work with `setup`.
+
+```sh
+python3 jobs.py search --international-student --all
+python3 jobs.py search --sponsors --level intern,new-grad,entry --no-clearance
+```
+
+Jobs labeled **defense-linked** have an employer with defense programs or a title that explicitly indicates defense work. Mixed employers can have civilian roles. Use `--no-defense` to hide flagged listings or `--defense` to see only those listings. The list of employers is incomplete. A security clearance is a separate flag.
+
 ## Make your own board
 
 You'll need Git and Python 3.9 or newer. No account or API key required. Put your resume outside this repo and change the path in the last command. Text, Markdown and DOCX work out of the box. PDF needs `pdftotext` from Poppler.
@@ -53,36 +68,38 @@ The script applies your filters and compares resume keywords to titles and depar
 ## Today's listings
 
 <!-- stats -->
-**659,457 US job postings from 20,468 companies**, updated 2026-12-16 (11,285 first seen that day).
+**663,256 US job postings from 20,626 companies**, updated 2026-12-16 (15,084 first seen that day).
 
-- [Internships and co-ops](jobs/internships.md): 16,925 open, 959 new this week
-- [New grad and entry level](jobs/new-grad.md): 52,205 open, 4,692 new this week
+- [International students and practical training](jobs/international-students.md): 78 open, 8 new this week
+- [Early careers with possible visa sponsorship](jobs/sponsorship.md): 44 open, 8 new this week
+- [Internships and co-ops](jobs/internships.md): 17,333 open, 1,367 new this week
+- [New grad and entry level](jobs/new-grad.md): 52,573 open, 5,060 new this week
 
 <details><summary>Postings by field</summary>
 
 | Field | Postings |
 |---|---:|
-| Business, consulting and operations | 133,647 |
-| Healthcare | 106,139 |
-| Skilled trades, service and retail | 71,275 |
-| Sales, marketing and communications | 57,143 |
-| Software engineering | 52,542 |
-| Other | 49,087 |
-| Finance, accounting and banking | 38,365 |
-| Data, ML and AI | 27,445 |
-| Mechanical, aerospace and manufacturing | 27,212 |
-| Hardware, chips and embedded | 18,375 |
-| Civil, construction and environmental | 16,743 |
-| Product, program and project management | 15,523 |
-| HR, legal and policy | 14,199 |
-| Other engineering | 9,690 |
-| Education | 9,079 |
-| Science and research | 7,825 |
-| Design and creative | 5,168 |
+| Business, consulting and operations | 134,268 |
+| Healthcare | 106,209 |
+| Skilled trades, service and retail | 71,434 |
+| Sales, marketing and communications | 57,354 |
+| Software engineering | 53,223 |
+| Other | 49,174 |
+| Finance, accounting and banking | 38,522 |
+| Mechanical, aerospace and manufacturing | 27,812 |
+| Data, ML and AI | 27,800 |
+| Hardware, chips and embedded | 18,796 |
+| Civil, construction and environmental | 16,810 |
+| Product, program and project management | 15,587 |
+| HR, legal and policy | 14,274 |
+| Other engineering | 9,823 |
+| Education | 9,092 |
+| Science and research | 7,892 |
+| Design and creative | 5,186 |
 
 </details>
 
-1,029 companies are a curated list; 19,439 more were found on the job-board systems with open APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, BambooHR and others) and are checked daily (25 failed on their last check).
+1,187 companies are a curated list; 19,439 more were found on the job-board systems with open APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, BambooHR and others) and are checked daily (25 failed on their last check).
 
 <details><summary>Boards with failed or unusual results (older listings kept)</summary>
 
@@ -180,7 +197,7 @@ posting, rebuilds the lists above and publishes the release. The last 7 daily re
 ## Caveats
 
 - US postings only. Companies behind bot walls (Meta, Tesla, Citadel, IBM...) aren't covered, and Amazon is left out on
-  purpose: its terms forbid automated extraction. Defense contractors are left out too.
+  purpose: its terms forbid automated extraction.
 - Closed postings can linger for a few days until their company's next full refresh.
 - The parsed fields are heuristics over free text. They're right most of the time; the posting is the authority.
 - Postings belong to their employers. This repo only collects public listings and links back to them.

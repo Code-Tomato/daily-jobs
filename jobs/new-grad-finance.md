@@ -1,8 +1,8 @@
 # New grad and entry level: Finance, accounting and banking
 
-2,894 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+2,900 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
-Flags come from the posting text and can be wrong. Check the posting before you apply.
+Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
@@ -85,8 +85,14 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Western Digital | [Undergraduate Finance Rotational Program](https://jobs.smartrecruiters.com/WesternDigital/744000167321162-undergraduate-finance-rotational-program) | San Jose, CA, us |  | 2026-12-16 | no visa sponsorship |
 | Western Digital | [MBA Finance Rotational Program](https://jobs.smartrecruiters.com/WesternDigital/744000167321219-mba-finance-rotational-program-) | San Jose, CA, us |  | 2026-12-16 | no visa sponsorship |
 | Pavago | [Licensed Insurance Virtual Assistant](https://apply.workable.com/j/4C5CD63FF2) | United States (remote) |  | 2026-12-16 |  |
+| Rocket EMS | [Stockroom Auditor](https://job-boards.greenhouse.io/rocketems/jobs/4540761009) | San Jose, CA | $22/hour | 2026-12-16 |  |
+| Rocket EMS | [Stockroom Auditor (Swing Shift)](https://job-boards.greenhouse.io/rocketems/jobs/4519000009) | San Jose, CA | $22/hour | 2026-12-16 |  |
 | O'Brien Veterinary Group | [Payroll Administrator](https://job-boards.greenhouse.io/obrienveterinarygroup/jobs/5486643008) | Westville, Indiana, United States |  | 2026-12-16 |  |
+| EP Wealth Advisors | [Financial Planning Associate - Phoenix](https://jobs.lever.co/epwealth/4ff8a23b-b563-4564-9025-9f6cf3a2b80b) | Phoenix AZ |  | 2026-12-16 |  |
 | Kiewit | [Finance Analyst 1 - Eastern District](https://kiewitcareers.kiewit.com/job/Woodcliff-Lake-Finance-Analyst-1-Eastern-District-NJ-07677/1444131300/) | Chicago, IL, US | $75,000 to $87,906 | 2026-12-16 |  |
+| Star Mountain Capital | [Portfolio Operations Engineer](https://job-boards.greenhouse.io/starmountaincapital/jobs/4426665009) | New York City, NY |  | 2026-12-16 |  |
+| Shield AI | [Associate Asset Management Specialist (R5697)](https://jobs.ashbyhq.com/shield/8062d8fb-51ef-440e-973f-0537e36e15e0) | Dallas, TX, US |  | 2026-12-16 | defense-linked |
+| Johns Hopkins Applied Physics Laboratory | [Associate Systems/Test and Evaluation Engineer](https://careers.jhuapl.edu/careers-home/jobs/59352) | Laurel, Maryland | $100,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | City of New York | [Portfolio Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017448226-portfolio-specialist) | New York City, NY, us |  | 2026-12-15 |  |
 | JPMorgan Chase | [Credit Card Fraud Specialist I Bilingual English and Spanish Required](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813660) | Heathrow, FL, United States |  | 2026-12-15 |  |
 | JPMorgan Chase | [Credit Card Fraud Specialist I](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813665) | Heathrow, FL, United States |  | 2026-12-15 |  |
@@ -464,7 +470,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | The Quality Group | [Business Operations Controller (gn) – Production Business Partnering](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5058977101) | Hamburg (hybrid) |  | 2026-12-04 |  |
 | The Quality Group GmbH | [Business Operations Controller (gn) – Production Business Partnering](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5058976101) | Hamburg (hybrid) |  | 2026-12-04 |  |
 | Worley | [Document Controller I](https://jobs.worley.com/careers/job/1133917273435) | Navi Mumbai, MH, IN; Kuala Lumpur, Federal Territory of Kuala Lumpur,  |  | 2026-12-04 |  |
-| Black & Veatch | [Payroll Clerk - Kingston](https://careers.bv.com/BVCI/job/Harriman-Payroll-Clerk-Kingston-TN-37748/1463194633/) | Harriman, TN, US |  | 2026-12-04 |  |
+| Black & Veatch | [Payroll Clerk - Kingston](https://careers.bv.com/BVCI/job/Harriman-Payroll-Clerk-Kingston-TN-37748/1463194633/) | Harriman, TN, US |  | 2026-12-04 | no visa sponsorship |
 | Freddie Mac | [Multifamily Asset Management Analyst](https://careers.freddiemac.com/us/en/job/JR17824) | McLean, Virginia, United States of America | $62,000 to $94,000 | 2026-12-04 |  |
 | Grant Thornton | [Finance Transformation Experienced Associate](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/116439) | Philadelphia, PA, United States | $92,000 to $111,090 | 2026-12-04 |  |
 | JND | [[Entry Level] Korean Bilingual Financial Analyst 1 - Monthly Forecasting, Closing & P&L Analysis (18631-1)](https://jnd-inc.breezy.hr/p/9e377e908c26-entry-level-korean-bilingual-financial-analyst-1-monthly-forecasting-closing-p-l-analysis-18631-1) | Plano, TX |  | 2026-12-04 |  |
@@ -750,9 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | TD Bank | [Relationship Banker I - Middletown/Route 211 (Bilingual Spanish or Mandarin Preferred)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Middletown-New-York/Relationship-Banker-I---Middletown-Route-211--Bilingual-Spanish-or-Mandarin-Preferred-_R_1523883) | Middletown, New York | $22.50 to $29/hour | 2026-11-28 |  |
 | TD Bank | [Relationship Banker I - Rye Brook (Bilingual Spanish Preferred)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Rye-Brook-New-York/Relationship-Banker-I---Rye-Brook--Bilingual-Spanish-Preferred-_R_1524265) | Rye Brook, New York | $24.25 to $32.50/hour | 2026-11-28 |  |
 | TD Bank | [Associate Banker II (20 Hours Weekly) - Pearl River](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Pearl-River-New-York/Associate-Banker-II--20-Hours-Weekly----Pearl-River_R_1524203) | Pearl River, New York | $23.75 to $31/hour | 2026-11-28 |  |
-| TD Bank | [Associate Banker II (20 Hours Weekly) - Monticello (Bilingual Spanish Preferred)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Monticello-New-York/Associate-Banker-II--20-Hours-Weekly----Monticello--Bilingual-Spanish-Preferred-_R_1524148) | Monticello, New York | $22 to $27.75/hour | 2026-11-28 |  |
-| TD Bank | [Associate Banker II (30 Hours Weekly) - Franklin/Route 23](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Franklin-New-Jersey/Associate-Banker-II--30-Hours-Weekly----Franklin-Route-23_R_1523346-1) | Franklin, New Jersey | $23.75 to $31/hour | 2026-11-28 |  |
-| TD Bank | [Associate Banker II (20 Hours Weekly) - Newburgh/Broadway (Bilingual Spanish Preferred)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Newburgh-New-York/Associate-Banker-II--20-Hours-Weekly----Newburgh-Broadway--Bilingual-Spanish-Preferred-_R_1524330) | Newburgh, New York | $22 to $27.75/hour | 2026-11-28 |  |
-| TD Bank | [Banking Associate (40) Skyland](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Asheville-North-Carolina/Banking-Associate--40--Skyland_R_1524324) | Asheville, North Carolina | $22 to $27.75/hour | 2026-11-28 |  |
-| U.S. Bank | [Tax Associate](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Milwaukee-WI/Tax-Associate_2026-0035450) | Milwaukee, WI | $60,435 to $71,100 | 2026-11-28 |  |
-| Bank of America | [Financial Solutions Advisor - 95 Wall Street Financial Center](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/New-York/Financial-Solutions-Advisor---95-Wall-Street-Financial-Center_26043873) | New York | $70,000 to $80,000 | 2026-11-27 |  |

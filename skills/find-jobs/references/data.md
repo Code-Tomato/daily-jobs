@@ -49,6 +49,9 @@ Present only when they say something (missing means unknown, false or empty):
 | `remote` | remote, hybrid, onsite | the location and title, then clear sentences in the text |
 | `states` | ["TX", "CA"] | state codes, state names and well-known cities in the location |
 | `family` | software, data, hardware, mechanical, civil, science, healthcare, finance, product, business, sales, design, people, education, trades, engineering (other engineering) | the title (first matching family wins, then broader fallback words), else the category |
+| `student_work` | array of CPT, OPT, STEM OPT or international students | Explicit welcome in the posting. Some employers have additional conditions. |
+| `visa_sponsorship` | true | Positive language such as “we sponsor visas” or “visa sponsorship may be available”. Confirm the specific position with the employer. |
+| `defense` | true | Known defense-linked employer or matching job title. A mixed employer can offer civilian work. This list is incomplete and separate from clearance. |
 | `no_sponsor` | true | "will not sponsor", "without sponsorship now or in the future", "not eligible for visa sponsorship" |
 | `citizen` | true | "must be a US citizen", "US persons" (ITAR/EAR), "citizens or permanent residents only"; equal-opportunity boilerplate ignored |
 | `clearance` | true | a required security clearance (active, or the ability to obtain one) |
@@ -93,4 +96,4 @@ text = zlib.decompressobj(-15, zdict=zdict).decompress(urllib.request.urlopen(re
 - A board that fails or suddenly returns far fewer postings keeps its previous rows and is marked `failed` or
   `suspicious` in `meta.json`.
 - Not covered: Amazon (terms forbid automated extraction), sites behind bot walls (Meta, Tesla, Citadel, IBM...),
-  defense contractors, and any company not in `scripts/companies.json`.
+  and companies outside both `scripts/companies.json` and `scripts/companies-found.json`.

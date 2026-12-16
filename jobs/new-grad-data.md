@@ -1,8 +1,8 @@
 # New grad and entry level: Data, ML and AI
 
-1,578 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,629 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
-Flags come from the posting text and can be wrong. Check the posting before you apply.
+Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
@@ -13,9 +13,60 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Judi Health | [Analyst, Analytics - Corporate Insights](https://job-boards.greenhouse.io/judihealth/jobs/5504969008) | Charlotte, North Carolina, United States; Denver, Colorado, United Sta | $80,800 to $121,000 | 2026-12-16 |  |
 | Roblox | [[2027] Machine Learning Engineer, Early Career](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) | San Mateo, CA, United States | $153,120 | 2026-12-16 |  |
 | Target | [Data Analyst - Digital & E-commerce (experimentation, ML, Math/Stats)](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Data-Analyst---ECommerce-Product-Analytics--experimentation--ML--Math-Stats-_R0000442291) | 1000 Nicollet Mall, Minneapolis,MN 55403-2542 | $69,800 to $125,700 | 2026-12-16 |  |
+| Johns Hopkins Applied Physics Laboratory | [PhD Graduate - Quantum Algorithms Researcher](https://careers.jhuapl.edu/careers-home/jobs/61486) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [PhD Graduate - Quantum System Characterization Researcher](https://careers.jhuapl.edu/careers-home/jobs/61485) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Artefact North America | [AI Applied Engineer Jr](https://job-boards.greenhouse.io/artefactnoram/jobs/8977341002) | 135 W 26th Street, New York, NY 10001 (hybrid) | $85,000 | 2026-12-16 |  |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Mission Modeling Analyst](https://careers.jhuapl.edu/careers-home/jobs/61041) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Scout AI | [AI Engineer (New Grad, 2027)](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed) · Summer 2027 | Sunnyvale, CA |  | 2026-12-16 | defense-linked, US citizens/persons only |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Missile Effectiveness Modeling and Simulation Analyst](https://careers.jhuapl.edu/careers-home/jobs/60982) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Netholabs | [Junior AI/ML Engineer](https://jobs.ashbyhq.com/netholabs/a16457f4-63a5-4a75-82d4-04ea2fc4e393) | San Francisco |  | 2026-12-16 | no visa sponsorship |
+| Johns Hopkins Applied Physics Laboratory | [Navigation, Modeling, and Simulation Engineer](https://careers.jhuapl.edu/careers-home/jobs/60663) | Laurel, Maryland | $85,000 to $195,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Orbis | [Research Engineer, AI (Entry-Level)](https://job-boards.greenhouse.io/orbisoperations/jobs/4436220009) | Remote - US |  | 2026-12-16 | defense-linked |
+| Spectral Labs | [Research Engineer](https://jobs.ashbyhq.com/Spectral%20Labs/4264fa52-0d24-4871-b76b-907221e7df6c) | San Francisco |  | 2026-12-16 | no visa sponsorship |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Modeling & Simulation Analyst - Air Combat and Strike Mission Analysis](https://careers.jhuapl.edu/careers-home/jobs/60471) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | Carvana | [Data Entry Specialist](https://www.carvana.com/careers/apply?gh_jid=8262203) | Manville, NJ | $19/hour | 2026-12-16 | no visa sponsorship |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Nuclear Effects Engineer - System Modeling, Evaluation, and Planning Group](https://careers.jhuapl.edu/careers-home/jobs/60111) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Trajectory Design and Mission Analysis Engineer - System Modeling, Evaluation, and Planning Gr](https://careers.jhuapl.edu/careers-home/jobs/60110) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate - Modeling and Simulation Analyst - Air Combat and Strike Mission Analysis Group](https://careers.jhuapl.edu/careers-home/jobs/60472) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate - Trajectory Optimization Engineer - System Modeling, Evaluation, and Planning Group](https://careers.jhuapl.edu/careers-home/jobs/60113) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate – Strategic Deterrent Nuclear Survivability Analyst - System Modeling, Evaluation, and Plann](https://careers.jhuapl.edu/careers-home/jobs/60114) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate – Accuracy Analyst - System Modeling, Evaluation, and Planning Group](https://careers.jhuapl.edu/careers-home/jobs/60112) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Princeton Plasma Physics Laboratory | [Computational Associate Research Scientist in the Area of Low-Temperature Low-Pressure Processing Plasma](https://pppl-princeton.icims.com/jobs/22317/computational-associate-research-scientist-in-the-area-of-low-temperature-low-pressure-processing-plasma/job) | Princeton, NJ | $95,800 to $153,000 | 2026-12-16 |  |
+| SteerBridge | [Junior NLP Data Scientist](https://jobs.lever.co/steerbridge/16c834c5-5462-46dd-bd83-da94dc2f0101) | Vienna, VA |  | 2026-12-16 | defense-linked |
+| Johns Hopkins Applied Physics Laboratory | [2027 BS/MS Graduate - Artificial Intelligence and Complex Systems](https://careers.jhuapl.edu/careers-home/jobs/59664) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 BS/MS Graduate - AI/ML Research Engineer](https://careers.jhuapl.edu/careers-home/jobs/59548) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Accuracy Analyst - System Modeling, Evaluation, and Planning Group](https://careers.jhuapl.edu/careers-home/jobs/60109) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Astera Labs Early Career - North America 2027 | [Data Engineer NCG](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731994005) | San Jose, CA | $100,000 to $110,000 | 2026-12-16 |  |
+| Astera Labs Early Career - North America 2027 | [Applied AI NCG (Non Silicon)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731594005) | San Jose, CA | $140,000 to $155,000 | 2026-12-16 |  |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate - Neural Engineering Researcher](https://careers.jhuapl.edu/careers-home/jobs/60053) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate - Space Algorithms and Technologies](https://careers.jhuapl.edu/careers-home/jobs/60017) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate - Artificial Intelligence and Complex Systems](https://careers.jhuapl.edu/careers-home/jobs/60075) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| WebFX | [Jr. Business Data Analyst](https://jobs.ashbyhq.com/webfx/8a29234f-1b15-4f4f-ac20-a38b650fc72c) | Harrisburg, PA | $51,500 to $54,500 | 2026-12-16 |  |
+| WebFX | [Jr. Web Marketing Specialist - Analytics Track](https://jobs.ashbyhq.com/webfx/6f782e24-48a2-4980-b910-951a95c46c46) | Harrisburg, PA | $51,500 to $54,500 | 2026-12-16 |  |
+| WebFX | [Jr. Social Media Ads and Analytics Specialist](https://jobs.ashbyhq.com/webfx/e7baa785-477e-4f8d-a5b4-f1faebb3fad1) | Harrisburg, PA | $51,500 to $54,500 | 2026-12-16 |  |
+| WebFX | [Jr. Marketing Analytics Consultant](https://jobs.ashbyhq.com/webfx/826faa7a-658b-4d70-b434-d73f14ad7b78) | Harrisburg, PA | $50,000 to $55,000 | 2026-12-16 |  |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate – Artificial Intelligence and Machine Learning (AI/ML) Research Scientist](https://careers.jhuapl.edu/careers-home/jobs/60018) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Synthetic Aperture Radar ML Engineer - Imaging Systems](https://careers.jhuapl.edu/careers-home/jobs/59994) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate - Data Scientist / Computer Scientist - Decision Systems](https://careers.jhuapl.edu/careers-home/jobs/59918) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Intelligent Autonomous Systems Development, Test and Artificial Intelligence (AI)](https://careers.jhuapl.edu/careers-home/jobs/59691) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Advanced Kinetic Weapons Engineer](https://careers.jhuapl.edu/careers-home/jobs/59882) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Data Analyst - Engagement Optimization](https://careers.jhuapl.edu/careers-home/jobs/59507) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate – Intelligent Autonomous Systems and Artificial Intelligence Engineer](https://careers.jhuapl.edu/careers-home/jobs/59848) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate - Statistics and Data Science](https://careers.jhuapl.edu/careers-home/jobs/59889) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate - Machine Learning and Artificial Intelligence](https://careers.jhuapl.edu/careers-home/jobs/59888) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Signal Processing/Computer Science/Algorithm Development/AI-ML](https://careers.jhuapl.edu/careers-home/jobs/59748) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Sensor Systems/Data Analytics](https://careers.jhuapl.edu/careers-home/jobs/59770) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate - Modeler and Data Analyst](https://careers.jhuapl.edu/careers-home/jobs/59858) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate – Data Science – System Performance Evaluation](https://careers.jhuapl.edu/careers-home/jobs/59799) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [Computational Mechanics Engineer](https://careers.jhuapl.edu/careers-home/jobs/59763) | Laurel, Maryland | $85,000 to $195,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | Southwest Research Institute | [ENGINEER - RESEARCH ENGINEER - Aerospace Structures - Layton, UT](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=18-01647) | Layton, Utah |  | 2026-12-16 | US citizens/persons only |
-| Black & Veatch | [Infrastructure Planning and Hydraulic Modeling Engineer](https://careers.bv.com/job/Cary-Infrastructure-Planning-and-Hydraulic-Modeling-Engineer-NC/1466072233/) | Richmond, VA, US |  | 2026-12-15 |  |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate - Advanced Kinetic Weapons Engineer](https://careers.jhuapl.edu/careers-home/jobs/59686) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Thermal and EO/IR Modeling and Simulation Engineer](https://careers.jhuapl.edu/careers-home/jobs/59496) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate - Radar, Machine Learning, Signal Processing, Data Science](https://careers.jhuapl.edu/careers-home/jobs/58904) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [Missile Defense Systems Modeling and Analysis Engineer](https://careers.jhuapl.edu/careers-home/jobs/58776) | Laurel, Maryland | $85,000 to $195,000 | 2026-12-16 | defense-linked, US citizens/persons only |
+| MIT Lincoln Laboratory | [Data Analysts](https://careers.ll.mit.edu/job/Lexington-Data-Analysts-MA-02420/1447775200/) | Lexington, MA, US | $92,000 to $128,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| MIT Lincoln Laboratory | [Data Analyst](https://careers.ll.mit.edu/job/Lexington-Data-Analyst-MA-02420/1452537000/) | Lexington, MA, US | $92,000 to $128,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Black & Veatch | [Infrastructure Planning and Hydraulic Modeling Engineer](https://careers.bv.com/job/Cary-Infrastructure-Planning-and-Hydraulic-Modeling-Engineer-NC/1466072233/) | Richmond, VA, US |  | 2026-12-15 | no visa sponsorship |
 | Carvana | [Data Entry Specialist](https://www.carvana.com/careers/apply?gh_jid=8486002) | Framingham, MA | $21/hour | 2026-12-15 | no visa sponsorship |
 | Clera | [AI Researcher / Engineer](https://jobs.ashbyhq.com/Clera/ed478508-c732-4324-913a-647135cdad35) | United States |  | 2026-12-15 | no visa sponsorship |
 | JPMorgan Chase | [Data Scientist [Multiple Positions Available]](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811313) | Jersey City, NJ, United States | $145,000 to $170,000 | 2026-12-15 |  |
@@ -79,7 +130,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | City of New York | [Scanning Operator Coordinator, Bureau of Vital Statistics](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017331746-scanning-operator-coordinator-bureau-of-vital-statistics) | New York City, NY, us |  | 2026-12-09 |  |
 | Franklin County Public Health | [Epidemiologist I](https://franklincounty.bamboohr.com/careers/252) | Columbus, Ohio, United States | $28.66 to $33.68/hour | 2026-12-09 |  |
 | TotalEnergies | [IT Data Analyst - Graduate Rotational Program](https://jobs.totalenergies.com/en_US/careers/JobDetail/IT-Data-Analyst-Graduate-Rotational-Program/87376) · Summer 2027 | HOUSTON, United States / US |  | 2026-12-09 |  |
-| Accenture Federal Services | [Cleared Junior Data Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4735029006?gh_jid=4735029006) | Crystal City, VA |  | 2026-12-09 | clearance |
+| Accenture Federal Services | [Cleared Junior Data Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4735029006?gh_jid=4735029006) | Crystal City, VA |  | 2026-12-09 | defense-linked, clearance |
 | Adobe | [2027 University Graduate - Research Scientist/Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582) | Seattle | $128,000 to $238,600 | 2026-12-09 |  |
 | Arizona Liver Health | [Research Advanced Practice Provider (APP) Tucson](https://azliver.com/careers-all-open-positions/?gh_jid=5506184008) | Tucson, AZ | $110,000 to $150,000 | 2026-12-09 |  |
 | Cartesian Systems | [Field Data Collection Specialist](https://job-boards.greenhouse.io/cartesiansystems/jobs/4540797009) | Cambridge, MA | $65,000 to $80,000 | 2026-12-09 |  |
@@ -137,7 +188,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ByteDance | [Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD)](https://joinbytedance.com/search/7714980060436498741) | Seattle, Washington, United States of America |  | 2026-12-04 |  |
 | ByteDance | [Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD)](https://joinbytedance.com/search/7714979794139597109) | San Jose, California, United States of America |  | 2026-12-04 |  |
 | KPMG | [Associate, Federal Data Analyst](https://www.kpmguscareers.com/jobdetail/?jobId=140408) | McLean, VA |  | 2026-12-04 |  |
-| Oak Ridge National Laboratory | [Research Engineer](https://jobs.ornl.gov/job/Oak-Ridge-Research-Engineer-TN-37830/1455898600/) | Oak Ridge, TN, US |  | 2026-12-04 |  |
+| Oak Ridge National Laboratory | [Research Engineer](https://jobs.ornl.gov/job/Oak-Ridge-Research-Engineer-TN-37830/1455898600/) | Oak Ridge, TN, US |  | 2026-12-04 | visa sponsorship possible |
 | TikTok | [AI Data Operation Manager - Graduate (TikTok AI Data Service and Operations) - 2027 Start](https://lifeattiktok.com/search/7714600765092022581) | San Jose, California, United States of America |  | 2026-12-04 |  |
 | ABS (American Bureau of Shipping) | [Data Scientist](https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5091) | Houston, TX, United States |  | 2026-12-03 |  |
 | Air | [Data Engineer](https://job-boards.greenhouse.io/air/jobs/4531343009) | Pittsburgh, Pennsylvania, United States |  | 2026-12-03 | US citizens/persons only |
@@ -231,7 +282,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Flow Traders | [Talent Pool: Graduate Quantitative Trader](https://job-boards.greenhouse.io/flowtraders/jobs/8094581) | New York |  | 2026-11-24 |  |
 | Air | [Data Analyst](https://job-boards.greenhouse.io/air/jobs/4077374009) | Arlington, Virginia, United States |  | 2026-11-24 | US citizens/persons only |
 | BillionToOne | [Bioinformatics Associate, Prenatal](https://jobs.ashbyhq.com/billiontoone/369fb11a-cc84-4dc0-96f2-db692abd1f3b) | Menlo Park | $86,611 to $97,491 | 2026-11-21 |  |
-| Agile Defense | [Open Source Research Specialist I - Day Shift](https://jobs.lever.co/agile-defense/918d251d-8a5a-4e40-abc4-66d3a8711891) | Rosslyn, VA |  | 2026-11-21 | clearance |
+| Agile Defense | [Open Source Research Specialist I - Day Shift](https://jobs.lever.co/agile-defense/918d251d-8a5a-4e40-abc4-66d3a8711891) | Rosslyn, VA |  | 2026-11-21 | defense-linked, clearance |
 | Aptiv | [Analytics & Business Transformation Associate](https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Troy-MI---USA/Analytics---Business-Transformation-Associate_J000706880) | Troy, MI - USA |  | 2026-11-21 |  |
 | BillionToOne | [Bioinformatics Associate, Prenatal](https://job-boards.greenhouse.io/billiontoone/jobs/4757632005) | Menlo Park, CA | $86,611 to $97,491 | 2026-11-21 |  |
 | Brunswick Group | [Perception Intelligence Analyst](https://job-boards.greenhouse.io/brunswickgroup/jobs/8950555002) | New York, United States | $70,000 to $100,000 | 2026-11-21 |  |
@@ -705,54 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | All Options | [Graduate Quantitative Researcher](https://alloptions.bamboohr.com/careers/86) | Austin, Texas, United States |  | 2026-11-05 | no visa sponsorship |
 | Artera 2 | [Associate AI Builder](https://jobs.lever.co/artera-2/eae88c70-fbf5-4525-890c-d3f9377418b0) | Santa Barbara, California |  | 2026-11-05 | no visa sponsorship |
 | Freedman HealthCare | [Data Engineer 1](https://freedmanhealth.bamboohr.com/careers/74) | United States (Remote) |  | 2026-11-05 |  |
-| Peakhealth AI Inc | [AI Product Manager](https://ats.rippling.com/peakhealth-ai/jobs/65f2319e-f462-4358-9ff5-6b4e56041b90) | San Francisco, CA |  | 2026-11-05 |  |
-| Arootah | [Quantitative Researcher - Portfolio Management](https://jobs.lever.co/arootah/b754b2ba-52fd-4791-a6c4-54a926c25713) | Boston, MA |  | 2026-11-05 |  |
-| Cgsfederal | [HR Data Analytics & Reporting Specialist (HRDARS) – Junior](https://jobs.lever.co/cgsfederal/4bab3e18-7cf6-4d4f-aa11-56db4e83e7ed) | Washington, DC |  | 2026-11-05 |  |
-| Cgsfederal | [Analytics/Dashboarding Analyst (ADA) – Junior](https://jobs.lever.co/cgsfederal/3c087454-4d74-4a3a-afe6-e2b18ca0fbfb) | Washington, DC |  | 2026-11-05 |  |
-| mindsquare AG | [Trainee IT Consultant KI / AI (m/w/d)](https://job-boards.eu.greenhouse.io/mindsquareag/jobs/4784978101) | Remote |  | 2026-11-05 |  |
-| All Options | [Quantitative Trader](https://alloptions.bamboohr.com/careers/70) | Austin, Texas, United States |  | 2026-11-05 | no visa sponsorship |
-| Retirement Solutions Advisors | [Remote Data Entry Clerk](https://jobs.smartrecruiters.com/RetirementSolutionsAdvisors/744000071686925-remote-data-entry-clerk) | Charleston, WV, us (remote) |  | 2026-11-05 |  |
-| Da Vinci | [Graduate Quant](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4241558101) | Miami, Florida, United States |  | 2026-11-05 |  |
-| Jobs for Lebanon | [Data Entry Clerk](https://jobs.smartrecruiters.com/JobsForLebanon/744000039482640-data-entry-clerk) | Boston, MA, us |  | 2026-11-05 |  |
-| Revenue Analytics | [Data Scientist](https://jobs.lever.co/revenueanalytics/d1d069f6-be13-431b-94c9-626f5bed83c6) | Atlanta, GA (Open Remote - Eastern Time Zone) |  | 2026-11-05 | no visa sponsorship |
-| TSMG | [Property Data Collector](https://jobs.lever.co/tsmg/3618907f-358a-4f83-92e5-e8664de1fff3) | Muncy, PA |  | 2026-11-05 |  |
-| TSMG | [Property Data Collector](https://jobs.lever.co/tsmg/a6740caf-5093-4a7b-af8e-fa6a8994f7b3) | Okome, PA |  | 2026-11-05 |  |
-| TSMG | [Property Data Collector](https://jobs.lever.co/tsmg/d5a75f02-2cd8-4ae4-b458-a7327d9c7b44) | Liberty, PA |  | 2026-11-05 |  |
-| TSMG | [Property Data Collector](https://jobs.lever.co/tsmg/dcedf879-02d9-4e73-97ec-ee1a78011207) | Jersey Shore, PA |  | 2026-11-05 |  |
-| TSMG | [Property Data Collector](https://jobs.lever.co/tsmg/ea398dc4-84da-470a-8191-3e5149c109b8) | Milton, PA |  | 2026-11-05 |  |
-| TSMG | [Property Data Collector](https://jobs.lever.co/tsmg/6a5c77f1-2499-4665-9cdc-977793c7d345) | Williamsport, PA |  | 2026-11-05 |  |
-| ION Group | [Reporter - Mergermarket](https://jobs.lever.co/ion/cfd16832-10bb-4974-8530-2be314f43446) | New York | $80,000 to $120,000 | 2026-11-05 |  |
-| Dev | [Research Grant Specialist I](https://jobs.smartrecruiters.com/Dev2/743999950534814-research-grant-specialist-i) | Los Angeles, CALIFORNIA, us | $64,500 to $100,000 | 2026-11-05 |  |
-| Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/fde3b22d-9ee3-44e4-9c75-7c9c37a0d458) | Albuquerque, New Mexico |  | 2026-11-05 |  |
-| Contec | [Home Based Data Entry Typist](https://jobs.smartrecruiters.com/Contec1/743999825690138-home-based-data-entry-typist) | Pittsburgh, PA, us |  | 2026-11-05 |  |
-| Usasurveyjob | [Job from Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/ea6d72d1-b0ba-4ce9-b82f-ae6ace26d378) | Baltimore, Maryland |  | 2026-11-05 |  |
-| Usasurveyjob | [Job from Home Data Entry Agent - Part-time](https://jobs.lever.co/usasurveyjob/1a9ce89a-3f2e-43c6-bc49-947768e34de7) | Detroit, Michigan |  | 2026-11-05 |  |
-| Usasurveyjob | [Job from Home Data Entry Clerk - Part Time](https://jobs.lever.co/usasurveyjob/694b03b6-46fc-4206-9f62-eb66d944ba89) | Fort Worth, Texas |  | 2026-11-05 |  |
-| Usasurveyjob | [Part Time Data Entry Clerk](https://jobs.lever.co/usasurveyjob/ee4368a3-6cb6-409a-b51f-8904ee764167) | San Antonio, Texas |  | 2026-11-05 |  |
-| Usasurveyjob | [Part-Time Data Entry Agent](https://jobs.lever.co/usasurveyjob/e1bdf6dc-e744-4c2b-92a5-2b606523c154) | La Florida |  | 2026-11-05 |  |
-| Usasurveyjob | [Part-Time Data Entry Clerk](https://jobs.lever.co/usasurveyjob/3d5b2d8f-d4ca-48f5-a2a3-8a1f6c03d20d) | Indianapolis, Indiana |  | 2026-11-05 |  |
-| Usasurveyjob | [Part-Time Data Entry Clerk](https://jobs.lever.co/usasurveyjob/718bcfa5-2ab4-42e4-a1c0-4b09ea3c6578) | Oklahoma City, Oklahoma |  | 2026-11-05 |  |
-| Usasurveyjob | [Part-Time Data Entry Clerk](https://jobs.lever.co/usasurveyjob/ec356c01-9a2c-4e58-9203-b9ea9b1660f5) | Atlanta, Georgia |  | 2026-11-05 |  |
-| Usasurveyjob | [Work at home Data Entry Clerk - Part Time](https://jobs.lever.co/usasurveyjob/f88bb2a5-6516-4466-9645-f71e1bb3f123) | New York, New York |  | 2026-11-05 |  |
-| Usasurveyjob | [Work at home Data Entry Clerk - Part-time](https://jobs.lever.co/usasurveyjob/6d8a3fab-a5b4-4be8-9f1d-088e8dee90f3) | Chicago, Illinois |  | 2026-11-05 |  |
-| Usasurveyjob | [Work at Home Data Entry Clerk - Part-time](https://jobs.lever.co/usasurveyjob/ad89af26-15ba-4db7-909d-9a6a797ee8c8) | Washington, District of Columbia |  | 2026-11-05 |  |
-| Usasurveyjob | [Work from Home Data Entry Clerk - Part Time](https://jobs.lever.co/usasurveyjob/548eeb64-8b83-4592-a40c-20bd265f89f1) | Tucson, Arizona (remote) |  | 2026-11-05 |  |
-| Usasurveyjob | [Work from home Data Entry Clerk - Part-time](https://jobs.lever.co/usasurveyjob/2d81486b-50f4-4630-bd72-7d6230e2738c) | Dallas, Texas (remote) |  | 2026-11-05 |  |
-| Usasurveyjob | [Work from Home Data Entry Clerk - Part-time](https://jobs.lever.co/usasurveyjob/43b2a5b9-2631-473b-a252-ff6ae9d2ca96) | Miami, Florida (remote) |  | 2026-11-05 |  |
-| Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/6cf976f0-1c7e-42b8-8d48-16787383782a) | Sugar Land, Texas |  | 2026-11-05 |  |
-| Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/6f44b7ea-9087-4e4c-a4e3-9d5e2b06f2fc) | Columbia, South Carolina |  | 2026-11-05 |  |
-| Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/714043b9-8c94-48f2-8b4e-93f964c598c2) | Philadelphia, Pennsylvania |  | 2026-11-05 |  |
-| Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/734aec25-5b9a-465d-85ce-6a82d0dc26fe) | Lexington, Kentucky |  | 2026-11-05 |  |
-| Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/7498346a-2e64-4afe-8cbe-61bcb6c6a724) | Kansas City, Missouri |  | 2026-11-05 |  |
-| Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/76bd7be1-9e22-4a49-86bb-d4b737df118b) | Elk Grove, California |  | 2026-11-05 |  |
-| Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/78bee35a-3820-45ed-a16e-e6d2aa104d2d) | Akron, Ohio |  | 2026-11-05 |  |
-| Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/7da13b2f-dc1d-4f0f-8339-2c6d87283265) | Cleveland, Ohio |  | 2026-11-05 |  |
-| Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/7ee79560-b64e-49f5-b044-bd0f50d4a3b2) | Virginia Beach, Virginia |  | 2026-11-05 |  |
-| Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/826d1f42-e4b8-4fb0-bfa6-eb7646cee6f2) | Houston, Texas |  | 2026-11-05 |  |
-| Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/83c9b26c-695d-47e0-b3e3-9009b60fd7e7) | Killeen, Texas |  | 2026-11-05 |  |
-| Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/87be52ac-099e-4f25-8734-611940db7864) | Minneapolis, Minnesota |  | 2026-11-05 |  |
-| Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/8aa9ec83-c68d-4508-98fa-23a8d483c3f0) | Salt Lake City, Utah |  | 2026-11-05 |  |
-| Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/8b484409-a741-4235-9389-a7c0cf3dddd8) | Honolulu, Hawaii |  | 2026-11-05 |  |
-| Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/8c132aa1-9254-4ba3-a30d-2e0f13d5c927) | Cincinnati, Ohio |  | 2026-11-05 |  |
-| Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/8c9be5e7-3e91-44fe-97b5-94c1d81b5718) | El Paso, Texas |  | 2026-11-05 |  |
-| Usasurveyjob | [Work at Home Data Entry Agent - Part Time](https://jobs.lever.co/usasurveyjob/8f3e6f67-2802-4f9a-b57b-9cc3d652a8dd) | Charlotte, North Carolina |  | 2026-11-05 |  |

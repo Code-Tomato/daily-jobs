@@ -1,14 +1,22 @@
 # New grad and entry level: Other engineering
 
-444 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+452 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
-Flags come from the posting text and can be wrong. Check the posting before you apply.
+Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
 | Woodard & Curran | [2027 Entry-level Industrial Water Engineer (Chesterbrook, PA)](https://jobs.lever.co/woodardcurran/8107520b-1180-4fc0-a282-859876eca72c) | Chesterbrook, PA |  | 2026-12-16 | no visa sponsorship |
 | Woodard & Curran | [2027 Entry-level Wastewater Engineer (Tampa, FL)](https://jobs.lever.co/woodardcurran/29d9a055-c1c8-418a-ae4b-c4cc33d2b096) | Tampa, FL |  | 2026-12-16 | no visa sponsorship |
+| Didero | [GTM Engineer](https://jobs.ashbyhq.com/didero/e2a8abca-2153-4651-ab59-83f510aedf77) | San Francisco |  | 2026-12-16 |  |
+| Shield AI | [Engineer I, Quality (R5976)](https://jobs.ashbyhq.com/shield/dd6f21a8-c591-4c14-8d49-16e1c09d6a27) | Seattle, WA, US |  | 2026-12-16 | defense-linked |
+| Johns Hopkins Applied Physics Laboratory | [2027 BS/MS Graduate - Neural Engineer](https://careers.jhuapl.edu/careers-home/jobs/60068) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Astera Labs Early Career - North America 2027 | [Product Applications Engineer NCG (Sco 1)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739405005) | San Jose, CA | $140,000 to $150,000 | 2026-12-16 |  |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate - Engineering/Mathematician - Simulation & Analysis](https://careers.jhuapl.edu/careers-home/jobs/59862) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | Podium | [Technical Support Engineer](https://job-boards.greenhouse.io/podium81/jobs/8172144) | Lehi, Utah |  | 2026-12-16 |  |
+| Spectral Labs | [Engineer, New Grad](https://jobs.ashbyhq.com/Spectral%20Labs/99c79fda-2125-4e09-9313-97e91b730d75) | San Francisco |  | 2026-12-16 | no visa sponsorship |
+| Astera Labs Early Career - North America 2027 | [Serdes Failure Analysis Engineer (NCG)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4695147005) | San Jose, CA | $120,000 to $140,000 | 2026-12-16 |  |
+| MIT Lincoln Laboratory | [Prototype Engineer](https://careers.ll.mit.edu/job/Lexington-Prototype-Engineer-MA-02420/1452128300/) | Lexington, MA, US | $92,000 to $128,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | Excelerate Energy | [Process Improvement Engineer](https://excelerateenergy.wd503.myworkdayjobs.com/ExcelerateEnergy/job/United-States---TX---The-Woodlands/Process-Improvement-Engineer_JR100181) | United States - TX - The Woodlands |  | 2026-12-15 | no visa sponsorship |
 | Forward | [Productivity Engineer](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228839003) | Santa Clara | $100,000 to $165,000 | 2026-12-15 |  |
 | Westgate Resorts | [Engineering Tech II](https://jobs.smartrecruiters.com/WestgateResorts/744000167043620-engineering-tech-ii) | Gatlinburg, TN, us |  | 2026-12-15 |  |
@@ -35,7 +43,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Technip Energies | [Engineer I](https://hcxg.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16646) | Houston, Texas, United States |  | 2026-12-08 |  |
 | Novva Data Centers | [Junior Mission Critical Engineer / Night Shift](https://novva.bamboohr.com/careers/164) | North Las Vegas, Nevada, United States |  | 2026-12-08 |  |
 | StarCompliance | [Junior Application Support Engineer](https://jobs.lever.co/starcompliance/8c6a2454-2ac8-4894-8939-b23b705b521e) | Leeds, Hybrid |  | 2026-12-07 |  |
-| Saronic | [Mission Operation Engineer (Platform - Effectors)](https://jobs.ashbyhq.com/saronic/1eb72659-5b57-4f31-97e2-82fa04b0bfdf) | Austin, TX |  | 2026-12-07 | US citizens/persons only |
+| Saronic | [Mission Operation Engineer (Platform - Effectors)](https://jobs.ashbyhq.com/saronic/1eb72659-5b57-4f31-97e2-82fa04b0bfdf) | Austin, TX |  | 2026-12-07 | defense-linked, US citizens/persons only |
 | Liberty Mutual | [Risk Engineering Development Program – Summer 2027](https://searchjobs.libertymutualgroup.com/careers/job/618519615954) · Summer 2027 | Raleigh, North Carolina, United States |  | 2026-12-07 |  |
 | LaBella Associates | [Entry Level Distribution Engineer](https://apply.workable.com/j/CAC3CB7A42) | Rochester, New York, United States | $65,000 to $70,000 | 2026-12-06 |  |
 | Microchip | [Engineer I - Corporate Applications](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Engineer-I---Corporate-Applications_R4509-26) | AZ - Chandler |  | 2026-12-06 |  |
@@ -295,7 +303,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Cook Children's | [Utility Engineer](https://cookchildrens.wd1.myworkdayjobs.com/Cook_Childrens_Careers/job/Fort-Worth-TX/Utility-Engineer_JR-119958) | Fort Worth, TX |  | 2026-10-27 |  |
 | Lam Research | [Field Service Engineer 1](https://careers.lamresearch.com/careers/job/1099556623258) | CO,US |  | 2026-10-24 |  |
 | Lam Research | [Field Service Engineer 1](https://careers.lamresearch.com/careers/job/1099556623264) | VT,US |  | 2026-10-24 |  |
-| Black & Veatch | [SCADA Engineer - Renewables & Grid](https://careers.bv.com/job/Overland-Park-SCADA-Engineer-Renewables-&-Grid-KS-66062/1450455333/) | Greenwood Village, CO, US |  | 2026-10-23 |  |
+| Black & Veatch | [SCADA Engineer - Renewables & Grid](https://careers.bv.com/job/Overland-Park-SCADA-Engineer-Renewables-&-Grid-KS-66062/1450455333/) | Greenwood Village, CO, US |  | 2026-10-23 | no visa sponsorship |
 | Tempus | [ServiceNow Engineer I](https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/ServiceNow-Engineer-I_JR202600764) | Chicago |  | 2026-10-23 |  |
 | Micron | [New College Grad - ENGINEER, DDEG IP DEVELOPMENT](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/SR-ENGINEER--DDEG-IP-DEVELOPMENT_JR115388) | Boise, ID - Main Site |  | 2026-10-23 |  |
 | GlobalFoundries | [Sr Failure Analysis Engineer (2027 New College Graduate)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Sr-Failure-Analysis-Engineer--2027-New-College-Graduate-_JR-2604786) | USA - New York - Malta | $69,000 to $120,000 | 2026-10-22 |  |
@@ -313,7 +321,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Kia America | [Technical Analysis and Investigation Engineer](https://careers-americas.kia.com/kus/job/Irvine-Technical-Analysis-and-Investigation-Engineer-CA-92606/1424473400/) | Irvine, CA, US | $77,105.26 to $110,272 | 2026-10-20 |  |
 | KLA | [Applications Development Engineer - BBP](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Applications-Development-Engineer---BBP_2641394-1) | Milpitas, CA | $97,800 to $166,300 | 2026-10-20 |  |
 | Kia America | [Technical Analysis and Investigation Engineer](https://careers-americas.kia.com/kus/job/Irvine-Technical-Analysis-and-Investigation-Engineer-CA-92606/1424210100/) | Irvine, CA, US | $77,105.26 to $110,272 | 2026-10-20 |  |
-| Black & Veatch | [Substation Commissioning Engineer - Central Region](https://careers.bv.com/job/Substation-Commissioning-Engineer-Central-Region-TX/1419475833/) | GA, US |  | 2026-10-20 |  |
+| Black & Veatch | [Substation Commissioning Engineer - Central Region](https://careers.bv.com/job/Substation-Commissioning-Engineer-Central-Region-TX/1419475833/) | GA, US |  | 2026-10-20 | no visa sponsorship |
 | Lam Research | [Field Service Engineer - Early Career Opportunity](https://careers.lamresearch.com/careers/job/1099552011686) | Hillsboro, OR, US |  | 2026-10-20 |  |
 | Lam Research | [Field Service Engineer - Early Career Opportunity](https://careers.lamresearch.com/careers/job/1099552783208) | Boise, ID, US |  | 2026-10-20 |  |
 | Hyundai Motor America | [NVH Engineer I](https://careers-americas.hyundai.com/hatci/job/Irvine-NVH-Engineer-I-CA-92618/1360612000/) | Irvine, CA, US | $78,000 | 2026-10-20 |  |
@@ -323,7 +331,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | GlobalFoundries | [Tapeout Biz Products & Engineering (2027 New College Graduate)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Global-Tapeout-and-Mask-Operations--Biz-App-and-Data-Engineer--2026-New-College-Graduate-_JR-2502471-1) | USA - Texas - Austin | $65,400 to $145,800 | 2026-10-20 |  |
 | Bechtel | [2026 University Hire (U.S.) - Project Controls (Estimating, Scheduling & Cost) Engineer](https://jobs.bechtel.com/us/en/job/287917) | United States | $78,468 to $94,164 | 2026-10-20 | no visa sponsorship |
 | KLA | [NPI Engineer (ECO Preparation/Submission - Document Control)](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/NPI-Engineer--ECO-Preparation-Submission---Document-Control-_2641987) | Milpitas, CA | $95,000 to $161,500 | 2026-10-20 |  |
-| Black & Veatch | [Dam Safety Engineer](https://careers.bv.com/job/Rancho-Cordova-Dam-Safety-Engineer-CA-95670/1444521033/) | Rancho Cordova, CA, US | $91,047 to $152,053 | 2026-10-20 |  |
+| Black & Veatch | [Dam Safety Engineer](https://careers.bv.com/job/Rancho-Cordova-Dam-Safety-Engineer-CA-95670/1444521033/) | Rancho Cordova, CA, US | $91,047 to $152,053 | 2026-10-20 | no visa sponsorship |
 | Trimble | [Radio Frequency Engineer](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CA-Sunnyvale/Radio-Frequency-Engineer_R57360-1) | US - CA, Sunnyvale | $76,700 to $105,500 | 2026-10-20 |  |
 | BD | [Field Service Engineer (Myrtle Beach or Florence)](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-SC---Moncks-Corner/Field-Service-Engineer--Myrtle-Beach-_R-552114) | USA SC - Moncks Corner | $28.20 to $45.10/hour | 2026-10-20 |  |
 | BD | [Field Service Engineer - Orange County / Los Angeles, CA](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA---California---Los-Angeles/Field-Service-Engineer---Orange-County---Los-Angeles--CA_R-554802-1) | USA - California - Los Angeles | $28.20 to $45.10/hour | 2026-10-20 |  |

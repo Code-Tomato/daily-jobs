@@ -1,8 +1,8 @@
 # New grad and entry level: Business, consulting and operations
 
-11,168 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+11,224 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
-Flags come from the posting text and can be wrong. Check the posting before you apply.
+Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
@@ -36,7 +36,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | AIR Communities | [Apartment Leasing Sales Consultant - Vue at Centennial](https://jobs.smartrecruiters.com/AIRCommunities/744000167316679-apartment-leasing-sales-consultant-vue-at-centennial) | Las Vegas, NV, us | $20/hour | 2026-12-16 |  |
 | AIR Communities | [Apartment Leasing Sales Consultant - Calloway at Las Colinas](https://jobs.smartrecruiters.com/AIRCommunities/744000167269950-apartment-leasing-sales-consultant-calloway-at-las-colinas) | Irving, TX, us |  | 2026-12-16 |  |
 | AmeriPharma | [Refill Coordinator](https://ameripharma.bamboohr.com/careers/890) | Laguna Hills, California, United States | $24 to $25/hour | 2026-12-16 |  |
-| Anduril Industries | [Test Site Specialist](https://boards.greenhouse.io/andurilindustries/jobs/5326294007?gh_jid=5326294007) | Fort Stockton, Texas, United States | $32.22 to $43.27/hour | 2026-12-16 |  |
+| Anduril Industries | [Test Site Specialist](https://boards.greenhouse.io/andurilindustries/jobs/5326294007?gh_jid=5326294007) | Fort Stockton, Texas, United States | $32.22 to $43.27/hour | 2026-12-16 | defense-linked |
 | AppDirect | [Account Executive 1 (Hybrid)](https://job-boards.greenhouse.io/appdirect/jobs/8783820002) | Westlake, TX, US (hybrid) |  | 2026-12-16 |  |
 | Asbury Communities | [Catering Assistant](https://jobs.smartrecruiters.com/AsburyCommunities/744000167310459-catering-assistant) | Gaithersburg, MD, us |  | 2026-12-16 |  |
 | Balfour & Company | [Trainee Photographers & Assistants](https://balfour.bamboohr.com/careers/499) | Phoenix, Arizona, United States (Remote) |  | 2026-12-16 |  |
@@ -181,34 +181,90 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | WPP Media | [Media Planner](https://job-boards.greenhouse.io/wppmedia/jobs/5440166008) | Los Angeles, United States | $45,000 to $90,000 | 2026-12-16 |  |
 | Zachry Group | [Administrative Assistant](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16877) | Hahnville, LA, United States |  | 2026-12-16 |  |
 | Zachry Group | [Talent Acquisition Coordinator](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16898) | Roxboro, NC, United States |  | 2026-12-16 |  |
+| DMC Engineering - Campus | [Business Analyst (Texas A&M Spring 2027)](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511371008) · Spring 2027 | Chicago (Headquarters) | $83,000 to $110,000 | 2026-12-16 | no visa sponsorship |
+| Takt | [Implementation Analyst/Associate](https://jobs.ashbyhq.com/takt/09384e4a-73ee-4772-9d5c-af59972630fe) | Reston | $75,000 to $90,000 | 2026-12-16 | no visa sponsorship |
 | Clark Art Institute | [Lunder Special Assistant](https://clarkart.bamboohr.com/careers/71) | Williamstown, Massachusetts, United States |  | 2026-12-16 |  |
 | JCC Greater Boston | [Early Childhood Certified Infant/Toddler Assistant Teacher in Newton](https://apply.workable.com/j/45657AA989) | Newton Centre, Massachusetts, United States | $47,944 to $58,136 | 2026-12-16 |  |
 | Owlet Baby Care | [NetSuite Supply Chain / Planning Analyst](https://apply.workable.com/j/01C321109B) | United States | $25 to $45/hour | 2026-12-16 |  |
 | Paleovalley & Wild Pastures | [Production Associate (2nd and 3rd Shift)](https://apply.workable.com/j/B1FD57D443) | Mesa, Arizona, United States | $18 to $19/hour | 2026-12-16 | no visa sponsorship |
+| FTI Consulting | [Consultant, Privacy Engineer / Forensic & Litigation Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Washington-DC/Senior-Consultant--Cybersecurity-Privacy-Generalist--Forensic---Litigation-Consulting_JR260902) | Washington, DC | $78,500 to $110,500 | 2026-12-16 | no visa sponsorship |
+| Hudson Pacific Properties | [Office Assistant](https://jobs.ashbyhq.com/hudson-pacific-properties/876b1972-038b-4c29-8946-5922ebbc7cb1) | San Francisco, CA |  | 2026-12-16 |  |
+| DMC Engineering - Campus | [Business Analyst (Mines Spring 2027)](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508983008) · Spring 2027 | Chicago (Headquarters) | $83,000 to $110,000 | 2026-12-16 | no visa sponsorship |
+| DMC Engineering - Campus | [Business Analyst (Missouri S&T Spring 2027)](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509009008) · Spring 2027 | Chicago (Headquarters) | $83,000 to $110,000 | 2026-12-16 | no visa sponsorship |
+| DMC Engineering - Campus | [Business Analyst (Mizzou Spring 2027)](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509014008) · Spring 2027 | Chicago (Headquarters) | $83,000 to $110,000 | 2026-12-16 | no visa sponsorship |
+| DMC Engineering - Campus | [Business Analyst (NC State Spring 2027)](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508992008) · Spring 2027 | Chicago (Headquarters) | $83,000 to $110,000 | 2026-12-16 | no visa sponsorship |
+| DMC Engineering - Campus | [Business Analyst (University of Cincinnati Spring 2027)](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509021008) · Spring 2027 | Chicago (Headquarters) | $83,000 to $110,000 | 2026-12-16 | no visa sponsorship |
+| DMC Engineering - Campus | [Business Analyst (University of Dayton Spring 2027)](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509032008) · Spring 2027 | Chicago (Headquarters) | $83,000 to $110,000 | 2026-12-16 | no visa sponsorship |
+| DMC Engineering - Campus | [Business Analyst (WashU Spring 2027)](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509008008) · Spring 2027 | Chicago (Headquarters) | $83,000 to $110,000 | 2026-12-16 | no visa sponsorship |
+| Think Zone | [Business Management Trainee / New Grads Welcome](https://job-boards.greenhouse.io/thinkzone/jobs/8233187003) | Irvine, CA | $28 to $35/hour | 2026-12-16 | welcomes CPT / OPT, visa sponsorship possible |
 | SanMar-Internal | [3rd shift Shipping Clerk](https://job-boards.greenhouse.io/sanmaremployeeopenings/jobs/5321773007) | Jacksonville, FL | $17 to $25/hour | 2026-12-16 |  |
 | Window Nation | [In-Home Sales Consultant - Greater Kansas City](https://jobs.lever.co/windownation/f35a9570-e613-4c7a-94f2-d8d3ab896830) | Kansas City, MO | $2,700/month | 2026-12-16 | no visa sponsorship |
+| DMC Engineering - Campus | [Business Analyst (UIUC Spring 2027)](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5507095008) · Spring 2027 | Chicago (Headquarters) | $83,000 to $110,000 | 2026-12-16 | no visa sponsorship |
+| FTI Consulting | [Digital Analyst, Digital & Insights](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/New-York-NY/Digital-Analyst--Digital---Insights_JR262003) | New York, NY | $60,000 to $86,500 | 2026-12-16 | no visa sponsorship |
+| Think Zone | [Business Management Trainee / New Grads Welcome](https://job-boards.greenhouse.io/thinkzone/jobs/8231351003) | Seattle, WA | $28 to $35/hour | 2026-12-16 | welcomes CPT / OPT, visa sponsorship possible |
+| Think Zone | [Business Management Trainee / New Grads Welcome](https://job-boards.greenhouse.io/thinkzone/jobs/8231345003) | Santa Clara, CA | $28 to $35/hour | 2026-12-16 | welcomes CPT / OPT, visa sponsorship possible |
 | The National Football League | [Part-Time NFL+ Social Coordinator](https://job-boards.greenhouse.io/nflcareers/jobs/5484010008) | Inglewood, California, United States | $25 to $28/hour | 2026-12-16 |  |
+| Karman Industries | [Production Coordinator](https://jobs.ashbyhq.com/Karman%20Industries/b3195ff3-e06f-48ce-b7f2-1b0b870d4615) | Los Angeles |  | 2026-12-16 |  |
 | BAYADA Home Health Care | [PCA- Personal Care Assistant](https://jobs.bayada.com/en/jobs?gh_jid=8974685002) | Greensboro, NC 27403 / 36.06427706 / -79.822369956 | $16.50/hour | 2026-12-16 |  |
 | Liberty Mutual | [Junior Account Executive](https://searchjobs.libertymutualgroup.com/careers/job/618521233539) | Remote, Remote, United States |  | 2026-12-16 |  |
+| FTI Consulting | [Consultant, CP&A / Advisory & Transformation](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/New-York-NY/Senior-Consultant--CP-A---Advisory---Transformation_JR261964) | New York, NY | $72,000 to $100,000 | 2026-12-16 | no visa sponsorship |
 | Bozzuto | [Leasing Manager - Columbia Heights](https://www.bozzuto.com/careers/job-search/5494646008/?gh_jid=5494646008) | Washington, DC, 20010 |  | 2026-12-16 |  |
 | Carvana | [Asset Protection & Safety Associate I - 2nd Shift](https://www.carvana.com/careers/apply?gh_jid=8435189) | Charlotte, NC | $17/hour | 2026-12-16 | no visa sponsorship |
 | Cyclomedia Technology | [Customer Support Analyst](https://cyclomediatechnology.recruitee.com/o/customer-support-analyst-3) | Madison, WI, US |  | 2026-12-16 |  |
+| Ayo Semiconductor | [Office & Operations Coordinator (Part-Time)](https://jobs.ashbyhq.com/ayosemi/fd287301-7a28-4c3b-9f68-e3106d1ae3e9) | Boston | $25 to $35/hour | 2026-12-16 |  |
+| Johns Hopkins Applied Physics Laboratory | [PhD Graduate - Space Physics Analyst](https://careers.jhuapl.edu/careers-home/jobs/61106) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Regal | [Executive Assistant](https://jobs.lever.co/regal.ai/5c232fad-a050-4efb-8b5d-0f2d715fa622) | New York, New York |  | 2026-12-16 |  |
 | Fluor | [Spec I, Material Management - New Graduate](https://careers.fluor.com/careers/job/1099557346436) | Greenville, US-SC, United States | $53,500 to $99,500 | 2026-12-16 |  |
+| Koddi | [Associate Program Analyst](https://job-boards.greenhouse.io/koddi/jobs/8944837002) | Fort Worth, Texas (hybrid) |  | 2026-12-16 |  |
+| Koddi | [Associate Technical Program Analyst](https://job-boards.greenhouse.io/koddi/jobs/8944835002) | Fort Worth, Texas (hybrid) |  | 2026-12-16 |  |
+| Hippocratic AI | [Associate Deployment Strategist](https://jobs.ashbyhq.com/Hippocratic%20AI/b8e5655f-5b3b-45bf-ac99-fc8f0ec85a84) | Menlo Park, CA |  | 2026-12-16 |  |
 | Century Communities, Inc. | [Sales Consultant](https://job-boards.greenhouse.io/centurycommunitiesinc/jobs/4487564009) | Lakeland, FL |  | 2026-12-16 |  |
 | Olympus Property | [Leasing Consultant - 207 East](https://job-boards.greenhouse.io/olympusproperty/jobs/8208877003) | Edgewood, WA | $20 to $22/hour | 2026-12-16 |  |
+| FTI Consulting | [Research Analyst, Digital & Insights](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Washington-DC/Research-Analyst--Digital---Insights_JR261393) | Washington, DC | $71,000 to $92,000 | 2026-12-16 | no visa sponsorship |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Weapon Systems Analyst](https://careers.jhuapl.edu/careers-home/jobs/60867) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Level99 Entertainment | [Guest Experience Associate - Entertainment Venue](https://jobs.lever.co/level99/72af0f2d-f136-403e-914d-adab9fdb2647) | Providence, RI 02903 |  | 2026-12-16 |  |
+| Castelion Corporation | [Purchasing Coordinator](https://job-boards.greenhouse.io/castelioncorporation/jobs/4504627009) | Torrance, CA |  | 2026-12-16 | defense-linked, US citizens/persons only |
+| Johns Hopkins Applied Physics Laboratory | [Delivery Associate](https://careers.jhuapl.edu/careers-home/jobs/60855) | Laurel, Maryland | $18.20 to $33.40/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate - Engineer/Analyst for ISRT and BMC2 Applications](https://careers.jhuapl.edu/careers-home/jobs/59851) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | Roessel Joy | [Recruiting Associate](https://roesseljoy.bamboohr.com/careers/55) | Boston, Massachusetts, United States |  | 2026-12-16 |  |
+| Level99 Entertainment | [Guest Experience Associate - Entertainment Venue](https://jobs.lever.co/level99/a8d9c762-40bf-4228-8da4-3245ec3b8534) | Lake Buena Vista, FL 32830 |  | 2026-12-16 |  |
+| SteerBridge | [Cloud FinOps Analyst, Cloud and IT](https://jobs.lever.co/steerbridge/e250cb49-fca5-450d-9d3b-f290c0e6f14d) | Vienna, VA (hybrid) |  | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Rothera | [Listings Associate](https://job-boards.greenhouse.io/rotheramarketsllc/jobs/4474583009) | Chicago, IL (hybrid) | $70,000 to $90,000 | 2026-12-16 | no visa sponsorship |
+| Level99 Entertainment | [Guest Experience Associate - Entertainment Venue](https://jobs.lever.co/level99/d5c509bd-ec00-4853-aa85-1d4de17d65a2) | Natick, MA 01760 |  | 2026-12-16 |  |
 | SpaceX | [Production Coordinator (Fleet Maintenance)](https://boards.greenhouse.io/spacex/jobs/8917154002?gh_jid=8917154002) | Starbase, TX |  | 2026-12-16 | US citizens/persons only |
 | Baylor Scott & White Health | [Security Officer 2 - Night Shift](https://jobs.bswhealth.com/us/en/job/26016258) | Waco, Texas, United States |  | 2026-12-16 |  |
+| DMC Engineering - Campus | [Business Analyst](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5397245008) | Chicago (Headquarters) | $83,000 to $110,000 | 2026-12-16 | no visa sponsorship |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Engineer/Analyst for ISRT and BMC2 Applications](https://careers.jhuapl.edu/careers-home/jobs/59529) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Astera Labs Early Career - North America 2027 | [Business Acceleration NCG](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4723596005) | San Jose, CA | $110,000 to $125,000 | 2026-12-16 |  |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Analyst/Researcher - Cyber Capabilities Development](https://careers.jhuapl.edu/careers-home/jobs/60428) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Reverse Engineer - Systems Exploitation](https://careers.jhuapl.edu/careers-home/jobs/59797) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | Fanatics Collectibles | [Manager, Quality Operations](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4434636009) | Tigard, OR, United States |  | 2026-12-16 |  |
 | Mojo AI | [Business Development Representative](https://safetymojo.bamboohr.com/careers/29) | Sandy, Utah, United States |  | 2026-12-16 |  |
 | GoBolt | [Warehouse Associate](https://ats.rippling.com/gobolt/jobs/e1b8cbbd-efa3-4845-b8fa-d39f84ee950e) | Houston, TX | $16/hour | 2026-12-16 |  |
+| Star Mountain Capital | [Analyst, Business Operations & Intelligence](https://job-boards.greenhouse.io/starmountaincapital/jobs/4424160009) | Tampa, FL |  | 2026-12-16 |  |
+| Astronics | [Configuration Management Specialist](https://job-boards.greenhouse.io/astronicscorporation/jobs/4420090009) | Lake Zurich, Illinois, United States (hybrid) | $20 to $23/hour | 2026-12-16 | defense-linked |
 | Golden State | [Coordinator, Community Relations(SCW)](https://job-boards.greenhouse.io/goldenstate/jobs/8221440) | Santa Cruz, CA |  | 2026-12-16 |  |
 | Eye Care Partners | [Ophthalmic Assistant - Training provided! Full benefits, no weekends, paid holidays!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8820990002) | Norfolk, VA | $18 to $21/hour | 2026-12-16 |  |
+| Johns Hopkins Applied Physics Laboratory | [Security Officer](https://careers.jhuapl.edu/careers-home/jobs/59944) | Laurel, Maryland | $21.05 to $35.05/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Engineer/Analyst - Intelligence, Surveillance, Reconnaissance, & Targeting Scientific Applicat](https://careers.jhuapl.edu/careers-home/jobs/59998) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Engineering/Science - Signals Exploitation Systems](https://careers.jhuapl.edu/careers-home/jobs/59992) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| WebFX | [Jr. Website Planning Specialist](https://jobs.ashbyhq.com/webfx/65fa3bae-0440-40a9-8a4d-2cd04cddd9c9) | Harrisburg, PA | $50,000 to $52,500 | 2026-12-16 |  |
+| WebFX | [Jr. Customer Success Analyst (Data Focus)](https://jobs.ashbyhq.com/webfx/aee29afa-ceae-4898-b422-9e380c3e9312) | Harrisburg, PA | $50,000 to $55,000 | 2026-12-16 |  |
+| WebFX | [Jr. Digital Marketing Specialist - Strategy Track](https://jobs.ashbyhq.com/webfx/42f6b319-082c-4a18-8370-d47d74cd8c84) | Harrisburg, PA | $51,500 to $54,500 | 2026-12-16 |  |
+| WebFX | [Jr. Digital Marketing Coordinator](https://jobs.ashbyhq.com/webfx/0321614a-9b5e-4245-9f2d-4994872ebcd6) | Harrisburg, PA | $51,500 to $54,500 | 2026-12-16 |  |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate - Cyber Researcher - Capabilities Development](https://careers.jhuapl.edu/careers-home/jobs/59919) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Cyber Engineer - Capabilities Development](https://careers.jhuapl.edu/careers-home/jobs/59414) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | Law Offices of Spar & Bernstein | [Legal Assistant - Immigration](https://sparbernstein.bamboohr.com/careers/57) | New York, New York, United States |  | 2026-12-16 |  |
+| Johns Hopkins Applied Physics Laboratory | [Weapon System Analyst](https://careers.jhuapl.edu/careers-home/jobs/59521) | Laurel, Maryland | $100,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | In Common With | [Production Assistant](https://job-boards.greenhouse.io/incommonwith/jobs/4321202009) | Brooklyn, New York | $24/hour | 2026-12-16 | no visa sponsorship |
+| Johns Hopkins Applied Physics Laboratory | [2027 BS/MS Graduate Rotational Discovery Program](https://careers.jhuapl.edu/careers-home/jobs/59402) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate - Rotational Discovery Program](https://careers.jhuapl.edu/careers-home/jobs/59404) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Radar Engineering/Analyst/Physics](https://careers.jhuapl.edu/careers-home/jobs/59251) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | Toast | [Inside Account Executive, SMB - Remote](https://careers.toasttab.com/jobs?gh_jid=8018708) | Denver, Colorado (remote) | $101,000 to $206,000 | 2026-12-16 |  |
 | In Common With | [Inventory Coordinator, PT Temp](https://job-boards.greenhouse.io/incommonwith/jobs/4272533009) | Brooklyn, New York | $24 to $28/hour | 2026-12-16 | no visa sponsorship |
+| Regal | [Business Development Representative](https://jobs.lever.co/regal.ai/8eaa923d-f4a1-4f8c-80b2-fbb9471dfda0) | New York, New York |  | 2026-12-16 |  |
 | Digital Hands | [IT Security Analyst (Tier 1)](https://www.digitalhands.com/careers?gh_jid=5094354007) | Tampa, Florida, United States |  | 2026-12-16 |  |
+| Hsag | [Analyst I - REMOTE](https://jobs.lever.co/hsag/2937f26a-3e66-4d42-ba61-c26e5b52f488) | Remote |  | 2026-12-16 |  |
 | TooJay’s Deli • Bakery • Restaurant | [Assistant Restaurantt Manager](https://job-boards.greenhouse.io/toojaysdeli/jobs/4054949008) | Coral Springs, Florida, United States |  | 2026-12-16 |  |
 | Compass Health Network | [Customer Relations Specialist](https://compasshealthnetwork.pinpointhq.com/en/postings/d4ddacd0-0c3d-437b-bde6-1e92ad2aab52) | Warrensburg, Missouri |  | 2026-12-16 |  |
 | Compass Health Network | [Customer Relations Specialist](https://compasshealthnetwork.pinpointhq.com/en/postings/e17da662-5c30-4bcd-872b-271ba5330680) | Troy, Missouri |  | 2026-12-16 |  |
@@ -238,11 +294,11 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Verizon | [Retail Sales Associate Spanish Bilingual](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/6515-W-Loop-1604-N-San-Antonio-Texas/Retail-Sales-Associate-Spanish-Bilingual_R-1104935) | 6515 W Loop 1604 N, San Antonio, Texas | $16 to $21/hour | 2026-12-15 |  |
 | Verizon | [Retail Sales Associate](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/7203-I-40-W-Amarillo-Texas/Retail-Sales-Associate_R-1104923-1) | 7203 I-40 W, Amarillo, Texas | $16 to $21/hour | 2026-12-15 |  |
 | Verizon | [Retail Sales Associate](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/10227-Patriot-Hwy-Fredericksburg-Virginia/Retail-Sales-Associate_R-1104928-1) | 10227 Patriot Hwy, Fredericksburg, Virginia | $16 to $21/hour | 2026-12-15 |  |
-| Accenture Federal Services | [Workplace Operations Representative Analyst](https://boards.greenhouse.io/accenturefederalservices/jobs/4736412006?gh_jid=4736412006) | Arlington, VA |  | 2026-12-15 |  |
+| Accenture Federal Services | [Workplace Operations Representative Analyst](https://boards.greenhouse.io/accenturefederalservices/jobs/4736412006?gh_jid=4736412006) | Arlington, VA |  | 2026-12-15 | defense-linked |
 | Activate Games | [Game Facilitator](https://activategames.bamboohr.com/careers/974) | Pembroke Pines, Florida, United States |  | 2026-12-15 |  |
 | Activate Games | [Game Facilitator](https://activategames.bamboohr.com/careers/975) | Dublin, California, United States |  | 2026-12-15 |  |
 | AECOM | [Project Controls Analyst I](https://jobs.smartrecruiters.com/AECOM2/744000166957620-project-controls-analyst-i) | San Diego, CA, us |  | 2026-12-15 | US citizens/persons only |
-| Agile Defense | [Help Desk Associate](https://jobs.lever.co/agile-defense/c0d39f97-7500-4062-b3f6-d822e60cf8f5) | Montgomery, AL |  | 2026-12-15 | US citizens/persons only, clearance |
+| Agile Defense | [Help Desk Associate](https://jobs.lever.co/agile-defense/c0d39f97-7500-4062-b3f6-d822e60cf8f5) | Montgomery, AL |  | 2026-12-15 | defense-linked, US citizens/persons only, clearance |
 | Angi | [Business Development Associate](https://jobs.ashbyhq.com/angi/7f3f76dd-260a-4221-b5e0-886e9a26d5b9) | Remote - United States | $45,000 to $75,000 | 2026-12-15 |  |
 | Appian Corporation | [Consultant (Technical, Top Secret Clearance)](https://job-boards.greenhouse.io/appian/jobs/8486331) | Huntsville, Alabama |  | 2026-12-15 | clearance |
 | Avery Dennison | [Kitting Associate, 2nd Shift, 3:00pm - 1:30am, Tue - Fri](https://jobs.smartrecruiters.com/AveryDennison/744000167005315-kitting-associate-2nd-shift-3-00pm-1-30am-tue-fri) | La Vergne, TN, us |  | 2026-12-15 |  |
@@ -598,7 +654,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SAP | [Industry Transformation Advisor - SAP Next Gen - Academy for Services & Adoption - USA (Hybrid)](https://jobs.sap.com/en/jobs/744000166677310/industry-transformation-advisor-sap-next-gen-academy-for-services-adoption-usa-hybrid/) | Chicago, Illinois, US (hybrid) |  | 2026-12-12 | no visa sponsorship |
 | SAP | [Industry Transformation Advisor - SAP Next Gen - Academy for Services & Adoption - USA (Hybrid)](https://jobs.sap.com/en/jobs/744000166677979/industry-transformation-advisor-sap-next-gen-academy-for-services-adoption-usa-hybrid/) | Palo Alto, California, US (hybrid) |  | 2026-12-12 | no visa sponsorship |
 | Silverado | [Full Time Maintenance Assistant](https://job-boards.greenhouse.io/silverado/jobs/5324032007) | Salt Lake City, Utah | $20 to $24/hour | 2026-12-12 |  |
-| Skydio | [Recruiting Coordinator (Junior Recruiter Track)](https://jobs.ashbyhq.com/skydio/547038e0-b191-4972-8766-f1fd176cd0d6) | San Mateo, California, United States | $80,000 to $110,000 | 2026-12-12 |  |
+| Skydio | [Recruiting Coordinator (Junior Recruiter Track)](https://jobs.ashbyhq.com/skydio/547038e0-b191-4972-8766-f1fd176cd0d6) | San Mateo, California, United States | $80,000 to $110,000 | 2026-12-12 | defense-linked |
 | [solidcore] | [Head Coach & Community Manager - Dedham, MA](https://jobs.lever.co/solidcore/a2f58296-8eee-44b8-9101-c38a0bbf4038) | Dedham, Massachusetts | $70,000 to $74,500 | 2026-12-12 |  |
 | [solidcore] | [Head Coach & Community Manager - Shadyside, PA](https://jobs.lever.co/solidcore/c9eaa553-2af3-4825-a2f2-8197330a6d97) | Pittsburgh, Pennsylvania | $59,134 to $65,786 | 2026-12-12 |  |
 | [solidcore] | [Head Coach & Community Manager - Shrewsbury, NJ](https://jobs.lever.co/solidcore/89fa024b-100e-48ea-ad14-854fb44e7066) | Shrewsbury, New Jersey | $68,004 to $75,654 | 2026-12-12 |  |
@@ -700,59 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Citizens | [Citizens Teller - Part Time](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/50868) | NH, United States | $20.67 to $25.48/hour | 2026-12-11 |  |
 | CommonSpirit Health (St. Luke's Health) | [Referrals Coordinator](https://www.commonspirit.careers/job/bonney-lake/referrals-coordinator/35300/104450887824) | BONNEY LAKE, WA |  | 2026-12-11 | clearance |
 | CommonSpirit Health (St. Luke's Health) | [Security Officer](https://www.commonspirit.careers/job/glendale/security-officer/35300/104436199760) | GLENDALE, AZ |  | 2026-12-11 |  |
-| CommonSpirit Health (St. Luke's Health) | [Care Assistant](https://www.commonspirit.careers/job/sacramento/care-assistant/35300/104446502064) | SACRAMENTO, CA |  | 2026-12-11 |  |
-| Commure | [Recruiting Coordinator](https://jobs.ashbyhq.com/Commure/1471c8b0-390b-4467-8183-820c97f5081a) | Boston, MA |  | 2026-12-11 |  |
-| Connections Health Solutions | [Case Manager (Part Time, .4 Nights)](https://job-boards.greenhouse.io/connectionshealthsolutions/jobs/4547156009) | San Francisco, California, United States |  | 2026-12-11 |  |
-| Cornerstone Building Brands | [Production Control Coordinator](https://jobs.smartrecruiters.com/CornerstoneBuildingBrandsCareers/3743990017376146-production-control-coordinator) | Ballinger, TX, us |  | 2026-12-11 |  |
-| Correlation One | [Teaching Assistant: Foundational Digital Skills (Somali speaking)](https://job-boards.greenhouse.io/correlationone/jobs/6288357004) | Remote |  | 2026-12-11 |  |
-| Cotulla Education | [Career Services Coordinator](https://job-boards.greenhouse.io/cotullaeducation/jobs/5507634008) | Hasbrouck Heights, NJ | $24 to $32/hour | 2026-12-11 |  |
-| Crossroads Inc | [Case Manager](https://crossroadsinc.bamboohr.com/careers/1073) | Phoenix, Arizona, United States |  | 2026-12-11 | clearance |
-| DABS, Inc. | [Direct Support Professional](https://jobs.lever.co/dabsinc/eb29927a-1389-47e2-b58f-7c44d01f16f0) | San Mateo County, CA | $17 to $25/hour | 2026-12-11 |  |
-| Datadog | [Front Desk Associate](https://careers.datadoghq.com/detail/8471144/?gh_jid=8471144) | Denver, Colorado, USA | $44,000 to $58,000 | 2026-12-11 |  |
-| Destination | [Entry Level / Hospitality Support Coordinator / Online](https://jobs.lever.co/destinationknot/18d1ce28-5827-455b-953d-82f976582ee7) | California (remote) |  | 2026-12-11 |  |
-| Destination | [Entry Level / Hotel Reservations Coordinator / Online](https://jobs.lever.co/destinationknot/c1fc319f-8786-411b-84bf-482086b8234e) | Boston, Massachusetts |  | 2026-12-11 |  |
-| Destination | [Entry Level / Online Scheduling Coordinator](https://jobs.lever.co/destinationknot/7e44d979-6b50-428e-8739-7e0c7e539fc6) | New York (remote) |  | 2026-12-11 |  |
-| Destination | [Entry Level / Remote - Travel Itinerary Coordinator](https://jobs.lever.co/destinationknot/bddac7a5-b872-45be-8e37-b0d9a1654199) | Houston, Texas (remote) |  | 2026-12-11 |  |
-| Destination | [Entry Level / Work From Home- Hotel Coordinator](https://jobs.lever.co/destinationknot/5b26dca7-9012-4e19-bbe8-2fd373f033e4) | Baltimore, Maryland (remote) |  | 2026-12-11 |  |
-| Destination | [Entry Level Online Scheduling Coordinator](https://jobs.lever.co/destinationknot/c50dc006-44d6-403b-93aa-a136c4929f04) | Utah (remote) |  | 2026-12-11 |  |
-| Destination | [Entry Level Remote - Trip Planning Coordinator](https://jobs.lever.co/destinationknot/80feddbc-06c1-4b12-952c-5f3ece2e44c0) | Indiana (remote) |  | 2026-12-11 |  |
-| Destination | [Entry-Level Hospitality Support Coordinator](https://jobs.lever.co/destinationknot/b8e08adb-b47e-4bff-90ba-9cb321c3fd82) | Houston, Texas (remote) |  | 2026-12-11 |  |
-| Destination | [Entry-Level Travel Booking Assistant / Remote](https://jobs.lever.co/destinationknot/a6b1fb9e-2294-4095-a209-303612053e4e) | Baltimore, Maryland (remote) |  | 2026-12-11 |  |
-| Destination | [Online - Hotel Coordinator-Entry Level](https://jobs.lever.co/destinationknot/27787430-43e4-49d5-a722-3d27a15630b1) | Maryland (remote) |  | 2026-12-11 |  |
-| Destination | [Online - Hotel Coordinator-Entry Level](https://jobs.lever.co/destinationknot/e3d98814-433d-484c-8c4f-3efd47d6ee5a) | New York (remote) |  | 2026-12-11 |  |
-| Destination | [Online - Hotel Customer Service Coordinator - Entry Level](https://jobs.lever.co/destinationknot/5e3ff83e-f01a-4fba-9e0e-663e4743e950) | Maryland |  | 2026-12-11 |  |
-| Destination | [Online - Reservations Coordinator - Entry-Level](https://jobs.lever.co/destinationknot/d535a887-fe69-4b04-a720-c1210fa17be1) | Indiana (remote) |  | 2026-12-11 |  |
-| Destination | [Online - Reservations Coordinator - Entry-Level](https://jobs.lever.co/destinationknot/fe292f70-a53c-42a9-900f-02d2b831721f) | California (remote) |  | 2026-12-11 |  |
-| Destination | [Online - Trip Planning Support Advisor- Entry Level](https://jobs.lever.co/destinationknot/ae157d72-af01-46a8-b910-975a5c4d4e1b) | New York (remote) |  | 2026-12-11 |  |
-| Destination | [Online / Resort Coordinator / Entry Level](https://jobs.lever.co/destinationknot/358ea9c7-7d89-4ebb-9fc3-b13ebacf907c) | Los Angeles, California (remote) |  | 2026-12-11 |  |
-| Destination | [Online / Entry Level / Hospitality Support Coordinator](https://jobs.lever.co/destinationknot/827f0018-5209-4fa8-800e-073e042a423c) | Chicago, Illinois (remote) |  | 2026-12-11 |  |
-| Destination | [Online / Entry Level / Hospitality Support Coordinator](https://jobs.lever.co/destinationknot/b2b3fd50-7e9a-407d-9190-5d2ecd8772bc) | Arizona (remote) |  | 2026-12-11 |  |
-| Destination | [Online / Itinerary Coordinator / Entry-Level](https://jobs.lever.co/destinationknot/0fa667dd-819b-4320-96ec-31177850596e) | Maryland (remote) |  | 2026-12-11 |  |
-| Destination | [Online / Vacation Planning Assistant / Entry-Level](https://jobs.lever.co/destinationknot/872578f0-0d30-4c8a-b12c-5a05aacb210e) | New York (remote) |  | 2026-12-11 |  |
-| Destination | [Online / Vacation Planning Coordinator / Entry Level](https://jobs.lever.co/destinationknot/2bb16937-ae32-4155-abb6-03773973abd0) | Baltimore, Maryland |  | 2026-12-11 |  |
-| Destination | [Online Luxury Travel Coordinator - Entry Level](https://jobs.lever.co/destinationknot/6cbc9c4d-f2f3-417d-a46a-1b9fe07b457d) | Denver, Colorado |  | 2026-12-11 |  |
-| Destination | [Online Travel Consultant / Entry Level](https://jobs.lever.co/destinationknot/cb559eb7-6900-461b-b7c8-0625ad47bf25) | Dallas, Texas |  | 2026-12-11 |  |
-| Destination | [Remote - Itinerary Coordinator - Entry Level](https://jobs.lever.co/destinationknot/3d1ac5fa-d37c-495a-98f8-f602e2e5e7ad) | Atlanta, Georgia (remote) |  | 2026-12-11 |  |
-| Destination | [Remote / Client Service Travel Coordinator / Entry Level](https://jobs.lever.co/destinationknot/45501e1b-9fba-44c3-b32d-99c292e50332) | Georgia (remote) |  | 2026-12-11 |  |
-| Destination | [Remote / Online Booking Coordinator / Entry Level](https://jobs.lever.co/destinationknot/5459a375-1699-479a-af59-73c495c5a646) | Houston, Texas (remote) |  | 2026-12-11 |  |
-| Destination | [Remote / Resort Coordinator – Entry-Level](https://jobs.lever.co/destinationknot/8e6dc6d3-e730-4627-a827-9601c8b1ac08) | Texas (remote) |  | 2026-12-11 |  |
-| Destination | [Remote / Sports & Events Coordinator / Entry-Level](https://jobs.lever.co/destinationknot/496fd01d-85a4-4e1c-adbf-e6991e5d4483) | Georgia (remote) |  | 2026-12-11 |  |
-| Destination | [Remote / Travel Scheduling Assistant / Entry-Level](https://jobs.lever.co/destinationknot/34bac5dc-fdd3-4538-ac73-c7ad1f67e041) | Chicago, Illinois (remote) |  | 2026-12-11 |  |
-| Destination | [Remote / Travel Scheduling Coordinator / Entry-Level](https://jobs.lever.co/destinationknot/0c67a10d-af2d-4d8b-bbf5-ab6196e7bd0e) | New York (remote) |  | 2026-12-11 |  |
-| Destination | [Remote / Vacation Planning Coordinator / Entry Level](https://jobs.lever.co/destinationknot/deaf3148-8a34-4a4b-9023-ad073101e6b9) | Seattle, Washington (remote) |  | 2026-12-11 |  |
-| Destination | [Remote / Vacation Planning Coordinator / Entry Level](https://jobs.lever.co/destinationknot/fd735be0-7418-4b36-81c8-98f34d315991) | New York (remote) |  | 2026-12-11 |  |
-| Destination | [Remote Client & Booking Coordinator / Entry-Level](https://jobs.lever.co/destinationknot/cf604662-2281-4d49-af2b-d7ad3f14c80d) | Dallas, Texas (remote) |  | 2026-12-11 |  |
-| Destination | [Remote Entry Level Sports Travel & Event Coordinator](https://jobs.lever.co/destinationknot/9d0a3024-bcc5-4172-b249-36889302e2df) | California (remote) |  | 2026-12-11 |  |
-| Destination | [Remote Entry Level Sports Travel & Event Coordinator](https://jobs.lever.co/destinationknot/b2b37c67-5a63-404d-95ce-d14cdf2c2dfc) | Kansas (remote) |  | 2026-12-11 |  |
-| Destination | [Remote Events Coordinator – Entry Level](https://jobs.lever.co/destinationknot/72a0955f-bcb0-448f-9a64-90693311e1d2) | California (remote) |  | 2026-12-11 |  |
-| Destination | [Remote Itinerary & Booking Coordinator / Entry Level](https://jobs.lever.co/destinationknot/64a95c08-e187-4ace-a389-0bb85d36b568) | Florida (remote) |  | 2026-12-11 |  |
-| Destination | [Remote Travel - Appointment Coordinator - Entry-Level](https://jobs.lever.co/destinationknot/fbdb776e-7900-4699-a31b-f6501ebc3e7c) | Dallas, Texas (remote) |  | 2026-12-11 |  |
-| Destination | [Remote Travel Coordinator - Entry Level](https://jobs.lever.co/destinationknot/2267a306-3399-4c22-896d-bdefe670dccc) | Detroit, Michigan (remote) |  | 2026-12-11 |  |
-| Destination | [Remote Vacation Coordinator / Entry Level](https://jobs.lever.co/destinationknot/3a794aed-9eab-4378-be36-f2effd9d7352) | Texas (remote) |  | 2026-12-11 |  |
-| Destination | [Remote Vacation Coordinator / Entry Level](https://jobs.lever.co/destinationknot/72697e76-6cc2-4739-b34f-879587e25144) | New York (remote) |  | 2026-12-11 |  |
-| Destination | [Travel Planning Specialist (Remote) - Entry Level](https://jobs.lever.co/destinationknot/38f03963-d08a-454e-8cdd-6062b8e49d5d) | Atlanta, Georgia (remote) |  | 2026-12-11 |  |
-| Dexterra | [General Maintenance Technician - Rotational Schedule](https://jobs.smartrecruiters.com/Dexterra/744000166510122-general-maintenance-technician-rotational-schedule) | Austin, TX, us |  | 2026-12-11 |  |
-| Dexterra | [General Maintenance Technician - Rotational Schedule](https://jobs.smartrecruiters.com/Dexterra/744000166511149-general-maintenance-technician-rotational-schedule) | Midland, TX, us |  | 2026-12-11 |  |
-| Dexterra | [General Maintenance Technician - Rotational Schedule](https://jobs.smartrecruiters.com/Dexterra/744000166509950-general-maintenance-technician-rotational-schedule) | Fort Worth, TX, us |  | 2026-12-11 |  |
-| Dexterra | [General Maintenance Technician - Rotational Schedule](https://jobs.smartrecruiters.com/Dexterra/744000166510335-general-maintenance-technician-rotational-schedule) | Dallas, TX, us |  | 2026-12-11 |  |
-| Dexterra | [Housekeeper - Rotational Schedule](https://jobs.smartrecruiters.com/Dexterra/744000166492709-housekeeper-rotational-schedule) | Fort Worth, TX, us |  | 2026-12-11 |  |

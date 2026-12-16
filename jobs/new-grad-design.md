@@ -1,17 +1,18 @@
 # New grad and entry level: Design and creative
 
-187 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+188 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
-Flags come from the posting text and can be wrong. Check the posting before you apply.
+Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
 | American Giant | [Junior Graphic Designer](https://americangiant.bamboohr.com/careers/87) | Brooklyn, New York, United States | $55,000 to $65,000 | 2026-12-16 |  |
 | Target | [UX Designer - Search & Recommendations](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/UX-Designer---Search---Recommendations_R0000475220-1) | 1000 Nicollet Mall, Minneapolis,MN 55403-2542 | $75,400 to $135,700 | 2026-12-16 |  |
+| MIT Lincoln Laboratory | [UX/Human Factors Engineer](https://careers.ll.mit.edu/job/Lexington-UXHuman-Factors-Engineer-MA-02420/1448357300/) | Lexington, MA, US | $92,000 to $128,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | Konrad | [UI/UX Designer](https://www.konrad.com/careers/job/8234873003?gh_jid=8234873003) | New York | $80,000 to $100,000 | 2026-12-15 |  |
 | Small Potato Trucking | [UX: CDL-A Night Shift Driver – No-Touch Regional Freight](https://small-potato-trucking.breezy.hr/p/6e05ba2ce27a-ux-cdl-a-night-shift-driver-no-touch-regional-freight) | Chesterfield, MO | $1,400/week | 2026-12-15 |  |
 | Smithsonian Institution | [Visual Information Specialist (Graphic Design), IS-1084-11](https://trustcareers.si.edu/en/postings/b7881ab9-aff8-4e6a-b3cc-f6791b9da93c) | Washington, DC |  | 2026-12-15 |  |
-| Clera | [Founding Product Designer](https://jobs.ashbyhq.com/Clera/a0889d9c-79da-4ac1-b8bd-28c93d6284e3) | San Francisco | $150,000 to $250,000 | 2026-12-14 |  |
+| Clera | [Founding Product Designer](https://jobs.ashbyhq.com/Clera/a0889d9c-79da-4ac1-b8bd-28c93d6284e3) | San Francisco | $150,000 to $250,000 | 2026-12-14 | visa sponsorship possible |
 | Target | [UX Designer - Guest](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/UX-Designer---Guest_R0000481680) | 1000 Nicollet Mall, Minneapolis,MN 55403-2542 | $75,400 to $135,700 | 2026-12-12 |  |
 | UTHealth Houston | [Data Visualization Specialist I in Information Technology](https://careers.uth.tmc.edu/us/en/job/260002KM) | Texas Medical Center-Houston, Texas, United States (hybrid) |  | 2026-12-11 |  |
 | Abramson Labor Group | [Law and Motion Attorney](https://jobs.smartrecruiters.com/AbramsonLaborGroup/3743990017383076-law-and-motion-attorney) | Burbank, CA, us | $110,000 to $130,000 | 2026-12-11 |  |
@@ -144,8 +145,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | PMG | [Graduate Leadership Program - Junior Designer](https://job-boards.greenhouse.io/pmg/jobs/8594731002) | Dallas, Texas |  | 2026-11-04 |  |
 | TEGNA Inc. | [News Producer](https://boards.greenhouse.io/tegnainc/jobs/5187933007?gh_jid=5187933007) | KHOU-TV Houston |  | 2026-11-04 |  |
 | SWA Group | [Entry-Level Landscape Designer (1-3 years)](https://swa-group.breezy.hr/p/6da9365001fb-entry-level-landscape-designer-1-3-years) | Sausalito, CA |  | 2026-11-04 |  |
-| OpenArt AI | [Product UI/UX Designer - Junior Level](https://jobs.ashbyhq.com/openart/4cc44d51-f824-4d54-bbfa-25a1937bec2d) | San Francisco |  | 2026-11-04 |  |
-| Accenture Federal Services | [Data Visualization Specialist](https://boards.greenhouse.io/accenturefederalservices/jobs/4683855006?gh_jid=4683855006) | Suitland, MD |  | 2026-11-04 | clearance |
+| OpenArt AI | [Product UI/UX Designer - Junior Level](https://jobs.ashbyhq.com/openart/4cc44d51-f824-4d54-bbfa-25a1937bec2d) | San Francisco |  | 2026-11-04 | visa sponsorship possible |
+| Accenture Federal Services | [Data Visualization Specialist](https://boards.greenhouse.io/accenturefederalservices/jobs/4683855006?gh_jid=4683855006) | Suitland, MD |  | 2026-11-04 | defense-linked, clearance |
 | Liaison Technology Group | [Lighting Designer](https://liaisonhomes.bamboohr.com/careers/65) | Nashville, Tennessee, United States |  | 2026-11-04 |  |
 | EOS | [Tier 2 Audio Visual Field Technician](https://eosits.com/company/careers/?gh_jid=8532192002) | Hayward, California, United States | $32 to $41/hour | 2026-11-04 |  |
 | Cottingham & Butler | [Graphic Designer](https://boards.greenhouse.io/cottinghambutlerinsuranceservicesinc/jobs/5204048008?gh_jid=5204048008) | Dubuque, Iowa, United States |  | 2026-11-04 |  |
@@ -156,14 +157,14 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | SWA Group | [Entry-level Landscape Designer (1-2 years of experience)](https://swa-group.breezy.hr/p/d33352a30e9d-entry-level-landscape-designer-1-2-years-of-experience) | San Francisco, CA |  | 2026-11-04 |  |
 | McAdams | [Designer I](https://job-boards.greenhouse.io/mcadams/jobs/4702846007) | Raleigh, North Carolina, United States |  | 2026-11-04 |  |
 | Benesch | [Bridge Designer (EIT)](https://www.benesch.com/job-openings/4655359007?gh_jid=4655359007) | Fort Worth, TX |  | 2026-11-04 |  |
-| Palantir Technologies | [Product Designer, New Grad - US Government](https://jobs.lever.co/palantir/5f7a90e7-f927-47bf-90ed-52d17c58ae02) | New York, NY | $125,000 to $130,000 | 2026-11-04 | clearance |
+| Palantir Technologies | [Product Designer, New Grad - US Government](https://jobs.lever.co/palantir/5f7a90e7-f927-47bf-90ed-52d17c58ae02) | New York, NY | $125,000 to $130,000 | 2026-11-04 | defense-linked, clearance |
 | Jobs for Humanity | [Online Producers](https://jobs.smartrecruiters.com/JobsForHumanity/744000016284635-online-producers) | Boston, Massachusetts, us | $15 to $16/hour | 2026-11-04 |  |
-| Palantir Technologies | [Product Designer, New Grad - US Government](https://jobs.lever.co/palantir/32295454-6629-4f47-b11e-bbd7f5d41acb) | Palo Alto, CA | $125,000 to $130,000 | 2026-11-04 | clearance |
-| Palantir Technologies | [Product Designer, New Grad - US Government](https://jobs.lever.co/palantir/25378ba0-db78-4c70-8174-a05ce514fc65) | Washington, D.C. | $125,000 to $130,000 | 2026-11-04 | clearance |
+| Palantir Technologies | [Product Designer, New Grad - US Government](https://jobs.lever.co/palantir/32295454-6629-4f47-b11e-bbd7f5d41acb) | Palo Alto, CA | $125,000 to $130,000 | 2026-11-04 | defense-linked, clearance |
+| Palantir Technologies | [Product Designer, New Grad - US Government](https://jobs.lever.co/palantir/25378ba0-db78-4c70-8174-a05ce514fc65) | Washington, D.C. | $125,000 to $130,000 | 2026-11-04 | defense-linked, clearance |
 | Partisia Blockchain Applications | [Junior Graphic Designer](https://jobs.ashbyhq.com/partisiablockchain/a04edbc8-ac1c-486d-b807-35ede1cecba5) | Remote |  | 2026-11-04 |  |
 | Shockingly Different Leadership | [Contract Producer for Virtual Instructor-Led Learning (vILT) Workshops - VIRTUAL - Can be located anywhere](https://jobs.smartrecruiters.com/ShockinglyDifferentLeadership/743999713282700-contract-producer-for-virtual-instructor-led-learning-vilt-workshops-virtual-can-be-located-anywhere) | Atlanta, GA, us (remote) |  | 2026-11-04 |  |
 | Video Lab | [Freelance Videographer](https://jobs.smartrecruiters.com/VideoLab/743999665619450-freelance-videographer) | Los Angeles, CA, us |  | 2026-11-04 |  |
-| Palantir Technologies | [Product Designer, New Grad](https://jobs.lever.co/palantir/4c0fb3a1-8256-4d14-9a27-23727235752e) | New York, NY | $125,000 to $130,000 | 2026-11-04 |  |
+| Palantir Technologies | [Product Designer, New Grad](https://jobs.lever.co/palantir/4c0fb3a1-8256-4d14-9a27-23727235752e) | New York, NY | $125,000 to $130,000 | 2026-11-04 | defense-linked |
 | Collabera | [Jr. User Interface (UI) Designer](https://jobs.smartrecruiters.com/Collabera2/93414059-jr-user-interface-ui-designer) | New York, NY, us |  | 2026-11-04 |  |
 | Collabera | [Jr. User Interface (UI) Designer](https://jobs.smartrecruiters.com/Collabera2/85576567-jr-user-interface-ui-designer) | Phoenix, AZ, us |  | 2026-11-04 |  |
 | Collabera | [Jr. User Interface (UI) Designer](https://jobs.smartrecruiters.com/Collabera2/85576549-jr-user-interface-ui-designer) | New York, NY, us |  | 2026-11-04 |  |

@@ -196,6 +196,7 @@ def export(store, out, workers=4):
                 facts, excerpt = (json.loads(got[0]), got[1]) if got else ({}, "")
                 if facts:  # cheap title/place facts are recomputed every day, so rule changes need no full re-parse
                     facts.update(family=signals.family(r), states=signals.states(r.get("location")), level=signals.level(r, facts.get("years")))
+                facts.update(signals.access(r, facts))
                 co = zlib.compressobj(9, zlib.DEFLATED, -15, 9, zlib.Z_DEFAULT_STRATEGY, zdict)
                 blob = co.compress(excerpt.encode()) + co.flush()
                 exf.write(blob)
@@ -232,6 +233,12 @@ def export(store, out, workers=4):
 # --- lists -----------------------------------------------------------------------------------------------------------
 
 LISTS = [  # (file, title, blurb, predicate)
+    ("international-students", "International students and practical training",
+     "Postings explicitly welcoming international students, CPT or OPT. Check dates, degree requirements and future sponsorship separately.",
+     lambda r: bool(r.get("student_work"))),
+    ("sponsorship", "Early careers with possible visa sponsorship",
+     "Internships, entry-level and new grad roles with positive sponsorship language. Confirm terms with the employer.",
+     lambda r: bool(r.get("visa_sponsorship")) and r.get("level") in ("intern", "entry", "new-grad")),
     ("internships", "Internships and co-ops", "Every open internship, co-op and apprenticeship in the data, newest first.",
      lambda r: r.get("level") == "intern"),
     ("new-grad", "New grad and entry level", "New grad programs, rotational programs and entry-level roles (titled junior, associate, "
@@ -248,7 +255,7 @@ def _cell(s):
 
 
 def _md_row(r):
-    flags = []
+    flags = signals.access_labels(r)
     if r.get("no_sponsor"):
         flags.append("no visa sponsorship")
     if r.get("citizen"):
@@ -299,7 +306,7 @@ def lists(out, repo=REPO):
             body = [f"# {title}: {signals.FAMILY_LABELS[fam]}", "",
                     f"{len(rs):,} open, newest first (by the date the scraper first saw them), updated {meta['date']}."
                     + (f" Showing the newest {PER_FILE}; the rest are in the dataset (see the [README](../README.md))." if len(rs) > PER_FILE else ""),
-                    "", "Flags come from the posting text and can be wrong. Check the posting before you apply.", "",
+                    "", "Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.", "",
                     "| Company | Role | Location | Pay | First seen | Flags |", "|---|---|---|---|---|---|"]
             body += [_md_row(r) for r in rs[:PER_FILE]]
             with open(os.path.join(jobs_dir, page), "w") as f:

@@ -1,8 +1,8 @@
 # New grad and entry level: HR, legal and policy
 
-584 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+587 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
-Flags come from the posting text and can be wrong. Check the posting before you apply.
+Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
@@ -20,7 +20,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | WM (Waste Management) | [Swing, Driver- Benefits Day One](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357193) | West Sunbury, PA, United States |  | 2026-12-16 |  |
 | WM (Waste Management) | [CDL Truck Driver - Commercial - Benefits Day ONE and More!](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357234) | Little Rock, AR, United States | $25.50/hour | 2026-12-16 |  |
 | WM (Waste Management) | [CDL Truck Driver - Roll Off - Benefits Day ONE!](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357238) | South Bend, IN, United States | $25/hour | 2026-12-16 |  |
+| Mechanical Licensing Collective | [Talent Specialist](https://job-boards.greenhouse.io/mechanicallicensingcollective/jobs/8235007003) | Nashville, Tennessee, United States |  | 2026-12-16 |  |
 | OOS Management Corp. | [Entry Level Remote BCBA, Virginia: $55-$70/hr, New BCBAs Welcome](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4555423009) | Remote, Virginia; Virginia (Hybrid) | $55 to $70/hour | 2026-12-16 |  |
+| CAMS | [Human Resources Generalist](https://jobs.lever.co/camstex/57d409c4-5b8c-4e3d-a869-63b20dcac838) | Houston, Texas |  | 2026-12-16 |  |
+| Sela AI | [Founding Recruiter](https://jobs.ashbyhq.com/sela/f61c4f4f-d58b-4382-bc16-297df1d5f7a1) | San Francisco, CA |  | 2026-12-16 |  |
 | Plata Card | [Test](https://plata.careers/vacancy/details?id=5183985008&gh_jid=5183985008) | Worldwide |  | 2026-12-16 |  |
 | Koley Jessen P.C., L.L.O | [Employment & Benefits Attorney (1-4 Years)](https://job-boards.greenhouse.io/koleyjessen/jobs/4908531008) | Omaha, Nebraska, United States |  | 2026-12-16 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/1b0dbd7b-be1a-46cd-aba4-3361c148f507) | Green River, Wyoming (remote) |  | 2026-12-15 |  |
@@ -42,7 +45,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | WM (Waste Management) | [CDL Truck Driver - Roll Off - Benefits Day ONE!](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357192) | Russellville, AR, United States | $21/hour | 2026-12-15 |  |
 | WM (Waste Management) | [CDL Truck Driver - Commercial - Benefits day ONE!](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357191) | Indian Trail, NC, United States | $26/hour | 2026-12-15 |  |
 | MAU | [Talent Acquisition Specialist](https://mau.bamboohr.com/careers/2167) | Richmond, Virginia, United States |  | 2026-12-15 |  |
-| Allegiant | [Records and Qualifications Specialist I](https://jobs.lever.co/allegiantair/1ef524e5-3904-4e8a-ae3b-21d2ccf3ed87) | Las Vegas, NV |  | 2026-12-15 |  |
+| Allegiant | [Records and Qualifications Specialist I](https://jobs.lever.co/allegiantair/1ef524e5-3904-4e8a-ae3b-21d2ccf3ed87) | Las Vegas, NV |  | 2026-12-15 | no visa sponsorship |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/83325cb3-4dd5-4f90-bbd0-698fb6e1b1cf) | Brookside, Delaware (remote) |  | 2026-12-14 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/bb541264-51bb-4e78-a3fc-4d43b4d0f3af) | Alamogordo, New Mexico (remote) |  | 2026-12-14 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/4bf7406e-38b9-4c3d-bea9-1482c86d02de) | Salem, Oregon (remote) |  | 2026-12-13 |  |
@@ -492,10 +495,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Morgan & Morgan, P.A. | [Doc Review Attorney](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/5987548004) | South Dakota, USA (remote) |  | 2026-11-04 |  |
 | The United Firm / La Liga Defensora, APC | [Immigration Attorney](https://job-boards.greenhouse.io/unitedfirm/jobs/8527590002) | San Jose, CA | $90,000 to $120,000 | 2026-11-04 |  |
 | The United Firm / La Liga Defensora, APC | [Immigration Attorney](https://job-boards.greenhouse.io/unitedfirm/jobs/8527589002) | Los Angeles, CA | $80,000 to $120,000 | 2026-11-04 |  |
-| True Anomaly | [Technical Sourcer (Temp to Hire)](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5121969007) | Denver, CO or Long Beach, CA | $33 to $40/hour | 2026-11-04 | US citizens/persons only |
+| True Anomaly | [Technical Sourcer (Temp to Hire)](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5121969007) | Denver, CO or Long Beach, CA | $33 to $40/hour | 2026-11-04 | defense-linked, US citizens/persons only |
 | Eye Care Partners | [Optician - 1st shift, full benefits](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8518762002) | Holland, MI |  | 2026-11-04 |  |
 | Kalamazoo Defender | [Law Clerk](https://kaldef.bamboohr.com/careers/26) | Kalamazoo, Michigan, United States | $79,561 | 2026-11-04 |  |
-| MORSE Corp | [Technical Recruiter](https://boards.greenhouse.io/morsecorp/jobs/7703199003?gh_jid=7703199003) | Cambridge, MA, Arlington, VA | $70,000 to $120,000 | 2026-11-04 | US citizens/persons only |
+| MORSE Corp | [Technical Recruiter](https://boards.greenhouse.io/morsecorp/jobs/7703199003?gh_jid=7703199003) | Cambridge, MA, Arlington, VA | $70,000 to $120,000 | 2026-11-04 | defense-linked, US citizens/persons only |
 | Abramson Labor Group | [Resolution Paralegal, Workers' Compensation (On-Site)](https://jobs.smartrecruiters.com/AbramsonLaborGroup/3743990012542236-resolution-paralegal-workers-compensation-on-site-) | Burbank, CA, us | $65,000 to $80,000 | 2026-11-04 |  |
 | The United Firm / La Liga Defensora, APC | [Immigration Attorney - EOIR](https://job-boards.greenhouse.io/unitedfirm/jobs/8464994002) | San Jose, CA | $75,000 to $115,000 | 2026-11-04 |  |
 | The United Firm / La Liga Defensora, APC | [Immigration Attorney - EOIR](https://job-boards.greenhouse.io/unitedfirm/jobs/8465033002) | Phoenix, AZ |  | 2026-11-04 |  |
@@ -525,8 +528,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | ProSidian Consulting, LLC | [Human Resources and Management Services Specialist (Contract Contingent - Location Negotiable)](https://jobs.smartrecruiters.com/prosidianconsulting/93138820-human-resources-and-management-services-specialist-contract-contingent-location-negotiable-) | Washington, DC, us |  | 2026-11-04 |  |
 | Collabera | [Paralegal](https://jobs.smartrecruiters.com/Collabera2/88318505-paralegal) | Rochester, NY, us |  | 2026-11-04 |  |
 | Cotton | [Contracts Specialist I](https://cottonholdings.pinpointhq.com/en/postings/f6f9d945-ca84-468a-9dbd-b7e9163170c0) | Houston, Texas |  | 2026-11-04 |  |
-| Palantir Technologies | [Talent Strategist](https://jobs.lever.co/palantir/ef824a5d-0932-4f96-9347-2e66cd5a7b83) | Washington, D.C. | $90,000 to $120,000 | 2026-11-04 |  |
-| Palantir Technologies | [Talent Strategist](https://jobs.lever.co/palantir/fef637bd-60f6-4603-b749-14e609c473a5) | New York, NY | $90,000 to $120,000 | 2026-11-04 |  |
+| Palantir Technologies | [Talent Strategist](https://jobs.lever.co/palantir/ef824a5d-0932-4f96-9347-2e66cd5a7b83) | Washington, D.C. | $90,000 to $120,000 | 2026-11-04 | defense-linked |
+| Palantir Technologies | [Talent Strategist](https://jobs.lever.co/palantir/fef637bd-60f6-4603-b749-14e609c473a5) | New York, NY | $90,000 to $120,000 | 2026-11-04 | defense-linked |
 | Honda | [Environmental Compliance & Sustainability Specialist](https://careers.honda.com/us/en/job/13173) | Marysville, Ohio, United States |  | 2026-10-29 |  |
 | Republic Services | [Compliance and Reporting Specialist (California Remote)](https://jobs.republicservices.com/us/en/job/R-187378) | Anaheim, California, United States of America (remote) | $20.35 to $28/hour | 2026-10-29 |  |
 | SpaceX | [Technical Recruiter, IT](https://boards.greenhouse.io/spacex/jobs/8922622002?gh_jid=8922622002) | Bastrop, TX |  | 2026-10-29 | US citizens/persons only |

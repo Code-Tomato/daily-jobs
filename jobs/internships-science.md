@@ -1,8 +1,8 @@
 # Internships and co-ops: Science and research
 
-148 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+155 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
-Flags come from the posting text and can be wrong. Check the posting before you apply.
+Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
@@ -10,6 +10,13 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Infleqtion | [Summer 2027 Quantum Physicist Intern](https://apply.workable.com/j/084601DB2C) · Summer 2027 | Madison, Wisconsin, United States | $25 to $35/hour | 2026-12-16 |  |
 | National Laboratory of the Rockies (NREL) | [Undergraduate/Graduate Intern (year-round) –Chemical Engineering/Biomass conversion/Catalytic upgrading/Organi](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergraduate-Graduate-Intern--year-round---Chemical-Engineering-Biomass-conversion-Catalytic-upgrading-Organic-Chemistry_R14725) | Golden, CO | $51,200 to $81,900 | 2026-12-16 |  |
 | National Laboratory of the Rockies (NREL) | [Post-Undergraduate Intern (Year-Round) Chemist](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Post-Undergraduate-Intern--Year-Round--Chemist_R14699) | Golden, CO | $39,600 to $63,400 | 2026-12-16 |  |
+| Johns Hopkins Applied Physics Laboratory | [2027 Internship - Neural Engineering](https://careers.jhuapl.edu/careers-home/jobs/61116) | Laurel, Maryland | $22.60 to $47.95/hour | 2026-12-16 | defense-linked, US citizens/persons only |
+| Johns Hopkins Applied Physics Laboratory | [2027 Internship - Biological Sciences](https://careers.jhuapl.edu/careers-home/jobs/60974) | Laurel, Maryland | $22.60 to $47.95/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Internship - Missile Defense Engineer/Scientist - Cross Domain Battle Management](https://careers.jhuapl.edu/careers-home/jobs/60507) | Laurel, Maryland | $22.60 to $47.95/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Astera Labs Early Career - North America 2027 | [Lab Strategy Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731583005) | San Jose, CA | $35 to $55/hour | 2026-12-16 |  |
+| Johns Hopkins Applied Physics Laboratory | [2027 Internship - Engineer/Physicist/Computer Scientist -Weapon Control](https://careers.jhuapl.edu/careers-home/jobs/59901) | Laurel, Maryland | $22.60 to $47.95/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Internship - Engineer/Analyst/ Scientist - C2 Resilience Sciences](https://careers.jhuapl.edu/careers-home/jobs/59832) | Laurel, Maryland | $22.60 to $47.95/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| MIT Lincoln Laboratory | [Summer Research Program Intern 2027, Biological and Chemical Technologies (Group 02-23)](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Biological-and-Chemical-Technologies-%28Group-02-23%29-MA-02420/1442387900/) · Summer 2027 | Lexington, MA, US | $25 to $43.50/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | Eurofins | [Laboratory Intern](https://jobs.smartrecruiters.com/Eurofins/744000167043184-laboratory-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
 | Eurofins | [Laboratory Intern](https://jobs.smartrecruiters.com/Eurofins/744000167044339-laboratory-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
 | Eurofins | [Chemistry Intern](https://jobs.smartrecruiters.com/Eurofins/744000167039619-chemistry-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
@@ -22,9 +29,9 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Eurofins | [Chemistry Method Development & Validation Intern](https://jobs.smartrecruiters.com/Eurofins/744000167013696-chemistry-method-development-validation-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
 | HP Hood | [Research & Development 2027 Summer Internship (Scientist Team)](https://job-boards.greenhouse.io/hoodhp/jobs/5506584008) · Summer 2027 | Wilmington, MA | $27/hour | 2026-12-15 |  |
 | Interlune | [Lunar Science Intern - Experimental Geochemistry](https://interlune.breezy.hr/p/c0c9eb50d79c-lunar-science-intern-experimental-geochemistry) | Houston, TX |  | 2026-12-15 |  |
-| LLNL | [Biosciences and Biotechnology Division Graduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017440726-biosciences-and-biotechnology-division-graduate-intern-summer-2027) · Summer 2027 | Livermore, CA, us |  | 2026-12-15 | clearance |
-| LLNL | [Biosciences and Biotechnology Division Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017440616-biosciences-and-biotechnology-division-undergraduate-intern-summer-2027) · Summer 2027 | Livermore, CA, us | $23.26 to $31.62/hour | 2026-12-15 | clearance |
-| LLNL | [Biosciences and Biotechnology Division Graduate Intern - Winter/Spring 2027](https://jobs.smartrecruiters.com/LLNL/3743990017440566-biosciences-and-biotechnology-division-graduate-intern-winter-spring-2027) · Spring 2027 | Livermore, CA, us |  | 2026-12-15 | clearance |
+| LLNL | [Biosciences and Biotechnology Division Graduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017440726-biosciences-and-biotechnology-division-graduate-intern-summer-2027) · Summer 2027 | Livermore, CA, us |  | 2026-12-15 | defense-linked, clearance |
+| LLNL | [Biosciences and Biotechnology Division Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017440616-biosciences-and-biotechnology-division-undergraduate-intern-summer-2027) · Summer 2027 | Livermore, CA, us | $23.26 to $31.62/hour | 2026-12-15 | defense-linked, clearance |
+| LLNL | [Biosciences and Biotechnology Division Graduate Intern - Winter/Spring 2027](https://jobs.smartrecruiters.com/LLNL/3743990017440566-biosciences-and-biotechnology-division-graduate-intern-winter-spring-2027) · Spring 2027 | Livermore, CA, us |  | 2026-12-15 | defense-linked, clearance |
 | General Proximity | [Research Associate Intern, Assay Development & Cell Biology](https://job-boards.greenhouse.io/generalproximity/jobs/6290542004) | San Francisco, CA | $30/hour | 2026-12-12 |  |
 | RE/SPEC Inc. | [Student Geology/Engineering Intern](https://jobs.smartrecruiters.com/RESPECInc/744000166718589-student-geology-engineering-intern) | Cheyenne, WY, us |  | 2026-12-12 |  |
 | Constellation Energy | [Summer 2027 Chemical Engineering Intern - Byron, IL](https://jobs.constellationenergy.com/careers-home/jobs/138592) · Summer 2027 | Byron, Illinois |  | 2026-12-11 |  |
@@ -54,7 +61,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Entegris | [Nanoparticle Research Associate Co-Op](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Aurora-IL/Nanoparticle-Research-Associate-Co-Op_REQ-14493) · Spring 2027 | Aurora, IL | $20 to $30/hour | 2026-11-24 |  |
 | Flagship Pioneering Co-Op Program | [Flagship Pioneering: Formulations Research Associate Co-Op](https://job-boards.greenhouse.io/fspco-op012325/jobs/8948210002) | Cambridge, MA USA | $25 to $35/hour | 2026-11-24 |  |
 | Cell Signaling Technology | [Lab Internship](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4730880006) | DANVERS, MA |  | 2026-11-24 | no visa sponsorship |
-| Capable Labs | [Chemistry Intern](https://jobs.ashbyhq.com/Capable/845ee46b-33f0-45fe-abcd-aee369f512b1) | San Francisco |  | 2026-11-21 |  |
+| Capable Labs | [Chemistry Intern](https://jobs.ashbyhq.com/Capable/845ee46b-33f0-45fe-abcd-aee369f512b1) | San Francisco |  | 2026-11-21 | visa sponsorship possible |
 | JPMorgan Chase | [2027 Applied Research Associate - Summer Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809359) · Summer | New York, NY, United States |  | 2026-11-21 |  |
 | NVIDIA | [Technical Marketing Engineering Intern, Digital Biology and Scientific Computing - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--Digital-Biology-and-Scientific-Computing---Summer-2027_JR2029793) · Summer 2027 | US, CA, Santa Clara |  | 2026-11-21 |  |
 | Amgen | [Grad Intern – Biophysical Assay Technology Development (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Grad-Intern---Biophysical-Assay-Technology-Development--Summer-2027-_R-261996) · Summer 2027 | US - California - South San Francisco | $35.34 to $41.20/hour | 2026-11-20 |  |
@@ -79,7 +86,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Panasonic North America | [Intern – Ranken Lab Technician](https://careers.na.panasonic.com/careers-home/jobs/52334) | Bridgeton, Missouri |  | 2026-11-10 |  |
 | EDP Biotech Corporation | [Biotech Lab Intern](https://jobs.smartrecruiters.com/EDPBiotechCorporation/743999666568830-biotech-lab-intern) | Knoxville, TN, us |  | 2026-11-09 |  |
 | Analog Devices | [Wet Lab Sensor Research Co-Op](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Wet-Lab-Sensor-Research-Co-Op_R268534-1) | US, MA, Boston | $22 to $41/hour | 2026-11-06 |  |
-| LLNL | [Center for Global Security Research (CGSR) Undergraduate Research Associate - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990016680716-center-for-global-security-research-cgsr-undergraduate-research-associate-summer-2027) · Summer 2027 | Livermore, CA, us (hybrid) | $23.26 to $31.62/hour | 2026-11-06 | clearance |
+| LLNL | [Center for Global Security Research (CGSR) Undergraduate Research Associate - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990016680716-center-for-global-security-research-cgsr-undergraduate-research-associate-summer-2027) · Summer 2027 | Livermore, CA, us (hybrid) | $23.26 to $31.62/hour | 2026-11-06 | defense-linked, clearance |
 | Amgen | [Undergrad Clinical Immunology Intern (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---Thousand-Oaks/Undergrad-Clinical-Immunology-Intern--Summer-2027-_R-259640) · Summer 2027 | US - California - Thousand Oaks |  | 2026-11-06 |  |
 | Veolia Environnement SA | [Chemist Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000159868969-chemist-intern) | New Philadelphia, OH, us | $20 to $25/hour | 2026-11-06 |  |
 | BLANKSLATE Partners | [Chemistry/Chemical Engineering Intern - Ionomr Innovations](https://apply.workable.com/j/43CFBEFFDB) | Boston, Massachusetts, United States | $23 to $27/hour | 2026-11-06 |  |

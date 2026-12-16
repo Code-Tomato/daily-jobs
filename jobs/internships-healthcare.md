@@ -1,8 +1,8 @@
 # Internships and co-ops: Healthcare
 
-3,184 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,188 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
-Flags come from the posting text and can be wrong. Check the posting before you apply.
+Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
@@ -17,6 +17,10 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Grace Health | [Medical Assistant - CCMA Apprenticeship Program](https://grace-health.breezy.hr/p/d399c583eafd-medical-assistant-ccma-apprenticeship-program) | Battle Creek, MI | $17/hour | 2026-12-16 |  |
 | Home Market Foods | [R&D Co-Op Food Technologist](https://job-boards.greenhouse.io/homemarketfoods/jobs/5327711007) | Norwood, MA | $25/hour | 2026-12-16 | no visa sponsorship |
 | TTUHSC | [Student Assistant - Graduate Medical Education](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5284&PageType=JobDetails&jobid=930417) | Lubbock, TX | $100,000 | 2026-12-16 |  |
+| Aevius Labs | [Research Intern, Applied Clinical Intelligence](https://jobs.ashbyhq.com/aevius/717a22c0-0e2b-4427-8928-0c580ab85968) | San Francisco Bay Area (remote) |  | 2026-12-16 |  |
+| Emerson Collective | [Summer Intern, Philanthropy: Global Health & Opportunity](https://jobs.lever.co/emersoncollective/d2f7f2b4-6d41-4da0-802a-b823c2f32c1c) · Summer | Palo Alto, CA | $25/hour | 2026-12-16 |  |
+| MIT Lincoln Laboratory | [Human Health and Performance Systems Co-op (January - August 2027) - Group 02-24](https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-%28January-August-2027%29-Group-02-24-MA-02420/1441842300/) | Lexington, MA, US | $23 to $32/hour | 2026-12-16 | defense-linked |
+| MIT Lincoln Laboratory | [Human Health and Performance Systems Co-op (June - December 2027) - Group 02-24](https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-%28June-December-2027%29-Group-02-24-MA-02420/1448624200/) | Lexington, MA, US | $25.50 to $43.50/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | Milliman | [Healthcare Policy Analyst – Intern (NYATL Health)](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=e9c83197-5ad7-4a34-93f9-c32ad55bbe13) | New York, NY, USA | $19 to $43/hour | 2026-12-15 |  |
 | UTHealth Houston | [Administrative Intern in Medical Writing](https://careers.uth.tmc.edu/us/en/job/260002OI) | Texas Medical Center-Houston, Texas, United States |  | 2026-12-15 |  |
 | Alliance Animal Health | [DVM Student Externship - Ocala Veterinary Hospital](https://jobs.smartrecruiters.com/AllianceAnimalHealth/744000166999545-dvm-student-externship-ocala-veterinary-hospital) | Ocala, FL, us |  | 2026-12-15 |  |
@@ -752,7 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105934) | 4656 EXCELSIOR BLVD., Saint Louis Park, Minnesota,United States | $30 to $42/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105716) | 2070 THUNDERING HERD RD, Barboursville, West Virginia,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105342) | 300 CLYDESDALE TRL, Medina, Minnesota,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105528) | 1744 SUBURBAN AVE, Saint Paul, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105354) | 8468 TAMARACK BAY, Woodbury, Minnesota,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105308) | 2150 EAGLE CREEK LN., Woodbury, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105546) | 1515 COUNTY ROAD B W, Roseville, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |

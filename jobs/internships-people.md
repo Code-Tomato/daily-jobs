@@ -1,8 +1,8 @@
 # Internships and co-ops: HR, legal and policy
 
-522 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+536 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
-Flags come from the posting text and can be wrong. Check the posting before you apply.
+Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
@@ -15,6 +15,20 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Jack Henry | [Security Compliance & Assurance Intern - Summer 2027](https://careers.jackhenry.com/job/springfield/security-compliance-and-assurance-intern-summer-2027/42859/104644802624) · Summer 2027 | Springfield, Missouri | $25/hour | 2026-12-16 | no visa sponsorship, US citizens/persons only |
 | Kiewit | [Field HR Intern - Kiewit Industrial District (Summer 2027)](https://kiewitcareers.kiewit.com/job/Abilene-Field-HR-Intern-Kiewit-Industrial-District-%28Summer-2027%29-TX-79601/1459001800/) · Summer 2027 | Abilene, TX, US |  | 2026-12-16 |  |
 | Law Offices of Sabrina Li | [Bilingual Legal Intern (Mandarin)](https://apply.workable.com/j/D4E8335717) | Santa Ana, California, United States |  | 2026-12-16 |  |
+| Emerson Collective | [Summer Intern, Chicago CRED: Policy](https://jobs.lever.co/emersoncollective/ec75d511-b085-4539-b61d-5ba65ecac1aa) · Summer | Chicago, IL | $25/hour | 2026-12-16 |  |
+| Emerson Collective | [Summer Intern, Immigration: Federal Policy](https://jobs.lever.co/emersoncollective/9f2336bb-b947-4027-a6a6-a30fe53adf27) · Summer | Washington, D.C. | $25/hour | 2026-12-16 |  |
+| Emerson Collective | [Summer Intern, Policy & Government Affairs: Climate and Energy](https://jobs.lever.co/emersoncollective/8d604cbf-9a73-42b8-ad5c-d5558809d260) · Summer | Washington, D.C. | $25/hour | 2026-12-16 |  |
+| Emerson Collective | [Summer Intern, Policy & Government Affairs: State and Federal Policy](https://jobs.lever.co/emersoncollective/73e59ff3-15bf-4e05-96ca-f94f3b71f347) · Summer | Washington, D.C. | $25/hour | 2026-12-16 |  |
+| EP Wealth Advisors | [HR Intern](https://jobs.lever.co/epwealth/34ddfd6f-b6d0-4295-8b16-c44b1c57e163) · Summer 2027 | Torrance CA | $25/hour | 2026-12-16 |  |
+| ISO New England, Inc Student Internships | [Student Intern - Market Analysis Tool](https://job-boards.greenhouse.io/studentinternships/jobs/4456528009) | Holyoke, Massachusetts, United States |  | 2026-12-16 | no visa sponsorship |
+| ISO New England, Inc Student Internships | [Student Internship - Interconnection Services & Resource Qualifications Intern](https://job-boards.greenhouse.io/studentinternships/jobs/4455635009) | Windsor, Connecticut, United States |  | 2026-12-16 | no visa sponsorship |
+| ISO New England, Inc Student Internships | [Student Internship - Market Analysis Engineer](https://job-boards.greenhouse.io/studentinternships/jobs/4455620009) | Holyoke, Massachusetts, United States |  | 2026-12-16 | no visa sponsorship |
+| NextGen Federal Systems | [Recruiting / Business Support Internship – Remote](https://jobs.lever.co/nextgenfed/a0b3a592-0dac-4cae-bee4-1e733bd73d55) | Morgantown, West Virginia (remote) |  | 2026-12-16 | defense-linked, US citizens/persons only |
+| CarGurus Early Career | [Events Intern](https://job-boards.greenhouse.io/ecjobb/jobs/8230745) | Boston, Massachusetts, United States |  | 2026-12-16 |  |
+| Premier Automation | [Summer 2027 Internship Opportunities](https://www.premierautomation.com/our-careers?gh_jid=5423501008) · Summer 2027 | Monroeville, PA; Murrysville, PA; Alpharetta, GA |  | 2026-12-16 | no visa sponsorship, US citizens/persons only |
+| CAMS | [Human Resources Intern](https://jobs.lever.co/camstex/20d232eb-986a-449c-aff4-e50086aed060) | Houston, Texas |  | 2026-12-16 |  |
+| WEP Clinical | [Human Resources Intern](https://jobs.lever.co/wepclinical/b6c288e9-3db6-4281-b02c-92773c55a621) | Morrisville, North Carolina, US |  | 2026-12-16 |  |
+| Astera Labs Early Career - North America 2027 | [Talent Management Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732415005) | San Jose, CA | $35 to $55/hour | 2026-12-16 |  |
 | Nypl | [Legal Summer Intern](https://nypl.pinpointhq.com/en/postings/fe39924c-2246-4c8c-864d-7df635d4d8a8) · Summer | New York, New York |  | 2026-12-16 |  |
 | Emerson (NI) | [Human Resources Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013589) · Summer 2027 | Round Rock, TX, United States |  | 2026-12-15 | no visa sponsorship |
 | GoFundMe | [Product Design Intern (2027)](https://job-boards.greenhouse.io/gofundme/jobs/8380503) | San Francisco, CA (hybrid) | $35 to $50/hour | 2026-12-15 |  |
@@ -86,8 +100,8 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | EOG Resources | [Engineering Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11508&apply=yes&) | Monahans, TX, US |  | 2026-12-03 |  |
 | EOG Resources | [Engineering Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11509&apply=yes&) | Jal, NM, US |  | 2026-12-03 |  |
 | EOG Resources | [Engineering Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11510&apply=yes&) | Jal, NM, US |  | 2026-12-03 |  |
-| Airbnb | [Legal Intern, General Counsel](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) · Summer 2027 | United States |  | 2026-12-02 |  |
-| Airbnb | [Legal Intern, Privacy](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) · Summer 2027 | United States |  | 2026-12-02 |  |
+| Airbnb | [Legal Intern, General Counsel](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) · Summer 2027 | United States |  | 2026-12-02 | welcomes CPT / OPT, no visa sponsorship |
+| Airbnb | [Legal Intern, Privacy](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) · Summer 2027 | United States |  | 2026-12-02 | welcomes CPT / OPT, no visa sponsorship |
 | INFICON | [Legal Intern - Summer 2027](https://jobs.smartrecruiters.com/INFICON2/744000164557470-legal-intern-summer-2027) · Summer 2027 | East Syracuse, NY, us | $20 to $34/hour | 2026-12-02 |  |
 | Q2 | [2027 Summer Internship - Talent Enablement](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/XMLNAME-2027-Summer-Internship---Talent-Enablement_REQ-13045) · Summer 2027 | Austin, TX |  | 2026-12-02 | no visa sponsorship |
 | Sony Music Global | [Summer 2027 Business & Legal Affairs Internship, New York City - Onsite](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966372002) · Summer 2027 | United States, New York, New York | $20/hour | 2026-12-02 |  |

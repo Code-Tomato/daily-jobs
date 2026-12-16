@@ -272,6 +272,97 @@ def no_sponsor(text):
     return _flag(_NO_SPONSOR, text, _SPONSOR_OK)
 
 
+# Positive evidence is per opening. Keep student work and sponsorship independent:
+# e.g. "CPT/OPT is accepted. Visa sponsorship is unavailable."
+_STUDENT = r"(?:STEM[- ]OPT|(?:pre|post)[- ](?:completion )?OPT|OPT|CPT|(?:optional|curricular) practical training|international students?)"
+_STUDENTS = _STUDENT + r"(?:\s*(?:/|,|&|and|or)\s*" + _STUDENT + r")*"
+_WELCOME = re.compile(
+    r"\b(?:we (?:also )?(?:welcome|accept|consider|support)|open to (?:accepting )?|will accept|can accept)\s*"
+    r"(?:(?:students|applicants|candidates|who are|eligible|with|under|on|using|for|valid|F-?1|visa)\s+){0,7}"
+    r"(?P<before>" + _STUDENTS + r")\b"
+    r"|\b(?P<after>" + _STUDENTS + r")\b(?: (?:applicants|candidates|students|holders|extension|work authorization))?"
+    r"\s*(?:are |is )?(?:welcome(?:d)?|accepted|permitted|allowed|eligible to apply|encouraged to apply|invited to apply)\b", re.I)
+_SPONSORS = re.compile(
+    r"\b(?:we (?:do |can |will |also )?(?:offer|provide|support) (?:employment[- ]based |work |h-?1b )?visa sponsorship"
+    r"|we (?:do |can |will |also )?sponsor (?:work |employment |h-?1b )?visas?"
+    r"|(?:visa|h-?1b) sponsorship\s*:?\s*(?:is |may be |can be |will be )?(?:available|provided|offered|yes))\b"
+    r"(?!\s*[:–-]?\s*(?:no\b|only outside|outside|except|excluding|for non[- ]us))", re.I)
+_NEGATIVE = re.compile(r"\b(?:no|not|cannot|can't|unable to|without|won't|never|don't|doesn't|isn't|aren't|ineligible|excluding)\b", re.I)
+# Named employers with defense programs, including mixed commercial employers.
+# Avoid broad matches such as legal defense, wildfire defense or a clearance alone.
+_DEFENSE = re.compile(
+    r"\b(?:anduril industries|shield ai|saronic|saildrone|skydio|vannevar|swarm aero|neros technologies|hermeus|"
+    r"castelion|epirus|palantir technologies|govini|lockheed martin|northrop grumman|raytheon|rtx|bae systems|"
+    r"general dynamics|l3harris|leidos|booz allen|huntington ingalls|saic|caci|mantech|peraton|kratos defense|"
+    r"mit lincoln laboratory|johns hopkins applied physics laboratory|llnl|lawrence livermore|sandia national|"
+    r"los alamos national|the aerospace corporation|defensewerx|defense unicorns|agile defense|chariot defense|"
+    r"strategic defense solutions|artis defense|deterrence defense|quest defense|sphinx defense|riveter defense|"
+    r"singularity defense|national center for defense manufacturing|absi aerospace|morse corp|scout ai|"
+    r"echodyne|trellisware|nextgen federal systems|cryptic vector|steerbridge|fantom corporation|"
+    r"austin sensing company|resurgent industries|worldscape technology|astronics|acron aviation|pendar technologies|"
+    r"accenture federal services|aerovironment|true anomaly|applied intuition defense|bluehalo|us defense)\b", re.I)
+_DEFENSE_TITLE = re.compile(r"\b(?:department of defense|dod|defense (?:tech|programs?|systems?|sector)|aerospace (?:and|&) defense)\b", re.I)
+
+
+def access(row, known):
+    """Fields recomputed even on cached postings. An absent flag means unknown."""
+    out = {}
+    if (row.get("company") in {"Orbis", "Integrate"} or _DEFENSE.search(row.get("company") or "")
+            or _DEFENSE_TITLE.search(row.get("title") or "")):
+        out["defense"] = True
+    if known.get("citizen") or known.get("clearance"):
+        return out
+    raw = "\n".join(filter(None, (row.get("basic"), row.get("preferred"), row.get("description"))))
+    low = raw.lower()
+    student = "cpt" in low or "OPT" in raw or "international student" in low or "practical training" in low
+    sponsor = "sponsor" in low and ("visa" in low or "h1b" in low or "h-1b" in low)
+    if not (student or sponsor):
+        return out
+    text = re.sub(r"\s+", " ", raw.replace("’", "'"))
+    def positive(m):
+        prefix = re.split(r"[.!?;:]", text[max(0, m.start()-60):m.start()])[-1]
+        return not _NEGATIVE.search(prefix) and not re.match(r"\s*(?:\?|only for non-US)", text[m.end():], re.I)
+    if sponsor:
+        if re.search(r"\b(?:visa sponsorship (?:and relocation )?is unavailable|visa sponsorship available\s*:?\s*no\b|"
+                     r"(?:do not|will not|cannot|unable to) sponsor (?:new |work )?visas?\b)", text, re.I):
+            out["no_sponsor"] = True
+        def sponsor_offer(m):
+            tail = text[m.end():m.end()+80]
+            return positive(m) and not re.match(
+                r"\s*(?:transfers?\b|(?:for |in |to |only in |only for )(?:transfers? only|germany|the uk|canada|"
+                r"europe|london|australia|full.time positions|full.time roles)|\(transfers? only)", tail, re.I)
+        if not (known.get("no_sponsor") or out.get("no_sponsor")) and any(sponsor_offer(m) for m in _SPONSORS.finditer(text)):
+            out["visa_sponsorship"] = True
+    if student:
+        accepted = set()
+        for m in _WELCOME.finditer(text):
+            if not positive(m) or re.match(r"[- ]out\b| (?:codes?|coding|billing|certification)\b", text[m.end():], re.I):
+                continue
+            if m["before"] and m["before"].lower().startswith("international student") and "support" in m[0].lower():
+                continue
+            for term in re.findall(_STUDENT, m["before"] or m["after"], re.I):
+                if term.lower().startswith("international"):
+                    accepted.add("international students")
+                elif term.lower().startswith("stem"):
+                    accepted.add("STEM OPT")
+                elif term.lower() in ("cpt", "curricular practical training"):
+                    accepted.add("CPT")
+                else:
+                    accepted.add("OPT")
+        if accepted:
+            out["student_work"] = sorted(accepted)
+    return out
+
+
+def access_labels(r):
+    labels = ["defense-linked"] if r.get("defense") else []
+    if r.get("student_work"):
+        labels.append("welcomes " + " / ".join(r["student_work"]))
+    if r.get("visa_sponsorship"):
+        labels.append("visa sponsorship possible")
+    return labels
+
+
 # --- pay, deadline, gpa, term, remote ------------------------------------------------------------------------------
 
 _NUM = r"(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?\s?([kK])?(?![\d,])"

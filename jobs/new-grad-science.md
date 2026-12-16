@@ -1,8 +1,8 @@
 # New grad and entry level: Science and research
 
-827 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+844 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
-Flags come from the posting text and can be wrong. Check the posting before you apply.
+Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
@@ -27,6 +27,23 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | UTRGV | [Graduate Research Assistant(MA Program)](https://careers.utrgv.edu/postings/53406) | Edinburg, Texas |  | 2026-12-16 |  |
 | UTRGV | [Graduate Research Assistant](https://careers.utrgv.edu/postings/53405) | Edinburg, Texas |  | 2026-12-16 |  |
 | UT Southwestern | [Clinical Research Coordinator I](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=994752&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-12-16 |  |
+| Color Health | [Automation Support Engineer (Contractor)](https://jobs.ashbyhq.com/color-health/ad9f1148-5ddd-4bf2-90fd-8b9bf612d035) | South San Francisco, California | $60 to $70/hour | 2026-12-16 |  |
+| Johns Hopkins Applied Physics Laboratory | [PhD Graduate - Open Quantum Systems Scientist](https://careers.jhuapl.edu/careers-home/jobs/61487) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [Recent PhD Graduate - Krimigis Postdoctoral Scholarship Program in the Solar & Space Physics Group](https://careers.jhuapl.edu/careers-home/jobs/61404) | Laurel, Maryland | $85,300 to $155,500 | 2026-12-16 | defense-linked |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Space Systems Scientist/Engineer - Space Algorithms and Technologies](https://careers.jhuapl.edu/careers-home/jobs/60856) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [Experimental Quantum Scientist](https://careers.jhuapl.edu/careers-home/jobs/60756) | Laurel, Maryland | $105,000 to $290,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Cyber Engineer/Scientist - Resilient Military Systems](https://careers.jhuapl.edu/careers-home/jobs/59353) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate: Physics - Experimental Quantum Scientist](https://careers.jhuapl.edu/careers-home/jobs/60493) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Engineer/Scientist/Analyst - Communications Systems](https://careers.jhuapl.edu/careers-home/jobs/59491) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Astera Labs Early Career - North America 2027 | [Lab Strategy Engineer NCG](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731599005) | San Jose, CA | $140,000 to $155,000 | 2026-12-16 |  |
+| Warp Sciences | [Scientist - Chemistry](https://jobs.ashbyhq.com/warp-sciences/4f83c6ef-9f48-4776-aee0-7cd16b5542c8) | South San Francisco |  | 2026-12-16 |  |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Engineer/Scientist - Communication Systems](https://careers.jhuapl.edu/careers-home/jobs/59503) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Research Biological Scientist - Applied Biological Sciences](https://careers.jhuapl.edu/careers-home/jobs/59378) | Laurel, Maryland | $85,000 to $195,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate – Engineer/Physicist/Computer Scientist - Weapon Control](https://careers.jhuapl.edu/careers-home/jobs/59581) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Engineer/Scientist/Analyst Sensor Systems](https://careers.jhuapl.edu/careers-home/jobs/59870) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate – Chemist/Chemical Engineer - Applied Chemistry and Physics](https://careers.jhuapl.edu/careers-home/jobs/59582) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate - Radio Systems Scientist](https://careers.jhuapl.edu/careers-home/jobs/59687) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate - Engineer/Scientist/Analyst Sensor Systems](https://careers.jhuapl.edu/careers-home/jobs/59696) | Laurel, Maryland | $105,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | Alljoined | [Research Technician](https://jobs.ashbyhq.com/alljoined/7c404711-e2ef-4379-860f-3557a5bf708f) | San Francisco |  | 2026-12-16 |  |
 | Alcanza Clinical Research | [Clinical Research Coordinator](https://alcanzaclinical.pinpointhq.com/en/postings/2ea6cb4e-2583-4766-94dc-9a7bc7e7e9d0) | Decatur, GA |  | 2026-12-16 |  |
 | Scripps Research | [RESEARCH TECHNICIAN - Part-Time / Temporary - De La Torre Lab](https://recruiting2.ultipro.com/SCR1003TSRI/JobBoard/98759e7d-7ede-4c0b-ac7b-2c6293c7b522/OpportunityDetail?opportunityId=727c0bb8-080d-4a3e-aa29-3ce0d0d60d58) | La Jolla, CA, USA | $18.67 to $24/hour | 2026-12-15 |  |
@@ -39,7 +56,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Eurofins | [Specialist I- Entry Level](https://jobs.smartrecruiters.com/Eurofins/744000166976444-specialist-i-entry-level) | Lancaster, PA, us |  | 2026-12-15 | no visa sponsorship |
 | Eurofins | [Entry Level Laboratory Logistics - Multiple Shift Available](https://jobs.smartrecruiters.com/Eurofins/744000166948486-entry-level-laboratory-logistics-multiple-shift-available-) | Lancaster, PA, us |  | 2026-12-15 |  |
 | Lampire Biological Laboratories, Inc. | [Laboratory Technician](https://lampire.bamboohr.com/careers/103) | Coopersburg, Pennsylvania, United States |  | 2026-12-15 |  |
-| LLNL | [Non-Destructive Assay Scientist - Academic Graduate Appointee](https://jobs.smartrecruiters.com/LLNL/3743990017435527-non-destructive-assay-scientist-academic-graduate-appointee) | Livermore, CA, us |  | 2026-12-15 | US citizens/persons only |
+| LLNL | [Non-Destructive Assay Scientist - Academic Graduate Appointee](https://jobs.smartrecruiters.com/LLNL/3743990017435527-non-destructive-assay-scientist-academic-graduate-appointee) | Livermore, CA, us |  | 2026-12-15 | defense-linked, US citizens/persons only |
 | Texas Biomedical Research Institute | [Biocontainment Veterinary Research Technician I](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733538) | San Antonio, TX |  | 2026-12-15 |  |
 | UT Southwestern | [Clinical Research Coordinator I](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=994747&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-12-15 |  |
 | Dioxycle | [Lab Operations Technician](https://jobs.lever.co/Dioxycle/7384f9e1-ba20-42a5-bf79-e8453e189ead) | San Francisco |  | 2026-12-14 |  |
@@ -344,7 +361,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | TTUHSC | [HSC Research Associate](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5283&PageType=JobDetails&jobid=928242) | Amarillo, Texas, US | $100,000 | 2026-11-13 |  |
 | Eurofins | [Downstream Process Development Scientist](https://jobs.smartrecruiters.com/Eurofins/744000161127079-downstream-process-development-scientist) | Boston, MA, us |  | 2026-11-12 |  |
 | McKesson | [Clinical Research Coordinator](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-CO-Denver/Clinical-Research-Coordinator_JR0155743-1) | USA, CO, Denver | $79,000 to $90,000 | 2026-11-12 |  |
-| SecureBio | [Associate Scientist (NGS)](https://jobs.ashbyhq.com/securebio/9c4610a9-5f70-4cbd-b99f-ada1727ca72f) | Cambridge | $105,000 to $175,000 | 2026-11-12 |  |
+| SecureBio | [Associate Scientist (NGS)](https://jobs.ashbyhq.com/securebio/9c4610a9-5f70-4cbd-b99f-ada1727ca72f) | Cambridge | $105,000 to $175,000 | 2026-11-12 | visa sponsorship possible |
 | Sharp HealthCare | [Clinical Lab Scientist I - Sharp Tri-City - Night Shift - Full Time](https://sharp.wd1.myworkdayjobs.com/External/job/STCMC-Tri-City-MedicalCenter-Main-Campus---4002-Vista-Way/Clinical-Lab-Scientist-I---Sharp-Tri-City---Night-Shift---Full-Time_JR211901-1) | STCMC Tri-City Medical Center Main Campus - 4002 Vista Way | $43.98 to $63.78/hour | 2026-11-12 |  |
 | Tenet Healthcare | [Registered Nurse (RN) - Cath Lab](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603013910) | West Palm Beach, FL, United States |  | 2026-11-12 |  |
 | Cedars-Sinai | [Visiting Graduate Student (Academic Credit) - Simpkins Lab - Department of Neurology - Per Diem (On-site)](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21221) | Los Angeles, CA, United States |  | 2026-11-11 |  |
@@ -384,7 +401,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Sapsol Technologies Inc | [Lab Technician](https://apply.workable.com/j/1B19D6E08F) | San Francisco, California, United States |  | 2026-11-07 |  |
 | Middlebury College | [CNS Graduate Research Assistant (Spring 2027 C91155)](https://apply.workable.com/j/02294CE760) · Spring 2027 | Monterey, California, United States | $17.45/hour | 2026-11-07 |  |
 | START Center for Cancer Research | [Clinical Laboratory Scientist](https://startresearch.bamboohr.com/careers/417) | Los Angeles, California, United States | $50 to $59/hour | 2026-11-06 |  |
-| LLNL | [Center for Global Security Research (CGSR) Graduate Research Associate - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990016680626-center-for-global-security-research-cgsr-graduate-research-associate-summer-2027) · Summer 2027 | Livermore, CA, us (hybrid) |  | 2026-11-06 | clearance |
+| LLNL | [Center for Global Security Research (CGSR) Graduate Research Associate - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990016680626-center-for-global-security-research-cgsr-graduate-research-associate-summer-2027) · Summer 2027 | Livermore, CA, us (hybrid) |  | 2026-11-06 | defense-linked, clearance |
 | Cedars-Sinai | [Clinical Research Associate II](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21505) | Los Angeles, CA, United States |  | 2026-11-06 |  |
 | City of Hope | [Open Rank Physicist (Master's degree or PhD) - New Grads Welcome](https://www.cityofhopejobs.org/job/12494/open-rank-physicist-masters-degree-new-grads-welcome-allied-health-us-ca-duarte/) | Duarte, CA, US | $237,577 to $380,140 | 2026-11-06 |  |
 | Eurofins | [Laboratory Technician](https://jobs.smartrecruiters.com/Eurofins/744000159974209-laboratory-technician) | Des Moines, IA, us |  | 2026-11-06 |  |
@@ -739,20 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | UT Southwestern | [Clinical Research Coordinator I, Lab Trivedi](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=976648&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-10-20 |  |
 | UT Southwestern | [Clinical Research Coordinator I, Pediatric Emergency Medicine](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=976149&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-10-20 |  |
 | Tenet Healthcare | [Registered Nurse (RN) - Cath Lab](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603023911) | Rock Hill, SC, United States |  | 2026-10-20 |  |
-| Cedars-Sinai | [Clinical Lab Scientist I, Cytogenetics - FT - Day](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20761) | Beverly Hills, CA, United States |  | 2026-10-20 |  |
-| Tenet Healthcare | [Medical Lab Tech (MLT)](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603019111) | Brownsville, TX, United States |  | 2026-10-20 |  |
-| Ascension | [Medical Lab Phlebotomist Assistant Clinic](https://jobs.ascension.org/us/en/job/2026-465178) | Neenah, WI, US |  | 2026-10-20 |  |
-| Texas Health Resources | [Registered Nurse (RN) Cardiac Cath Lab](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26009417&lang=en) | Fort Worth |  | 2026-10-20 |  |
-| NXP | [Entry Level NVM Reliability Lab Engineer](https://nxp.wd3.myworkdayjobs.com/careers/job/Austin-Oakhill-Office/Entry-Level-NVM-Reliability-Lab-Engineer_R-10066302) | Austin (Oakhill, Office) |  | 2026-10-20 |  |
-| Texas Health Resources | [Registered Nurse (RN) - Endo/GI Lab (Full Time/Days)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26007334&lang=en) | Plano |  | 2026-10-20 |  |
-| CommonSpirit Health (St. Luke's Health) | [Cath Lab RN](https://www.commonspirit.careers/job/houston/cath-lab-rn/35300/101056185824) | HOUSTON, TX |  | 2026-10-20 |  |
-| CommonSpirit Health (St. Luke's Health) | [Cath Lab Technologist II](https://www.commonspirit.careers/job/houston/cath-lab-technologist-ii/35300/101056185760) | HOUSTON, TX |  | 2026-10-20 |  |
-| Southwest Research Institute | [POSTDOCTORAL RESEARCHER - Lucy Mission Spectral Investigations - Boulder, Co](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=19-00198) | Boulder, Colorado |  | 2026-10-20 |  |
-| City of Hope | [Research Associate I - Precision Oncology of Gastrointestinal Cancers](https://www.cityofhopejobs.org/job/12098/research-associate-i-precision-oncology-of-gastrointestinal-cancers-research-us-ca-monrovia/) | Monrovia, CA, US |  | 2026-10-20 |  |
-| Texas Health Resources | [Endoscopic Retrograde Cholangiopancreatography Technician (ERCP) - Endo/GI Lab](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26009818&lang=en) | Plano |  | 2026-10-20 |  |
-| Perplexity | [Perplexity Research Fellowship](https://jobs.ashbyhq.com/Perplexity/ab076e26-adf1-414f-a006-7b1bdc9247c8) | San Francisco |  | 2026-10-20 |  |
-| Tenet Healthcare | [Medical Lab Scientist - Weekend nights 12-hour shifts ED](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603023403) | Fort Mill, SC, United States |  | 2026-10-20 |  |
-| Cedars-Sinai | [Research Associate II - Center for Autonomous Robotic Surgery](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20183) | West Hollywood, CA, United States |  | 2026-10-20 |  |
-| CommonSpirit Health (St. Luke's Health) | [Cath Lab RN](https://www.commonspirit.careers/job/lake-jackson/cath-lab-rn/35300/100682663040) | LAKE JACKSON, TX |  | 2026-10-20 |  |
-| Tenet Healthcare | [Medical Lab Tech](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603016150) | San Antonio, TX, United States |  | 2026-10-20 |  |
-| UTRGV | [Graduate Research Assistant in Computer Science](https://careers.utrgv.edu/postings/52515) | Edinburg, Texas |  | 2026-10-20 |  |

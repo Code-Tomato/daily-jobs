@@ -1,15 +1,19 @@
 # Internships and co-ops: Product, program and project management
 
-274 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+278 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
 
-Flags come from the posting text and can be wrong. Check the posting before you apply.
+Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
-| Anduril Industries | [2027 Program Manager Intern](https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007) · Summer 2027 | Honolulu, Hawaii, United States |  | 2026-12-16 | US citizens/persons only |
+| Anduril Industries | [2027 Program Manager Intern](https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007) · Summer 2027 | Honolulu, Hawaii, United States |  | 2026-12-16 | defense-linked, US citizens/persons only |
 | Idea Peddler | [Spring 2027 Creative Project Management Intern](https://idea-peddler.breezy.hr/p/544f60f9ffce-spring-2027-creative-project-management-intern) · Spring 2027 | Austin, TX (hybrid) |  | 2026-12-16 |  |
 | Oscar Health | [Technical Product Manager Intern](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | New York, New York, United States | $52/hour | 2026-12-16 |  |
+| Smartsheet (University) | [Product Management Internship - vsActual Team](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) | Bellevue | $40 to $45/hour | 2026-12-16 |  |
+| Shield AI | [Program Manager, Intern Experience](https://jobs.ashbyhq.com/shield/af061c1a-f291-4540-be30-2df5adc22cc5) | Seattle, WA, US |  | 2026-12-16 | defense-linked |
+| Astera Labs Early Career - North America 2027 | [Workplace Strategy & Project Management Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732446005) | San Jose, CA | $38 to $46/hour | 2026-12-16 |  |
 | ParetoHealth | [Product Manager Summer Intern](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006) · Summer 2027 | Philadelphia, Pennsylvania, United States |  | 2026-12-16 | no visa sponsorship |
+| Astera Labs Early Career - North America 2027 | [Platform Solutions Product Management Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731590005) | Cary, NC | $35 to $55/hour | 2026-12-16 |  |
 | Adobe | [2027 Intern - Design Program Manager, Internal Communications](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-Intern---Design-Program-Manager--Internal-Communications_R173608) | Seattle | $45 to $55/hour | 2026-12-15 |  |
 | AECOM | [Program & Project Management Intern](https://jobs.smartrecruiters.com/AECOM2/744000167011630-program-project-management-intern) | New York, NY, us |  | 2026-12-15 | no visa sponsorship |
 | AECOM | [Program & Project Management Intern](https://jobs.smartrecruiters.com/AECOM2/744000166961372-program-project-management-intern) | Austin, TX, us |  | 2026-12-15 | US citizens/persons only |
@@ -145,7 +149,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | OneEthos | [Product Management Intern (Fall 2026/Spring- Summer 2027)](https://job-boards.greenhouse.io/oneethos/jobs/4459298009) · Fall 2026 | United States - Remote |  | 2026-11-04 |  |
 | GoFundMe | [MBA Product Management Internship, Summer 2027](https://job-boards.greenhouse.io/gofundme/jobs/8304644) · Summer 2027 | San Francisco, CA (hybrid) | $50/hour | 2026-11-04 |  |
 | Legend Biotech US | [Site Project Management Office Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4745151005) | Raritan, New Jersey, United States |  | 2026-11-04 |  |
-| Anduril Industries | [2027 Technical Program Manager Intern](https://boards.greenhouse.io/andurilindustries/jobs/5268864007?gh_jid=5268864007) · Summer 2027 | Costa Mesa, California, United States; Honolulu, Hawaii, United States | $28 to $45/hour | 2026-11-04 | US citizens/persons only |
+| Anduril Industries | [2027 Technical Program Manager Intern](https://boards.greenhouse.io/andurilindustries/jobs/5268864007?gh_jid=5268864007) · Summer 2027 | Costa Mesa, California, United States; Honolulu, Hawaii, United States | $28 to $45/hour | 2026-11-04 | defense-linked, US citizens/persons only |
 | Arcesium LLC | [Product Management Intern](https://job-boards.greenhouse.io/arcesiumllc/jobs/5257266007) | New York |  | 2026-11-04 |  |
 | Carlisle | [Product Management Intern](https://jobs.smartrecruiters.com/Carlisle/3743990016055226-product-management-intern) · Spring 2027 | Carlisle, Pennsylvania, us |  | 2026-11-04 |  |
 | B&S Site Development | [Midwest Internship Program - Summer 2027](https://job-boards.greenhouse.io/bssitedevelopment/jobs/4423205009) · Summer 2027 | Columbus, Ohio |  | 2026-11-04 |  |

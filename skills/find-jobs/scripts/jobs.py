@@ -33,6 +33,8 @@ Search filters (all optional, combined with AND; REGEX is case-insensitive; repe
   --max-years N (stated minimum experience; postings that state none pass)   --degree hs|associate|bs|ms|phd (the person's
   highest; postings that require more are dropped)   --term "summer 2027" (season and/or year; postings that state
   no term pass unless --strict-term)
+  --international-student (explicit welcome for international students, CPT or OPT)   --sponsors (positive visa sponsorship language)
+  --no-defense (hide flagged employers and roles)   --defense (only flagged employers and roles)
   --needs-sponsorship (drop no-sponsorship and citizens-only postings)   --no-citizen-only   --no-clearance
   --min-pay N (yearly; hourly x 2,080; a range passes when its top reaches N; postings without pay pass unless --has-pay)   --since DATE|Nd (first seen)   --posted-since DATE|Nd
   --unjudged (not in your verdicts)   --ids FILE (one id per line)
@@ -79,7 +81,8 @@ def flag(args, name):
     return name in args
 
 
-BOOL_FLAGS = {"--help", "-h", "--include-expired", "--no-staffing", "--full", "--with-excerpts", "--force", "--count", "--json", "--ids-only", "--all", "--remote", "--or-remote", "--strict-term", "--needs-sponsorship",
+ACCESS_FLAGS = {"--international-student", "--sponsors", "--no-defense", "--defense"}
+BOOL_FLAGS = ACCESS_FLAGS | {"--help", "-h", "--include-expired", "--no-staffing", "--full", "--with-excerpts", "--force", "--count", "--json", "--ids-only", "--all", "--remote", "--or-remote", "--strict-term", "--needs-sponsorship",
               "--no-citizen-only", "--no-clearance", "--no-staffing", "--has-pay", "--unjudged", "--open", "--keep-non-us", "--graded", "--ungraded",
               "--check", "--yes"}
 
@@ -97,7 +100,7 @@ def positional(args):
     return out
 
 
-SEARCH_FLAGS = {"--title", "--not-title", "--company", "--not-company", "--category", "--location", "--state", "--level", "--family",
+SEARCH_FLAGS = ACCESS_FLAGS | {"--title", "--not-title", "--company", "--not-company", "--category", "--location", "--state", "--level", "--family",
                 "--or-title", "--place", "--max-years", "--degree", "--term", "--min-pay", "--since", "--posted-since", "--ids", "--min-fit",
                 "--min-eligible", "--workspace", "--or-remote", "--remote", "--strict-term", "--needs-sponsorship", "--no-citizen-only",
                 "--no-clearance", "--no-staffing", "--has-pay", "--include-expired", "--unjudged", "--graded", "--ungraded", "--limit", "--all", "--sort",
@@ -570,6 +573,16 @@ def build_filters(args, ws):
         if want == (None, None):
             raise Fail("--term takes a season and/or year, like \"summer 2027\" or \"fall\"")
         f.append(("term", lambda r: _term_ok(want, _season_year(r["term"])) if r.get("term") else not strict))
+    if flag(args, "--international-student"):
+        f.append(("international-student", lambda r: bool(r.get("student_work"))))
+    if flag(args, "--sponsors"):
+        f.append(("sponsors", lambda r: bool(r.get("visa_sponsorship"))))
+    if flag(args, "--no-defense") and flag(args, "--defense"):
+        raise Fail("Choose either --defense or --no-defense.")
+    if flag(args, "--no-defense"):
+        f.append(("no-defense", lambda r: not r.get("defense")))
+    if flag(args, "--defense"):
+        f.append(("defense", lambda r: bool(r.get("defense"))))
     if flag(args, "--needs-sponsorship"):
         f.append(("sponsorship", lambda r: not r.get("no_sponsor") and not r.get("citizen")))
     elif flag(args, "--no-citizen-only"):
@@ -651,7 +664,7 @@ def remote_states(r):
 
 
 def flags_of(r):
-    out = []
+    out = signals.access_labels(r)
     if r.get("no_sponsor"):
         out.append("no-sponsorship")
     if r.get("citizen"):
@@ -1018,7 +1031,8 @@ def check(args):
 # --- verdicts, tracking, board ---------------------------------------------------------------------------------------
 
 def _posting_fields(r):
-    return {k: r.get(k) for k in ("company", "title", "location", "url", "posted", "seen", "level", "pay", "term", "deadline", "remote")}
+    return {k: r.get(k) for k in ("company", "title", "location", "url", "posted", "seen", "level", "pay", "term", "deadline", "remote",
+                                     "student_work", "visa_sponsorship", "defense", "no_sponsor", "citizen", "clearance")}
 
 
 def verdict(args):
@@ -1251,6 +1265,7 @@ def board(args):
                                  v.get("location"), signals.pay_text(v.get("pay")), v.get("term"), v.get("remote"),
                                  f"deadline {v['deadline']}" if v.get("deadline") else None, f"first seen {v['seen']}" if v.get("seen") else None,
                                  "posting gone" if v.get("gone") else None) if x]
+            chips += [x for x in flags_of(v) if not x.startswith("deadline")]
             text = " ".join(str(x) for x in (v.get("company"), v.get("title"), v.get("location"), v.get("why"), v.get("gaps"))).lower()
             job_id = e(v["id"])
             cards.append(
@@ -1279,7 +1294,7 @@ def board(args):
             f'<div class="top"><div><a href="{e(r.get("url") or "#")}" target="_blank" rel="noopener">{e(r["title"])}</a> <span class="co">· {e(r["company"])}</span></div>'
             f'<span class="chip">fit {g["fit"]:.1f} · eligible {g["eligible"]:.0%}</span></div><div class="meta">'
             + "".join(f'<span class="chip">{e(str(c))}</span>' for c in (r.get("location"), signals.pay_text(r.get("pay")), r.get("term"),
-                                                                         f"first seen {r['seen']}" if r.get("seen") else None) if c)
+                                                                         f"first seen {r['seen']}" if r.get("seen") else None, *flags_of(r)) if c)
             + "</div></div>" for r, g in picks)
         page = page.replace(f"<script>{BOARD_JS}</script>",
                             f'<section class="tier-good"><h2>Jev\'s top picks, not reviewed yet <small><span class="n">{len(picks)}</span></small></h2>'
@@ -1297,12 +1312,13 @@ def board(args):
                 s = ss.get(v["id"], {}).get("status")
                 md.append(f"- [{v.get('company')}: {v.get('title')}]({v.get('url')}) · {v.get('location') or '?'}"
                           + (f" · {signals.pay_text(v.get('pay'))}" if v.get("pay") else "") + (f" · **{s}**" if s else "")
+                          + "".join(f" · **{label}**" for label in flags_of(v))
                           + (" · posting gone" if v.get("gone") else "") + f"\n  {v.get('why')}" + (f" Gap: {v['gaps']}" if v.get("gaps") else ""))
             md.append("")
     if picks:
         md += [f"## Jev's top picks, not reviewed yet ({len(picks)})", ""]
         md += [f"- [{r['company']}: {r['title']}]({r.get('url')}) · {r.get('location') or '?'} · fit {g['fit']:.1f}, eligible {g['eligible']:.0%}"
-               for r, g in picks]
+               + "".join(f" · **{label}**" for label in flags_of(r)) for r, g in picks]
     with open(os.path.join(ws, "matches.md"), "w") as f:
         f.write("\n".join(md))
     print(f"Wrote {path} and matches.md ({len(jobs)} matches" + (f", {len(picks)} Jev picks" if picks else "") + ")")
@@ -1428,6 +1444,7 @@ def scrape(args):
     out = []
     for r in {r["id"]: r for r in got}.values():
         facts = signals.facts(r)
+        facts.update(signals.access(r, facts))
         out.append({k: r[k] for k in ("id", "company", "title", "location", "url", "posted", "ats", "category")}
                    | {"seen": published.get(r["id"]) or today} | {k: v for k, v in facts.items() if v not in (None, False, "", [])}
                    | {"excerpt": signals.excerpt(r)})

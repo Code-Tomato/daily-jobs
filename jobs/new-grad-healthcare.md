@@ -1,8 +1,8 @@
 # New grad and entry level: Healthcare
 
-13,446 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+13,448 open, newest first (by the date the scraper first saw them), updated 2026-12-16. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
-Flags come from the posting text and can be wrong. Check the posting before you apply.
+Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
@@ -254,6 +254,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Phoenix Home Care and Hospice | [Direct Support Professional](https://apply.workable.com/j/60D80E363D) | Sugar Creek, Missouri, United States | $17/hour | 2026-12-16 |  |
 | Phoenix Home Care and Hospice | [Direct Support Professional](https://apply.workable.com/j/CE0F6FA4B8) | Kansas City, Missouri, United States | $17/hour | 2026-12-16 |  |
 | One Medical | [Float Medical Receptionist (Chevy Chase-Extended Hours)](http://www.onemedical.com/careers/all-departments/8477196?gh_jid=8477196) | Chevy Chase, MD | $21.50/hour | 2026-12-16 |  |
+| Vitana Pediatric & Orthodontic Partners | [Pediatric Dental Assistant](https://jobs.lever.co/vitana-pediatric/31429c4f-5646-4775-8456-9c78f10dee2a) | Lake Nona, FL |  | 2026-12-16 |  |
 | Datavant | [Health Information Specialist I - Temp (PST Hours)](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5501038008) | Oklahoma, Wisconsin, Wyoming, North Dakota | $15 to $18.32/hour | 2026-12-16 | no visa sponsorship |
 | Lightfully Behavioral Health | [Primary Therapist (Adult Outpatient Program)](https://boards.greenhouse.io/merakimanagement/jobs/6280264004?gh_jid=6280264004) | San Jose PHP/IOP: Adult | $80,000 to $101,000 | 2026-12-16 |  |
 | Corcym | [Associate Sales Representative (Medical Device), Minneapolis, USA](https://corcym.bamboohr.com/careers/139) | Minneapolis, Minnesota, United States (Remote) | $65,000 to $78,000 | 2026-12-16 |  |
@@ -263,6 +264,7 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Baylor Scott & White Health | [Patient Care Technician NIGHTS - Temple TX](https://jobs.bswhealth.com/us/en/job/26019293) | Temple, Texas, United States |  | 2026-12-16 |  |
 | Lancaster Veterinary Specialties | [Lancaster Veterinary Specialties - Veterinary Assistant](https://job-boards.greenhouse.io/lancasterveterinaryspecialties/jobs/5431795008) | Lancaster, Pennsylvania, United States | $16 to $20/hour | 2026-12-16 |  |
 | VetEvolve | [Lancaster Veterinary Specialties - Veterinary Assistant](https://job-boards.greenhouse.io/vetevolve/jobs/5431863008) | Lancaster, Pennsylvania | $16 to $20/hour | 2026-12-16 |  |
+| Johns Hopkins Applied Physics Laboratory | [2027 Graduate - Human Factors Engineer - Health/Human Machine Systems](https://careers.jhuapl.edu/careers-home/jobs/59372) | Laurel, Maryland | $85,000 to $165,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | Lakefield Veterinary Group | [Emergency Client Service Representative (CSR) - Puget Sound Veterinary Specialty + Emergency](https://job-boards.greenhouse.io/lakefieldveterinarygroup/jobs/4272229009) | Puget Sound Veterinary Specialty + Emergency - Gig Harbor, Washington | $20 to $24/hour | 2026-12-16 |  |
 | Equum Medical | [Hybrid Hospitalist (Telehealth & Bedside)](https://job-boards.greenhouse.io/equummedical/jobs/4998530007) | Jersey City, NJ (hybrid) |  | 2026-12-16 |  |
 | Partum Health | [Birth and/or Postpartum Doula- Dallas/Fortworth, TX](https://www.partumhealth.com/job-board?gh_jid=4339956007) | Dallas/FortWorth, TX (required) |  | 2026-12-16 |  |
@@ -754,5 +756,3 @@ Flags come from the posting text and can be wrong. Check the posting before you 
 | Cortica - Neurodevelopmental | [Entry Level Play Based Behavior Therapist](https://job-boards.greenhouse.io/allcareers/jobs/8982995002) | North Hollywood, California | $20.87 to $28/hour | 2026-12-12 |  |
 | Crestwood Behavioral Health | [Recovery Coach / Entry-Level Mental Health Aide](https://job-boards.greenhouse.io/crestwoodcareers/jobs/8232849003) | Fairfield, California, United States | $23 to $24.17/hour | 2026-12-12 |  |
 | Crestwood Behavioral Health, Inc. | [Recovery Coach / Entry-Level Mental Health Aide](https://job-boards.greenhouse.io/crestwoodziprecruiterjobs/jobs/8232850003) | Fairfield, California, United States | $23 to $24.17/hour | 2026-12-12 |  |
-| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5494015008) | Sebring, FL 33872 |  | 2026-12-12 | no visa sponsorship |
-| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5494871008) | Remote - Louisiana | $15/hour | 2026-12-12 | no visa sponsorship |
