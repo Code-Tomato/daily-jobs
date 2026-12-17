@@ -1,12 +1,13 @@
 # Early careers with possible visa sponsorship: Business, consulting and operations
 
-16 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+16 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
-| Think Zone | [Business Management Trainee / New Grads Welcome](https://job-boards.greenhouse.io/thinkzone/jobs/8233187003) | Irvine, CA | $28 to $35/hour | 2026-12-16 | welcomes CPT / OPT, visa sponsorship possible |
+| Clera | [Founder Associate Intern](https://jobs.ashbyhq.com/Clera/10907156-2dec-4897-b016-747cd05a41e8) | San Francisco |  | 2026-12-17 | visa sponsorship possible |
+| Think Zone | [Business Management Trainee / New Grads Welcome](https://job-boards.greenhouse.io/thinkzone/jobs/8233187003) | Irvine, CA | $25 to $30/hour | 2026-12-16 | welcomes CPT / OPT, visa sponsorship possible |
 | Think Zone | [Business Management Trainee / New Grads Welcome](https://job-boards.greenhouse.io/thinkzone/jobs/8231351003) | Seattle, WA | $28 to $35/hour | 2026-12-16 | welcomes CPT / OPT, visa sponsorship possible |
 | Think Zone | [Business Management Trainee / New Grads Welcome](https://job-boards.greenhouse.io/thinkzone/jobs/8231345003) | Santa Clara, CA | $28 to $35/hour | 2026-12-16 | welcomes CPT / OPT, visa sponsorship possible |
 | SIG | [Associate Linux/Windows Engineer - New Grad](https://careers.sig.com/careers-home/jobs/15677) | Bala Cynwyd (Greater Philadelphia), Pennsylvania |  | 2026-12-10 | visa sponsorship possible |
@@ -21,4 +22,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | S+B James Construction | [Project Intern](https://sbjames.bamboohr.com/careers/60) | Palo Alto, California, United States | $22 to $25/hour | 2026-11-04 | visa sponsorship possible |
 | S+B James Construction | [Project Intern](https://sbjames.bamboohr.com/careers/48) | Sacramento, California, United States | $22 to $25/hour | 2026-11-04 | visa sponsorship possible |
 | S+B James Construction | [Project Intern](https://sbjames.bamboohr.com/careers/41) | Irvine, California, United States | $22 to $25/hour | 2026-11-04 | visa sponsorship possible |
-| SIG | [Associate Linux/Windows Engineer - New Grad](https://careers.sig.com/careers-home/jobs/9408) | Bala Cynwyd (Greater Philadelphia), Pennsylvania |  | 2026-10-20 | visa sponsorship possible |

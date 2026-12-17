@@ -1,11 +1,13 @@
 # Internships and co-ops: Product, program and project management
 
-275 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+267 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Internships at Echodyne | [Operations Project Manager Intern](https://job-boards.greenhouse.io/echodyneinternships/jobs/4735121006) | Woodinville, WA | $38 to $44/hour | 2026-12-17 | defense-linked |
+| Siemens Energy | [Product Management Intern - Summer 2027](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Product-Management-Intern-Summer-2027/309497) · Summer 2027 | Orlando, Florida, United States |  | 2026-12-17 | FY2026 H-1B LCAs (88) |
 | Anduril Industries | [2027 Program Manager Intern](https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007) · Summer 2027 | Honolulu, Hawaii, United States |  | 2026-12-16 | defense-linked, US citizens/persons only |
 | Idea Peddler | [Spring 2027 Creative Project Management Intern](https://idea-peddler.breezy.hr/p/544f60f9ffce-spring-2027-creative-project-management-intern) · Spring 2027 | Austin, TX (hybrid) |  | 2026-12-16 |  |
 | Oscar Health | [Technical Product Manager Intern](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | New York, New York, United States | $52/hour | 2026-12-16 |  |
@@ -19,8 +21,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AECOM | [Program & Project Management Intern](https://jobs.smartrecruiters.com/AECOM2/744000167011630-program-project-management-intern) | New York, NY, us |  | 2026-12-15 | no visa sponsorship |
 | AECOM | [Program & Project Management Intern](https://jobs.smartrecruiters.com/AECOM2/744000166961372-program-project-management-intern) | Austin, TX, us |  | 2026-12-15 | US citizens/persons only |
 | Intercontinental Exchange | [Summer Internship Program 2027 - Product Management Intern](https://careers.ice.com/careers-home/jobs/14065) · Summer | Atlanta, Georgia |  | 2026-12-15 |  |
-| Boston Scientific | [Project Management Business Process Intern (IO&E)](https://bostonscientific.eightfold.ai/careers/job/563602813674045) · Fall 2027 | Maple Grove, MN, US | $43,368 to $73,736 | 2026-12-12 | no visa sponsorship |
-| Dell | [ISG Product Management Graduate Internship](https://jobs.dell.com/en/sites/CX_1/job/297775) | Round Rock, TX, United States | $46.33 to $50.60/hour | 2026-12-12 |  |
 | Pinterest | [Product Manager Intern 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | San Francisco, CA, US |  | 2026-12-12 | FY2026 H-1B LCAs (266) |
 | Adobe | [2027 Intern - Design Program Manager](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Design-Program-Manager_R173614) | San Jose | $25 to $30/hour | 2026-12-11 |  |
 | Proofpoint | [Technical Program Manager Intern](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Sunnyvale-CA/Technical-Program-Manager-Intern_R15116) · Summer 2027 | Sunnyvale, CA |  | 2026-12-11 | FY2026 H-1B LCAs (35) |
@@ -72,10 +72,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Illumio | [Product Management Intern, Solution Economics](https://jobs.ashbyhq.com/illumio/96759634-4161-4931-9cf3-5933035be101) | Sunnyvale, California - HQ |  | 2026-11-24 | conditional CPT / OPT, FY2026 H-1B LCAs (42), including eligible F-1 students who obtain appropriate CPT or OPT authorization, may be considered, no visa sponsorship |
 | Oceaneering | [2027 Project Management Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11960) | Hanover, MD, United States (hybrid) | $30/hour | 2026-11-24 |  |
 | Zebra Technologies | [2027 Summer Internship (US) - Product Management](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103660) · Summer 2027 | Lincolnshire, Illinois (hybrid) | $29 to $34/hour | 2026-11-24 | FY2026 H-1B LCAs (46), no visa sponsorship |
-| Quanta Services | [Intern - Assistant Project Manager (South Dakota Mines Career Fair)](https://careers-quanta.icims.com/jobs/18525/intern---assistant-project-manager-%28south-dakota-mines-career-fair%29/job) | Rapid City,, SD | $20/hour | 2026-11-21 |  |
 | Regent | [Program Management Intern](https://jobs.ashbyhq.com/REGENT/eb8397a4-ec2a-4287-bda1-6db4bbf821cf) | North Kingstown, Rhode Island, USA |  | 2026-11-21 |  |
 | iCapital | [Product Management - Summer 2027 Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8944694002) · Summer 2027 | New York, New York, United States |  | 2026-11-21 |  |
-| Jack Henry | [Go-To-Market Product Manager, Apprentice](https://careers.jackhenry.com/job/allen/go-to-market-product-manager-apprentice/42859/103579758240) | Allen, Texas | $25/hour | 2026-11-21 | no visa sponsorship |
 | Samsung Semiconductor | [Product Management Tools and Automation Intern](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Product-Management-Tools-and-Automation-Intern_R122022) | 6555 Excellence Way, Plano, TX, USA |  | 2026-11-21 | FY2026 H-1B LCAs (151), no visa sponsorship |
 | Walmart Global Tech | [Summer 2027 MBA Intern: APD Product Manager - MBA](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-MBA-Intern--APD-Product-Manager---MBA_R-2630166) · Summer 2027 | (USA) Together Building AR Bentonville Home Office | $26 to $51/hour | 2026-11-21 |  |
 | State Street | [State Street Product Management Team - Business Analyst - Summer Internship 2027](https://careers.statestreet.com/global/en/job/R-801339) · Summer | Boston, Massachusetts, United States of America |  | 2026-11-20 |  |
@@ -117,7 +115,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | EC Electric | [Assistant Project Manager Internship](https://apply.workable.com/j/46CB37C0AD) | Hermiston, Oregon, United States | $25/hour | 2026-11-06 |  |
 | AlphaX | [Apprenticeship Program Manager - New Jersey](https://apply.workable.com/j/0009616164) | United States |  | 2026-11-06 |  |
 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/86B54BB911) · Summer 2027 | Waterville, Maine, United States | $24 to $29/hour | 2026-11-06 |  |
-| AlphaX | [Apprenticeship Program Manager - Water Utilities](https://apply.workable.com/j/7CAD1759CD) | United States (remote) |  | 2026-11-06 |  |
 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/6B34A9A4E5) · Summer 2027 | Utica, New York, United States | $24 to $29/hour | 2026-11-06 |  |
 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/94C2A22520) · Summer 2027 | Williamstown, Massachusetts, United States | $24 to $29/hour | 2026-11-06 |  |
 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/42F079276A) · Summer 2027 | Milford, Massachusetts, United States | $24 to $29/hour | 2026-11-06 |  |
@@ -208,7 +205,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Qorvo | [Product Management Intern](https://careers.qorvo.com/job/Greensboro-Product-Management-Intern-NC-27409/1421954200/) | Greensboro, NC, US | $31 to $42/hour | 2026-10-20 | no visa sponsorship |
 | Qorvo | [Product Management Intern](https://careers.qorvo.com/job/Greensboro-Product-Management-Intern-NC-27409/1421973000/) | Greensboro, NC, US | $31 to $42/hour | 2026-10-20 | no visa sponsorship |
 | Rivian | [Engineering Intern - Technical Program Management (Spring 2027 Co-op)](https://careers.rivian.com/careers-home/jobs/34505) · Spring 2027 | Palo Alto, California | $45 to $51/hour | 2026-10-20 | no visa sponsorship |
-| Commonwealth Fusion Systems | [Intern - Assembly Technical Project Manager - Spring 2027](https://jobs.lever.co/cfsenergy/43b60f04-f044-47dd-9291-f40b38ffaab3) · Spring 2027 | Devens, MA |  | 2026-10-20 |  |
 | Constellation Energy | [Summer 2027 Project Management Intern - Kennett Square, PA](https://jobs.constellationenergy.com/careers-home/jobs/139996) · Summer 2027 | Kennett Square, Pennsylvania |  | 2026-10-20 |  |
 | Rivian | [Business and Administrative Intern - Strategy Analyst, CCO Strategy and Program Management](https://careers.rivian.com/careers-home/jobs/34239) · Summer 2027 | Palo Alto, California |  | 2026-10-20 |  |
 | DocuSign | [Program Manager Intern](https://careers.docusign.com/careers-home/jobs/30507) | Seattle, Washington | $28 to $33/hour | 2026-10-20 | excludes CPT / OPT, no visa sponsorship |
@@ -222,9 +218,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Qualcomm | [Product Management Internship - Summer 2027](https://careers.qualcomm.com/careers/job/446720741706) · Summer 2027 | San Diego, CA, US | $17 to $98/hour | 2026-10-20 | FY2026 H-1B LCAs (45), no visa sponsorship |
 | Siemens | [Fire Alarm Systems Project Management Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/523160) · Summer 2027 | Kansas City, Kansas, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (68) |
 | Rivian | [Technical Program Management Intern - Program Validation (Spring 2027 Co-Op)](https://careers.rivian.com/careers-home/jobs/33671) · Spring 2027 | Irvine, California | $26 to $45/hour | 2026-10-20 | no visa sponsorship |
-| Quanta Services | [Project Manager Intern](https://careers-quanta.icims.com/jobs/18590/project-manager-intern/job) | Spokane Valley, WA | $19/hour | 2026-10-20 |  |
 | Waymo | [2027 Summer Intern, MBA, Salesforce Product Owner](https://careers.withwaymo.com/jobs?gh_jid=8198582) · Summer 2027 | Los Angeles, California, United States | $50/hour | 2026-10-20 |  |
-| Quanta Services | [Associate Project Manager Intern](https://careers-quanta.icims.com/jobs/18404/associate-project-manager-intern/job) · Summer 2027 | Hubbard, OR | $25/hour | 2026-10-20 |  |
 | Intuit | [Summer 2027 Product Manager Intern](https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632) · Summer 2027 | Mountain View, California | $44.50 to $74/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
 | Intuit | [Summer 2027: Technical Program Manager (TPM) Intern](https://jobs.intuit.com/job/mountain-view/summer-2027-technical-program-manager-tpm-intern/27595/100620927664) · Summer 2027 | Mountain View, California | $40.50 to $74.42/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
 | Kinder Morgan | [2027 BOLT Intern – Engineering (OSG)](https://careers.kindermorgan.com/careers-home/jobs/6178) | HOUSTON, Texas |  | 2026-10-20 | FY2026 H-1B LCAs (5) |
@@ -232,8 +226,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Navy Federal Credit Union | [Summer Associate Internship (Project Management)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/32366) · Summer | Vienna, VA, United States |  | 2026-10-20 | FY2026 H-1B LCAs (120) |
 | Navy Federal Credit Union | [Summer Associate Internship (Program Manager/Experience Owner)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/32454) · Summer | Pensacola, FL, United States |  | 2026-10-20 | FY2026 H-1B LCAs (120) |
 | Quanta Services | [Quanta Services Internship(s) - Project Management / Summer 2027](https://careers-quanta.icims.com/jobs/18319/quanta-services-internship%28s%29---project-management-%7c-summer-2027/job) · Summer 2027 | Houston, TX |  | 2026-10-20 |  |
-| Quanta Services | [Associate Project Manager Intern](https://careers-quanta.icims.com/jobs/18405/associate-project-manager-intern/job) · Summer 2027 | Sumner, WA | $25/hour | 2026-10-20 |  |
-| Quanta Services | [Associate Project Manager Intern](https://careers-quanta.icims.com/jobs/18408/associate-project-manager-intern/job) · Summer 2027 | Sumner, WA | $25/hour | 2026-10-20 |  |
 | Coinbase | [Associate Product Manager Intern](https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322) · Summer 2027 | Hybrid - San Francisco, CA | $55/hour | 2026-10-20 | FY2026 H-1B LCAs (136) |
 | Kinder Morgan | [2027 BOLT Intern – Engineering (Integrity-OSG)](https://careers.kindermorgan.com/careers-home/jobs/6182) | HOUSTON, Texas |  | 2026-10-20 | FY2026 H-1B LCAs (5) |
 | American Express | [Campus Undergraduate Summer Internship Program - 2027 Digital Product Management, Enterprise Technology Servic](https://careers.americanexpress.com/en/sites/CX_1/job/26011143) · Summer | New York, NY, United States |  | 2026-10-20 | no visa sponsorship |

@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: Product, program and project management
 
-153 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+154 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Siemens Energy | [Product Management Intern - Summer 2027](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Product-Management-Intern-Summer-2027/309497) · Summer 2027 | Orlando, Florida, United States |  | 2026-12-17 | FY2026 H-1B LCAs (88) |
 | Google | [Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Comp](https://www.google.com/about/careers/applications/jobs/results/132824583739712198) | Moncks Corner, SC, USA | $116,000 to $165,000 | 2026-12-16 | FY2026 H-1B LCAs (8,870) |
 | Shield AI | [Program Manager, Intern Experience](https://jobs.ashbyhq.com/shield/af061c1a-f291-4540-be30-2df5adc22cc5) | Seattle, WA, US |  | 2026-12-16 | defense-linked, FY2026 H-1B LCAs (2) |
 | Google | [Technical Program Manager I, Data Center, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/93211091051389638) | Atlanta, GA, USA | $116,000 to $165,000 | 2026-12-15 | FY2026 H-1B LCAs (8,870) |

@@ -1,11 +1,12 @@
 # Internships and co-ops: HR, legal and policy
 
-518 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+507 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Goldman Sachs | [2027, Americas, Returnship Program, Dallas, Compliance, Seasonal Intern](https://higher.gs.com/roles/191689) | Dallas, TX, United States |  | 2026-12-17 |  |
 | ACLU of New Jersey | [Summer Legal Intern 2027- ACLU-NJ](https://job-boards.greenhouse.io/aclunj/jobs/5511694008) · Summer | Newark, NJ |  | 2026-12-16 |  |
 | Anchor QEA | [Internship - Legal](https://anchorqea.bamboohr.com/careers/882) · Summer 2027 | Houston, Texas, United States | $23/hour | 2026-12-16 | FY2026 H-1B LCAs (2) |
 | Corcept Therapeutics | [Legal & IP Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290792004) | Redwood City, California, United States | $27 to $33/hour | 2026-12-16 |  |
@@ -24,7 +25,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ISO New England, Inc Student Internships | [Student Internship - Interconnection Services & Resource Qualifications Intern](https://job-boards.greenhouse.io/studentinternships/jobs/4455635009) | Windsor, Connecticut, United States |  | 2026-12-16 | no visa sponsorship |
 | ISO New England, Inc Student Internships | [Student Internship - Market Analysis Engineer](https://job-boards.greenhouse.io/studentinternships/jobs/4455620009) | Holyoke, Massachusetts, United States |  | 2026-12-16 | no visa sponsorship |
 | NextGen Federal Systems | [Recruiting / Business Support Internship – Remote](https://jobs.lever.co/nextgenfed/a0b3a592-0dac-4cae-bee4-1e733bd73d55) | Morgantown, West Virginia (remote) |  | 2026-12-16 | defense-linked, US citizens/persons only |
-| CarGurus Early Career | [Events Intern](https://job-boards.greenhouse.io/ecjobb/jobs/8230745) | Boston, Massachusetts, United States |  | 2026-12-16 |  |
 | Premier Automation | [Summer 2027 Internship Opportunities](https://www.premierautomation.com/our-careers?gh_jid=5423501008) · Summer 2027 | Monroeville, PA; Murrysville, PA; Alpharetta, GA |  | 2026-12-16 | no visa sponsorship, US citizens/persons only |
 | CAMS | [Human Resources Intern](https://jobs.lever.co/camstex/20d232eb-986a-449c-aff4-e50086aed060) | Houston, Texas |  | 2026-12-16 |  |
 | WEP Clinical | [Human Resources Intern](https://jobs.lever.co/wepclinical/b6c288e9-3db6-4281-b02c-92773c55a621) | Morrisville, North Carolina, US |  | 2026-12-16 |  |
@@ -76,7 +76,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Tactile Medical | [Human Resources Business Partner Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4532981009) · Summer 2027 | Minneapolis, Minnesota (hybrid) | $24/hour | 2026-12-05 | no visa sponsorship |
 | Xometry | [Recruiting Intern](https://job-boards.greenhouse.io/xometry/jobs/5317288007) | North Bethesda, MD | $22/hour | 2026-12-05 | FY2026 H-1B LCAs (13) |
 | Xometry | [Talent Management Intern](https://job-boards.greenhouse.io/xometry/jobs/5317278007) | North Bethesda, MD | $22/hour | 2026-12-05 | FY2026 H-1B LCAs (13) |
-| Verizon | [Verizon Public Policy: FCBA Summer 2027 Internship](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Washington-District-of-Columbia/Verizon-Public-Policy--FCBA-Summer-2027-Internship_R-1104467) · Summer 2027 | Washington, District of Columbia (hybrid) | $36/hour | 2026-12-05 |  |
 | Verizon | [Verizon Legal: 1L Legal Summer 2027 Internship](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Legal--1L-Legal-Summer-2027-Internship_R-1104464) · Summer 2027 | Basking Ridge, New Jersey (hybrid) | $36/hour | 2026-12-05 |  |
 | Panasonic North America | [Intern - Legal](https://careers.na.panasonic.com/careers-home/jobs/51789) | Bridgeton, Missouri |  | 2026-12-05 |  |
 | Bound | [Human Resources Intern (Summer 2027)](https://ats.rippling.com/bound/jobs/a6610f0f-3761-4e23-8698-5b101f772db5) · Summer 2027 | Ames, IA |  | 2026-12-05 |  |
@@ -212,7 +211,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | GlobalFoundries | [Human Resources Intern, Global Total Rewards (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Human-Resources-Intern--Global-Total-Rewards--Summer-2027-_JR-2604491) · Summer 2027 | USA - New York - Malta | $20 to $40/hour | 2026-11-11 |  |
 | PS Logistics | [Human Resources Internship](https://jobs.smartrecruiters.com/PSLogistics/744000160954419-human-resources-internship) | Indianapolis, IN, us |  | 2026-11-11 |  |
 | Recruitics | [Talent and People Intern](https://recruitics.bamboohr.com/careers/393) | New York, New York, United States | $18/hour | 2026-11-11 |  |
-| SAS Institute | [Summer 2027 - EVAAS Education Policy Graduate Intern](https://careers-sas.icims.com/jobs/42762/summer-2027---evaas-education-policy-graduate-intern/job) · Summer 2027 | Cary HQ, NC | $15 to $49/hour | 2026-11-11 | FY2026 H-1B LCAs (43) |
 | World Wildlife Fund, Inc. | [Plastics Policy and Government Affairs Spring 2027 Undergraduate Intern](https://jobs.smartrecruiters.com/WorldWildlifeFundInc1/744000160959309-plastics-policy-and-government-affairs-spring-2027-undergraduate-intern) · Spring 2027 | Washington D.C., us |  | 2026-11-11 | no visa sponsorship |
 | Robinhood | [People Partner Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614) · Summer 2027 | New York, NY |  | 2026-11-11 |  |
 | TikTok | [Talent Acquisition - Intern (Global Monetization Product and Technology) - 2027 Start](https://lifeattiktok.com/search/7668391824834496773) | New York, New York, United States of America |  | 2026-11-11 | FY2026 H-1B LCAs (409) |
@@ -328,10 +326,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Tpin | [In House Legal Intern/Extern](https://jobs.publicinterestnetwork.org/en/postings/fc05afc0-d47b-4481-a808-c6ce063ea110) · Summer 2026 | Denver, Colorado |  | 2026-11-05 |  |
 | Eye Security | [Working Student Talent Acquisition](https://jobs.ashbyhq.com/eye-security/79f3ca6b-acee-4caa-8e15-0ff1db81333d) | The Hague - hybrid |  | 2026-11-04 |  |
 | Anchor Home | [Human Resources Internship Spring 2027](https://ats.rippling.com/anchorhome/jobs/0d3a626a-583d-4dd8-adbe-ae57420b2f21) · Spring 2027 | Timonium, MD | $17/hour | 2026-11-04 |  |
-| Minitab | [Talent Acquisition Intern](https://job-boards.greenhouse.io/minitab/jobs/8195883003) | State College, Pennsylvania, United States |  | 2026-11-04 | FY2026 H-1B LCAs (2), no visa sponsorship |
 | Raftelis | [Recruiting/OE Intern](https://raftelis.breezy.hr/p/ac6be6085602-recruiting-oe-intern) · Summer 2027 | Charlotte, NC | $25/hour | 2026-11-04 |  |
 | AMOREPACIFIC US, INC | [Talent Acquisition Intern](https://job-boards.greenhouse.io/amorepacificusinc/jobs/4476836009) | New York, NY | $18 to $21/hour | 2026-11-04 | FY2026 H-1B LCAs (3) |
-| SLB | [HR Intern](https://careers.slb.com/jobdescription.aspx?id=EF22516-en_US%201) | Midland, United States |  | 2026-11-04 |  |
 | Stratolaunch | [People Team Intern- Summer 2027](https://job-boards.greenhouse.io/stratolaunch/jobs/5470814008) · Summer 2027 | Mojave, California, United States |  | 2026-11-04 | US citizens/persons only |
 | Antares | [Government Affairs Intern](https://jobs.ashbyhq.com/Antares/0ba5a72f-35b5-451e-b05a-8f96c9d3101e) | DC |  | 2026-11-04 | US citizens/persons only |
 | World Wildlife Fund, Inc. | [Policy and Government Affairs - Spring 2027 Intern](https://jobs.smartrecruiters.com/WorldWildlifeFundInc1/744000158839274-policy-and-government-affairs-spring-2027-intern) · Spring 2027 | Washington D.C., us (hybrid) |  | 2026-11-04 | no visa sponsorship |
@@ -416,8 +412,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | HCSC | [Early Careers - Governance, Risk & Compliance (GRC) Intern](https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/IL---Chicago/Early-Careers---Governance--Risk---Compliance--GRC--Intern_R0059509) | IL - Chicago | $19.13 to $34.17/hour | 2026-10-21 | no visa sponsorship |
 | Polaris | [HR Internship - Summer 2027](https://polaris.wd5.myworkdayjobs.com/PolarisJobs/job/Medina-MN-USA/HR-Internship---Summer-2027_R30526) · Summer 2027 | Medina, MN, USA | $21.50 to $31.50/hour | 2026-10-21 | no visa sponsorship, US citizens/persons only |
 | UPS | [MHR Intern - Labor Relations](https://www.jobs-ups.com/us/en/job/R26038547) | ATLANTA, Georgia, United States of America |  | 2026-10-21 | US citizens/persons only |
-| Bechtel | [27 Intern / US / Human Resources](https://jobs.bechtel.com/us/en/job/297299) | United States | $22.25 to $31.24/hour | 2026-10-20 | no visa sponsorship |
-| Bechtel | [27 Intern / US / International Affairs](https://jobs.bechtel.com/us/en/job/297306) | Washington, District of Columbia, United States | $21.14 to $31.42/hour | 2026-10-20 | no visa sponsorship |
 | Travelers | [Legal Intern](https://travelers.wd5.myworkdayjobs.com/External/job/CA---Diamond-Bar/Legal-Intern_R-52955) | CA - Diamond Bar | $36 to $37/hour | 2026-10-20 | no visa sponsorship |
 | Entegris | [Human Resources Co-Op](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Bloomington-MN/Human-Resources-Co-Op_REQ-14404-1) · Spring 2027 | Bloomington, MN | $20 to $30/hour | 2026-10-20 | FY2026 H-1B LCAs (29) |
 | SWBC | [HR Staffing Intern (Onsite)](https://swbc.wd1.myworkdayjobs.com/swbccareers/job/San-Antonio-TX/HR-Staffing-Intern_R0013983-1) | San Antonio, TX |  | 2026-10-20 |  |
@@ -441,26 +435,22 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Travelers | [Legal Intern](https://travelers.wd5.myworkdayjobs.com/External/job/IL---Chicago/Legal-Intern_R-52968) | IL - Chicago | $36 to $37/hour | 2026-10-20 | no visa sponsorship |
 | Danaher | [Regulatory Compliance Intern - Summer 2027](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Logan-Utah-United-States/Regulatory-Compliance-Intern---Summer-2027_R1319127) · Summer 2027 | Logan, Utah, United States |  | 2026-10-20 | FY2026 H-1B LCAs (1) |
 | Danaher | [IT Governance, Risk & Compliance Intern](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Coralville-Iowa-United-States/IT-Governance--Risk---Compliance-Intern_R1316774) | Coralville, Iowa, United States | $30/hour | 2026-10-20 | FY2026 H-1B LCAs (1) |
-| SIG | [Compliance Co-op with Drexel University](https://careers.sig.com/careers-home/jobs/11669) | Bala Cynwyd (Philadelphia Area), Pennsylvania |  | 2026-10-20 | no visa sponsorship |
 | Bosch | [Information Security and Privacy Intern](https://jobs.smartrecruiters.com/BoschGroup/744000155120934-information-security-and-privacy-intern) | Farmington Hills, MI, us |  | 2026-10-20 |  |
 | Bosch | [HR Intern - Winter 2027](https://jobs.smartrecruiters.com/BoschGroup/744000154905820-hr-intern-winter-2027) · Winter 2027 | Farmington Hills, MI, us |  | 2026-10-20 |  |
 | Rocket Lab | [Export Compliance Intern Spring 2027](https://job-boards.greenhouse.io/rocketlab/jobs/8013534003) · Spring 2027 | Long Beach, CA | $25/hour | 2026-10-20 | US citizens/persons only |
-| SLB | [HR Intern](https://careers.slb.com/jobdescription.aspx?id=EF21582-en_US%201) | Rosharon, United States |  | 2026-10-20 | no visa sponsorship |
 | Databricks | [Product Design Intern (2027 Start)](https://databricks.com/company/careers/open-positions/job?gh_jid=8787352002) · Spring 2028 | San Francisco, California; Seattle, Washington | $34 to $42/hour | 2026-10-20 | FY2026 H-1B LCAs (623) |
-| Constellation Energy | [Spring 2027 Public Policy Intern (Austin, TX)](https://jobs.constellationenergy.com/careers-home/jobs/139812) · Spring 2027 | Austin, Texas |  | 2026-10-20 |  |
 | Intuit | [Summer 2027: Technical Compliance Manager Intern](https://jobs.intuit.com/job/san-diego/summer-2027-technical-compliance-manager-intern/27595/101632992496) · Summer 2027 | San Diego, California | $39 to $70/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
 | Quanta Services | [Quanta Services Internship(s) - All Degrees / Summer 2027](https://careers-quanta.icims.com/jobs/19003/quanta-services-internship%28s%29---all-degrees-%7c-summer-2027/job) · Summer 2027 | Houston, TX |  | 2026-10-20 |  |
 | Muon Space | [Legal Intern (Summer 2027)](https://job-boards.greenhouse.io/muonspace/jobs/5253395007) · Summer 2027 | Remote | $50/hour | 2026-10-20 | US citizens/persons only |
 | ICF | [2027 Summer Intern, Energy Markets and Policy (Reston, VA; Arlington, VA)](https://careers.icf.com/us/en/job/R2603249) · Summer 2027 | Reston, Virginia, United States of America | $37,855 to $77,869 | 2026-10-20 | US citizens/persons only |
 | Garmin | [International Trade Compliance Intern](https://careers.garmin.com/careers-home/jobs/19975) | Olathe, Kansas |  | 2026-10-20 |  |
-| Kinder Morgan | [2027 BOLT Intern- Human Resources (Compensation)](https://careers.kindermorgan.com/careers-home/jobs/6309) | HOUSTON, Texas |  | 2026-10-20 | FY2026 H-1B LCAs (5) |
 | SLB | [Learning & Competency Training Intern](https://careers.slb.com/jobdescription.aspx?id=EF18559-en_US%201) | Houston, United States |  | 2026-10-20 |  |
-| SLB | [HR Intern](https://careers.slb.com/jobdescription.aspx?id=EF20388-en_US%201) | Houston, United States |  | 2026-10-20 |  |
-| SLB | [HR Intern](https://careers.slb.com/jobdescription.aspx?id=EF20908-en_US%201) | Shreveport, United States |  | 2026-10-20 |  |
-| SLB | [Student Intern](https://careers.slb.com/jobdescription.aspx?id=EF20377-en_US%201) | Houston, United States |  | 2026-10-20 |  |
 | SLB | [Student Intern](https://careers.slb.com/jobdescription.aspx?id=EF20777-en_US%201) | Houston, United States |  | 2026-10-20 |  |
 | SLB | [Student Intern](https://careers.slb.com/jobdescription.aspx?id=EF20778-en_US%201) | Houston, United States |  | 2026-10-20 |  |
+| SLB | [HR Intern](https://careers.slb.com/jobdescription.aspx?id=EF20908-en_US%201) | Shreveport, United States |  | 2026-10-20 |  |
 | SLB | [Student Intern](https://careers.slb.com/jobdescription.aspx?id=EF20376-en_US%201) | Houston, United States |  | 2026-10-20 |  |
+| SLB | [Student Intern](https://careers.slb.com/jobdescription.aspx?id=EF20377-en_US%201) | Houston, United States |  | 2026-10-20 |  |
+| SLB | [HR Intern](https://careers.slb.com/jobdescription.aspx?id=EF20388-en_US%201) | Houston, United States |  | 2026-10-20 |  |
 | SLB | [HR Intern](https://careers.slb.com/jobdescription.aspx?id=EF20393-en_US%201) | Houston, United States |  | 2026-10-20 |  |
 | SLB | [HR Intern](https://careers.slb.com/jobdescription.aspx?id=EF20909-en_US%201) | Houston, United States |  | 2026-10-20 |  |
 | Cisco | [Legal Summer Intern Rising 2L (Intern) - United States](https://careers.cisco.com/global/en/job/2025447) · Summer | Research Triangle Park, North Carolina, United States of America | $44,000 to $185,000 | 2026-10-20 |  |
@@ -477,7 +467,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BNSF Railway | [Engineering (Roadway Equipment) Summer Intern 2027](https://jobs.bnsf.com/us/en/job/95689) · Summer | Fort Worth, TX, United States |  | 2026-10-20 |  |
 | Panasonic North America | [Intern - HR Rotation](https://careers.na.panasonic.com/careers-home/jobs/50753) · Summer 2027 | Bridgeton, Missouri |  | 2026-10-20 |  |
 | American Express | [Campus Graduate Masters Summer Internship Program - 2027, Global Risk & Compliance - New York, NY](https://careers.americanexpress.com/en/sites/CX_1/job/26013037) · Summer | New York, NY, United States |  | 2026-10-20 | no visa sponsorship |
-| Quanta Services | [Human Resources Intern](https://careers-quanta.icims.com/jobs/18076/human-resources-intern/job) | Aurora, CO | $20 to $25/hour | 2026-10-20 | no visa sponsorship |
 | DTCC | [Compliance Intern [2027 Internship Program]](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214571) · Spring 2028 | Jersey City, NJ, United States (hybrid) |  | 2026-10-20 | no visa sponsorship |
 | Lennox | [SAP/Kronos HR Intern](https://globalcareers-lennox.icims.com/jobs/54560/sap-kronos-hr-intern/job) | Richardson, TX | $22.50 to $25/hour | 2026-10-20 |  |
 | DTCC | [Government Relations Intern [2027 Internship Program]](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214570) · Spring 2028 | Washington, DC, United States (hybrid) |  | 2026-10-20 | no visa sponsorship |

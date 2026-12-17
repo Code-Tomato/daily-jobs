@@ -1,11 +1,14 @@
 # Internships and co-ops: Science and research
 
-154 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+152 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AbbVie | [2027 Biologics Analytical Research & Development Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017490836-2027-biologics-analytical-research-development-intern) | North Chicago, IL, us |  | 2026-12-17 | FY2026 H-1B LCAs (178) |
+| Pacific Northwest National Laboratory | [PhD Intern - Quantum Computing](https://careers.pnnl.gov/careers-home/jobs/16190) | United States; Richland, Washington; Seattle, Washington (remote) | $24.04 to $36.06/hour | 2026-12-17 | US citizens/persons only, clearance |
+| Scripps Research | [INTERN RESEARCH - Cravatt Lab](https://recruiting2.ultipro.com/SCR1003TSRI/JobBoard/98759e7d-7ede-4c0b-ac7b-2c6293c7b522/OpportunityDetail?opportunityId=ff3a81ff-1a9d-4755-a948-82fddbacb01d) | San Diego, CA, USA | $18.35 to $23/hour | 2026-12-17 |  |
 | AbbVie | [2027 Peptide Process Chemistry Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017462826-2027-peptide-process-chemistry-intern-phd-) | North Chicago, IL, us |  | 2026-12-16 | FY2026 H-1B LCAs (178) |
 | Infleqtion | [Summer 2027 Quantum Physicist Intern](https://apply.workable.com/j/084601DB2C) · Summer 2027 | Madison, Wisconsin, United States | $25 to $35/hour | 2026-12-16 |  |
 | National Laboratory of the Rockies (NREL) | [Undergraduate/Graduate Intern (year-round) –Chemical Engineering/Biomass conversion/Catalytic upgrading/Organi](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergraduate-Graduate-Intern--year-round---Chemical-Engineering-Biomass-conversion-Catalytic-upgrading-Organic-Chemistry_R14725) | Golden, CO | $51,200 to $81,900 | 2026-12-16 |  |
@@ -41,7 +44,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AbbVie | [2027 Clinical Pharmacology Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017276057-2027-clinical-pharmacology-intern-phd-) | North Chicago, IL, us |  | 2026-12-08 | FY2026 H-1B LCAs (178) |
 | AbbVie | [2027 Biologics Analytical Research & Development Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017276176-2027-biologics-analytical-research-development-intern) | North Chicago, IL, us |  | 2026-12-08 | FY2026 H-1B LCAs (178) |
 | ICF | [2027 Summer Intern, Wildlife Biologist (TX)](https://careers.icf.com/us/en/job/R2603412) · Summer 2027 | Austin, Texas, United States of America | $34,564 to $58,758 | 2026-12-08 | no visa sponsorship |
-| Samsung Research America Internship | [2027 Spring/Summer Intern, Memory and Personalization](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002) · Spring 2027 | 665 Clyde Avenue, Mountain View, CA, USA | $44 to $63/hour | 2026-12-08 |  |
 | TerraPower LLC. | [Health Physicist Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535637009) | Everett, WA | $23.15 to $40.22/hour | 2026-12-05 |  |
 | TerraPower LLC. | [R&D Radiochemistry Intern - TPI](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535625009) | Everett, WA | $23.15 to $52.85/hour | 2026-12-05 |  |
 | National Laboratory of the Rockies (NREL) | [Post Undergraduate/Graduate (Year-Round) Intern – Molecular Biology](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Post-Undergraduate-Graduate--Year-Round--Intern---Molecular-Biology_R14633) | Golden, CO | $39,600 to $63,400 | 2026-12-04 |  |
@@ -73,7 +75,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | National Laboratory of the Rockies (NREL) | [Undergraduate/Graduate Internship – Biochemistry/Molecular Biology/Fermentation](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergraduate-Graduate-Internship---Biochemistry-Molecular-Biology-Fermentation_R14619) | Golden, CO | $39,600 to $63,400 | 2026-11-14 |  |
 | Entegris | [Research Associate Intern - Summer 2027](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Aurora-IL/Research-Associate-Intern---Summer-2027_REQ-15864) · Summer 2027 | Aurora, IL | $20 to $30/hour | 2026-11-13 | FY2026 H-1B LCAs (29) |
 | Entegris | [Research Associate Intern - Summer 2027](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Aurora-IL/Research-Associate-Intern---Summer-2027_REQ-15849) · Summer 2027 | Aurora, IL | $20 to $30/hour | 2026-11-13 | FY2026 H-1B LCAs (29) |
-| Pacific Northwest National Laboratory | [PhD Intern - Atmospheric Chemistry](https://careers.pnnl.gov/careers-home/jobs/13715) | Richland, Washington | $24.04 to $36.06/hour | 2026-11-13 | US citizens/persons only, clearance |
 | HPE | [HPE Labs - Systems Architecture Lab Research Associate Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Systems-Architecture-Lab-Research-Associate-Intern_1218728) | Milpitas, California, United States of America | $90,002 to $193,752 | 2026-11-12 |  |
 | Entegris | [Analytical Chemist Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Danbury-CT/Analytical-Chemist-Intern_REQ-15855) · Summer 2027 | Danbury, CT | $20 to $30/hour | 2026-11-11 | FY2026 H-1B LCAs (29) |
 | Entegris | [Microanalysis Scientist Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Microanalysis-Scientist-Intern_REQ-15842) · Summer 2027 | Billerica, MA | $20 to $30/hour | 2026-11-11 | FY2026 H-1B LCAs (29) |
@@ -103,7 +104,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AbbVie | [2027 Synthetic Chemistry Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990016617336-2027-synthetic-chemistry-intern-phd-) | North Chicago, IL, us |  | 2026-11-04 | FY2026 H-1B LCAs (178) |
 | Tenet Healthcare | [Cath Lab Tech Extern](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603027812) | Rock Hill, SC, United States |  | 2026-11-04 |  |
 | Continental Group Sector ContiTech | [CO-OP Engineering Lab](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000158575235-co-op-engineering-lab) | Marysville, Ohio, us |  | 2026-11-04 |  |
-| Flagship Pioneering Co-Op Program | [Tilde Bio: Bioconjugation Chemistry Co-Op](https://job-boards.greenhouse.io/fspco-op012325/jobs/8919167002) | Cambridge, MA USA | $25 to $35/hour | 2026-11-04 |  |
 | AbbVie | [2027 PDS&T Bioassay Scientist Co-Op (June - Dec)](https://jobs.smartrecruiters.com/AbbVie/3743990016415816-2027-pds-t-bioassay-scientist-co-op-june-dec-) | Irvine, CA, us |  | 2026-11-04 | FY2026 H-1B LCAs (178) |
 | AbbVie | [2027 Biologics Analytical Development Co-Op (July-Dec)](https://jobs.smartrecruiters.com/AbbVie/3743990016415256-2027-biologics-analytical-development-co-op-july-dec-) | Waltham, MA, us |  | 2026-11-04 | FY2026 H-1B LCAs (178) |
 | BillionToOne | [Research Associate Intern](https://job-boards.greenhouse.io/billiontoone/jobs/4747865005) · Fall 2027 | Menlo Park, CA | $25/hour | 2026-11-04 | FY2026 H-1B LCAs (8) |
@@ -114,7 +114,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Flagship Pioneering Co-Op Program | [Flagship Labs 117: Generative Chemistry Co-Op](https://job-boards.greenhouse.io/fspco-op012325/jobs/8845062002) | Cambridge, MA USA | $25 to $35/hour | 2026-11-04 |  |
 | Ginkgo Bioworks Inc. | [Automation Scientist Graduate Intern, RAC Operations](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5249264007) | Boston, Massachusetts | $37,700 to $53,500 | 2026-11-04 | FY2026 H-1B LCAs (7) |
 | Cartesian Systems | [Micro-Intern: Research Assistant (IAP - Alumni Host)](https://job-boards.greenhouse.io/cartesiansystems/jobs/4408725009) | Cambridge, MA | $20 to $25/hour | 2026-11-04 | FY2026 H-1B LCAs (2) |
-| Flagship Pioneering Co-Op Program | [Flagship Labs 116: Protein Chemistry Co-Op](https://job-boards.greenhouse.io/fspco-op012325/jobs/8766460002) | Cambridge, MA USA | $25 to $35/hour | 2026-11-04 |  |
 | SGS | [Summer Internship - Lab Technician](https://jobs.smartrecruiters.com/SGS/744000143536639-summer-internship-lab-technician) · Summer | Appleton, WI, us | $16/hour | 2026-11-04 |  |
 | Terasaki Institute for Biomedical Innovation | [Jr Biomedical Intern - 2026 (Year Round)](https://terasakiinstitute.bamboohr.com/careers/75) | Woodland Hills, California, United States |  | 2026-11-04 |  |
 | Ginkgo Bioworks Inc. | [Automation Scientist Intern, RAC Operations](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5022683007) | Boston, Massachusetts | $37,700 to $53,500 | 2026-11-04 | FY2026 H-1B LCAs (7) |
@@ -125,7 +124,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | KLA | [Chemistry R&D Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Totowa-NJ/Chemistry-R-D-Intern_2642152-1) · Summer 2027 | Totowa, NJ | $31.50 to $50/hour | 2026-10-24 |  |
 | Microsoft | [Research Intern - Gray Systems Lab (GSL)](https://apply.careers.microsoft.com/careers/job/1970393557045445) | Redmond, WA, US; Mountain View, CA, US | $6,810 to $14,610/month | 2026-10-23 | FY2026 H-1B LCAs (6,067) |
 | KLA | [Analytical Chemist Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Totowa-NJ/Analytical-Chemist-Intern_2642081-2) | Totowa, NJ | $31.50 to $50/hour | 2026-10-22 |  |
-| Varda | [Pharmaceutical Lab Internship (Crystallization) Summer 2027](https://job-boards.greenhouse.io/vardaspace/jobs/8040897003) · Summer 2027 | El Segundo, California, United States |  | 2026-10-22 | US citizens/persons only |
+| Varda | [Pharmaceutical Lab Internship (Crystallization) Summer 2027](https://job-boards.greenhouse.io/vardaspace/jobs/8040897003?gh_jid=8040897003) · Summer 2027 | El Segundo, California, United States |  | 2026-10-22 | US citizens/persons only |
 | Fluor | [Engineering Technician I- Chemical Engineering Internship](https://careers.fluor.com/careers/job/1099556116892) | Houston, US-TX, United States | $43,000 to $66,000 | 2026-10-21 |  |
 | HF Sinclair | [Intern Chemist](https://careers.hfsinclair.com/job/Petrolia-Intern-Chemist-PA-16050/1435063700/) | Petrolia, PA, US |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
 | Marathon Petroleum | [Refining Chemical Engineering Intern/Co-op Summer 2027](https://mpc.wd1.myworkdayjobs.com/MPCCareers/job/Findlay-Ohio/Refining-Chemical-Engineering-Intern-Co-op-Summer-2027_00024022) · Summer 2027 | Findlay, Ohio |  | 2026-10-20 | no visa sponsorship |
@@ -150,7 +149,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Scripps Research | [INTERN RESEARCH STUDENT NONPAID - SANNA LAB](https://recruiting2.ultipro.com/SCR1003TSRI/JobBoard/98759e7d-7ede-4c0b-ac7b-2c6293c7b522/OpportunityDetail?opportunityId=d0dae5fa-a3a8-4a63-bb87-2c11e7c61a89) | San Diego, CA, USA |  | 2026-10-20 |  |
 | Ascension | [Cath Lab Tech Intern](https://jobs.ascension.org/us/en/job/2026-445061) | Racine, WI, US |  | 2026-10-20 |  |
 | Etched | [Lab Operations Intern](https://jobs.ashbyhq.com/Etched/7d400861-c124-475f-8cef-73b9fd5199cf) | San Jose |  | 2026-10-20 |  |
-| Southwest Research Institute | [STUDENT ASSISTANT-R&D - STUDENT ENGINEER - Laboratory Engineer](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=18-01640) · Fall 2026 | San Antonio, Texas |  | 2026-10-20 | FY2026 H-1B LCAs (12), US citizens/persons only |
 | Tenet Healthcare | [Lab Student Extern - Float Pool](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2503025142) | West Palm Beach, FL, United States |  | 2026-10-20 |  |
 | La Jolla Institute for Immunology | [Immunology Intern](https://jobs.dayforcehcm.com/en-US/lji/CANDIDATEPORTAL/jobs/1583) | 9420 Athena Cir, La Jolla, CA 92037, USA |  | 2026-10-20 | FY2026 H-1B LCAs (13) |
 | UTMB Health | [Student Assistant, Clinical Laboratory Sciences](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2506203&lang=en) | United States-Texas-Galveston |  | 2026-10-20 |  |

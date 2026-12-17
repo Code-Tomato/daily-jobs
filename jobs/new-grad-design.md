@@ -1,13 +1,15 @@
 # New grad and entry level: Design and creative
 
-187 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+185 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Cricut | [UX Designer](https://jobs.smartrecruiters.com/Cricut/744000167502939-ux-designer) | South Jordan, UT, us (remote) |  | 2026-12-17 | FY2026 H-1B LCAs (23) |
+| Crunchyroll, LLC | [Junior Graphic Designer, Crunchyroll Ecommerce](https://boards.greenhouse.io/crunchyroll/jobs/8487430?gh_jid=8487430) | Los Angeles, California, United States (hybrid) | $64,720 to $80,000 | 2026-12-17 | FY2026 H-1B LCAs (31) |
+| SOSi | [UI/UX Designer](https://jobs.smartrecruiters.com/SOSi1/3743990017496656-ui-ux-designer) | Chantilly, VA, us |  | 2026-12-17 |  |
 | American Giant | [Junior Graphic Designer](https://americangiant.bamboohr.com/careers/87) | Brooklyn, New York, United States | $55,000 to $65,000 | 2026-12-16 |  |
-| Target | [UX Designer - Search & Recommendations](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/UX-Designer---Search---Recommendations_R0000475220-1) | 1000 Nicollet Mall, Minneapolis,MN 55403-2542 | $75,400 to $135,700 | 2026-12-16 |  |
 | MIT Lincoln Laboratory | [UX/Human Factors Engineer](https://careers.ll.mit.edu/job/Lexington-UXHuman-Factors-Engineer-MA-02420/1448357300/) | Lexington, MA, US | $92,000 to $128,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | Konrad | [UI/UX Designer](https://www.konrad.com/careers/job/8234873003?gh_jid=8234873003) | New York | $80,000 to $100,000 | 2026-12-15 |  |
 | Small Potato Trucking | [UX: CDL-A Night Shift Driver – No-Touch Regional Freight](https://small-potato-trucking.breezy.hr/p/6e05ba2ce27a-ux-cdl-a-night-shift-driver-no-touch-regional-freight) | Chesterfield, MO | $1,400/week | 2026-12-15 |  |
@@ -86,7 +88,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Online Labels Group | [Flexographic Press Operator](https://online-labels.breezy.hr/p/0a3c014235e6-flexographic-press-operator) | 12177 28th Street N St. Petersburg, FL |  | 2026-11-07 |  |
 | OHM Advisors | [Plumbing Designer](https://apply.workable.com/j/879A49B21C) | St. Petersburg, Florida, United States |  | 2026-11-07 |  |
 | RTM Business Group | [Junior Producer](https://apply.workable.com/j/C95C318714) | Georgia, United States (hybrid) | $50,000 to $70,000 | 2026-11-07 |  |
-| F. Schumacher & Co. | [Junior Graphic Designer](https://job-boards.greenhouse.io/fschumacherco/jobs/5474520008) | New York, NY | $55,000 to $60,000 | 2026-11-06 |  |
 | ConsumerAffairs | [Video Producer](https://apply.workable.com/j/45BACC36FD) | Tulsa, Oklahoma, United States |  | 2026-11-06 |  |
 | Airrack | [Junior Producer](https://apply.workable.com/j/BE04CD0080) | Los Angeles, California, United States |  | 2026-11-06 |  |
 | NewSpring Church | [Children's Ministry Designer-Illustrator](https://newspring.bamboohr.com/careers/97) | Anderson, South Carolina, United States |  | 2026-11-05 |  |
@@ -114,7 +115,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Jobs for Lebanon | [Freelance Graphic Designer](https://jobs.smartrecruiters.com/JobsForLebanon/743999930230516-freelance-graphic-designer) | Remote, OR, us |  | 2026-11-05 |  |
 | Stoss | [Landscape Designer - Boston, MA & Los Angeles, CA](https://stoss-inc.breezy.hr/p/d4fcbdb5b7ec-landscape-designer-boston-ma-los-angeles-ca) | Boston, MA |  | 2026-11-05 |  |
 | AP on AP Media | [Audio Producer](https://jobs.smartrecruiters.com/APOnAPMedia/743999721386886-audio-producer) | Brooklyn, NY, us |  | 2026-11-05 |  |
-| Rice University | [Producer of Broadcast Services](https://emdz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/6356) | United States |  | 2026-11-04 |  |
 | Jackson Spalding | [Junior Designer](https://ats.rippling.com/jackson-spalding/jobs/787c5542-0e88-47aa-8fe5-713212367328) | Atlanta, GA |  | 2026-11-04 |  |
 | Heavy Construction Systems Specialists, LLC | [Product Designer I](https://jobs.gem.com/heavy-construction-systems-specialists-llc/am9icG9zdDoRG9Mm9wyfqMehtdh9PpQE) | Remote |  | 2026-11-04 |  |
 | CannonDesign | [Interior Designer - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8906456002) | Chicago, IL | $23.53 to $26.46/hour | 2026-11-04 |  |
@@ -136,7 +136,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | The Quality Group | [Packaging Designer (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/4967676101) | Hamburg (hybrid) |  | 2026-11-04 |  |
 | The Quality Group GmbH | [Packaging Designer (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/4967675101) | Hamburg (hybrid) |  | 2026-11-04 |  |
 | Virtualitics, Inc | [Product Designer](https://jobs.lever.co/virtualitics/1a10e5a8-1127-4e6e-a7a0-56f800398d19) | Remote |  | 2026-11-04 |  |
-| Tecovas | [Junior Designer, Men's Footwear](https://job-boards.greenhouse.io/tecovas/jobs/8756968002) | Austin, TX |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Patriot Growth Insurance Services, LLC | [Commercial Lines Producer](https://job-boards.greenhouse.io/patriotgrowthinsuranceservicesllc/jobs/4370621009) | Waterloo, IA | $55,000 to $260,000 | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | CannonDesign | [Designer - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8652909002) | St. Louis, MO |  | 2026-11-04 |  |
 | DLR Group | [Designer, Justice & Civic](https://job-boards.greenhouse.io/dlrgroup/jobs/5366446008) | Phoenix, Arizona, United States (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (12) |
@@ -176,16 +175,15 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [User Researcher](https://lifeattiktok.com/search/7699070278786058549) | San Jose, California, United States of America |  | 2026-10-24 | FY2026 H-1B LCAs (409) |
 | RSM US | [UX Design Manager](https://rsm.wd1.myworkdayjobs.com/RSMCareers/job/Chicago/UX-Design-Manager_JR122014) | Chicago | $126,500 to $223,900 | 2026-10-22 | FY2026 H-1B LCAs (61), no visa sponsorship |
 | Electronic Arts | [Experience Designer - Madden Core](https://jobs.ea.com/en_US/careers/JobDetail/Experience-Designer-I/216492) | Orlando, United States of America |  | 2026-10-22 | FY2026 H-1B LCAs (129) |
+| Kiewit | [BIM Designer - Kiewit Industrial & Water Engineering](https://kiewitcareers.kiewit.com/job/Lenexa-BIM-Designer-Kiewit-Industrial-&-Water-Engineering-KS/1420673500/) | Lenexa, KS, US |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Cook Children's | [Registered Polysomnographic Tech (RPSGT)](https://cookchildrens.wd1.myworkdayjobs.com/Cook_Childrens_Careers/job/Fort-Worth-TX/Polysomnographic-Tech--RPSGT-_JR-119823) | Fort Worth, TX |  | 2026-10-20 |  |
 | Cook Children's | [Registered Polysomnographic Tech (RPSGT)](https://cookchildrens.wd1.myworkdayjobs.com/Cook_Childrens_Careers/job/Fort-Worth-TX/Polysomnographic-Tech--RPSGT-_JR-112297) | Fort Worth, TX |  | 2026-10-20 |  |
 | Hyundai Motor America | [Hyundai Design Center - Interior Designer I](https://careers-americas.hyundai.com/hatci/job/Irvine-Hyundai-Design-Center-Interior-Designer-I-CA-92618/1381053500/) | Irvine, CA, US | $75,000 to $112,000 | 2026-10-20 |  |
 | Paramount | [Digital Producer, WJZ](https://careers.paramount.com/job/Baltimore-Digital-Producer%2C-WJZ-MD-21211/1386247100/) | Baltimore, MD, US | $35/hour | 2026-10-20 |  |
 | Worley | [Piping Designer Level I](https://jobs.worley.com/careers/job/1133916402118) | Long Beach, CA, US; Monrovia, CA, US | $31.07 to $45.69/hour | 2026-10-20 |  |
-| Kiewit | [BIM Designer - Kiewit Industrial & Water Engineering](https://kiewitcareers.kiewit.com/job/Lenexa-BIM-Designer-Kiewit-Industrial-&-Water-Engineering-KS/1420673500/) | Lenexa, KS, US |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Service Corporation International | [Memorial Designer](https://sci.wd5.myworkdayjobs.com/SCI/job/TX---Pflugerville/Memorial-Designer_Req167535) | TX - Pflugerville |  | 2026-10-20 |  |
 | DNOW | [Engineering Designer](https://distributionnow.wd5.myworkdayjobs.com/DNOW_Careers/job/US-CO-Denver-1422-Delgany-Street-Suite-100/Engineering-Designer_R08523) | US CO Denver 1422 Delgany Street, Suite 100 |  | 2026-10-20 |  |
 | xAI | [Data Visualization Engineer](https://job-boards.greenhouse.io/xai/jobs/5265194007) | Palo Alto, CA | $100,000 to $198,000 | 2026-10-20 | US citizens/persons only |
-| Quanta Services | [Piping Designer](https://careers-quanta.icims.com/jobs/18961/piping-designer/job) | Huntersville, NC |  | 2026-10-20 |  |
 | The New York Times | [Journalist, Graphics Intensive](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4728037005) | New York, NY | $82,414.80 | 2026-10-20 |  |
 | TikTok | [Product Designer Graduate (TikTok-Design) - 2027 Start](https://lifeattiktok.com/search/7667791791502821637) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Effect Designer Graduate (TikTok-Design) - 2027 Start](https://lifeattiktok.com/search/7667849876715374853) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |

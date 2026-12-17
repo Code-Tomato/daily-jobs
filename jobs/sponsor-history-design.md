@@ -1,11 +1,14 @@
 # Early careers at employers with H-1B filing history: Design and creative
 
-68 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+69 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Cricut | [UX Designer](https://jobs.smartrecruiters.com/Cricut/744000167502939-ux-designer) | South Jordan, UT, us (remote) |  | 2026-12-17 | FY2026 H-1B LCAs (23) |
+| Crunchyroll, LLC | [Junior Graphic Designer, Crunchyroll Ecommerce](https://boards.greenhouse.io/crunchyroll/jobs/8487430?gh_jid=8487430) | Los Angeles, California, United States (hybrid) | $64,720 to $80,000 | 2026-12-17 | FY2026 H-1B LCAs (31) |
+| Gradient Experience | [Video & Photo Intern](https://gradient.bamboohr.com/careers/126) | New York, New York, United States | $1,500/month | 2026-12-17 | FY2026 H-1B LCAs (1) |
 | Engramme | [Product & Motion Design (Co-op / extended internship)](https://jobs.ashbyhq.com/engramme/92c1ef96-bd2c-4dee-adbf-898ba574b438) | San Francisco |  | 2026-12-16 | FY2026 H-1B LCAs (2) |
 | Smithsonian Institution | [Visual Information Specialist (Graphic Design), IS-1084-11](https://trustcareers.si.edu/en/postings/b7881ab9-aff8-4e6a-b3cc-f6791b9da93c) | Washington, DC |  | 2026-12-15 | FY2026 H-1B LCAs (3) |
 | Eight Sleep | [Creative Producer Intern 2027 (New York)](https://jobs.ashbyhq.com/eightsleep/27512baf-ad6f-4ad4-87e8-53e32e877d6a) | New York City |  | 2026-12-14 | FY2026 H-1B LCAs (3) |
@@ -37,13 +40,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AccuWeather | [Weather Graphics Production Artist](https://job-boards.greenhouse.io/accuweather/jobs/8367396) | State College, PA |  | 2026-11-10 | FY2026 H-1B LCAs (1) |
 | Deeplocal | [Creative Technology Intern- Summer 2027](https://job-boards.greenhouse.io/deeplocal/jobs/8360330) · Summer 2027 | Pittsburgh | $29 to $37/hour | 2026-11-07 | FY2026 H-1B LCAs (1) |
 | Skydio | [UX Product Design Intern](https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1) | San Mateo, California, United States | $47 to $70/hour | 2026-11-07 | defense-linked, FY2026 H-1B LCAs (36) |
-| Snappr | [Visual Journalist Intern (Photo + Video), Snappr News](https://jobs.lever.co/snappr/dd7e6c07-0c7b-47a6-873a-fc6ed770d291) | San Francisco, CA | $25/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | Crystal Dynamics | [Game Design Intern [Spring 2027]](https://job-boards.greenhouse.io/crystaldynamics/jobs/4747682005) · Spring 2027 | Remote/Flexible - United States | $21 to $24/hour | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Embedding VC | [Product Designer](https://jobs.ashbyhq.com/embedding-vc/e5cc6c69-27a2-4fe1-992e-7246c1130515) | Mountain View, CA | $120,000 to $170,000 | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Mammoth Brands | [Junior Creative Strategist](https://job-boards.greenhouse.io/mammothbrands/jobs/8192193) | New York, NY | $90,800 to $113,500 | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | Hachette Book Group | [Junior Designer, Artisan Books](https://jobs.gem.com/hachette-book-group/am9icG9zdDq4gNO5VDyVBFM9h0FQsnZv) | 1290 Avenue of the Americas | $55,500 | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | Timmons Group | [Landscape Designer Internship - Summer 2027](https://jobs.smartrecruiters.com/TimmonsGroup1/744000148861879-landscape-designer-internship-summer-2027) · Summer 2027 | Charlottesville, VA, us | $25/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| Tecovas | [Junior Designer, Men's Footwear](https://job-boards.greenhouse.io/tecovas/jobs/8756968002) | Austin, TX |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Patriot Growth Insurance Services, LLC | [Commercial Lines Producer](https://job-boards.greenhouse.io/patriotgrowthinsuranceservicesllc/jobs/4370621009) | Waterloo, IA | $55,000 to $260,000 | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | DLR Group | [Designer, Justice & Civic](https://job-boards.greenhouse.io/dlrgroup/jobs/5366446008) | Phoenix, Arizona, United States (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (12) |
 | SWA Group | [Entry-Level Landscape Designer (1-3 years)](https://swa-group.breezy.hr/p/6da9365001fb-entry-level-landscape-designer-1-3-years) | Sausalito, CA |  | 2026-11-04 | FY2026 H-1B LCAs (24) |

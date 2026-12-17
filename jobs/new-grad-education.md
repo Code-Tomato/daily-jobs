@@ -1,11 +1,23 @@
 # New grad and entry level: Education
 
-382 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+392 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of New York | [Librarian](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504506-librarian) | New York City, NY, us |  | 2026-12-17 |  |
+| Apollo After School | [After School Educator (North- West Chicago)](https://apollo-after-school.breezy.hr/p/172bc0a53ee2-after-school-educator-north-west-chicago) | Chicago, IL | $20/hour | 2026-12-17 |  |
+| KIPP | [High School Electives Teacher (Music, Art, Physical Education, Drama, Dance, etc)](https://jobs.smartrecruiters.com/KIPP/744000167525516-high-school-electives-teacher-music-art-physical-education-drama-dance-etc-) | Columbus, OH, us |  | 2026-12-17 |  |
+| KIPP | [High School Teacher (SY 27-28)](https://jobs.smartrecruiters.com/KIPP/744000167525680-high-school-teacher-sy-27-28-) | Columbus, OH, us |  | 2026-12-17 |  |
+| KIPP | [Middle School Teacher (SY 27-28)](https://jobs.smartrecruiters.com/KIPP/744000167523779-middle-school-teacher-sy-27-28-) | Columbus, OH, us |  | 2026-12-17 |  |
+| KIPP | [Elementary School Teacher (Grades 2–5) (SY 27-28)](https://jobs.smartrecruiters.com/KIPP/744000167493509-elementary-school-teacher-grades-2-5-sy-27-28-) | Columbus, OH, us |  | 2026-12-17 |  |
+| KIPP | [Kindergarten/ 1st Grade Building-Wide Support Teacher (Team Teacher- SY 27-28)](https://jobs.smartrecruiters.com/KIPP/744000167485209-kindergarten-1st-grade-building-wide-support-teacher-team-teacher-sy-27-28-) | Columbus, OH, us |  | 2026-12-17 |  |
+| KIPP | [Kindergarten/ 1st Grade Teacher (SY 27-28)](https://jobs.smartrecruiters.com/KIPP/744000167479926-kindergarten-1st-grade-teacher-sy-27-28-) | Columbus, OH, us |  | 2026-12-17 |  |
+| Revolution Prep | [Professional Remote Tutor - SAT/ACT & Academics](https://ats.rippling.com/revolution-prep-careers/jobs/20245f30-40a4-411b-85e2-3dfdb6826d7c) | IL (remote) | $25 to $29/hour | 2026-12-17 |  |
+| Revolution Prep | [Professional Remote Tutor - SAT/ACT Math & Academics](https://ats.rippling.com/revolution-prep-careers/jobs/fa449d25-d8f8-4e5c-b41f-663402563e0a) | TX (remote) | $25 to $29/hour | 2026-12-17 |  |
+| Texas Tech University | [Academic Advisor - EET and Foundational Engineering](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=930567) | Lubbock, Texas, US | $16.39 to $26.25/hour | 2026-12-17 | FY2026 H-1B LCAs (87) |
+| East Harlem Tutorial Program | [After School Youth Worker (Fall and Spring)](https://job-boards.greenhouse.io/eastharlemtutorialprogram/jobs/8008133) | New York, New York, United States | $17/hour | 2026-12-17 |  |
 | The Arc of the Capital Area | [Substitute Community Program Instructor – Central Texas](https://arcaustin.bamboohr.com/careers/77) | Austin, Texas, United States |  | 2026-12-16 |  |
 | UC San Diego | [Graduate Academic Affairs Advisor - 142450](https://employment.ucsd.edu/graduate-academic-affairs-advisor-142450/job/CF11152A7245DB83697585BECCAAECA1) | San Diego, CA, US | $35 to $37/hour | 2026-12-16 |  |
 | Parallel | [Speech-Language Pathologist – California (26-27 School Year)](https://job-boards.greenhouse.io/parallellearning/jobs/4764768005) | United States | $52 to $66/hour | 2026-12-16 |  |
@@ -81,7 +93,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | The Vanguard School | [Junior High Math Teacher](https://thevanguardschool.bamboohr.com/careers/272) | Colorado Springs, Colorado, United States | $48,000 | 2026-12-01 |  |
 | Dundee Township Park District | [Dance Instructor](https://dtpd.bamboohr.com/careers/146) | Carpentersville, Illinois, United States |  | 2026-12-01 |  |
 | Transformational Health Network, Inc. | [Internal Medicine Core Faculty / Residency Program / Central Florida](https://job-boards.greenhouse.io/transformationalhealthnetworkinc/jobs/4390941009) | Lake City FL |  | 2026-11-30 |  |
-| Texas Children's Hospital | [Diabetes Educator II PT/PD](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/428998) | Houston, TX, United States |  | 2026-11-26 | FY2026 H-1B LCAs (15) |
 | Apollo After School | [Substitute Educator (After care/ morning care)](https://apollo-after-school.breezy.hr/p/e87108ca12c6-substitute-educator-after-care-morning-care) | Beachwood, OH | $20/hour | 2026-11-26 |  |
 | Avid4 Adventure | [Colorado Expedition Camp Instructor](https://jobs.ashbyhq.com/avid4/1287cd4c-297d-47d5-8899-8406bcbfa48a) | Colorado Expeditions | $612 to $734.40/week | 2026-11-26 |  |
 | Western Camps, Inc. | [Experienced Horseback Rider - Wrangler / Trail Guide (Part-Time)](https://ats.rippling.com/western-camps-inc/jobs/3dc87de2-b203-4b36-860d-ac11a56d821d) | Sanger, CA | $16.90 to $18.50/hour | 2026-11-26 |  |
@@ -369,7 +380,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | YMCA of Greater Boston | [Group Exercise Instructor - Aqua Zumba (certification required)](https://ymcaboston.pinpointhq.com/en/postings/a61a4db0-60e5-4b9e-857a-7f79ee89c003) | Woburn, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Aqua Fitness](https://ymcaboston.pinpointhq.com/en/postings/293ea85e-6dfa-46ac-9b35-e0f109eb30e4) | Woburn, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Body Combat (certification required or equivalent experience)](https://ymcaboston.pinpointhq.com/en/postings/1d0f2e1d-e00b-4f54-a440-5d5cd181398b) | Woburn, MA |  | 2026-11-04 |  |
-| UTMB Health | [Federal Work Study Student, Dean of Graduate School](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2600926&lang=en) | United States-Texas-Galveston |  | 2026-11-02 |  |
 | United Airlines | [Ramp Training Instructor](https://careers.united.com/us/en/job/ORD00003574) | San Francisco, California, United States | $66,500 to $86,616 | 2026-10-20 | FY2026 H-1B LCAs (17), no visa sponsorship |
 | East Texas A&M University | [Adjunct Faculty - Music (Specific Positions)](https://tamus.wd1.myworkdayjobs.com/ETAMU_External/job/Commerce-TX/Adjunct-Faculty---Music--Specific-Positions-_R-084144) | Commerce, TX |  | 2026-10-20 | FY2026 H-1B LCAs (7) |
 | KLA | [Technical Instructor (EBEAM)](https://kla.wd1.myworkdayjobs.com/Search/job/Phoenix-AZ/Technical-Instructor--EBEAM-_2639119) | Phoenix, AZ | $28.23 to $41/hour | 2026-10-20 |  |

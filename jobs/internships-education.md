@@ -1,11 +1,12 @@
 # Internships and co-ops: Education
 
-71 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+71 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| The Wonderful Company | [Wonderful Education Internship, High School Success](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167503624-wonderful-education-internship-high-school-success) | Shafter, CA, us | $19/hour | 2026-12-17 | clearance |
 | Middle Tennessee School of Anesthesia | [Admissions Department Intern](https://mtsa.bamboohr.com/careers/69) | Madison, Tennessee, United States |  | 2026-12-16 |  |
 | Olympus Property | [Spring 2027 High School Internship: Make Ready/Maintenance Technician - Phoenix, Arizona](https://job-boards.greenhouse.io/olympusproperty/jobs/8236465003) · Spring 2027 | Phoenix, AZ |  | 2026-12-16 |  |
 | The Wonderful Company | [Wonderful Education Internship, High School Success](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167315278-wonderful-education-internship-high-school-success) | Shafter, CA, us | $19/hour | 2026-12-16 | clearance |
@@ -36,7 +37,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SiriusXM | [Spring Intern, Music Library - Part-Time](https://careers.siriusxm.com/careers-home/jobs/17678) · Spring | New York, New York | $18/hour | 2026-11-13 |  |
 | Clark Art Institute | [Rodgers' Spring Intern- Community and Family Programs](https://clarkart.bamboohr.com/careers/64) · Spring | Williamstown, Massachusetts, United States |  | 2026-11-12 |  |
 | Ace Electric | [Apprenticeship Instructor (Bilingual)](https://aceelectric.bamboohr.com/careers/1089) | VALDOSTA, Georgia, United States |  | 2026-11-11 |  |
-| Black & Veatch | [Sr Apprentice Training Instructor (Bird Electric)](https://careers.bv.com/BirdElectric/job/Midland-Sr-Apprentice-Training-Instructor-%28Bird-Electric%29-TX-79701/1455770633/) | Midland, TX, US |  | 2026-11-10 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | 7AM Enfant Inc. | [Academic Fashion Design Internship](https://7am-enfant-inc.breezy.hr/p/1909a68063a8-academic-fashion-design-internship) | New York, NY |  | 2026-11-09 |  |
 | Chubb | [Agency Education and Development Intern](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38424) · Summer 2027 | Chicago, IL, United States | $18 to $24/hour | 2026-11-07 |  |
 | Strategic HR Client | [CACFP Childcare Centers and Afterschool/Summer Program Specialist I](https://job-boards.greenhouse.io/strategichr/jobs/8197868003) · Summer | Cleveland, Ohio (hybrid) | $20 to $24/hour | 2026-11-07 |  |

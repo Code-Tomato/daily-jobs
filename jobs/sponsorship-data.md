@@ -1,6 +1,6 @@
 # Early careers with possible visa sponsorship: Data, ML and AI
 
-10 open, newest first (by the date the scraper first saw them), updated 2026-12-16.
+9 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -8,7 +8,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 |---|---|---|---|---|---|
 | Goaly | [Applied AI Engineer Intern — Summer 2027](https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db) · Summer 2027 | Palo Alto, CA, USA |  | 2026-12-10 | welcomes CPT / OPT, visa sponsorship possible |
 | Goaly | [AI Research Scientist Intern - Summer 2027 (PHD/MS)](https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363) · Summer 2027 | Palo Alto, CA, USA |  | 2026-12-10 | welcomes CPT / OPT, visa sponsorship possible |
-| Oak Ridge National Laboratory | [Research Engineer](https://jobs.ornl.gov/job/Oak-Ridge-Research-Engineer-TN-37830/1455898600/) | Oak Ridge, TN, US |  | 2026-12-04 | visa sponsorship possible |
 | MakerMaker | [RESEARCH INTERN](https://jobs.ashbyhq.com/makermaker.ai/735488d9-37de-4e54-bc13-a4705e200583) | San Francisco |  | 2026-11-19 | visa sponsorship possible |
 | Goaly | [Applied AI Engineer — Early Career](https://jobs.ashbyhq.com/goaly/ff6ec280-f5c6-4151-8bfd-e75ff8004c89) | Palo Alto, CA, USA |  | 2026-11-04 | welcomes CPT / OPT, visa sponsorship possible |
 | Goaly | [AI Research Scientist - Early Career (PHD/MS)](https://jobs.ashbyhq.com/goaly/ffc80152-df35-45d6-8c2c-36ea8b67eb37) | Palo Alto, CA, USA |  | 2026-11-04 | welcomes CPT / OPT, visa sponsorship possible |
