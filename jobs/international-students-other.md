@@ -1,6 +1,6 @@
 # International students and practical training: Other
 
-6 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
+5 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -11,4 +11,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Cbai | [AISST/MAIA Workshop Lead](https://jobs.ashbyhq.com/cbai/db757c40-3c53-4473-bd32-e86a211dc0d7) | Cambridge, Massachusetts | $110,000 | 2026-11-04 | welcomes OPT |
 | Dream Three | [Production Company Intern](https://jobs.ashbyhq.com/dreamthree/a6824b10-66e8-4c91-bdf6-3498d2fe5a5f) · Fall 2026 | New York City |  | 2026-11-04 | welcomes CPT / OPT |
 | Exa | [FDE Lead, NYC](https://jobs.ashbyhq.com/exa/c53331ce-f70f-420f-ab42-08c6428ead93) | New York City |  | 2026-10-30 | conditional OPT / STEM OPT, visa sponsorship possible, happy to sponsor international candidates (e.g., STEM OPT, OPT) |
-| Harbinger Motors | [Intern, Battery Test](https://job-boards.greenhouse.io/harbingermotors/jobs/5263015007) | Garden Grove, CA | $25 to $35/hour | 2026-10-20 | conditional international students, ability to obtain J-1/F-1 visa |

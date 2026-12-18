@@ -1,11 +1,12 @@
 # Internships and co-ops: Education
 
-71 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
+71 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Ypsilanti District Library | [Library and Information Science Internship](https://ypsilibrary.bamboohr.com/careers/51) | Ypsilanti, Michigan, United States | $15.50/hour | 2026-12-18 |  |
 | The Wonderful Company | [Wonderful Education Internship, High School Success](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167503624-wonderful-education-internship-high-school-success) | Shafter, CA, us | $19/hour | 2026-12-17 | clearance |
 | Middle Tennessee School of Anesthesia | [Admissions Department Intern](https://mtsa.bamboohr.com/careers/69) | Madison, Tennessee, United States |  | 2026-12-16 |  |
 | Olympus Property | [Spring 2027 High School Internship: Make Ready/Maintenance Technician - Phoenix, Arizona](https://job-boards.greenhouse.io/olympusproperty/jobs/8236465003) · Spring 2027 | Phoenix, AZ |  | 2026-12-16 |  |
@@ -27,7 +28,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Uncommon Schools | [High School Apprentice Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000165329799-high-school-apprentice-teacher) | Brooklyn, New York, us | $60,000 | 2026-12-05 | FY2026 H-1B LCAs (4) |
 | Alcon | [Summer 2027 Intern – Surgical Global Services, Educational Technology](https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Lake-Forest-California/Summer-2027-Intern---Surgical-Global-Services--Educational-Technology_R-2026-49895) · Summer 2027 | Lake Forest, California |  | 2026-12-04 | conditional CPT, students on an F1 visa with CPT can be accommodated, no visa sponsorship |
 | Seattle Sounders FC & Seattle Reign FC | [2027 Performance Internship (Educational) - Reign FC](https://job-boards.greenhouse.io/seattlesoundersfc/jobs/4759292005) | Tukwila, WA |  | 2026-12-01 | no visa sponsorship |
-| Art of Problem Solving | [Computer Science Curriculum Intern](https://artofproblemsolving.com/careers/job/8199446003?gh_jid=8199446003) · Summer 2027 | San Diego, California, United States | $30/hour | 2026-11-30 | no visa sponsorship |
 | Art of Problem Solving | [Math Curriculum Intern](https://artofproblemsolving.com/careers/job/8199370003?gh_jid=8199370003) · Summer 2027 | San Diego, California, United States | $30/hour | 2026-11-30 | no visa sponsorship |
 | HOPKINS HOUSE-A CENTER FOR CHILDREN AND THEIR FAMILIES | [APPRENTICE TEACHER](https://hopkinshse.bamboohr.com/careers/68) | Franconia, Virginia, United States |  | 2026-11-30 |  |
 | Firestorm | [Curriculum Internship](https://jobs.gem.com/firestorm/am9icG9zdDqq7zt4nZbYlrlc3zt_7up4) | San Diego, CA | $28 to $34/hour | 2026-11-26 | US citizens/persons only, clearance |

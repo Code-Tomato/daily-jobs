@@ -1,11 +1,13 @@
 # Early careers at employers with H-1B filing history: Design and creative
 
-69 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
+67 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Embedding VC | [Product UI/UX Designer - Junior Level](https://jobs.ashbyhq.com/embedding-vc/9fa3c147-2caa-4231-bd99-3cb7d76c180a) | San Francisco Bay Area |  | 2026-12-18 | FY2026 H-1B LCAs (1), visa sponsorship possible |
+| Smithsonian Institution | [Visual Information Specialist, (IS-1084-07)](https://trustcareers.si.edu/en/postings/a99c549a-11b2-40d2-b543-258ba6107b32) | Washington, DC |  | 2026-12-18 | FY2026 H-1B LCAs (3) |
 | Cricut | [UX Designer](https://jobs.smartrecruiters.com/Cricut/744000167502939-ux-designer) | South Jordan, UT, us (remote) |  | 2026-12-17 | FY2026 H-1B LCAs (23) |
 | Crunchyroll, LLC | [Junior Graphic Designer, Crunchyroll Ecommerce](https://boards.greenhouse.io/crunchyroll/jobs/8487430?gh_jid=8487430) | Los Angeles, California, United States (hybrid) | $64,720 to $80,000 | 2026-12-17 | FY2026 H-1B LCAs (31) |
 | Gradient Experience | [Video & Photo Intern](https://gradient.bamboohr.com/careers/126) | New York, New York, United States | $1,500/month | 2026-12-17 | FY2026 H-1B LCAs (1) |
@@ -60,7 +62,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Collabera | [Jr. User Interface (UI) Designer](https://jobs.smartrecruiters.com/Collabera2/85576549-jr-user-interface-ui-designer) | New York, NY, us |  | 2026-11-04 | FY2026 H-1B LCAs (136) |
 | Collabera | [Jr. User Experience (UX) Designer](https://jobs.smartrecruiters.com/Collabera2/85576357-jr-user-experience-ux-designer) | New York, NY, us |  | 2026-11-04 | FY2026 H-1B LCAs (136) |
 | Collabera | [Graphic Designer](https://jobs.smartrecruiters.com/Collabera2/80516538-graphic-designer) | Seattle, WA, us |  | 2026-11-04 | FY2026 H-1B LCAs (136) |
-| TikTok | [Product Designer Project Intern (TikTok-Design-UX) - 2026 Start - Project Intern (TikTok Design) - 2027 Start](https://lifeattiktok.com/search/7533145462880127240) | San Jose, California, United States of America |  | 2026-11-04 | FY2026 H-1B LCAs (409) |
 | ServiceNow | [Experience Team – UX Research Internships – Summer 2027](https://jobs.smartrecruiters.com/ServiceNow/744000157919529-experience-team-ux-research-internships-summer-2027) · Summer 2027 | San Diego, CALIFORNIA, us | $45.97 to $53.04/hour | 2026-10-28 | FY2026 H-1B LCAs (656) |
 | TikTok | [User Researcher](https://lifeattiktok.com/search/7699070278786058549) | San Jose, California, United States of America |  | 2026-10-24 | FY2026 H-1B LCAs (409) |
 | Electronic Arts | [Experience Designer - Madden Core](https://jobs.ea.com/en_US/careers/JobDetail/Experience-Designer-I/216492) | Orlando, United States of America |  | 2026-10-22 | FY2026 H-1B LCAs (129) |
@@ -70,8 +71,5 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [Product Designer Graduate (TikTok-Design) - 2027 Start](https://lifeattiktok.com/search/7667791791502821637) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Creative Design Intern (TikTok-Design) - 2027 Summer](https://lifeattiktok.com/search/7667858055000606981) · Summer 2027 | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Effect Designer Graduate (TikTok-Design) - 2027 Start](https://lifeattiktok.com/search/7667849876715374853) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [(General Hire) Designer Project Intern (TikTok-Design) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7618101030349670709) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Researcher Intern (Intelligent Creation-Vision and Graphics) - 2026 Start (PhD)](https://lifeattiktok.com/search/7533685770852059410) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Researcher Intern (Vision and Graphics) - 2026 Start (PhD)](https://lifeattiktok.com/search/7528196025854380306) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | Google | [User Experience Research Intern, PhD, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/137409539979780806) · Summer 2027 | Mountain View, CA, USA / Ann Arbor, MI, USA / Atlanta, GA, USA | $106,000 to $141,000 | 2026-10-19 | FY2026 H-1B LCAs (8,870) |
 | Google | [User Experience Engineer Intern, PhD, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/117572151191446214) · Summer 2027 | Mountain View, CA, USA / Atlanta, GA, USA / Austin, TX, USA | $106,000 to $141,000 | 2026-10-19 | FY2026 H-1B LCAs (8,870) |

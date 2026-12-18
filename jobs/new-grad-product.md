@@ -1,11 +1,16 @@
 # New grad and entry level: Product, program and project management
 
-273 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
+273 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529531-project-manager) | New York City, NY, us |  | 2026-12-18 |  |
+| FieldPulse | [Associate Product Manager](https://ats.rippling.com/fieldpulse/jobs/98527465-4bad-4609-834a-925c32847c42) | Dallas, TX |  | 2026-12-18 |  |
+| FieldPulse | [Product Manager](https://ats.rippling.com/fieldpulse/jobs/f69960ac-08a7-4cd8-88cf-2131aeb9e45f) | Dallas, TX |  | 2026-12-18 |  |
+| PAR Technology | [Loyalty & Rewards Program Manager, PAR Retail](https://jobs.ashbyhq.com/PAR%20Technology/522fa9fd-9bdf-4a30-9963-bed10ee1ebf9) | Remote United States |  | 2026-12-18 |  |
+| FeverUp | [Junior Project Manager](https://job-boards.eu.greenhouse.io/feverup/jobs/4969003101) | New York |  | 2026-12-18 |  |
 | AECOM | [Part-Time, Entry Level Assistant Design Project Manager](https://jobs.smartrecruiters.com/AECOM2/744000167430590-part-time-entry-level-assistant-design-project-manager) | New York, NY, us |  | 2026-12-17 |  |
 | Anduril Industries | [2027 New Grad Product Manager](https://boards.greenhouse.io/andurilindustries/jobs/5277788007?gh_jid=5277788007) | Costa Mesa, California, United States; Washington, District of Columbi |  | 2026-12-17 | defense-linked, US citizens/persons only |
 | SGS | [Project Manager Assistant](https://jobs.smartrecruiters.com/SGS/744000167520209-project-manager-assistant) | City of Industry, CA, us | $20 to $25/hour | 2026-12-17 |  |
@@ -37,7 +42,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ICF | [Program Manager, Public Sector](https://careers.icf.com/us/en/job/R2603161) | Los Angeles, California, United States of America | $108,006 to $183,610 | 2026-12-11 | no visa sponsorship |
 | Google | [Technical Program Manager, Data Center, Risk and Compliance, CSRM](https://www.google.com/about/careers/applications/jobs/results/123380298548159174) | Moncks Corner, SC, USA | $116,000 to $165,000 | 2026-12-10 | FY2026 H-1B LCAs (8,870) |
 | Group O | [Technical Project Manager](https://groupo.pinpointhq.com/en/postings/dc786d6d-520a-434a-8a74-d937d8154a6e) | Los Angeles, California (Remote) |  | 2026-12-10 | FY2026 H-1B LCAs (1) |
-| Siemens Energy | [Project Manager for Turbomachinery Repairs](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Project-Manager-for-Turbomachinery-Repairs/308944) | Horsham, Pennsylvania, United States |  | 2026-12-10 | FY2026 H-1B LCAs (88) |
 | Navy Federal Credit Union | [Associate Project Manager](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34839) | Pensacola, FL, United States |  | 2026-12-09 | FY2026 H-1B LCAs (120) |
 | Paychex | [Client Migration Project Manager](https://careers.paychex.com/careers-home/jobs/52813) | May reside in any Paychex location, United States | $59,669.90 to $93,766.99 | 2026-12-09 |  |
 | REXEL | [Project Manager](https://jobs.smartrecruiters.com/REXEL1/744000165998223-project-manager) | Pasadena, TX, us |  | 2026-12-09 |  |
@@ -69,7 +73,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | JPMorgan Chase | [Retail Real Estate Project Manager II Design Operations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782831) | Columbus, OH, United States |  | 2026-11-26 |  |
 | Kikoff | [Product Operations Specialist](https://job-boards.greenhouse.io/kikoff/jobs/4524378009) | San Francisco | $103,000 to $122,000 | 2026-11-26 | FY2026 H-1B LCAs (25) |
 | Fin | [Associate Product Manager - Compliance](https://jobs.ashbyhq.com/fin/cfee7b88-324b-4244-8f06-f4d18d202f53) | New York, NY |  | 2026-11-25 |  |
-| Funnel Leasing | [Associate Product Manager](https://apply.workable.com/j/29F2E095A4) | United States | $85,000 to $105,000 | 2026-11-25 | FY2026 H-1B LCAs (1) |
 | Telnyx | [Associate Technical Project Manager](https://job-boards.greenhouse.io/telnyx54/jobs/8040550003) | Remote |  | 2026-11-24 | FY2026 H-1B LCAs (7) |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017021796-project-manager) | New York City, NY, us |  | 2026-11-21 |  |
 | DH Pace | [Entry level Project Manager](https://job-boards.greenhouse.io/dhpace/jobs/5490676008) | Olathe KS |  | 2026-11-21 |  |
@@ -129,7 +132,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Hive | [Associate Product Manager, Deploy Models](https://jobs.lever.co/hive/d5b22ed0-fdd2-4be1-8e6c-b6d734c17986) | San Francisco | $90,000 to $120,000 | 2026-11-05 |  |
 | Soluna | [Grid Interconnection Project Manager](https://ats.rippling.com/soluna-us-services-llc/jobs/074af315-7e3d-4dfb-b0a4-77eb801297c1) | Remote (Texas, US) |  | 2026-11-05 |  |
 | UnitX | [Product Operations Engineer](https://jobs.ashbyhq.com/unitxlabs/839e403d-8050-4432-925f-3e59fe65feae) | Milpitas, CA - HQ |  | 2026-11-05 |  |
-| PMA Consultants | [Assistant Project Manager (00557)](https://jobs.lever.co/pmaconsultants/91cb8b20-f127-421f-bb03-4175de9e46be) | Boston, MA |  | 2026-11-05 | FY2026 H-1B LCAs (9) |
 | Prometheus Group | [Project Manager](https://prometheusgroup.bamboohr.com/careers/43) | Raleigh, North Carolina, United States |  | 2026-11-05 |  |
 | Matos Builders LLC | [Project Manager](https://matosbuilders.bamboohr.com/careers/61) | Baltimore, Maryland, United States |  | 2026-11-05 | FY2026 H-1B LCAs (4) |
 | Gleim | [Associate Marketing Brand Manager (Associate Product Manager)](https://gleim.bamboohr.com/careers/85) | Gainesville, Florida, United States |  | 2026-11-05 |  |
@@ -155,10 +157,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AECOM | [Entry-Level Deputy Project Manager](https://jobs.smartrecruiters.com/AECOM2/744000157843708-entry-level-deputy-project-manager) | Philadelphia, PA, us |  | 2026-11-04 | no visa sponsorship |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464240008) | Olathe KS |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464229008) | Nashville TN |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464242008) | Omaha NE |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464243008) | Port St. Lucie FL |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464244008) | Atlanta GA |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464243008) | Port St. Lucie FL |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
 | Pleasant Valley Corporation | [Project Manager, Parking Lot Solutions](https://pleasant-valley-corporation.breezy.hr/p/ed5f415fafa0-project-manager-parking-lot-solutions) | Medina, OH |  | 2026-11-04 |  |
 | REI Engineers | [Project Manager- Building Enclosure](https://rei.bamboohr.com/careers/83) | Raleigh, North Carolina, United States |  | 2026-11-04 |  |
 | City of New York | [Project Manager (Environmental)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016254177-project-manager-environmental-) | New York City, NY, us |  | 2026-11-04 |  |
@@ -186,7 +188,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Fortuna Health | [Product Operations Associate](https://jobs.ashbyhq.com/fortuna-health/aa48c14b-e38e-4f27-84ef-a6b032bb9b60) | New York, NY |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Shorr Packaging | [Project Manager - National Accounts](https://jobs.gem.com/shorr-careers/am9icG9zdDpSWnHzx90XB8O3VtEVLd-s) | Cincinnati, OH |  | 2026-11-04 |  |
 | Volexity | [Associate Product Manager](https://job-boards.greenhouse.io/volexity/jobs/4323110009) | Silver Spring, MD |  | 2026-11-04 |  |
-| GW&K Investment Management, LLC | [Associate Product Manager](https://job-boards.greenhouse.io/gwkinvestmentmanagementllc/jobs/4709432005) | Boston, MA (hybrid) | $105,000 to $120,000 | 2026-11-04 |  |
 | Refined Gardens | [Junior Landscape Design Project Manager](https://refinedgardens.bamboohr.com/careers/45) | Tempe, Arizona, United States |  | 2026-11-04 |  |
 | Jobs for Humanity | [Project Manager (Remote)](https://jobs.smartrecruiters.com/JobsForHumanity/744000130568839-project-manager-remote-) | Grand Rapids, MI, us (remote) |  | 2026-11-04 |  |
 | The Quality Group | [(Senior) Product Owner (gn) - Production](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/4881211101) | Deutschland, remote |  | 2026-11-04 |  |
@@ -200,7 +201,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Synergi LLC | [Assistant Project Manager](https://synergillc.bamboohr.com/careers/164) | Philadelphia, Pennsylvania, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Uncountable Inc. | [Product Manager (New Grad)](https://jobs.ashbyhq.com/uncountable/1f8425be-cd39-4397-a9c1-6511ecfc39fc) | New York, London, Toronto, San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Ownwell | [Product Manager](https://job-boards.greenhouse.io/ownwell/jobs/4555493006) | Austin, TX |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
-| Fora | [The Wolf Graduate Program (2027)](https://www.foratravel.com/careers/jobs?gh_jid=4249787008) · Summer 2027 | New York City |  | 2026-11-04 | no visa sponsorship |
+| Fora | [The Wolf Graduate Program (2027)](https://www.foratravel.com/careers/jobs?gh_jid=4249787008) · Summer 2027 | New York City | $90,000 | 2026-11-04 | no visa sponsorship |
 | Jobs for Humanity | [Junior Project Manager](https://jobs.smartrecruiters.com/JobsForHumanity/744000012540681-junior-project-manager) | Lebanon, TN, us |  | 2026-11-04 |  |
 | All Hands and Hearts Smart Response, Inc. | [PROJECT MANAGER](https://allhandsandhearts.bamboohr.com/careers/766) | Open Resume Submission - Location TBD, Massachusetts, United States |  | 2026-11-04 |  |
 | Sonsoft Inc | [Project Manager](https://jobs.smartrecruiters.com/SonsoftInc/115144920-project-manager) | Bentonville, AR, us |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
@@ -257,7 +258,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Veeva Systems | [Associate Product Manager - Vault CRM Suite](https://jobs.lever.co/veeva/6bcc8228-5b43-43e5-b96b-d62679b8c64a) | Massachusetts - Boston | $60,000 to $120,000 | 2026-10-20 | FY2026 H-1B LCAs (62) |
 | Veeva Systems | [Associate Product Manager - Vault CRM Suite](https://jobs.lever.co/veeva/9a6eaa9b-0d86-4fd7-a687-17e70add8961) | Massachusetts - Boston | $60,000 to $120,000 | 2026-10-20 | FY2026 H-1B LCAs (62) |
 | Stripe | [Product Manager: New Grad Accelerator](https://stripe.com/jobs/search?gh_jid=7737124) | San Francisco, New York City, Seattle |  | 2026-10-20 |  |
-| Electronic Arts | [Associate Game Product Manager - MTX and Events (Apex Legends)](https://jobs.ea.com/en_US/careers/JobDetail/Associate-Game-Product-Manager-MTX-and-Events-Apex-Legends/216014) | Los Angeles - Chatsworth, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (129) |
 | Siemens Energy | [Jr Commercial Project Manager](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Jr-Commercial-Project-Manager/305027) | Orlando, Florida, United States |  | 2026-10-20 | FY2026 H-1B LCAs (88) |
 | TikTok | [GEO Content Product Manager Graduate (TikTok Local Services) - 2027 Start](https://lifeattiktok.com/search/7667573235673073925) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Content Governance Strategy Program Manager Graduate (TikTok Shop - Governance & Experience) - 2027 Start](https://lifeattiktok.com/search/7689566686433331461) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
@@ -265,14 +265,14 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [Listing Governance Program Manager Graduate (TikTok Shop - Governance & Experience) - 2027 Start](https://lifeattiktok.com/search/7693569931690182965) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [POI Content Product Manager Graduate (TikTok Local Services) - 2027 Start](https://lifeattiktok.com/search/7667573398700165429) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Project Manager Graduate (Linehaul Management) - 2027 Start - 2027 Start](https://lifeattiktok.com/search/7689252942457194805) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [FBT Seller Growth Central Strategy Project Manager Graduate (FBT Seller Growth) - 2027 Start](https://lifeattiktok.com/search/7671401479379339573) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Product Manager Graduate (Sales and Operations Management Platform) - 2027 Start](https://lifeattiktok.com/search/7673331530758228229) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Product Manager Graduate (Signal and Identity Product) - 2027 Start](https://lifeattiktok.com/search/7673330687380490501) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Product Manager Graduate (Ads Interface Platform) - 2027 Start](https://lifeattiktok.com/search/7673194618236078341) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Product Manager Graduate (Scaled Growth ) - 2027 Start](https://lifeattiktok.com/search/7675439423287314693) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [FBT Seller Growth Central Strategy Project Manager Graduate (FBT Seller Growth) - 2027 Start](https://lifeattiktok.com/search/7671401479379339573) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Product Manager Graduate (Sales and Operations Management Platform) - 2027 Start](https://lifeattiktok.com/search/7673331530758228229) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Product Manager - Graduate (Global Monetization Product and Technology) - 2027 Start](https://lifeattiktok.com/search/7675439423287314693) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Product Manager Graduate (Ads Interface Platform) - 2027 Start](https://lifeattiktok.com/search/7673198824630077701) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Creative Product Operations Graduate (International Advertising - Creative and Brand Innovation) - 2027 Start](https://lifeattiktok.com/search/7673910154845014325) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Creative Product Manager Graduate (Creative and Brand Innovation) - 2027 Start](https://lifeattiktok.com/search/7673256057754290437) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Creative Product Operations Graduate (International Advertising - Creative and Brand Innovation) - 2027 Start](https://lifeattiktok.com/search/7673910154845014325) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Program Manager Graduate (PMO) - 2027 Start (MBA)](https://lifeattiktok.com/search/7673236143812184325) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Technical Project Manager(Distribution Partnerships)-TikTok](https://lifeattiktok.com/search/7633303697447913781) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | Micron | [TIQ Program Manager - US Expansions](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/TIQ-Program-Manager---US-Expansions_JR112989) | Boise, ID - ID1 | $68,000 to $203,000 | 2026-10-19 |  |

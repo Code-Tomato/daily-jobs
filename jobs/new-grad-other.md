@@ -1,11 +1,63 @@
 # New grad and entry level: Other
 
-7,092 open, newest first (by the date the scraper first saw them), updated 2026-12-17. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+7,100 open, newest first (by the date the scraper first saw them), updated 2026-12-18. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Lincoln Financial | [Service Processor, Portability & Conversion](https://jobs.lincolnfinancial.com/job/Omaha-Service-Processor%2C-Portability-&-Conversion-NE-68046/1459884700/) | Omaha, NE, US | $20.10 to $27.41/hour | 2026-12-18 |  |
+| Sika AG | [Shipper Receiver](https://jobs.smartrecruiters.com/SikaAG/744000167796479-shipper-receiver) | Marion, OH, us |  | 2026-12-18 |  |
+| Sonic Automotive | [Service Advisor- Philpott Toyota](https://jobs.smartrecruiters.com/SonicAutomotive/744000167801619-service-advisor-philpott-toyota) | Nederland, TX, us |  | 2026-12-18 |  |
+| Arc Boat Company | [EHS Specialist](https://job-boards.greenhouse.io/arcboatcompany/jobs/5514548008) | Torrance, CA | $115,000 | 2026-12-18 | FY2026 H-1B LCAs (9) |
+| B&S Site Development - Field Roles | [Pipelayer](https://job-boards.greenhouse.io/bssitedevelopmentfield/jobs/4559028009) | Atlanta, Georgia |  | 2026-12-18 |  |
+| B&S Site Development - Field Roles | [Pipelayer](https://job-boards.greenhouse.io/bssitedevelopmentfield/jobs/4558500009) | Richmond, Virginia |  | 2026-12-18 |  |
+| B&S Site Development - Field Roles | [Utilities Pipelayer](https://job-boards.greenhouse.io/bssitedevelopmentfield/jobs/4558850009) | Manassas, Virginia |  | 2026-12-18 |  |
+| BAYADA Home Health Care | [CHHA - Home Care](https://jobs.bayada.com/en/jobs?gh_jid=8982937002) | Penns Grove, NJ 08069 / 39.720726297 / -75.464213371 | $20/hour | 2026-12-18 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [HHA - Home Care](https://jobs.bayada.com/en/jobs?gh_jid=8983001002) | Sewell, NJ 08080 / 39.750528484 / -75.097555943 | $18 to $20/hour | 2026-12-18 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Personal Care Aide- Adults & Seniors - Private Duty](https://jobs.bayada.com/en/jobs?gh_jid=8990381002) | Bonita Springs, FL 34133 / 26.330564 / -81.802021 | $18 to $20/hour | 2026-12-18 | FY2026 H-1B LCAs (1) |
+| Baylor Scott & White Health | [Access Services Rep 1, PRN - Nights](https://jobs.bswhealth.com/us/en/job/26022932) | Forney, Texas, United States |  | 2026-12-18 | FY2026 H-1B LCAs (13) |
+| Baylor Scott & White Health | [Contact Center Specialist – Cardiovascular (North Dallas/DFW Metroplex (Texas)](https://jobs.bswhealth.com/us/en/job/26022306) | Remote, United States |  | 2026-12-18 | FY2026 H-1B LCAs (13) |
+| Baylor Scott & White Health | [Access Services Representative l](https://jobs.bswhealth.com/us/en/job/26022864) | Forney, Texas, United States |  | 2026-12-18 | FY2026 H-1B LCAs (13) |
+| BGE, Inc | [ATLANTA - Land/Site Development, New Grad](https://job-boards.greenhouse.io/bgeinc/jobs/5513535008) | 245 TownPark Drive, Suite 470, Kennesaw, Georgia 30144 |  | 2026-12-18 |  |
+| BGE, Inc | [CHARLOTTE - Land/Site Development, New Grad](https://job-boards.greenhouse.io/bgeinc/jobs/5513959008) | 1111 Metropolitan Avenue, Suite 250, ​Charlotte, North Carolina 28204 |  | 2026-12-18 |  |
+| BGE, Inc | [NASHVILLE - Land/Site Development, New Grad](https://job-boards.greenhouse.io/bgeinc/jobs/5514048008) | Nashville, Tennessee, United States |  | 2026-12-18 |  |
+| BGE, Inc | [North Austin - Public Works, New Grad](https://job-boards.greenhouse.io/bgeinc/jobs/5514080008) | 101 W Louis Henna Blvd, Suite 400, Austin, Texas 78728 |  | 2026-12-18 |  |
+| BGE, Inc | [Raleigh - Land/Site Development, New Grad](https://job-boards.greenhouse.io/bgeinc/jobs/5514105008) | 5438 Wade Park Boulevard, Suite 420, Raleigh, North Carolina 27607 |  | 2026-12-18 |  |
+| BGE Inc. Campus | [ATLANTA - Land/Site Development, New Grad](https://job-boards.greenhouse.io/bgeinccampus/jobs/5513536008) | 245 TownPark Drive, Suite 470, Kennesaw, Georgia 30144 |  | 2026-12-18 |  |
+| BGE Inc. Campus | [CHARLOTTE - Land/Site Development, New Grad](https://job-boards.greenhouse.io/bgeinccampus/jobs/5513960008) | 1111 Metropolitan Avenue, Suite 250, ​Charlotte, North Carolina 28204 |  | 2026-12-18 |  |
+| BGE Inc. Campus | [NASHVILLE - Land/Site Development, New Grad](https://job-boards.greenhouse.io/bgeinccampus/jobs/5514049008) | Nashville, Tennessee, United States |  | 2026-12-18 |  |
+| BGE Inc. Campus | [North Austin - Public Works, New Grad](https://job-boards.greenhouse.io/bgeinccampus/jobs/5514079008) | 101 W Louis Henna Blvd, Suite 400, Austin, Texas 78728 |  | 2026-12-18 |  |
+| BGE Inc. Campus | [Raleigh - Land/Site Development, New Grad](https://job-boards.greenhouse.io/bgeinccampus/jobs/5514106008) | 5438 Wade Park Boulevard, Suite 420, Raleigh, North Carolina 27607 |  | 2026-12-18 |  |
+| Dungarvin | [Job Coach - Part-Time](https://jobs.smartrecruiters.com/Dungarvin/744000167771248-job-coach-part-time) | Portland, OR, us |  | 2026-12-18 |  |
+| Dungarvin | [Behavior Specialist](https://jobs.smartrecruiters.com/Dungarvin/744000167761988-behavior-specialist) | Wallingford, CT, us |  | 2026-12-18 |  |
+| Equus | [Employment Services Specialist (Northeast)](https://jobs.smartrecruiters.com/Equus/744000167767999-employment-services-specialist-northeast-) | El Paso, TX, us |  | 2026-12-18 |  |
+| Halliburton | [Tool Tech II-IV - Completion Tools](https://careers.halliburton.com/job/new-iberia/tool-tech-ii-iv-completion-tools/543/104738127008) | New Iberia, LA |  | 2026-12-18 |  |
+| Harris Health | [Supplemental Caterer- LBJ Hospital](https://jobs.harrishealth.org/supplemental-caterer-lbj-hospital/job/4BAFE91A7C4912939A845233FBBA04CA) | Houston, TX, US |  | 2026-12-18 |  |
+| Henry Ford Health | [Surgical Scheduler](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017513316-surgical-scheduler) | Detroit, MI, us |  | 2026-12-18 |  |
+| InfoTrack US | [Document Specialist (Collections)](https://apply.workable.com/j/FFC807B5D5) | United States (remote) | $19.35 to $25/hour | 2026-12-18 |  |
+| Kiewit | [Receptionist- Southeast District](https://kiewitcareers.kiewit.com/job/Orlando-Receptionist-Southeast-District-FL-32801/1459613500/) | Orlando, FL, US |  | 2026-12-18 | FY2026 H-1B LCAs (17) |
+| Nemera | [Quality Inspector (APU 4 B)](https://jobs.smartrecruiters.com/Nemera/744000167694944-quality-inspector-apu-4-b-) | Vernon Hills, Illinois, us | $30/hour | 2026-12-18 |  |
+| Nemera | [Quality Inspector (APU 4 A)](https://jobs.smartrecruiters.com/Nemera/744000167696429-quality-inspector-apu-4-a-) | Vernon Hills, Illinois, us | $26/hour | 2026-12-18 |  |
+| Surge Staffing | [Staffing Specialist](https://surge.breezy.hr/p/558c35b43d4e-staffing-specialist) | Norwalk, OH |  | 2026-12-18 |  |
+| Surge Staffing | [Staffing Specialist](https://surge.breezy.hr/p/7ffcc88e5332-staffing-specialist) | Chattanooga, TN |  | 2026-12-18 |  |
+| Surge Staffing | [Staffing Specialist](https://surge.breezy.hr/p/7efb083a45a2-staffing-specialist) | Scottsboro, AL |  | 2026-12-18 |  |
+| Texas Health Resources | [Scheduling Specialist](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012846&lang=en) | Plano |  | 2026-12-18 | FY2026 H-1B LCAs (6) |
+| Tonti Properties | [Leasing Agent](https://tonti-properties.breezy.hr/p/c733b3cc97ef-leasing-agent) | Euless, TX |  | 2026-12-18 |  |
+| UnitedHealth Group | [Telephonic Care Navigator](https://careers.unitedhealthgroup.com/job/atlanta/telephonic-care-navigator/34088/104739427024) | Atlanta, Georgia (remote) | $20 to $36/hour | 2026-12-18 |  |
+| UnitedHealth Group | [Telephonic Care Navigator](https://careers.unitedhealthgroup.com/job/aurora/telephonic-care-navigator/34088/104734806112) | Aurora, Colorado (remote) | $20 to $36/hour | 2026-12-18 |  |
+| UnitedHealth Group | [Epic Trainer](https://careers.unitedhealthgroup.com/job/farmington/epic-trainer/34088/102473025984) | Farmington, Connecticut | $72,800 to $130,000 | 2026-12-18 |  |
+| UnitedHealth Group | [Telephonic Care Navigator](https://careers.unitedhealthgroup.com/job/starkville/telephonic-care-navigator/34088/104739427216) | Starkville, Mississippi (remote) | $20 to $36/hour | 2026-12-18 |  |
+| US Physical Therapy | [Certified Athletic Trainer - Ergonomics Industrial Injury Prevention (ATC, OT, PT, CEAS)](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017516706-certified-athletic-trainer-ergonomics-industrial-injury-prevention-atc-ot-pt-ceas-) | San Bernardino, California, us | $36 to $49/hour | 2026-12-18 |  |
+| Zachry Group | [Boilermaker 1](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16712) | Plaquemine, LA, United States |  | 2026-12-18 |  |
+| Surge Staffing | [Bilingual Staffing Specialist](https://surge.breezy.hr/p/e8240a16431c-bilingual-staffing-specialist) | Nashville, TN |  | 2026-12-18 |  |
+| Lindblad Expeditions | [Specialist, Voyage Services - Charter Fleet](https://jobs.lever.co/lindblad-expeditions/6e2c7454-86c6-413d-a74d-8db6a1556129) | United States |  | 2026-12-18 |  |
+| Baylor Scott & White Health | [Contact Center Specialist 1 - Cardiology PRN (Denton)](https://jobs.bswhealth.com/us/en/job/26021897) | Denton, Texas, United States |  | 2026-12-18 | FY2026 H-1B LCAs (13) |
+| Surge Staffing | [Staffing Specialist](https://surge.breezy.hr/p/67a9f9b8fa60-staffing-specialist) | Statesboro, GA |  | 2026-12-18 |  |
+| Cirque du Soleil Entertainment Group | [Head Carpenter - PAW Patrol Live! A Mighty Adventure](https://jobs.lever.co/cirquedusoleil/f13da8df-7976-4b45-9abf-b8cd6c56b0d7) | En tournée, États-Unis / On Tour, USA |  | 2026-12-18 |  |
+| RiverMead | [Life Enrichment Specialist](https://rivermead.breezy.hr/p/747ded48c9b6-life-enrichment-specialist) | Peterborough, NH |  | 2026-12-18 |  |
+| Baylor College of Medicine | [Front Desk Specialist I](https://jobs.bcm.edu/job/Houston-Front-Desk-Specialist-I-TX-77001/1459515000/) | Houston, TX | $35,591 to $41,872 | 2026-12-18 | FY2026 H-1B LCAs (130) |
+| KPMG | [Specialist, State and Local](https://www.kpmguscareers.com/jobdetail/?jobId=140651) | Orlando, FL |  | 2026-12-18 | no visa sponsorship |
 | Prosperity Bank | [Teller I (Full Time) - Athens](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=605915&lang=en_US) | ATHENS, Athens, TX, US |  | 2026-12-17 |  |
 | Prosperity Bank | [Teller I (Full Time) - Tulsa, Harvard](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=605918&lang=en_US) | Tulsa, OK, US |  | 2026-12-17 |  |
 | Prosperity Bank | [Teller (Full Time) - Owasso](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=605925&lang=en_US) | Owasso, Owasso, OK, US |  | 2026-12-17 |  |
@@ -77,7 +129,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | UnitedHealth Group | [Part-Time LMSW Winchester, TN](https://careers.unitedhealthgroup.com/job/winchester/part-time-lmsw-winchester-tn/34088/104646099728) | Winchester, Tennessee | $28.75 to $43.10/hour | 2026-12-16 |  |
 | Zachry Group | [Boilermaker 1](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16862) | Hahnville, LA, United States |  | 2026-12-16 |  |
 | Zachry Group | [Boilermaker 1](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16893) | Port Arthur, TX, United States |  | 2026-12-16 |  |
-| Rocket EMS | [Receiving Clerk](https://job-boards.greenhouse.io/rocketems/jobs/4551712009) | San Jose, CA | $22/hour | 2026-12-16 | FY2026 H-1B LCAs (3) |
 | WelbeHealth | [Home Care Scheduler](https://job-boards.greenhouse.io/welbehealth/jobs/8970860002) | Stockton, CA, USA | $27 to $29.81/hour | 2026-12-16 |  |
 | Baylor Scott & White Health | [Access Services Rep 1](https://jobs.bswhealth.com/us/en/job/26018384) | Plano, Texas, United States |  | 2026-12-16 | FY2026 H-1B LCAs (13) |
 | Carvana | [Registration Specialist](https://www.carvana.com/careers/apply?gh_jid=8417292) | Chesterfield, VA | $18/hour | 2026-12-16 | FY2026 H-1B LCAs (28), no visa sponsorship |
@@ -95,12 +146,12 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Compass Health Network | [Wellbeing Specialist](https://compasshealthnetwork.pinpointhq.com/en/postings/d87c1661-f6f9-4252-aa82-1b3d4c054075) | Eldon, Missouri |  | 2026-12-16 |  |
 | Princess Cruises | [Jnr Bar Steward](https://princesscruises.pinpointhq.com/en/postings/ca63e640-8457-4a6d-b946-eac5306b4d7e) | New York, New York |  | 2026-12-16 |  |
 | Princess Cruises | [1st Commis Baker](https://princesscruises.pinpointhq.com/en/postings/ef4ca959-161c-4e0f-9d6b-1851d83022a1) | New York, New York |  | 2026-12-16 |  |
+| Business Processing Solutions | [Payment Processor - New York](https://businessprocessingsolutions.bamboohr.com/careers/217) | Horseheads, New York, United States | $17/hour | 2026-12-15 | no visa sponsorship |
 | City of New York | [CHECK CONTROL AND INVENTORY CLERK](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017448091-check-control-and-inventory-clerk) | New York, NY, us |  | 2026-12-15 |  |
 | City of New York | [MEDICAID ELIGIBILITY SPECIALIST](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017447951-medicaid-eligibility-specialist) | Brooklyn, NY, us |  | 2026-12-15 |  |
 | ACI Learning | [Career Mentor](https://job-boards.greenhouse.io/acilearning/jobs/4551579009) | Dallas, TX (hybrid) | $55,000 to $65,000 | 2026-12-15 |  |
 | BioBridge Global | [Donor Care Specialist I, Fixed Sites (Donor Pavillion) 731](https://biobridgeglobal.bamboohr.com/careers/209) | San Antonio, Texas, United States |  | 2026-12-15 | FY2026 H-1B LCAs (4) |
 | Boston Scientific | [EH&S - P1](https://bostonscientific.eightfold.ai/careers/job/563602814131260) | US | $45,500 to $86,500 | 2026-12-15 |  |
-| Business Processing Solutions | [Payment Processor - New York](https://businessprocessingsolutions.bamboohr.com/careers/217) | Horseheads, New York, United States | $17/hour | 2026-12-15 | no visa sponsorship |
 | Carewell | [Care Concierge, US Remote](https://apply.workable.com/j/86CD0965CE) | Tennessee, United States (remote) | $18 to $24/hour | 2026-12-15 | no visa sponsorship |
 | CommonSpirit Health (St. Luke's Health) | [Emergency Dept Tech](https://www.commonspirit.careers/job/bakersfield/emergency-dept-tech/35300/103695291216) | BAKERSFIELD, CA |  | 2026-12-15 |  |
 | CTE Solutions | [Weekend Warriors - CNC (Mill, Swiss & Lathe) Openings](https://culvertool.bamboohr.com/careers/149) | Plymouth, Indiana, United States |  | 2026-12-15 |  |
@@ -266,8 +317,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Sarahs Inn | [Housing Support Advocate](https://sarahsinn.bamboohr.com/careers/35) | Forest Park, Illinois, United States |  | 2026-12-11 |  |
 | Shriners Children's | [Prosthetist and Orthotist](https://shrinerschildrens.wd12.myworkdayjobs.com/Shriners/job/Chicago-IL/Prosthetist-and-Orthotist_JR103010) | Chicago, IL |  | 2026-12-11 |  |
 | Surge Staffing | [Workforce Bilingual Staffing Specialist](https://surge.breezy.hr/p/4cf438d68c2f-workforce-bilingual-staffing-specialist) | Pooler, GA |  | 2026-12-11 |  |
-| Texas Health Resources | [Scheduling Specialist](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012303&lang=en) | Dallas |  | 2026-12-11 | FY2026 H-1B LCAs (6) |
-| Texas Health Resources | [Scheduling Specialist](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012582&lang=en) | Dallas |  | 2026-12-11 | FY2026 H-1B LCAs (6) |
 | The United Firm / La Liga Defensora, APC | [File Clerk](https://job-boards.greenhouse.io/unitedfirm/jobs/8982132002) | Houston, TX |  | 2026-12-11 |  |
 | Truck Centers, Inc. | [Service Dispatcher](https://jobs.smartrecruiters.com/TruckCentersInc/744000166491414-service-dispatcher) | South Bend, IN, us | $51,071 to $76,606 | 2026-12-11 |  |
 | UnitedHealth Group | [Chaplain Hospice](https://careers.unitedhealthgroup.com/job/greenville/chaplain-hospice/34088/104432635680) | Greenville, South Carolina | $50,920 to $76,380 | 2026-12-11 |  |
@@ -393,7 +442,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Surge Staffing | [Staffing Specialist](https://surge.breezy.hr/p/44cdbd985c8e-staffing-specialist) | Tupelo, MS |  | 2026-12-08 |  |
 | Ulliman Schutte | [Millwright / pipefitter](https://ullimanschutte.bamboohr.com/careers/255) | Brighton, Colorado, United States | $27 to $32/hour | 2026-12-08 |  |
 | VSC Fire & Security | [Fire Sprinkler Fitter](https://job-boards.greenhouse.io/vscfiresecurityinc/jobs/5503822008) | Austin, Texas, United States | $24 to $34/hour | 2026-12-08 |  |
-| Worley | [Project Control Specialist I](https://jobs.worley.com/careers/job/1133917315247) | Houston, TX, US; Navi Mumbai, MH, IN; Kolkata, WB, IN; Vadodara, GJ, I |  | 2026-12-08 |  |
+| Worley | [Project Control Specialist I](https://jobs.worley.com/careers/job/1133917315247) | Houston, TX, US |  | 2026-12-08 |  |
 | Lucas Tree Experts | [Arborist Trainee - Bridgton, ME](https://lucastree.bamboohr.com/careers/786) | Bridgton, Maine, United States |  | 2026-12-08 |  |
 | Christus Health | [Production Tech I - Cafeteria](https://careers.christushealth.org/opportunity/production-tech-i-cafeteria-337173) | Santa Fe, NM, US |  | 2026-12-08 | FY2026 H-1B LCAs (40) |
 | Siemens Energy | [Valve Service Specialist](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Valve-Service-Specialist/308575) | Charlotte, North Carolina, United States |  | 2026-12-08 | FY2026 H-1B LCAs (88) |
@@ -499,9 +548,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Henry Ford Health | [Emergency Room Technical Asst](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017222306-emergency-room-technical-asst) | Detroit, MI, us |  | 2026-12-04 |  |
 | Madison Reed | [Colorist, Licensed Cosmetologist](https://app.careerpuck.com/job-board/madisonreedcolorbar/job/8443376?gh_jid=8443376) | Roseville, CA | $43 to $45/hour | 2026-12-04 |  |
 | Mission Critical Group | [Quality Control Inspector](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017234226-quality-control-inspector-) | Bay Saint Louis, Mississippi, us |  | 2026-12-04 |  |
+| Morgan & Morgan, P.A. | [Presuit Secretary (Entry Level)](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6279995004) | Fort Myers, Florida, United States |  | 2026-12-04 |  |
 | Morgan & Morgan, P.A. | [Presuit Secretary (Entry Level)](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6280001004) | Fort Lauderdale, Florida, United States |  | 2026-12-04 |  |
 | Morgan & Morgan, P.A. | [Presuit Secretary (Entry Level)](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6280003004) | Miami, Florida, United States |  | 2026-12-04 |  |
-| Morgan & Morgan, P.A. | [Presuit Secretary (Entry Level)](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6279995004) | Fort Myers, Florida, United States |  | 2026-12-04 |  |
 | OneAZ Credit Union | [Branch Member Experience Rep](https://job-boards.greenhouse.io/oneazcreditunion/jobs/4533306009) | 7111 Pav Way, Prescott Valley, AZ 86314 | $18.35 to $22.50/hour | 2026-12-04 |  |
 | Phillips 66 | [Advisor II, OTC Receivables](https://careers.phillips66.com/job/Bartlesville-Advisor-II%2C-OTC-Receivables-OK-74004/1455730000/) | Bartlesville, OK, US | $108,900 to $133,100 | 2026-12-04 | US citizens/persons only |
 | Redstone Residential | [Leasing Specialist - Part-Time](https://job-boards.greenhouse.io/redstoneresidential/jobs/4531489009) | Logan, Utah | $16/hour | 2026-12-04 |  |
@@ -591,7 +640,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CommonSpirit Health (St. Luke's Health) | [Surgical Tech](https://www.commonspirit.careers/job/west-jordan/surgical-tech/35300/104039678720) | West Jordan, UT |  | 2026-12-02 |  |
 | EōS Fitness | [Certified Personal Trainer](https://job-boards.greenhouse.io/eosfitness/jobs/4527216009) | North Las Vegas, NV: Aliante/Centennial Pkwy | $13 to $30/hour | 2026-12-02 |  |
 | Elevance Health | [Outreach Care Specialist, CareBridge](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/TN-NASHVILLE-501-GREAT-CIRCLE-RD/Outreach-Care-Specialist--CareBridge_JR213525) | TN-NASHVILLE, 501 GREAT CIRCLE RD |  | 2026-12-02 | FY2026 H-1B LCAs (233) |
-| Elevations Credit Union | [Call Center Representative preferred Bilingual English/Spanish](https://job-boards.greenhouse.io/elevationscreditunion/jobs/4759747005) | Broomfield, Colorado, United States (hybrid) | $100/hour | 2026-12-02 |  |
 | EnableComp | [Provider Enrollment Specialist](https://jobs.lever.co/enablecomp/b9346545-9988-4c95-8187-1e58cc921e1d) | Franklin, TN |  | 2026-12-02 |  |
 | First National Bank of America | [BSA Fraud Investigator](https://job-boards.greenhouse.io/firstnationalbankofamerica/jobs/5497538008) | East Lansing, Michigan |  | 2026-12-02 | FY2026 H-1B LCAs (1) |
 | Global Energy Monitor | [Researcher (Chinese/English fluency) - Remote](https://globalenergymonitor.bamboohr.com/careers/124) | Covina, California, United States (Remote) | $40.27/hour | 2026-12-02 | FY2026 H-1B LCAs (5) |
@@ -641,7 +689,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BAYADA Home Health Care | [Hab Tech/Direct Support Professional](https://jobs.bayada.com/en/jobs?gh_jid=8966108002) | Wadesboro, NC 28170 / 34.968716777 / -80.078164306 | $16/hour | 2026-12-01 | FY2026 H-1B LCAs (1) |
 | BD | [Deployment Specialist I](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NC---Durham---Roche-Drive/Deployment-Specialist-I_R-557541) | USA NC - Durham - Roche Drive |  | 2026-12-01 |  |
 | BD | [Tech I, Product Support/Repair – (1st Shift – 5:30am to 2:00pm)](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-CA---San-Diego-BDB/Tech-I--Product-Support-Repair----1st-Shift---5-30am-to-2-00pm-_R-558629) | USA CA - San Diego (BDB) | $17.40 to $27.80/hour | 2026-12-01 |  |
-| Carvana | [Auto Wheel/Rim Repair Specialist (2nd Shift)](https://www.carvana.com/careers/apply?gh_jid=8430263) | Elyria, OH |  | 2026-12-01 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | Castellucci Hospitality Group | [Dishwasher - Mujo](https://chgcareers.recruitee.com/o/dishwasher-mujo) | Atlanta, GA, US |  | 2026-12-01 |  |
 | CommonSpirit Health (St. Luke's Health) | [EVS TECH I](https://www.commonspirit.careers/job/arroyo-grande/evs-tech-i/35300/97801131968) | ARROYO GRANDE, CA |  | 2026-12-01 |  |
 | CommonSpirit Health (St. Luke's Health) | [Pulmonary Specialist I](https://www.commonspirit.careers/job/lexington/pulmonary-specialist-i/35300/104006897568) | LEXINGTON, KY |  | 2026-12-01 |  |
@@ -681,8 +728,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Uber Freight | [US Customs - Customs Entry Specialist](https://job-boards.greenhouse.io/uberfreight/jobs/5440403008) | Laredo, TX 78045, United States |  | 2026-12-01 |  |
 | The Perfect Workout | [Entry Level Personal Trainer](https://job-boards.greenhouse.io/theperfectworkout/jobs/8329382) | West Lake Hills, TX | $7.25 to $23.38/hour | 2026-12-01 |  |
 | Prosperity Bank | [PT Teller - Eustace](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=603914&lang=en_US) | Eustace, Eustace, TX, US |  | 2026-12-01 |  |
-| Siemens Energy | [Generator Rotor Winder (2nd Shift, Mon - Fri, 4pm - 12am)](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Generator-Rotor-Winder-2nd-Shift-Mon-Fri-4pm-12am/299916) | Charlotte, North Carolina, United States |  | 2026-12-01 | FY2026 H-1B LCAs (88) |
-| Siemens Energy | [Generator Rotor Winder (3rd Shift, Mon - Fri, 12am - 8am)](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Generator-Rotor-Winder-3rd-Shift-Mon-Fri-12am-8am/299917) | Charlotte, North Carolina, United States |  | 2026-12-01 | FY2026 H-1B LCAs (88) |
 | Prosperity Bank | [Bilingual Teller I (Full Time) - Northside](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=605491&lang=en_US) | NORTHSIDE, Houston, TX, US |  | 2026-11-30 |  |
 | Medtronic | [Toolmaker II](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Dexter-Michigan-United-States-of-America/Toolmaker-II_R82795-2) | Dexter, Michigan, United States of America | $55,200 to $82,800 | 2026-11-30 | FY2026 H-1B LCAs (229) |
 | Waste Connections | [Collections Representative](https://wasteconnections.wd1.myworkdayjobs.com/Careers/job/6260-NYC-Area-Office/Collections-Representative_R-106021) | 6260-NYC Area Office | $23 to $30/hour | 2026-11-30 |  |
@@ -711,48 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Prosperity Bank | [Teller I (Full Time) - Clear Lake](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=605363&lang=en_US) | CLEAR LAKE, Webster, TX, US |  | 2026-11-27 |  |
 | Elevance Health | [Outreach Specialist (US)](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/Tennessee---Knoxville/Outreach-Specialist--US-_JR207700-1) | Tennessee - Knoxville |  | 2026-11-27 | FY2026 H-1B LCAs (233) |
 | Elevance Health | [Outreach Specialist (US)](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/CA-LOS-ANGELES-2200-W-3RD-ST-STE-100/Outreach-Specialist--US-_JR207631) | CA-LOS ANGELES, 2200 W 3RD ST STE 100 | $24.73 to $30.91/hour | 2026-11-27 | FY2026 H-1B LCAs (233) |
-| Salt City Trucking | [TD- CDL-A Yard Hostler – $30/Hour + Overtime Pay](https://salt-city-trucking.breezy.hr/p/685f21cfb0b2-td-cdl-a-yard-hostler-30-hour-overtime-pay) | Thomson, GA | $30/hour | 2026-11-27 |  |
-| Prosperity Bank | [Teller I (Full Time) - Owasso](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=605361&lang=en_US) | Owasso, OK, US |  | 2026-11-26 |  |
-| Prosperity Bank | [Teller (Part Time) - Ennis](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=605042&lang=en_US) | Ennis, Ennis, TX, US |  | 2026-11-26 |  |
-| Prosperity Bank | [Teller I (Full Time) - Odessa, Parkway](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=605316&lang=en_US) | PARKWAY-ODESSA, Odessa, TX, US |  | 2026-11-26 |  |
-| Ascension | [Receptionist](https://jobs.ascension.org/us/en/job/36361) | Chicago, IL, US |  | 2026-11-26 |  |
-| BAYADA Home Health Care | [Job Coach/Employment Specialist - IDD](https://jobs.bayada.com/en/jobs?gh_jid=8961937002) | Elizabeth, PA 15037 / 40.264570018 / -79.855133071 | $25/hour | 2026-11-26 | FY2026 H-1B LCAs (1) |
-| Christus Health | [Pediatric Audiologist I - Pediatric Hearing Institute](https://careers.christushealth.org/opportunity/pediatric-audiologist-i-pediatric-hearing-institute-407674) | San Antonio, TX, US |  | 2026-11-26 | FY2026 H-1B LCAs (40) |
-| Dental365 | [Prosthodontist](https://job-boards.greenhouse.io/dental365/jobs/8217148003) | Camp Hill, Pennsylvania, United States |  | 2026-11-26 |  |
-| Dental365 | [Prosthodontist](https://job-boards.greenhouse.io/dental365/jobs/8217097003) | Camp Hill, Pennsylvania, United States | $150,000 to $500,000 | 2026-11-26 |  |
-| Dungarvin | [Response Center Advocate - Students encouraged to APPLY](https://jobs.smartrecruiters.com/Dungarvin/744000163758099-response-center-advocate-students-encouraged-to-apply) | Mendota Heights, MN, us |  | 2026-11-26 |  |
-| Dungarvin | [Response Center Advocate - Students encouraged to APPLY](https://jobs.smartrecruiters.com/Dungarvin/744000163757919-response-center-advocate-students-encouraged-to-apply) | Mendota Heights, MN, us |  | 2026-11-26 |  |
-| Dungarvin | [Response Center Advocate - Students encouraged to APPLY](https://jobs.smartrecruiters.com/Dungarvin/744000163757310-response-center-advocate-students-encouraged-to-apply) | Mendota Heights, MN, us |  | 2026-11-26 |  |
-| Dungarvin | [Response Center Advocate - Students encouraged to APPLY](https://jobs.smartrecruiters.com/Dungarvin/744000163757446-response-center-advocate-students-encouraged-to-apply) | Mendota Heights, MN, us |  | 2026-11-26 |  |
-| Dungarvin | [Response Center Advocate - Students encouraged to APPLY](https://jobs.smartrecruiters.com/Dungarvin/744000163757638-response-center-advocate-students-encouraged-to-apply) | Mendota Heights, MN, us |  | 2026-11-26 |  |
-| Dungarvin | [Response Center Advocate - Students encouraged to APPLY](https://jobs.smartrecruiters.com/Dungarvin/744000163757519-response-center-advocate-students-encouraged-to-apply) | Mendota Heights, MN, us |  | 2026-11-26 |  |
-| Henry Ford Health | [Private Security Police - Armed](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017098216-private-security-police-armed-) | Detroit, MI, us |  | 2026-11-26 |  |
-| Service Corporation International | [Interment Services Specialist I](https://sci.wd5.myworkdayjobs.com/SCI/job/TX---Brownsville/Interment-Services-Specialist-I_Req169220) | TX - Brownsville |  | 2026-11-26 |  |
-| U.S. Bank | [Peak Time Teller - Palm Geary - San Francisco, CA (Bilingual English and Mandarin or Cantonese) (19hrs)](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/San-Francisco-CA/Peak-Time-Teller---Palm-Geary---San-Francisco--CA--Bilingual-English-and-Mandarin-or-Cantonese---19hrs-_2026-0036763) | San Francisco, CA | $21.81 to $26.65/hour | 2026-11-26 |  |
-| Lennox | [Workforce Development Specialist](https://globalcareers-lennox.icims.com/jobs/55135/workforce-development-specialist/job) | Stuttgart, AR | $60,000 to $79,000 | 2026-11-26 |  |
-| Cook Children's | [LVN, Windhaven Primary Care](https://cookchildrens.wd1.myworkdayjobs.com/Cook_Childrens_Careers/job/Frisco-TX/LVN--Windhaven-Primary-Care_JR-119987) | Frisco, TX |  | 2026-11-25 |  |
-| Amazing Explorers Academy | [Soccer/Sports Coach](https://amazing-explorers-academy.breezy.hr/p/18c5007fc8d6-soccer-sports-coach) | St. Augustine, FL |  | 2026-11-25 |  |
-| City of New York | [Candidate Services Liaison](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017084187-candidate-services-liaison) | New York City, NY, us |  | 2026-11-25 |  |
-| City of New York | [Tour Commander](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017083451-tour-commander) | New York City, NY, us | $85,672 to $96,686 | 2026-11-25 |  |
-| Family Promise of Spokane | [Family Advocate / HMIS - Part Time Overnight](https://familypromiseofspokane.bamboohr.com/careers/91) | Spokane, Washington, United States |  | 2026-11-25 |  |
-| Hyundai Engineering America | [Quality Specialist (Bilingual Korean & English)](https://heausa.bamboohr.com/careers/179) | Chesapeake, Virginia, United States |  | 2026-11-25 |  |
-| Sideworx Connect USA | [Hydroblaster (Industrial Cleaning)](https://sideworx-connect-usa.breezy.hr/p/f3f0e7b76dfa-hydroblaster-industrial-cleaning) | Beaumont, TX |  | 2026-11-25 |  |
-| Sideworx Connect USA | [Hydroblaster (Industrial Cleaning)](https://sideworx-connect-usa.breezy.hr/p/d9d6b8d14e31-hydroblaster-industrial-cleaning) | Deer Park, TX |  | 2026-11-25 |  |
-| Ascension | [Receptionist](https://jobs.ascension.org/us/en/job/33911) | Milwaukee, WI, US |  | 2026-11-25 |  |
-| Baylor Scott & White Health | [PRN Chaplain 1 - Irving Hospital](https://jobs.bswhealth.com/us/en/job/26021589) | Irving, Texas, United States |  | 2026-11-25 | FY2026 H-1B LCAs (13) |
-| Cedars-Sinai | [Environmental Services (EVS): Floor Care – Full Time - Evening Shift](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21893) | Los Angeles, CA, United States |  | 2026-11-25 |  |
-| CommonSpirit Health (St. Luke's Health) | [Rad Tech II - MRI](https://www.commonspirit.careers/job/bakersfield/rad-tech-ii-mri/35300/103738808064) | BAKERSFIELD, CA |  | 2026-11-25 |  |
-| CommonSpirit Health (St. Luke's Health) | [Resp Care Pract III - Casual](https://www.commonspirit.careers/job/bakersfield/resp-care-pract-iii-casual/35300/103738808000) | BAKERSFIELD, CA |  | 2026-11-25 |  |
-| CommonSpirit Health (St. Luke's Health) | [Resp Care Pract III - Casual](https://www.commonspirit.careers/job/bakersfield/resp-care-pract-iii-casual/35300/103738808112) | BAKERSFIELD, CA |  | 2026-11-25 |  |
-| CommonSpirit Health (St. Luke's Health) | [Surgery Scheduler Gilbert](https://www.commonspirit.careers/job/gilbert/surgery-scheduler-gilbert/35300/103738807552) | Gilbert, AZ |  | 2026-11-25 |  |
-| CommonSpirit Health (St. Luke's Health) | [Surgery Scheduler Gilbert](https://www.commonspirit.careers/job/gilbert/surgery-scheduler-gilbert/35300/103738807616) | Gilbert, AZ |  | 2026-11-25 |  |
-| CommonSpirit Health (St. Luke's Health) | [EEG Tech](https://www.commonspirit.careers/job/omaha/eeg-tech/35300/103734707984) | OMAHA, NE |  | 2026-11-25 |  |
-| Egis Group | [CEI Inspector](https://jobs.smartrecruiters.com/EgisGroup/744000163535749-cei-inspector) | Tyler, TX, us |  | 2026-11-25 |  |
-| Egis Group | [CEI Inspector](https://jobs.smartrecruiters.com/EgisGroup/744000163535679-cei-inspector) | Tyler, TX, us |  | 2026-11-25 |  |
-| Equus | [Outreach specialist](https://jobs.smartrecruiters.com/Equus/744000163538749-outreach-specialist) | Tyler, TX, us |  | 2026-11-25 |  |
-| Global Payments | [Material Supply Specialist I](https://tsys.wd1.myworkdayjobs.com/TSYS/job/JEFFERSONVILLE-INDIANA/Material-Supply-Specialist-I_R0078023) | JEFFERSONVILLE, INDIANA |  | 2026-11-25 |  |
-| GTS Transportation | [Truck Dispatcher](https://ats.rippling.com/gts-transportation/jobs/47bc8c93-4574-4465-a8a9-b80055be0af1) | Burr Ridge, IL | $39,000 to $88,400 | 2026-11-25 |  |
-| GTS Transportation | [Truck Dispatcher (1099 Contractor)](https://ats.rippling.com/gts-transportation/jobs/4e6aebaf-ad14-43d1-a0db-c391724fdb70) | Burr Ridge, IL | $750 to $1,600/week | 2026-11-25 |  |
-| Henry Ford Health | [Emergency Room Technical Asst](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017069641-emergency-room-technical-asst) | Wyandotte, MI, us |  | 2026-11-25 |  |
-| Hyundai Engineering America | [Quality Specialist](https://heausa.bamboohr.com/careers/178) | Channahon, Illinois, United States |  | 2026-11-25 |  |
-| JPMorgan Chase | [Fraud Specialist I](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811983) | San Antonio, TX, United States |  | 2026-11-25 |  |

@@ -1,11 +1,12 @@
 # Internships and co-ops: Science and research
 
-152 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
+148 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Intuitive Surgical | [Medical Device Biological Safety, Sterilization and Reprocessing Intern](https://jobs.smartrecruiters.com/Intuitive/744000167741019-medical-device-biological-safety-sterilization-and-reprocessing-intern) | Sunnyvale, CA, us |  | 2026-12-18 | FY2026 H-1B LCAs (19) |
 | AbbVie | [2027 Biologics Analytical Research & Development Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017490836-2027-biologics-analytical-research-development-intern) | North Chicago, IL, us |  | 2026-12-17 | FY2026 H-1B LCAs (178) |
 | Pacific Northwest National Laboratory | [PhD Intern - Quantum Computing](https://careers.pnnl.gov/careers-home/jobs/16190) | United States; Richland, Washington; Seattle, Washington (remote) | $24.04 to $36.06/hour | 2026-12-17 | US citizens/persons only, clearance |
 | Scripps Research | [INTERN RESEARCH - Cravatt Lab](https://recruiting2.ultipro.com/SCR1003TSRI/JobBoard/98759e7d-7ede-4c0b-ac7b-2c6293c7b522/OpportunityDetail?opportunityId=ff3a81ff-1a9d-4755-a948-82fddbacb01d) | San Diego, CA, USA | $18.35 to $23/hour | 2026-12-17 |  |
@@ -43,7 +44,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AbbVie | [2027 Investigative Toxicology Complex In Vitro Models Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017284877-2027-investigative-toxicology-complex-in-vitro-models-intern-phd-) | North Chicago, IL, us |  | 2026-12-08 | FY2026 H-1B LCAs (178) |
 | AbbVie | [2027 Clinical Pharmacology Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017276057-2027-clinical-pharmacology-intern-phd-) | North Chicago, IL, us |  | 2026-12-08 | FY2026 H-1B LCAs (178) |
 | AbbVie | [2027 Biologics Analytical Research & Development Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017276176-2027-biologics-analytical-research-development-intern) | North Chicago, IL, us |  | 2026-12-08 | FY2026 H-1B LCAs (178) |
-| ICF | [2027 Summer Intern, Wildlife Biologist (TX)](https://careers.icf.com/us/en/job/R2603412) · Summer 2027 | Austin, Texas, United States of America | $34,564 to $58,758 | 2026-12-08 | no visa sponsorship |
 | TerraPower LLC. | [Health Physicist Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535637009) | Everett, WA | $23.15 to $40.22/hour | 2026-12-05 |  |
 | TerraPower LLC. | [R&D Radiochemistry Intern - TPI](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535625009) | Everett, WA | $23.15 to $52.85/hour | 2026-12-05 |  |
 | National Laboratory of the Rockies (NREL) | [Post Undergraduate/Graduate (Year-Round) Intern – Molecular Biology](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Post-Undergraduate-Graduate--Year-Round--Intern---Molecular-Biology_R14633) | Golden, CO | $39,600 to $63,400 | 2026-12-04 |  |
@@ -61,7 +61,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Dozee | [Intern - Clinical Research](https://jobs.lever.co/dozee/0e4a7863-9405-4e89-a961-acc4a94cf7bc) | Lake Jackson, Texas |  | 2026-11-25 |  |
 | Amgen | [Grad Intern – Genetic Medicines (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---Thousand-Oaks/Grad-Intern---Genetic-Medicines--Summer-2027-_R-261455) · Summer 2027 | US - California - Thousand Oaks | $35.34 to $41.20/hour | 2026-11-24 |  |
 | Entegris | [Nanoparticle Research Associate Co-Op](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Aurora-IL/Nanoparticle-Research-Associate-Co-Op_REQ-14493) · Spring 2027 | Aurora, IL | $20 to $30/hour | 2026-11-24 | FY2026 H-1B LCAs (29) |
-| Flagship Pioneering Co-Op Program | [Flagship Pioneering: Formulations Research Associate Co-Op](https://job-boards.greenhouse.io/fspco-op012325/jobs/8948210002) | Cambridge, MA USA | $25 to $35/hour | 2026-11-24 |  |
 | Cell Signaling Technology | [Lab Internship](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4730880006) | DANVERS, MA |  | 2026-11-24 | no visa sponsorship |
 | Capable Labs | [Chemistry Intern](https://jobs.ashbyhq.com/Capable/845ee46b-33f0-45fe-abcd-aee369f512b1) | San Francisco |  | 2026-11-21 | visa sponsorship possible |
 | JPMorgan Chase | [2027 Applied Research Associate - Summer Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809359) · Summer | New York, NY, United States |  | 2026-11-21 |  |
@@ -113,7 +112,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Kernal Biologics, Inc. | [Co-op, Synthetic Biology (mRNA Therapeutics)](https://job-boards.greenhouse.io/kernalbio/jobs/8008352003) | Boston, MA (Seaport) | $20 to $25/hour | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Flagship Pioneering Co-Op Program | [Flagship Labs 117: Generative Chemistry Co-Op](https://job-boards.greenhouse.io/fspco-op012325/jobs/8845062002) | Cambridge, MA USA | $25 to $35/hour | 2026-11-04 |  |
 | Ginkgo Bioworks Inc. | [Automation Scientist Graduate Intern, RAC Operations](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5249264007) | Boston, Massachusetts | $37,700 to $53,500 | 2026-11-04 | FY2026 H-1B LCAs (7) |
-| Cartesian Systems | [Micro-Intern: Research Assistant (IAP - Alumni Host)](https://job-boards.greenhouse.io/cartesiansystems/jobs/4408725009) | Cambridge, MA | $20 to $25/hour | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | SGS | [Summer Internship - Lab Technician](https://jobs.smartrecruiters.com/SGS/744000143536639-summer-internship-lab-technician) · Summer | Appleton, WI, us | $16/hour | 2026-11-04 |  |
 | Terasaki Institute for Biomedical Innovation | [Jr Biomedical Intern - 2026 (Year Round)](https://terasakiinstitute.bamboohr.com/careers/75) | Woodland Hills, California, United States |  | 2026-11-04 |  |
 | Ginkgo Bioworks Inc. | [Automation Scientist Intern, RAC Operations](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5022683007) | Boston, Massachusetts | $37,700 to $53,500 | 2026-11-04 | FY2026 H-1B LCAs (7) |
@@ -145,11 +143,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Seagate | [Intern, Advanced Media R&D Characterization and Recording Physicist](https://seagatecareers.com/job/Fremont-Intern%2C-Advanced-Media-R&D-Characterization-and-Recording-Physicist-CA-94536/1440191600/) | Fremont USA Research Center | $41 to $48/hour | 2026-10-20 |  |
 | Occidental University Recruiting | [Geophysics Intern](https://oxy.wd5.myworkdayjobs.com/UniversityRelations/job/Houston-Texas/Geophysics-Intern_JR110203) | Houston, Texas |  | 2026-10-20 |  |
 | Occidental University Recruiting | [Geology Intern](https://oxy.wd5.myworkdayjobs.com/UniversityRelations/job/Houston-Texas/Geology-Intern_JR110202) | Houston, Texas |  | 2026-10-20 |  |
-| Tenet Healthcare | [Laboratory Student Extern](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603025622) | Fort Mill, SC, United States |  | 2026-10-20 |  |
 | Scripps Research | [INTERN RESEARCH STUDENT NONPAID - SANNA LAB](https://recruiting2.ultipro.com/SCR1003TSRI/JobBoard/98759e7d-7ede-4c0b-ac7b-2c6293c7b522/OpportunityDetail?opportunityId=d0dae5fa-a3a8-4a63-bb87-2c11e7c61a89) | San Diego, CA, USA |  | 2026-10-20 |  |
 | Ascension | [Cath Lab Tech Intern](https://jobs.ascension.org/us/en/job/2026-445061) | Racine, WI, US |  | 2026-10-20 |  |
 | Etched | [Lab Operations Intern](https://jobs.ashbyhq.com/Etched/7d400861-c124-475f-8cef-73b9fd5199cf) | San Jose |  | 2026-10-20 |  |
-| Tenet Healthcare | [Lab Student Extern - Float Pool](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2503025142) | West Palm Beach, FL, United States |  | 2026-10-20 |  |
 | La Jolla Institute for Immunology | [Immunology Intern](https://jobs.dayforcehcm.com/en-US/lji/CANDIDATEPORTAL/jobs/1583) | 9420 Athena Cir, La Jolla, CA 92037, USA |  | 2026-10-20 | FY2026 H-1B LCAs (13) |
 | UTMB Health | [Student Assistant, Clinical Laboratory Sciences](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2506203&lang=en) | United States-Texas-Galveston |  | 2026-10-20 |  |
 | UTMB Health | [Student Assistant, Clinical Laboratory Sciences](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2506085&lang=en) | United States-Texas-Galveston |  | 2026-10-20 |  |

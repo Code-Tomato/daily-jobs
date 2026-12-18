@@ -1,6 +1,6 @@
 # International students and practical training: HR, legal and policy
 
-7 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
+7 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -12,4 +12,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Airbnb | [Legal Intern, Privacy](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) · Summer 2027 | United States |  | 2026-12-02 | welcomes CPT / OPT, FY2026 H-1B LCAs (193), no visa sponsorship |
 | Costello Medical | [Talent Acquisition Specialist](https://apply.workable.com/j/AC44056787) | Boston, Massachusetts, United States | $63,000 to $68,000 | 2026-12-01 | conditional OPT, consider those on a temporary visa, such as an OPT, no visa sponsorship |
 | DensityAI | [Technical Recruiter](https://job-boards.greenhouse.io/densityai/jobs/4465494009) | Mountain View, CA | $150,000 to $175,000 | 2026-11-18 | welcomes OPT / STEM OPT |
-| DensityAI | [Commercial Contracts Manager](https://job-boards.greenhouse.io/densityai/jobs/4435507009) | Palo Alto, CA | $300,000 to $365,000 | 2026-11-04 | welcomes OPT / STEM OPT |
+| DensityAI | [Commercial Contracts Manager](https://job-boards.greenhouse.io/densityai/jobs/4435507009) | Palo Alto, CA | $250,000 to $300,000 | 2026-11-04 | welcomes OPT / STEM OPT |

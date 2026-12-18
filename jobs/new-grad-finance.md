@@ -1,13 +1,48 @@
 # New grad and entry level: Finance, accounting and banking
 
-2,894 open, newest first (by the date the scraper first saw them), updated 2026-12-17. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+2,907 open, newest first (by the date the scraper first saw them), updated 2026-12-18. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of New York | [Payroll Coordinator](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529306-payroll-coordinator) | New York City, NY, us |  | 2026-12-18 |  |
+| Sony Pictures Entertainment | [Project Coordinator, Finance Transformation](https://www.sonypicturesjobs.com/job/culver-city/project-coordinator-finance-transformation/22978/104749758912) | Culver City, California |  | 2026-12-18 | FY2026 H-1B LCAs (12) |
+| Trucordia | [Accounting Clerk](https://jobs.smartrecruiters.com/Trucordia1/3743990017526196-accounting-clerk) | Lindon, UT, us |  | 2026-12-18 |  |
+| AccorHotel | [Assistant Director, Finance & Business Support (January 2027 start)](https://jobs.smartrecruiters.com/AccorHotel/744000167746109-assistant-director-finance-business-support-january-2027-start-) | Sonoma, CA, us | $85,000 to $100,000 | 2026-12-18 |  |
+| Aprio | [Audit Associate](https://jobs.lever.co/Aprio/b997259a-107e-4982-8708-bd2ab9ece2de) | Overland Park, KS |  | 2026-12-18 |  |
+| Blueprint Technologies | [Customer (Billing) Support Agent (German)](https://job-boards.greenhouse.io/bpcs/jobs/8499631) | Bellevue, WA (hybrid) | $23 to $25.50/hour | 2026-12-18 |  |
+| Boyd Gaming | [Auditor Internal](https://jobs.smartrecruiters.com/BoydGaming/3743990017516916-auditor-internal) | Mulvane, us |  | 2026-12-18 |  |
+| External Only / Blueprint Technologies | [Customer (Billing) Support Agent (German)](https://job-boards.greenhouse.io/notexternal/jobs/8499632) | Bellevue, WA (hybrid) | $23 to $25.50/hour | 2026-12-18 |  |
+| FIRY | [FP&A Analyst](https://FIRY.com/careers-list?gh_jid=8497180) | Las Vegas, Nevada, United States |  | 2026-12-18 |  |
+| Freddie Mac | [Underwriting Analyst](https://careers.freddiemac.com/us/en/job/JR17430) | Irvine, California, United States of America | $68,000 to $102,000 | 2026-12-18 |  |
+| Huntington Bank | [Customer Experience Banker - Streetsboro, OH](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Streetsboro-OH/Customer-Experience-Banker---Streetsboro--OH_R0078604) | Streetsboro, OH |  | 2026-12-18 | no visa sponsorship |
+| Huntington Bank | [Customer Experience Banker Non NMLS; Corinth, MS (Highway 72)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Corinth-MS/Customer-Experience-Banker-Non-NMLS--Corinth--MS--Highway-72-_R0078728) | Corinth, MS |  | 2026-12-18 | no visa sponsorship |
+| Huntington Bank | [Customer Experience Banker Non NMLS - Hattiesburg, MS (98 Place)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Hattiesburg-MS/Customer-Experience-Banker-Non-NMLS---Hattiesburg--MS--98-Place-_R0078726) | Hattiesburg, MS |  | 2026-12-18 | no visa sponsorship |
+| Huntington Bank | [Customer Experience Banker (Lake City, MI)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Lake-City-MI/Customer-Experience-Banker--Lake-City--MI-_R0078725) | Lake City, MI |  | 2026-12-18 | no visa sponsorship |
+| Huntington Bank | [Process Administrator - Indirect Consumer Loans](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Akron-OH/Process-Administrator---Indirect-Consumer-Loans_R0078614) | Akron, OH |  | 2026-12-18 | no visa sponsorship |
+| Huntington Bank | [Customer Experience Banker - Point Place - Toledo, OH (30-35 hrs week)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Toledo-OH/Customer-Experience-Banker---Point-Place---Toledo--OH--30-35-hrs-week-_R0078637) | Toledo, OH |  | 2026-12-18 | no visa sponsorship |
+| IMA Financial Group | [Associate Financial Strategist (Employee Benefits)](https://imacorp.com/careers/openings/5330006007?gh_jid=5330006007) | Bellevue, WA | $68,500 to $70,000 | 2026-12-18 |  |
+| MERU | [Associate, Transaction Services (Financial Due Diligence)](https://jobs.lever.co/wearemeru/8b5f47f5-f24a-4ccf-bbc2-09066b851602) | Nashville, TN |  | 2026-12-18 |  |
+| RBC | [Analyst/ Associate, Bank Loan Finance Desk](https://jobs.rbc.com/ca/en/job/R-0000195614) | New York, New York, United States of America | $110,000 to $200,000 | 2026-12-18 |  |
+| Regions Financial | [Relationship Banker I - Highway 192 Branch - Melbourne](https://careers.regions.com/us/en/job/R108425) | Melbourne, Florida, United States of America | $37,621.05 to $44,536 | 2026-12-18 |  |
+| Regions Financial | [Relationship Banker II - Waterford Lakes Branch](https://careers.regions.com/us/en/job/R108426) | Orlando, Florida, United States of America | $46,120.20 to $55,160 | 2026-12-18 |  |
+| Regions Financial | [Relationship Banker I - Pascagoula MS Branch](https://careers.regions.com/us/en/job/R108430) | Pascagoula, Mississippi, United States of America | $37,621.05 to $44,536 | 2026-12-18 |  |
+| Regions Financial | [Relationship Banker I - Nippers Corner Branch](https://careers.regions.com/us/en/job/R108321) | Nashville, Tennessee, United States of America | $39,601.10 to $46,880 | 2026-12-18 |  |
+| Regions Financial | [Relationship Banker II - Poplar Branch](https://careers.regions.com/us/en/job/R108434) | Memphis, Tennessee, United States of America | $43,814.19 to $52,402 | 2026-12-18 |  |
+| Regions Financial | [Relationship Banker II - Madison](https://careers.regions.com/us/en/job/R107985) | Madison, Illinois, United States of America | $46,120.20 to $55,160 | 2026-12-18 |  |
+| Regions Financial | [Relationship Banker I (Julington Creek Branch)](https://careers.regions.com/us/en/job/R108441) | St. Johns, Florida, United States of America | $39,601.10 to $46,880 | 2026-12-18 |  |
+| Stripe | [Finance & Strategy Analyst Rotational Program](https://stripe.com/jobs/search?gh_jid=8325189) | San Francisco |  | 2026-12-18 |  |
+| Syncreon Consulting | [Logistic Billing Analyst - AR/AP](https://jobs.smartrecruiters.com/SyncreonConsulting/744000167708578-logistic-billing-analyst-ar-ap) | Cerritos, CA, us |  | 2026-12-18 |  |
+| Truist | [Retail Mortgage Loan Originator](https://careers.truist.com/us/en/job/R0122997) | Columbia, South Carolina, USA |  | 2026-12-18 | no visa sponsorship |
+| Truist | [Care Center Service Finance-Bilingual (Spanish Preferred)](https://careers.truist.com/us/en/job/R0122926) | Orlando, Florida, USA |  | 2026-12-18 | no visa sponsorship |
+| WM (Waste Management) | [Analytical Billing Representative](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356956) | Windsor, CT, United States (hybrid) | $22 to $24/hour | 2026-12-18 |  |
+| Silvercrest Asset Management Group | [Buy Side Equity Research Analyst - Technology Sector](https://ats.rippling.com/silvercrest-asset-management-group/jobs/33fe546e-0239-4557-a76f-d48eb415aa30) | Milwaukee, WI |  | 2026-12-18 | FY2026 H-1B LCAs (2) |
+| AgWest Farm Credit | [Insurance Processor](https://job-boards.greenhouse.io/agwestfarmcredit/jobs/4475732009) | Spokane, WA | $40,000 to $66,200 | 2026-12-18 | no visa sponsorship |
+| Hunter Douglas | [EPM Financial System Administrator](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8052358003?gh_jid=8052358003) | New York, NY, United States |  | 2026-12-18 | FY2026 H-1B LCAs (7) |
+| Goldman Sachs | [Asset & Wealth Management, Platform Management, Analyst / Associate - New York](https://higher.gs.com/roles/191517) | New York, NY, United States | $85,000 to $120,000 | 2026-12-18 |  |
 | Hive Health | [Accounting Assistant/Specialist - Accounts Receivable](https://jobs.ashbyhq.com/hivehealth/6b717f0a-93b8-4b9b-9b16-74b9fedffd4b) | Pasig Office - Hybrid |  | 2026-12-17 |  |
-| Jump App | [Billing Specialist](https://jobs.ashbyhq.com/jump-app/9cfff883-cab8-45c0-9a73-fcec4141c22a) | Hybrid - Draper UT | $60,000 to $80,000 | 2026-12-17 |  |
+| Jump App | [Billing Operations Analyst](https://jobs.ashbyhq.com/jump-app/9cfff883-cab8-45c0-9a73-fcec4141c22a) | Hybrid - Draper UT | $60,000 to $80,000 | 2026-12-17 |  |
 | Liberty Mutual | [Field Property Claims Adjuster](https://searchjobs.libertymutualgroup.com/careers/job/618521471100) | Sterling Heights, Michigan, United States |  | 2026-12-17 |  |
 | NielsenIQ | [Sales Coordinator, Financial Services Team](https://jobs.smartrecruiters.com/NielsenIQ/744000167659289-sales-coordinator-financial-services-team) | New York, NY, us | $41,000 to $65,000 | 2026-12-17 |  |
 | NielsenIQ | [Sales Coordinator, Financial Services Team](https://jobs.smartrecruiters.com/NielsenIQ/744000167654900-sales-coordinator-financial-services-team) | Boston, MA, us | $41,000 to $65,000 | 2026-12-17 |  |
@@ -44,7 +79,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Regions Financial | [Relationship Banker I - Part Time 20 Hours - Bayou La Batre Branch](https://careers.regions.com/us/en/job/R108409) | Bayou La Batre, Alabama, United States of America | $37,621.05 to $44,536 | 2026-12-17 |  |
 | Regions Financial | [Relationship Banker I - East Athens Branch - Athens AL](https://careers.regions.com/us/en/job/R108408) | Athens, Alabama, United States of America | $39,601.10 to $46,880 | 2026-12-17 |  |
 | Regions Financial | [Relationship Banker I - Northpark Covington Branch](https://careers.regions.com/us/en/job/R108391) | Covington, Louisiana, United States of America | $39,601.10 to $46,880 | 2026-12-17 |  |
-| Roland Foods, LLC | [Accounts Receivable Specialist](https://rolandfoods.com/careers?gh_jid=5329392007) | 115 W. 18th Street, New York, NY 10011 | $55,000 to $70,000 | 2026-12-17 |  |
 | SpaceX | [Accountant](https://boards.greenhouse.io/spacex/jobs/8989900002?gh_jid=8989900002) | Hawthorne, CA | $95,000 to $140,000 | 2026-12-17 | US citizens/persons only |
 | Syncreon Consulting | [Logistic Billing Analyst - AR/AP](https://jobs.smartrecruiters.com/SyncreonConsulting/744000167463171-logistic-billing-analyst-ar-ap) | Cerritos, CA, us |  | 2026-12-17 |  |
 | TPG Careers Page | [CCF Product, Credit, Analyst/Associate](https://job-boards.greenhouse.io/tpgcareers/jobs/8006808003) | New York - 245 Park Avenue | $110,000 to $140,000 | 2026-12-17 |  |
@@ -72,11 +106,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | JPMorgan Chase | [Relationship Banker- Southern MA Area, MA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816962) | Canton, MA, United States |  | 2026-12-16 |  |
 | JPMorgan Chase | [Relationship Banker - Whitney Ranch Branch (New Build) - Rocklin, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817582) | Rocklin, CA, United States |  | 2026-12-16 |  |
 | JPMorgan Chase | [Relationship Banker - Western Queens - Forest Hills, NY and Surrounding Areas](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817585) | Forest Hills, NY, United States |  | 2026-12-16 |  |
-| Aprio | [Audit Associate](https://jobs.lever.co/Aprio/c0d5a7fb-fee8-4d6f-be63-6d0a9fa93dde) | Overland Park, KS |  | 2026-12-16 |  |
 | BNY | [Specialist, Corporate Actions](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/83535) | Pittsburgh, PA, United States |  | 2026-12-16 |  |
 | Broadway Ventures | [Accounting/Payroll Clerk](https://job-boards.greenhouse.io/broadwayventures/jobs/5512275008) | United States |  | 2026-12-16 | US citizens/persons only |
 | Compeer Financial | [Associate Tax Consultant](https://job-boards.greenhouse.io/compeerfinancial/jobs/5511692008) | WI-Fond du Lac | $57,900 to $82,100 | 2026-12-16 | no visa sponsorship |
-| Cranial Technologies | [Insurance Liaison (Remote)](https://job-boards.greenhouse.io/cranialtechnologies/jobs/8987590002) | Remote |  | 2026-12-16 | no visa sponsorship |
 | Expeditors | [Accounts Receivable Agent](https://jobs.smartrecruiters.com/Expeditors/744000167246260-accounts-receivable-agent) | Irving, TX, us |  | 2026-12-16 |  |
 | Franklin Templeton | [Trading Implementation Associate – Putnam Equity](https://careers.franklintempleton.com/us/en/job/870892) | Boston, Massachusetts, United States of America | $95,000 | 2026-12-16 | no visa sponsorship |
 | Grant Thornton | [Audit Associate II](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/116532) | Appleton, WI, United States |  | 2026-12-16 | no visa sponsorship |
@@ -120,7 +152,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | JPMorgan Chase | [Relationship Banker - Dayton Market - Kettering, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817357) | Kettering, OH, United States |  | 2026-12-16 |  |
 | JPMorgan Chase | [Relationship Banker - Sawmill and 161 - Dublin, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817512) | Dublin, OH, United States |  | 2026-12-16 |  |
 | JPMorgan Chase | [Relationship Banker, New Build Bartow Branch, Bartow, FL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817618) | Bartow, FL, United States |  | 2026-12-16 |  |
-| LandCare | [Accountant](https://apply.workable.com/j/4AF855E924) | Frederick, Maryland, United States | $60,000 to $70,000 | 2026-12-16 |  |
+| LandCare | [Accountant](https://apply.workable.com/j/4AF855E924) | Frederick, Maryland, United States | $65,000 to $75,000 | 2026-12-16 |  |
 | Lemonade | [CLX Car Advocate, File Owner](https://jobs.ashbyhq.com/Lemonade/b4d213ab-3ad2-45f6-abb6-466eeda6fdc5) | Remote | $51,000 to $58,500 | 2026-12-16 | no visa sponsorship |
 | LinkedIn | [Data Center Asset Management & Logistics Engineer (Hillsboro, OR)](https://jobs.smartrecruiters.com/LinkedIn3/744000167321087-data-center-asset-management-logistics-engineer-hillsboro-or-) | Hillsboro, OR, us | $90,000 to $148,000 | 2026-12-16 | FY2026 H-1B LCAs (1,178) |
 | Quanta Services | [Accounts Payable Specialist](https://careers-quanta.icims.com/jobs/26381/accounts-payable-specialist/job) | Rapid City,, SD | $25 to $29/hour | 2026-12-16 | no visa sponsorship |
@@ -158,7 +190,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | JPMorgan Chase | [Relationship Banker - Country Club Branch - Winston Salem, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816653) | Winston Salem, NC, United States |  | 2026-12-15 |  |
 | JPMorgan Chase | [Relationship Banker - Smyrna - Smyrna, TN](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816777) | Smyrna, TN, United States |  | 2026-12-15 |  |
 | T1 Energy | [Accountant](https://jobs.ashbyhq.com/t1energy/cefc1c82-e59b-407b-9657-dcf740ecc39d) | Austin, TX |  | 2026-12-15 | FY2026 H-1B LCAs (1) |
-| Cotulla Education | [Payroll Coordinator](https://job-boards.greenhouse.io/cotullaeducation/jobs/5510758008) | Virginia Beach, VA | $27.50 to $29/hour | 2026-12-15 |  |
 | Enova International | [NetCredit Outbound Collections Representative (Remote)](https://job-boards.greenhouse.io/enova/jobs/8485543) | Chicago, IL (remote) |  | 2026-12-15 | no visa sponsorship |
 | EVERSANA | [Associate Programmatic Trader](https://jobs.smartrecruiters.com/EVERSANA1/744000167002069-associate-programmatic-trader) | Chicago, IL, us |  | 2026-12-15 |  |
 | Huntington Bank | [Customer Experience Banker (Part-time) - Allen Park, MI](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Allen-Park-MI/Customer-Experience-Banker--Part-time----Allen-Park--MI_R0078376) | Allen Park, MI |  | 2026-12-15 | no visa sponsorship |
@@ -232,10 +263,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Regions Financial | [Relationship Banker I - Green Lantern Branch](https://careers.regions.com/us/en/job/R108291) | Montgomery, Alabama, United States of America | $37,621.05 to $44,536 | 2026-12-12 |  |
 | Rippling | [Customer Support Specialist, Payroll Tax](https://ats.rippling.com/rippling/jobs/80f75205-8f03-49d8-bb98-15870d7f26d0) | Remote (United States) | $22.19 to $23.49/hour | 2026-12-12 |  |
 | SupplyHouse.com | [Junior Accountant](https://boards.greenhouse.io/supplyhouse/jobs/6273632004?gh_jid=6273632004) | Remote, Remote, United States | $63,623 to $95,434 | 2026-12-12 | no visa sponsorship |
-| TaxRise | [Remote Tax Preparer, Client Services (Arizona Residents Only)](https://job-boards.greenhouse.io/taxrise/jobs/4548698009) | Remote - Arizona | $21 to $25/hour | 2026-12-12 |  |
+| TaxRise | [Remote Tax Preparer Associate (Arizona Residents Only)](https://job-boards.greenhouse.io/taxrise/jobs/4548698009) | Remote - Arizona | $21 to $25/hour | 2026-12-12 |  |
 | Truist | [Mortgage Payment Solutions Specialist I](https://careers.truist.com/us/en/job/R0122511) | Richmond, Virginia, USA | $40,000 to $45,760 | 2026-12-12 | no visa sponsorship |
 | Vestwell | [Associate, Investment Operations](https://job-boards.greenhouse.io/vestwell/jobs/8211079003) | Austin, TX / King of Prussia, PA / Scottsdale, AZ (hybrid) | $65,000 to $70,000 | 2026-12-12 |  |
-| Distro | [Payroll Tax Assistant](https://jobs.lever.co/distro/64d21c08-9694-4eac-b86b-8dad440bef42) | Chandler, Arizona |  | 2026-12-12 |  |
 | Figure Lending | [Financial Crimes Associate](https://job-boards.greenhouse.io/figure/jobs/8873056002) | Remote | $28.46 to $42.69/hour | 2026-12-12 | no visa sponsorship |
 | KPMG | [Associate, Finance-Controlling (FICO) - Energy](https://www.kpmguscareers.com/jobdetail/?jobId=140609) | Atlanta, GA | $74,100 to $152,145 | 2026-12-12 | no visa sponsorship |
 | Huntington Bank | [Customer Experience Banker Non NMLS; Clinton, MS](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Clinton-MS/Customer-Experience-Banker-Non-NMLS--Clinton--MS_R0078370) | Clinton, MS |  | 2026-12-11 | no visa sponsorship |
@@ -299,7 +329,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Citizens | [Investment Banking Analyst Debt Capital Markets](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/50482) | United States | $90,000 to $120,000 | 2026-12-10 |  |
 | D.A. Davidson | [Class of 2027 - Financial Sponsors Group, Investment Banking - Analyst](https://jobs.lever.co/dadavidson/89ddfc99-42b8-4ecc-86e3-4eb55620c148) | New York, NY |  | 2026-12-10 |  |
 | Eurofins | [Accountant - AP](https://jobs.smartrecruiters.com/Eurofins/744000166309806-accountant-ap) | St. Louis, MO, us |  | 2026-12-10 |  |
-| Grant Thornton | [Finance Transformation Experienced Associate (Fund Accounting)](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/116508) | Philadelphia, PA, United States | $92,000 to $111,090 | 2026-12-10 |  |
 | Huntington Bank | [In Store Customer Experience Banker- NMLS- St. Paul, MN](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/St-Paul-MN/In-Store-Customer-Experience-Banker--NMLS--St-Paul--MN_R0078478) | St Paul, MN | $22 to $27.50/hour | 2026-12-10 | no visa sponsorship |
 | Huntington Bank | [Customer Experience Banker- NMLS- St. Paul, MN](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/St-Paul-MN/Customer-Experience-Banker--NMLS--St-Paul--MN_R0078486) | St Paul, MN | $22 to $27.50/hour | 2026-12-10 | no visa sponsorship |
 | Huntington Bank | [Customer Experience Banker-(Grand Rapids, MI)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Grand-Rapids-MI/Customer-Experience-Banker--Grand-Rapids--MI-_R0078530) | Grand Rapids, MI |  | 2026-12-10 | no visa sponsorship |
@@ -515,10 +544,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | JPMorgan Chase | [Associate Relationship Banker - Orchard Lake and Maple - West Bloomfield, MI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813971) | West Bloomfield, MI, United States |  | 2026-12-04 |  |
 | The Quality Group | [Business Operations Controller (gn) – Production Business Partnering](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5058977101) | Hamburg (hybrid) |  | 2026-12-04 |  |
 | The Quality Group GmbH | [Business Operations Controller (gn) – Production Business Partnering](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5058976101) | Hamburg (hybrid) |  | 2026-12-04 |  |
-| Worley | [Document Controller I](https://jobs.worley.com/careers/job/1133917273435) | Navi Mumbai, MH, IN; Kuala Lumpur, Federal Territory of Kuala Lumpur,  |  | 2026-12-04 |  |
+| Worley | [Document Controller I](https://jobs.worley.com/careers/job/1133917273435) | Cameron, TX, US |  | 2026-12-04 |  |
 | Black & Veatch | [Payroll Clerk - Kingston](https://careers.bv.com/BVCI/job/Harriman-Payroll-Clerk-Kingston-TN-37748/1463194633/) | Harriman, TN, US |  | 2026-12-04 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Freddie Mac | [Multifamily Asset Management Analyst](https://careers.freddiemac.com/us/en/job/JR17824) | McLean, Virginia, United States of America | $62,000 to $94,000 | 2026-12-04 |  |
-| Grant Thornton | [Finance Transformation Experienced Associate](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/116439) | Philadelphia, PA, United States | $92,000 to $111,090 | 2026-12-04 |  |
 | JND | [[Entry Level] Korean Bilingual Financial Analyst 1 - Monthly Forecasting, Closing & P&L Analysis (18631-1)](https://jnd-inc.breezy.hr/p/9e377e908c26-entry-level-korean-bilingual-financial-analyst-1-monthly-forecasting-closing-p-l-analysis-18631-1) | Plano, TX |  | 2026-12-04 |  |
 | JPMorgan Chase | [Relationship Banker -Green Bay Main Branch - Green Bay, WI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812181) | Green Bay, WI, United States |  | 2026-12-04 |  |
 | JPMorgan Chase | [Auto Lending Account Specialist I - Customer Service](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812685) | Houston, TX, United States |  | 2026-12-04 |  |
@@ -728,31 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TD Bank | [Relationship Banker I Full Time Preffered Language Spanish (Passaic/Jefferson)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Passaic-New-Jersey/Relationship-Banker-I-Full-Time-Preffered-Language-Spanish--Passaic-Jefferson-_R_1524701) | Passaic, New Jersey | $24.25 to $32.50/hour | 2026-12-01 |  |
 | TD Bank | [Associate Banker II Language Preferred Spanish 20 Hour (Passaic/Jefferson)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Passaic-New-Jersey/Associate-Banker-II-Language-Preferred-Spanish-20-Hour--Passaic-Jefferson-_R_1524697) | Passaic, New Jersey | $23.75 to $31/hour | 2026-12-01 |  |
 | TD Bank | [Relationship Banker I (20) North Mt. Pleasant](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Mount-Pleasant-South-Carolina/Relationship-Banker-I--20--North-Mt-Pleasant_R_1516989) | Mount Pleasant, South Carolina | $22.50 to $29/hour | 2026-12-01 |  |
-| TD Bank | [Relationship Banker I (Astroia) 30 Hours](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Astoria-New-York/Relationship-Banker-I--Astroia--30-Hours_R_1524824) | Astoria, New York | $24.25 to $32.50/hour | 2026-12-01 |  |
-| TD Bank | [Associate Banker II (1 Vanderbilt) Full Time](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/Associate-Banker-II--1-Vanderbilt--Full-Time_R_1522030) | New York, New York | $23.75 to $31/hour | 2026-12-01 |  |
-| TD Bank | [Associate Banker II (Tequesta) - 20 Hours](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Tequesta-Florida/Associate-Banker-II--Tequesta----20-Hours_R_1521222) | Tequesta, Florida | $22 to $27.75/hour | 2026-12-01 |  |
-| TD Bank | [Relationship Banker I, Rockaway (Dover)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Dover-New-Jersey/Relationship-Banker-I--Rockaway--Dover-_R_1524344) | Dover, New Jersey | $24.25 to $32.50/hour | 2026-12-01 |  |
-| TD Bank | [Associate Banker II Part Time 20 Hour (Ozone Park)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Ozone-Park-New-York/Associate-Banker-II-Part-Time-20-Hour--Ozone-Park-_R_1524067) | Ozone Park, New York | $23.75 to $31/hour | 2026-12-01 |  |
-| TD Bank | [Associate Banker II Part Time 20 Hour (Fresh Meadows)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Fresh-Meadows-New-York/Associate-Banker-II-Part-Time-20-Hour---Fresh-Meadows-_R_1524020) | Fresh Meadows, New York | $23.75 to $31/hour | 2026-12-01 |  |
-| TD Bank | [Associate Banker II - Piscataway](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/1060-1068-Stelton-Road-Piscataway-New-Jersey/Associate-Banker-II---Piscataway_R_1523474) | 1060-1068 Stelton Road, Piscataway, New Jersey | $22 to $27.75/hour | 2026-12-01 |  |
-| TD Bank | [Associate Banker II (20 Hours Weekly) Westhampton Beach](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Westhampton-Beach-New-York/Associate-Banker-II--20-Hours-Weekly--Westhampton-Beach_R_1524262) | Westhampton Beach, New York | $23.75 to $31/hour | 2026-12-01 |  |
-| TD Bank | [Associate Banker II Part Time 20 Hour (Jamaica)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Jamaica-New-York/Associate-Banker-II-Part-Time-20-Hour--Jamaica-_R_1523716) | Jamaica, New York | $23.75 to $31/hour | 2026-12-01 |  |
-| TD Bank | [Associate Banker II (Chambers & Greenwich) 30 Hours](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/Associate-Banker-II--Chambers---Greenwich--30-Hours_R_1524810) | New York, New York |  | 2026-12-01 |  |
-| TD Bank | [Relationship Banker I - Port Jervis](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Port-Jervis-New-York/Relationship-Banker-I---Port-Jervis_R_1519443) | Port Jervis, New York | $22.50 to $29/hour | 2026-12-01 |  |
-| Texas A&M University-San Antonio | [Financial Aid Advisor II](https://tamus.wd1.myworkdayjobs.com/TAMUSA_External/job/San-Antonio-TX/Financial-Aid-Advisor-II_R-096743-1) | San Antonio, TX |  | 2026-12-01 | FY2026 H-1B LCAs (5) |
-| Truist | [Mortgage Client Services Specialist I - Bilingual (Spanish)](https://careers.truist.com/us/en/job/R0122037) | Orlando, Florida, USA |  | 2026-12-01 |  |
-| U.S. Bank | [Tax Analyst 1](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Milwaukee-WI/Tax-Analyst-1_2026-0036342) | Milwaukee, WI | $60,435 to $71,100 | 2026-12-01 |  |
-| Aprio | [Audit Associate](https://jobs.lever.co/Aprio/bd80e7d9-4f9d-4a70-9607-b07a9660848a) | Philadelphia, PA |  | 2026-12-01 |  |
-| Christus Health | [Financial Analyst I - Ambulatory Administration](https://careers.christushealth.org/opportunity/financial-analyst-i-ambulatory-administration-395718) | Irving, TX, US |  | 2026-12-01 | FY2026 H-1B LCAs (40) |
-| Goldman Sachs | [Asset & Wealth Management - Platform Management - Deal Manager - Analyst / Associate - Dallas](https://higher.gs.com/roles/184552) | Dallas, TX, United States |  | 2026-12-01 |  |
-| KPMG | [Business Analyst 1, Indirect Tax](https://www.kpmguscareers.com/jobdetail/?jobId=140288) | Orlando, FL | $22 to $25/hour | 2026-12-01 | no visa sponsorship |
-| Huntington Bank | [Customer Experience Banker-(Portage, MI)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Portage-MI/Customer-Experience-Banker--Portage--MI-_R0078168) | Portage, MI |  | 2026-11-30 | no visa sponsorship |
-| Huntington Bank | [Customer Experience Banker-(Grand Rapids MI-Plainfield)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Grand-Rapids-MI/Customer-Experience-Banker--Grand-Rapids-MI-Plainfield-_R0078143) | Grand Rapids, MI |  | 2026-11-30 | no visa sponsorship |
-| M&T Bank | [Universal Banker](https://mtb.wd5.myworkdayjobs.com/MTB/job/Cromwell-CT/Universal-Banker_R92371) | Cromwell, CT | $20.55 to $34.25/hour | 2026-11-30 | FY2026 H-1B LCAs (52) |
-| M&T Bank | [Universal Banker](https://mtb.wd5.myworkdayjobs.com/MTB/job/Waterford-CT/Universal-Banker_R91888) | Waterford, CT | $20.55 to $34.25/hour | 2026-11-30 | FY2026 H-1B LCAs (52) |
-| TD Bank | [Associate Banker II - Cranford (40 hour)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Cranford-New-Jersey/Associate-Banker-II---Cranford--40-hour-_R_1520662) | Cranford, New Jersey | $23.75 to $31/hour | 2026-11-30 |  |
-| TD Bank | [Relationship Banker I - Cranford (40 hour)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Cranford-New-Jersey/Relationship-Banker-I---Cranford--40-hour-_R_1520655) | Cranford, New Jersey | $24.25 to $32.50/hour | 2026-11-30 |  |
-| TD Bank | [Associate Banker II - PT (20 Hrs.) Namaan](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Wilmington-Delaware/Associate-Banker-II---PT--20-Hrs--Namaan_R_1509831) | Wilmington, Delaware | $22 to $27.75/hour | 2026-11-30 |  |
-| TD Bank | [Associate Banker II/Kings Highway (Cherry Hill)/Bilingual Arabic, Spanish or Turkish preferred (30hrs)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Cherry-Hill-New-Jersey/Associate-Banker-II-Kings-Highway--Cherry-Hill--Bilingual-Arabic--Spanish-or-Turkish-preferred--30hrs-_R_1515419) | Cherry Hill, New Jersey | $22 to $27.75/hour | 2026-11-30 |  |
-| Regent Bank | [Junior Financial Advisor](https://job-boards.greenhouse.io/regentbank/jobs/4521536009) | Tulsa, OK |  | 2026-11-30 |  |
-| Alteva RCM | [Billing Associate Queens](https://job-boards.greenhouse.io/altevarcm/jobs/4343277009) | Queens, New York, United States | $50,000 to $65,000 | 2026-11-30 |  |

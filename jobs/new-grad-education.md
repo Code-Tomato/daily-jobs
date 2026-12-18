@@ -1,11 +1,14 @@
 # New grad and entry level: Education
 
-392 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
+380 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Texas Health Resources | [Admissions Specialist PRN – Admitting ER](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013227&lang=en) | Frisco |  | 2026-12-18 | FY2026 H-1B LCAs (6) |
+| Texas Tech University | [Academic Advisor](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=930396) | Lubbock, Texas, US | $16.39 to $26.25/hour | 2026-12-18 | FY2026 H-1B LCAs (87) |
+| Texas Tech University | [Academic Advisor](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=930569) | Lubbock, Texas, US | $16.39 to $26.25/hour | 2026-12-18 | FY2026 H-1B LCAs (87) |
 | City of New York | [Librarian](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504506-librarian) | New York City, NY, us |  | 2026-12-17 |  |
 | Apollo After School | [After School Educator (North- West Chicago)](https://apollo-after-school.breezy.hr/p/172bc0a53ee2-after-school-educator-north-west-chicago) | Chicago, IL | $20/hour | 2026-12-17 |  |
 | KIPP | [High School Electives Teacher (Music, Art, Physical Education, Drama, Dance, etc)](https://jobs.smartrecruiters.com/KIPP/744000167525516-high-school-electives-teacher-music-art-physical-education-drama-dance-etc-) | Columbus, OH, us |  | 2026-12-17 |  |
@@ -26,8 +29,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Revolution Prep | [Professional Online Tutor – SAT/ACT English & Academics](https://ats.rippling.com/revolution-prep-careers/jobs/856c73ca-032d-4cc3-9d67-61117a36841c) | MI | $25 to $29/hour | 2026-12-15 |  |
 | Revolution Prep | [Professional Online Tutor – SAT/ACT Math & Academics](https://ats.rippling.com/revolution-prep-careers/jobs/40408731-c3b2-4693-b711-8879932bc32e) | FL | $25 to $29/hour | 2026-12-15 |  |
 | Revolution Prep | [Professional Remote Tutor - SAT/ACT & Academics](https://ats.rippling.com/revolution-prep-careers/jobs/4f086ae8-e0da-4713-88c7-fe351a1025bb) | AZ (remote) | $25 to $29/hour | 2026-12-15 |  |
-| Texas Health Resources | [Admissions Specialist I - PRN](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013256&lang=en) | Arlington |  | 2026-12-15 | FY2026 H-1B LCAs (6) |
-| UTRGV | [Part-Time Lecturer - Living and Working by Design](https://careers.utrgv.edu/postings/53389) | Rio Grande Valley, Texas |  | 2026-12-15 |  |
 | UC Irvine | [Graduate Student Services Advisor](https://jobs.uci.edu/careers-home/jobs/164507) | Irvine, California | $61,530 to $72,607.50 | 2026-12-12 |  |
 | KIPP | [Middle School Building-Wide Support Teacher (Team Teacher)](https://jobs.smartrecruiters.com/KIPP/744000166745409-middle-school-building-wide-support-teacher-team-teacher-) | Columbus, OH, us |  | 2026-12-12 |  |
 | KIPP | [Middle School Electives Teacher (Music, Art, Physical Education, Drama, Dance, etc)](https://jobs.smartrecruiters.com/KIPP/744000166742940-middle-school-electives-teacher-music-art-physical-education-drama-dance-etc-) | Columbus, OH, us |  | 2026-12-12 |  |
@@ -73,23 +74,20 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Uncommon Schools | [High School History Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000165327970-high-school-history-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-12-05 | FY2026 H-1B LCAs (4) |
 | Uncommon Schools | [Middle School Math Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000165327830-middle-school-math-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-12-05 | FY2026 H-1B LCAs (4) |
 | Uncommon Schools | [Middle School ELA Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000165328589-middle-school-ela-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-12-05 | FY2026 H-1B LCAs (4) |
-| UTRGV | [EARLY CHILDHOOD SPECIALIST](https://careers.utrgv.edu/postings/53289) | Edinburg, Texas |  | 2026-12-04 |  |
 | CompTech Computer Technologies | [Technical Order (TO) Librarian](https://job-boards.greenhouse.io/comptechcomputertechnologies/jobs/5501940008) | Warner Robins, GA |  | 2026-12-04 | clearance |
-| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223840003) | Southport, North Carolina, United States | $14 to $144/hour | 2026-12-04 | FY2026 H-1B LCAs (1) |
-| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223834003) | Wilmington, North Carolina, United States | $14 to $144/hour | 2026-12-04 | FY2026 H-1B LCAs (1) |
 | Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223838003) | Shallotte, North Carolina, United States | $14 to $144/hour | 2026-12-04 | FY2026 H-1B LCAs (1) |
 | Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223839003) | Leland, North Carolina, United States | $14 to $144/hour | 2026-12-04 | FY2026 H-1B LCAs (1) |
+| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223834003) | Wilmington, North Carolina, United States | $14 to $144/hour | 2026-12-04 | FY2026 H-1B LCAs (1) |
+| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223840003) | Southport, North Carolina, United States | $14 to $144/hour | 2026-12-04 | FY2026 H-1B LCAs (1) |
 | Mission Bit | [Workshop Instructor](https://apply.workable.com/j/3F50E47925) | San Francisco, California, United States | $30/hour | 2026-12-04 |  |
 | Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/5d2a009732a3-after-school-educator) | Mendham, NJ | $21/hour | 2026-12-03 |  |
 | Senior Resource Group, LLC | [Fitness Instructor - The Village at Sherman Oaks](https://jobs.smartrecruiters.com/SeniorResourceGroupLLC/744000164867530-fitness-instructor-the-village-at-sherman-oaks) | Los Angeles, CA, us |  | 2026-12-03 |  |
-| Texas Health Resources | [Admissions Specialist-Full-Time Night's](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012822&lang=en) | Fort Worth |  | 2026-12-03 | FY2026 H-1B LCAs (6) |
 | Magical Beginnings | [Preschool Teacher- PAID WINTER BREAK](https://jobs.lever.co/magicalbeginningslc/77848195-778b-4d55-9630-84ce1421fedc) | Kingston, MA |  | 2026-12-03 |  |
 | The Arc of the Capital Area | [Part Time Substitute Program Instructor](https://arcaustin.bamboohr.com/careers/72) | Austin, Texas, United States | $18.75 to $20.50/hour | 2026-12-01 |  |
 | Capitol Language Services | [After-School Dance Instructor](https://capitollanguageservices.bamboohr.com/careers/71) | Washington, District of Columbia, United States | $85/hour | 2026-12-01 |  |
 | Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/aab8e0fb64d7-after-school-educator) | Weehawken, NJ | $21/hour | 2026-12-01 |  |
 | Capitol Language Services | [After-School Art Instructor](https://capitollanguageservices.bamboohr.com/careers/72) | Washington, District of Columbia, United States | $35/hour | 2026-12-01 |  |
 | Opportunity Development Centers Inc | [Youth Services Mentor-After School](https://odcinc.bamboohr.com/careers/594) | Marshfield, Wisconsin, United States | $17/hour | 2026-12-01 |  |
-| Texas Health Resources | [Admissions Specialist – PRN - Admitting ER](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012698&lang=en) | Plano |  | 2026-12-01 | FY2026 H-1B LCAs (6) |
 | The Vanguard School | [Junior High Math Teacher](https://thevanguardschool.bamboohr.com/careers/272) | Colorado Springs, Colorado, United States | $48,000 | 2026-12-01 |  |
 | Dundee Township Park District | [Dance Instructor](https://dtpd.bamboohr.com/careers/146) | Carpentersville, Illinois, United States |  | 2026-12-01 |  |
 | Transformational Health Network, Inc. | [Internal Medicine Core Faculty / Residency Program / Central Florida](https://job-boards.greenhouse.io/transformationalhealthnetworkinc/jobs/4390941009) | Lake City FL |  | 2026-11-30 |  |
@@ -107,21 +105,18 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Rocketship Public Schools | [Teacher Resident](https://jobs.lever.co/rocketship/538b6582-f419-461d-8d32-9a79cc20d23a) | Concord, CA |  | 2026-11-24 |  |
 | Rocketship Public Schools | [Teacher Resident](https://jobs.lever.co/rocketship/6e89fd7b-89c4-41b6-8007-f27e2fde8aa7) | Redwood City, CA |  | 2026-11-24 |  |
 | Rocketship Public Schools | [Teacher Resident](https://jobs.lever.co/rocketship/a0a920c3-e5c8-409a-87ab-fdf27c7d8132) | Antioch, CA |  | 2026-11-24 |  |
-| Texas Health Resources | [Admissions Specialist I](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012612&lang=en) | Fort Worth |  | 2026-11-24 | FY2026 H-1B LCAs (6) |
 | TPAPT | [ISEE / SSAT Tutors (Remote)](https://apply.workable.com/j/AFB2239259) | San Francisco, California, United States (remote) | $45 to $65/hour | 2026-11-24 |  |
 | Rocketship Public Schools | [Teacher Resident](https://jobs.lever.co/rocketship/0f5c0a8a-b4a4-47e4-bc11-75d923bee078) | San Jose, CA |  | 2026-11-24 |  |
 | Equip Health | [Admissions Specialist (PST)](https://jobs.ashbyhq.com/equip/c55be18a-6d8f-4895-8963-f807924482a2) | Remote - USA |  | 2026-11-21 | FY2026 H-1B LCAs (2) |
 | Town Square Academy | [Floater](https://job-boards.greenhouse.io/townsquareacademy/jobs/5304031007) | 7597 Taylor Road Riverdale, GA 30274 |  | 2026-11-21 |  |
-| UTRGV | [EARLY CHILDHOOD SPECIALIST](https://careers.utrgv.edu/postings/53185) | Edinburg, Texas |  | 2026-11-20 |  |
 | Rady Children's Health San Diego | [Preschool Classroom Floater - Alexa's PLAYC](https://jobs.rchsd.org/job/murrieta/preschool-classroom-floater-alexa-s-playc/1717/103512519664) | Murrieta, California | $24.26 to $33.36/hour | 2026-11-20 |  |
 | UCLA | [Graduate Advisor](https://jobs.ucla.edu/careers-home/jobs/12562) | Los Angeles, California |  | 2026-11-20 |  |
 | New Mexico Junior College | [Part-Time Adult Education Instructor in Hobbs PM (Revised)](https://nmjc.bamboohr.com/careers/77) | Hobbs, New Mexico, United States |  | 2026-11-19 | no visa sponsorship |
-| Parallel | [Speech-Language Pathologist – Indiana (26-27 School Year) / $500 Sign On Bonus](https://job-boards.greenhouse.io/parallellearning/jobs/4756344005) | United States | $52 to $66/hour | 2026-11-19 |  |
+| Parallel | [Speech-Language Pathologist – Indiana (26-27 School Year)](https://job-boards.greenhouse.io/parallellearning/jobs/4756344005) | United States | $52 to $66/hour | 2026-11-19 |  |
 | Alma del Mar Charter School | [English as a Second Language (ESL) Specialist Teacher](https://alma-del-mar-charter-school.breezy.hr/p/08bbad196e77-english-as-a-second-language-esl-specialist-teacher) | New Bedford, MA | $49,150 | 2026-11-19 |  |
 | Apollo After School | [After School Substitute Educator](https://apollo-after-school.breezy.hr/p/c26248f2d95c-after-school-substitute-educator) | Howard Beach, NY | $20 to $22/hour | 2026-11-19 |  |
 | AHRC NYC | [Maintenance Worker (School) - Queens](https://jobs.smartrecruiters.com/AHRCNYC1/744000162095349-maintenance-worker-school-queens) | Queens, New York, us | $39,500 | 2026-11-18 | FY2026 H-1B LCAs (12) |
 | Magical Beginnings | [Infant Teacher - Paid Winter Break](https://jobs.lever.co/magicalbeginningslc/31c340f0-c55c-4835-b9c7-e8f6aed03ef3) | Groveland, MA |  | 2026-11-18 |  |
-| Texas Health Resources | [Admissions Specialist I](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012455&lang=en) | Fort Worth |  | 2026-11-18 | FY2026 H-1B LCAs (6) |
 | Covista | [FNP Capstone Practicum/Intensive - Part-time Faculty](https://jobs.smartrecruiters.com/Covista/744000161835039-fnp-capstone-practicum-intensive-part-time-faculty) | Remote, REMOTE, us |  | 2026-11-17 | FY2026 H-1B LCAs (8) |
 | LaAmistad | [Afterschool Classroom Teacher](https://laamistadinc.bamboohr.com/careers/499) | Atlanta, Georgia, United States |  | 2026-11-17 | no visa sponsorship |
 | Magical Beginnings | [Toddler Teacher - Paid Winter Break](https://jobs.lever.co/magicalbeginningslc/e238f1c0-f156-45e6-a609-2dbfb3e7ee96) | South Peabody, MA |  | 2026-11-17 |  |
@@ -138,7 +133,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Uncommon Schools | [Middle School Science Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000161375519-middle-school-science-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-13 | FY2026 H-1B LCAs (4) |
 | Uncommon Schools | [High School Spanish Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000161375429-high-school-spanish-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-13 | FY2026 H-1B LCAs (4) |
 | Uncommon Schools | [High School ELA Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000161375219-high-school-ela-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-13 | FY2026 H-1B LCAs (4) |
-| UT Health San Antonio | [Research Services Librarian](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8437) | San Antonio, TX, United States |  | 2026-11-13 | FY2026 H-1B LCAs (1) |
 | CSC Generation | [Seasonal Chef Instructor (Sur La Table)](https://jobs.lever.co/cscgeneration-2/d02d9a5a-787c-4448-bf57-f16641e278d9) | Westlake, OH |  | 2026-11-12 |  |
 | Studyfetch | [Tutors](https://ats.rippling.com/studyfetch/jobs/f7a32366-8db5-4928-9c14-b60b5ddf2d65) | Beverly Hills, CA | $200 to $250/hour | 2026-11-12 | FY2026 H-1B LCAs (2) |
 | BelovED Community & Empowerment Academy Charter Schools | [High School STEM Support Teacher/ TA](https://apply.workable.com/j/BF8771DC17) | Jersey City, New Jersey, United States | $44,000 to $59,000 | 2026-11-12 |  |
@@ -146,15 +140,14 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Big Ideas Educational Services | [Afterschool PE Teacher - 3PM-6PM](https://bigideas.bamboohr.com/careers/148) | Miami-Gardens, Florida, United States |  | 2026-11-11 |  |
 | DREAM | [[Immediate Start] Recess Coach - Mott Haven Elementary and Middle School](https://jobs.lever.co/wearedream/6ef77656-9bef-492b-aee3-d62e7de5f562) | New York, NY - Multi-Site | $17.50 to $18/hour | 2026-11-11 |  |
 | FLIPANY | [Per Diem Instructor](https://flipany.bamboohr.com/careers/294) | Belle Glade, Florida, United States |  | 2026-11-10 |  |
-| Texas Health Resources | [Admissions Specialist I - PRN](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012031&lang=en) | Denton |  | 2026-11-10 | FY2026 H-1B LCAs (6) |
 | Mansfield Hall | [Academic Coach](https://mansfieldhallaccount.bamboohr.com/careers/234) | Burlington, Vermont, United States | $22/hour | 2026-11-09 |  |
 | Care-O-World | [Entry Level Child Care Educators - Chocowinity](https://careoworld.bamboohr.com/careers/135) | Chocowinity, North Carolina, United States | $10.65 to $15/hour | 2026-11-09 |  |
 | Care-O-World | [Entry Level Child Care Educators - Pitt County](https://careoworld.bamboohr.com/careers/130) | Winterville, North Carolina, United States | $11 to $15/hour | 2026-11-09 |  |
 | Beverly Pathology | [Anatomic Pathology Instructor](https://beverlypathology.bamboohr.com/careers/26) | Los Angeles, California, United States |  | 2026-11-09 |  |
+| Texas Health Resources | [Admissions Specialist-ER-PRN](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26009928&lang=en) | Fort Worth |  | 2026-11-07 | FY2026 H-1B LCAs (6) |
 | Apollo After School | [Part Time Substitute Educator](https://apollo-after-school.breezy.hr/p/f11b69a678d2-part-time-substitute-educator) | Monterey Park, CA | $21/hour | 2026-11-07 |  |
 | CSC Generation | [Seasonal Chef Instructor, Pastry (Sur La Table)](https://jobs.lever.co/cscgeneration-2/63420c9a-5208-4024-947f-fc35cc3b88f0) | Boulder, CO |  | 2026-11-07 |  |
 | CSC Generation | [Seasonal Chef Instructor, Savory (Sur La Table)](https://jobs.lever.co/cscgeneration-2/23f20dd0-44b3-4762-bfcd-cf327fbc1a9a) | Boulder, CO |  | 2026-11-07 |  |
-| Texas Health Resources | [Admissions Specialist-PRN](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26009928&lang=en) | Fort Worth |  | 2026-11-07 | FY2026 H-1B LCAs (6) |
 | Middlebury College | [Snow School Junior Instructor (26-27 Season S00504)](https://apply.workable.com/j/9E0592FCFA) | Hancock, Vermont, United States | $16.50/hour | 2026-11-07 |  |
 | Tutor Me Education | [Online K-12 Tutor - Core Subjects](https://apply.workable.com/j/BC244DD26E) | Ohio, United States |  | 2026-11-07 |  |
 | Super Soccer Stars | [Pre School Coach](https://apply.workable.com/j/1AE88C5024) | Millburn, New Jersey, United States |  | 2026-11-07 |  |
@@ -206,7 +199,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Inter-Tribal Council of Nevada | [WIC Educator](https://itcn.bamboohr.com/careers/186) | Sparks, Nevada, United States |  | 2026-11-05 |  |
 | Opportunity Development Centers Inc | [Youth Services Mentor-After School](https://odcinc.bamboohr.com/careers/579) | Wausau, Wisconsin, United States | $17/hour | 2026-11-05 |  |
 | Ppgny | [Sexuality Educator/TAP Advisor](https://jobs.lever.co/ppgny/893b3b8f-5f64-44c5-a7cd-6a8462d00625) | Hempstead, NY |  | 2026-11-05 |  |
-| Ppgny | [Sexuality Educator/Youth Advisor](https://jobs.lever.co/ppgny/5e883e29-e857-42be-b52f-aecc1f73ade9) | Corning, NY |  | 2026-11-05 |  |
 | Capitol Language Services | [After School Instructor SY 26-27](https://capitollanguageservices.bamboohr.com/careers/65) | Washington, District of Columbia, United States | $19/hour | 2026-11-05 |  |
 | Hope Center for Children | [Night Shift Relief Family Teacher (PRN) Direct Care](https://hopecfc.bamboohr.com/careers/74) | Spartanburg, South Carolina, United States |  | 2026-11-05 |  |
 | Pacific College | [ADN Program Full-time Faculty Pediatrics](https://pacific.bamboohr.com/careers/95) | Costa Mesa, California, United States |  | 2026-11-05 |  |
@@ -264,7 +256,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Kokua Education - IDEA Public Schools | [Substitute Teacher - IDEA Public Schools - Rio Grande Valley, TX](https://job-boards.greenhouse.io/kokuaeducationpartnerreferrals/jobs/6375591002) | Rio Grande Valley, TX | $117 to $145/hour | 2026-11-05 |  |
 | Kokua Education - IDEA Public Schools | [Substitute Teacher - IDEA Public Schools - San Antonio, TX](https://job-boards.greenhouse.io/kokuaeducationpartnerreferrals/jobs/6375485002) | San Antonio, TX | $140 to $172/hour | 2026-11-05 |  |
 | Philadelphia Ballet | [School Accompanist](https://philadelphiaballet.bamboohr.com/careers/39) | Philadelphia, Pennsylvania, United States |  | 2026-11-05 | clearance |
-| Trinity Logistics | [Agent Education & Training Specialist](https://trinitylogistics.com/join-us/job/?gh_jid=8929315002) | Seaford, DE (hybrid) |  | 2026-11-04 |  |
 | Accenture | [Instructor Specialist](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Atlanta-3565-Piedmont-Rd-NE-ACN-Ops/Instructor-Specialist_14465756) | Atlanta, 3565 Piedmont Rd NE., ACN Ops | $63,800 to $154,800 | 2026-11-04 | FY2026 H-1B LCAs (1,991) |
 | Zeta Charter Schools | [Elementary School Science Teacher (2027-2028)](https://zetaschools.org/careers?gh_jid=8044944003) | New York City, NY | $71,500 to $115,500 | 2026-11-04 | FY2026 H-1B LCAs (6) |
 | Zeta Charter Schools | [Elementary School Teacher (2027-2028)](https://zetaschools.org/careers?gh_jid=8044848003) | New York City, NY | $71,500 to $115,500 | 2026-11-04 | FY2026 H-1B LCAs (6) |
@@ -380,16 +371,13 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | YMCA of Greater Boston | [Group Exercise Instructor - Aqua Zumba (certification required)](https://ymcaboston.pinpointhq.com/en/postings/a61a4db0-60e5-4b9e-857a-7f79ee89c003) | Woburn, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Aqua Fitness](https://ymcaboston.pinpointhq.com/en/postings/293ea85e-6dfa-46ac-9b35-e0f109eb30e4) | Woburn, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Body Combat (certification required or equivalent experience)](https://ymcaboston.pinpointhq.com/en/postings/1d0f2e1d-e00b-4f54-a440-5d5cd181398b) | Woburn, MA |  | 2026-11-04 |  |
+| Texas Health Resources | [Admissions Specialist-ER-PRN](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26008277&lang=en) | Fort Worth |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
 | United Airlines | [Ramp Training Instructor](https://careers.united.com/us/en/job/ORD00003574) | San Francisco, California, United States | $66,500 to $86,616 | 2026-10-20 | FY2026 H-1B LCAs (17), no visa sponsorship |
 | East Texas A&M University | [Adjunct Faculty - Music (Specific Positions)](https://tamus.wd1.myworkdayjobs.com/ETAMU_External/job/Commerce-TX/Adjunct-Faculty---Music--Specific-Positions-_R-084144) | Commerce, TX |  | 2026-10-20 | FY2026 H-1B LCAs (7) |
 | KLA | [Technical Instructor (EBEAM)](https://kla.wd1.myworkdayjobs.com/Search/job/Phoenix-AZ/Technical-Instructor--EBEAM-_2639119) | Phoenix, AZ | $28.23 to $41/hour | 2026-10-20 |  |
 | KLA | [Technical Instructor (FAST)](https://kla.wd1.myworkdayjobs.com/Search/job/Phoenix-AZ/Technical-Instructor--FAST-_2639121) | Phoenix, AZ | $28.23 to $41/hour | 2026-10-20 |  |
 | UT Dallas | [Part-time Lecturer - Archer Fellowship Program](https://jobs.utdallas.edu/postings/32971) | Washington, D.C. |  | 2026-10-20 |  |
 | Texas Children's Hospital | [Diabetes Educator II](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/427793) | Houston, TX, United States |  | 2026-10-20 | FY2026 H-1B LCAs (15) |
-| ICF | [Library Technician](https://careers.icf.com/us/en/job/R2603422) | Bethesda, Maryland, United States of America | $50,605 to $86,028 | 2026-10-20 | clearance |
-| UT Dallas | [Program Specialist I](https://jobs.utdallas.edu/postings/32839) | Richardson, TX | $50,000 to $52,500 | 2026-10-20 |  |
-| Texas Health Resources | [Admissions Specialist-ER-PRN](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26008277&lang=en) | Fort Worth |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
-| Christus Health | [Dietician - Oncology](https://careers.christushealth.org/opportunity/dietician-oncology-381661) | Longview, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (40) |
 | Texas Southern University | [Academic Advisor](https://jobs.tsu.edu/postings/11682) | Houston, TX | $45,486.69 to $57,995.53 | 2026-10-20 |  |
 | H-E-B | [Houston School of Retail Leadership Program](https://careers.heb.com/careers-home/jobs/190134) | Spring, Texas |  | 2026-10-20 |  |
 | Cedars-Sinai | [Research Grant Specialist I - Department of Neurology - Hybrid](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19357) | Los Angeles, CA, United States (hybrid) |  | 2026-10-20 |  |

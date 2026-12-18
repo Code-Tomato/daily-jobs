@@ -1,15 +1,17 @@
 # Early careers at employers with H-1B filing history: Education
 
-68 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
+63 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Texas Health Resources | [Admissions Specialist PRN – Admitting ER](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013227&lang=en) | Frisco |  | 2026-12-18 | FY2026 H-1B LCAs (6) |
+| Texas Tech University | [Academic Advisor](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=930396) | Lubbock, Texas, US | $16.39 to $26.25/hour | 2026-12-18 | FY2026 H-1B LCAs (87) |
+| Texas Tech University | [Academic Advisor](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=930569) | Lubbock, Texas, US | $16.39 to $26.25/hour | 2026-12-18 | FY2026 H-1B LCAs (87) |
 | Texas Tech University | [Academic Advisor - EET and Foundational Engineering](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=930567) | Lubbock, Texas, US | $16.39 to $26.25/hour | 2026-12-17 | FY2026 H-1B LCAs (87) |
 | Texas State University | [Academic Advisor I - Science Advising](https://jobs.hr.txstate.edu/postings/59561) | San Marcos, TX |  | 2026-12-16 | FY2026 H-1B LCAs (34) |
 | Emerson Collective | [Summer Intern, XQ Institute: Education Programming](https://jobs.lever.co/emersoncollective/0f25cff3-9909-4ed2-a01a-f4b49dd4c56e) · Summer | Oakland, CA | $25/hour | 2026-12-16 | FY2026 H-1B LCAs (1) |
-| Texas Health Resources | [Admissions Specialist I - PRN](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013256&lang=en) | Arlington |  | 2026-12-15 | FY2026 H-1B LCAs (6) |
 | Texas State University | [Academic Advisor I - Round Rock](https://jobs.hr.txstate.edu/postings/59519) | Round Rock, TX |  | 2026-12-11 | FY2026 H-1B LCAs (34) |
 | Texas Health Resources | [Admissions Specialist I](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013095&lang=en) | Fort Worth |  | 2026-12-10 | FY2026 H-1B LCAs (6) |
 | Covista | [Primary Care of the Childbearing and Childrearing Family Practicum - Part-time Faculty](https://jobs.smartrecruiters.com/Covista/744000166004489-primary-care-of-the-childbearing-and-childrearing-family-practicum-part-time-faculty) | Remote, REMOTE, us |  | 2026-12-09 | FY2026 H-1B LCAs (8) |
@@ -23,20 +25,16 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Uncommon Schools | [High School History Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000165327970-high-school-history-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-12-05 | FY2026 H-1B LCAs (4) |
 | Uncommon Schools | [Middle School Math Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000165327830-middle-school-math-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-12-05 | FY2026 H-1B LCAs (4) |
 | Uncommon Schools | [Middle School ELA Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000165328589-middle-school-ela-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-12-05 | FY2026 H-1B LCAs (4) |
-| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223840003) | Southport, North Carolina, United States | $14 to $144/hour | 2026-12-04 | FY2026 H-1B LCAs (1) |
-| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223834003) | Wilmington, North Carolina, United States | $14 to $144/hour | 2026-12-04 | FY2026 H-1B LCAs (1) |
 | Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223838003) | Shallotte, North Carolina, United States | $14 to $144/hour | 2026-12-04 | FY2026 H-1B LCAs (1) |
 | Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223839003) | Leland, North Carolina, United States | $14 to $144/hour | 2026-12-04 | FY2026 H-1B LCAs (1) |
-| Texas Health Resources | [Admissions Specialist-Full-Time Night's](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012822&lang=en) | Fort Worth |  | 2026-12-03 | FY2026 H-1B LCAs (6) |
-| Texas Health Resources | [Admissions Specialist – PRN - Admitting ER](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012698&lang=en) | Plano |  | 2026-12-01 | FY2026 H-1B LCAs (6) |
+| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223834003) | Wilmington, North Carolina, United States | $14 to $144/hour | 2026-12-04 | FY2026 H-1B LCAs (1) |
+| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223840003) | Southport, North Carolina, United States | $14 to $144/hour | 2026-12-04 | FY2026 H-1B LCAs (1) |
 | Texas A&M University | [Library Specialist I](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Library-Specialist-I_R-097432-1) | College Station, TX | $15.85/hour | 2026-11-25 | FY2026 H-1B LCAs (160) |
 | Texas Tech University | [Academic Advisor](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=929004) | Lubbock, Texas, US | $16.39 to $26.25/hour | 2026-11-25 | FY2026 H-1B LCAs (87) |
 | Uncommon Schools | [5-12 Apprentice Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000163477069-5-12-apprentice-teacher) | Boston, Massachusetts, us | $60,000 | 2026-11-25 | FY2026 H-1B LCAs (4) |
-| Texas Health Resources | [Admissions Specialist I](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012612&lang=en) | Fort Worth |  | 2026-11-24 | FY2026 H-1B LCAs (6) |
 | Equip Health | [Admissions Specialist (PST)](https://jobs.ashbyhq.com/equip/c55be18a-6d8f-4895-8963-f807924482a2) | Remote - USA |  | 2026-11-21 | FY2026 H-1B LCAs (2) |
 | TikTok | [LIVE Campaign, Education, & GTM Project Intern (TikTok LIVE-AMS) - 2027 Start](https://lifeattiktok.com/search/7706578355895388421) | Los Angeles, California, United States of America |  | 2026-11-19 | FY2026 H-1B LCAs (409) |
 | AHRC NYC | [Maintenance Worker (School) - Queens](https://jobs.smartrecruiters.com/AHRCNYC1/744000162095349-maintenance-worker-school-queens) | Queens, New York, us | $39,500 | 2026-11-18 | FY2026 H-1B LCAs (12) |
-| Texas Health Resources | [Admissions Specialist I](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012455&lang=en) | Fort Worth |  | 2026-11-18 | FY2026 H-1B LCAs (6) |
 | Covista | [FNP Capstone Practicum/Intensive - Part-time Faculty](https://jobs.smartrecruiters.com/Covista/744000161835039-fnp-capstone-practicum-intensive-part-time-faculty) | Remote, REMOTE, us |  | 2026-11-17 | FY2026 H-1B LCAs (8) |
 | Baylor Scott & White Health | [Certified Diabetes Educator I - RD](https://jobs.bswhealth.com/us/en/job/26020011) | Remote, United States |  | 2026-11-14 | FY2026 H-1B LCAs (13) |
 | Texas Children's Hospital | [Childbirth Parenting Educator - PER DIEM, Saturday Sunday ONLY](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/428640) | Houston, TX, United States |  | 2026-11-13 | FY2026 H-1B LCAs (15) |
@@ -44,10 +42,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Uncommon Schools | [Middle School Science Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000161375519-middle-school-science-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-13 | FY2026 H-1B LCAs (4) |
 | Uncommon Schools | [High School Spanish Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000161375429-high-school-spanish-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-13 | FY2026 H-1B LCAs (4) |
 | Uncommon Schools | [High School ELA Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000161375219-high-school-ela-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-13 | FY2026 H-1B LCAs (4) |
-| UT Health San Antonio | [Research Services Librarian](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8437) | San Antonio, TX, United States |  | 2026-11-13 | FY2026 H-1B LCAs (1) |
 | Studyfetch | [Tutors](https://ats.rippling.com/studyfetch/jobs/f7a32366-8db5-4928-9c14-b60b5ddf2d65) | Beverly Hills, CA | $200 to $250/hour | 2026-11-12 | FY2026 H-1B LCAs (2) |
-| Texas Health Resources | [Admissions Specialist I - PRN](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012031&lang=en) | Denton |  | 2026-11-10 | FY2026 H-1B LCAs (6) |
-| Texas Health Resources | [Admissions Specialist-PRN](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26009928&lang=en) | Fort Worth |  | 2026-11-07 | FY2026 H-1B LCAs (6) |
+| Texas Health Resources | [Admissions Specialist-ER-PRN](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26009928&lang=en) | Fort Worth |  | 2026-11-07 | FY2026 H-1B LCAs (6) |
 | Everspring Inc | [Admissions Advisor I](https://everspring-inc.breezy.hr/p/f9734859da9c-admissions-advisor-i) | Chicago, IL (hybrid) | $55,000 to $58,000 | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | Safe Harbor | [Education Intern – Spring 2027 (Unpaid)](https://safeharborsc.bamboohr.com/careers/229) · Spring 2027 | Greenville, South Carolina, United States |  | 2026-11-05 | FY2026 H-1B LCAs (3) |
 | Yu Ming Charter School | [[2026-2027] School Custodian](https://yumingcharterschool.bamboohr.com/careers/251) | Oakland, California, United States | $23 to $28/hour | 2026-11-05 | FY2026 H-1B LCAs (12) |
@@ -69,8 +65,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Red Rabbit | [Food Service Worker/Packer , In-School - Washinton D.C.](https://red-rabbit.breezy.hr/p/9e21ccf451d1-food-service-worker-packer-in-school-washinton-d-c) | Washington, DC | $18 to $20/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Wonderschool | [Part-Time Substitute Teacher (Up to $144 daily)](https://job-boards.greenhouse.io/wonderschool/jobs/7778218003) | North Carolina, USA | $14 to $144/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | BattleCreek Church | [Part Time Teacher (BattleCreek Kids PM Ministry)](https://ats.rippling.com/battlecreekchurch/jobs/17101a24-b3e5-4489-b533-4765c25e3934) | Broken Arrow, OK | $16/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
+| Texas Health Resources | [Admissions Specialist-ER-PRN](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26008277&lang=en) | Fort Worth |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
 | East Texas A&M University | [Adjunct Faculty - Music (Specific Positions)](https://tamus.wd1.myworkdayjobs.com/ETAMU_External/job/Commerce-TX/Adjunct-Faculty---Music--Specific-Positions-_R-084144) | Commerce, TX |  | 2026-10-20 | FY2026 H-1B LCAs (7) |
 | Texas Children's Hospital | [Diabetes Educator II](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/427793) | Houston, TX, United States |  | 2026-10-20 | FY2026 H-1B LCAs (15) |
-| Texas Health Resources | [Admissions Specialist-ER-PRN](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26008277&lang=en) | Fort Worth |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
-| Christus Health | [Dietician - Oncology](https://careers.christushealth.org/opportunity/dietician-oncology-381661) | Longview, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (40) |
 | Texas Tech University | [Instructor](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5637&PageType=JobDetails&jobid=920138) | Texas, US |  | 2026-10-20 | FY2026 H-1B LCAs (87) |

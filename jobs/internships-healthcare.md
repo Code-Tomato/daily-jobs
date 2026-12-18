@@ -1,11 +1,19 @@
 # Internships and co-ops: Healthcare
 
-3,175 open, newest first (by the date the scraper first saw them), updated 2026-12-17. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,153 open, newest first (by the date the scraper first saw them), updated 2026-12-18. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Texas Health Resources | [Medical Assistant Apprentice – Full-Time, Days](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013315&lang=en) | Plano |  | 2026-12-18 | FY2026 H-1B LCAs (6) |
+| Northwestern Memorial Healthcare | [Final Semester Student Nurse Intern Program (Part Time) – Lake Forest Hospital – Spring 2027](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167701982-final-semester-student-nurse-intern-program-part-time-lake-forest-hospital-spring-2027) · Spring 2027 | Lake Forest, IL, us |  | 2026-12-18 | FY2026 H-1B LCAs (69) |
+| Revolution Medicines | [Intern, Clinical Operations](https://www.revmed.com/careers-list/?gh_jid=8237475003) | Redwood City, California, United States | $67,000 to $81,000 | 2026-12-18 | FY2026 H-1B LCAs (31) |
+| Revolution Medicines | [Intern, Clinical Operations, CORE](https://www.revmed.com/careers-list/?gh_jid=8237477003) | Redwood City, California, United States | $67,000 to $81,000 | 2026-12-18 | FY2026 H-1B LCAs (31) |
+| The Wonderful Company | [Wonderful WCHI Internship, Physical Wellness](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167764598-wonderful-wchi-internship-physical-wellness) | Lost Hills, CA, us | $23/hour | 2026-12-18 | clearance |
+| TTUHSC | [Student Assistant - Pharmacy & Neuro](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5284&PageType=JobDetails&jobid=930972) | Lubbock, TX | $100,000 | 2026-12-18 |  |
+| HealthCorps | [Teen Health Education Internship](https://apply.workable.com/j/1B760E701F) | Huntington, West Virginia, United States |  | 2026-12-18 |  |
+| HealthCorps | [Teens Make Health Happen Marketing & Communications Internship at HealthCorps](https://apply.workable.com/j/AE64B716B6) | Houston, Texas, United States |  | 2026-12-18 |  |
 | Brave Health | [Registered Mental Health Counselor Intern (RMHCI) - Remote](https://jobs.ashbyhq.com/bravehealth/8e1ee90a-5390-4c6b-998f-3e2585cbdc58) | Florida (Remote) |  | 2026-12-17 | no visa sponsorship |
 | Brave Health | [Registered Clinical Social Work Intern (RCSWI) - Remote](https://jobs.ashbyhq.com/bravehealth/2bc571c9-be47-46da-94ac-17f3301b41d7) | Florida (Remote) |  | 2026-12-17 | no visa sponsorship |
 | Brave Health | [Registered Clinical Social Work Intern (RCSWI) - Remote - Spanish Speaking](https://jobs.ashbyhq.com/bravehealth/a91a28b9-38ec-4209-a0a7-29c3a37c0895) | Florida (Remote) |  | 2026-12-17 | no visa sponsorship |
@@ -63,15 +71,14 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Colorado Legal Services | [Summer Law Student Internship – Low Income Taxpayer Clinic](https://coloradolegalservices.bamboohr.com/careers/179) · Summer | Denver, Colorado, United States |  | 2026-12-10 |  |
 | CommonSpirit Health (St. Luke's Health) | [Nursing Student Extern](https://www.commonspirit.careers/job/westminster/nursing-student-extern/35300/104401096256) | Westminster, CO |  | 2026-12-10 |  |
 | Henry Ford Health | [Intern-Clinical - Physician Support](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017347966-intern-clinical-physician-support-) | Troy, MI, us |  | 2026-12-10 |  |
-| ICF | [2027 Summer Intern, Program Operations (MD; VA)](https://careers.icf.com/us/en/job/R2603469) · Summer 2027 | Reston, Virginia, United States of America | $23/hour | 2026-12-10 | no visa sponsorship |
 | The Wonderful Company | [Wonderful Scholar Summer Internship, Family Wellness](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166301733-wonderful-scholar-summer-internship-family-wellness) · Summer | Lost Hills, CA, us | $23/hour | 2026-12-10 |  |
 | West Cancer Center | [Chemotherapy Prep Technician Apprentice - Full Time - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8979832002) | Germantown, TN |  | 2026-12-10 |  |
 | Veterinary Emergency Group (VEG) | [Veterinary Technician Student Externship - Columbia, MD](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/5712276004?gh_jid=5712276004) | Elkridge, Maryland, United States |  | 2026-12-10 |  |
 | Compass Health Center | [Art Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/6287012003) | Northbrook, Illinois, United States |  | 2026-12-10 |  |
 | Compass Health Center | [Family Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/5851748003) | Oak Brook, Illinois, United States |  | 2026-12-10 |  |
 | Compass Health Center | [Group Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/4846363003) | Oak Brook, Illinois, United States |  | 2026-12-10 |  |
-| Compass Health Center | [Group Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/4844423003) | Chicago, Illinois, United States |  | 2026-12-10 |  |
 | Compass Health Center | [Group Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/4844469003) | Northbrook, Illinois, United States |  | 2026-12-10 |  |
+| Compass Health Center | [Group Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/4844423003) | Chicago, Illinois, United States |  | 2026-12-10 |  |
 | AbbVie | [2027 Health Economics and Outcomes Research (HEOR) Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017329316-2027-health-economics-and-outcomes-research-heor-intern-phd-) | Mettawa, IL, us |  | 2026-12-09 | FY2026 H-1B LCAs (178) |
 | AbbVie | [2027 Clinical Supply Project Management Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017319566-2027-clinical-supply-project-management-intern) | North Chicago, IL, us |  | 2026-12-09 | FY2026 H-1B LCAs (178) |
 | AbbVie | [2027 Medical Device & Combination Product Quality Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017314926-2027-medical-device-combination-product-quality-intern) | North Chicago, IL, us |  | 2026-12-09 | FY2026 H-1B LCAs (178) |
@@ -122,11 +129,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Emerson (NI) | [Environmental, Health, and Safety Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013501) | Reno, NV, United States |  | 2026-12-01 |  |
 | Cabarrus Rowan Community Health Centers | [Medical Assistant Apprenticeship Program](https://crchc.bamboohr.com/careers/634) | Salisbury, North Carolina, United States |  | 2026-12-01 |  |
 | Cabarrus Rowan Community Health Centers | [Medical Assistant Apprenticeship Program](https://crchc.bamboohr.com/careers/635) | Concord, North Carolina, United States |  | 2026-12-01 |  |
-| Christus Health | [Nurse Extern I - Acute MedSurgical B](https://careers.christushealth.org/opportunity/nurse-extern-i-acute-medsurgical-b-362526) | Sulphur Springs, TX, US |  | 2026-12-01 | FY2026 H-1B LCAs (40) |
 | Continental Group Sector ContiTech | [CO-OP EHS (Environmental Health & Safety)](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000164348375-co-op-ehs-environmental-health-safety-) | Marysville, Ohio, us |  | 2026-12-01 |  |
 | UnitedHealth Group | [Clinical Remediation Nurse Intern](https://careers.unitedhealthgroup.com/job/eden-prairie/clinical-remediation-nurse-intern/34088/104002115696) | Eden Prairie, Minnesota | $18 to $24/hour | 2026-12-01 | no visa sponsorship |
 | Veterinary Emergency Group (VEG) | [Veterinary Technician Student Externship - Santa Clarita, CA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6274036004?gh_jid=6274036004) | Santa Clarita, California, United States |  | 2026-12-01 |  |
-| Children's Health (Dallas) | [Patient Care Technician Apprentice](https://jobsearch.childrens.com/us/en/job/34167) | Dallas, TX, US |  | 2026-11-30 |  |
 | T and N Services and Solutions | [Practicums and Internships (Winter-Spring Term)](https://tandnservicesandsolutions.bamboohr.com/careers/57) · Winter | Washington, District of Columbia, United States |  | 2026-11-30 |  |
 | Crossroads Health | [Clinical Intern-Master's Level](https://job-boards.greenhouse.io/crossroadshealth/jobs/8786253002) | Mentor, Ohio |  | 2026-11-30 |  |
 | River's Edge Animal Hospital | [Veterinary Technician Student Externship/Preceptorship Program - River's Edge Animal Hospital](https://job-boards.greenhouse.io/riversedgeah/jobs/8691538002) | Rock Hill, SC |  | 2026-11-30 |  |
@@ -135,7 +140,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Meadowbrook Veterinary Clinic | [DVM Student Externship/Preceptorship Program — Meadowbrook Veterinary Clinic](https://boards.greenhouse.io/meadowbrookvc/jobs/7641483002?gh_jid=7641483002) | Peoria, IL | $250/week | 2026-11-30 |  |
 | Archer Veterinary Clinic | [DVM Student Externship/Preceptorship Program — Archer Veterinary Clinic (Sees Exotics)](https://boards.greenhouse.io/archer/jobs/4213164002?gh_jid=4213164002) | Lemont, IL | $250/week | 2026-11-30 |  |
 | Ascension | [Nursing Intern](https://jobs.ascension.org/us/en/job/18579) | Oshkosh, WI, US |  | 2026-11-28 |  |
-| ICF | [2027 Summer Intern, Human Capital and Learning (Remote from DC, MD or VA)](https://careers.icf.com/us/en/job/R2603317) · Summer 2027 | Richmond, Virginia, United States of America (remote) | $34,564 to $58,758 | 2026-11-28 | no visa sponsorship, US citizens/persons only |
 | Cigna | [Pharmacy Underwriting Summer Internship Program](https://jobs.thecignagroup.com/us/en/job/26009219) · Summer | Morris Plains, New Jersey, United States of America (hybrid) | $25/hour | 2026-11-26 |  |
 | Amgen | [Grad Intern - Global Medical Affairs Thoracic Oncology (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Grad-Intern---Global-Medical-Affairs-Thoracic-Oncology--Summer-2027-_R-261965) · Summer 2027 | United States - Remote | $35.34 to $41.20/hour | 2026-11-26 |  |
 | Ascension | [Respiratory Therapy Intern](https://jobs.ascension.org/us/en/job/36227) | Evansville, IN, US |  | 2026-11-26 |  |
@@ -218,7 +222,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Munson Healthcare | [Medical Assistant Apprenticeship - Empire Family Care](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017064326-medical-assistant-apprenticeship-empire-family-care) | Empire, Michigan, us | $17.01 to $17.26/hour | 2026-11-25 |  |
 | The Lockwood Group, LLC | [Healthcare Communications Intern](https://job-boards.greenhouse.io/lockwood/jobs/5231381007) | Stamford, CT |  | 2026-11-25 |  |
 | Christus Health | [Nurse Intern UIW - Nursing Internship](https://careers.christushealth.org/opportunity/nurse-intern-uiw-nursing-internship-405718) | San Antonio, TX, US |  | 2026-11-24 | FY2026 H-1B LCAs (40) |
-| Christus Health | [Nurse Intern UIW - Nursing Internship](https://careers.christushealth.org/opportunity/nurse-intern-uiw-nursing-internship-405719) | San Antonio, TX, US |  | 2026-11-24 | FY2026 H-1B LCAs (40) |
 | Amgen | [Grad Intern - Global Medical Program Management (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Grad-Intern---Global-Medical-Program-Management--Summer-2027-_R-261947) · Summer 2027 | United States - Remote | $35.34 to $41.20/hour | 2026-11-24 |  |
 | Central Health (Travis County) | [Community Health Worker Apprentice](https://careers-centralhealth.icims.com/jobs/11482/community-health-worker-apprentice/job) | Austin, TX |  | 2026-11-24 |  |
 | City of Hope | [Pharmacy Intern](https://www.cityofhopejobs.org/job/12628/pharmacy-intern-pharmacy-us-ca-duarte/) | Duarte, CA, US |  | 2026-11-24 |  |
@@ -251,7 +254,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1112377) | 520 S. FEDERAL HWY., Boca Raton, Florida,United States | $20.50 to $24.25/hour | 2026-11-24 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1112379) | 16550 NE 6TH AVE, Miami, Florida,United States | $20.50 to $24.25/hour | 2026-11-24 |  |
 | Samaritan Center | [Practicum/Internship Application Fall 2027](https://samaritanlancaster.bamboohr.com/careers/53) · Fall 2027 | Lancaster, Pennsylvania, United States |  | 2026-11-24 |  |
-| Texas Health Resources | [Computed Tomography (CT) Tech Apprentice](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26011857&lang=en) | Fort Worth |  | 2026-11-24 | FY2026 H-1B LCAs (6) |
 | UTMB Health | [CMC Medication Aide Student Trainee - Halbert Unit](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2607164&lang=en) | United States-Texas-Burnet | $16.25/hour | 2026-11-24 | clearance |
 | CommonSpirit Health (St. Luke's Health) | [Nursing Student Extern](https://www.commonspirit.careers/job/lakewood/nursing-student-extern/35300/103668807120) | Lakewood, CO |  | 2026-11-24 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105788) | 9781 SENECA TRAIL S., Lewisburg, West Virginia,United States | $20 to $23.75/hour | 2026-11-24 |  |
@@ -754,5 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105254) | 4656 EXCELSIOR BLVD., Saint Louis Park, Minnesota,United States | $30 to $42/hour | 2026-11-16 |  |
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105934) | 4656 EXCELSIOR BLVD., Saint Louis Park, Minnesota,United States | $30 to $42/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105716) | 2070 THUNDERING HERD RD, Barboursville, West Virginia,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105342) | 300 CLYDESDALE TRL, Medina, Minnesota,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105528) | 1744 SUBURBAN AVE, Saint Paul, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |

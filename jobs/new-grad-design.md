@@ -1,11 +1,16 @@
 # New grad and entry level: Design and creative
 
-185 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
+185 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Embedding VC | [Product UI/UX Designer - Junior Level](https://jobs.ashbyhq.com/embedding-vc/9fa3c147-2caa-4231-bd99-3cb7d76c180a) | San Francisco Bay Area |  | 2026-12-18 | FY2026 H-1B LCAs (1), visa sponsorship possible |
+| 5WPR | [Junior Graphic Designer](https://job-boards.greenhouse.io/5wpr/jobs/5513901008) | Florida | $55,000 to $60,000 | 2026-12-18 |  |
+| Novetus Engineering | [Junior Piping Designer & Modeler](https://novetus.bamboohr.com/careers/76) | Houston, Texas, United States |  | 2026-12-18 |  |
+| Chapter 2 | [Junior Designer - Newcastle](https://chapter2.teamtailor.com/jobs/8782718-junior-designer-newcastle) |  |  | 2026-12-18 |  |
+| Smithsonian Institution | [Visual Information Specialist, (IS-1084-07)](https://trustcareers.si.edu/en/postings/a99c549a-11b2-40d2-b543-258ba6107b32) | Washington, DC |  | 2026-12-18 | FY2026 H-1B LCAs (3) |
 | Cricut | [UX Designer](https://jobs.smartrecruiters.com/Cricut/744000167502939-ux-designer) | South Jordan, UT, us (remote) |  | 2026-12-17 | FY2026 H-1B LCAs (23) |
 | Crunchyroll, LLC | [Junior Graphic Designer, Crunchyroll Ecommerce](https://boards.greenhouse.io/crunchyroll/jobs/8487430?gh_jid=8487430) | Los Angeles, California, United States (hybrid) | $64,720 to $80,000 | 2026-12-17 | FY2026 H-1B LCAs (31) |
 | SOSi | [UI/UX Designer](https://jobs.smartrecruiters.com/SOSi1/3743990017496656-ui-ux-designer) | Chantilly, VA, us |  | 2026-12-17 |  |
@@ -15,7 +20,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Small Potato Trucking | [UX: CDL-A Night Shift Driver – No-Touch Regional Freight](https://small-potato-trucking.breezy.hr/p/6e05ba2ce27a-ux-cdl-a-night-shift-driver-no-touch-regional-freight) | Chesterfield, MO | $1,400/week | 2026-12-15 |  |
 | Smithsonian Institution | [Visual Information Specialist (Graphic Design), IS-1084-11](https://trustcareers.si.edu/en/postings/b7881ab9-aff8-4e6a-b3cc-f6791b9da93c) | Washington, DC |  | 2026-12-15 | FY2026 H-1B LCAs (3) |
 | Clera | [Founding Product Designer](https://jobs.ashbyhq.com/Clera/a0889d9c-79da-4ac1-b8bd-28c93d6284e3) | San Francisco | $150,000 to $250,000 | 2026-12-14 | visa sponsorship possible |
-| Target | [UX Designer - Guest](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/UX-Designer---Guest_R0000481680) | 1000 Nicollet Mall, Minneapolis,MN 55403-2542 | $75,400 to $135,700 | 2026-12-12 |  |
 | UTHealth Houston | [Data Visualization Specialist I in Information Technology](https://careers.uth.tmc.edu/us/en/job/260002KM) | Texas Medical Center-Houston, Texas, United States (hybrid) |  | 2026-12-11 |  |
 | Abramson Labor Group | [Law and Motion Attorney](https://jobs.smartrecruiters.com/AbramsonLaborGroup/3743990017383076-law-and-motion-attorney) | Burbank, CA, us | $110,000 to $130,000 | 2026-12-11 |  |
 | Rice University | [Creative Media Producer](https://emdz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/6450) | United States |  | 2026-12-11 |  |
@@ -59,10 +63,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Thinkingbox | [Junior Designer - Thinkingbox](https://jobs.lever.co/thinkingbox/2b99aa8b-428c-4b84-bc63-516882e0e27c) | New York City |  | 2026-11-24 |  |
 | VSC Fire & Security | [Integrated Systems Designer l](https://job-boards.greenhouse.io/vscfiresecurityinc/jobs/5486824008) | Baltimore, Maryland, United States | $28 to $38/hour | 2026-11-21 |  |
 | Rapt Studio | [Designer (Interior Design/Architecture)](https://jobs.lever.co/RaptStudio/e638743f-f0a9-4731-8a88-565bce4e82d7) | Los Angeles, CA | $50,000 to $80,000 | 2026-11-20 |  |
-| ICF | [Junior Instructional Designer - Onsite Required](https://careers.icf.com/us/en/job/R2603833) | Vienna, Virginia, United States of America | $61,232 to $104,094 | 2026-11-20 | no visa sponsorship |
 | ICF | [Instructional Designer - Onsite Required](https://careers.icf.com/us/en/job/R2603835) | Vienna, Virginia, United States of America | $61,232 to $104,094 | 2026-11-20 | no visa sponsorship |
+| ICF | [Junior Instructional Designer - Onsite Required](https://careers.icf.com/us/en/job/R2603833) | Vienna, Virginia, United States of America | $61,232 to $104,094 | 2026-11-20 | no visa sponsorship |
 | Rapt Studio | [Designer (Interior Design/Architecture)](https://jobs.lever.co/RaptStudio/70203c3e-859e-419c-8016-b936e3a2121a) | San Francisco, CA | $50,000 to $80,000 | 2026-11-20 |  |
-| UTRGV | [GRAPHIC DESIGNER - ATHLETICS](https://careers.utrgv.edu/postings/53193) | Edinburg, Texas |  | 2026-11-20 |  |
 | KLA | [Product UX/UI Designer](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Product-UX-UI-Designer_2642334-1) | Ann Arbor, MI | $105,900 to $180,000 | 2026-11-20 |  |
 | CentralReach | [Instructional Designer I](https://job-boards.greenhouse.io/centralreach/jobs/4511461009) | Fort Lauderdale, Florida, United States, Holmdel, New Jersey, United S | $65,000 to $80,000 | 2026-11-19 |  |
 | EOS | [Tier 2 Audio Visual Field Technician](https://eosits.com/company/careers/?gh_jid=8950481002) | Los Angeles, California, United States | $32 to $41/hour | 2026-11-19 |  |
@@ -129,8 +132,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Hachette Book Group | [Junior Designer, Artisan Books](https://jobs.gem.com/hachette-book-group/am9icG9zdDq4gNO5VDyVBFM9h0FQsnZv) | 1290 Avenue of the Americas | $55,500 | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | Reformation | [Ecommerce Producer](https://job-boards.greenhouse.io/reformation/jobs/8177590) | Los Angeles, CA | $75,000 | 2026-11-04 |  |
 | Careerswift | [Product Designer (UX/UI)](https://jobs.ashbyhq.com/careerswift.ai/48766185-a27a-4bac-8116-db060aaea5bb) | United States | $60,000 to $80,000 | 2026-11-04 |  |
-| The Quality Group | [Graphic Designer (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/4976695101) | Deutschland, remote |  | 2026-11-04 |  |
-| The Quality Group GmbH | [Graphic Designer (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/4976694101) | Deutschland, remote |  | 2026-11-04 |  |
 | Bohler | [Landscape Designer](https://jobs.gem.com/bohler-/am9icG9zdDo6hAaPKfZX1wndY9JhqRFH) | VA - Herndon |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | Careerswift | [Graphic Designer](https://jobs.ashbyhq.com/careerswift.ai/ba2c3b68-9252-4c65-9bd7-5a0033f60a95) | United States | $50,000 to $70,000 | 2026-11-04 |  |
 | The Quality Group | [Packaging Designer (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/4967676101) | Hamburg (hybrid) |  | 2026-11-04 |  |
@@ -169,7 +170,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Collabera | [Jr. User Experience (UX) Designer](https://jobs.smartrecruiters.com/Collabera2/85576357-jr-user-experience-ux-designer) | New York, NY, us |  | 2026-11-04 | FY2026 H-1B LCAs (136) |
 | Collabera | [Graphic Designer](https://jobs.smartrecruiters.com/Collabera2/80516538-graphic-designer) | Seattle, WA, us |  | 2026-11-04 | FY2026 H-1B LCAs (136) |
 | Atria Group LLC | [User Interface Designer (Entry level)](https://jobs.smartrecruiters.com/AtriaGroupLLC/599787-user-interface-designer-entry-level-) | Dallas, TX, us |  | 2026-11-04 |  |
-| Thorne | [Performance Creative & Social Specialist](https://thorne.pinpointhq.com/en/postings/b2cc0395-e902-4078-9a14-4876d6e25740) | Remote, South Carolina (Remote) |  | 2026-11-04 |  |
 | Panasonic North America | [Technician I Visual Inspection, Rotating Days / A-Shift / 7AM-7PM](https://careers.na.panasonic.com/careers-home/jobs/51993) | Sparks, Nevada |  | 2026-10-30 |  |
 | Garmin | [Product Designer 1](https://careers.garmin.com/careers-home/jobs/19863) | Olathe, Kansas |  | 2026-10-28 |  |
 | TikTok | [User Researcher](https://lifeattiktok.com/search/7699070278786058549) | San Jose, California, United States of America |  | 2026-10-24 | FY2026 H-1B LCAs (409) |

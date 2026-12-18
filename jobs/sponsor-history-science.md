@@ -1,11 +1,14 @@
 # Early careers at employers with H-1B filing history: Science and research
 
-337 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
+327 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Christus Health | [Clinical Laboratory Scientist I - Lab AdminGeneral](https://careers.christushealth.org/opportunity/clinical-laboratory-scientist-i-lab-admingeneral-412789) | Jasper, TX, US |  | 2026-12-18 | FY2026 H-1B LCAs (40) |
+| Intuitive Surgical | [Medical Device Biological Safety, Sterilization and Reprocessing Intern](https://jobs.smartrecruiters.com/Intuitive/744000167741019-medical-device-biological-safety-sterilization-and-reprocessing-intern) | Sunnyvale, CA, us |  | 2026-12-18 | FY2026 H-1B LCAs (19) |
+| Natera | [Molecular Technologist I - Austin, TX](https://job-boards.greenhouse.io/natera/jobs/6296579004) | Austin, TX |  | 2026-12-18 | FY2026 H-1B LCAs (71) |
 | AbbVie | [Associate Scientist I - Biology](https://jobs.smartrecruiters.com/AbbVie/3743990017498355-associate-scientist-i-biology) | San Francisco, CA, us |  | 2026-12-17 | FY2026 H-1B LCAs (178) |
 | AbbVie | [Associate Scientist II - Chemistry (HTE)](https://jobs.smartrecruiters.com/AbbVie/3743990017491886-associate-scientist-ii-chemistry-hte-) | North Chicago, IL, us |  | 2026-12-17 | FY2026 H-1B LCAs (178) |
 | AbbVie | [2027 Biologics Analytical Research & Development Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017490836-2027-biologics-analytical-research-development-intern) | North Chicago, IL, us |  | 2026-12-17 | FY2026 H-1B LCAs (178) |
@@ -30,7 +33,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AbbVie | [Scientist I - Bioassay Automation, Biologics Analytical R&D](https://jobs.smartrecruiters.com/AbbVie/3743990017436904-scientist-i-bioassay-automation-biologics-analytical-r-d) | Irvine, CA, us |  | 2026-12-15 | FY2026 H-1B LCAs (178) |
 | AbbVie | [Scientist I - Chemistry](https://jobs.smartrecruiters.com/AbbVie/3743990017434276-scientist-i-chemistry-) | North Chicago, IL, us |  | 2026-12-15 | FY2026 H-1B LCAs (178) |
 | Celerion | [Research Screening Specialist - Lincoln, Nebraska](https://jobs.lever.co/celerion/c21baa3b-9db2-4cee-af15-410072ce9586) | Lincoln, NE |  | 2026-12-15 | FY2026 H-1B LCAs (4) |
-| Christus Health | [Cytologist - Lab Hist Cyt Path](https://careers.christushealth.org/opportunity/cytologist-lab-hist-cyt-path-407189) | Tyler, TX, US |  | 2026-12-15 | FY2026 H-1B LCAs (40) |
 | HP Hood | [Research & Development 2027 Summer Internship (Scientist Team)](https://job-boards.greenhouse.io/hoodhp/jobs/5506584008) · Summer 2027 | Wilmington, MA | $27/hour | 2026-12-15 | FY2026 H-1B LCAs (4) |
 | Texas Biomedical Research Institute | [Biocontainment Veterinary Research Technician I](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733538) | San Antonio, TX |  | 2026-12-15 | FY2026 H-1B LCAs (10) |
 | UT Health San Antonio | [Hospital - Clinical Lab Assistant (Entry Level)](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8663) | San Antonio, TX, United States |  | 2026-12-14 | FY2026 H-1B LCAs (1) |
@@ -52,7 +54,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AbbVie | [Scientist I - Chemistry](https://jobs.smartrecruiters.com/AbbVie/3743990017319646-scientist-i-chemistry) | North Chicago, IL, us |  | 2026-12-09 | FY2026 H-1B LCAs (178) |
 | AbbVie | [Scientist I - Automation](https://jobs.smartrecruiters.com/AbbVie/3743990017319326-scientist-i-automation) | North Chicago, IL, us |  | 2026-12-09 | FY2026 H-1B LCAs (178) |
 | Baylor Scott & White Health | [Lab Tech II](https://jobs.bswhealth.com/us/en/job/26022191) | Grapevine, Texas, United States |  | 2026-12-09 | FY2026 H-1B LCAs (13) |
-| Beam Therapeutics | [Analyst I, QC Microbiology](https://job-boards.greenhouse.io/beamtherapeutics/jobs/8976460002) | Durham, NC | $70,000 to $95,000 | 2026-12-09 | FY2026 H-1B LCAs (12) |
 | Beam Therapeutics | [Specialist I/II, Quality Control Microbiology](https://job-boards.greenhouse.io/beamtherapeutics/jobs/8976810002) | Durham, NC | $105,000 to $145,000 | 2026-12-09 | FY2026 H-1B LCAs (12) |
 | Flagship Pioneering, Inc. | [Scientist I/II, Analytical Development](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8973430002?gh_jid=8973430002) | Cambridge, MA USA | $96,000 to $143,000 | 2026-12-09 | FY2026 H-1B LCAs (4) |
 | Natera | [Lab Associate](https://job-boards.greenhouse.io/natera/jobs/6264409004) | San Carlos, CA |  | 2026-12-09 | FY2026 H-1B LCAs (71) |
@@ -81,7 +82,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | USA Rare Earth LLC | [Laboratory Technician](https://ats.rippling.com/usare/jobs/3d8f3b18-99e2-49de-8232-1fb93aefa01c) | Stillwater, OK |  | 2026-12-03 | FY2026 H-1B LCAs (6) |
 | Forge Biologics | [Associate Scientist I, QC Analytical (2nd shift)](https://boards.greenhouse.io/forgebiologics/jobs/6266500004?gh_jid=6266500004) | Columbus, Ohio |  | 2026-12-02 | FY2026 H-1B LCAs (2) |
 | Northwestern Memorial Healthcare | [Clinical Lab Assistant II Lab Chemistry-Full-time Nights](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164662119-clinical-lab-assistant-ii-lab-chemistry-full-time-nights) | Winfield, IL, us |  | 2026-12-02 | FY2026 H-1B LCAs (69) |
-| Texas Health Resources | [Registered Nurse (RN) - Endo/GI Lab (PRN/Days Variable)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26003531&lang=en) | Plano |  | 2026-12-02 | FY2026 H-1B LCAs (6) |
 | AbbVie | [Pathology Associate Scientist II](https://jobs.smartrecruiters.com/AbbVie/3743990017131446-pathology-associate-scientist-ii) | Irvine, CA, us |  | 2026-12-01 | FY2026 H-1B LCAs (178) |
 | Baylor Scott & White Health | [Lab Tech 1 (Float)](https://jobs.bswhealth.com/us/en/job/26020945) | Round Rock, Texas, United States |  | 2026-12-01 | FY2026 H-1B LCAs (13) |
 | Natera | [Clinical Lab Scientist I](https://job-boards.greenhouse.io/natera/jobs/6268212004) | San Carlos, CA | $47.64 to $59.57/hour | 2026-12-01 | FY2026 H-1B LCAs (71) |
@@ -90,9 +90,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Alcanza Clinical Research | [Clinical Research Budgets and Contracts Specialist](https://alcanzaclinical.pinpointhq.com/en/postings/33babe71-9721-474f-885e-ea508c5d0f8c) | Lake Mary, Florida (Remote) |  | 2026-12-01 | FY2026 H-1B LCAs (1) |
 | Baylor College of Medicine | [Research Technician I - Perinatal Research Lab](https://jobs.bcm.edu/job/Houston-Research-Technician-I-Perinatal-Research-Lab-TX-77001/1454380400/) | Houston, TX | $32,355 to $38,065 | 2026-12-01 | FY2026 H-1B LCAs (130) |
 | Terrestrial Bio | [QC Analyst / Research Associate, Chromatography Focus](https://jobs.ashbyhq.com/terrestrialbio/c6a2e0c0-1049-4151-a1e2-aba86c2e26b9) | Woburn, MA | $60,000 to $75,000 | 2026-11-30 | FY2026 H-1B LCAs (2) |
+| Texas Health Resources | [Registered Nurse / RN - GI Lab - Full Time, Days](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012800&lang=en) | Arlington |  | 2026-11-26 | FY2026 H-1B LCAs (6) |
 | Guidehouse | [Oncology Clinical Research Coordinator](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---MD-Bethesda/Oncology-Clinical-Research-Coordinator_46994) | US - MD, Bethesda | $65,000 to $108,000 | 2026-11-26 | FY2026 H-1B LCAs (24) |
 | Olsson | [Entry-Level Field Geologist](https://job-boards.greenhouse.io/olsson/jobs/5494610008) | La Vista, NE; Lincoln, NE; Oklahoma City, OK; Olathe, KS; Tempe, AZ |  | 2026-11-26 | FY2026 H-1B LCAs (11) |
-| Texas Health Resources | [Registered Nurse (RN) - Endo/GI Lab (Full Time/Mids)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012463&lang=en) | Plano |  | 2026-11-26 | FY2026 H-1B LCAs (6) |
 | AbbVie | [Associate Scientist II - Analytical R&D](https://jobs.smartrecruiters.com/AbbVie/3743990017072966-associate-scientist-ii-analytical-r-d-) | North Chicago, IL, us |  | 2026-11-25 | FY2026 H-1B LCAs (178) |
 | AbbVie | [Scientist I - New Chemical Entities](https://jobs.smartrecruiters.com/AbbVie/3743990017071316-scientist-i-new-chemical-entities-) | North Chicago, IL, us |  | 2026-11-25 | FY2026 H-1B LCAs (178) |
 | Guidehouse | [Laboratory Technician](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---MD-Baltimore/Laboratory-Technician_46877) | US - MD, Baltimore | $49,000 to $81,000 | 2026-11-25 | FY2026 H-1B LCAs (24) |
@@ -114,25 +114,23 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Revolution Medicines | [Safety Scientist](https://www.revmed.com/careers-list/?gh_jid=8208896003) | Redwood City, California, United States | $143,000 to $178,000 | 2026-11-21 | FY2026 H-1B LCAs (31) |
 | Texas A&M University | [Research Technician I](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/Houston-TX/Research-Technician-I_R-098988) | Houston, TX | $17.30/hour | 2026-11-21 | FY2026 H-1B LCAs (160) |
 | University of Chicago | [Junior Research Technician](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Junior-Research-Technician_JR35928) | Chicago, IL | $19.23 to $26.44/hour | 2026-11-21 | FY2026 H-1B LCAs (15) |
-| Christus Health | [Clinical Laboratory Scientist I - Lab AdminGeneral](https://careers.christushealth.org/opportunity/clinical-laboratory-scientist-i-lab-admingeneral-404399) | Sulphur Springs, TX, US |  | 2026-11-20 | FY2026 H-1B LCAs (40) |
 | Analog Devices | [Biomedical Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Biomedical-Engineering-Intern_R267570) · Summer 2027 | US, MA, Wilmington | $22 to $41/hour | 2026-11-20 | FY2026 H-1B LCAs (233) |
 | Core Laboratories | [Laboratory Technician I](https://corelab.wd12.myworkdayjobs.com/CLB/job/Corpus-Christi-Texas/Laboratory-Technician-I_R874) | Corpus Christi, Texas |  | 2026-11-20 | FY2026 H-1B LCAs (3) |
 | Flagship Pioneering, Inc. | [Research Associate I/II, Cryo-EM](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8950924002?gh_jid=8950924002) | Cambridge, MA USA | $65,000 to $93,500 | 2026-11-20 | FY2026 H-1B LCAs (4) |
 | Flagship Pioneering, Inc. | [Scientist I, Molecular Cloning](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8950303002?gh_jid=8950303002) | Cambridge, MA USA | $100,000 to $126,500 | 2026-11-20 | FY2026 H-1B LCAs (4) |
 | Republic Services | [Quality Control Lab Tech - Polymer Center](https://jobs.republicservices.com/us/en/job/R-188581) | Las Vegas, Nevada, United States of America |  | 2026-11-20 | FY2026 H-1B LCAs (17) |
 | Texas Health Resources | [Endoscopic Retrograde Cholangiopancreatography (ERCP) Technician (Full Time-Days), GI Lab](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26011899&lang=en) | Dallas |  | 2026-11-20 | FY2026 H-1B LCAs (6) |
-| UT Health San Antonio | [Radiochemist](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8204) | San Antonio, TX, United States |  | 2026-11-20 | FY2026 H-1B LCAs (1) |
 | Alcanza Clinical Research | [Clinical Research Coordinator](https://alcanzaclinical.pinpointhq.com/en/postings/97dc4f06-48d0-4f32-93f7-f333e6982e89) | Sugar Land, Texas |  | 2026-11-20 | FY2026 H-1B LCAs (1) |
 | Baylor Scott & White Health | [Med Lab Scientist 1-Microbiology](https://jobs.bswhealth.com/us/en/job/26020895) | Temple, Texas, United States |  | 2026-11-19 | FY2026 H-1B LCAs (13) |
 | BillionToOne | [Clinical Laboratory Scientist, Prenatal](https://job-boards.greenhouse.io/billiontoone/jobs/4755919005) | Union City, CA | $200,536 | 2026-11-19 | FY2026 H-1B LCAs (8) |
 | Millennium Health | [Clinical Laboratory Scientist](https://apply.workable.com/j/2898260D53) | San Diego, California, United States | $108,000 | 2026-11-19 | FY2026 H-1B LCAs (1) |
 | ProBio | [Scientist I, Analytical Operations](https://job-boards.greenhouse.io/probio/jobs/5300586007) | Pennington, New Jersey, United States | $70,000 to $83,000 | 2026-11-19 | FY2026 H-1B LCAs (3) |
 | Revolution Medicines | [Scientist I, Biophysics, Mechanism of Action](https://www.revmed.com/careers-list/?gh_jid=8208777003) | Redwood City, California, United States | $119,000 to $149,000 | 2026-11-19 | FY2026 H-1B LCAs (31) |
+| Texas Health Resources | [Endoscopic Retrograde Cholangiopancreatography Technician (ERCP) - Endo/GI Lab (PRN/Rotating)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=25010443&lang=en) | Plano |  | 2026-11-18 | FY2026 H-1B LCAs (6) |
 | Lycia Therapeutics | [Associate Scientist, Biology](https://jobs.lever.co/LyciaTherapeutics/94f86614-5815-4e53-b3fb-81d7ac9ffe25) | South San Francisco |  | 2026-11-18 | FY2026 H-1B LCAs (1) |
 | Danaher | [Scientist I R&D](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Fargo-North-Dakota-United-States/Scientist-I-R-D_R1322577) | Fargo, North Dakota, United States |  | 2026-11-18 | FY2026 H-1B LCAs (1) |
 | Terray Therapeutics, Inc. | [Scientist, Medicinal Chemistry](https://ats.rippling.com/terraytx/jobs/3ca54dae-de31-4e63-b528-6414d56fe60f) | Monrovia, CA | $120,000 to $175,000 | 2026-11-18 | FY2026 H-1B LCAs (5) |
 | Texas A&M University | [Research Assistant](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Research-Assistant_R-098800-1) | College Station, TX |  | 2026-11-18 | FY2026 H-1B LCAs (160) |
-| Texas Health Resources | [Endoscopic Retrograde Cholangiopancreatography Technician (ERCP) - Endo/GI Lab (PRN/Rotating)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=25010443&lang=en) | Plano |  | 2026-11-18 | FY2026 H-1B LCAs (6) |
 | Baylor Scott & White Health | [Biomedical Equipment Technician I](https://jobs.bswhealth.com/us/en/job/26020353) | Plano, Texas, United States |  | 2026-11-18 | FY2026 H-1B LCAs (13) |
 | Entegris | [Scientist I, Research Associate](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Aurora-IL/Scientist-I--Research-Associate_REQ-15898) | Aurora, IL | $56,500 to $83,000 | 2026-11-17 | FY2026 H-1B LCAs (29) |
 | Generate Biomedicines | [Scientist I, Synthetic Biology](https://generatebiomedicines.com/open-positions?gh_jid=4722250006) | Somerville, MA | $102,000 to $130,000 | 2026-11-17 | FY2026 H-1B LCAs (13) |
@@ -142,7 +140,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Alcanza Clinical Research | [Clinical Research Nurse](https://alcanzaclinical.pinpointhq.com/en/postings/51533a6a-082f-42f4-8956-8f224af61895) | Decatur, GA |  | 2026-11-16 | FY2026 H-1B LCAs (1) |
 | Alcanza Clinical Research | [Clinical Research Coordinator](https://alcanzaclinical.pinpointhq.com/en/postings/d1998d5d-e221-4017-8048-c5d180cbed80) | Katy, Texas |  | 2026-11-16 | FY2026 H-1B LCAs (1) |
 | Intuitive Surgical | [Clinical Research Intern](https://jobs.smartrecruiters.com/Intuitive/744000161532709-clinical-research-intern) | Sunnyvale, CA, us |  | 2026-11-14 | FY2026 H-1B LCAs (19) |
-| Texas Health Resources | [Registered Nurse (RN II) - EP Lab](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26011530&lang=en) | Fort Worth |  | 2026-11-14 | FY2026 H-1B LCAs (6) |
 | August Bioservices | [Scientist I/II](https://jobs.lever.co/AugustBioservices/69469ca9-9e74-4205-b087-e414f03a5bb0) | Nashville, Tennessee |  | 2026-11-13 | FY2026 H-1B LCAs (12) |
 | Christus Health | [Sleep Laboratory Trainee - Sleep Lab](https://careers.christushealth.org/opportunity/sleep-laboratory-trainee-sleep-lab-403259) | Santa Fe, NM, US |  | 2026-11-13 | FY2026 H-1B LCAs (40) |
 | Entegris | [Research Associate Intern - Summer 2027](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Aurora-IL/Research-Associate-Intern---Summer-2027_REQ-15864) · Summer 2027 | Aurora, IL | $20 to $30/hour | 2026-11-13 | FY2026 H-1B LCAs (29) |
@@ -284,7 +281,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Alljoined | [Research Technician (Nights / Weekends)](https://jobs.ashbyhq.com/alljoined/44ff8b7a-511c-4ca8-90ff-68794c46cb97) | San Francisco | $25/hour | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Parabilis Medicines | [Scientist, De Novo Discovery](https://parabilismed.com/job-opportunity/?gh_jid=8817074002) | Cambridge | $110,000 | 2026-11-04 | FY2026 H-1B LCAs (3) |
 | Personalis, Inc | [Clinical Lab Scientist 1 (Temp)](https://job-boards.greenhouse.io/personalisinc/jobs/7998555003) | Fremont, CA | $56.25 to $66/hour | 2026-11-04 | FY2026 H-1B LCAs (4) |
-| Cartesian Systems | [Micro-Intern: Research Assistant (IAP - Alumni Host)](https://job-boards.greenhouse.io/cartesiansystems/jobs/4408725009) | Cambridge, MA | $20 to $25/hour | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Altos Labs | [Scientist, Neurodegeneration](https://job-boards.greenhouse.io/altoslabs/jobs/6179158004) | San Francisco Bay Area, CA |  | 2026-11-04 | FY2026 H-1B LCAs (12) |
 | BillionToOne | [Clinical Laboratory Scientist, Oncology (PM Shift)](https://job-boards.greenhouse.io/billiontoone/jobs/4728398005) | Menlo Park, CA | $156,194 | 2026-11-04 | FY2026 H-1B LCAs (8) |
 | BillionToOne | [Clinical Laboratory Scientist, Prenatal (contractor)](https://job-boards.greenhouse.io/billiontoone/jobs/4728402005) | Union City, CA | $70/hour | 2026-11-04 | FY2026 H-1B LCAs (8) |
@@ -296,7 +292,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Texas A&M University | [Postdoctoral Research Associate](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Postdoctoral-Research-Associate_R-098412-1) | College Station, TX |  | 2026-11-03 | FY2026 H-1B LCAs (160) |
 | Methodist Health System | [Biomedical Equipment Technician 1](https://methodisthealthsystem.wd1.myworkdayjobs.com/MHS_Careers/job/Richardson-Texas/Biomedical-Equipment-Technician-1_JR1000039596) | Richardson, Texas |  | 2026-11-02 | FY2026 H-1B LCAs (3) |
 | Baylor College of Medicine | [Research Technician I](https://jobs.bcm.edu/job/Houston-Research-Technician-I-TX-77001/1432230600/) | Houston, TX | $32,355 to $38,065 | 2026-10-30 | FY2026 H-1B LCAs (130) |
-| UT Health San Antonio | [Research Lab Tech-Assoc](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8357) | San Antonio, TX, United States |  | 2026-10-29 | FY2026 H-1B LCAs (1) |
 | Texas Health Resources | [Endoscopic Retrograde Cholangiopancreatography (ERCP) Technician - GI Lab PRN Days](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26011528&lang=en) | Denton |  | 2026-10-27 | FY2026 H-1B LCAs (6) |
 | Christus Health | [Medical Laboratory Technician I - Lab AdminGeneral](https://careers.christushealth.org/opportunity/medical-laboratory-technician-i-lab-admingeneral-397744) | Alexandria, LA, US |  | 2026-10-24 | FY2026 H-1B LCAs (40) |
 | Core Laboratories | [Geologist I](https://corelab.wd12.myworkdayjobs.com/CLB/job/Houston-Texas/Geologist-I_R1525-1) | Houston, Texas |  | 2026-10-23 | FY2026 H-1B LCAs (3) |
@@ -304,11 +299,12 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Danaher | [Analytical Chemist I](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Golden-Colorado-United-States/Analytical-Chemist-I_R1320514) | Golden, Colorado, United States | $63,000 to $80,000 | 2026-10-23 | FY2026 H-1B LCAs (1) |
 | Microsoft | [Research Intern - Gray Systems Lab (GSL)](https://apply.careers.microsoft.com/careers/job/1970393557045445) | Redmond, WA, US; Mountain View, CA, US | $6,810 to $14,610/month | 2026-10-23 | FY2026 H-1B LCAs (6,067) |
 | Danaher | [Development Scientist I](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Chaska-Minnesota-United-States/Development-Scientist-I_R1318267-1) | Chaska, Minnesota, United States | $32 to $34.25/hour | 2026-10-21 | FY2026 H-1B LCAs (1) |
+| Texas Health Resources | [Endoscopic Retrograde Cholangiopancreatography Technician (ERCP) - Endo/GI Lab (PRN/Days)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=25008529&lang=en) | Plano |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
+| Texas Health Resources | [Endoscopic Retrograde Cholangiopancreatography Technician (ERCP) - Endo/GI Lab](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26009818&lang=en) | Plano |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
 | Baylor Scott & White Health | [Lab Tech 2](https://jobs.bswhealth.com/us/en/job/26012324) | Austin, Texas, United States |  | 2026-10-20 | FY2026 H-1B LCAs (13) |
 | HF Sinclair | [Intern Chemist](https://careers.hfsinclair.com/job/Petrolia-Intern-Chemist-PA-16050/1435063700/) | Petrolia, PA, US |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
 | Baylor Scott & White Health | [Therapeutic Med Physicist](https://jobs.bswhealth.com/us/en/job/25002119) | Temple, Texas, United States |  | 2026-10-20 | FY2026 H-1B LCAs (13) |
 | Morgan Stanley | [Equity Research – Associate, SMID Cap Biotech (New York)](https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Equity-Research---Associate--Biopharma--New-York-_JR045717-1) | New York, New York, United States of America | $150,000 to $200,000 | 2026-10-20 | FY2026 H-1B LCAs (1) |
-| Texas Health Resources | [Endoscopic Retrograde Cholangiopancreatography Technician (ERCP) - Endo/GI Lab (PRN/Days)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=25008529&lang=en) | Plano |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
 | Entegris | [Research Associate Co-Op - ICPS](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Aurora-IL/Research-Associate-Co-Op---ICPS_REQ-14482) · Spring 2027 | Aurora, IL | $20 to $30/hour | 2026-10-20 | FY2026 H-1B LCAs (29) |
 | Prairie View A&M University | [Research Associate/Assistant Professor (Meat Science)](https://tamus.wd1.myworkdayjobs.com/PVAMU_External/job/Prairie-View-TX/Research-Associate-Assistant-Professor--Meat-Science-_R-093687-1) | Prairie View, TX |  | 2026-10-20 | FY2026 H-1B LCAs (10) |
 | Texas A&M AgriLife Research | [Research Technician I](https://tamus.wd1.myworkdayjobs.com/AgriLife_Research_External/job/Vernon-TX/Research-Technician-I_R-096767-1) | Vernon, TX | $16/hour | 2026-10-20 | FY2026 H-1B LCAs (39) |
@@ -324,19 +320,13 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Texas Health Resources | [Registered Nurse (RN)—Cardiac Cath Lab—Full Time Days](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26006525&lang=en) | Dallas |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
 | Texas Biomedical Research Institute | [Veterinary Research Technician I - Baboon Clinic](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4598703) | San Antonio, TX |  | 2026-10-20 | FY2026 H-1B LCAs (10) |
 | Texas Health Resources | [Registered Nurse (RN II) EP Lab](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26011034&lang=en) | Fort Worth |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
-| Texas Health Resources | [Registered Nurse (RN) Cardiac Cath Lab](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26009417&lang=en) | Fort Worth |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
-| Texas Health Resources | [Registered Nurse (RN) - Endo/GI Lab (Full Time/Days)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26007334&lang=en) | Plano |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
-| Texas Health Resources | [Endoscopic Retrograde Cholangiopancreatography Technician (ERCP) - Endo/GI Lab](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26009818&lang=en) | Plano |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
 | Lila Sciences | [Microfabrication Scientist I/II](https://job-boards.greenhouse.io/lilasciences/jobs/4400746009) | Cambridge, MA USA | $108,000 to $170,000 | 2026-10-20 | FY2026 H-1B LCAs (46) |
 | Christus Health | [Cytologist - Pathology](https://careers.christushealth.org/opportunity/cytologist-pathology-379686) | Tyler, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (40) |
-| Christus Health | [MLT, Medical Lab Technician I - General Lab](https://careers.christushealth.org/opportunity/mlt-medical-lab-technician-i-general-lab-379939) | Longview, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (40) |
 | Natera | [Medical Lab Scientist I](https://job-boards.greenhouse.io/natera/jobs/6141320004) | Austin, TX |  | 2026-10-20 | FY2026 H-1B LCAs (71) |
 | Christus Health | [CLS, Clinical Lab Scientist - General Lab](https://careers.christushealth.org/opportunity/cls-clinical-lab-scientist-general-lab-377830) | Bossier City, LA, US |  | 2026-10-20 | FY2026 H-1B LCAs (40) |
 | Texas Tech University | [TTU Research Aide](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=917879) | Lubbock, Texas, US | $17.69 to $28.32/hour | 2026-10-20 | FY2026 H-1B LCAs (87) |
 | Christus Health | [Registered Nurse - A3-Cath Lab/Cardiac Rehab/ECHO & EP](https://careers.christushealth.org/opportunity/registered-nurse-a3-cath-lab-cardiac-rehab-echo-ep-366708) | Corpus Christi, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (40) |
 | Christus Health | [Histologist - Laboratory](https://careers.christushealth.org/opportunity/histologist-laboratory-360421) | Tyler, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (40) |
-| Christus Health | [Catheterization Laboratory Technician I - Cardiology Cath](https://careers.christushealth.org/opportunity/catheterization-laboratory-technician-i-cardiology-cath-355151) | Alexandria, LA, US |  | 2026-10-20 | FY2026 H-1B LCAs (40) |
-| Texas Health Resources | [Registered Nurse (RN) - Endo/GI Lab (PRN/Days Variable)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26003530&lang=en) | Plano |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
 | Christus Health | [Cytologist - Laboratory - PRN](https://careers.christushealth.org/opportunity/cytologist-laboratory-prn-334700) | Santa Fe, NM, US |  | 2026-10-20 | FY2026 H-1B LCAs (40) |
 | Christus Health | [Clinical Laboratory Scientist / Medical Laboratory Technician - Laboratory MFH-Tyler](https://careers.christushealth.org/opportunity/clinical-laboratory-scientist-medical-laboratory-technician-laboratory-mfh-tyler-330155) | Tyler, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (40) |
 | La Jolla Institute for Immunology | [Immunology Intern](https://jobs.dayforcehcm.com/en-US/lji/CANDIDATEPORTAL/jobs/1583) | 9420 Athena Cir, La Jolla, CA 92037, USA |  | 2026-10-20 | FY2026 H-1B LCAs (13) |

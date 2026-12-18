@@ -1,11 +1,92 @@
 # New grad and entry level: Skilled trades, service and retail
 
-5,310 open, newest first (by the date the scraper first saw them), updated 2026-12-17. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+5,320 open, newest first (by the date the scraper first saw them), updated 2026-12-18. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| BNSF Railway | [Conductor Trainee - Primary Recall - Greybull, WY](https://jobs.bnsf.com/us/en/job/96454) | Greybull, WY, United States | $259.65/hour | 2026-12-18 |  |
+| Macy's | [Starbucks Barista Trainer, Walnut Creek Broadway Plaza - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/REQ_832061) | Walnut Creek, CA, United States |  | 2026-12-18 |  |
+| Sonic Automotive | [Lube Technician - Philpott Toyota](https://jobs.smartrecruiters.com/SonicAutomotive/744000167801679-lube-technician-philpott-toyota) | Nederland, TX, us | $18/hour | 2026-12-18 |  |
+| Texas Health Resources | [PBX Operator - TH Connect - Days, FullTime](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013271&lang=en) | Arlington |  | 2026-12-18 | FY2026 H-1B LCAs (6) |
+| ACT Power Services | [Field Service Technician - Montgomery, AL](https://actpowerservices.bamboohr.com/careers/130) | Montgomery, Alabama, United States (Remote) |  | 2026-12-18 |  |
+| Advanced Technology Services | [Maintenance Technician](https://job-boards.greenhouse.io/advancedtechnologyservices/jobs/4727964006) | United States- Fargo, North Dakota |  | 2026-12-18 |  |
+| Avery Dennison | [$500 Sign On Bonus! Lamination Machine Operator, S-TUE 7:45PM-8AM, Wed 7:45PM- 2AM](https://jobs.smartrecruiters.com/AveryDennison/744000167751109--500-sign-on-bonus-lamination-machine-operator-s-tue-7-45pm-8am-wed-7-45pm-2am) | Bensalem Township, PA, us |  | 2026-12-18 | FY2026 H-1B LCAs (16) |
+| B&S Site Development - Field Roles | [Heavy Equipment Operator](https://job-boards.greenhouse.io/bssitedevelopmentfield/jobs/4558890009) | Atlanta, Georgia |  | 2026-12-18 |  |
+| B&S Site Development - Field Roles | [Heavy Equipment Operator](https://job-boards.greenhouse.io/bssitedevelopmentfield/jobs/4558439009) | Richmond, Virginia |  | 2026-12-18 |  |
+| B&S Site Development - Field Roles | [Heavy Equipment Operator](https://job-boards.greenhouse.io/bssitedevelopmentfield/jobs/4558805009) | Manassas, Virginia |  | 2026-12-18 |  |
+| B&S Site Development - Field Roles | [Skilled Laborer](https://job-boards.greenhouse.io/bssitedevelopmentfield/jobs/4558832009) | Manassas, Virginia |  | 2026-12-18 |  |
+| B&S Site Development - Field Roles | [Skilled Laborer](https://job-boards.greenhouse.io/bssitedevelopmentfield/jobs/4559003009) | Atlanta, Georgia |  | 2026-12-18 |  |
+| Bellows Plumbing, Heating, Cooling & Electrical | [Plumbing Trainee](https://bellows.breezy.hr/p/9a6b6b5dbeaa-plumbing-trainee) | Novato, CA |  | 2026-12-18 |  |
+| Bender Companies | [Apartment Maintenance Technician- Omaha](https://ats.rippling.com/bender-companies/jobs/ebe2f833-294b-45d0-88ed-68b1f8c895ea) | Omaha, NE | $25 to $26/hour | 2026-12-18 |  |
+| Black & McDonald Limited | [CDL Driver w/ Drill Operator & Locator Experience](https://black-mcdonald-limited.breezy.hr/p/706c5cddf80901-cdl-driver-w-drill-operator-locator-experience) | Salt Lake City, UT |  | 2026-12-18 |  |
+| Black & McDonald Limited | [Heavy Duty Truck Mechanic](https://black-mcdonald-limited.breezy.hr/p/7f1a62ad7a8f01-heavy-duty-truck-mechanic) | Salt Lake City, UT |  | 2026-12-18 |  |
+| Black & McDonald Limited | [Heavy Equipment Operator](https://black-mcdonald-limited.breezy.hr/p/dc0c98f6786501-heavy-equipment-operator) | Salt Lake City, UT |  | 2026-12-18 |  |
+| Black & McDonald Limited | [HydroVac Truck Operator](https://black-mcdonald-limited.breezy.hr/p/5882cb288b2d01-hydrovac-truck-operator) | Salt Lake City, UT |  | 2026-12-18 |  |
+| Boston Scientific | [Material Handler II](https://bostonscientific.eightfold.ai/careers/job/563602814164598) | Johns Creek, GA, US (hybrid) |  | 2026-12-18 | no visa sponsorship |
+| Carvana | [Lube Technician](https://www.carvana.com/careers/apply?gh_jid=8496254) | Casa Grande, Arizona | $20 to $26/hour | 2026-12-18 | FY2026 H-1B LCAs (28), no visa sponsorship |
+| Cirque du Soleil Entertainment Group | [Technicien·ne en effets spéciaux – KÀ / Special Effects Technician - KÀ](https://jobs.lever.co/cirquedusoleil/d614e54d-fe03-4ab8-b88f-623842b296a4) | Las Vegas, Nevada, États-Unis / Las Vegas, Nevada, United States |  | 2026-12-18 |  |
+| Cornerstone Building Brands | [Shipping & Receiving Loader Night Shift](https://jobs.smartrecruiters.com/CornerstoneBuildingBrandsCareers/3743990017511666-shipping-receiving-loader-night-shift) | Houston, TX, us |  | 2026-12-18 |  |
+| Delek US | [Operator Trainee](https://jobs.delekus.com/job/Tyler-Operator-Trainee-TX-75701/1459728800/) | Tyler, TX, US |  | 2026-12-18 |  |
+| Epic4 Specialty Partners | [Entry-Level Orthodontic Technician (Training Provided)](https://jobs.smartrecruiters.com/Epic4SpecialtyPartners/3743990017524916-entry-level-orthodontic-technician-training-provided-) | Lone Tree, CO, us |  | 2026-12-18 |  |
+| First Meridian Services | [Line Cook at Hattie B's BNA](https://ats.rippling.com/first-meridian-services/jobs/1336e834-9f62-499d-884b-f7bfd97feb9a) | Nashville, TN | $16/hour | 2026-12-18 |  |
+| First Meridian Services | [Line Cook at Titans Press Box BNA](https://ats.rippling.com/first-meridian-services/jobs/7db5980a-0124-4fcd-bef5-f02f31839651) | Nashville, TN | $21 to $23/hour | 2026-12-18 |  |
+| Halliburton | [Service Operator II - Logging & Perforating](https://careers.halliburton.com/job/new-iberia/service-operator-ii-logging-and-perforating/543/104298457792) | New Iberia, LA |  | 2026-12-18 |  |
+| Harris Health | [Cardiac Monitor Technician I - Ben Taub - Central Telemetry - FT/Night](https://jobs.harrishealth.org/cardiac-monitor-technician-i-ben-taub-central-telemetry-ft-night/job/FE1617E57D8812BE3250B42419A39AD1) | Houston, TX, US |  | 2026-12-18 |  |
+| Henry Ford Health | [Certified Sterile Processing Technician](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017516001-certified-sterile-processing-technician) | Novi, MI, us |  | 2026-12-18 |  |
+| High Tech High | [Cook (Full Time - Temporary)](https://jobs.lever.co/hightechhigh/bfba6fae-841c-4b13-9374-8cc62b5840f3) | San Diego, California | $20.60 to $25.11/hour | 2026-12-18 |  |
+| International Bulk Services | [Transloader](https://internationalbulk.bamboohr.com/careers/238) | Detroit, Michigan, United States |  | 2026-12-18 |  |
+| International SOS Government Medical Services | [Orthopedic Technician](https://jobs.smartrecruiters.com/InternationalSOSGovernmentMedicalServices/744000167739139-orthopedic-technician) | Fort Walton Beach, FL, us |  | 2026-12-18 |  |
+| J Rose Logistics | [Local Class A CDL Driver - No Touch](https://j-rose-enterprises-llc.breezy.hr/p/72527245a100-local-class-a-cdl-driver-no-touch) | Kansas City, MO | $1,390/week | 2026-12-18 |  |
+| J Rose Logistics | [Local Class A CDL Truck Driver - No Touch](https://j-rose-enterprises-llc.breezy.hr/p/1f8e90c11e3c-local-class-a-cdl-truck-driver-no-touch) | Portland, OR | $1,536/week | 2026-12-18 |  |
+| Konecranes | [Industrial Site Technician - Middletown, OH](https://jobs.smartrecruiters.com/Konecranes/744000167688399-industrial-site-technician-middletown-oh) | Middletown, OH, us | $22 to $48/hour | 2026-12-18 | FY2026 H-1B LCAs (1) |
+| Konica Minolta Sensing Americas | [Service Technician Trainee](https://apply.workable.com/j/1AC4E62C31) | Ramsey, New Jersey, United States |  | 2026-12-18 |  |
+| Liaison Technology Group | [Home Integration Technician – Entry Level](https://liaisonhomes.bamboohr.com/careers/89) | Nashville, Tennessee, United States | $16 to $20/hour | 2026-12-18 |  |
+| Loma Linda University Health | [Housekeeping Technician 1](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18654) | Loma Linda, CA, United States |  | 2026-12-18 |  |
+| Louis Dreyfus Company | [Grader / Scale Operator](https://jobs.smartrecruiters.com/LouisDreyfusCompany/744000167708510-grader-scale-operator) | Upper Sandusky, OH, us |  | 2026-12-18 | FY2026 H-1B LCAs (9) |
+| Luv Bridal | [Retail Bridal Stylist](https://luvbridal.bamboohr.com/careers/260) | Rancho Cucamonga, California, United States |  | 2026-12-18 |  |
+| Luv Bridal | [Retail Bridal Stylist](https://luvbridal.bamboohr.com/careers/261) | Houston, Texas, United States |  | 2026-12-18 |  |
+| Morris Group Site | [Assembler](https://mpsystems.teamtailor.com/jobs/8905374-assembler) | Enfield, United States | $20 to $25/hour | 2026-12-18 |  |
+| Morris Group Site | [Material Handler - Entry Level](https://mpsystems.teamtailor.com/jobs/8905336-material-handler-entry-level) | Enfield, United States | $18 to $21/hour | 2026-12-18 |  |
+| MP Systems | [Assembler](https://mpsystems.teamtailor.com/jobs/8905374-assembler) | Enfield, United States | $20 to $25/hour | 2026-12-18 |  |
+| MP Systems | [Material Handler - Entry Level](https://mpsystems.teamtailor.com/jobs/8905336-material-handler-entry-level) | Enfield, United States | $18 to $21/hour | 2026-12-18 |  |
+| Nordic Naturals | [Encapsulation Machine Operator](https://job-boards.greenhouse.io/nordicnaturals/jobs/4559245009) | Vista, CA |  | 2026-12-18 |  |
+| Northwestern Memorial Healthcare | [Housekeeper Part time Second shift](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167719016-housekeeper-part-time-second-shift) | Winfield, IL, us |  | 2026-12-18 | FY2026 H-1B LCAs (69) |
+| NOV | [CNC Machinist](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/46132) | Prudhoe Bay, AK, United States |  | 2026-12-18 |  |
+| Oetiker | [Production Support - Material Handler (2nd Shift - Evenings)](https://jobs.smartrecruiters.com/Oetiker/744000167686719-production-support-material-handler-2nd-shift-evenings-) | 4437 Walden Ave, Lancaster, NY, us | $40,000 to $44,000 | 2026-12-18 |  |
+| Parachute Home | [Soho Full Time Keyholder](https://job-boards.greenhouse.io/parachutehome/jobs/8991661002) | New York, New York | $22 to $24/hour | 2026-12-18 |  |
+| PS Logistics | [Driver Manager](https://jobs.smartrecruiters.com/PSLogistics/744000167761391-driver-manager) | Savannah, GA, us |  | 2026-12-18 |  |
+| Riot Platforms, Inc. | [Miner Maintenance Technician I](https://ats.rippling.com/riot-platforms-careers/jobs/e6f9be89-3973-45fe-a884-1319bd04207a) | Rockdale, TX |  | 2026-12-18 |  |
+| Silverado | [Full Time Cook (AM)](https://job-boards.greenhouse.io/silverado/jobs/5330390007) | Houston, Texas | $17 to $18/hour | 2026-12-18 |  |
+| Small Potato Trucking | [TD: Local CDL-A Step Deck Driver – $25–$28/Hour](https://small-potato-trucking.breezy.hr/p/164711651265-td-local-cdl-a-step-deck-driver-25-28-hour) | Lafayette, IN | $70,000 to $90,000 | 2026-12-18 |  |
+| SpaceX | [Combo Welder, Travel](https://boards.greenhouse.io/spacex/jobs/8992031002?gh_jid=8992031002) | Cape Canaveral, FL |  | 2026-12-18 | US citizens/persons only |
+| SpaceX | [Sheet Metal Technician (Starship Mechanisms)](https://boards.greenhouse.io/spacex/jobs/8991835002?gh_jid=8991835002) | Hawthorne, CA | $23 to $38/hour | 2026-12-18 | US citizens/persons only |
+| Spectrum Retirement Communities, LLC | [Housekeeper - Part-Time](https://jobs.smartrecruiters.com/SpectrumRetirementCommunities/3743990017511535-housekeeper-part-time) | Fort Collins, CO, us |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
+| Springfield Prep Charter School | [Part-Time Evening Custodian- Immediate Opening](https://boards.greenhouse.io/springfieldprep/jobs/8237694003?gh_jid=8237694003) | Springfield, Massachusetts, United States | $18.18/hour | 2026-12-18 |  |
+| Surgery Partners | [Endoscopy Tech - Alaska Digestive Center](https://job-boards.greenhouse.io/surgerypartners/jobs/4559030009) | Anchorage, Alaska, United States |  | 2026-12-18 |  |
+| Symbotic | [Cell Operator](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Las-Vegas-NV/Cell-Operator_R8805) | USA Las Vegas, NV | $24 to $26/hour | 2026-12-18 | FY2026 H-1B LCAs (63) |
+| VSC Fire & Security | [Fire Alarm Installation - Service Technician](https://job-boards.greenhouse.io/vscfiresecurityinc/jobs/5513950008) | Raleigh, North Carolina, United States | $26 to $36/hour | 2026-12-18 |  |
+| WM (Waste Management) | [Heavy Equipment Operator Landfill](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355925) | Okeechobee, FL, United States | $19/hour | 2026-12-18 |  |
+| WM (Waste Management) | [CDL Truck Driver, Home Daily, 401K, PTO](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356885) | Fond du Lac, WI, United States | $22 to $31/hour | 2026-12-18 |  |
+| WM (Waste Management) | [CDL Roll-Off Truck Driver (Manual Transmission)](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357353) | Fort Edward, NY, United States | $22.50 to $26.33/hour | 2026-12-18 |  |
+| WM (Waste Management) | [CDL Truck Driver - $2,500 Sign - On Bonus](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357365) | Whitestown, IN, United States |  | 2026-12-18 |  |
+| WM (Waste Management) | [CDL Truck Driver - Home Daily, 401K, PTO](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357370) | Duluth, MN, United States | $22 to $31/hour | 2026-12-18 |  |
+| Yellowstone Local | [Plumbing Service Technician](https://jobs.yellowstonelocal.com/o/plumbing-service-technician-24568235012367) | Tucson, AZ, US | $75,000 to $100,000 | 2026-12-18 |  |
+| Zachry Group | [Janitor I](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16924) | Gregory, TX, United States |  | 2026-12-18 |  |
+| Carvana | [Entry-Level Lot Attendant Post Production](https://www.carvana.com/careers/apply?gh_jid=8384309) | Dallas, TX | $16/hour | 2026-12-18 | FY2026 H-1B LCAs (28), no visa sponsorship |
+| Carvana | [Entry Level Lot Attendant/Detailer (2nd Shift)](https://www.carvana.com/careers/apply?gh_jid=8140277) | Rocklin, CA | $20/hour | 2026-12-18 | FY2026 H-1B LCAs (28), no visa sponsorship |
+| AIS Inc | [Fisheries Technician](https://aisobservers.bamboohr.com/careers/123) | Corpus Christi, Texas, United States |  | 2026-12-18 |  |
+| Keystone Clearwater Solutions | [Diesel Mechanic – Pumps & Equipment](https://keystoneclear.pinpointhq.com/en/postings/494c816e-2e2a-433e-a5c6-11983b57de85) | Triadelphia, West Virginia |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
+| Keystone Clearwater Solutions | [Diesel Mechanic – Pumps & Equipment](https://keystoneclear.pinpointhq.com/en/postings/b8a7189d-d453-4b9a-9774-a510ce5e05d9) | Washington, Pennsylvania |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
+| Keystone Clearwater Solutions | [Diesel Mechanic – Pumps & Equipment](https://keystoneclear.pinpointhq.com/en/postings/f1aff08a-f7b9-4634-8e8c-20ed441b83e4) | Steubenville, Ohio |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
+| Keystone Clearwater Solutions | [Diesel Mechanic – Pumps & Equipment](https://keystoneclear.pinpointhq.com/en/postings/0910c790-2008-45e4-a56d-89b40f8fa8ae) | Moundsville, West Virginia |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
+| Keystone Clearwater Solutions | [Diesel Mechanic – Pumps & Equipment](https://keystoneclear.pinpointhq.com/en/postings/570dd5b1-60d4-4f1c-adb3-fc85afa41c56) | Mansfield, Pennsylvania |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
+| Keystone Clearwater Solutions | [Diesel Mechanic – Pumps & Equipment](https://keystoneclear.pinpointhq.com/en/postings/38b16c05-15f0-4421-a052-8c8b6c197947) | Williamsport, Pennsylvania |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
+| Keystone Clearwater Solutions | [Diesel Mechanic – Pumps & Equipment](https://keystoneclear.pinpointhq.com/en/postings/a3995114-85ed-4219-8ae4-d57fb24d427f) | Cadiz, Ohio |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
+| Keystone Clearwater Solutions | [Diesel Mechanic – Pumps & Equipment](https://keystoneclear.pinpointhq.com/en/postings/e1eeb5c7-5bc8-49a0-9815-cdda7fd370f0) | Elmira, New York |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
+| Keystone Clearwater Solutions | [Diesel Mechanic – Pumps & Equipment](https://keystoneclear.pinpointhq.com/en/postings/039db06f-5435-4fb5-a3fa-8ac6d86de86d) | Towanda, Pennsylvania |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
+| Reliable Safety and Flow Corporation | [Material Handler](https://reliablesfc.pinpointhq.com/en/postings/d8bc80cb-45fb-4855-b84a-ca4c7137aceb) | Liberty, South Carolina |  | 2026-12-18 |  |
 | Atmos Energy | [Service Technician 1](https://atmosenergy.wd108.myworkdayjobs.com/External_Career_Site/job/Mississippi---Grenada/Service-Technician-1_JR14607) | Mississippi - Grenada |  | 2026-12-17 |  |
 | Better Homes and Gardens Real Estate Advantage Realty | [Real Estate Data Entry Operator](https://jobs.smartrecruiters.com/BetterHomesAndGardensRealEstateAdvantageRealty/744000167551830-real-estate-data-entry-operator) | San Antonio, TX, us | $27.81 to $29.97/hour | 2026-12-17 |  |
 | PQ | [Technician I / Furnace Operator](https://jobs.smartrecruiters.com/PQ/744000167584869-technician-i-furnace-operator) | Clarksville, IN, us |  | 2026-12-17 |  |
@@ -46,10 +127,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Marksman Security LLC | [Retail Guard](https://job-boards.greenhouse.io/marksman/jobs/4556179009) | San Luis Obispo, CA | $21/hour | 2026-12-17 |  |
 | Marksman Security LLC | [Retail Guard](https://job-boards.greenhouse.io/marksman/jobs/4556156009) | Fresno, CA | $21/hour | 2026-12-17 |  |
 | Marksman Security LLC | [Retail Guard - Security](https://job-boards.greenhouse.io/marksman/jobs/4556123009) | Palm Desert, CA | $21/hour | 2026-12-17 |  |
-| Marksman Security LLC | [Retail Security Guard](https://job-boards.greenhouse.io/marksman/jobs/4555589009) | Monterey, CA | $22/hour | 2026-12-17 |  |
-| Marksman Security LLC | [Retail Security Guard](https://job-boards.greenhouse.io/marksman/jobs/4556116009) | Santa Barbara, CA | $22/hour | 2026-12-17 |  |
 | Marksman Security LLC | [Retail Security Guard](https://job-boards.greenhouse.io/marksman/jobs/4556136009) | Colorado Springs, CO | $19/hour | 2026-12-17 |  |
 | Marksman Security LLC | [Retail Security Guard](https://job-boards.greenhouse.io/marksman/jobs/4556214009) | Boise, ID | $19/hour | 2026-12-17 |  |
+| Marksman Security LLC | [Retail Security Guard](https://job-boards.greenhouse.io/marksman/jobs/4555589009) | Monterey, CA | $22/hour | 2026-12-17 |  |
+| Marksman Security LLC | [Retail Security Guard](https://job-boards.greenhouse.io/marksman/jobs/4556116009) | Santa Barbara, CA | $22/hour | 2026-12-17 |  |
 | MKS2 Technologies | [Windows Field Deployment Technician](https://www.mks2.com/job/6296312004?gh_jid=6296312004) | Iowa City, IA | $48,000 | 2026-12-17 |  |
 | Morguard | [Apartment Service Technician](https://jobs.smartrecruiters.com/Morguard/744000167458929-apartment-service-technician) | Irving, TX, us | $100/hour | 2026-12-17 |  |
 | Northwestern Memorial Healthcare | [EVS Tech-Housekeeping Full Time Evenings](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167432351-evs-tech-housekeeping-full-time-evenings) | Lake Forest, IL, us |  | 2026-12-17 | FY2026 H-1B LCAs (69) |
@@ -81,6 +162,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | WM (Waste Management) | [Heavy Equipment Operator](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2354766) | Rochester, NH, United States | $24 to $27/hour | 2026-12-17 |  |
 | WM (Waste Management) | [Combo Box Truck Route Driver](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357226) | Madison, WI, United States | $25/hour | 2026-12-17 |  |
 | WM (Waste Management) | [CDL Truck Driver - Residential - $2000 Sign on Bonus](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357235) | Clarksville, TN, United States | $22/hour | 2026-12-17 |  |
+| Yellowstone Local | [Commercial Plumbing Foreman](https://jobs.yellowstonelocal.com/o/commercial-plumbing-foreman-3) | Albany, OR, US | $50 to $60/hour | 2026-12-17 |  |
 | YQN | [Automation Maintenance Technician](https://job-boards.greenhouse.io/yqn/jobs/4556370009) | savannah GA | $20 to $25/hour | 2026-12-17 |  |
 | Zachry Group | [Porter](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16913) | San Antonio, TX, United States |  | 2026-12-17 |  |
 | Bodwe Professional Services, LLC | [Engineering Equipment Operator](https://ats.rippling.com/bodwe-professional-services-group-companies/jobs/3ef662ee-f0bb-414d-9d08-4ee258b8cdec) | Fort Duchesne, UT | $65,000 to $75,000 | 2026-12-17 |  |
@@ -100,7 +182,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Macy's | [Starbucks Barista Trainer, Perimeter Mall - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/REQ_831736) | Atlanta, GA, United States |  | 2026-12-16 |  |
 | WM (Waste Management) | [Small Equipment Operator MRF](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355891) | Azusa, CA, United States | $25/hour | 2026-12-16 |  |
 | WM (Waste Management) | [Small Equipment Operator MRF](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356794) | Orange, CA, United States | $25/hour | 2026-12-16 |  |
-| Worley | [Deskside Support Technician I](https://jobs.worley.com/careers/job/1133917258075) | Lima, Callao Region, PE; Houston, TX, US; Calgary, AB, CA; Baton Rouge |  | 2026-12-16 |  |
 | AECOM | [Archaeology Technician I](https://jobs.smartrecruiters.com/AECOM2/744000167290913-archaeology-technician-i) | Mount Laurel, NJ, us |  | 2026-12-16 | no visa sponsorship, US citizens/persons only |
 | Aspen Skiing Company | [Cook - Limelight Snowmass - Winter](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000167293571-cook-limelight-snowmass-winter) | Snowmass Village, CO, us | $21 to $25/hour | 2026-12-16 | FY2026 H-1B LCAs (1) |
 | Astronics | [Material Handler, 2nd shift (Mon - Thurs 3:00 p.m. to 1:30 a.m.)](https://job-boards.greenhouse.io/astronicscorporation/jobs/4554725009) | Redmond, Washington, United States | $20.12 to $27.22/hour | 2026-12-16 | defense-linked |
@@ -112,12 +193,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BNSF Railway | [Conductor Trainee - Primary Recall - Gallup, NM](https://jobs.bnsf.com/us/en/job/96443) | Gallup, NM, United States | $259.65/hour | 2026-12-16 |  |
 | Boyd Gaming | [Prep III Cook - Neon Fork (SE)-2](https://jobs.smartrecruiters.com/BoydGaming/3743990017470916-prep-iii-cook-neon-fork-se-2) | Las Vegas, us |  | 2026-12-16 |  |
 | Charter Communications | [Maintenance Technician I](https://jobs.spectrum.com/job/ulster-park/maintenance-technician-i/4673/104651123632) | Ulster Park, New York | $24.30 to $44.50/hour | 2026-12-16 | no visa sponsorship |
-| Christus Health | [Sterile Processing Technician - Supply Sterile Proc](https://careers.christushealth.org/opportunity/sterile-processing-technician-supply-sterile-proc-410610) | Longview, TX, US |  | 2026-12-16 | FY2026 H-1B LCAs (40) |
 | CommonSpirit Health (St. Luke's Health) | [Cook Southwest Facility](https://www.commonspirit.careers/job/bakersfield/cook-southwest-facility/35300/103495194880) | BAKERSFIELD, CA |  | 2026-12-16 |  |
 | CommonSpirit Health (St. Luke's Health) | [Cook](https://www.commonspirit.careers/job/lakewood/cook/35300/104651331216) | Lakewood, CO |  | 2026-12-16 |  |
 | CommonSpirit Health (St. Luke's Health) | [Cook](https://www.commonspirit.careers/job/sacramento/cook/35300/104642152048) | SACRAMENTO, CA |  | 2026-12-16 |  |
-| DH Pace | [Automatic Door Technician Trainee](https://job-boards.greenhouse.io/dhpace/jobs/5511414008) | Lake Charles LA |  | 2026-12-16 |  |
 | DH Pace | [Automatic Door Technician Trainee](https://job-boards.greenhouse.io/dhpace/jobs/5511413008) | Lake Charles LA |  | 2026-12-16 |  |
+| DH Pace | [Automatic Door Technician Trainee](https://job-boards.greenhouse.io/dhpace/jobs/5511414008) | Lake Charles LA |  | 2026-12-16 |  |
 | DH Pace | [Commercial Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5511462008) | El Paso TX |  | 2026-12-16 |  |
 | DH Pace | [Entry Door Technician Trainee](https://job-boards.greenhouse.io/dhpace/jobs/5510435008) | Oklahoma City OK |  | 2026-12-16 |  |
 | Eco Outdoor | [Warehouse Junior - USA](https://apply.workable.com/j/93A8B4FAC6) | Pacoima, California, United States |  | 2026-12-16 |  |
@@ -129,19 +209,18 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | GreenSpace Recycling | [Box Truck Driver & Waste Sorter: Waste Remedy Agent Trainee / Tacoma](https://greenspacerecycling.bamboohr.com/careers/191) | Puyallup, Washington, United States | $23 to $26/hour | 2026-12-16 |  |
 | H-E-B | [Maintenance Technician I](https://careers.heb.com/careers-home/jobs/268574) | San Antonio, Texas |  | 2026-12-16 |  |
 | Henry Ford Health | [Certified Sterile Processing Technician](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017465296-certified-sterile-processing-technician) | Novi, MI, us |  | 2026-12-16 |  |
-| Intermex Wire Transfer | [Cajero](https://job-boards.greenhouse.io/intermexwiretransfer/jobs/4735864006) | Chicago, IL |  | 2026-12-16 |  |
 | Intown Golf Club | [Server](https://job-boards.greenhouse.io/intowngolfclub/jobs/5511209008) | Houston, TX | $23.50/hour | 2026-12-16 |  |
 | Konecranes | [Industrial Site Technician - 2nd Shift - South Boston, VA](https://jobs.smartrecruiters.com/Konecranes/744000167253678-industrial-site-technician-2nd-shift-south-boston-va) | South Boston, VA, us | $22 to $48/hour | 2026-12-16 | FY2026 H-1B LCAs (1) |
 | Konecranes | [Industrial Technician - Roanoke, VA](https://jobs.smartrecruiters.com/Konecranes/744000167237209-industrial-technician-roanoke-va) | Roanoke, VA, us | $22 to $48/hour | 2026-12-16 | FY2026 H-1B LCAs (1) |
 | Konecranes | [Port Technician - Chesapeake, VA](https://jobs.smartrecruiters.com/Konecranes/744000167215470-port-technician-chesapeake-va) | Chesapeake, VA, us |  | 2026-12-16 | FY2026 H-1B LCAs (1) |
-| Marksman Security LLC | [Retail Guard](https://job-boards.greenhouse.io/marksman/jobs/4555501009) | Denver, CO | $17.50 to $20/hour | 2026-12-16 |  |
 | Marksman Security LLC | [Retail Guard](https://job-boards.greenhouse.io/marksman/jobs/4555380009) | San Diego, CA | $21/hour | 2026-12-16 |  |
+| Marksman Security LLC | [Retail Guard](https://job-boards.greenhouse.io/marksman/jobs/4555501009) | Denver, CO | $17.50 to $20/hour | 2026-12-16 |  |
 | Marksman Security LLC | [Retail Security Guard](https://job-boards.greenhouse.io/marksman/jobs/4555490009) | Tukwila, WA | $20 to $22/hour | 2026-12-16 |  |
-| Marksman Security LLC | [Retail Security Guard](https://job-boards.greenhouse.io/marksman/jobs/4555351009) | Anaheim, CA | $21 to $23/hour | 2026-12-16 |  |
-| Marksman Security LLC | [Retail Security Guard](https://job-boards.greenhouse.io/marksman/jobs/4555369009) | Rancho Cucamonga, CA | $21 to $23/hour | 2026-12-16 |  |
-| Marksman Security LLC | [Retail Security Guard](https://job-boards.greenhouse.io/marksman/jobs/4555107009) | Culver City, CA | $22/hour | 2026-12-16 |  |
-| Marksman Security LLC | [Retail Security Guard](https://job-boards.greenhouse.io/marksman/jobs/4554979009) | San Jose, California | $25/hour | 2026-12-16 |  |
 | Marksman Security LLC | [Retail Security Guard](https://job-boards.greenhouse.io/marksman/jobs/4555444009) | Reno, NV | $20/hour | 2026-12-16 |  |
+| Marksman Security LLC | [Retail Security Guard](https://job-boards.greenhouse.io/marksman/jobs/4555369009) | Rancho Cucamonga, CA | $21 to $23/hour | 2026-12-16 |  |
+| Marksman Security LLC | [Retail Security Guard](https://job-boards.greenhouse.io/marksman/jobs/4555351009) | Anaheim, CA | $21 to $23/hour | 2026-12-16 |  |
+| Marksman Security LLC | [Retail Security Guard](https://job-boards.greenhouse.io/marksman/jobs/4554979009) | San Jose, California | $25/hour | 2026-12-16 |  |
+| Marksman Security LLC | [Retail Security Guard](https://job-boards.greenhouse.io/marksman/jobs/4555107009) | Culver City, CA | $22/hour | 2026-12-16 |  |
 | Marksman Security LLC | [Security Guard - Retail](https://job-boards.greenhouse.io/marksman/jobs/4554808009) | San Francisco | $25/hour | 2026-12-16 |  |
 | Marksman Security LLC | [Security Guard - Retail](https://job-boards.greenhouse.io/marksman/jobs/4554883009) | Walnut Creek, CA | $21 to $25/hour | 2026-12-16 |  |
 | Miller Transportation Group | [Diesel Mechanic Technician](https://apply.workable.com/j/E6F4D7D860) | Cromwell, Kentucky, United States | $28 to $35/hour | 2026-12-16 |  |
@@ -164,7 +243,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Senior Resource Group, LLC | [Server - Villa Hermosa](https://jobs.smartrecruiters.com/SeniorResourceGroupLLC/744000167290570-server-villa-hermosa) | Tucson, AZ, us |  | 2026-12-16 |  |
 | SGS | [Junior Field Technician- Night Shift](https://jobs.smartrecruiters.com/SGS/744000167253191-junior-field-technician-night-shift-) | Portland, OR, us |  | 2026-12-16 |  |
 | Siemens | [Lighting Panel Material Handler](https://jobs.siemens.com/en_US/externaljobs/JobDetail/533073) | Spartanburg, South Carolina, United States of America | $26.50/hour | 2026-12-16 | FY2026 H-1B LCAs (68) |
-| Silverado | [Part Cook (PM)](https://job-boards.greenhouse.io/silverado/jobs/5328076007) | Alhambra, California | $18 to $20/hour | 2026-12-16 |  |
 | Small Potato Trucking | [CR: TARGET CDL-A Local Driver – Preloaded No-Touch Freight](https://small-potato-trucking.breezy.hr/p/dbb62d4c8449-cr-target-cdl-a-local-driver-preloaded-no-touch-freight) | Waynesboro, VA | $79,170 to $94,663 | 2026-12-16 |  |
 | Spectrum Retirement Communities, LLC | [Housekeeper - Part-Time](https://jobs.smartrecruiters.com/SpectrumRetirementCommunities/3743990017462476-housekeeper-part-time) | Mesa, AZ, us |  | 2026-12-16 | FY2026 H-1B LCAs (1) |
 | Spectrum Retirement Communities, LLC | [Housekeeper](https://jobs.smartrecruiters.com/SpectrumRetirementCommunities/3743990017462376-housekeeper) | Mesa, AZ, us |  | 2026-12-16 | FY2026 H-1B LCAs (1) |
@@ -204,17 +282,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Level99 Entertainment | [Line Cook](https://jobs.lever.co/level99/e92de980-4424-4bb3-a8c3-c3d812d4a481) | Lake Buena Vista, FL 32830 |  | 2026-12-16 |  |
 | Virginia Green | [Lawn Care Technician (Richmond)](https://jobs.lever.co/virginiagreen/ef6aa060-0b4b-4f7f-9783-bf53ab1ff1aa) | Richmond, VA |  | 2026-12-16 |  |
 | Level99 Entertainment | [Line Cook](https://jobs.lever.co/level99/4d6f32e1-3c86-4618-a3ee-1eab98309f31) | Tysons, VA 22102 |  | 2026-12-16 |  |
-| Morris Group Site | [Material Handler - Entry Level](https://mpsystems.teamtailor.com/jobs/8821868-material-handler-entry-level) | Enfield, United States | $18 to $21/hour | 2026-12-16 |  |
-| Morris Group Site | [Assembler](https://mpsystems.teamtailor.com/jobs/8821759-assembler) | Enfield, United States | $20 to $25/hour | 2026-12-16 |  |
-| MP Systems | [Material Handler - Entry Level](https://mpsystems.teamtailor.com/jobs/8821868-material-handler-entry-level) | Enfield, United States | $18 to $21/hour | 2026-12-16 |  |
-| MP Systems | [Assembler](https://mpsystems.teamtailor.com/jobs/8821759-assembler) | Enfield, United States | $20 to $25/hour | 2026-12-16 |  |
-| Rocket EMS | [Assembler](https://job-boards.greenhouse.io/rocketems/jobs/4528652009) | San Jose, CA | $22 to $24/hour | 2026-12-16 | FY2026 H-1B LCAs (3) |
 | Level99 Entertainment | [Installer (Traveling Position)](https://jobs.lever.co/level99/bdea9728-81d5-4b18-a6c1-db283b259541) | Greater Boston, MA |  | 2026-12-16 |  |
 | Level99 Entertainment | [Line Cook](https://jobs.lever.co/level99/e30e2533-a6c5-4960-afc6-7e550a8b549c) | West Hartford, CT 06110 |  | 2026-12-16 |  |
 | Level99 Entertainment | [Prep Cook](https://jobs.lever.co/level99/d8bc3e80-f265-46a6-a4ee-453a2411d3d2) | West Hartford, CT 06110 |  | 2026-12-16 |  |
 | Astronics | [Repair Station Test Technician](https://job-boards.greenhouse.io/astronicscorporation/jobs/4511031009) | Redmond, Washington, United States | $24.52 to $36.79/hour | 2026-12-16 | defense-linked |
 | Culligan Quench | [Refurbishment Technician I](https://jobs.lever.co/quenchwater/3def013f-0c15-4e64-9bde-71a673cc92ef) | Grapevine, TX |  | 2026-12-16 |  |
-| Level99 Entertainment | [Venue Technician - Themed Entertainment Opening Team!](https://jobs.lever.co/level99/c7556bc8-1b0e-492e-bc8a-81d1527e832a) | Paramus, NJ 07652 |  | 2026-12-16 |  |
 | Castelion Corporation | [EHS Technician](https://job-boards.greenhouse.io/castelioncorporation/jobs/4469603009) | Torrance, CA |  | 2026-12-16 | defense-linked, US citizens/persons only |
 | Surgery Partners | [Certified Surgical Tech -PRN- Methodist Keller ASC](https://job-boards.greenhouse.io/surgerypartners/jobs/4465040009) | Keller, Texas, United States |  | 2026-12-16 |  |
 | EQT Corporation | [Plant Operator I/II/III](https://job-boards.greenhouse.io/eqtcorporation/jobs/5454101008) | Glen Easton, WV |  | 2026-12-16 |  |
@@ -223,11 +295,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bickham Services Unlimited, LLC | [IT Service Desk Technician](https://bickhamservices.bamboohr.com/careers/309) | Houston, Texas, United States |  | 2026-12-16 |  |
 | Bender Companies | [Apartment Maintenance Technician- Battle Creek](https://ats.rippling.com/bender-companies/jobs/adc8cb69-8143-4edf-b828-5428229d225b) | Battle Creek, MI | $22 to $24/hour | 2026-12-16 |  |
 | Virginia Green | [Equipment Technician (Richmond)](https://jobs.lever.co/virginiagreen/1e1f66e5-c837-4899-b8ac-f7fd143e68cd) | Richmond, VA |  | 2026-12-16 |  |
-| Compass Health Network | [Behavioral Technician (overnights)](https://compasshealthnetwork.pinpointhq.com/en/postings/686d1b72-1e2c-44e7-9d68-d8f9bfca4934) | El Dorado Springs, Missouri |  | 2026-12-16 |  |
+| Compass Health Network | [Behavioral Technician (Overnights)](https://compasshealthnetwork.pinpointhq.com/en/postings/686d1b72-1e2c-44e7-9d68-d8f9bfca4934) | El Dorado Springs, Missouri |  | 2026-12-16 |  |
 | Lubrizol | [Chemical Operator Development Program](https://jobs.lubrizol.com/job/Painesville-Township-Chemical-Operator-Development-Program-OH-44077-1234/1458947500/) | Painesville Township, OH, US |  | 2026-12-16 |  |
 | Princess Cruises | [Rooms Division Attendant](https://princesscruises.pinpointhq.com/en/postings/d739b1cd-1603-4e05-8bb6-13dc721e1931) | New York, New York |  | 2026-12-16 |  |
 | BNSF Railway | [Conductor Trainee-Alliance, TX](https://jobs.bnsf.com/us/en/job/95946) | Alliance, TX, United States | $259.65/hour | 2026-12-15 |  |
-| Cirque du Soleil Entertainment Group | [On-Call Props Technician – Michael Jackson ONE](https://jobs.lever.co/cirquedusoleil/903656a5-14f2-4620-8513-130bdb9f69e4) | Las Vegas, NV |  | 2026-12-15 |  |
+| Cirque du Soleil Entertainment Group | [On-Call Props Technician – Michael Jackson ONE](https://jobs.lever.co/cirquedusoleil/903656a5-14f2-4620-8513-130bdb9f69e4) | Las Vegas, Nevada, États-Unis / Las Vegas, Nevada, United States |  | 2026-12-15 |  |
 | Microsoft | [Data Center Technician](https://apply.careers.microsoft.com/careers/job/1970393557073070) | Cheyenne, WY, US | $23.65 to $40.91/hour | 2026-12-15 | FY2026 H-1B LCAs (6,067), no visa sponsorship |
 | Pattern Energy | [Wind Technician - Broadview](https://careers-patternenergy.icims.com/jobs/3934/wind-technician---broadview/job) | Texico, NM | $27.88/hour | 2026-12-15 | no visa sponsorship |
 | WM (Waste Management) | [Small Equipment Operator MRF](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356579) | Orange, CA, United States | $25/hour | 2026-12-15 |  |
@@ -246,8 +318,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CommonSpirit Health (St. Luke's Health) | [Cook](https://www.commonspirit.careers/job/livingston/cook/35300/104609371168) | LIVINGSTON, TX |  | 2026-12-15 |  |
 | CommonSpirit Health (St. Luke's Health) | [Cook](https://www.commonspirit.careers/job/lufkin/cook/35300/104609370704) | LUFKIN, TX |  | 2026-12-15 |  |
 | CommonSpirit Health (St. Luke's Health) | [Cook](https://www.commonspirit.careers/job/lufkin/cook/35300/104609370848) | LUFKIN, TX |  | 2026-12-15 |  |
-| CompTech Computer Technologies | [Computer Operator](https://job-boards.greenhouse.io/comptechcomputertechnologies/jobs/5509926008) | Houston, TX |  | 2026-12-15 |  |
 | CompTech Computer Technologies | [Computer Operator](https://job-boards.greenhouse.io/comptechcomputertechnologies/jobs/5509952008) | Philadelphia |  | 2026-12-15 |  |
+| CompTech Computer Technologies | [Computer Operator](https://job-boards.greenhouse.io/comptechcomputertechnologies/jobs/5509926008) | Houston, TX |  | 2026-12-15 |  |
 | Constellation Energy | [Radiation Protection Technician Trainee](https://jobs.constellationenergy.com/careers-home/jobs/146652) | Lusby, Maryland | $43.71/hour | 2026-12-15 |  |
 | Constellation Energy | [Mechanic Trainee](https://jobs.constellationenergy.com/careers-home/jobs/147011) | Ontario, New York | $43.71/hour | 2026-12-15 |  |
 | Continental | [BestDrive Service Technician](https://jobs.smartrecruiters.com/Continental/744000167013979-bestdrive-service-technician) | Morton, IL, us |  | 2026-12-15 | no visa sponsorship |
@@ -293,7 +365,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | WM (Waste Management) | [CDL Residential Driver](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357095) | Rio Rancho, NM, United States |  | 2026-12-15 |  |
 | Zachry Group | [Janitor I](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16847) | Luling, LA, United States |  | 2026-12-15 |  |
 | Armstrong Fluid Technology | [Material Handler (forklift experience required)](https://armstrongfluidtechnology.bamboohr.com/careers/1154) | North Tonawanda, New York, United States | $22 to $26/hour | 2026-12-15 | no visa sponsorship |
-| Distro | [Housekeeping Attendant](https://jobs.lever.co/distro/65fff71c-8e27-4d10-a7ed-be51dd415eed) | New York, New York | $20 to $25/hour | 2026-12-15 |  |
 | First Meridian Services | [Line Cook at Osteria Marco](https://ats.rippling.com/first-meridian-services/jobs/67b83ebd-01e5-495f-99ef-04a00bbd46f0) | Denver, CO | $22 to $24/hour | 2026-12-15 |  |
 | SpaceX | [Porter](https://boards.greenhouse.io/spacex/jobs/8947942002?gh_jid=8947942002) | Hawthorne, CA | $21.50/hour | 2026-12-15 | US citizens/persons only |
 | AppDirect | [Warehouse Technician](https://job-boards.greenhouse.io/appdirect/jobs/8902878002) | Salt Lake City, Utah |  | 2026-12-15 | FY2026 H-1B LCAs (3) |
@@ -321,7 +392,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | University Health (San Antonio) | [Cook](https://careers.universityhealth.com/job/san-antonio/cook/43277/104492967056) | San Antonio, TX |  | 2026-12-13 |  |
 | University Health (San Antonio) | [Cook](https://careers.universityhealth.com/job/san-antonio/cook/43277/104492967072) | San Antonio, TX |  | 2026-12-13 |  |
 | University Health (San Antonio) | [Cook](https://careers.universityhealth.com/job/san-antonio/cook/43277/104492967104) | San Antonio, TX |  | 2026-12-13 |  |
-| University Health (San Antonio) | [Instrument Technician](https://careers.universityhealth.com/job/san-antonio/instrument-technician/43277/104474865808) | San Antonio, TX |  | 2026-12-13 |  |
 | Olsson | [Design Technician - Site Design](https://job-boards.greenhouse.io/olsson/jobs/5447037008) | North Kansas City, MO; Overland Park, KS |  | 2026-12-13 | FY2026 H-1B LCAs (11) |
 | AccorHotel | [Host/Cashier, On-call - AM Shifts Only](https://jobs.smartrecruiters.com/AccorHotel/744000166780689-host-cashier-on-call-am-shifts-only) | Honolulu, HI, us | $27.82 to $34.78/hour | 2026-12-12 |  |
 | Better Homes and Gardens Real Estate Advantage Realty | [Real Estate Data Entry Operator](https://jobs.smartrecruiters.com/BetterHomesAndGardensRealEstateAdvantageRealty/744000166778809-real-estate-data-entry-operator) | San Antonio, TX, us | $27.81 to $29.97/hour | 2026-12-12 |  |
@@ -351,13 +421,13 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | DH Pace | [Door Installer and Service Technician](https://job-boards.greenhouse.io/dhpace/jobs/5509238008) | Nashville TN |  | 2026-12-12 |  |
 | DH Pace | [Entry Door/Automatics Installer - Experienced or Trainee](https://job-boards.greenhouse.io/dhpace/jobs/5509239008) | Nashville TN |  | 2026-12-12 |  |
 | DH Pace | [Entry Door/Automatics Service Technicians - Experienced or Trainee](https://job-boards.greenhouse.io/dhpace/jobs/5509242008) | Nashville TN |  | 2026-12-12 |  |
-| DH Pace | [Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5509267008) | Columbia MO |  | 2026-12-12 |  |
-| DH Pace | [Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5509257008) | Wichita KS |  | 2026-12-12 |  |
-| DH Pace | [Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5509254008) | Oklahoma City OK |  | 2026-12-12 |  |
 | DH Pace | [Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5509250008) | Little Rock AR |  | 2026-12-12 |  |
 | DH Pace | [Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5509248008) | Olathe KS |  | 2026-12-12 |  |
-| DH Pace | [Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5509244008) | Topeka KS |  | 2026-12-12 |  |
+| DH Pace | [Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5509257008) | Wichita KS |  | 2026-12-12 |  |
+| DH Pace | [Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5509254008) | Oklahoma City OK |  | 2026-12-12 |  |
 | DH Pace | [Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5509263008) | Fayetteville AR |  | 2026-12-12 |  |
+| DH Pace | [Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5509267008) | Columbia MO |  | 2026-12-12 |  |
+| DH Pace | [Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5509244008) | Topeka KS |  | 2026-12-12 |  |
 | DH Pace | [Entry Door Technician](https://job-boards.greenhouse.io/dhpace/jobs/5509264008) | Madison AL |  | 2026-12-12 |  |
 | DH Pace | [Entry Door Technician Trainee](https://job-boards.greenhouse.io/dhpace/jobs/5509270008) | Tulsa OK |  | 2026-12-12 |  |
 | DH Pace | [Residential Door Installer - Experienced or Trainee](https://job-boards.greenhouse.io/dhpace/jobs/5509287008) | Madison AL |  | 2026-12-12 |  |
@@ -384,7 +454,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Habitat Health | [Personal Care Attendant, Per Diem](https://job-boards.greenhouse.io/habitathealth/jobs/5509231008) | Compton, CA | $22 to $26/hour | 2026-12-12 |  |
 | HandCraft Services | [CDL Class A Driver - Home Daily](https://handcraftlinen.bamboohr.com/careers/937) | Richmond, Virginia, United States |  | 2026-12-12 |  |
 | Harris Health | [Food Service Cashier](https://jobs.harrishealth.org/food-service-cashier/job/0F5AF20064BE67F191AE2E053339631C) | Houston, TX, US |  | 2026-12-12 |  |
-| Hire Go | [Entry Level MIG Welder](https://hirego1.bamboohr.com/careers/6534) | Mustang, Oklahoma, United States |  | 2026-12-12 |  |
 | Hire Resolve.com | [Assembler - Entry Level](https://apply.workable.com/j/9B28CC927A) | Michigan City, Indiana, United States |  | 2026-12-12 |  |
 | ICF | [On-Call Archaeological Field Technician (North Carolina)](https://careers.icf.com/us/en/job/R2604094) | Raleigh, North Carolina, United States of America | $41,623 to $77,835 | 2026-12-12 | no visa sponsorship |
 | Jack Link's Protein Snacks | [Packaging Systems Operator](https://jobs.smartrecruiters.com/JackLinksProteinSnacks/744000166745179-packaging-systems-operator) | Minong, WI, us | $22 to $25/hour | 2026-12-12 |  |
@@ -419,9 +488,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Sika AG | [Shipping Operator](https://jobs.smartrecruiters.com/SikaAG/744000166742629-shipping-operator) | Fontana, CA, us |  | 2026-12-12 |  |
 | Small Potato Trucking | [SW: CDL-A WALMART Night Driver – Every-Other-Day Layovers](https://small-potato-trucking.breezy.hr/p/44d05c2d7a91-sw-cdl-a-walmart-night-driver-every-other-day-layovers) | Cocoa, FL | $10/hour | 2026-12-12 |  |
 | Stanford Medicine Children's Health | [Relief Food Service Worker](https://jobs.smartrecruiters.com/StanfordMedicineChildrensHealth/3743990017412156-relief-food-service-worker) | PALO ALTO, CA, us | $32.83 to $36.71/hour | 2026-12-12 |  |
-| TCI Transportation | [Fleet Diesel Mechanic- Level 1 [505]](https://tcitransportation.teamtailor.com/jobs/8875123-fleet-diesel-mechanic-level-1-505) | Fontana, United States | $25 to $29/hour | 2026-12-12 |  |
 | The City of Belton | [Utility Technician I to III](https://beltoncity.bamboohr.com/careers/219) | Belton, Texas, United States | $20 to $22/hour | 2026-12-12 |  |
 | The Scion Group | [Maintenance Technician](https://job-boards.greenhouse.io/thesciongroupllc/jobs/8983930002) | Lark Tuscaloosa, Tuscaloosa, Alabama, United States |  | 2026-12-12 | no visa sponsorship |
+| Uft | [Warehouse Team Member](https://jobs.lever.co/uft/3b571e9e-3294-46e6-a7a0-eb0ded773bc4) | Ocala, FL |  | 2026-12-12 |  |
 | UnitedHealth Group | [Electroencephalogram Technician](https://careers.unitedhealthgroup.com/job/lake-carmel/electroencephalogram-technician/34088/104482210784) | Carmel, New York | $29.91 to $44.86/hour | 2026-12-12 |  |
 | UTRGV | [BUILDING ATTENDANT II - NIGHT](https://careers.utrgv.edu/postings/53381) | Edinburg, Texas |  | 2026-12-12 |  |
 | UTRGV | [BUILDING ATTENDANT II - DAY](https://careers.utrgv.edu/postings/53383) | Edinburg, Texas |  | 2026-12-12 |  |
@@ -465,7 +534,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BNSF Railway | [Conductor Trainee- Enid, OK](https://jobs.bnsf.com/us/en/job/96396) | Enid, OK, United States | $259.65/hour | 2026-12-11 |  |
 | BNSF Railway | [Conductor Trainee - Glasgow, MT](https://jobs.bnsf.com/us/en/job/96395) | Glasgow, MT, United States | $259.65/hour | 2026-12-11 |  |
 | Boyd Gaming | [Woodfire Grille Line Cook-$2,500 Sign On Bonus](https://jobs.smartrecruiters.com/BoydGaming/3743990017369466-woodfire-grille-line-cook-2-500-sign-on-bonus) | Dubuque, us |  | 2026-12-11 |  |
-| Children's Health (Dallas) | [End User Support Technician I](https://jobsearch.childrens.com/us/en/job/34234) | Plano, TX, US |  | 2026-12-11 |  |
 | Cigna | [Counting Cell Maintenance Technician - Express Scripts - Onsite](https://jobs.thecignagroup.com/us/en/job/26015069) | Florence, New Jersey, United States of America |  | 2026-12-11 |  |
 | City of Jeffersonville | [CDL Driver](https://cityofjeff.bamboohr.com/careers/136) | Jeffersonville, Indiana, United States |  | 2026-12-11 |  |
 | Cogent Talent Solutions | [Concrete Operator - CDL A](https://jobs.lever.co/cogentanalytics/2a01c7cf-ecf0-4a6c-9ad5-e1f33cda2679) | Apex, NC |  | 2026-12-11 |  |
@@ -479,8 +547,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | DH Pace | [Commercial & Entry Door Technicians - El Paso (Indeed Hiring Event)](https://job-boards.greenhouse.io/dhpace/jobs/5507104008) | El Paso TX |  | 2026-12-11 |  |
 | Epic4 Specialty Partners | [Entry-Level Orthodontic Technician (Training Provided)](https://jobs.smartrecruiters.com/Epic4SpecialtyPartners/3743990017384681-entry-level-orthodontic-technician-training-provided-) | Lone Tree, CO, us |  | 2026-12-11 |  |
 | Eurofins | [Sample Storage Support Technician (Sample Runner) - 2nd Shift](https://jobs.smartrecruiters.com/Eurofins/744000166504057-sample-storage-support-technician-sample-runner-2nd-shift-) | Lancaster, PA, us |  | 2026-12-11 |  |
-| Eye Care Partners | [Ophthalmic Technician - Willing to Train!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8981461002) | Maryville, IL | $19/hour | 2026-12-11 |  |
 | Eye Care Partners | [Ophthalmic Technician - Willing to Train!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8981467002) | Godfrey, IL | $19/hour | 2026-12-11 |  |
+| Eye Care Partners | [Ophthalmic Technician - Willing to Train!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8981461002) | Maryville, IL | $19/hour | 2026-12-11 |  |
 | Intuitive Surgical | [Assembly Technician 1](https://jobs.smartrecruiters.com/Intuitive/744000166543949-assembly-technician-1) | Peachtree Corners, GA, us |  | 2026-12-11 | FY2026 H-1B LCAs (19) |
 | Langan Engineering & Environmental Services | [On Call Archaeological/Cultural Resource Technician](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4546173009) | Bethlehem, Pennsylvania, United States; Cincinnati, Ohio, United State | $22 to $35/hour | 2026-12-11 |  |
 | M9 Solutions | [Applications Tester](https://job-boards.greenhouse.io/m9solutions/jobs/5323159007) | Washington, DC - Public Trust clearance required (hybrid) | $125,000 to $160,000 | 2026-12-11 | US citizens/persons only, clearance |
@@ -537,7 +605,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BNSF Railway | [Conductor Trainee - Primary Recall-Los Angeles](https://jobs.bnsf.com/us/en/job/95328) | Los Angeles, CA, United States | $259.65/hour | 2026-12-10 |  |
 | BNSF Railway | [Conductor Trainee - Primary Recall (3 years) Gillette, Wyoming](https://jobs.bnsf.com/us/en/job/95992) | Gillette, WY, United States | $259.65/hour | 2026-12-10 |  |
 | Carvana | [Security Guard - ADESA York](https://www.carvana.com/careers/apply?gh_jid=8470803) | York, PA | $17 to $18/hour | 2026-12-10 | FY2026 H-1B LCAs (28), no visa sponsorship |
-| Children's Health (Dallas) | [Dietetic Cashier](https://jobsearch.childrens.com/us/en/job/34226) | Dallas, TX, US |  | 2026-12-10 |  |
 | CommonSpirit Health (St. Luke's Health) | [Barista](https://www.commonspirit.careers/job/chandler/barista/35300/104404707648) | CHANDLER, AZ |  | 2026-12-10 |  |
 | CommonSpirit Health (St. Luke's Health) | [Barista](https://www.commonspirit.careers/job/little-rock/barista/35300/104396879824) | LITTLE ROCK, AR |  | 2026-12-10 |  |
 | CommonSpirit Health (St. Luke's Health) | [Barista](https://www.commonspirit.careers/job/little-rock/barista/35300/104396879920) | LITTLE ROCK, AR |  | 2026-12-10 |  |
@@ -689,70 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Asbury Communities | [Security Guard](https://jobs.smartrecruiters.com/AsburyCommunities/744000165827370-security-guard) | Gaithersburg, MD, us |  | 2026-12-08 |  |
 | Athletics - Business Operations | [Technology Support Technician](https://job-boards.greenhouse.io/athleticsbusinessops/jobs/8975332002) | Las Vegas, Nevada, United States |  | 2026-12-08 |  |
 | Avery Dennison | [Machine Operator - $500 Sign-On Bonus](https://jobs.smartrecruiters.com/AveryDennison/744000165746535-machine-operator-500-sign-on-bonus) | Lewis Center, OH, us |  | 2026-12-08 | FY2026 H-1B LCAs (16) |
-| Ball Body Shop | [Entry Level - Auto Body Technician](https://ats.rippling.com/ball-body-shop/jobs/34e50de7-d523-4c8a-9b41-55865720c340) | Middleton, WI | $20 to $24/hour | 2026-12-08 |  |
-| BNSF Railway | [Conductor Trainee - Primary Recall - El Paso, TX](https://jobs.bnsf.com/us/en/job/96354) | El Paso, TX, United States | $259.65/hour | 2026-12-08 |  |
-| BNSF Railway | [Conductor Trainee - Primary Recall - Winslow, AZ](https://jobs.bnsf.com/us/en/job/96353) | Winslow, AZ, United States | $259.65/hour | 2026-12-08 |  |
-| BNSF Railway | [Conductor Trainee - Galesburg, IL](https://jobs.bnsf.com/us/en/job/95909) | Galesburg, IL, United States | $259.65/hour | 2026-12-08 |  |
-| BNSF Railway | [Conductor Trainee - Primary Recall - Barstow, CA](https://jobs.bnsf.com/us/en/job/95558) | Barstow, CA, United States | $259.65/hour | 2026-12-08 |  |
-| BNSF Railway | [Conductor Trainee - Primary Recall-Bakersfield](https://jobs.bnsf.com/us/en/job/95556) | Bakersfield, CA, United States | $259.65/hour | 2026-12-08 |  |
-| BNSF Railway | [Conductor Trainee - Primary Recall-Stockton CA](https://jobs.bnsf.com/us/en/job/96357) | Stockton, CA, United States | $259.65/hour | 2026-12-08 |  |
-| BNSF Railway | [Conductor Trainee - Primary Recall - Richmond, CA](https://jobs.bnsf.com/us/en/job/95327) | Richmond, CA, United States | $259.65/hour | 2026-12-08 |  |
-| C3 Trucking | [CDL A Local Drivers--Home Daily](https://c3-trucking.breezy.hr/p/078d23c25f2d-cdl-a-local-drivers-home-daily) | Ontario, CA |  | 2026-12-08 |  |
-| C3 Trucking | [Class A Home Daily Dedicated Drivers](https://c3-trucking.breezy.hr/p/929d44b2e502-class-a-home-daily-dedicated-drivers) | Ontario, CA |  | 2026-12-08 |  |
-| C3 Trucking | [Class A Home Daily Dedicated Drivers](https://c3-trucking.breezy.hr/p/7da2a4c358b0-class-a-home-daily-dedicated-drivers) | Inland Empire, CA |  | 2026-12-08 |  |
-| Carlisle | [Quality Control Technician I 2nd Shift - ISO - CCM](https://jobs.smartrecruiters.com/Carlisle/3743990017273206-quality-control-technician-i-2nd-shift-iso-ccm) | Terrell, Texas, us |  | 2026-12-08 | FY2026 H-1B LCAs (1) |
-| Carvana | [Alloy Wheel Repair Technician (2nd Shift)](https://www.carvana.com/careers/apply?gh_jid=8458328) | Concord, NC |  | 2026-12-08 | FY2026 H-1B LCAs (28), no visa sponsorship |
-| Carvana | [Rim Repair Technician (2nd Shift) - Tracy, CA](https://www.carvana.com/careers/apply?gh_jid=8458607) | Tracy, CA |  | 2026-12-08 | FY2026 H-1B LCAs (28), no visa sponsorship |
-| Charlie's Produce | [Class A Driver](https://jobs.smartrecruiters.com/CharliesProduce1/3743990017290866-class-a-driver-) | Spokane, WA, us |  | 2026-12-08 |  |
-| CommonSpirit Health (St. Luke's Health) | [Cook](https://www.commonspirit.careers/job/las-vegas/cook/35300/98136777200) | LAS VEGAS, NV |  | 2026-12-08 |  |
-| CommonSpirit Health (St. Luke's Health) | [Barista](https://www.commonspirit.careers/job/lexington/barista/35300/104303971808) | LEXINGTON, KY |  | 2026-12-08 |  |
-| CommonSpirit Health (St. Luke's Health) | [Surgical Technician](https://www.commonspirit.careers/job/prescott/surgical-technician/35300/104312691056) | PRESCOTT, AZ |  | 2026-12-08 |  |
-| CommonSpirit Health (St. Luke's Health) | [Housekeeper](https://www.commonspirit.careers/job/santa-cruz/housekeeper/35300/104303831120) | SANTA CRUZ, CA |  | 2026-12-08 |  |
-| ConvenientMD | [Limited X-ray Machine Operator (LXMO) - Urgent Care](https://job-boards.greenhouse.io/convenientmd/jobs/5473386008) | Worcester, Massachusetts, United States | $17.14 to $26.99/hour | 2026-12-08 |  |
-| Cortland | [Maintenance Technician - Cortland Grand River](https://job-boards.greenhouse.io/cortland/jobs/4538524009) | Colorado Springs, CO | $20 to $25/hour | 2026-12-08 |  |
-| Cottonwood Residential | [Part-Time Groundskeeper at Cottonwood Reserve Apartments](https://job-boards.greenhouse.io/cottonwoodresidential/jobs/6282519004) | North Carolina - Charlotte |  | 2026-12-08 |  |
-| Curaleaf | [Production Technician](https://job-boards.greenhouse.io/curaleaf/jobs/8974148002) | Simsbury, CT | $18 to $18.50/hour | 2026-12-08 |  |
-| Eye Care Partners | [Ophthalmic Technician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8974410002) | Muskegon, MI |  | 2026-12-08 |  |
-| Eye Care Partners | [Ophthalmic Technician - Willing to Train!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8974731002) | Somerset, KY |  | 2026-12-08 |  |
-| Flagship Pioneering, Inc. | [Field Technician](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8973414002?gh_jid=8973414002) | Louisville, CO USA | $61,000 to $77,100 | 2026-12-08 | FY2026 H-1B LCAs (4) |
-| Flagship Pioneering, Inc. | [UAS Pilot and Field Technician](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8973418002?gh_jid=8973418002) | Louisville, CO USA | $62,000 to $92,500 | 2026-12-08 | FY2026 H-1B LCAs (4) |
-| Halliburton | [Service Operator I-II - Service Specialist - Frac/Acid](https://careers.halliburton.com/job/williston/service-operator-i-ii-service-specialist-frac-acid/543/104304892400) | Williston, ND | $22 to $45/hour | 2026-12-08 |  |
-| Harris Health | [Cardiac Monitor Technician I-Full Time-Days-LBJ](https://jobs.harrishealth.org/cardiac-monitor-technician-i-full-time-days-lbj/job/13BC96E91CF21062D1BFE79337844405) | Houston, TX, US |  | 2026-12-08 |  |
-| Konecranes | [Industrial Crane Technician - Lafayette, Indiana](https://jobs.smartrecruiters.com/Konecranes/744000165756811-industrial-crane-technician-lafayette-indiana) | Lafayette, IN, us | $22 to $48/hour | 2026-12-08 | FY2026 H-1B LCAs (1) |
-| Lincoln Property Company | [Maintenance Technician](https://job-boards.greenhouse.io/lpc/jobs/5318974007) | Princeton, NJ | $23/hour | 2026-12-08 | no visa sponsorship |
-| Luminis Health | [PACU Technician-Short Stay Unit](https://boards.greenhouse.io/luminishealth/jobs/5492349008?gh_jid=5492349008) | Annapolis, MD | $20.74 to $24.46/hour | 2026-12-08 |  |
-| Macy's | [Starbucks Barista Trainer, Century City - Full Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/95303) | Los Angeles, CA, United States |  | 2026-12-08 |  |
-| Macy's | [Wine Bar Server, San Francisco Union Square - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/95347) | San Francisco, CA, United States |  | 2026-12-08 |  |
-| Misfits Market | [Forklift Operator - Reset Team](https://job-boards.greenhouse.io/misfitsmarket/jobs/7995669003) | Northlake IL | $20/hour | 2026-12-08 | FY2026 H-1B LCAs (1) |
-| Nexcess | [Warehouse Specialist](https://ats.rippling.com/nexcess/jobs/7e1ef737-2f6e-4281-98f4-1b75a5a642d1) | Dallas, TX | $21 to $23/hour | 2026-12-08 |  |
-| NextEra Energy | [Production Technician I](https://jobs.nexteraenergy.com/job/Orlando-Production-Technician-I-FL-32831/1456445100/) | Orlando, FL, US |  | 2026-12-08 |  |
-| Nordstrom | [Maintenance Technician 1 - Brea Mall](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Brea-CA/Maintenance-Technician-1---Brea-Mall_R-902826-1) | Brea, CA | $19.25 to $33/hour | 2026-12-08 | FY2026 H-1B LCAs (163) |
-| Nordstrom | [Maintenance Tech 1 - Old Orchard Center](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Skokie-IL/Maintenance-Tech-1---Old-Orchard-Center_R-902709) | Skokie, IL | $17.75 to $28.50/hour | 2026-12-08 | FY2026 H-1B LCAs (163) |
-| Nordstrom | [Maintenance Tech 1 - Oak Park Mall](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Overland-Park-KS/Maintenance-Tech-1---Oak-Park-Mall_R-902585-1) | Overland Park, KS | $17.25 to $26.50/hour | 2026-12-08 | FY2026 H-1B LCAs (163) |
-| Omninet Capital LLC | [Maintenance Technician](https://ats.rippling.com/omninet-property-management/jobs/4ffb0a45-bae9-444d-8287-1f7d8cac0913) | Phoenix, AZ |  | 2026-12-08 |  |
-| Panasonic North America | [Machine Operator I - KS](https://careers.na.panasonic.com/careers-home/jobs/55245) | De Soto, Kansas |  | 2026-12-08 |  |
-| Panasonic North America | [Technician I Electrode / Rotating Days / C-Shift / 7AM-7PM](https://careers.na.panasonic.com/careers-home/jobs/54752) | Sparks, Nevada |  | 2026-12-08 |  |
-| Phillips 66 | [Field Technician, Pegasus/Roberts Ranch Midstream](https://careers.phillips66.com/job/Odessa-Field-Technician%2C-PegasusRoberts-Ranch-Midstream-TX-79766/1456507800/) | Odessa, TX, US | $70,200 to $99,000 | 2026-12-08 | US citizens/persons only |
-| Qualcomm | [Engineering Technician](https://careers.qualcomm.com/careers/job/446722544428) | San Diego, CA, US | $23.70 to $35.60/hour | 2026-12-08 | FY2026 H-1B LCAs (45) |
-| Seneca Nation Health System | [Environmental Service Technician I (Cleaner)](https://senecahealth.bamboohr.com/careers/196) | Salamanca, New York, United States |  | 2026-12-08 |  |
-| Senior Resource Group, LLC | [Busser - The Piedmont at Buckhead](https://jobs.smartrecruiters.com/SeniorResourceGroupLLC/744000165856529-busser-the-piedmont-at-buckhead) | Atlanta, GA, us |  | 2026-12-08 |  |
-| Soho House & Co. | [Busser - Soho Beach House Miami](https://job-boards.eu.greenhouse.io/sohohouseco/jobs/5059288101) | Soho Beach House Miami, 4385 Collins Ave, Miami Beach, FL 33140 |  | 2026-12-08 |  |
-| Soho House & Co. | [Club Restaurant Barback (Seasonal) - Soho Beach House Miami](https://job-boards.eu.greenhouse.io/sohohouseco/jobs/5059253101) | Soho Beach House Miami, 4385 Collins Ave, Miami Beach, FL 33140 |  | 2026-12-08 |  |
-| Sonic Automotive | [Lube Technician - Poway Honda](https://jobs.smartrecruiters.com/SonicAutomotive/744000165801537-lube-technician-poway-honda) | Poway, CA, us | $20/hour | 2026-12-08 |  |
-| SpaceX | [Automation & Controls Technician (Starship Production)](https://boards.greenhouse.io/spacex/jobs/8970885002?gh_jid=8970885002) | Starbase, TX |  | 2026-12-08 | US citizens/persons only |
-| SpaceX | [Equipment Maintenance Technician, Heatshield (Starship)](https://boards.greenhouse.io/spacex/jobs/8975369002?gh_jid=8975369002) | Starbase, TX |  | 2026-12-08 | US citizens/persons only |
-| SpaceX | [TIG Welder (Starship)](https://boards.greenhouse.io/spacex/jobs/8974535002?gh_jid=8974535002) | Hawthorne, CA | $23 to $38/hour | 2026-12-08 | US citizens/persons only |
-| Spear AI | [Jr. Technician](https://jobs.ashbyhq.com/spear-ai/1fd4f649-e61a-4207-b8f7-086698f5b76b) | Falmouth, MA / On-site |  | 2026-12-08 |  |
-| Spear AI | [Jr. Technician](https://jobs.ashbyhq.com/spear-ai/ff031229-baad-4c65-b733-3f49096ca7e4) | Duluth, MN / On-site |  | 2026-12-08 |  |
-| Spectrum Retirement Communities, LLC | [Housekeeper - Part-Time](https://jobs.smartrecruiters.com/SpectrumRetirementCommunities/3743990017293087-housekeeper-part-time) | Ahwatukee Foothills, Arizona, us |  | 2026-12-08 | FY2026 H-1B LCAs (1) |
-| Spectrum Retirement Communities, LLC | [Housekeeper](https://jobs.smartrecruiters.com/SpectrumRetirementCommunities/3743990017288186-housekeeper) | Gilbert, AZ, us |  | 2026-12-08 | FY2026 H-1B LCAs (1) |
-| Spectrum Retirement Communities, LLC | [Housekeeper - Part-Time](https://jobs.smartrecruiters.com/SpectrumRetirementCommunities/3743990017287416-housekeeper-part-time) | Gilbert, AZ, us |  | 2026-12-08 | FY2026 H-1B LCAs (1) |
-| Spectrum Retirement Communities, LLC | [Housekeeper](https://jobs.smartrecruiters.com/SpectrumRetirementCommunities/3743990017280656-housekeeper) | Lakeway, TX, us |  | 2026-12-08 | FY2026 H-1B LCAs (1) |
-| The Boring Company | [Test Technician (Swing Shift)](https://jobs.gem.com/the-boring-company/am9icG9zdDpzVF_UPHvz0zTTPccelfSJ) | Bastrop, TX |  | 2026-12-08 |  |
-| TMEIC Corporation Americas | [Field Service Technician - EIS (ET26148)](https://apply.workable.com/j/53ACBB2D82) | Houston, Texas, United States |  | 2026-12-08 | FY2026 H-1B LCAs (21) |
-| TMEIC Corporation Americas | [Field Service Technician - EIS (ET26149)](https://apply.workable.com/j/7427674E3D) | Houston, Texas, United States |  | 2026-12-08 | FY2026 H-1B LCAs (21) |
-| TMEIC Corporation Americas | [Field Services Technician - EIS (ET26147)](https://apply.workable.com/j/F657FE93C4) | Houston, Texas, United States |  | 2026-12-08 | FY2026 H-1B LCAs (21) |
-| Turner Mining Group | [Diesel Mechanic](https://turner-mining-group.breezy.hr/p/412416f606bc-diesel-mechanic) | Tucson, AZ | $23 to $31/hour | 2026-12-08 |  |
-| United Community Action Partnership, Inc | [Bus Driver - Rock County - Luverne (#1226F)](https://unitedcapmn.bamboohr.com/careers/465) | Luverne, Minnesota, United States | $17.45 to $26.55/hour | 2026-12-08 |  |
-| VSC Fire & Security | [Fire Alarm Service Technician](https://job-boards.greenhouse.io/vscfiresecurityinc/jobs/5503557008) | Nashville, Tennessee, United States | $25 to $35/hour | 2026-12-08 |  |
-| Wabtec | [Machinist WMS 3W](https://jobs.smartrecruiters.com/Wabtec/3743990017287885-machinist-wms-3w) | Fort Worth, TX, us | $35.23 to $37.51/hour | 2026-12-08 | no visa sponsorship |

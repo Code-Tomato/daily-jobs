@@ -1,11 +1,15 @@
 # Early careers at employers with H-1B filing history: Finance, accounting and banking
 
-472 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
+472 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Sony Pictures Entertainment | [Project Coordinator, Finance Transformation](https://www.sonypicturesjobs.com/job/culver-city/project-coordinator-finance-transformation/22978/104749758912) | Culver City, California |  | 2026-12-18 | FY2026 H-1B LCAs (12) |
+| Silvercrest Asset Management Group | [Buy Side Equity Research Analyst - Technology Sector](https://ats.rippling.com/silvercrest-asset-management-group/jobs/33fe546e-0239-4557-a76f-d48eb415aa30) | Milwaukee, WI |  | 2026-12-18 | FY2026 H-1B LCAs (2) |
+| Hunter Douglas | [EPM Financial System Administrator](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8052358003?gh_jid=8052358003) | New York, NY, United States |  | 2026-12-18 | FY2026 H-1B LCAs (7) |
+| Siemens Energy | [Finance/Accounting Intern - Summer 2027](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Finance-Accounting-Intern-Summer-2027/309613) · Summer 2027 | Orlando, Florida, United States |  | 2026-12-18 | FY2026 H-1B LCAs (88) |
 | BAYADA Home Health Care | [Insurance Confirmation Associate](https://jobs.bayada.com/en/jobs?gh_jid=8989158002) | Boulder, CO 80301 / 40.047727472 / -105.22139926 (remote) | $21 to $24/hour | 2026-12-17 | FY2026 H-1B LCAs (1) |
 | Crown Innovations, Inc. | [Payroll Specialist I](https://jobs.smartrecruiters.com/CrownInnovationsInc/744000167528279-payroll-specialist-i) | Arlington, VA, us |  | 2026-12-17 | FY2026 H-1B LCAs (2) |
 | Duetti | [Accounts Payable & Accounting Associate](https://jobs.lever.co/duetti/248fea12-2eee-40e5-a0db-51af48cae9e6) | New York, NY (hybrid) |  | 2026-12-17 | FY2026 H-1B LCAs (2) |
@@ -74,7 +78,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | M&T Bank | [Universal Banker - Lyell Branch](https://mtb.wd5.myworkdayjobs.com/MTB/job/Rochester-NY/Universal-Banker---Lyell-Branch_R92435-1) | Rochester, NY | $18.68 to $31.14/hour | 2026-12-01 | FY2026 H-1B LCAs (52) |
 | Salesforce | [Summer 2027 Intern - Product Solutions & Strategy: Financial Services](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Solutions---Strategy--Financial-Services_JR369852-1) · Summer 2027 | California - San Francisco | $54 to $57/hour | 2026-12-01 | FY2026 H-1B LCAs (2,057) |
 | Texas A&M University-San Antonio | [Financial Aid Advisor II](https://tamus.wd1.myworkdayjobs.com/TAMUSA_External/job/San-Antonio-TX/Financial-Aid-Advisor-II_R-096743-1) | San Antonio, TX |  | 2026-12-01 | FY2026 H-1B LCAs (5) |
-| Christus Health | [Financial Analyst I - Ambulatory Administration](https://careers.christushealth.org/opportunity/financial-analyst-i-ambulatory-administration-395718) | Irving, TX, US |  | 2026-12-01 | FY2026 H-1B LCAs (40) |
 | M&T Bank | [Universal Banker](https://mtb.wd5.myworkdayjobs.com/MTB/job/Cromwell-CT/Universal-Banker_R92371) | Cromwell, CT | $20.55 to $34.25/hour | 2026-11-30 | FY2026 H-1B LCAs (52) |
 | M&T Bank | [Universal Banker](https://mtb.wd5.myworkdayjobs.com/MTB/job/Waterford-CT/Universal-Banker_R91888) | Waterford, CT | $20.55 to $34.25/hour | 2026-11-30 | FY2026 H-1B LCAs (52) |
 | Soltis Investment Advisors | [Wealth Management Analyst - Lehi](https://ats.rippling.com/soltis-advisors/jobs/379debae-9432-4014-a7e9-6843b7f89002) | Lehi, UT |  | 2026-11-30 | FY2026 H-1B LCAs (1) |
@@ -207,7 +210,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | M&T Bank | [Universal Banker - Riverside, CT](https://mtb.wd5.myworkdayjobs.com/MTB/job/Riverside-CT/Universal-Banker---Riverside--CT_R89136) | Riverside, CT | $22.79 to $37.99/hour | 2026-11-07 | FY2026 H-1B LCAs (52) |
 | M&T Bank | [Universal Banker- Reston VA](https://mtb.wd5.myworkdayjobs.com/MTB/job/Reston-VA/Universal-Banker--Reston-VA_R88899) | Reston, VA | $21.68 to $36.13/hour | 2026-11-07 | FY2026 H-1B LCAs (52) |
 | TMEIC Corporation Americas | [Intern - Project Finance EIS (Spring 2027) (ET26096)](https://apply.workable.com/j/C79B296DE7) · Spring 2027 | Houston, Texas, United States |  | 2026-11-07 | FY2026 H-1B LCAs (21) |
-| Christus Health | [Underwriting Assistant - Risk Finance](https://careers.christushealth.org/opportunity/underwriting-assistant-risk-finance-368431) | Irving, TX, US |  | 2026-11-07 | FY2026 H-1B LCAs (40) |
 | Trexquant Investment | [Global Alpha Trader (GLOBAL)](https://apply.workable.com/j/19E45C3950) | United States |  | 2026-11-07 | FY2026 H-1B LCAs (35) |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Northern NE Market](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Portland/Merrill-Advisor-Development-Program---Financial-Advisor--Northern-NE-Market_26041278) | Portland | $80,000 to $90,000 | 2026-11-06 | FY2026 H-1B LCAs (2) |
 | BorgWarner | [Accounting Analyst](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Financial-Analyst_R2026-4409) | Auburn Hills - Michigan - USA | $62,000 to $85,250 | 2026-11-06 | FY2026 H-1B LCAs (3) |
@@ -472,9 +474,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | DV Trading | [Relative Value Trader](https://job-boards.greenhouse.io/dvtrading/jobs/4680204005) | Chicago | $100,000 to $200,000 | 2026-10-20 | FY2026 H-1B LCAs (2) |
 | Valkyrie Trading | [Derivatives Trader (European Hours)](https://jobs.lever.co/valkyrietrading/f9b506db-fde4-430f-8d63-f1a8a025b23f) | Chicago, IL | $150,000 to $160,000 | 2026-10-20 | FY2026 H-1B LCAs (5) |
 | ByteDance | [Visual Generation & Multimodal Evaluation Researcher Graduate (AML-Ark-US) - 2027 Start (PhD)](https://joinbytedance.com/search/7672392998192154885) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
-| ByteDance | [Agent Evaluation & Evolution Researcher Graduate (AML-Ark-US) - 2027 Start (PhD)](https://joinbytedance.com/search/7672391176102676741) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
-| ByteDance | [Agent Evaluation & Evolution Researcher Graduate (AML-Ark-US) - 2027 Start (PhD)](https://joinbytedance.com/search/7671095905295075637) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
 | ByteDance | [Visual Generation & Multimodal Evaluation Researcher Graduate (AML-Ark-US) - 2027 Start (PhD)](https://joinbytedance.com/search/7671103763276663045) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
+| ByteDance | [Agent Evaluation & Evolution Researcher Graduate (AML-Ark-US) - 2027 Start (PhD)](https://joinbytedance.com/search/7671095905295075637) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
+| ByteDance | [Agent Evaluation & Evolution Researcher Graduate (AML-Ark-US) - 2027 Start (PhD)](https://joinbytedance.com/search/7672391176102676741) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
 | Morgan Stanley | [2027 Investment Banking and Global Capital Markets Strats Summer Associate Program (New York)](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/20821-2027-Investment-Banking-and-Global-Capital-Markets-Strats-Summer-Associate-Program-New-York/en-GB) · Summer | New York, United States of America | $72.12/hour | 2026-10-20 | FY2026 H-1B LCAs (1) |
-| TikTok | [Payroll Tax Project Intern(HROP)- 2026 Start](https://lifeattiktok.com/search/7677516962322303237) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Payroll Analyst Project Intern (HROP) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7662342270797695285) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |

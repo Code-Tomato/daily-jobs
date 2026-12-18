@@ -1,11 +1,20 @@
 # Early careers at employers with H-1B filing history: Sales, marketing and communications
 
-493 open, newest first (by the date the scraper first saw them), updated 2026-12-17.
+471 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Arcesium LLC | [Corporate Marketing Intern](https://job-boards.greenhouse.io/arcesiumllc/jobs/5326014007) · Summer 2027 | New York |  | 2026-12-18 | FY2026 H-1B LCAs (3) |
+| Clopay | [Customer Support Representative l](https://clopay.bamboohr.com/careers/578) | Troy, Ohio, United States |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
+| Element Biosciences | [Inside Sales Intern](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293630004) | San Diego - Headquarters | $25 to $40/hour | 2026-12-18 | FY2026 H-1B LCAs (6) |
+| Formlabs | [Technical Sales Representative (June 2027 Start)](https://careers.formlabs.com/job/8498828/apply/?gh_jid=8498828) | Somerville, MA | $92,000 to $105,000 | 2026-12-18 | FY2026 H-1B LCAs (19) |
+| OpenGov | [Sales Development Representative](https://jobs.ashbyhq.com/opengov/9cd862db-1261-49b4-ae0e-eff12d8770d9) | US / Massachusetts / Boston | $55,000 to $65,000 | 2026-12-18 | FY2026 H-1B LCAs (12) |
+| OpenGov | [Sales Development Representative](https://jobs.ashbyhq.com/opengov/ea48197e-9d36-438c-b303-5d382ae89876) | US / Georgia / Atlanta | $50,000 to $60,000 | 2026-12-18 | FY2026 H-1B LCAs (12) |
+| OpenGov | [Sales Development Representative](https://jobs.ashbyhq.com/opengov/2e7702fc-e9a4-48b9-afb4-87e6e9d16c1d) | US / Illinois / Chicago | $55,000 to $65,000 | 2026-12-18 | FY2026 H-1B LCAs (12) |
+| OpenGov | [Sales Development Representative](https://jobs.ashbyhq.com/opengov/5a6030bf-73a4-41fe-baf2-730f5bdc33a5) | US / California / San Francisco | $65,000 to $75,000 | 2026-12-18 | FY2026 H-1B LCAs (12) |
+| Penumbra | [Strategic Accounts Specialist - Temp](https://jobs.lever.co/penumbrainc/7baa87da-ae0d-409d-8db7-13ce0cd4e43f) | Alameda, CA | $32 to $40/hour | 2026-12-18 | FY2026 H-1B LCAs (49) |
 | ABC Legal Services | [Jr. Account Manager-Internal Opening Only](https://www.abclegal.com/job-openings/job?id=8237400003&gh_jid=8237400003) | Remote |  | 2026-12-17 | FY2026 H-1B LCAs (2) |
 | AMOREPACIFIC US, INC | [LANEIGE Social Media Marketing Intern](https://job-boards.greenhouse.io/amorepacificusinc/jobs/4556337009) | New York NY | $18 to $21/hour | 2026-12-17 | FY2026 H-1B LCAs (3) |
 | Create Music Group | [Finishing Editor (Temp)](https://ats.rippling.com/flighthouse/jobs/3512ec04-8c47-4ee7-b1a6-0711cb5511a5) | Los Angeles, CA | $20 to $34/hour | 2026-12-17 | FY2026 H-1B LCAs (4) |
@@ -51,18 +60,18 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Base Power | [Member Experience Specialist (Bilingual)](https://jobs.ashbyhq.com/base-power/7c81f8aa-d784-409d-8def-49687122f5e3) | Austin, TX |  | 2026-12-10 | FY2026 H-1B LCAs (12) |
 | ONE Gas | [Line Locator Entry, Customer Service Field](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/job/10579) | Salina, KS, United States |  | 2026-12-10 | FY2026 H-1B LCAs (2) |
 | Circle Logistics | [Entry Level Inside Sales](https://jobs.smartrecruiters.com/CircleLogistics1/3743990017338096-entry-level-inside-sales) | Fort Wayne, IN, us |  | 2026-12-10 | FY2026 H-1B LCAs (1) |
-| Formlabs | [Sales Representative](https://careers.formlabs.com/job/8469381/apply/?gh_jid=8469381) | Somerville, MA | $92,000 to $105,000 | 2026-12-10 | FY2026 H-1B LCAs (19) |
 | Formlabs | [Sales Representative](https://careers.formlabs.com/job/8469411/apply/?gh_jid=8469411) | Milwaukee, WI | $92,000 to $105,000 | 2026-12-10 | FY2026 H-1B LCAs (19) |
-| Formlabs | [Technical Sales Representative](https://careers.formlabs.com/job/8469386/apply/?gh_jid=8469386) | Somerville, MA | $92,000 to $105,000 | 2026-12-10 | FY2026 H-1B LCAs (19) |
+| Formlabs | [Sales Representative](https://careers.formlabs.com/job/8469381/apply/?gh_jid=8469381) | Somerville, MA | $92,000 to $105,000 | 2026-12-10 | FY2026 H-1B LCAs (19) |
 | Formlabs | [Technical Sales Representative](https://careers.formlabs.com/job/8447644/apply/?gh_jid=8447644) | Somerville, MA | $92,000 to $105,000 | 2026-12-10 | FY2026 H-1B LCAs (19) |
 | Formlabs | [Technical Sales Representative](https://careers.formlabs.com/job/8447626/apply/?gh_jid=8447626) | Milwaukee, WI | $92,000 to $105,000 | 2026-12-10 | FY2026 H-1B LCAs (19) |
 | Formlabs | [Technical Sales Representative](https://careers.formlabs.com/job/8469407/apply/?gh_jid=8469407) | Milwaukee, WI | $92,000 to $105,000 | 2026-12-10 | FY2026 H-1B LCAs (19) |
+| Formlabs | [Technical Sales Representative](https://careers.formlabs.com/job/8469386/apply/?gh_jid=8469386) | Somerville, MA | $92,000 to $105,000 | 2026-12-10 | FY2026 H-1B LCAs (19) |
 | Formlabs | [Technical Sales Representative (0-5 years experience)](https://careers.formlabs.com/job/8469413/apply/?gh_jid=8469413) | Milwaukee, WI | $92,000 to $105,000 | 2026-12-10 | FY2026 H-1B LCAs (19) |
 | Formlabs | [Technical Sales Representative (0-5 years experience)](https://careers.formlabs.com/job/8469388/apply/?gh_jid=8469388) | Somerville, MA | $92,000 to $105,000 | 2026-12-10 | FY2026 H-1B LCAs (19) |
 | Formlabs | [Technical Sales Representative (December 2026 Grad)](https://careers.formlabs.com/job/8469392/apply/?gh_jid=8469392) | Somerville, MA | $92,000 to $105,000 | 2026-12-10 | FY2026 H-1B LCAs (19) |
 | Formlabs | [Technical Sales Representative (December 2026 Grad)](https://careers.formlabs.com/job/8469422/apply/?gh_jid=8469422) | Milwaukee, WI | $92,000 to $105,000 | 2026-12-10 | FY2026 H-1B LCAs (19) |
-| Formlabs | [Technical Sales Solutions Specialist](https://careers.formlabs.com/job/8469393/apply/?gh_jid=8469393) | Somerville, MA | $92,000 to $105,000 | 2026-12-10 | FY2026 H-1B LCAs (19) |
 | Formlabs | [Technical Sales Solutions Specialist](https://careers.formlabs.com/job/8469423/apply/?gh_jid=8469423) | Milwaukee, WI | $92,000 to $105,000 | 2026-12-10 | FY2026 H-1B LCAs (19) |
+| Formlabs | [Technical Sales Solutions Specialist](https://careers.formlabs.com/job/8469393/apply/?gh_jid=8469393) | Somerville, MA | $92,000 to $105,000 | 2026-12-10 | FY2026 H-1B LCAs (19) |
 | Fortinet | [Named Regional Account Manager](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/25281) | Omaha, NE, United States |  | 2026-12-10 | FY2026 H-1B LCAs (102) |
 | Fortinet | [Named Regional Account Manager](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/25286) | Milwaukee, WI, United States |  | 2026-12-10 | FY2026 H-1B LCAs (102) |
 | Nourish | [Provider Partnerships Manager (Territory Sales)](https://job-boards.greenhouse.io/usenourish/jobs/5507055008) | Houston, TX |  | 2026-12-10 | FY2026 H-1B LCAs (4) |
@@ -78,7 +87,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TVG-Medulla, LLC | [Wellness Sales Representative - Outside Sales - (Chicago City/Downtown)](https://jobs.smartrecruiters.com/TVG-MedullaLLC/3743990017318016-wellness-sales-representative-outside-sales-chicago-city-downtown-) | Chicago, Illinois, us | $50,000 to $55,000 | 2026-12-09 | FY2026 H-1B LCAs (1) |
 | Proofpoint | [Customer Success Manager Intern](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Draper-UT/Customer-Success-Manager-Intern_R15097) · Summer 2027 | Draper, UT |  | 2026-12-09 | FY2026 H-1B LCAs (35) |
 | CodeRabbit | [Sales Development Representative - Boston](https://jobs.ashbyhq.com/coderabbit/a173742a-4d46-492a-a6b4-7fb1bcb282ca) | Boston, MA | $102/hour | 2026-12-08 | FY2026 H-1B LCAs (9) |
-| Formlabs | [Technical Sales Representative (June 2027 Start)](https://careers.formlabs.com/job/8438256/apply/?gh_jid=8438256) | Somerville, MA | $92,000 to $105,000 | 2026-12-08 | FY2026 H-1B LCAs (19) |
 | Texas Instruments | [Product Marketing Engineer](https://careers.ti.com/en/sites/CX_1/job/25020432) | Dallas, TX, United States |  | 2026-12-08 | FY2026 H-1B LCAs (165) |
 | TVG-Medulla, LLC | [Wellness Sales Representative - Outside Sales - (Chicago City/Downtown)](https://jobs.smartrecruiters.com/TVG-MedullaLLC/3743990017292286-wellness-sales-representative-outside-sales-chicago-city-downtown-) | Chicago, Illinois, us | $50,000 to $55,000 | 2026-12-08 | FY2026 H-1B LCAs (1) |
 | Front Row Group | [Internship Spring 2027 - Digital Marketing, Social + Content Creation](https://frontrowgroup.teamtailor.com/jobs/8845112-internship-spring-2027-digital-marketing-social-content-creation) · Spring 2027 | San Diego, United States |  | 2026-12-05 | FY2026 H-1B LCAs (1) |
@@ -89,7 +97,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Texas A&M University-Corpus Christi | [Communications Specialist I](https://tamus.wd1.myworkdayjobs.com/TAMUCC_External/job/Corpus-Christi-TX/Communications-Specialist-I_R-098542-1) | Corpus Christi, TX | $43,888.08 | 2026-12-05 | FY2026 H-1B LCAs (15) |
 | Timmons Group | [Telecommunications Designer I/II](https://jobs.smartrecruiters.com/TimmonsGroup1/744000165255469-telecommunications-designer-i-ii) | Harrisonburg, VA, us | $25 to $34.61/hour | 2026-12-05 | FY2026 H-1B LCAs (1) |
 | Wilshire Advisors LLC | [Internship: Client Solutions (Summer 2027)](https://jobs.smartrecruiters.com/WilshireAdvisorsLLC/744000165337910-internship-client-solutions-summer-2027-) · Summer 2027 | Santa Monica, CA, us |  | 2026-12-05 | FY2026 H-1B LCAs (7) |
-| ZipRecruiter | [Inside Sales - MidMarket Account Manager](https://job-boards.greenhouse.io/ziprecruiter/jobs/8164838) | Phoenix, Arizona | $50,000 | 2026-12-05 | FY2026 H-1B LCAs (21) |
 | Multiplier | [Communications Intern](https://multiplier-careers.pinpointhq.com/en/postings/306d7cfd-909f-435b-ae8e-11af377a358e) · Spring 2027 | San Francisco, California (Remote) | $18.40/hour | 2026-12-05 | FY2026 H-1B LCAs (1) |
 | Proofpoint | [Technical Account Manager Co-op](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Pittsburgh-PA/Technical-Account-Manager-Co-op_R15077) | Pittsburgh, PA |  | 2026-12-04 | FY2026 H-1B LCAs (35) |
 | Cardless | [Customer Support Team Member (New Grad)](https://jobs.ashbyhq.com/cardless/306e823d-4645-49b9-87c8-fedb1938857f) | Remote (USA) | $28/hour | 2026-12-04 | FY2026 H-1B LCAs (5) |
@@ -162,7 +169,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CarGurus | [Account Manager, Level 1](https://careers.cargurus.com/us/en/job/8397060?gh_jid=8397060) | Boston, Massachusetts, United States | $40,000 to $100,000 | 2026-11-19 | FY2026 H-1B LCAs (34) |
 | Elevance Health | [Connect Broker Sales Rep](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/MN-MENDOTA-HEIGHTS-1285-NORTHLAND-DR/Connect-Broker-Sales-Rep_JR211720) | MN-MENDOTA HEIGHTS, 1285 NORTHLAND DR | $20.94 to $31.42/hour | 2026-11-18 | FY2026 H-1B LCAs (233) |
 | Insulet | [Inside Sales Representative (Remote)](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Nevada/Inside-Sales-Representative--Remote-_REQ-2026-19100) | US - Nevada (remote) | $24.26 to $36.39/hour | 2026-11-18 | FY2026 H-1B LCAs (33) |
-| Burns Engineering, Inc. | [Marketing Intern - Summer 2027](https://www.burns-group.com/careers/current-openings/?gh_jid=4510417009) · Summer 2027 | Philadelphia, PA |  | 2026-11-18 | FY2026 H-1B LCAs (3) |
 | Burns Engineering, Inc. | [Proposal Intern - Summer 2027](https://www.burns-group.com/careers/current-openings/?gh_jid=4510442009) · Summer 2027 | Philadelphia, PA |  | 2026-11-18 | FY2026 H-1B LCAs (3) |
 | Cohesity | [Inside Sales Intern (Summer 2027)](https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Heathrow-FL---USA-Office/Inside-Sales-Intern--Summer-2027-_R04825-1) · Summer 2027 | Heathrow, FL - USA (Office) |  | 2026-11-18 | FY2026 H-1B LCAs (110) |
 | Leland | [Growth & Ops Intern, Academy](https://jobs.ashbyhq.com/leland/2e275d33-31df-4e75-915d-d393b8815773) | Leland HQ - Lehi, UT (Hybrid) |  | 2026-11-18 | FY2026 H-1B LCAs (1) |
@@ -176,8 +182,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Xometry | [Sales Intern](https://job-boards.greenhouse.io/xometry/jobs/5296555007) | North Bethesda, MD | $22/hour | 2026-11-17 | FY2026 H-1B LCAs (13) |
 | Xometry | [Sales Intern](https://job-boards.greenhouse.io/xometry/jobs/5296559007) | Lexington, KY | $22/hour | 2026-11-17 | FY2026 H-1B LCAs (13) |
 | Motorola Solutions | [Junior Account Manager](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Oklahoma-US-Offsite/Junior-Account-Manager_R70596) | Oklahoma, US Offsite | $60,000 to $115,500 | 2026-11-15 | FY2026 H-1B LCAs (143) |
-| David Zwirner | [Sales Intern (Chelsea)](https://job-boards.greenhouse.io/davidzwirnergallery/jobs/5295149007) | New York, NY | $17/hour | 2026-11-14 | FY2026 H-1B LCAs (1) |
-| David Zwirner | [Sales Intern (Tribeca)](https://job-boards.greenhouse.io/davidzwirnergallery/jobs/5295146007) | New York, NY | $17/hour | 2026-11-14 | FY2026 H-1B LCAs (1) |
 | FloSports, Inc. | [Spring Internship - FloTrack](https://jobs.ashbyhq.com/flosports/94f1affe-e181-49f2-aef6-4b4973c56a85) · Spring | Austin, TX | $18/hour | 2026-11-14 | FY2026 H-1B LCAs (1) |
 | Nintendo of America | [CONTRACT - Online Merchandising Specialist](https://careers.nintendo.com/?gh_jid=4439340009) | Redmond, WA (hybrid) | $30 to $45/hour | 2026-11-14 | FY2026 H-1B LCAs (6) |
 | Talkdesk | [Sales Development Representative](https://job-boards.greenhouse.io/talkdesk2/jobs/8384822) | Austin | $80,000 | 2026-11-14 | FY2026 H-1B LCAs (2) |
@@ -189,14 +193,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Motorola Solutions | [Technical Sales Manager - Central/West](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Texas-Remote-Work/Technical-Sales-Manager---Central-West_R68502) | Texas Remote Work | $85,000 to $114,000 | 2026-11-13 | FY2026 H-1B LCAs (143) |
 | Motorola Solutions | [Sales Development Representative](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Sales-Development-Representative_R70520) | Chicago, IL | $48,000 to $52,000 | 2026-11-13 | FY2026 H-1B LCAs (143) |
 | Entegris | [Technical Marketing Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Chaska-MN/Technical-Marketing-Intern_REQ-15843) · Summer 2027 | Chaska, MN | $20 to $30/hour | 2026-11-13 | FY2026 H-1B LCAs (29) |
-| OpenGov | [Sales Development Representative](https://jobs.ashbyhq.com/opengov/ac3a197a-3210-4ffa-8da5-0ccb37e11a7e) | US / Georgia / Atlanta | $50,000 to $60,000 | 2026-11-13 | FY2026 H-1B LCAs (12) |
-| OpenGov | [Sales Development Representative](https://jobs.ashbyhq.com/opengov/802fa331-fe53-441d-bcc9-546c937e0c38) | US / Massachusetts / Boston | $55,000 to $65,000 | 2026-11-13 | FY2026 H-1B LCAs (12) |
-| OpenGov | [Sales Development Representative](https://jobs.ashbyhq.com/opengov/2f3d0076-f12a-4406-8f41-4371a35c1190) | US / Illinois / Chicago | $55,000 to $65,000 | 2026-11-13 | FY2026 H-1B LCAs (12) |
-| OpenGov | [Sales Development Representative](https://jobs.ashbyhq.com/opengov/2c86a040-aed3-4abd-aec9-9b350a3a1d73) | US / California / San Francisco | $65,000 to $75,000 | 2026-11-13 | FY2026 H-1B LCAs (12) |
 | PathAI | [Customer Success Manager](https://www.pathai.com/careers/8937822002?gh_jid=8937822002) | Boston, MA or Remote | $64,500 to $99,000 | 2026-11-13 | FY2026 H-1B LCAs (13) |
 | Veeam Software | [Customer Experience Intern - Summer 2027](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5035360101) · Summer 2027 | Remote, Georgia, USA | $20 to $25/hour | 2026-11-13 | FY2026 H-1B LCAs (6) |
 | Parspec | [Product Marketing Manager Intern](https://jobs.ashbyhq.com/parspec/abbea999-9113-4e40-9f07-f462f2cd0edc) | Hybrid - San Mateo, California |  | 2026-11-12 | FY2026 H-1B LCAs (6) |
-| NetApp | [Renewal Support Specialist](https://netapp.eightfold.ai/careers/job/45263483) | RTP, North Carolina, USA Office (NOCAROLINA) |  | 2026-11-12 | FY2026 H-1B LCAs (164) |
 | Doximity | [Sales Development Representative, Locum Tenens](https://job-boards.greenhouse.io/doximity/jobs/8331642) | Dallas, Texas, United States | $65,000 to $85,000 | 2026-11-11 | FY2026 H-1B LCAs (7) |
 | Formlabs | [Social Media Engineering Intern (Winter/Spring 2027)](https://careers.formlabs.com/job/8360209/apply/?gh_jid=8360209) · Spring 2027 | Somerville, MA |  | 2026-11-11 | FY2026 H-1B LCAs (19) |
 | Republic Services | [Account Manager](https://jobs.republicservices.com/us/en/job/R-188261) | Mesa, Arizona, United States of America |  | 2026-11-11 | FY2026 H-1B LCAs (17) |
@@ -222,7 +221,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Millennium Health | [Account Manager- 1824](https://apply.workable.com/j/0C2BCF96AF) | Charleston, South Carolina, United States |  | 2026-11-07 | FY2026 H-1B LCAs (1) |
 | Millennium Health | [Account Manager- 1795](https://apply.workable.com/j/5303991755) | Houston, Texas, United States |  | 2026-11-07 | FY2026 H-1B LCAs (1) |
 | ODK Media | [Community / SEO Intern (Unpaid)](https://apply.workable.com/j/69427BE919) | Irvine, California, United States |  | 2026-11-07 | FY2026 H-1B LCAs (2) |
-| TikTok | [Music Partnerships Intern (SoundOn) - 2027 Start](https://lifeattiktok.com/search/7704742226007787781) | Los Angeles, California, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
+| TikTok | [Music Partnerships Intern (SoundOn) - 2027 Start - Intern (TikTok PGC) - 2027 Start](https://lifeattiktok.com/search/7704742226007787781) | Los Angeles, California, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
 | TikTok | [Travel Partnerships Intern (TikTok Local Services) - 2027 Start](https://lifeattiktok.com/search/7678596145308748085) | Seattle, Washington, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
 | CaseGuard | [Client Information Technology Support Specialist](https://job-boards.greenhouse.io/caseguard/jobs/5474593008) | Arlington, VA | $65,000 to $75,000 | 2026-11-06 | FY2026 H-1B LCAs (11) |
 | CrowdStrike | [Sales Tech Internship- Summer 2027](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Sales-Tech-Internship--Summer-2027_R30806) · Summer 2027 | USA - Arlington, VA | $28 to $32/hour | 2026-11-06 | FY2026 H-1B LCAs (99) |
@@ -232,7 +231,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Siemens | [SI Buildings Sales Development Program Trainee](https://jobs.siemens.com/en_US/externaljobs/JobDetail/528617) | Boston, Massachusetts, United States of America |  | 2026-11-06 | FY2026 H-1B LCAs (68) |
 | TransPerfect | [Entry-level Account Manager (recent college graduates welcome!)](https://transperfect.com/o/entry-level-account-manager-recent-college-graduates-welcome) | New York City, NY, US |  | 2026-11-06 | FY2026 H-1B LCAs (1) |
 | Gener8 | [Founding Sales Development Representative](https://apply.workable.com/j/CEA208B6F7) | New York, New York, United States |  | 2026-11-06 | FY2026 H-1B LCAs (1) |
-| TikTok | [Digital Marketing Project Intern (TikTok Shop - Seller & Partner Marketing) - 2026 Start](https://lifeattiktok.com/search/7704311934921984309) | New York, New York, United States of America |  | 2026-11-06 | FY2026 H-1B LCAs (409) |
 | Clopay | [Customer Support Representative](https://clopay.bamboohr.com/careers/508) | Troy, Ohio, United States |  | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | Swoop.com, Inc. | [Sales Development Representative, NimbleRx](https://ats.rippling.com/swoopishiring/jobs/4b937c9e-bcaf-42e6-a022-98d24266e44a) | Remote (United States) |  | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | Gupta Media | [Media Intern - Summer 2027](https://gupta.bamboohr.com/careers/219) · Summer 2027 | Boston, Massachusetts, United States | $20/hour | 2026-11-05 | FY2026 H-1B LCAs (2) |
@@ -259,6 +257,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Infojini Inc | [Account Manager/Client Relationship Manager](https://jobs.smartrecruiters.com/InfojiniInc1/87917626-account-manager-client-relationship-manager) | Linthicum Heights, MD, us |  | 2026-11-05 | FY2026 H-1B LCAs (20) |
 | Integrated Resources INC | [Customer Service Representative II](https://jobs.smartrecruiters.com/IntegratedResourcesINC/82336245-customer-service-representative-ii) | Billerica, MA, us |  | 2026-11-05 | FY2026 H-1B LCAs (8) |
 | Advita Ortho | [Marketing Communications Intern](https://advitaortho.pinpointhq.com/en/postings/33002ead-4843-482d-a53d-0fd4e4b8835a) | Gainesville, Florida |  | 2026-11-05 | FY2026 H-1B LCAs (24) |
+| Vendelux | [Field Sales Development Representative](https://jobs.ashbyhq.com/Vendelux/7bc76ec3-af2d-4573-9195-688e7e7309c1) | San Francisco (remote) |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Immediate Openings - Home Care Aide](https://jobs.bayada.com/en/jobs?gh_jid=8930932002) | Daniel Island, SC 29492 / 32.875938374 / -79.902937445 | $19/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Circle Logistics | [Customer Service Representative](https://jobs.smartrecruiters.com/CircleLogistics1/3743990016617786-customer-service-representative) | Orlando, Florida, us |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Motorola Solutions | [Presales Business Manager - Internship 2027](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Presales-Business-Manager---Internship-2027_R70094) | Allen, TX (TX139) (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (143) |
@@ -292,9 +291,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Storage Scholars | [Inside Sales Representative (Part Time Internship)](https://storage-scholars.breezy.hr/p/2d9409d72b94-inside-sales-representative-part-time-internship) | Winston-Salem, NC (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Center for Strategic and International Studies, Inc. | [Intern, Communications (Spring 2027)](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4467776009) · Spring 2027 | Washington, D.C. | $18.40 to $20.40/hour | 2026-11-04 | FY2026 H-1B LCAs (8) |
 | Patriot Growth Insurance Services, LLC | [Sales Specialist](https://job-boards.greenhouse.io/patriotgrowthinsuranceservicesllc/jobs/4456350009) | Remote | $55,000 to $65,000 | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| ShipBob, Inc. | [Warehouse Support Specialist](https://job-boards.greenhouse.io/shipbobinc/jobs/4746935005) | 4755 Hanoverville Rd, Bethlehem, PA 18020 | $24/hour | 2026-11-04 | FY2026 H-1B LCAs (7) |
-| ShipBob, Inc. | [Warehouse Support Specialist](https://job-boards.greenhouse.io/shipbobinc/jobs/4746931005) | 1998 Melissa Ln, Aurora, IL 60506 | $24/hour | 2026-11-04 | FY2026 H-1B LCAs (7) |
 | ShipBob, Inc. | [Warehouse Support Specialist](https://job-boards.greenhouse.io/shipbobinc/jobs/4746927005) | 21803 Authority Way, Riverside, CA 92508 | $24/hour | 2026-11-04 | FY2026 H-1B LCAs (7) |
+| ShipBob, Inc. | [Warehouse Support Specialist](https://job-boards.greenhouse.io/shipbobinc/jobs/4746931005) | 1998 Melissa Ln, Aurora, IL 60506 | $24/hour | 2026-11-04 | FY2026 H-1B LCAs (7) |
+| ShipBob, Inc. | [Warehouse Support Specialist](https://job-boards.greenhouse.io/shipbobinc/jobs/4746935005) | 4755 Hanoverville Rd, Bethlehem, PA 18020 | $24/hour | 2026-11-04 | FY2026 H-1B LCAs (7) |
 | Aledade PBC | [Growth Development Representative](https://jobs.lever.co/aledade/e0334429-933a-496b-921d-b9660d7fdb36) | Remote, United States |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Clopay | [Customer Support Representative l](https://clopay.bamboohr.com/careers/477) | Troy, Ohio, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | MAT Holdings, Inc | [Account Manager - Aftermarket](https://jobs.smartrecruiters.com/MATHoldings/744000157892541-account-manager-aftermarket) | Farmington Hills, MI, us |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
@@ -357,7 +356,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Aya Healthcare Inc. | [Regional Outside Sales Specialist, Educational Services - Portland](https://www.ayahealthcare.com/corporate-careers/jobs/8052268?gh_jid=8052268) | Portland, OR | $60,000 to $80,000 | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Aya Healthcare Inc. | [Regional Outside Sales Specialist, Educational Services - Texas (Dallas)](https://www.ayahealthcare.com/corporate-careers/jobs/8031870?gh_jid=8031870) | Dallas, TX | $60,000 to $80,000 | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | TransPerfect | [Account Manager, Travel (Entry-Level) Chicago/MIL](https://transperfect.com/o/account-manager-travel-entry-level-chicagomil) | Chicago, IL, US; Milwaukee, WI, US |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| Vendelux | [Field Sales Development Representative](https://jobs.ashbyhq.com/Vendelux/7bc76ec3-af2d-4573-9195-688e7e7309c1) | San Francisco (remote) |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | TransPerfect | [Account Manager, Travel (Entry-Level)](https://transperfect.com/o/account-manager-travel-entry-level) | West Palm Beach, FL, US |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | CaseGuard | [Account Manager](https://job-boards.greenhouse.io/caseguard/jobs/5254285008) | Arlington, VA | $70,000 to $80,000 | 2026-11-04 | FY2026 H-1B LCAs (11) |
 | AMOREPACIFIC US, INC | [Trade Marketing Intern](https://job-boards.greenhouse.io/amorepacificusinc/jobs/4273273009) | New York, NY (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (3) |
@@ -460,42 +458,22 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Flexport | [Inbound Sales Development Representative - New Grad](https://job-boards.greenhouse.io/flexport/jobs/5850324) | Chicago, Illinois, United States |  | 2026-10-20 | FY2026 H-1B LCAs (29) |
 | Rubrik | [Sales Development Representative](https://www.rubrik.com/company/careers/departments/job.2146030?gh_jid=2146030) | Austin (TX) Office |  | 2026-10-20 | FY2026 H-1B LCAs (111) |
 | ByteDance | [Language Specialist Project Intern (PMO-Language Center) - 2027 Start](https://joinbytedance.com/search/7613201424654010677) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
-| TikTok | [Creator Growth Project Intern (TikTok Shop - US Operation) - 2026 Start](https://lifeattiktok.com/search/7673702129039477045) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Client Solutions Intern (GBS-NA) - 2027 Summer](https://lifeattiktok.com/search/7677467052537776437) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Global Content Ecosystem Policy Operation Intern (TikTok-Product-Content Ecosystem) - 2027 Summer](https://lifeattiktok.com/search/7681711760353364277) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Client Solutions Intern (GBS-NA) - 2027 Summer](https://lifeattiktok.com/search/7677467375487486213) · Summer 2027 | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Brand Partnerships - Intern (GBS) - 2027 Start](https://lifeattiktok.com/search/7684622182248548661) | New York, New York, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Agency Partner Manager Graduate (Scaled Growth) - 2027 Start](https://lifeattiktok.com/search/7678572257770866949) | New York, New York, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Brand Partnerships - Intern (GBS) - 2027 Start](https://lifeattiktok.com/search/7684623688945961221) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Client Solutions Intern (GBS-NA) - 2027 Summer](https://lifeattiktok.com/search/7677467375486765317) · Summer 2027 | New York, New York, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Client Solutions Intern (GBS-NA) - 2027 Summer](https://lifeattiktok.com/search/7677467052537776437) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Brand Partnerships - Intern (GBS) - 2027 Start](https://lifeattiktok.com/search/7684622182248548661) | New York, New York, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Client Solutions Intern (GBS-NA) - 2027 Summer](https://lifeattiktok.com/search/7677467375487486213) · Summer 2027 | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Agency Partner Manager Graduate (Scaled Growth) - 2027 Start](https://lifeattiktok.com/search/7678572257770866949) | New York, New York, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Agency Partner Manager Graduate (Scaled Growth) - 2027 Start](https://lifeattiktok.com/search/7678574999838951685) | New York, New York, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Agency Partner Manager Graduate (Scaled Growth) - 2027 Start](https://lifeattiktok.com/search/7678576302406404357) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Agency Partner Manager Graduate (Scaled Growth) - 2027 Start](https://lifeattiktok.com/search/7678576317964486965) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [User & Promotion Growth Product Project Intern (TikTok Shop - US Operation) - 2026 Start](https://lifeattiktok.com/search/7691170805791328517) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Integrated Marketing & Operation Project Intern (TikTok Shop - US Operation) - 2026 Start](https://lifeattiktok.com/search/7681520925069838645) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Brand Campaign Project Intern (TikTok Shop - US Operation) - 2026 Start](https://lifeattiktok.com/search/7684163084717951237) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Content Design Intern (Monetization Ads) - 2027 Summer](https://lifeattiktok.com/search/7673247317487028485) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Client Solutions Intern (GBS-NA) - 2027 Summer](https://lifeattiktok.com/search/7677467375486765317) · Summer 2027 | New York, New York, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Agency Partner Manager Graduate (Scaled Growth) - 2027 Start](https://lifeattiktok.com/search/7678576302406404357) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Scale Creator Growth Manager Graduate (TikTok Shop - Creator) - 2027 Start (MBA)](https://lifeattiktok.com/search/7669566594984954165) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Integrated Marketing & Operation Project Intern (TikTok Shop - US Operation) - 2026 Start](https://lifeattiktok.com/search/7675208273054370101) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Category User Growth Project Intern (TikTok Shop - US Operation) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7660392013409503541) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [User & Promotion Growth Product Project Intern (TikTok Shop - US Operation) - 2026 Start](https://lifeattiktok.com/search/7691170805791328517) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Client Solutions Manager Intern (GBS-LATAM) - 2027 Summer](https://lifeattiktok.com/search/7684612598114240821) · Summer 2027 | Miami, Florida, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Event Marketing Project Intern (TikTok Shop - US Operation) - 2026 Start](https://lifeattiktok.com/search/7671468391195773189) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Brand Campaign Project Intern (TikTok Shop - US Operation) - 2026 Start](https://lifeattiktok.com/search/7664833114619545861) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Integrated Marketing & Operation Project Intern (TikTok Shop - US Operation) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7657111428540762421) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Global Content Ecosystem Policy Operation Graduate (TikTok-Product-Content Ecosystem) - 2027 Start](https://lifeattiktok.com/search/7667570193749035317) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Product Designer (Content Ecosystem & Integrity) - TikTok UX (San Jose)](https://lifeattiktok.com/search/7551554567801047304) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [BA & Governance Project Intern (Scaled Growth Agency) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7660803132230011189) | New York, New York, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Digital Marketing Project Intern (TikTok Shop - Seller Marketing) - 2026 Start](https://lifeattiktok.com/search/7663000152511072517) | New York, New York, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Global Content Ecosystem Policy Operation Graduate (TikTok-Product-Content Ecosystem) - 2027 Start](https://lifeattiktok.com/search/7667570193749035317) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Content Designer - TikTok Design (San Jose)](https://lifeattiktok.com/search/7618368514844690741) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Campaign Marketing Intern (TikTok Shop - US Operation) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7647347657793390853) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Global Agency Acquisition Project Intern (Scaled Growth) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7636976435994953989) · Summer 2026 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Brand Campaign Project Intern (TikTok Shop) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7644309384872544565) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Creator Growth Project Intern (TikTok Shop - US Operation) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7650124303422490933) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Creator & Partner Marketing Project Intern (TikTok Shop - US Operation) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7632063217151674629) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Client Solutions Manager Project Intern (GBS) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7624077284849109301) | Miami, Florida, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Integrated Marketing & Operation Project Intern (TikTok Shop - US Operation) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7616515667621136693) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Global Brand and Communications Project Intern (Brand and Creative) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7610686172092582197) | New York, New York, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Integrated Marketing & Operation Project Intern (TikTok Shop - US Operation) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7603175790649903365) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | Texas Instruments | [Communications Development Program](https://careers.ti.com/en/sites/CX_1/job/25017559) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
 | Texas Instruments | [Communications Intern](https://careers.ti.com/en/sites/CX_1/job/25017565) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
 | Texas Instruments | [Product Marketing Engineer](https://careers.ti.com/en/sites/CX_1/job/25011444) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
