@@ -1,11 +1,21 @@
 # Internships and co-ops: Education
 
-71 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
+80 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| The Wonderful Company | [Wonderful Education Internship, High School Success](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167974638-wonderful-education-internship-high-school-success) | Shafter, CA, us | $19/hour | 2026-12-19 | clearance |
+| Holder Construction | [HolderRISE High School Internship - Arizona](https://job-boards.greenhouse.io/holderconstruction/jobs/4556703009) | Phoenix, AZ |  | 2026-12-19 | no visa sponsorship |
+| Holder Construction | [HolderRISE High School Internship - Georgia](https://job-boards.greenhouse.io/holderconstruction/jobs/4556529009) | Georgia |  | 2026-12-19 | no visa sponsorship |
+| Holder Construction | [HolderRISE High School Internship - Nebraska](https://job-boards.greenhouse.io/holderconstruction/jobs/4556699009) | Omaha, NE |  | 2026-12-19 | no visa sponsorship |
+| Holder Construction | [HolderRISE High School Internship - Nevada](https://job-boards.greenhouse.io/holderconstruction/jobs/4556717009) | Sparks, NV |  | 2026-12-19 | no visa sponsorship |
+| Holder Construction | [HolderRISE High School Internship - North Carolina](https://job-boards.greenhouse.io/holderconstruction/jobs/4556626009) | Charlotte, NC & Raleigh, NC |  | 2026-12-19 | no visa sponsorship |
+| Holder Construction | [HolderRISE High School Internship - Ohio](https://job-boards.greenhouse.io/holderconstruction/jobs/4556672009) | New Albany, OH, Conesville, OH, and Franklin Furnace, OH |  | 2026-12-19 | no visa sponsorship |
+| Holder Construction | [HolderRISE High School Internship - South Carolina](https://job-boards.greenhouse.io/holderconstruction/jobs/4556637009) | Moncks Corner, SC |  | 2026-12-19 | no visa sponsorship |
+| Holder Construction | [HolderRISE High School Internship - Texas](https://job-boards.greenhouse.io/holderconstruction/jobs/4556650009) | Dallas, TX |  | 2026-12-19 | no visa sponsorship |
+| Holder Construction | [HolderRISE High School Internship - Virginia](https://job-boards.greenhouse.io/holderconstruction/jobs/4556661009) | Northern Virginia and Richmond, Virginia |  | 2026-12-19 | no visa sponsorship |
 | Ypsilanti District Library | [Library and Information Science Internship](https://ypsilibrary.bamboohr.com/careers/51) | Ypsilanti, Michigan, United States | $15.50/hour | 2026-12-18 |  |
 | The Wonderful Company | [Wonderful Education Internship, High School Success](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167503624-wonderful-education-internship-high-school-success) | Shafter, CA, us | $19/hour | 2026-12-17 | clearance |
 | Middle Tennessee School of Anesthesia | [Admissions Department Intern](https://mtsa.bamboohr.com/careers/69) | Madison, Tennessee, United States |  | 2026-12-16 |  |
@@ -38,7 +48,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Clark Art Institute | [Rodgers' Spring Intern- Community and Family Programs](https://clarkart.bamboohr.com/careers/64) · Spring | Williamstown, Massachusetts, United States |  | 2026-11-12 |  |
 | Ace Electric | [Apprenticeship Instructor (Bilingual)](https://aceelectric.bamboohr.com/careers/1089) | VALDOSTA, Georgia, United States |  | 2026-11-11 |  |
 | 7AM Enfant Inc. | [Academic Fashion Design Internship](https://7am-enfant-inc.breezy.hr/p/1909a68063a8-academic-fashion-design-internship) | New York, NY |  | 2026-11-09 |  |
-| Chubb | [Agency Education and Development Intern](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38424) · Summer 2027 | Chicago, IL, United States | $18 to $24/hour | 2026-11-07 |  |
 | Strategic HR Client | [CACFP Childcare Centers and Afterschool/Summer Program Specialist I](https://job-boards.greenhouse.io/strategichr/jobs/8197868003) · Summer | Cleveland, Ohio (hybrid) | $20 to $24/hour | 2026-11-07 |  |
 | Strada Education Foundation | [Strada Education Foundation Internship: Learner Engagement and Community Intern](https://jobs.lever.co/stradaeducation/14537f82-790c-4b10-bd63-f8a80c6564c1) | Indianapolis, Indiana | $22.75 to $25/hour | 2026-11-05 |  |
 | Strada Education Foundation | [Strada Education Foundation Internship: Post-Secondary Education Team (PSE)](https://jobs.lever.co/stradaeducation/68c7fe9c-c4b9-4cfb-8165-bcebf6013692) | Washington, DC | $22.75 to $25/hour | 2026-11-05 |  |

@@ -1,11 +1,13 @@
 # New grad and entry level: Education
 
-380 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
+378 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/c29e396a10d7-after-school-educator) | Washington, DC | $20/hour | 2026-12-19 |  |
+| Apollo After School | [Part Time Substitute Educator](https://apollo-after-school.breezy.hr/p/56108caa2116-part-time-substitute-educator) | Somerville, MA | $20/hour | 2026-12-19 |  |
 | Texas Health Resources | [Admissions Specialist PRN – Admitting ER](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013227&lang=en) | Frisco |  | 2026-12-18 | FY2026 H-1B LCAs (6) |
 | Texas Tech University | [Academic Advisor](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=930396) | Lubbock, Texas, US | $16.39 to $26.25/hour | 2026-12-18 | FY2026 H-1B LCAs (87) |
 | Texas Tech University | [Academic Advisor](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=930569) | Lubbock, Texas, US | $16.39 to $26.25/hour | 2026-12-18 | FY2026 H-1B LCAs (87) |
@@ -116,7 +118,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Alma del Mar Charter School | [English as a Second Language (ESL) Specialist Teacher](https://alma-del-mar-charter-school.breezy.hr/p/08bbad196e77-english-as-a-second-language-esl-specialist-teacher) | New Bedford, MA | $49,150 | 2026-11-19 |  |
 | Apollo After School | [After School Substitute Educator](https://apollo-after-school.breezy.hr/p/c26248f2d95c-after-school-substitute-educator) | Howard Beach, NY | $20 to $22/hour | 2026-11-19 |  |
 | AHRC NYC | [Maintenance Worker (School) - Queens](https://jobs.smartrecruiters.com/AHRCNYC1/744000162095349-maintenance-worker-school-queens) | Queens, New York, us | $39,500 | 2026-11-18 | FY2026 H-1B LCAs (12) |
-| Magical Beginnings | [Infant Teacher - Paid Winter Break](https://jobs.lever.co/magicalbeginningslc/31c340f0-c55c-4835-b9c7-e8f6aed03ef3) | Groveland, MA |  | 2026-11-18 |  |
 | Covista | [FNP Capstone Practicum/Intensive - Part-time Faculty](https://jobs.smartrecruiters.com/Covista/744000161835039-fnp-capstone-practicum-intensive-part-time-faculty) | Remote, REMOTE, us |  | 2026-11-17 | FY2026 H-1B LCAs (8) |
 | LaAmistad | [Afterschool Classroom Teacher](https://laamistadinc.bamboohr.com/careers/499) | Atlanta, Georgia, United States |  | 2026-11-17 | no visa sponsorship |
 | Magical Beginnings | [Toddler Teacher - Paid Winter Break](https://jobs.lever.co/magicalbeginningslc/e238f1c0-f156-45e6-a609-2dbfb3e7ee96) | South Peabody, MA |  | 2026-11-17 |  |
@@ -135,7 +136,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Uncommon Schools | [High School ELA Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000161375219-high-school-ela-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-13 | FY2026 H-1B LCAs (4) |
 | CSC Generation | [Seasonal Chef Instructor (Sur La Table)](https://jobs.lever.co/cscgeneration-2/d02d9a5a-787c-4448-bf57-f16641e278d9) | Westlake, OH |  | 2026-11-12 |  |
 | Studyfetch | [Tutors](https://ats.rippling.com/studyfetch/jobs/f7a32366-8db5-4928-9c14-b60b5ddf2d65) | Beverly Hills, CA | $200 to $250/hour | 2026-11-12 | FY2026 H-1B LCAs (2) |
-| BelovED Community & Empowerment Academy Charter Schools | [High School STEM Support Teacher/ TA](https://apply.workable.com/j/BF8771DC17) | Jersey City, New Jersey, United States | $44,000 to $59,000 | 2026-11-12 |  |
 | Brella | [Teacher - Pasadena](https://brella.breezy.hr/p/4ff105a72e15-teacher-pasadena) | Pasadena, CA |  | 2026-11-11 |  |
 | Big Ideas Educational Services | [Afterschool PE Teacher - 3PM-6PM](https://bigideas.bamboohr.com/careers/148) | Miami-Gardens, Florida, United States |  | 2026-11-11 |  |
 | DREAM | [[Immediate Start] Recess Coach - Mott Haven Elementary and Middle School](https://jobs.lever.co/wearedream/6ef77656-9bef-492b-aee3-d62e7de5f562) | New York, NY - Multi-Site | $17.50 to $18/hour | 2026-11-11 |  |
@@ -381,8 +381,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Texas Southern University | [Academic Advisor](https://jobs.tsu.edu/postings/11682) | Houston, TX | $45,486.69 to $57,995.53 | 2026-10-20 |  |
 | H-E-B | [Houston School of Retail Leadership Program](https://careers.heb.com/careers-home/jobs/190134) | Spring, Texas |  | 2026-10-20 |  |
 | Cedars-Sinai | [Research Grant Specialist I - Department of Neurology - Hybrid](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19357) | Los Angeles, CA, United States (hybrid) |  | 2026-10-20 |  |
-| Texas Tech University | [Instructor](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5637&PageType=JobDetails&jobid=920138) | Texas, US |  | 2026-10-20 | FY2026 H-1B LCAs (87) |
 | Zipline | [Ground Systems Instructor](https://www.zipline.com/open-roles/7809920003?gh_jid=7809920003) | Dallas-Fort Worth, Texas, USA |  | 2026-10-20 |  |
-| CommonSpirit Health (St. Luke's Health) | [Provider Documentation Educator](https://www.commonspirit.careers/job/phoenix/provider-documentation-educator/35300/91666550688) | PHOENIX, AZ (hybrid) |  | 2026-10-20 |  |
 | Loma Linda University Health | [Swim Instructor](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/13221) | Loma Linda, CA, United States |  | 2026-10-20 |  |
 | Applied Materials | [AGS Training Services New Product (NPI) Instructor (Early Career)](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/AGS-Training-Services-New-Product--NPI--Instructor--Early-Career-_R2618491) | Santa Clara,CA | $69,000 to $95,000 | 2026-10-19 |  |

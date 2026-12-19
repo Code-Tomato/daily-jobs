@@ -1,6 +1,6 @@
 # International students and practical training: Business, consulting and operations
 
-36 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
+35 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -36,7 +36,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | DensityAI | [Associate General Counsel, Corporate](https://job-boards.greenhouse.io/densityai/jobs/4464705009) | Mountain View, CA | $300,000 to $325,000 | 2026-11-04 | welcomes OPT / STEM OPT |
 | Bridge to Enter Advanced Mathematics (BEAM) | [Teaching Assistant for BEAM Entry Points After-School Math Club](https://job-boards.greenhouse.io/beam/jobs/4743589005) | New York City | $19/hour | 2026-11-04 | welcomes CPT / OPT, no visa sponsorship |
 | Compeer Financial | [Intern Appraisal Operations](https://job-boards.greenhouse.io/compeerfinancial/jobs/5409802008) | WI-Janesville; MN-Lakeville; IL-Bloomington; WI-Sun Prairie; Open to a | $19 to $20/hour | 2026-11-04 | welcomes CPT / pre-completion OPT, no visa sponsorship |
-| AlphaSights Campus | [Co-op Associate, Client Service, 2027](https://job-boards.greenhouse.io/alphasightsresumedrop/jobs/8130125) | New York, New York, United States | $28,846 | 2026-11-04 | conditional CPT, excludes pre-completion OPT, Applicants should use CPT and must submit official verification of eligibility within 45 days |
 | AlphaSights Campus | [Winter Associate, Client Service, 2027 (Campus Resume Drop)](https://job-boards.greenhouse.io/alphasightsresumedrop/jobs/7872261) | New York, New York, United States | $15,384.62 | 2026-11-04 | conditional CPT, excludes pre-completion OPT, Applicants should use CPT and must submit official verification of eligibility within 45 days |
 | AlphaSights Campus | [Summer Associate, Client Service, 2027 (Campus Resume Drop)](https://job-boards.greenhouse.io/alphasightsresumedrop/jobs/7831565) · Summer | New York, New York, United States | $15,384.62 | 2026-11-04 | conditional CPT, excludes pre-completion OPT, Applicants should use CPT and must submit official verification of eligibility within 45 days |
 | AlphaSights Campus | [Summer Associate, Client Service, 2027 (Campus Resume Drop)](https://job-boards.greenhouse.io/alphasightsresumedrop/jobs/7831601) · Summer | San Francisco, California, United States | $15,384.62 | 2026-11-04 | conditional CPT, excludes pre-completion OPT, Applicants should use CPT and must submit official verification of eligibility within 45 days |

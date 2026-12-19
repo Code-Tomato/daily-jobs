@@ -1,11 +1,18 @@
 # Early careers at employers with H-1B filing history: Product, program and project management
 
-133 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
+137 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Apex Clean Energy | [Project Management Summer Associate](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167965289-project-management-summer-associate) · Summer | Charlottesville, VA, us | $19 to $29/hour | 2026-12-19 | FY2026 H-1B LCAs (4) |
+| Appian Corporation | [Product Manager](https://job-boards.greenhouse.io/appian/jobs/8501506) | McLean, Virginia |  | 2026-12-19 | FY2026 H-1B LCAs (22) |
+| OpusClip | [Product Manager Intern](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939) | Mountain View |  | 2026-12-19 | FY2026 H-1B LCAs (10) |
+| Rubrik | [Product Management Intern (Identity Resilience), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) · Summer 2027 | Palo Alto, CA | $60 to $67/hour | 2026-12-19 | FY2026 H-1B LCAs (111) |
+| Rubrik | [Product Management Operations Intern (MBA), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451) · Summer 2027 | Palo Alto, CA | $60 to $67/hour | 2026-12-19 | FY2026 H-1B LCAs (111) |
+| Rubrik | [Product Management Strategy Intern (MBA), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) · Summer 2027 | Palo Alto, CA | $60 to $67/hour | 2026-12-19 | FY2026 H-1B LCAs (111) |
+| Salesforce | [Summer 2027 Intern - Product & Program Management](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1) · Summer 2027 | California - San Francisco | $57/hour | 2026-12-19 | FY2026 H-1B LCAs (2,057) |
 | Filevine | [Associate Product Manager - LOIS](https://jobs.lever.co/filevine/ed65234c-4916-4adc-9c31-a41df8022e88) | Salt Lake City, Utah | $140,000 to $155,000 | 2026-12-18 | FY2026 H-1B LCAs (2) |
 | Siemens Energy | [Product Management Intern - Summer 2027](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Product-Management-Intern-Summer-2027/309497) · Summer 2027 | Orlando, Florida, United States |  | 2026-12-17 | FY2026 H-1B LCAs (88) |
 | Google | [Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Comp](https://www.google.com/about/careers/applications/jobs/results/132824583739712198) | Moncks Corner, SC, USA | $116,000 to $165,000 | 2026-12-16 | FY2026 H-1B LCAs (8,870) |
@@ -19,7 +26,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BorgWarner | [Program Management Intern](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/Program-Management-Intern_R2026-4004) | Arden - North Carolina - USA |  | 2026-12-11 | FY2026 H-1B LCAs (3) |
 | Google | [Technical Program Manager, Data Center, Risk and Compliance, CSRM](https://www.google.com/about/careers/applications/jobs/results/123380298548159174) | Moncks Corner, SC, USA | $116,000 to $165,000 | 2026-12-10 | FY2026 H-1B LCAs (8,870) |
 | Group O | [Technical Project Manager](https://groupo.pinpointhq.com/en/postings/dc786d6d-520a-434a-8a74-d937d8154a6e) | Los Angeles, California (Remote) |  | 2026-12-10 | FY2026 H-1B LCAs (1) |
-| Navy Federal Credit Union | [Associate Project Manager](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34839) | Pensacola, FL, United States |  | 2026-12-09 | FY2026 H-1B LCAs (120) |
 | Vital Chemicals USA LLC | [Technical Project Management Intern](https://vitalchemicalsusa.bamboohr.com/careers/219) | Bowling Green, Ohio, United States |  | 2026-12-08 | FY2026 H-1B LCAs (1) |
 | Bertelsmann | [Supply Chain Project Manager Trainee](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000165318804-supply-chain-project-manager-trainee) | Memphis, Tennessee (TN), us |  | 2026-12-05 | FY2026 H-1B LCAs (1) |
 | Siemens | [Project Manager – Utility Development Program](https://jobs.siemens.com/en_US/externaljobs/JobDetail/528046) | Wendell, North Carolina, United States of America |  | 2026-12-05 | FY2026 H-1B LCAs (68) |
@@ -58,8 +64,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Matos Builders LLC | [Project Manager](https://matosbuilders.bamboohr.com/careers/61) | Baltimore, Maryland, United States |  | 2026-11-05 | FY2026 H-1B LCAs (4) |
 | Infojini Inc | [Associate Project Manager](https://jobs.smartrecruiters.com/InfojiniInc1/103014747-associate-project-manager) | Las Vegas, NV, us |  | 2026-11-05 | FY2026 H-1B LCAs (20) |
 | Stefanini | [Client Service Project Manager](https://jobs.smartrecruiters.com/Stefanini1/83955683-client-service-project-manager) | New York, NY, us |  | 2026-11-05 | FY2026 H-1B LCAs (16) |
-| ButterflyMX | [Implementation Project Manager](https://jobs.ashbyhq.com/butterflymx/5c6f4760-d373-41d4-b803-ba9eb959f677) | US Remote | $70,000 to $82,000 | 2026-11-04 | FY2026 H-1B LCAs (2) |
-| ButterflyMX | [Implementation Project Manager (Hybrid)](https://jobs.ashbyhq.com/butterflymx/6da62dcb-ad9e-4de4-865a-14f80ec8d968) | NYC Headquarters (hybrid) | $75,000 to $85,000 | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Arcesium LLC | [Product Management Intern](https://job-boards.greenhouse.io/arcesiumllc/jobs/5257266007) | New York |  | 2026-11-04 | FY2026 H-1B LCAs (3) |
 | Carlisle | [Product Management Intern](https://jobs.smartrecruiters.com/Carlisle/3743990016055226-product-management-intern) · Spring 2027 | Carlisle, Pennsylvania, us |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | IXL Learning | [Associate Product Manager, New Grad](https://www.ixl.com/company/jobs?gh_jid=8862211002) | San Mateo, CA |  | 2026-11-04 | FY2026 H-1B LCAs (27) |

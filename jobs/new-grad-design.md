@@ -1,13 +1,17 @@
 # New grad and entry level: Design and creative
 
-185 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
+186 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| 5WPR | [Junior Graphic Designer](https://job-boards.greenhouse.io/5wpr/jobs/5514972008) | Tampa, FL | $55,000 to $60,000 | 2026-12-19 |  |
+| Farmers District 40 | [Agent in Training](https://jobs.ashbyhq.com/farmersd40/5a90fdd0-5cbc-4ebf-9e2a-cb18db6c8eda) | Ben Smith Agency - Culver City |  | 2026-12-19 |  |
+| Saronic | [Junior Interior Designer](https://jobs.ashbyhq.com/saronic/252a61a3-4ae4-418f-82a8-d951cefc2c19) | Austin, TX |  | 2026-12-19 | defense-linked, US citizens/persons only |
+| barre3 | [Junior Graphic Designer](https://apply.workable.com/j/311DA45D41) | Portland, Oregon, United States |  | 2026-12-19 |  |
 | Embedding VC | [Product UI/UX Designer - Junior Level](https://jobs.ashbyhq.com/embedding-vc/9fa3c147-2caa-4231-bd99-3cb7d76c180a) | San Francisco Bay Area |  | 2026-12-18 | FY2026 H-1B LCAs (1), visa sponsorship possible |
-| 5WPR | [Junior Graphic Designer](https://job-boards.greenhouse.io/5wpr/jobs/5513901008) | Florida | $55,000 to $60,000 | 2026-12-18 |  |
+| 5WPR | [Junior Graphic Designer](https://job-boards.greenhouse.io/5wpr/jobs/5513901008) | Miami, FL | $55,000 to $60,000 | 2026-12-18 |  |
 | Novetus Engineering | [Junior Piping Designer & Modeler](https://novetus.bamboohr.com/careers/76) | Houston, Texas, United States |  | 2026-12-18 |  |
 | Chapter 2 | [Junior Designer - Newcastle](https://chapter2.teamtailor.com/jobs/8782718-junior-designer-newcastle) |  |  | 2026-12-18 |  |
 | Smithsonian Institution | [Visual Information Specialist, (IS-1084-07)](https://trustcareers.si.edu/en/postings/a99c549a-11b2-40d2-b543-258ba6107b32) | Washington, DC |  | 2026-12-18 | FY2026 H-1B LCAs (3) |
@@ -32,7 +36,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Allied Maker | [Junior Interior Designer](https://job-boards.greenhouse.io/alliedmaker/jobs/4376551009) | Glen Cove, New York | $75,000 to $85,000 | 2026-12-10 | FY2026 H-1B LCAs (1) |
 | Chariot | [Designer](https://jobs.ashbyhq.com/chariot/6ed346dc-c94b-4749-b166-38b868fee7ec) | New York City |  | 2026-12-09 |  |
 | Baisch Engineering | [Process Drafter/Designer (Entry-Level)](https://baisch-engineering.breezy.hr/p/adc410df37ef-process-drafter-designer-entry-level) | Kaukauna, WI |  | 2026-12-09 |  |
-| Navy Federal Credit Union | [Multimedia Designer I (Training)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/35074) | Pensacola, FL, United States |  | 2026-12-08 | FY2026 H-1B LCAs (120) |
 | Online Labels Group | [Flexographic Press Operator](https://online-labels.breezy.hr/p/c48eef079e25-flexographic-press-operator) | 2001 E Lake Mary Blvd Sanford, FL |  | 2026-12-08 |  |
 | Front Office Sports | [Creative Strategist](https://careers.frontofficesports.com/en/postings/0c4c0e1e-230d-4279-b147-3d6bd58ad429) | New York, New York |  | 2026-12-08 |  |
 | Quarks Tech | [Junior Creative Motion Designer (Part-time)](https://jobs.ashbyhq.com/quarks-tech/e59ce78f-5223-46b3-9749-670a8652fec9) | Remote |  | 2026-12-07 |  |
@@ -55,7 +58,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Hadley Designs | [Junior Product Illustrator](https://apply.workable.com/j/75CB36F111) | United States (remote) |  | 2026-11-25 |  |
 | Texas A&M University | [CEHD - Graphic Designer I](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/CEHD---Graphic-Designer-I_R-099151-1) | College Station, TX |  | 2026-11-25 | FY2026 H-1B LCAs (160) |
 | AECOM | [Entry-Level Architecture Designer](https://jobs.smartrecruiters.com/AECOM2/744000163519669-entry-level-architecture-designer) | North Charleston, SC, us |  | 2026-11-25 | no visa sponsorship, US citizens/persons only |
-| Farmers District 40 | [Agent in Training](https://jobs.ashbyhq.com/farmersd40/dbfd6646-c837-4add-bf74-0f040cc8a1a9) | Ben Smith Agency - Culver City | $17 to $24/hour | 2026-11-25 |  |
 | Motorola Solutions | [UX Researcher](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Georgia-Remote-Work/UX-Researcher_R69427) | Georgia Remote Work | $90,000 to $100,000 | 2026-11-24 | FY2026 H-1B LCAs (143) |
 | Olsson | [Controls Revit Designer – Data Center](https://job-boards.greenhouse.io/olsson/jobs/5489888008) | Dallas, TX; Denver, CO; Fort Worth, TX; Lincoln, NE; North Kansas City |  | 2026-11-24 | FY2026 H-1B LCAs (11) |
 | TEGNA Inc. | [Producer](https://boards.greenhouse.io/tegnainc/jobs/5294878007?gh_jid=5294878007) | KUSA KTVD-TV Denver | $26.44 to $31.25/hour | 2026-11-24 |  |
@@ -137,7 +139,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | The Quality Group | [Packaging Designer (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/4967676101) | Hamburg (hybrid) |  | 2026-11-04 |  |
 | The Quality Group GmbH | [Packaging Designer (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/4967675101) | Hamburg (hybrid) |  | 2026-11-04 |  |
 | Virtualitics, Inc | [Product Designer](https://jobs.lever.co/virtualitics/1a10e5a8-1127-4e6e-a7a0-56f800398d19) | Remote |  | 2026-11-04 |  |
-| Patriot Growth Insurance Services, LLC | [Commercial Lines Producer](https://job-boards.greenhouse.io/patriotgrowthinsuranceservicesllc/jobs/4370621009) | Waterloo, IA | $55,000 to $260,000 | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | CannonDesign | [Designer - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8652909002) | St. Louis, MO |  | 2026-11-04 |  |
 | DLR Group | [Designer, Justice & Civic](https://job-boards.greenhouse.io/dlrgroup/jobs/5366446008) | Phoenix, Arizona, United States (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (12) |
 | PMG | [Graduate Leadership Program - Creative Motion Designer](https://job-boards.greenhouse.io/pmg/jobs/8594740002) | Dallas, Texas |  | 2026-11-04 |  |

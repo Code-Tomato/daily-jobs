@@ -1,11 +1,13 @@
 # Early careers at employers with H-1B filing history: Other engineering
 
-143 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
+144 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| McWane, Inc. | [Kennedy Valve- Engineering Intern](https://jobs.smartrecruiters.com/McWaneInc/3743990017540716-kennedy-valve-engineering-intern-) | Elmira, NY, us |  | 2026-12-19 | FY2026 H-1B LCAs (2) |
+| Siemens Energy | [Field Service Engineer - Early Career Engineering Training Program](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Field-Service-Engineer-Early-Career-Engineering-Training-Program/309836) | Orlando, Florida, United States; Illinois, United States; Pennsylvania | $72,000 to $79,000 | 2026-12-19 | FY2026 H-1B LCAs (88) |
 | Kiewit | [Tunnel Ventilation Engineer Intern - Summer 2027](https://kiewitcareers.kiewit.com/job/Raleigh-Tunnel-Ventilation-Engineer-Intern-Summer-2027-NC-27601/1436024400/) · Summer 2027 | Raleigh, NC, US |  | 2026-12-18 | FY2026 H-1B LCAs (17) |
 | Ultima Genomics | [Field Service Engineer I, Development Program](https://job-boards.greenhouse.io/ultimagenomics/jobs/6299874004) | Fremont, California, United States | $37/hour | 2026-12-18 | FY2026 H-1B LCAs (5) |
 | Synopsys | [Summer 2027 R&D Engineering Internship](https://synopsys.avature.net/careers/JobDetail/R-D-Engineering-Intern-20028/20028) · Summer 2027 | Sunnyvale |  | 2026-12-18 | FY2026 H-1B LCAs (200) |
@@ -22,7 +24,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | City and County of San Francisco | [Junior Engineer (Transportation) [5201] - Citywide (Eligible List ID # C00500)](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017357296-junior-engineer-transportation-5201-citywide-eligible-list-id-c00500-) | San Francisco, CA, us |  | 2026-12-10 | FY2026 H-1B LCAs (7) |
 | Parspec | [Application Engineer Intern](https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244) · Summer 2027 | Hybrid - San Mateo, California |  | 2026-12-08 | FY2026 H-1B LCAs (6) |
 | Rescale | [Intern - HPC Engineer, Services](https://jobs.ashbyhq.com/rescale/e9345800-2ed2-4871-a08a-69ef0470619a) · Spring 2027 | Remote (United States) |  | 2026-12-05 | FY2026 H-1B LCAs (3) |
-| Ultragenyx Pharmaceutical | [Co-op, Vector Engineering R&D](https://job-boards.greenhouse.io/ultragenyxpharmaceutical/jobs/4761055005?gh_jid=4761055005) | Somerville, MA |  | 2026-12-05 | FY2026 H-1B LCAs (5) |
 | Nanopath | [Diagnostics R&D Engineering Co-op (Jan '27 Start)](https://nanopath.com/careers?gh_jid=4605529005) | Cambridge, MA |  | 2026-12-05 | FY2026 H-1B LCAs (1) |
 | Simplehuman | [R&D Engineering Intern](https://simplehuman.bamboohr.com/careers/188) | Torrance, California, United States |  | 2026-12-04 | FY2026 H-1B LCAs (3) |
 | CoEnterprise | [Junior SFG Engineer](https://ats.rippling.com/coenterprise/jobs/ce445754-bb9d-4025-ba2c-80bdc52d2cb2) | Remote (United States) |  | 2026-12-03 | FY2026 H-1B LCAs (3) |

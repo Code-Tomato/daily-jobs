@@ -1,11 +1,13 @@
 # Early careers at employers with H-1B filing history: HR, legal and policy
 
-145 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
+120 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| United Talent Agency | [2027 Summer Technology Internship](https://jobs.ashbyhq.com/united-talent-agency/60a5daf6-c89e-4c52-9041-4ab3ba3310fc) · Summer 2027 | Los Angeles Office | $25/hour | 2026-12-19 | FY2026 H-1B LCAs (6) |
+| Keeley Construction | [Spring 2027 Talent Acquisition Co-Op (Full-Time)](https://job-boards.greenhouse.io/keeleyconstruction/jobs/4749988005) · Spring 2027 | St. Louis, Missouri, United States |  | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | Anchor QEA | [Internship - Legal](https://anchorqea.bamboohr.com/careers/888) · Summer 2027 | Houston, Texas, United States | $23/hour | 2026-12-18 | FY2026 H-1B LCAs (2) |
 | City of Philadelphia | [Policy and Analysis Intern](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167730199-policy-and-analysis-intern) · Spring 2027 | Philadelphia, PA, us | $17.63/hour | 2026-12-18 | FY2026 H-1B LCAs (23) |
 | InterSystems | [Government Affairs Intern](https://job-boards.greenhouse.io/intersystems/jobs/8237331003) | Boston, MA |  | 2026-12-18 | FY2026 H-1B LCAs (53) |
@@ -24,38 +26,17 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | pony.ai | [Technical Recruiter](https://apply.workable.com/j/F45EE3481E) | Fremont, California, United States | $60,000 to $100,000 | 2026-12-11 | FY2026 H-1B LCAs (12) |
 | Bertelsmann | [Regulatory Specialist](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000166283192-regulatory-specialist-) | Morrisville, North Carolina (NC), us |  | 2026-12-10 | FY2026 H-1B LCAs (1) |
 | City of Philadelphia | [Policy and Analysis Intern](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166230009-policy-and-analysis-intern) · Spring 2027 | Philadelphia, PA, us | $17.63/hour | 2026-12-10 | FY2026 H-1B LCAs (23) |
-| EOG Resources | [Geoscience Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11535&apply=yes&) | Denver, CO, US |  | 2026-12-10 | FY2026 H-1B LCAs (22) |
-| EOG Resources | [Geoscience Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11536&apply=yes&) | San Antonio, TX, US |  | 2026-12-10 | FY2026 H-1B LCAs (22) |
-| EOG Resources | [Geoscience Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11537&apply=yes&) | Midland, TX, US |  | 2026-12-10 | FY2026 H-1B LCAs (22) |
-| EOG Resources | [Geoscience Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11538&apply=yes&) | Houston, TX, US |  | 2026-12-10 | FY2026 H-1B LCAs (22) |
 | Southwest Research Institute | [STUDENT SPECIALIST - Recruitment](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=70-00125) | San Antonio, Texas |  | 2026-12-10 | FY2026 H-1B LCAs (12) |
 | Beauty Manufacturing Solutions Corp | [Quality Compliance Technician I - 3rd Shift](https://ats.rippling.com/bmsc-careers/jobs/04d93783-b346-43eb-be08-e789f871940e) | Coppell, TX |  | 2026-12-08 | FY2026 H-1B LCAs (1) |
-| EOG Resources | [Environmental Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11529&apply=yes&) | Midland, TX, US |  | 2026-12-08 | FY2026 H-1B LCAs (22) |
-| EOG Resources | [Information Systems Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11531&apply=yes&) | Houston, TX, US |  | 2026-12-08 | FY2026 H-1B LCAs (22) |
-| EOG Resources | [Information Systems Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11532&apply=yes&) | Houston, TX, US |  | 2026-12-08 | FY2026 H-1B LCAs (22) |
-| EOG Resources | [Information Systems Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11533&apply=yes&) | Houston, TX, US |  | 2026-12-08 | FY2026 H-1B LCAs (22) |
-| EOG Resources | [Information Systems Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11534&apply=yes&) | Houston, TX, US |  | 2026-12-08 | FY2026 H-1B LCAs (22) |
 | Beauty Manufacturing Solutions Corp | [Quality Compliance Technician I (Finished Goods) - 1st Shift](https://ats.rippling.com/bmsc-careers/jobs/caa4cc13-afe4-49a4-9221-48f02d19325f) | Coppell, TX |  | 2026-12-05 | FY2026 H-1B LCAs (1) |
 | Xometry | [Recruiting Intern](https://job-boards.greenhouse.io/xometry/jobs/5317288007) | North Bethesda, MD | $22/hour | 2026-12-05 | FY2026 H-1B LCAs (13) |
 | Xometry | [Talent Management Intern](https://job-boards.greenhouse.io/xometry/jobs/5317278007) | North Bethesda, MD | $22/hour | 2026-12-05 | FY2026 H-1B LCAs (13) |
 | Proofpoint | [HR Shared Services Intern](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Pittsburgh-PA/HR-Shared-Services-Intern_R15070) | Pittsburgh, PA |  | 2026-12-04 | FY2026 H-1B LCAs (35) |
 | Barnes & Thornburg LLP | [2027 BT RISE Internship - Human Resources](https://jobs.ashbyhq.com/barnes/fe259ef2-8e4b-4d43-9c2f-b2fc147fbf3e) | Indianapolis |  | 2026-12-03 | FY2026 H-1B LCAs (3) |
 | Create Music Group | [Business and Legal Affairs Intern](https://ats.rippling.com/createmusicgroup/jobs/1f81f6fa-7eeb-4bb4-8810-1c19f39aa782) · Spring 2027 | Remote (United States) |  | 2026-12-03 | FY2026 H-1B LCAs (4) |
-| EOG Resources | [Engineering Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11517&apply=yes&) | San Antonio, TX, US |  | 2026-12-03 | FY2026 H-1B LCAs (22) |
-| EOG Resources | [Engineering Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11498&apply=yes&) | Denver, CO, US |  | 2026-12-03 | FY2026 H-1B LCAs (22) |
-| EOG Resources | [Engineering Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11507&apply=yes&) | Monahans, TX, US |  | 2026-12-03 | FY2026 H-1B LCAs (22) |
-| EOG Resources | [Engineering Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11508&apply=yes&) | Monahans, TX, US |  | 2026-12-03 | FY2026 H-1B LCAs (22) |
-| EOG Resources | [Engineering Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11509&apply=yes&) | Jal, NM, US |  | 2026-12-03 | FY2026 H-1B LCAs (22) |
-| EOG Resources | [Engineering Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11510&apply=yes&) | Jal, NM, US |  | 2026-12-03 | FY2026 H-1B LCAs (22) |
 | Flexport | [Recruiter](https://job-boards.greenhouse.io/flexport/jobs/8432559) | Chicago, Illinois, United States; Los Angeles, California, United Stat |  | 2026-12-02 | FY2026 H-1B LCAs (29) |
 | INFICON | [Legal Intern - Summer 2027](https://jobs.smartrecruiters.com/INFICON2/744000164557470-legal-intern-summer-2027) · Summer 2027 | East Syracuse, NY, us | $20 to $34/hour | 2026-12-02 | FY2026 H-1B LCAs (1) |
-| EOG Resources | [Engineering Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11516&apply=yes&) | San Antonio, TX, US |  | 2026-12-01 | FY2026 H-1B LCAs (22) |
 | EOG Resources | [Engineering Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11519&apply=yes&) | San Antonio, TX, US |  | 2026-12-01 | FY2026 H-1B LCAs (22) |
-| EOG Resources | [Engineering Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11520&apply=yes&) | Gonzales, TX, US |  | 2026-12-01 | FY2026 H-1B LCAs (22) |
-| EOG Resources | [Engineering Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11521&apply=yes&) | Jourdanton, TX, US |  | 2026-12-01 | FY2026 H-1B LCAs (22) |
-| EOG Resources | [Engineering Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11522&apply=yes&) | Jourdanton, TX, US |  | 2026-12-01 | FY2026 H-1B LCAs (22) |
-| EOG Resources | [Engineering Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11494&apply=yes&) | New Albany, OH, US |  | 2026-12-01 | FY2026 H-1B LCAs (22) |
-| EOG Resources | [Engineering Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11496&apply=yes&) | Corpus Christi, TX, US |  | 2026-12-01 | FY2026 H-1B LCAs (22) |
 | Kiewit | [Field HR Intern- TIC Power](https://kiewitcareers.kiewit.com/TIC/job/Redfield-Field-HR-Intern-TIC-Power-AR/1453599800/) | Forsyth, GA, US |  | 2026-11-25 | FY2026 H-1B LCAs (17) |
 | Formlabs | [Campus Recruiting Intern (Winter/Spring 2027)](https://careers.formlabs.com/job/8413030/apply/?gh_jid=8413030) · Spring 2027 | Somerville, MA |  | 2026-11-24 | FY2026 H-1B LCAs (19) |
 | Beauty Manufacturing Solutions Corp | [Quality Compliance Technician I (Finished Goods) - 2nd Shift](https://ats.rippling.com/bmsc-careers/jobs/30e708e9-ba8b-4edb-b102-7428b6263fbc) | Coppell, TX |  | 2026-11-24 | FY2026 H-1B LCAs (1) |
@@ -66,14 +47,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Barnes & Thornburg LLP | [Intellectual Property Technical Specialist – Life Sciences](https://jobs.ashbyhq.com/barnes/a192db79-e444-43b1-95a7-ea299c36a54a) | Chicago |  | 2026-11-20 | FY2026 H-1B LCAs (3) |
 | Barnes & Thornburg LLP | [Intellectual Property Technical Specialist – Life Sciences](https://jobs.ashbyhq.com/barnes/ed982493-06f0-4aaf-a8f3-98e42243d508) | Ann Arbor |  | 2026-11-20 | FY2026 H-1B LCAs (3) |
 | TikTok | [Talent Acquisition Intern (TikTok Shop) - 2027 Start](https://lifeattiktok.com/search/7709668540185856261) | San Jose, California, United States of America |  | 2026-11-20 | FY2026 H-1B LCAs (409) |
-| Molina Healthcare | [Legal & Compliance Internship (Remote) – Summer 2027 (Undergraduate)](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040174) · Summer 2027 | United States (remote) |  | 2026-11-18 | FY2026 H-1B LCAs (43) |
 | Quintairos, Prieto, Wood & Boyer, P.A. | [Paralegal– Foreclosure / Default Servicing](https://ats.rippling.com/qpwblaw/jobs/80685070-7423-40cc-b1fb-abeae0260340) | FL |  | 2026-11-18 | FY2026 H-1B LCAs (3) |
 | VITRA Health | [Quality Improvement & NCQA Specialist](https://vitra-health.breezy.hr/p/6c73affa12a2-quality-improvement-ncqa-specialist) | Braintree, MA |  | 2026-11-18 | FY2026 H-1B LCAs (1) |
-| EOG Resources | [Engineering Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11492&apply=yes&) | New Albany, OH, US |  | 2026-11-18 | FY2026 H-1B LCAs (22) |
 | BorgWarner | [Legal Intern](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Legal-Intern_R2026-4015) · Summer 2027 | Auburn Hills - Michigan - USA |  | 2026-11-17 | FY2026 H-1B LCAs (3) |
 | Duetti | [2027 Summer Internship - Legal](https://jobs.lever.co/duetti/473392d1-a6ea-4b4a-a72a-65d6f36f2e26) · Summer 2027 | New York, NY | $109,000 to $111,360 | 2026-11-17 | FY2026 H-1B LCAs (2) |
-| EOG Resources | [Land Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11468&apply=yes&) | Midland, TX, US |  | 2026-11-17 | FY2026 H-1B LCAs (22) |
-| EOG Resources | [Land Intern](https://careers.eogresources.com/jobdetails.asp?jo_num=11469&apply=yes&) | San Antonio, TX, US |  | 2026-11-17 | FY2026 H-1B LCAs (22) |
 | Elevance Health | [Legal, Public Affairs and Compliance (LPAC) Intern – Summer 2027](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Legal--Public-Affairs-and-Compliance--LPAC--Intern---Summer-2027-_JR212773) · Summer 2027 | IN-INDIANAPOLIS, 220 VIRGINIA AVE | $20.64 to $38.32/hour | 2026-11-15 | FY2026 H-1B LCAs (233) |
 | TriEdge Investments | [Legal Intern - Winter 2027](https://jobs.ashbyhq.com/triedge-investments/1dc3df72-8d51-4ef6-bc2e-20a7433cc3f5) · Winter 2027 | New York City | $30/hour | 2026-11-14 | FY2026 H-1B LCAs (3) |
 | Center for Strategic and International Studies, Inc. | [Spring Intern, Geopolitics and Foreign Policy Department and Middle East Program](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4503266009) · Spring 2027 | Washington, D.C. | $18.40 to $20.40/hour | 2026-11-13 | FY2026 H-1B LCAs (8) |
@@ -116,10 +93,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Republic Services | [Compliance and Reporting Specialist (California Remote)](https://jobs.republicservices.com/us/en/job/R-187378) | Anaheim, California, United States of America (remote) | $20.35 to $28/hour | 2026-10-29 | FY2026 H-1B LCAs (17) |
 | BorgWarner | [HR Intern - Bilingual (English & Spanish)](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/HR-Intern_R2026-4081) | Auburn Hills - Michigan - USA |  | 2026-10-28 | FY2026 H-1B LCAs (3) |
 | Formlabs | [Legal Intern (Summer 2027)](https://careers.formlabs.com/job/8319490/apply/?gh_jid=8319490) · Summer 2027 | Somerville, MA |  | 2026-10-28 | FY2026 H-1B LCAs (19) |
-| Texas Tech University | [Research Compliance Specialist I](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=926848) | Lubbock, Texas, US | $21.39 to $34.23/hour | 2026-10-28 | FY2026 H-1B LCAs (87) |
 | Elevance Health | [Public Policy Intern - Summer 2027](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/DC-WASHINGTON-1001-PENNSYLVANIA-AVE-NW-STE-710/Public-Policy-Intern---Summer-2027_JR202078) · Summer 2027 | DC-WASHINGTON, 1001 PENNSYLVANIA AVE NW, STE 710 | $19.78 to $28.26/hour | 2026-10-27 | FY2026 H-1B LCAs (233) |
 | Zillow | [HR Undergraduate Intern - People Org](https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/HR-Undergraduate-Intern---People-Org_P751612-1) | Seattle-WA-2nd Ave (hybrid) | $60,000 to $96,000 | 2026-10-27 | FY2026 H-1B LCAs (83) |
-| Datadog | [Manager, Business Recruiting - GTM](https://careers.datadoghq.com/detail/8306557/?gh_jid=8306557) | Boston, Massachusetts, USA; New York, New York, USA | $143,000 to $190,000 | 2026-10-22 | FY2026 H-1B LCAs (75) |
+| Datadog | [Manager, Business Recruiting - GTM](https://careers.datadoghq.com/detail/8306557/?gh_jid=8306557) | Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, | $143,000 to $190,000 | 2026-10-22 | FY2026 H-1B LCAs (75) |
 | Edwards Lifesciences | [First Shift Entry Level Machine Operator $19.50/hr](https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---Utah--Salt-Lake-City/First-Shift-Entry-Level-Machine-Operator--1950-hr_Req-51654) | USA - Utah – Salt Lake City | $19.50/hour | 2026-10-20 | FY2026 H-1B LCAs (41) |
 | Edwards Lifesciences | [Second Shift Entry Level Machine Operator $21.45/hr](https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---Utah--Salt-Lake-City/Second-Shift-Entry-Level-Machine-Operator--2145-hr_Req-51655) | USA - Utah – Salt Lake City | $19.50/hour | 2026-10-20 | FY2026 H-1B LCAs (41) |
 | Edwards Lifesciences | [Second Shift Entry Level Assembler $21.45/hr](https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---Utah--Salt-Lake-City/Second-Shift-Entry-Level-Assembler--1950-_Req-51650) | USA - Utah – Salt Lake City | $19.50/hour | 2026-10-20 | FY2026 H-1B LCAs (41) |
@@ -135,7 +111,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Kinder Morgan | [2027 BOLT Intern - Land and Right of Way (OSG)](https://careers.kindermorgan.com/careers-home/jobs/6183) | HOUSTON, Texas |  | 2026-10-20 | FY2026 H-1B LCAs (5) |
 | Coinbase | [Payment Risk Intern](https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447) · Summer 2027 | Hybrid - New York, NY | $40/hour | 2026-10-20 | FY2026 H-1B LCAs (136) |
 | Coinbase | [Policy Intern](https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556) · Summer 2027 | Hybrid - New York, NY | $40/hour | 2026-10-20 | FY2026 H-1B LCAs (136) |
-| Lambda | [Legal Intern - Fall 2026](https://jobs.ashbyhq.com/Lambda/28fe6ae2-c6f7-4097-bded-b0fa291d783a) · Fall 2026 | San Francisco Office (Second St) |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | ByteDance | [Talent Acquisition Partner - TAC Early Career (AMS)](https://joinbytedance.com/search/7662521405750380853) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
 | ByteDance | [Organizational Effectiveness Graduate (RD Mid-Platform) - 2027 Start](https://joinbytedance.com/search/7688391015880083717) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
 | ByteDance | [Intelligent Sensing Intern - Low-power Agent Sensing and Computing Systems - Global Frontier Tech Recruitment ](https://joinbytedance.com/search/7629210458173556997) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |

@@ -1,11 +1,17 @@
 # Early careers at employers with H-1B filing history: Hardware, chips and embedded
 
-378 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
+380 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Alarm.com | [Device Engineer I](https://job-boards.greenhouse.io/alarmcom/jobs/8967389002) | Tysons, Virginia | $80,000 to $100,000 | 2026-12-19 | FY2026 H-1B LCAs (8) |
+| Apex Clean Energy | [Electrical Engineering Summer Associate](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167965517-electrical-engineering-summer-associate) · Summer | Charlottesville, VA, us | $19 to $29/hour | 2026-12-19 | FY2026 H-1B LCAs (4) |
+| BAYADA Home Health Care | [DSP - Special Needs Caregiver](https://jobs.bayada.com/en/jobs?gh_jid=8992657002) | Greensboro, NC 27401 / 36.070605863 / -79.771377554 | $16 to $16.50/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
+| Lam Research | [Process Engineer 1](https://careers.lamresearch.com/careers/job/1099557229334) | Tualatin, OR, US |  | 2026-12-19 | FY2026 H-1B LCAs (278) |
+| Olsson | [Associate Electrical Engineer-Federal Engineering & Design](https://job-boards.greenhouse.io/olsson/jobs/5515330008) | Remote |  | 2026-12-19 | FY2026 H-1B LCAs (11) |
+| Shield AI | [Summer 2027 - Flight Test Engineering Intern - 001](https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f) · Summer 2027 | Dallas, TX, US |  | 2026-12-19 | defense-linked, FY2026 H-1B LCAs (2) |
 | BAYADA Home Health Care | [ASL Interpreter / DSP](https://jobs.bayada.com/en/jobs?gh_jid=8990523002) | Morganton, NC 28655 / 35.734292883 / -81.713946648 | $15 to $17/hour | 2026-12-18 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP) / Special Needs Caregiver](https://jobs.bayada.com/en/jobs?gh_jid=8990394002) | Harrisonville, MO 64701 / 38.648093024 / -94.339369912 | $19/hour | 2026-12-18 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Part-time Special Needs Caregiver (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8990397002) | Liberty, MO 64069 / 39.231181 / -94.432794 | $19/hour | 2026-12-18 | FY2026 H-1B LCAs (1) |
@@ -65,7 +71,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8974112002) | Philadelphia, PA 19115 / 40.090437525 / -75.038427814 | $18/hour | 2026-12-08 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8973123002) | Dover, DE 19901 / 39.154775745 / -75.516464902 | $17.50 to $18/hour | 2026-12-05 | FY2026 H-1B LCAs (1) |
 | Zap Energy | [Associate Electrical Engineer](https://ats.rippling.com/zap-energy-careers/jobs/f17ebfa7-6915-471d-b2a7-16a4a07ec344) | Everett, WA | $90,000 to $110,000 | 2026-12-05 | FY2026 H-1B LCAs (2) |
-| Molina Healthcare | [Electronic Data Interchange Intern(Remote) – Summer 2027 (Undergraduate)](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040156) · Summer 2027 | United States (remote) |  | 2026-12-04 | FY2026 H-1B LCAs (43) |
 | Gotion, Inc. | [Electrical Technician (2nd shift)](https://job-boards.greenhouse.io/gotion/jobs/8971164002) | Manteno, Illinois | $30 to $42/hour | 2026-12-04 | FY2026 H-1B LCAs (7) |
 | Gotion, Inc. | [Electrical Technician (3rd shift)](https://job-boards.greenhouse.io/gotion/jobs/8971353002) | Manteno, Illinois | $30 to $42/hour | 2026-12-04 | FY2026 H-1B LCAs (7) |
 | Siemens | [Electrical Assembler I - 3rd Shift](https://jobs.siemens.com/en_US/externaljobs/JobDetail/525330) | Wendell, North Carolina, United States of America |  | 2026-12-04 | FY2026 H-1B LCAs (68) |
@@ -84,7 +89,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Quaise Energy, Inc | [Electromagnetics Engineer](https://job-boards.greenhouse.io/quaise/jobs/4254003009) | Houston, TX |  | 2026-12-02 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP) - Part-time](https://jobs.bayada.com/en/jobs?gh_jid=8966136002) | Raleigh, NC 27610 / 35.756422694 / -78.577185011 | $100/hour | 2026-12-01 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP) - Spanish Bilingual](https://jobs.bayada.com/en/jobs?gh_jid=8965250002) | Salisbury, NC 28146 / 35.615653335 / -80.428960371 | $16/hour | 2026-12-01 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [DSP - Special Needs Caregiver](https://jobs.bayada.com/en/jobs?gh_jid=8966415002) | Greensboro, NC 27401 / 36.070605863 / -79.771377554 | $15 to $16/hour | 2026-12-01 | FY2026 H-1B LCAs (1) |
 | Rambus | [System Validation Engineering Intern](https://careers-rambus.icims.com/jobs/23431/system-validation-engineering-intern/job) | San Jose, CA |  | 2026-12-01 | FY2026 H-1B LCAs (15) |
 | Texas Instruments | [Digital Design Development Program](https://careers.ti.com/en/sites/CX_1/job/25020440) | Tucson, AZ, United States |  | 2026-12-01 | FY2026 H-1B LCAs (165) |
 | Trimble | [Firmware Engineering Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163) | US - OH, Dayton | $21.39 to $26.73/hour | 2026-12-01 | FY2026 H-1B LCAs (56) |
@@ -233,8 +237,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | IXL Learning | [Associate Digital Designer](https://www.ixl.com/company/jobs?gh_jid=8856961002) | San Mateo, CA |  | 2026-11-04 | FY2026 H-1B LCAs (27) |
 | Carlisle | [R&D Process Engineer](https://jobs.smartrecruiters.com/Carlisle/3743990016057435-r-d-process-engineer-) | Senatobia, Mississippi, us (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Rivian and Volkswagen Group Technologies | [Hardware Thermal Simulation Engineering Intern at UIUC Research Park (January-August 2027)](https://jobs.ashbyhq.com/rivianvw.tech/526c87f2-fba4-4744-8b87-1cb949b5cdfc) | Champaign, Illinois |  | 2026-11-04 | FY2026 H-1B LCAs (133) |
-| Olsson | [Associate Electrical Engineer-Federal Engineering & Design](https://job-boards.greenhouse.io/olsson/jobs/5446806008) | Arizona - Remote; Arkansas - Remote; Florida - Remote; Georgia - Remot |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
-| Arc Boat Company | [Vehicle Controls Engineering Intern](https://job-boards.greenhouse.io/arcboatcompany/jobs/5442902008) | Torrance, CA | $42/hour | 2026-11-04 | FY2026 H-1B LCAs (9) |
 | Relling | [Controls Engineering Intern](https://jobs.ashbyhq.com/Relling/7bd1608d-00e2-432a-b2ff-99ce92c13cf3) | San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Relling | [Controls Engineer - New Grad](https://jobs.ashbyhq.com/Relling/44ce58c4-d5a1-436e-8687-870c8f9d778a) | San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | LG Energy Solution Arizona | [Engineer I, Equipment](https://job-boards.greenhouse.io/lgenergyaz/jobs/5441942008) | Queen Creek, Arizona |  | 2026-11-04 | FY2026 H-1B LCAs (13) |

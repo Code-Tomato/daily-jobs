@@ -1,11 +1,11 @@
 # International students and practical training
 
-Includes conditional routes for students. Read each condition and confirm timing, degree and future sponsorship. H-1B history is a name match to past filings. Updated 2026-12-18: **180** open, **9** first seen in the last 7 days.
+Includes conditional routes for students. Read each condition and confirm timing, degree and future sponsorship. H-1B history is a name match to past filings. Updated 2026-12-19: **180** open, **8** first seen in the last 7 days.
 
 | Field | Open | New this week |
 |---|---:|---:|
 | [Software engineering](international-students-software.md) | 22 | 0 |
-| [Data, ML and AI](international-students-data.md) | 22 | 2 |
+| [Data, ML and AI](international-students-data.md) | 22 | 1 |
 | [Hardware, chips and embedded](international-students-hardware.md) | 20 | 0 |
 | [Mechanical, aerospace and manufacturing](international-students-mechanical.md) | 8 | 0 |
 | [Civil, construction and environmental](international-students-civil.md) | 2 | 0 |
@@ -13,13 +13,13 @@ Includes conditional routes for students. Read each condition and confirm timing
 | [Healthcare](international-students-healthcare.md) | 27 | 0 |
 | [Finance, accounting and banking](international-students-finance.md) | 4 | 0 |
 | [Product, program and project management](international-students-product.md) | 7 | 0 |
-| [Business, consulting and operations](international-students-business.md) | 36 | 5 |
+| [Business, consulting and operations](international-students-business.md) | 35 | 5 |
 | [Sales, marketing and communications](international-students-sales.md) | 6 | 1 |
 | [Design and creative](international-students-design.md) | 1 | 0 |
-| [HR, legal and policy](international-students-people.md) | 7 | 1 |
+| [HR, legal and policy](international-students-people.md) | 7 | 0 |
 | [Education](international-students-education.md) | 2 | 0 |
 | [Skilled trades, service and retail](international-students-trades.md) | 2 | 0 |
-| [Other engineering](international-students-engineering.md) | 5 | 0 |
+| [Other engineering](international-students-engineering.md) | 6 | 1 |
 | [Other](international-students-other.md) | 5 | 0 |
 
 Back to the [README](../README.md).

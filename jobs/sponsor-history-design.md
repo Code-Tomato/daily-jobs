@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Design and creative
 
-67 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
+63 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -22,7 +22,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Duolingo | [Creative Technology, Thrive Intern](https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002) · Winter 2028 | Pittsburgh, PA | $34 to $36/hour | 2026-12-08 | FY2026 H-1B LCAs (106) |
 | Duolingo | [Motion Designer Thrive Intern](https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002) · Winter 2028 | Detroit, MI | $34 to $36/hour | 2026-12-08 | FY2026 H-1B LCAs (106) |
 | Duolingo | [Technical Animator, Thrive Intern](https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002) · Winter 2028 | Pittsburgh, PA | $34 to $36/hour | 2026-12-08 | FY2026 H-1B LCAs (106) |
-| Navy Federal Credit Union | [Multimedia Designer I (Training)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/35074) | Pensacola, FL, United States |  | 2026-12-08 | FY2026 H-1B LCAs (120) |
 | Atalanta | [Design Intern](https://jobs.ashbyhq.com/atalanta/10f3431f-ca35-45ef-a0f1-57f2eb4a5a97) | Washington D.C. | $80,000 to $120,000 | 2026-12-07 | FY2026 H-1B LCAs (2) |
 | Lam Research | [Technical Game Designer 1](https://careers.lamresearch.com/careers/job/1099557480223) | Fremont, CA, US | $84,000 to $136,500 | 2026-12-05 | FY2026 H-1B LCAs (278) |
 | Equinox | [Junior Designer, Renovations](https://jobs.smartrecruiters.com/Equinox/744000164852612-junior-designer-renovations) | New York, NY, us | $67,000 to $70,000 | 2026-12-03 | FY2026 H-1B LCAs (1) |
@@ -34,7 +33,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Texas A&M University | [CEHD - Graphic Designer I](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/CEHD---Graphic-Designer-I_R-099151-1) | College Station, TX |  | 2026-11-25 | FY2026 H-1B LCAs (160) |
 | Motorola Solutions | [UX Researcher](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Georgia-Remote-Work/UX-Researcher_R69427) | Georgia Remote Work | $90,000 to $100,000 | 2026-11-24 | FY2026 H-1B LCAs (143) |
 | Olsson | [Controls Revit Designer – Data Center](https://job-boards.greenhouse.io/olsson/jobs/5489888008) | Dallas, TX; Denver, CO; Fort Worth, TX; Lincoln, NE; North Kansas City |  | 2026-11-24 | FY2026 H-1B LCAs (11) |
-| Ironclad | [Junior Production Designer](https://jobs.ashbyhq.com/ironcladhq/ef2767b4-566d-4685-a136-aca0a756bf62) | San Francisco |  | 2026-11-21 | FY2026 H-1B LCAs (19) |
 | Blizzard Entertainment | [Blizzard 2027 Summer Internships - Game Design (Card Design)](https://careers.blizzard.com/global/en/job/R028379) · Summer 2027 | Irvine, California, United States of America | $20 to $50/hour | 2026-11-20 | FY2026 H-1B LCAs (46) |
 | Blizzard Entertainment | [Blizzard 2027 Summer Internships - Game Design (Systems Design)](https://careers.blizzard.com/global/en/job/R028377) · Summer 2027 | Irvine, California, United States of America | $20 to $50/hour | 2026-11-20 | FY2026 H-1B LCAs (46) |
 | University of Pikeville | [WS - Spring Term - INTERNSHIP – Mountain Top Media – Videographer – IWS](https://upike.bamboohr.com/careers/625) · Spring | Pikeville, Kentucky, United States |  | 2026-11-18 | FY2026 H-1B LCAs (1) |
@@ -42,12 +40,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AccuWeather | [Weather Graphics Production Artist](https://job-boards.greenhouse.io/accuweather/jobs/8367396) | State College, PA |  | 2026-11-10 | FY2026 H-1B LCAs (1) |
 | Deeplocal | [Creative Technology Intern- Summer 2027](https://job-boards.greenhouse.io/deeplocal/jobs/8360330) · Summer 2027 | Pittsburgh | $29 to $37/hour | 2026-11-07 | FY2026 H-1B LCAs (1) |
 | Skydio | [UX Product Design Intern](https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1) | San Mateo, California, United States | $47 to $70/hour | 2026-11-07 | defense-linked, FY2026 H-1B LCAs (36) |
-| Crystal Dynamics | [Game Design Intern [Spring 2027]](https://job-boards.greenhouse.io/crystaldynamics/jobs/4747682005) · Spring 2027 | Remote/Flexible - United States | $21 to $24/hour | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Embedding VC | [Product Designer](https://jobs.ashbyhq.com/embedding-vc/e5cc6c69-27a2-4fe1-992e-7246c1130515) | Mountain View, CA | $120,000 to $170,000 | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Mammoth Brands | [Junior Creative Strategist](https://job-boards.greenhouse.io/mammothbrands/jobs/8192193) | New York, NY | $90,800 to $113,500 | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | Hachette Book Group | [Junior Designer, Artisan Books](https://jobs.gem.com/hachette-book-group/am9icG9zdDq4gNO5VDyVBFM9h0FQsnZv) | 1290 Avenue of the Americas | $55,500 | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | Timmons Group | [Landscape Designer Internship - Summer 2027](https://jobs.smartrecruiters.com/TimmonsGroup1/744000148861879-landscape-designer-internship-summer-2027) · Summer 2027 | Charlottesville, VA, us | $25/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| Patriot Growth Insurance Services, LLC | [Commercial Lines Producer](https://job-boards.greenhouse.io/patriotgrowthinsuranceservicesllc/jobs/4370621009) | Waterloo, IA | $55,000 to $260,000 | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | DLR Group | [Designer, Justice & Civic](https://job-boards.greenhouse.io/dlrgroup/jobs/5366446008) | Phoenix, Arizona, United States (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (12) |
 | SWA Group | [Entry-Level Landscape Designer (1-3 years)](https://swa-group.breezy.hr/p/6da9365001fb-entry-level-landscape-designer-1-3-years) | Sausalito, CA |  | 2026-11-04 | FY2026 H-1B LCAs (24) |
 | OpenArt AI | [Product UI/UX Designer - Junior Level](https://jobs.ashbyhq.com/openart/4cc44d51-f824-4d54-bbfa-25a1937bec2d) | San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (15), visa sponsorship possible |

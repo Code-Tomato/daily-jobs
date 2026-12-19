@@ -1,6 +1,6 @@
 # Internships and co-ops: Science and research
 
-148 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
+142 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -49,14 +49,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | National Laboratory of the Rockies (NREL) | [Post Undergraduate/Graduate (Year-Round) Intern – Molecular Biology](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Post-Undergraduate-Graduate--Year-Round--Intern---Molecular-Biology_R14633) | Golden, CO | $39,600 to $63,400 | 2026-12-04 |  |
 | Western Digital | [Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer](https://jobs.smartrecruiters.com/WesternDigital/744000165094193-summer-2027-intern-material-scientist-thin-film-processes-engineer) · Summer 2027 | Fremont, CA, us |  | 2026-12-04 |  |
 | AbbVie | [2027 Genomic Medicine Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017201316-2027-genomic-medicine-intern-phd-) | North Chicago, IL, us |  | 2026-12-03 | FY2026 H-1B LCAs (178) |
-| Cedars-Sinai | [Research Intern, Koltsova Lab](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22473) | Los Angeles, CA, United States |  | 2026-12-03 |  |
 | BioAgilytix | [Scientific Research Intern](https://jobs.lever.co/bioagilytix/15cf94be-093e-49a6-ad47-e5aea261829e) | San Diego, CA |  | 2026-12-02 |  |
-| BioAgilytix | [Scientific Research Intern](https://jobs.lever.co/bioagilytix/b4b50775-e027-48c5-8f4a-1a82e283ae47) | Boston, MA |  | 2026-12-02 |  |
 | Calico | [Intern, Vascular Cell Biology (BS)](https://www.calicolabs.com/careers/?gh_jid=8967933002) · Fall 2027 | South San Francisco, CA | $45 to $65/hour | 2026-12-02 |  |
-| Cedars-Sinai | [Research Intern, Atkins Lab](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22472) | Los Angeles, CA, United States |  | 2026-12-02 |  |
-| Cedars-Sinai | [Research Intern - Grivennikov Lab](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22493) | Los Angeles, CA, United States |  | 2026-12-02 |  |
-| Cedars-Sinai | [Research Intern, Grivennikov Lab](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22492) | Los Angeles, CA, United States |  | 2026-12-02 |  |
-| Western Midstream | [Lab Experiments Intern](https://careers.westernmidstream.com/job/Billerica-Lab-Experiments-Intern-MA-01821/1454512400/) | The Woodlands, TX, US |  | 2026-12-01 |  |
+| Western Midstream | [Lab Experiments Intern](https://careers.westernmidstream.com/job/Billerica-Lab-Experiments-Intern-MA-01821/1454512400/) | Billerica, MA, US |  | 2026-12-01 |  |
 | Pacific Northwest National Laboratory | [PhD Intern - Electrochemical Recovery and Separation of Critical Minerals (Winter 2027)](https://careers.pnnl.gov/careers-home/jobs/14705) · Winter 2027 | Richland, Washington | $24.04 to $36.06/hour | 2026-11-26 | US citizens/persons only, clearance |
 | Dozee | [Intern - Clinical Research](https://jobs.lever.co/dozee/0e4a7863-9405-4e89-a961-acc4a94cf7bc) | Lake Jackson, Texas |  | 2026-11-25 |  |
 | Amgen | [Grad Intern – Genetic Medicines (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---Thousand-Oaks/Grad-Intern---Genetic-Medicines--Summer-2027-_R-261455) · Summer 2027 | US - California - Thousand Oaks | $35.34 to $41.20/hour | 2026-11-24 |  |
@@ -92,7 +87,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Amgen | [Grad Intern – R&D Translational Immunology (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Grad-Intern---R-D-Translational-Immunology--Summer-2027-_R-260620) · Summer 2027 | US - California - South San Francisco | $35.34 to $41.20/hour | 2026-11-05 |  |
 | Rasirc | [Chemical Engineering Intern (R&D)](https://rasirc.bamboohr.com/careers/120) | San Diego, California, United States | $20 to $25/hour | 2026-11-05 | US citizens/persons only |
 | BillionToOne | [Research Associate Intern](https://jobs.ashbyhq.com/billiontoone/9aaeac68-f686-4aa7-b6ab-6dbc8dd65fa3) · Fall 2027 | Menlo Park | $25/hour | 2026-11-05 | FY2026 H-1B LCAs (8) |
-| Foth | [Geology Intern (Summer 2027)](https://jobs.lever.co/foth/3f136255-1052-4b7b-abc4-0aa0c7f354c3) · Summer 2027 | Green Bay, Wisconsin |  | 2026-11-05 |  |
 | ANS | [Lab Engineer (Intern)](https://jobs.lever.co/ans/3700266c-cbf2-4735-893a-f73d34be5862) · Fall 2025 | Alvarado, TX |  | 2026-11-05 |  |
 | University of Pikeville | [WS - Spring Term INTERNSHIP - Biology Agricultural Research Technologist - FWS](https://upike.bamboohr.com/careers/564) · Spring | Pikeville, Kentucky, United States |  | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | University of Pikeville | [WS - NSF Biology Student Researcher - IWS](https://upike.bamboohr.com/careers/476) | Pikeville, Kentucky, United States | $10.50/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |

@@ -1,11 +1,22 @@
 # Internships and co-ops: Skilled trades, service and retail
 
-627 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
+633 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Acds | [Help Desk Technician Apprentice](https://jobs.lever.co/acds/718b678e-2b21-41cd-826d-ec14ec024df6) | Jonesboro, AR |  | 2026-12-19 |  |
+| AIR Communities | [Apartment Service Technician Apprentice - Oak Row North Dallas](https://jobs.smartrecruiters.com/AIRCommunities/744000167969805-apartment-service-technician-apprentice-oak-row-north-dallas) | Dallas, TX, us | $22/hour | 2026-12-19 |  |
+| Black & Veatch | [4693 - Laborer Apprentice 3 (Solar)](https://careers.bv.com/OCI/job/Lake-Cormorant-4693-Laborer-Apprentice-3-%28Solar%29-MS-38641/1467871533/) | Lake Cormorant, MS, US |  | 2026-12-19 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Black & Veatch | [1070 - Laborer Apprentice 1 (Solar)](https://careers.bv.com/OCI/job/Lake-Cormorant-1070-Laborer-Apprentice-1-%28Solar%29-MS-38641/1467883833/) | Lake Cormorant, MS, US |  | 2026-12-19 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| California Closets | [Installation Technician (Apprentice level)](https://jobs.smartrecruiters.com/CaliforniaClosets/744000167914959-installation-technician-apprentice-level-) | Phoenix, AZ, us | $20 to $24/hour | 2026-12-19 |  |
+| Harvard University | [Arboretum Apprentice](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017540426-arboretum-apprentice) | Boston, MA, us | $25.75/hour | 2026-12-19 | FY2026 H-1B LCAs (153), no visa sponsorship |
+| M Booth | [Summer 2027 Intern, FAM (Food, Fitness and More)](https://job-boards.greenhouse.io/mbooth/jobs/8987768002) · Summer 2027 | New York, NY | $20/hour | 2026-12-19 |  |
+| Sonic Automotive | [Powersports Apprentice Technician - Team Mancuso Powersports South](https://jobs.smartrecruiters.com/SonicAutomotive/744000167971989-powersports-apprentice-technician-team-mancuso-powersports-south) | La Marque, TX, us | $20/hour | 2026-12-19 |  |
+| Sonic Automotive | [Apprentice Technician - Audi Owings Mills](https://jobs.smartrecruiters.com/SonicAutomotive/744000167935705-apprentice-technician-audi-owings-mills) | Owings Mills, MD, us | $18 to $22/hour | 2026-12-19 |  |
+| Service Champions | [Plumbing Installer Apprentice](https://job-boards.greenhouse.io/servicechampions/jobs/5506733008) | Brea, California, United States | $50,000 to $80,000 | 2026-12-19 |  |
+| Ces | [Apprentice Residential Electrician](https://careers.in-charge-electric.com/en/postings/a067d27d-c693-4aaf-b92a-bb4119e8bc59) | Temple, Texas |  | 2026-12-19 |  |
 | T3 Services Group | [Plumbing/Drains Apprentice](https://done-plumbing-and-heating.breezy.hr/p/724d79745954-plumbing-drains-apprentice) | Denver, CO |  | 2026-12-18 |  |
 | Cabot Hosiery Mills, Inc. | [ProductionMachine Technician Apprentice -First Shift - Waterbury](https://ats.rippling.com/cabothosierymills/jobs/7c56c115-8c61-4e87-b4b5-0d07ba7bbd8c) | Waterbury, VT | $21 to $25/hour | 2026-12-18 |  |
 | Primoris | [All-Level Apprentice/Journeyman, Foreman-Jason Courtney](https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Apprentice-Journeyman--Foreman-Jason-Courntey_JR100496) | Texas |  | 2026-12-18 |  |
@@ -106,7 +117,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Gaithersburg Garage Doors | [Garage Door - Install Technician/ Apprentice](https://job-boards.greenhouse.io/gaithersburg/jobs/4531416009) | Rockville, MD | $20/hour | 2026-12-04 |  |
 | Guild Garage Group | [Garage Door - Install Technician/ Apprentice](https://job-boards.greenhouse.io/guildgaragegroup/jobs/4531417009) | Rockville, MD | $20/hour | 2026-12-04 |  |
 | Loenbro | [Electrician Apprentice](https://job-boards.greenhouse.io/loenbro/jobs/4515549009) | Glenrock, WY |  | 2026-12-04 | FY2026 H-1B LCAs (4) |
-| Oncor | [Apprentice 4 through Journeyman Lineman](https://recruiting2.ultipro.com/ONC1003OEDC/JobBoard/de43ded3-2d19-4562-a2bc-bc2c9b595f44/OpportunityDetail?opportunityId=49e0b545-b415-4566-bad7-ca91c4d3a84a) | Midland, TX, USA |  | 2026-12-04 |  |
 | PNE | [Apprentice Electrician](https://pneco.bamboohr.com/careers/408) | Longview, Washington, United States |  | 2026-12-04 |  |
 | Seaside Plumbing | [Plumbing Apprentice](https://seasideplumbing.bamboohr.com/careers/325) | Bishopville, Maryland, United States | $18 to $20/hour | 2026-12-04 |  |
 | SLB | [Mechanic Intern](https://careers.slb.com/jobdescription.aspx?id=EF18849-en_US%201) | Lafayette, United States | $18 to $22/hour | 2026-12-04 | no visa sponsorship |
@@ -156,7 +166,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | NBCUniversal | [Universal Studios Hollywood, Food & Beverage, Food Distribution Center Internship – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000163600599-universal-studios-hollywood-food-beverage-food-distribution-center-internship-summer-2027) · Summer 2027 | Universal City, CALIFORNIA, us | $22 to $25/hour | 2026-11-25 | no visa sponsorship |
 | Primoris | [All Level Lineman, Apprentice, & Foreman-Robin Radney](https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Lineman--Apprentice----Foreman-Robin-Radney_JR103433) | Texas |  | 2026-11-25 |  |
 | AEP | [Lineman Intern](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Chickasha-OK/Lineman-Intern_R21443) | Chickasha, OK |  | 2026-11-25 |  |
-| Kroger | [Spring 2027 Corporate Food Technology Intern](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/256220) · Spring 2027 | Cincinnati, OH, United States |  | 2026-11-25 |  |
 | WM (Waste Management) | [Apprentice, Driver, Residential](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356328) | Rochester, NY, United States | $21.75/hour | 2026-11-25 |  |
 | Xcel Energy | [Gas Technician Apprentice - Hudson, WI](https://xcelenergy.wd1.myworkdayjobs.com/External/job/Hudson-WI-54016/Gas-Technician-Apprentice---Hudson--WI_JR117632-1) | Hudson, WI, 54016 | $31.52 to $52.53/hour | 2026-11-25 |  |
 | Yellowstone Local | [Apprentice Plumber](https://jobs.yellowstonelocal.com/o/apprentice-plumber-25) | Northbrook, IL, US | $20/hour | 2026-11-25 |  |
@@ -190,23 +199,21 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Entegris | [Maintenance Technician Apprentice](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Chaska-MN/Maintenance-Technician-Apprentice_REQ-13941) | Chaska, MN | $28 to $32/hour | 2026-11-20 | FY2026 H-1B LCAs (29) |
 | Fortis Fire & Safety | [Sprinkler Service Apprentice](https://job-boards.greenhouse.io/fortisfiresafety/jobs/4515448009) | Clearwater, FL |  | 2026-11-20 |  |
 | Loenbro | [Apprentice Electrician](https://job-boards.greenhouse.io/loenbro/jobs/4515433009) | Nashville, Tennessee, United States |  | 2026-11-20 | FY2026 H-1B LCAs (4) |
-| Oncor | [Apprentice 4 through Journeyman Lineman](https://recruiting2.ultipro.com/ONC1003OEDC/JobBoard/de43ded3-2d19-4562-a2bc-bc2c9b595f44/OpportunityDetail?opportunityId=d219d677-0e52-449c-a155-feeb999528bd) | Mesquite, TX, USA |  | 2026-11-20 |  |
 | WM (Waste Management) | [Apprentice, Driver- Stable Work & Pay](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2351059) | Erie, PA, United States |  | 2026-11-20 |  |
 | Re:Build Manufacturing | [Apprentice Millwright](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4754370005) | Rochester, NY | $17 to $25.54/hour | 2026-11-20 |  |
 | Xcel Energy | [ERC Tester Apprentice - Maple Grove, MN](https://xcelenergy.wd1.myworkdayjobs.com/External/job/Maple-Grove-MN-55369/ERC-Tester-Apprentice---Maple-Grove--MN_JR116899-2) | Maple Grove, MN, 55369 | $37.66 to $59.62/hour | 2026-11-20 |  |
 | HP Hood | [Food Safety & Quality 2027 Intern/Co-Op](https://job-boards.greenhouse.io/hoodhp/jobs/5474617008) | Wilmington, MA | $27/hour | 2026-11-19 | FY2026 H-1B LCAs (4) |
 | Longshot | [Technician Internship](https://ats.rippling.com/longshot/jobs/6b4b0ac5-2a97-4dea-97b5-bac36965d82d) | Alameda, CA | $20 to $25/hour | 2026-11-19 | US citizens/persons only |
 | PGTEK | [SkillBridge Internship - Service Delivery Engineer](https://apply.workable.com/j/95AF9B1C2C) | Boston, Massachusetts, United States |  | 2026-11-19 |  |
+| CommonSpirit Health (St. Luke's Health) | [Surgical Technician Intern](https://www.commonspirit.careers/job/chattanooga/surgical-technician-intern/35300/102897602048) | CHATTANOOGA, TN |  | 2026-11-18 |  |
 | Walmart Global Tech | [Summer 2027 Corporate Intern: Rewards, Loyalty and Engagement- Last Mile Delivery](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Platform-Stability---Defect-Prevention---Last-Mile-Delivery_R-2706199) · Summer 2027 | (USA) Together Building AR Bentonville Home Office |  | 2026-11-18 | no visa sponsorship |
 | Renesas | [Intern- Equipment Maintenance Technician](https://jobs.smartrecruiters.com/RenesasElectronics/744000162316705-intern-equipment-maintenance-technician) | Palm Bay, Florida, us |  | 2026-11-18 | US citizens/persons only |
-| CommonSpirit Health (St. Luke's Health) | [Surgical Technician Intern](https://www.commonspirit.careers/job/chattanooga/surgical-technician-intern/35300/102897602048) | CHATTANOOGA, TN |  | 2026-11-18 |  |
 | McWane, Inc. | [McWane Ductile Ohio - Storeroom Intern](https://jobs.smartrecruiters.com/McWaneInc/3743990016917686-mcwane-ductile-ohio-storeroom-intern) | Coshocton, OH, us |  | 2026-11-18 | FY2026 H-1B LCAs (2) |
 | Reliant Mission | [The Storyline Church Ministry Apprenticeship](https://reliantinternships.breezy.hr/p/c43ffdd6249f-the-storyline-church-ministry-apprenticeship) | St. Louis, MO |  | 2026-11-18 |  |
 | Service Corporation International | [Funeral Director Apprentice](https://sci.wd5.myworkdayjobs.com/SCI/job/LA---New-Orleans/Funeral-Director-Apprentice_Req169244) | LA - New Orleans |  | 2026-11-18 |  |
 | Walmart Global Tech | [Summer 2027 Corporate Intern: Platform Stability & Defect Prevention – Last Mile Delivery](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Platform-Stability---Defect-Prevention---Last-Mile-Delivery_R-2705744) · Summer 2027 | (USA) Together Building AR Bentonville Home Office |  | 2026-11-18 | no visa sponsorship |
 | Walmart Global Tech | [Summer 2027 Corporate Intern: Platform Stability & Defect Prevention – Last Mile Delivery](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Platform-Stability---Defect-Prevention---Last-Mile-Delivery_R-2705761) · Summer 2027 | (USA) Together Building AR Bentonville Home Office |  | 2026-11-18 | no visa sponsorship |
 | Walmart Global Tech | [Summer 2027 Corporate Intern: Rewards, Loyalty and Engagement- Last Mile Delivery](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Rewards--Loyalty-and-Engagement--Last-Mile-Delivery_R-2706192) · Summer 2027 | (USA) Together Building AR Bentonville Home Office |  | 2026-11-18 | no visa sponsorship |
-| Anduril Industries | [2027 Industrial Equipment Maintenance Intern](https://boards.greenhouse.io/andurilindustries/jobs/5289632007?gh_jid=5289632007) · Summer 2027 | Ashville, Ohio, United States | $28 to $40/hour | 2026-11-17 | defense-linked, US citizens/persons only |
 | Entergy | [Apprentice 1st Step - 4th Step](https://jobs.entergy.com/job/Huntsville-Apprentice-1st-Step-4th-Step-Texa/1449440900/) | Huntsville, Texas, United States |  | 2026-11-17 |  |
 | STUDS | [Apprentice Piercer](https://job-boards.greenhouse.io/studsinc/jobs/6252252004) | 91 Newbury St Boston, MA 02116 | $19 to $35.65/hour | 2026-11-16 |  |
 | California Closets | [Installation Technician - Apprentice](https://jobs.smartrecruiters.com/CaliforniaClosets/744000161542879-installation-technician-apprentice) | Brisbane, CA, us | $30/hour | 2026-11-14 |  |
@@ -239,8 +246,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Galaxy Service Partners | [Door Technician Apprentice](https://job-boards.greenhouse.io/galaxyservicepartners/jobs/4485733009) | New Berlin, WI | $22 to $28/hour | 2026-11-09 |  |
 | Galaxy Service Partners | [Door Technician Apprentice](https://job-boards.greenhouse.io/galaxyservicepartners/jobs/4485731009) | Plover, WI | $22 to $28/hour | 2026-11-09 |  |
 | Samsung Semiconductor | [eCom Fulfillment Final Mile Intern](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/eCom-Fulfillment-Final-Mile-Intern_R121972) | 6625 Excellence Way, Plano, TX, USA |  | 2026-11-09 | FY2026 H-1B LCAs (151), no visa sponsorship |
-| STUDS | [Apprentice Piercer](https://job-boards.greenhouse.io/studsinc/jobs/6252251004) | 1961 Chain Bridge Road, Space #J8U Mclean, VA 22102 | $19 to $35.65/hour | 2026-11-09 |  |
 | STUDS | [Apprentice Piercer](https://job-boards.greenhouse.io/studsinc/jobs/6252253004) | 1003 Newport Center Drive Newport Beach, CA 92660 | $19 to $35.65/hour | 2026-11-09 |  |
+| STUDS | [Apprentice Piercer](https://job-boards.greenhouse.io/studsinc/jobs/6252251004) | 1961 Chain Bridge Road, Space #J8U Mclean, VA 22102 | $19 to $35.65/hour | 2026-11-09 |  |
 | WSA Americas | [Audiology Extern - Lake Oswego](https://careersusa.wsa.com/jobs/8460307-audiology-extern-lake-oswego) | Lake Oswego, United States |  | 2026-11-09 |  |
 | Hamanaka Painting Co.,Inc | [Painting & Coatings Apprentice - Training & Career Opportunity](https://hamanakapainting.bamboohr.com/careers/25) | EUREKA, California, United States | $16 to $28/hour | 2026-11-09 |  |
 | Landscape Solutions | [Apprentice NSW (Maintenance)](https://landscapesolutions.bamboohr.com/careers/576) | Remote |  | 2026-11-09 |  |
@@ -257,7 +264,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Hoffmann Brothers | [Plumbing Service Apprentice](https://apply.workable.com/j/9A407043B6) | Nashville, Tennessee, United States |  | 2026-11-06 |  |
 | Geoprobe Systems® | [Welder-Fabricator Intern](https://apply.workable.com/j/D5CF54464C) | Salina, Kansas, United States |  | 2026-11-06 |  |
 | CBH Homes | [Plumbing Apprentice](https://apply.workable.com/j/7C2DEFAD2E) | Nampa, Idaho, United States |  | 2026-11-06 |  |
-| CBH Homes | [Redline Plumbing - Apprentice Plumber](https://apply.workable.com/j/13A00A17B7) | Nampa, Idaho, United States |  | 2026-11-06 |  |
+| CBH Homes | [Apprentice Plumber](https://apply.workable.com/j/13A00A17B7) | Nampa, Idaho, United States |  | 2026-11-06 |  |
 | James A. Wheat & Sons, Inc | [Residential Service Plumber - Not an Apprentice Position](https://apply.workable.com/j/8BF890E1BF) | Montgomery Village, Maryland, United States |  | 2026-11-06 |  |
 | Applewood Plumbing, Heating & Electric | [Apprentice Plumber](https://applewoodfixit.bamboohr.com/careers/6) | Denver, Colorado, United States |  | 2026-11-06 |  |
 | CBH Homes | [Experienced Electrician Apprentice](https://apply.workable.com/j/D15CED5CE6) | Nampa, Idaho, United States |  | 2026-11-06 |  |
@@ -435,7 +442,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739933004) | Seattle, WA | $18 to $24/hour | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739939004) | Tysons, VA | $18 to $24/hour | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739940004) | Venice, CA | $18 to $24/hour | 2026-11-04 |  |
-| STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739915004) | Los Angeles, CA | $18 to $24/hour | 2026-11-04 |  |
+| STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739914004) | Las Vegas, NV | $18 to $24/hour | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739920004) | Miami, FL | $18 to $24/hour | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739921004) | Nashville, TN | $18 to $24/hour | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739924004) | New Orleans, LA | $18 to $24/hour | 2026-11-04 |  |
@@ -444,7 +451,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739902004) | Canoga Park, CA | $18 to $24/hour | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739907004) | Dallas, TX | $18 to $24/hour | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739912004) | Irvine, CA | $18 to $24/hour | 2026-11-04 |  |
-| STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739914004) | Las Vegas, NV | $18 to $24/hour | 2026-11-04 |  |
+| STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739915004) | Los Angeles, CA | $18 to $24/hour | 2026-11-04 |  |
 | STUDS | [Apprentice Piercer (Future Opportunity)](https://job-boards.greenhouse.io/studsinc/jobs/5739896004) | Austin, TX | $18 to $24/hour | 2026-11-04 |  |
 | Jobs for Humanity | [AWS I2PA Pre-Apprenticeship - Bristol, PA](https://jobs.smartrecruiters.com/JobsForHumanity/744000098789015-aws-i2pa-pre-apprenticeship-bristol-pa) | Bristol, PENNSYLVANIA, us | $20/hour | 2026-11-04 |  |
 | Jobs for Humanity | [AWS I2PA Pre-Apprenticeship - Hamlet, NC](https://jobs.smartrecruiters.com/JobsForHumanity/744000098788975-aws-i2pa-pre-apprenticeship-hamlet-nc) | Hamlet, North Carolina, us | $20/hour | 2026-11-04 |  |
@@ -585,7 +592,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-185913) | Palm Bay, Florida, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-185918) | York Haven, Pennsylvania, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Bosch | [Technical Functions/Maintenance Intern / Co-op - Spring 2027](https://jobs.smartrecruiters.com/BoschGroup/744000153189200-technical-functions-maintenance-intern-co-op-spring-2027) · Spring 2027 | Florence, KY, us |  | 2026-10-20 | no visa sponsorship |
-| Loma Linda University Health | [IS Security Svc Apprentice](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/17257) | Loma Linda, CA, United States |  | 2026-10-20 |  |
 | Astranis | [Assembly, Integration, and Test Intern (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4704761006) · Summer 2027 | San Francisco | $29/hour | 2026-10-20 | US citizens/persons only |
 | Astranis | [Assembly, Integration, and Test Intern (Winter 2027)](https://job-boards.greenhouse.io/astranis/jobs/4704759006) · Winter 2027 | San Francisco | $29/hour | 2026-10-20 | US citizens/persons only |
 | Infineon | [Internship - Assembly Equipment Engineer](https://jobs.infineon.com/careers/job/563808971993440) | Leominster, MA, US | $27 to $39.50/hour | 2026-10-20 | US citizens/persons only |

@@ -1,14 +1,21 @@
 # Early careers at employers with H-1B filing history: Science and research
 
-327 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
+334 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AbbVie | [Associate Scientist I, Biologics Drug Product Development](https://jobs.smartrecruiters.com/AbbVie/3743990017533496-associate-scientist-i-biologics-drug-product-development) | South San Francisco, CA, us |  | 2026-12-19 | FY2026 H-1B LCAs (178) |
+| Baylor Scott & White Health | [Lab Tech II](https://jobs.bswhealth.com/us/en/job/26022683) | Irving, Texas, United States |  | 2026-12-19 | FY2026 H-1B LCAs (13) |
+| Baylor Scott & White Health | [Lab Tech II](https://jobs.bswhealth.com/us/en/job/26022684) | Irving, Texas, United States |  | 2026-12-19 | FY2026 H-1B LCAs (13) |
+| Baylor Scott & White Health | [Lab Tech 2](https://jobs.bswhealth.com/us/en/job/26022847) | Waco, Texas, United States |  | 2026-12-19 | FY2026 H-1B LCAs (13) |
+| LOTTE BIOLOGICS USA, LLC | [Associate Scientist Microbiology, QC Client Services](https://job-boards.greenhouse.io/lottebiologicsusallc/jobs/5511404008) | Syracuse, NY | $28.85 to $42.31/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
+| LOTTE BIOLOGICS USA, LLC | [Associate Scientist, Microbiology, QC Client Services](https://job-boards.greenhouse.io/lottebiologicsusallc/jobs/5511366008) | Syracuse, NY | $28.85 to $42.31/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
+| Natera | [Clinical Lab Associate I](https://job-boards.greenhouse.io/natera/jobs/6284219004) | San Carlos, CA | $28.80 to $32/hour | 2026-12-19 | FY2026 H-1B LCAs (71) |
+| Baylor College of Medicine | [Research Technician I - Part -Time](https://jobs.bcm.edu/job/Houston-Research-Technician-I-Part-Time-TX-77001/1460138100/) | Houston, TX | $15 to $18/hour | 2026-12-19 | FY2026 H-1B LCAs (130) |
 | Christus Health | [Clinical Laboratory Scientist I - Lab AdminGeneral](https://careers.christushealth.org/opportunity/clinical-laboratory-scientist-i-lab-admingeneral-412789) | Jasper, TX, US |  | 2026-12-18 | FY2026 H-1B LCAs (40) |
 | Intuitive Surgical | [Medical Device Biological Safety, Sterilization and Reprocessing Intern](https://jobs.smartrecruiters.com/Intuitive/744000167741019-medical-device-biological-safety-sterilization-and-reprocessing-intern) | Sunnyvale, CA, us |  | 2026-12-18 | FY2026 H-1B LCAs (19) |
-| Natera | [Molecular Technologist I - Austin, TX](https://job-boards.greenhouse.io/natera/jobs/6296579004) | Austin, TX |  | 2026-12-18 | FY2026 H-1B LCAs (71) |
 | AbbVie | [Associate Scientist I - Biology](https://jobs.smartrecruiters.com/AbbVie/3743990017498355-associate-scientist-i-biology) | San Francisco, CA, us |  | 2026-12-17 | FY2026 H-1B LCAs (178) |
 | AbbVie | [Associate Scientist II - Chemistry (HTE)](https://jobs.smartrecruiters.com/AbbVie/3743990017491886-associate-scientist-ii-chemistry-hte-) | North Chicago, IL, us |  | 2026-12-17 | FY2026 H-1B LCAs (178) |
 | AbbVie | [2027 Biologics Analytical Research & Development Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017490836-2027-biologics-analytical-research-development-intern) | North Chicago, IL, us |  | 2026-12-17 | FY2026 H-1B LCAs (178) |

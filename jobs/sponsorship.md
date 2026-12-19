@@ -1,11 +1,11 @@
 # Early careers with possible visa sponsorship
 
-Internships, entry-level and new grad roles with positive sponsorship language. Confirm terms with the employer. Updated 2026-12-18: **44** open, **8** first seen in the last 7 days.
+Internships, entry-level and new grad roles with positive sponsorship language. Confirm terms with the employer. Updated 2026-12-19: **45** open, **9** first seen in the last 7 days.
 
 | Field | Open | New this week |
 |---|---:|---:|
 | [Software engineering](sponsorship-software.md) | 4 | 0 |
-| [Data, ML and AI](sponsorship-data.md) | 9 | 0 |
+| [Data, ML and AI](sponsorship-data.md) | 10 | 1 |
 | [Mechanical, aerospace and manufacturing](sponsorship-mechanical.md) | 5 | 1 |
 | [Science and research](sponsorship-science.md) | 2 | 0 |
 | [Healthcare](sponsorship-healthcare.md) | 1 | 0 |

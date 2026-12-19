@@ -1,11 +1,12 @@
 # New grad and entry level: Product, program and project management
 
-273 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
+270 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Appian Corporation | [Product Manager](https://job-boards.greenhouse.io/appian/jobs/8501506) | McLean, Virginia |  | 2026-12-19 | FY2026 H-1B LCAs (22) |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529531-project-manager) | New York City, NY, us |  | 2026-12-18 |  |
 | FieldPulse | [Associate Product Manager](https://ats.rippling.com/fieldpulse/jobs/98527465-4bad-4609-834a-925c32847c42) | Dallas, TX |  | 2026-12-18 |  |
 | FieldPulse | [Product Manager](https://ats.rippling.com/fieldpulse/jobs/f69960ac-08a7-4cd8-88cf-2131aeb9e45f) | Dallas, TX |  | 2026-12-18 |  |
@@ -42,7 +43,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ICF | [Program Manager, Public Sector](https://careers.icf.com/us/en/job/R2603161) | Los Angeles, California, United States of America | $108,006 to $183,610 | 2026-12-11 | no visa sponsorship |
 | Google | [Technical Program Manager, Data Center, Risk and Compliance, CSRM](https://www.google.com/about/careers/applications/jobs/results/123380298548159174) | Moncks Corner, SC, USA | $116,000 to $165,000 | 2026-12-10 | FY2026 H-1B LCAs (8,870) |
 | Group O | [Technical Project Manager](https://groupo.pinpointhq.com/en/postings/dc786d6d-520a-434a-8a74-d937d8154a6e) | Los Angeles, California (Remote) |  | 2026-12-10 | FY2026 H-1B LCAs (1) |
-| Navy Federal Credit Union | [Associate Project Manager](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34839) | Pensacola, FL, United States |  | 2026-12-09 | FY2026 H-1B LCAs (120) |
 | Paychex | [Client Migration Project Manager](https://careers.paychex.com/careers-home/jobs/52813) | May reside in any Paychex location, United States | $59,669.90 to $93,766.99 | 2026-12-09 |  |
 | REXEL | [Project Manager](https://jobs.smartrecruiters.com/REXEL1/744000165998223-project-manager) | Pasadena, TX, us |  | 2026-12-09 |  |
 | Datavant | [Risk Adjustment Coding Project Manager](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5489482008) | Remote - United States | $75,000 to $95,000 | 2026-12-09 | no visa sponsorship |
@@ -142,8 +142,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Sears | [Management Trainee - Project Manager track](https://jobs.smartrecruiters.com/Sears2/99770351-management-trainee-project-manager-track) | Elk Grove Village, IL, us |  | 2026-11-05 |  |
 | Sears | [Management Trainee - Project Manager track](https://jobs.smartrecruiters.com/Sears2/99770327-management-trainee-project-manager-track) | Gaithersburg, MD, us |  | 2026-11-05 |  |
 | Stefanini | [Client Service Project Manager](https://jobs.smartrecruiters.com/Stefanini1/83955683-client-service-project-manager) | New York, NY, us |  | 2026-11-05 | FY2026 H-1B LCAs (16) |
-| ButterflyMX | [Implementation Project Manager](https://jobs.ashbyhq.com/butterflymx/5c6f4760-d373-41d4-b803-ba9eb959f677) | US Remote | $70,000 to $82,000 | 2026-11-04 | FY2026 H-1B LCAs (2) |
-| ButterflyMX | [Implementation Project Manager (Hybrid)](https://jobs.ashbyhq.com/butterflymx/6da62dcb-ad9e-4de4-865a-14f80ec8d968) | NYC Headquarters (hybrid) | $75,000 to $85,000 | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Netic | [Agent Product Manager](https://jobs.ashbyhq.com/netic/110ec0f2-63bf-4399-b2ed-44cf99b3727b) | San Francisco |  | 2026-11-04 |  |
 | City of New York | [BOB- Associate Project Manager III](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016579376-bob-associate-project-manager-iii) | New York City, NY, us |  | 2026-11-04 |  |
 | North Wind Group | [Project Manager Assistant & Admin (ADMIN 1) 04257 NW Design](https://north-wind-group.breezy.hr/p/9a3ae16cd908-project-manager-assistant-admin-admin-1-04257-nw-design) | KNOXVILLE, TN |  | 2026-11-04 | clearance |
@@ -156,11 +154,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016455616-project-manager) | New York City, NY, us |  | 2026-11-04 |  |
 | AECOM | [Entry-Level Deputy Project Manager](https://jobs.smartrecruiters.com/AECOM2/744000157843708-entry-level-deputy-project-manager) | Philadelphia, PA, us |  | 2026-11-04 | no visa sponsorship |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464240008) | Olathe KS |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464229008) | Nashville TN |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464242008) | Omaha NE |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464229008) | Nashville TN |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464244008) | Atlanta GA |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464243008) | Port St. Lucie FL |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
 | Pleasant Valley Corporation | [Project Manager, Parking Lot Solutions](https://pleasant-valley-corporation.breezy.hr/p/ed5f415fafa0-project-manager-parking-lot-solutions) | Medina, OH |  | 2026-11-04 |  |
 | REI Engineers | [Project Manager- Building Enclosure](https://rei.bamboohr.com/careers/83) | Raleigh, North Carolina, United States |  | 2026-11-04 |  |
 | City of New York | [Project Manager (Environmental)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016254177-project-manager-environmental-) | New York City, NY, us |  | 2026-11-04 |  |
@@ -220,7 +218,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | T-Mobile | [Associate Product Manager - App](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Associate-Product-Manager---App_REQ373263-1) | Bellevue, Washington | $77,000 to $152,790 | 2026-10-29 |  |
 | TikTok | [Product Manager Graduate (TikTok LIVE - Platform Trust And Ecosystem) - 2027 Start](https://lifeattiktok.com/search/7680761598014015797) | San Jose, California, United States of America |  | 2026-10-26 | FY2026 H-1B LCAs (409) |
 | Black & Veatch | [Project Manager - Water/Wastewater](https://careers.bv.com/job/Des-Moines-Project-Manager-WaterWastewater-IA/1450472833/) | Des Moines, IA, US |  | 2026-10-23 | FY2026 H-1B LCAs (113), no visa sponsorship |
-| CommonSpirit Health (St. Luke's Health) | [Project Delivery Project Manager](https://www.commonspirit.careers/job/chicago/project-delivery-project-manager/35300/102218853200) | CHICAGO, IL |  | 2026-10-21 |  |
 | Black & Veatch | [Project Manager - Water/Wastewater](https://careers.bv.com/job/Fayetteville-Project-Manager-WaterWastewater-AR-72701/1438094733/) | Fayetteville, AR, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Black & Veatch | [Project Manager - LNG](https://careers.bv.com/job/Overland-Park-Project-Manager-LNG-KS-66062/1436742933/) | Houston, TX, US (hybrid) |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Black & Veatch | [Project Manager - LNG](https://careers.bv.com/job/Overland-Park-Project-Manager-LNG-KS-66062/1251158001/) | Houston, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |

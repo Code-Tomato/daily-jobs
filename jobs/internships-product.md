@@ -1,11 +1,18 @@
 # Internships and co-ops: Product, program and project management
 
-249 open, newest first (by the date the scraper first saw them), updated 2026-12-18.
+252 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Apex Clean Energy | [Project Management Summer Associate](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167965289-project-management-summer-associate) · Summer | Charlottesville, VA, us | $19 to $29/hour | 2026-12-19 | FY2026 H-1B LCAs (4) |
+| OpusClip | [Product Manager Intern](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939) | Mountain View |  | 2026-12-19 | FY2026 H-1B LCAs (10) |
+| Rubrik | [Product Management Intern (Identity Resilience), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) · Summer 2027 | Palo Alto, CA | $60 to $67/hour | 2026-12-19 | FY2026 H-1B LCAs (111) |
+| Rubrik | [Product Management Operations Intern (MBA), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451) · Summer 2027 | Palo Alto, CA | $60 to $67/hour | 2026-12-19 | FY2026 H-1B LCAs (111) |
+| Rubrik | [Product Management Strategy Intern (MBA), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) · Summer 2027 | Palo Alto, CA | $60 to $67/hour | 2026-12-19 | FY2026 H-1B LCAs (111) |
+| Salesforce | [Summer 2027 Intern - Product & Program Management](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1) · Summer 2027 | California - San Francisco | $57/hour | 2026-12-19 | FY2026 H-1B LCAs (2,057) |
+| Planet Labs | [Intern, Engineering Program Management](https://job-boards.greenhouse.io/planetlabs/jobs/8458771) · Summer 2027 | San Francisco, CA | $40 to $60/hour | 2026-12-19 | US citizens/persons only |
 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/7A2F2370AB) · Summer 2027 | Washington, District of Columbia, United States | $24 to $29/hour | 2026-12-18 |  |
 | State Street | [Project Manager - Summer Internship-CRD](https://careers.statestreet.com/global/en/job/R-802513) · Summer | Burlington, Massachusetts, United States of America | $41,600 to $65,000 | 2026-12-18 |  |
 | HPE | [Project Management Intern](https://careers.hpe.com/us/en/job/1214153/Project-Management-Intern) | Spring, Texas, United States of America | $35 to $41/hour | 2026-12-18 |  |
@@ -66,7 +73,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Intuitive Surgical | [Product Management MBA Intern](https://jobs.smartrecruiters.com/Intuitive/744000163546809-product-management-mba-intern) | Sunnyvale, CA, us | $143,520 | 2026-11-25 | FY2026 H-1B LCAs (19) |
 | Siemens | [Building Automation Systems Project Management Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/530650) · Summer 2027 | Tyndall AFB, Florida, United States of America |  | 2026-11-25 | FY2026 H-1B LCAs (68) |
 | Snowflake | [Product Management Intern (Summer 2027)](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf) · Summer 2027 | US-CA-Menlo Park |  | 2026-11-25 | FY2026 H-1B LCAs (513) |
-| State Street | [Project Management Office Intern - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801462) | Irvine, California, United States of America | $41,600 to $65,000 | 2026-11-25 |  |
 | Veolia Environnement SA | [Project Management Office Co-Op](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163461905-project-management-office-co-op) | Boston, MA, us | $27/hour | 2026-11-25 |  |
 | First Resonance | [Product Management Intern (Summer 2027)](https://jobs.ashbyhq.com/first-resonance/56d901c8-ad63-4206-b5cb-b5691585b741) · Summer 2027 | Los Angeles | $30 to $35/hour | 2026-11-24 | US citizens/persons only |
 | Illumio | [Technical Product Management Intern](https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af) · Winter 2026 | Sunnyvale, California - HQ |  | 2026-11-24 | conditional CPT / OPT, FY2026 H-1B LCAs (42), including eligible F-1 students who obtain appropriate CPT or OPT authorization, may be considered, no visa sponsorship |
@@ -80,9 +86,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | iCapital | [Product Management - Summer 2027 Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8944694002) · Summer 2027 | New York, New York, United States |  | 2026-11-21 |  |
 | Samsung Semiconductor | [Product Management Tools and Automation Intern](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Product-Management-Tools-and-Automation-Intern_R122022) | 6555 Excellence Way, Plano, TX, USA |  | 2026-11-21 | FY2026 H-1B LCAs (151), no visa sponsorship |
 | Walmart Global Tech | [Summer 2027 MBA Intern: APD Product Manager - MBA](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-MBA-Intern--APD-Product-Manager---MBA_R-2630166) · Summer 2027 | (USA) Together Building AR Bentonville Home Office | $26 to $51/hour | 2026-11-21 |  |
-| State Street | [State Street Product Management Team - Business Analyst - Summer Internship 2027](https://careers.statestreet.com/global/en/job/R-801339) · Summer | Boston, Massachusetts, United States of America |  | 2026-11-20 |  |
 | HPE | [Program Management Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Roseville-California-United-States-of-America/Program-Management-Intern_1213503) | Roseville, California, United States of America | $35 to $41/hour | 2026-11-20 |  |
-| Southern Poverty Law Center | [Intern, IT Project Management (Summer 2027)](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8955692002) · Summer 2027 | Montgomery, AL; Atlanta, GA | $18.40/hour | 2026-11-20 |  |
 | Trimble | [Program Management Analyst Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Program-Management-Analyst-Intern_R58472) | US - CO, Westminster | $19.62 to $29.47/hour | 2026-11-20 | FY2026 H-1B LCAs (56) |
 | Viasat | [Program Management Intern](https://careers.viasat.com/careers-home/jobs/8491) | Duluth, Georgia | $20.91 to $67.07/hour | 2026-11-20 | US citizens/persons only |
 | CrowdStrike | [MBA Product Manager Intern](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/MBA-Product-Manager-Intern_R30957) · Spring 2027 | USA - Sunnyvale, CA | $38 to $45/hour | 2026-11-20 | FY2026 H-1B LCAs (99) |
@@ -113,7 +117,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | NBCUniversal | [Program Management & Operations Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000160658984-program-management-operations-internships-summer-2027) · Summer 2027 | New York, NY, us | $30/hour | 2026-11-10 | no visa sponsorship |
 | DocuSign | [Product Manager Intern](https://careers.docusign.com/careers-home/jobs/30625) | San Francisco, California |  | 2026-11-07 | no visa sponsorship |
 | TikTok | [GEO Content Product Manager Intern (TikTok Local Services) - 2027 Start](https://lifeattiktok.com/search/7696000178264361269) | San Jose, California, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
-| Match Group | [Technical Program Management Intern](https://jobs.lever.co/matchgroup/107da1ee-5b8a-4a1b-9d75-5ba3d597116c) | Los Angeles, California (hybrid) |  | 2026-11-06 |  |
 | EC Electric | [Assistant Project Manager Internship](https://apply.workable.com/j/46CB37C0AD) | Hermiston, Oregon, United States | $25/hour | 2026-11-06 |  |
 | AlphaX | [Apprenticeship Program Manager - New Jersey](https://apply.workable.com/j/0009616164) | United States |  | 2026-11-06 |  |
 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/86B54BB911) · Summer 2027 | Waterville, Maine, United States | $24 to $29/hour | 2026-11-06 |  |
@@ -183,8 +186,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Kinder Morgan | [2027 BOLT Intern - Project Management](https://careers.kindermorgan.com/careers-home/jobs/6149) | HOUSTON, Texas |  | 2026-10-27 | FY2026 H-1B LCAs (5) |
 | Keysight | [IT Project Manager, Intern](https://jobs.keysight.com/careers-home/jobs/54824) | Colorado Springs, Colorado | $24.89 to $26.81/hour | 2026-10-27 |  |
 | TikTok | [Project Manager Intern (Linehaul Management) - 2027 Summer - 2027 Start](https://lifeattiktok.com/search/7699929433938970933) · Summer 2027 | Middlesex, New Jersey, United States of America |  | 2026-10-27 | FY2026 H-1B LCAs (409) |
-| Q2 | [2027 Summer Internship - Product Operations](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-Texas/XMLNAME-2027-Summer-Internship---Product-Operations_REQ-12904-1) · Summer 2027 | Austin, Texas |  | 2026-10-20 | no visa sponsorship |
 | Western Midstream | [Project Management Office- Intern](https://careers.westernmidstream.com/job/The-Woodlands-Project-Management-Office-Intern-TX-77380/1432523500/) | The Woodlands, TX, US |  | 2026-10-20 |  |
+| Q2 | [2027 Summer Internship - Product Operations](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-Texas/XMLNAME-2027-Summer-Internship---Product-Operations_REQ-12904-1) · Summer 2027 | Austin, Texas |  | 2026-10-20 | no visa sponsorship |
 | Trimble | [Product Management Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R57675-1) | US - CO, Westminster |  | 2026-10-20 | FY2026 H-1B LCAs (56), no visa sponsorship |
 | HCSC | [Early Careers - Project Management Intern](https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/IL---Chicago/Early-Careers---Project-Management-Intern_R0059491) | IL - Chicago | $19.13 to $34.17/hour | 2026-10-20 | no visa sponsorship |
 | HCSC | [Early Careers - Security Program Management Senior Intern](https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/IL---Chicago/Early-Careers---Security-Program-Management-Senior-Intern_R0059515) | IL - Chicago | $22.54 to $40.31/hour | 2026-10-20 | no visa sponsorship |

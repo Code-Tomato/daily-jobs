@@ -1,11 +1,30 @@
 # Internships and co-ops: Software engineering
 
-1,483 open, newest first (by the date the scraper first saw them), updated 2026-12-18. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,478 open, newest first (by the date the scraper first saw them), updated 2026-12-19. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Uber | [Software Engineering Intern (PhD)](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Uber/job/306243) | San Francisco, CA, United States | $72/hour | 2026-12-19 |  |
+| Ambiq | [MCU Software Security Summer Intern](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009) · Summer | Austin, Texas, United States |  | 2026-12-19 | no visa sponsorship |
+| Apex Technology, Inc. | [Software Engineering (FPGA) Internship (Summer 2027)](https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064) · Summer 2027 | Los Angeles |  | 2026-12-19 | FY2026 H-1B LCAs (1), US citizens/persons only |
+| BGE, Inc | [DALLAS - Transportation, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5515449008) | 2200 Ross Ave, Suite 2550, Dallas, TX 75201 |  | 2026-12-19 |  |
+| BGE, Inc | [FRISCO - Transportation, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5515421008) | 2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034 |  | 2026-12-19 |  |
+| BGE, Inc | [TAMPA - Transportation, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5514966008) | 5426 Bay Center Dr., Suite 100, Tampa, Florida 33609 |  | 2026-12-19 |  |
+| BGE Inc. Campus | [DALLAS - Transportation, Internship](https://job-boards.greenhouse.io/bgeinccampus/jobs/5515450008) | 2200 Ross Ave, Suite 2550, Dallas, TX 75201 |  | 2026-12-19 |  |
+| BGE Inc. Campus | [FRISCO - Transportation, Internship](https://job-boards.greenhouse.io/bgeinccampus/jobs/5515422008) | 2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034 |  | 2026-12-19 |  |
+| BGE Inc. Campus | [TAMPA - Transportation, Internship](https://job-boards.greenhouse.io/bgeinccampus/jobs/5514965008) | 5426 Bay Center Dr., Suite 100, Tampa, Florida 33609 |  | 2026-12-19 |  |
+| Braze | [Application Security Intern](https://job-boards.greenhouse.io/braze/jobs/8494675) | New York City | $60/hour | 2026-12-19 |  |
+| Cisco | [Software Engineer Full Stack / Backend I (Intern) – United States](https://careers.cisco.com/global/en/job/2025924) | San Jose, California, United States of America | $44,000 to $185,000 | 2026-12-19 |  |
+| Element Biosciences | [Software Automation Test Intern](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293645004) · Summer 2027 | San Diego - Headquarters | $25 to $40/hour | 2026-12-19 | FY2026 H-1B LCAs (6) |
+| Eulerity | [Forward Deployed Engineer Intern](https://job-boards.greenhouse.io/eulerity/jobs/4737533006) | New York, New York | $18 to $20/hour | 2026-12-19 | FY2026 H-1B LCAs (3) |
+| Investure | [Software Engineer Intern Summer 2027](https://investure.bamboohr.com/careers/87) · Summer 2027 | Charlottesville, Virginia, United States |  | 2026-12-19 |  |
+| M Booth | [Summer 2027 Intern, Digital](https://job-boards.greenhouse.io/mbooth/jobs/8987702002) · Summer 2027 | New York, NY | $20/hour | 2026-12-19 |  |
+| M Booth | [Summer 2027 Intern, Lifestyle Digital](https://job-boards.greenhouse.io/mbooth/jobs/8987713002) · Summer 2027 | New York, NY | $20/hour | 2026-12-19 |  |
+| Rubrik | [Software Engineering Intern, Summer 2027](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334) · Summer 2027 | Palo Alto, CA | $60 to $63/hour | 2026-12-19 | FY2026 H-1B LCAs (111) |
+| Southern Poverty Law Center | [Intern, Development - Digital Fundraising (Summer 2027)](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993380002) · Summer 2027 | Atlanta, GA; Jackson, MS; New Orleans, LA; Miami, FL; Montgomery, AL;  | $18.40/hour | 2026-12-19 |  |
+| Virtu | [Internship – Site Reliability Engineer](https://job-boards.greenhouse.io/virtu/jobs/6440066002) | New York |  | 2026-12-19 |  |
 | BGE, Inc | [NORTH AUSTIN - Transportation, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5514085008) | 101 W Louis Henna Blvd, Suite 400, Austin, Texas 78728 |  | 2026-12-18 |  |
 | BGE Inc. Campus | [NORTH AUSTIN - Transportation, Internship](https://job-boards.greenhouse.io/bgeinccampus/jobs/5514086008) | 101 W Louis Henna Blvd, Suite 400, Austin, Texas 78728 |  | 2026-12-18 |  |
 | Boston Scientific | [Software Test Engineer Intern](https://bostonscientific.eightfold.ai/careers/job/563602813568250) · Winter 2027 | Waltham, MA, US (hybrid) | $44,616 to $75,816 | 2026-12-18 | no visa sponsorship |
@@ -86,7 +105,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Scout AI | [Embedded Software Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292) · Summer 2027 | Sunnyvale, CA |  | 2026-12-16 | defense-linked, US citizens/persons only |
 | Austin Sensing Company | [Software Test Engineer Intern](https://jobs.ashbyhq.com/austinsensing/d22b37f7-0d13-406b-a7aa-527f824d036d) | Austin, TX |  | 2026-12-16 | defense-linked |
 | Internships at Echodyne | [Summer Intern - Software Test Engineering](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734264006) · Summer | Kirkland, WA | $38 to $44/hour | 2026-12-16 | defense-linked |
-| Smartsheet (University) | [Software Engineering Internship - Subscriptions Team](https://job-boards.greenhouse.io/smartsheetur/jobs/8457811) | Bellevue, WA USA | $40 to $45/hour | 2026-12-16 |  |
 | Cryptic Vector | [Cyber Engineering Intern](https://job-boards.greenhouse.io/crypticvector/jobs/4529162009) | Boston, MA; Cincinnati, OH; Dayton, OH; Fredericksburg, VA | $26.50 to $39/hour | 2026-12-16 | defense-linked, US citizens/persons only |
 | Johns Hopkins Applied Physics Laboratory | [2027 Internship - Cyber Security - Cyber Dominance](https://careers.jhuapl.edu/careers-home/jobs/59772) | Laurel, Maryland | $22.60 to $47.95/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | SecurityMetrics | [Intern - Software Engineer](https://securitymetrics.bamboohr.com/careers/215) | Orem, Utah, United States |  | 2026-12-16 |  |
@@ -105,7 +123,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SiTime Corporation | [Intern, Validation and Software / 1805](https://job-boards.greenhouse.io/sitimecorporation/jobs/4452953009) | Arizona, Tempe |  | 2026-12-16 | FY2026 H-1B LCAs (18) |
 | Astera Labs Early Career - North America 2027 | [CyberSecurity Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743021005) | San Jose, CA | $35 to $55/hour | 2026-12-16 |  |
 | Skyband Systems | [Summer 2027 Internship: Software Engineering](https://jobs.ashbyhq.com/Skyband%20Systems/1e68c6d9-c810-418d-9171-f2a23f013d06) · Summer 2027 | Kirkland | $50/hour | 2026-12-16 |  |
-| CarGurus Early Career | [Data Platform Engineer Intern](https://job-boards.greenhouse.io/ecjobb/jobs/8230750) | Boston, Massachusetts, United States |  | 2026-12-16 |  |
 | CarGurus Early Career | [Software Development Engineer Intern](https://job-boards.greenhouse.io/ecjobb/jobs/8231504) | Boston, Massachusetts, United States |  | 2026-12-16 |  |
 | CarGurus Early Career | [Software Development Engineer Intern (Full Stack)](https://job-boards.greenhouse.io/ecjobb/jobs/8230777) | Boston, Massachusetts, United States |  | 2026-12-16 |  |
 | CarGurus Early Career | [Software Development Engineer Intern (Full Stack)](https://job-boards.greenhouse.io/ecjobb/jobs/8230763) | Boston, Massachusetts, United States |  | 2026-12-16 |  |
@@ -163,7 +180,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Oracle | [Intern Conversion - Application Software Engineer](https://careers.oracle.com/en/sites/CX_45001/job/353769) | United States | $61,000 to $132,400 | 2026-12-12 | US citizens/persons only |
 | apexanalytix | [Application Developer Internship](https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a) | Greensboro, NC |  | 2026-12-12 |  |
 | Blue Sky Innovators | [DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible](https://job-boards.greenhouse.io/blueskyinnovators/jobs/5509134008) | Reston, VA |  | 2026-12-12 | US citizens/persons only, clearance |
-| Clera | [Product Engineer Intern, Mobile](https://jobs.ashbyhq.com/Clera/29296ec4-3893-49b5-890f-1b774fa0b4b6) | United States (remote) | $4,000 to $8,000/month | 2026-12-12 |  |
 | Eulerity | [Web Development Engineer Intern](https://job-boards.greenhouse.io/eulerity/jobs/4735861006) | New York, New York | $18 to $20/hour | 2026-12-12 | FY2026 H-1B LCAs (3) |
 | Redwood Materials | [Power Systems Intern](https://boards.greenhouse.io/redwoodmaterials/jobs/6285969004?gh_jid=6285969004) | San Francisco, California, United States | $34 to $54.50/hour | 2026-12-12 | FY2026 H-1B LCAs (35) |
 | Rescale | [Intern - Software Engineer, Agent Platform](https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f) | Remote (United States) |  | 2026-12-12 | FY2026 H-1B LCAs (3) |
@@ -197,7 +213,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | GreenLancer Energy, Inc. | [Software Engineer Intern - Summer 2027 Internship](https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc) · Summer 2027 | Detroit, MI |  | 2026-12-10 | no visa sponsorship |
 | Hypercubic | [Founding Software Engineer (Backend) - Intern](https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f) | San Francisco |  | 2026-12-10 | conditional OPT, can support H1B transfers and OPT, no visa sponsorship |
 | Siemens | [Building Automation Systems Specialist Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/521789) | Harleysville, Pennsylvania, United States of America | $22 to $24/hour | 2026-12-10 | FY2026 H-1B LCAs (68) |
-| Waymo | [2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation](https://careers.withwaymo.com/jobs?gh_jid=8465430) · Summer 2027 | Mountain View, California, United States | $60/hour | 2026-12-10 |  |
 | Zebra Technologies | [2027 Summer Internship (US) - Software Engineer](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103626) · Summer 2027 | Holtsville, New York (hybrid) | $30 to $40.50/hour | 2026-12-10 | FY2026 H-1B LCAs (46), no visa sponsorship |
 | Geoprobe Systems® | [Software Development Intern](https://apply.workable.com/j/C17B5D6E69) | Salina, Kansas, United States |  | 2026-12-10 |  |
 | Octaura | [Intern, Security Engineering](https://job-boards.greenhouse.io/octaura/jobs/4960463007) | New York |  | 2026-12-10 |  |
@@ -256,7 +271,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Hyundai Motor America | [ADAS Software Engineering Intern (Internship - Summer 2027)](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-%28Internship-Summer-2027%29-MI-48198/1455680500/) · Summer 2027 | Superior Charter Township, MI, US |  | 2026-12-04 | no visa sponsorship |
 | Oracle | [OCI Intern Conversion - Undergrad Software Engineer Full-Time - Nashville, TN - Summer 2027](https://careers.oracle.com/en/sites/CX_45001/job/352642) · Summer 2027 | Nashville, TN, United States | $74,100 to $148,300 | 2026-12-04 | US citizens/persons only |
 | Solidigm | [AI Software Engineer Intern](https://jobs.smartrecruiters.com/Solidigm/744000165085689-ai-software-engineer-intern) | Longmont, CO, us |  | 2026-12-04 | FY2026 H-1B LCAs (11) |
-| Sonatype | [Software Engineer Intern - 2027 Summer](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb) · Summer 2027 | Atlanta, GA - Hybrid |  | 2026-12-04 | no visa sponsorship |
 | Zebra Technologies | [2027 Summer Internship (US) – WLAN Engineer, Mobile Computing](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933) · Summer 2027 | Holtsville, New York (hybrid) | $30 to $33/hour | 2026-12-04 | FY2026 H-1B LCAs (46), no visa sponsorship |
 | Proofpoint | [Software Engineering Intern, Agentic Security](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Sunnyvale-CA/Software-Engineering-Intern--Agentic-Security_R15072) | Sunnyvale, CA |  | 2026-12-04 | FY2026 H-1B LCAs (35) |
 | Proofpoint | [Software Engineer Intern](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Pittsburgh-PA/Software-Engineer-Intern_R15069) | Pittsburgh, PA |  | 2026-12-04 | FY2026 H-1B LCAs (35) |
@@ -268,9 +282,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Garmin | [Software Engineer Intern](https://careers.garmin.com/careers-home/jobs/23236) · Summer 2027 | Olathe, Kansas |  | 2026-12-03 |  |
 | GoFundMe | [Software Engineer Intern, Summer 2027](https://job-boards.greenhouse.io/gofundme/jobs/8380406) · Summer 2027 | San Francisco, CA (hybrid) | $35/hour | 2026-12-03 |  |
 | Houston Engineering, Inc. | [IT Support Intern](https://jobs.smartrecruiters.com/HoustonEngineeringInc/744000164834990-it-support-intern) | Fargo, ND, us |  | 2026-12-03 |  |
+| Langan Engineering & Environmental Services | [Intern/Co-op - GIS (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009) · Summer 2027 | Philadelphia, PA |  | 2026-12-03 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op - GIS (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009) · Summer 2027 | Denver, Colorado, United States |  | 2026-12-03 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op - GIS (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009) · Summer 2027 | Charlotte, NC |  | 2026-12-03 |  |
-| Langan Engineering & Environmental Services | [Intern/Co-op - GIS (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009) · Summer 2027 | Philadelphia, PA |  | 2026-12-03 |  |
 | Milliman | [IT Support Intern - Milwaukee Property and Casualty (onsite)](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=fbcc4981-8094-43b8-98c8-b09165830abd) · Summer 2027 | Brookfield, WI, USA |  | 2026-12-03 | FY2026 H-1B LCAs (15) |
 | Minitab | [DevOps Software Engineering Intern](https://job-boards.greenhouse.io/minitab/jobs/8222281003) · Summer 2025 | State College, Pennsylvania, United States |  | 2026-12-03 | FY2026 H-1B LCAs (2), no visa sponsorship |
 | Podium | [Software Engineering Intern](https://job-boards.greenhouse.io/podium81/jobs/8396524) · Summer 2027 | Lehi, Utah |  | 2026-12-03 |  |
@@ -419,7 +433,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | GlobalFoundries | [Fab Systems Setup & Routing Intern (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Electrical-Test-Engineering-Intern--Summer-2027-_JR-2604641) · Summer 2027 | USA - Vermont - Essex Junction | $20 to $40/hour | 2026-11-21 |  |
 | GM | [2027 Summer Intern - Cybersecurity Education & Awareness Program Intern](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Cybersecurity-Education---Awareness-Program-Intern_JR-202624606) · Summer 2027 | Warren, Michigan, United States of America | $8,100 to $8,700/month | 2026-11-21 |  |
 | Metrea | [Engineering CoOp](https://www.metrea.aero/careers/jobs/apply?gh_jid=4488685009) | Victor, NY | $30/hour | 2026-11-21 |  |
-| Navy Federal Credit Union | [Intern - Year Round (Systems Support)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/33339) | Pensacola, FL, United States |  | 2026-11-21 | FY2026 H-1B LCAs (120) |
 | NOV | [Forward Deployed Engineer Intern](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/45321) | Houston, TX, United States |  | 2026-11-21 |  |
 | Rivian | [Software Engineering Intern - AI Platform, Autonomy (Summer 2027)](https://careers.rivian.com/careers-home/jobs/37339) · Summer 2027 | Palo Alto, California | $33 to $51/hour | 2026-11-21 |  |
 | Rockwell Automation | [Intern - ISM, Cyber Security and AI](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Intern---ISM--Cyber-Security-and-AI_R26-5040-2) | Mayfield Heights, Ohio, United States | $22 to $32/hour | 2026-11-21 | FY2026 H-1B LCAs (86), no visa sponsorship |
@@ -433,6 +446,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Teradata | [Tera Agents Software Engineering Intern](https://careers.teradata.com/jobs/220851/tera-agents-software-engineering-intern) | San Diego, California, United States |  | 2026-11-21 |  |
 | Teradata | [Software Engineer Intern – Database Systems](https://careers.teradata.com/jobs/220852/software-engineer-intern-database-systems) | San Diego, California, United States |  | 2026-11-21 |  |
 | DocuSign | [Software Engineer Intern](https://careers.docusign.com/careers-home/jobs/30480) | Seattle, Washington | $38 to $45/hour | 2026-11-21 | no visa sponsorship |
+| State Street | [AI Security & Cybersecurity, Technology Intern - Full-time Internship (Jan -June 2027)](https://careers.statestreet.com/global/en/job/R-801284) | Austin, Texas, United States of America | $41,600 to $65,000 | 2026-11-20 |  |
+| State Street | [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801269) | Boston, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-20 |  |
+| State Street | [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801272) | Boston, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-20 |  |
 | CrowdStrike | [Product Engineering Intern - Falcon Guardian](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Product-Engineering-Intern---Falcon-Guardian_R30622) · Spring 2027 | USA - Sunnyvale, CA | $38 to $45/hour | 2026-11-20 | FY2026 H-1B LCAs (99) |
 | Sierra Space | [2027 Summer Internship - Software Engineering](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Software-Engineering_R26560-1) · Summer 2027 | Centennial, CO | $31/hour | 2026-11-20 | US citizens/persons only |
 | LLNL | [Computing Graduate Student Intern - Spring 2027](https://jobs.smartrecruiters.com/LLNL/3743990016986106-computing-graduate-student-intern-spring-2027) · Spring 2027 | Livermore, CA, us (hybrid) |  | 2026-11-20 | defense-linked, clearance |
@@ -469,9 +485,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bose | [Software Engineer Co-op](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Software-Engineer-Co-op_R29387) | US, MA - Framingham | $29 to $37.25/hour | 2026-11-20 |  |
 | CME Group | [Cyber Defense Response Intern - Summer 2027](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Response-Intern---Summer-2026_35062-1) · Summer 2027 | Chicago - 20 S. Wacker | $21.68 to $36.10/hour | 2026-11-20 | no visa sponsorship |
 | KLA | [Software Applications Engineering Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337-1) | Milpitas, CA | $37 to $49/hour | 2026-11-20 |  |
-| State Street | [AI Security & Cybersecurity, Technology Intern - Full-time Internship (Jan -June 2027)](https://careers.statestreet.com/global/en/job/R-801284) | Austin, Texas, United States of America | $41,600 to $65,000 | 2026-11-20 |  |
-| State Street | [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801269) | Boston, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-20 |  |
-| State Street | [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801272) | Boston, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-20 |  |
 | Zoox | [Contract Student Worker - Software Engineer (40hrs/wk)](https://jobs.lever.co/zoox/839d987e-2236-4efe-8753-ee208b8d4e29) | Foster City, CA |  | 2026-11-20 |  |
 | Zoox | [Contract Student Worker- Software Engineer Mobile Developer Experience](https://jobs.lever.co/zoox/895ed1fe-9547-40d1-aec5-ffed2a2f82e3) | Foster City, CA |  | 2026-11-20 |  |
 | Lightmatter | [IT and Security Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473539008?gh_jid=5473539008) · Summer 2027 | Boston, MA | $40 to $45/hour | 2026-11-20 | FY2026 H-1B LCAs (27) |
@@ -485,6 +498,13 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Falcomm | [AI/ML Software Engineer Graduate Intern - AI/CAD Integration](https://apply.workable.com/j/41F139E6F7) · Spring 2027 | Atlanta, Georgia, United States |  | 2026-11-19 | US citizens/persons only |
 | Falcomm | [AI/ML Software Engineer Undergraduate Intern - AI/CAD Integration](https://apply.workable.com/j/64D0E86EFE) · Spring 2027 | Atlanta, Georgia, United States |  | 2026-11-19 | US citizens/persons only |
 | Hoffmann Brothers | [IT Intern](https://apply.workable.com/j/0FE8E910A0) | Brentwood, Missouri, United States |  | 2026-11-19 |  |
+| State Street | [Software Engineer (Intergration Services) - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801234) | Quincy, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-18 |  |
+| State Street | [Full Stack Development Intern, Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801232) | Quincy, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-18 |  |
+| State Street | [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801241) | Quincy, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-18 |  |
+| State Street | [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801237) | Quincy, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-18 |  |
+| State Street | [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801238) | Quincy, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-18 |  |
+| State Street | [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801236) | Quincy, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-18 |  |
+| State Street | [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801235) | Princeton, New Jersey, United States of America | $41,600 to $65,000 | 2026-11-18 |  |
 | KLA | [Software Engineering Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern_2641572-1) | Milpitas, CA | $37 to $49/hour | 2026-11-18 |  |
 | apexanalytix | [Product Management (DevOps) Intern - Summer 2027](https://ats.rippling.com/apexanalytix-careers/jobs/101ae05c-1f3c-4d80-9f71-216aa078c164) · Summer 2027 | Greensboro, NC |  | 2026-11-18 |  |
 | Bask Health | [Solutions Engineering Intern](https://apply.workable.com/j/F2B03DEBF2) | United States |  | 2026-11-18 |  |
@@ -493,13 +513,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Garmin | [Software Engineer Intern - Real Time Aviation Data](https://careers.garmin.com/careers-home/jobs/20081) | Chanhassen, Minnesota |  | 2026-11-18 |  |
 | Lumentum | [Internship - SW Developer Support - Program Management Office](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729) | USA - CA - San Jose (Ridder) | $23.75 to $54.30/hour | 2026-11-18 |  |
 | Motorola Solutions | [Software System Technologist Intern (Summer 2027 Internship)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70839) · Summer 2027 | Chicago, IL | $20.70 to $24.10/hour | 2026-11-18 | FY2026 H-1B LCAs (143), no visa sponsorship, clearance |
-| State Street | [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801235) | Quincy, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-18 |  |
-| State Street | [Software Engineer (Intergration Services) - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801234) | Quincy, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-18 |  |
-| State Street | [Full Stack Development Intern, Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801232) | Quincy, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-18 |  |
-| State Street | [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801236) | Quincy, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-18 |  |
-| State Street | [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801237) | Quincy, Massachusetts, United States of America |  | 2026-11-18 |  |
-| State Street | [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801238) | Quincy, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-18 |  |
-| State Street | [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801241) | Quincy, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-18 |  |
 | University of Pikeville | [WS - Spring Term - INTERNSHIP – Mountain Top Media – Radio Programmer – IWS](https://upike.bamboohr.com/careers/624) · Spring | Pikeville, Kentucky, United States |  | 2026-11-18 | FY2026 H-1B LCAs (1) |
 | Unum | [IT Intern (Summer 2027)](https://unum.wd1.myworkdayjobs.com/External/job/Chattanooga-Tennessee-USA/IT-Intern--Summer-2027-_836795) · Summer 2027 | Chattanooga, Tennessee, USA |  | 2026-11-18 |  |
 | Marshall Wace Internship Programmes | [Technology Intern - New York - 2027](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8606238002) | New York | $150,000 | 2026-11-18 |  |
@@ -587,7 +600,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Regent | [Mission Software Engineering Intern (Summer)](https://jobs.ashbyhq.com/REGENT/1da518a0-9030-48d1-a58c-15d1f88f0eaa) · Summer | North Kingstown, Rhode Island, USA |  | 2026-11-10 |  |
 | Regent | [Human Factors Intern (Summer)](https://jobs.ashbyhq.com/REGENT/f2a3c474-c7e6-47b5-bf78-1ebbf3298526) · Summer | North Kingstown, Rhode Island, USA |  | 2026-11-10 |  |
 | Regent | [Performance Intern (Summer)](https://jobs.ashbyhq.com/REGENT/9cdc5628-fa73-4c8a-9aac-7a7399153a5b) · Summer | North Kingstown, Rhode Island, USA |  | 2026-11-10 |  |
-| CesiumAstro | [Summer 2027 - Embedded Software Engineering Internship](https://jobs.lever.co/CesiumAstro/e3abc815-107d-4206-8a83-dd02932e2361) · Summer 2027 | Melbourne, FL |  | 2026-11-10 | FY2026 H-1B LCAs (2), US citizens/persons only |
 | ECM Tek LLC | [Intern Developer - Python Development](https://ecmtek.bamboohr.com/careers/51) | Nashville, Tennessee, United States |  | 2026-11-10 | FY2026 H-1B LCAs (2) |
 | Epic Games | [AI Programmer Intern](https://epicgames.com/careers/jobs/6251540004?gh_jid=6251540004) | Cary,North Carolina,United States |  | 2026-11-10 | FY2026 H-1B LCAs (17) |
 | HP Inc | [Cloud Engineering Intern - HP IQ](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Cloud-Engineering-Intern_UNI4799-1) | San Francisco, California, United States of America | $40 to $50/hour | 2026-11-10 |  |
@@ -642,7 +654,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Zoox | [Software Engineer Intern, Software Systems [Summer 2027]](https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20) · Summer 2027 | Foster City, CA |  | 2026-11-06 |  |
 | HyperLight | [R&D Operations & Automation Engineer Intern](https://apply.workable.com/j/4660E1BB17) | Cambridge, Massachusetts, United States | $28 to $34/hour | 2026-11-06 | FY2026 H-1B LCAs (7) |
 | Garmin | [IT DevOps Administrator Intern](https://careers.garmin.com/careers-home/jobs/21321) | Olathe, Kansas |  | 2026-11-05 |  |
-| Figma | [PhD Intern, Software Engineer - Interaction Design (2027)](https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004) · Summer 2027 | San Francisco, CA • New York, NY | $74/hour | 2026-11-05 |  |
 | Plus3 IT Systems | [Cloud Engineer Intern](https://p3it.bamboohr.com/careers/37) | Reston, Virginia, United States |  | 2026-11-05 | clearance |
 | Tevora | [Cybersecurity Internship Summer 2027 - Enterprise Risk Management](https://jobs.lever.co/tevora/fb3b174b-07ac-410d-9c44-53c70793635c) · Summer 2027 | Irvine, CA |  | 2026-11-05 |  |
 | Tevora | [Cybersecurity Internship Summer 2027 - Healthcare](https://jobs.lever.co/tevora/a18eeda5-4b39-4e8f-b3b3-e4d80e3601b0) · Summer 2027 | Irvine, CA |  | 2026-11-05 |  |
@@ -652,7 +663,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Tevora | [Cybersecurity Internship Summer 2027 - Systems and Organizations Controls (SOC)](https://jobs.lever.co/tevora/4e3b7ae3-cb18-4c76-815c-0014e3c7598c) · Summer 2027 | Irvine, CA |  | 2026-11-05 |  |
 | Tevora | [Cybersecurity Internship Summer 2027 - Threat](https://jobs.lever.co/tevora/5acd8859-ba7f-4996-9503-13a231376758) · Summer 2027 | Irvine, CA |  | 2026-11-05 |  |
 | Tevora | [Cybersecurity Internship Summer2027 - Federal](https://jobs.lever.co/tevora/2ad5ba33-3c2a-4e51-a5ab-e5632adb0e0d) · Summer 2027 | Fairfax, VA |  | 2026-11-05 |  |
-| BGE, Inc | [TAMPA - Transportation, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5463346008) | 5426 Bay Center Dr., Suite 100, Tampa, Florida 33609 |  | 2026-11-05 |  |
 | Hive Financial Systems | [Software Internship-2027](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007) · Summer 2027 | Atlanta, Georgia |  | 2026-11-05 | FY2026 H-1B LCAs (4) |
 | BGE, Inc | [FAYETTEVILLE - Transportation, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5461892008) | One Steele Plaza 3739 N. Steele Boulevard, Suite 340, Fayetteville, AR |  | 2026-11-05 |  |
 | Simbe Robotics | [Robot Software Engineer Intern — Spring & Summer 2027](https://jobs.lever.co/SimbeRobotics/d91f42b9-50b8-4b5f-8daf-00281d7dd61c) · Summer 2027 | San Francisco Bay Area |  | 2026-11-05 | FY2026 H-1B LCAs (2) |
@@ -665,8 +675,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ESCO Group | [Automation Engineer Associate – Intern](https://escogroup.bamboohr.com/careers/361) · Summer 2027 | St. Peters, Missouri, United States |  | 2026-11-05 |  |
 | SK hynix memory solutions America Inc. | [Software Engineer Intern](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4402959009) | San Jose | $35 to $45/hour | 2026-11-05 | FY2026 H-1B LCAs (10) |
 | Crest Industries | [Developer Intern](https://jobs.lever.co/crestoperations/e012721c-e731-483d-a4e3-1a240c48bfbd) | Pineville, Louisiana |  | 2026-11-05 |  |
-| BGE, Inc | [DALLAS - Transportation, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5415657008) | 2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034; 700 North Pearl Str |  | 2026-11-05 |  |
-| BGE, Inc | [Frisco, Transportation, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5368011008) | 2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034 |  | 2026-11-05 |  |
 | BGE, Inc | [HOUSTON - Transportation, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5394164008) | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 |  | 2026-11-05 |  |
 | AMEND Consulting | [Quality Assurance Analyst - Co-op/Internship](https://job-boards.greenhouse.io/amendconsulting/jobs/4113831009) | Cincinnati, Ohio, United States |  | 2026-11-05 | no visa sponsorship |
 | InfoDefense, Inc. | [Automations Engineer Intern (TX and AK) - SkillBridge (Military Only)](https://infodefense.bamboohr.com/careers/60) | United States (Remote) |  | 2026-11-05 |  |
@@ -717,15 +725,12 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Wabtec | [Wabtec Spring 2027 Software Engineering Co-Op (10-Week)](https://jobs.smartrecruiters.com/Wabtec/3743990016452226-wabtec-spring-2027-software-engineering-co-op-10-week-) · Spring 2027 | Schenectady, NY, us | $19 to $33/hour | 2026-11-04 |  |
 | Protagonist | [Software Engineering Intern](https://job-boards.greenhouse.io/protagonist/jobs/6236620004) | Washington DC (remote) | $20/hour | 2026-11-04 |  |
 | AbbVie | [2027 Product Development, Science, and Technology Intern (Undergraduate)](https://jobs.smartrecruiters.com/AbbVie/3743990016416916-2027-product-development-science-and-technology-intern-undergraduate-) | North Chicago, IL, us |  | 2026-11-04 | FY2026 H-1B LCAs (178) |
-| BGE Inc. Campus | [TAMPA - Transportation, Internship](https://job-boards.greenhouse.io/bgeinccampus/jobs/5463345008) | 5426 Bay Center Dr., Suite 100, Tampa, Florida 33609 |  | 2026-11-04 |  |
 | Burns Engineering, Inc. | [Software Engineering Intern - Summer 2027](https://www.burns-group.com/careers/current-openings/?gh_jid=4467848009) · Summer 2027 | Pittsburgh, PA |  | 2026-11-04 | FY2026 H-1B LCAs (3) |
 | Parallel Systems | [Software Engineering Intern (Embedded, Backend, Fullstack)](https://boards.greenhouse.io/parallel/jobs/5275690007?gh_jid=5275690007) | Los Angeles, CA |  | 2026-11-04 |  |
 | andrenam.com | [Software Engineer Intern (Summer 2027)](https://jobs.gem.com/andrenam/am9icG9zdDr1Gkqest6QwRU5qr2if1O6) · Summer 2027 | Torrance | $30 to $40/hour | 2026-11-04 | no visa sponsorship, US citizens/persons only |
-| KHAITE | [Digital Intern, Spring 2027](https://job-boards.greenhouse.io/khaite/jobs/5462138008) · Spring 2027 | New York, NY |  | 2026-11-04 |  |
 | Linkup | [MTS Intern](https://jobs.ashbyhq.com/Linkup/d6bc7da0-9b4e-47d1-bd2c-de6ef71e8bff) | New York |  | 2026-11-04 |  |
 | Trace | [Robotics Engineering Intern — Hardware & Software](https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525) | NYC |  | 2026-11-04 |  |
 | BGE Inc. Campus | [FAYETTEVILLE - Transportation, Internship](https://job-boards.greenhouse.io/bgeinccampus/jobs/5461893008) | One Steele Plaza 3739 N. Steele Boulevard, Suite 340, Fayetteville, AR |  | 2026-11-04 |  |
-| Grassroots Analytics | [Digital Intern / Spring 2027](https://job-boards.greenhouse.io/grassrootsanalytics/jobs/4724135006) · Spring 2027 | Washington, District of Columbia, United States | $20/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Langan Engineering & Environmental Services | [Intern/Co-op - Cyber Security (Spring & Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4451342009) · Summer 2027 | Parsippany, NJ | $25 to $32/hour | 2026-11-04 |  |
 | Palantir Technologies | [Forward Deployed Software Engineer, Internship - Warp Speed](https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb) · Spring 2028 | New York, NY | $10,000/month | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (191), US citizens/persons only |
 | Rivian and Volkswagen Group Technologies | [Software Engineering Intern - Applications, Infotainment & Mobile (Summer 2027)](https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160) · Summer 2027 | Palo Alto, California |  | 2026-11-04 | FY2026 H-1B LCAs (133) |
@@ -751,8 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Hasbro | [2027 Summer IT & Software Internships](https://job-boards.greenhouse.io/hasbro/jobs/4439483009) · Summer 2027 | Renton, Washington, United States (hybrid) | $44 to $46/hour | 2026-11-04 | FY2026 H-1B LCAs (4), no visa sponsorship |
 | Novita AI | [Forward Deployed Engineer Intern](https://jobs.ashbyhq.com/novita-ai/bb0e8da0-e963-4fcc-ac50-3127a70c6714) | San Mateo |  | 2026-11-04 |  |
 | Arcesium LLC | [Infrastructure Engineer Intern](https://job-boards.greenhouse.io/arcesiumllc/jobs/5257199007) | New York |  | 2026-11-04 | FY2026 H-1B LCAs (3) |
-| SageSure | [Software Engineer Intern](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719536006) | Chicago, Illinois, United States; Jersey City, New Jersey, United Stat | $30/hour | 2026-11-04 |  |
-| SageSure | [Software Product Management Intern](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719520006) | Chicago, Illinois, United States; Jersey City, New Jersey, United Stat | $30/hour | 2026-11-04 |  |
-| Rugged Robotics | [Robotic Software Intern/Co-op (Spring or Summer 2027)](https://job-boards.greenhouse.io/ruggedrobotics/jobs/4730908005) · Summer 2027 | Houston, TX |  | 2026-11-04 |  |
-| Semgrep | [Software Engineer Intern](https://jobs.ashbyhq.com/semgrep/8e64dc7f-e925-4361-86d5-b01ee518c987) | San Francisco Office (remote) | $2,400/week | 2026-11-04 |  |
-| Happyrobot Inc. | [Product Engineer Intern](https://jobs.ashbyhq.com/happyrobot.ai/875c5335-97a5-4408-a9ae-9fdefdd3b768) | San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (8) |
