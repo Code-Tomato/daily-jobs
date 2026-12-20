@@ -1,6 +1,6 @@
 # International students and practical training: Business, consulting and operations
 
-35 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
+35 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -22,9 +22,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bridge to Enter Advanced Mathematics (BEAM) | [Saturday Teaching Assistant (Part Time - BEAM Gateway)](https://job-boards.greenhouse.io/beam/jobs/4753154005) | New York City | $19/hour | 2026-11-18 | welcomes CPT / OPT, no visa sponsorship |
 | Illumio | [Security and Compliance Analyst Intern](https://jobs.ashbyhq.com/illumio/8013747a-938c-41ef-9d5b-7b6188ae0b5c) | Sunnyvale, California - HQ |  | 2026-11-18 | conditional CPT / OPT, FY2026 H-1B LCAs (42), including eligible F-1 students who obtain appropriate CPT or OPT authorization, may be considered, no visa sponsorship |
 | AlphaSights | [Talent Operations Intern, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=8379982) · Summer 2027 | New York |  | 2026-11-12 | conditional CPT, excludes pre-completion OPT, FY2026 H-1B LCAs (10), Applicants should use CPT and must submit official verification of eligibility within 45 days |
-| Costello Medical | [Publication Manager (Equivalent to Associate Director)](https://apply.workable.com/j/4662138F8E) | New York, New York, United States | $110,000 to $120,000 | 2026-11-10 | conditional OPT, consider those on a temporary visa, such as an OPT, no visa sponsorship |
-| Costello Medical | [Consultant - Value and Access](https://apply.workable.com/j/A0B0EF0458) | New York, New York, United States | $110,000 to $130,000 | 2026-11-06 | conditional OPT, consider those on a temporary visa, such as an OPT, no visa sponsorship |
-| Costello Medical | [Senior Analyst - Rare Diseases](https://apply.workable.com/j/4077B1CF87) | New York, New York, United States | $90,000 to $94,000 | 2026-11-06 | conditional OPT, consider those on a temporary visa, such as an OPT, no visa sponsorship |
+| Costello Medical | [Publication Manager (Equivalent to Associate Director)](https://apply.workable.com/j/4662138F8E) | New York, New York, United States | $110,000 to $146,000 | 2026-11-10 | conditional OPT, consider those on a temporary visa, such as an OPT, no visa sponsorship |
+| Costello Medical | [Consultant - Value and Access](https://apply.workable.com/j/A0B0EF0458) | New York, New York, United States | $110,000 to $146,000 | 2026-11-06 | conditional OPT, consider those on a temporary visa, such as an OPT, no visa sponsorship |
+| Costello Medical | [Senior Analyst - Rare Diseases](https://apply.workable.com/j/4077B1CF87) | New York, New York, United States | $90,000 to $110,000 | 2026-11-06 | conditional OPT, consider those on a temporary visa, such as an OPT, no visa sponsorship |
 | Costello Medical | [Scientific Project Coordinator](https://apply.workable.com/j/5347C90347) | Boston, Massachusetts, United States | $60,000 to $61,000 | 2026-11-06 | conditional OPT, consider those on a temporary visa, such as an OPT, no visa sponsorship |
 | AlphaSights | [Summer Associate, Client Service, Mandarin Speaker, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=7909518) · Summer | New York | $15,384.62 | 2026-11-05 | conditional CPT, excludes pre-completion OPT, FY2026 H-1B LCAs (10), Applicants should use CPT and must submit official verification of eligibility within 45 days |
 | AlphaSights | [Summer Associate, Client Service, Portuguese Speaker 2027](https://www.alphasights.com/careers/open-roles?gh_jid=7909594) · Summer | San Francisco | $15,384.62 | 2026-11-05 | conditional CPT, excludes pre-completion OPT, FY2026 H-1B LCAs (10), Applicants should use CPT and must submit official verification of eligibility within 45 days |

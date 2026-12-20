@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: Sales, marketing and communications
 
-472 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
+471 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Intuitive Surgical | [Brand and Creative Studio Editor Intern](https://jobs.smartrecruiters.com/Intuitive/744000168004689-brand-and-creative-studio-editor-intern) | Sunnyvale, CA, us |  | 2026-12-20 | FY2026 H-1B LCAs (19) |
 | Alteryx | [Product Marketing Manager](https://alteryx.wd108.myworkdayjobs.com/AlteryxCareers/job/New-Jersey-USA---Remote/Product-Marketing-Manager_R12708) | New Jersey, USA - Remote | $120,000 to $140,000 | 2026-12-19 | FY2026 H-1B LCAs (4) |
 | Bertelsmann | [Wound Care Sales Representative (B2B)](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000167964250-wound-care-sales-representative-b2b-) | Morrisville, North Carolina (NC), us |  | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | Hachette Book Group | [Digital Marketing Intern, Workman Running Press Group - Spring 2027](https://jobs.gem.com/hachette-book-group/am9icG9zdDoh6KDGFI5Nkqx3-VkwF38z) · Spring 2027 | 1290 Avenue of the Americas |  | 2026-12-19 | FY2026 H-1B LCAs (4) |
@@ -95,7 +96,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TVG-Medulla, LLC | [Wellness Sales Representative - Outside Sales - (Chicago City/Downtown)](https://jobs.smartrecruiters.com/TVG-MedullaLLC/3743990017318016-wellness-sales-representative-outside-sales-chicago-city-downtown-) | Chicago, Illinois, us | $50,000 to $55,000 | 2026-12-09 | FY2026 H-1B LCAs (1) |
 | Proofpoint | [Customer Success Manager Intern](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Draper-UT/Customer-Success-Manager-Intern_R15097) · Summer 2027 | Draper, UT |  | 2026-12-09 | FY2026 H-1B LCAs (35) |
 | CodeRabbit | [Sales Development Representative - Boston](https://jobs.ashbyhq.com/coderabbit/a173742a-4d46-492a-a6b4-7fb1bcb282ca) | Boston, MA | $102/hour | 2026-12-08 | FY2026 H-1B LCAs (9) |
-| Texas Instruments | [Product Marketing Engineer](https://careers.ti.com/en/sites/CX_1/job/25020432) | Dallas, TX, United States |  | 2026-12-08 | FY2026 H-1B LCAs (165) |
 | TVG-Medulla, LLC | [Wellness Sales Representative - Outside Sales - (Chicago City/Downtown)](https://jobs.smartrecruiters.com/TVG-MedullaLLC/3743990017292286-wellness-sales-representative-outside-sales-chicago-city-downtown-) | Chicago, Illinois, us | $50,000 to $55,000 | 2026-12-08 | FY2026 H-1B LCAs (1) |
 | Front Row Group | [Internship Spring 2027 - Digital Marketing, Social + Content Creation](https://frontrowgroup.teamtailor.com/jobs/8845112-internship-spring-2027-digital-marketing-social-content-creation) · Spring 2027 | San Diego, United States |  | 2026-12-05 | FY2026 H-1B LCAs (1) |
 | Global Strategy Group | [Spring 2027, Intern- Communications & Public Affairs](https://jobs.lever.co/globalstrategygroup/182e9e16-bf45-453c-b2d7-0b6afb917a4a) · Spring 2027 | Washington, DC (hybrid) | $20/hour | 2026-12-05 | FY2026 H-1B LCAs (1) |
@@ -212,8 +212,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Entrata | [Customer Service Representative (Homebody - Rent Reporting)](https://jobs.lever.co/entrata/0b76b68a-a15b-4846-b6c3-9697ccffb52e) | Logan, UT (hybrid) |  | 2026-11-11 | FY2026 H-1B LCAs (5) |
 | Intuitive Surgical | [Marketing Events Intern](https://jobs.smartrecruiters.com/Intuitive/744000160748558-marketing-events-intern) | Sunnyvale, CA, us |  | 2026-11-10 | FY2026 H-1B LCAs (19) |
 | DealerOn | [Customer Specialist I](https://ats.rippling.com/dealeron/jobs/051a9887-b6b9-41c7-aa66-d1137c612722) | Remote (United States) | $43,888 to $51,900 | 2026-11-10 | FY2026 H-1B LCAs (1) |
-| Tenable | [Sales Development Representative - LATAM](https://job-boards.greenhouse.io/tenableinc/jobs/5477334008) | US - Headquarters - Maryland - Columbia |  | 2026-11-10 | FY2026 H-1B LCAs (3) |
 | Tenable | [Sales Development Representative - LATAM](https://job-boards.greenhouse.io/tenableinc/jobs/5477336008) | US - Headquarters - Maryland - Columbia |  | 2026-11-10 | FY2026 H-1B LCAs (3) |
+| Tenable | [Sales Development Representative - LATAM](https://job-boards.greenhouse.io/tenableinc/jobs/5477334008) | US - Headquarters - Maryland - Columbia |  | 2026-11-10 | FY2026 H-1B LCAs (3) |
 | Dialpad | [Sales Development Representative](https://job-boards.greenhouse.io/dialpad/jobs/8931999002) | Tempe, US |  | 2026-11-07 | FY2026 H-1B LCAs (3) |
 | Epic Games | [Player Marketing Intern (MBA)](https://epicgames.com/careers/jobs/6218206004?gh_jid=6218206004) | Cary,North Carolina,United States |  | 2026-11-07 | FY2026 H-1B LCAs (17) |
 | Siemens | [Train Service Technician (Entry-Level) Orlando FL Mobility Customer Services](https://jobs.siemens.com/en_US/externaljobs/JobDetail/528218) | Orlando, Florida, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (68) |
@@ -475,6 +475,5 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [Product Designer (Content Ecosystem & Integrity) - TikTok UX (San Jose)](https://lifeattiktok.com/search/7551554567801047304) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Global Content Ecosystem Policy Operation Graduate (TikTok-Product-Content Ecosystem) - 2027 Start](https://lifeattiktok.com/search/7667570193749035317) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Content Designer - TikTok Design (San Jose)](https://lifeattiktok.com/search/7618368514844690741) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| Texas Instruments | [Communications Development Program](https://careers.ti.com/en/sites/CX_1/job/25017559) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
 | Texas Instruments | [Communications Intern](https://careers.ti.com/en/sites/CX_1/job/25017565) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
 | Texas Instruments | [Product Marketing Engineer](https://careers.ti.com/en/sites/CX_1/job/25011444) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |

@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Mechanical, aerospace and manufacturing
 
-442 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
+436 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -82,7 +82,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Kinder Morgan | [Maintenance Technician - Industrial/Petroleum Terminal](https://careers.kindermorgan.com/careers-home/jobs/9005) | KNOXVILLE, Tennessee |  | 2026-12-05 | FY2026 H-1B LCAs (5) |
 | Neptune Medical | [Robotics Project Management Co-op](https://job-boards.greenhouse.io/neptunemedical/jobs/4761101005) | Burlingame, California, United States | $38 to $45/hour | 2026-12-05 | FY2026 H-1B LCAs (4) |
 | Texas Health Resources | [Inventory Control Tech-Full-Time Day's](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012563&lang=en) | Fort Worth |  | 2026-12-05 | FY2026 H-1B LCAs (6) |
-| Texas Instruments | [Magnetics Systems Engineering Intern](https://careers.ti.com/en/sites/CX_1/job/25016327) | Santa Clara, CA, United States |  | 2026-12-05 | FY2026 H-1B LCAs (165) |
 | BioBridge Global | [Scientist I, Manufacturing Science & Technology](https://biobridgeglobal.bamboohr.com/careers/210) | San Antonio, Texas, United States | $88,000 to $110,000 | 2026-12-04 | FY2026 H-1B LCAs (4) |
 | Toyota Research Institute | [Robotics Intern, Research Transfer and Operations](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3) | Los Altos, CA | $45 to $70/hour | 2026-12-04 | FY2026 H-1B LCAs (21) |
 | Cheniere Energy | [Associate Engineer/ Engineer, Mechanical](https://hcgi.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/25000559) | Gregory, TX, United States |  | 2026-12-04 | FY2026 H-1B LCAs (7) |
@@ -97,7 +96,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Northwestern Memorial Healthcare | [Nuclear Med Tech Casual Rotating](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164904081--nuclear-med-tech-casual-rotating) | Geneva, IL, us |  | 2026-12-03 | FY2026 H-1B LCAs (69) |
 | Northwestern Memorial Healthcare | [Nuclear Medicine Technologist-Imaging Full Time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164875557-nuclear-medicine-technologist-imaging-full-time-days) | Lake Forest, IL, us |  | 2026-12-03 | FY2026 H-1B LCAs (69) |
 | SK hynix memory solutions America Inc. | [ECC Design Engineering Intern](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009) | San Jose | $35 to $45/hour | 2026-12-03 | FY2026 H-1B LCAs (10) |
-| Texas Instruments | [Systems Engineering Intern -MEMS](https://careers.ti.com/en/sites/CX_1/job/25016337) | Dallas, TX, United States |  | 2026-12-03 | FY2026 H-1B LCAs (165) |
 | Intuitive Surgical | [Manufacturing & Label Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000164669499-manufacturing-label-engineering-intern) | Sunnyvale, CA, us |  | 2026-12-02 | FY2026 H-1B LCAs (19) |
 | FormFactor | [Manufacturing Technician 1](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Manufacturing-Technician-1_JR101456) | Livermore, CA | $19.30 to $25.36/hour | 2026-12-02 | FY2026 H-1B LCAs (16) |
 | FormFactor | [Manufacturing Technician 1](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Manufacturing-Technician-1_JR101527) | Livermore, CA | $19.30 to $25.36/hour | 2026-12-02 | FY2026 H-1B LCAs (16) |
@@ -225,8 +223,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Entegris | [Manufacturing Technician](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Colorado-Springs-CO/Manufacturing-Technician_REQ-15450) | Colorado Springs, CO | $21 to $23/hour | 2026-11-06 | FY2026 H-1B LCAs (29) |
 | Kairos Power | [Materials Handler](https://job-boards.greenhouse.io/kairospower/jobs/6225009004) | Oak Ridge TN |  | 2026-11-06 | FY2026 H-1B LCAs (1) |
 | Toyota Research Institute | [Robotics Intern, Mechanical Engineering](https://jobs.lever.co/tri/8955d154-acfc-4e6b-a68c-14f1438034c9) | Cambridge, MA | $40 to $63/hour | 2026-11-06 | FY2026 H-1B LCAs (21) |
-| Foundation | [Mechanical Engineer Intern](https://ats.rippling.com/foundation-robotics/jobs/11905d9b-49ea-49fa-8fd3-3912a1d7d4f0) | San Francisco, CA |  | 2026-11-06 | FY2026 H-1B LCAs (3) |
-| Foundation | [Robotics Build Engineer](https://ats.rippling.com/foundation-robotics/jobs/ea786091-a229-45bb-ab72-db0a49e6e91c) | San Francisco, CA |  | 2026-11-06 | FY2026 H-1B LCAs (3) |
 | TikTok | [US Commercial Infrastructure Management Graduate (Global Procurement) - 2027 Start (MBA)](https://lifeattiktok.com/search/7668180925700065589) | Seattle, Washington, United States of America |  | 2026-11-06 | FY2026 H-1B LCAs (409) |
 | Entegris | [Manufacturing Technician I](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Decatur-TX/Manufacturing-Technician-I_REQ-15759) | Decatur, TX |  | 2026-11-05 | FY2026 H-1B LCAs (29) |
 | Onto Innovation | [Manufacturing Technician 1](https://wd1.myworkdaysite.com/recruiting/onto/ONTO_Careers/job/Tampa-FL/Manufacturing-Technician-1_R-6691) | Tampa-FL | $55,120 to $82,680 | 2026-11-05 | FY2026 H-1B LCAs (28) |
@@ -446,5 +442,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ByteDance | [Data Center Site Acquisition Specialist Graduate (Data Center Development) - 2027 Start](https://joinbytedance.com/search/7667265475348924725) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
 | Texas Instruments | [Systems Engineering Intern - MS/PhD](https://careers.ti.com/en/sites/CX_1/job/25017542) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
 | Texas Instruments | [North Texas: Industrial Engineer Intern](https://careers.ti.com/en/sites/CX_1/job/25017630) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
-| Texas Instruments | [Digital IC Design Engineering Intern - MS/PhD](https://careers.ti.com/en/sites/CX_1/job/25017548) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
-| Texas Instruments | [Digital IC Design Engineer](https://careers.ti.com/en/sites/CX_1/job/25011443) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |

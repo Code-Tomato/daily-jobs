@@ -1,6 +1,6 @@
 # New grad and entry level: Product, program and project management
 
-270 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
+266 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -41,7 +41,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | City of New York | [Bureau of Bridges-Associate Project Manager III](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389496-bureau-of-bridges-associate-project-manager-iii) | New York City, NY, us |  | 2026-12-11 |  |
 | Google | [Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Comp](https://www.google.com/about/careers/applications/jobs/results/105901087323497158) | Papillion, NE, USA / Austin, TX, USA / Midlothian, TX, USA | $116,000 to $165,000 | 2026-12-11 | FY2026 H-1B LCAs (8,870) |
 | ICF | [Program Manager, Public Sector](https://careers.icf.com/us/en/job/R2603161) | Los Angeles, California, United States of America | $108,006 to $183,610 | 2026-12-11 | no visa sponsorship |
-| Google | [Technical Program Manager, Data Center, Risk and Compliance, CSRM](https://www.google.com/about/careers/applications/jobs/results/123380298548159174) | Moncks Corner, SC, USA | $116,000 to $165,000 | 2026-12-10 | FY2026 H-1B LCAs (8,870) |
 | Group O | [Technical Project Manager](https://groupo.pinpointhq.com/en/postings/dc786d6d-520a-434a-8a74-d937d8154a6e) | Los Angeles, California (Remote) |  | 2026-12-10 | FY2026 H-1B LCAs (1) |
 | Paychex | [Client Migration Project Manager](https://careers.paychex.com/careers-home/jobs/52813) | May reside in any Paychex location, United States | $59,669.90 to $93,766.99 | 2026-12-09 |  |
 | REXEL | [Project Manager](https://jobs.smartrecruiters.com/REXEL1/744000165998223-project-manager) | Pasadena, TX, us |  | 2026-12-09 |  |
@@ -57,8 +56,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Siemens | [Project Manager – Utility Development Program](https://jobs.siemens.com/en_US/externaljobs/JobDetail/528046) | Wendell, North Carolina, United States of America |  | 2026-12-05 | FY2026 H-1B LCAs (68) |
 | City of New York | [Bureau of Bridges-Associate Project Manager I](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017241586-bureau-of-bridges-associate-project-manager-i) | New York City, NY, us |  | 2026-12-04 |  |
 | Positive Energy Solar | [Internal Hire - Commercial & Service Junior Project Manager](https://positiveenergysolar.bamboohr.com/careers/246) | Albuquerque , New Mexico, United States | $58,000 | 2026-12-04 |  |
-| City of New York | [Associate Project Manager - Technical Reviewer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017211036-associate-project-manager-technical-reviewer) | Corona, NY, us |  | 2026-12-03 |  |
 | Ford | [Product Manager](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73744) | Dearborn, MI, United States | $72,480 to $162,120 | 2026-12-03 | no visa sponsorship |
+| City of New York | [Associate Project Manager - Technical Reviewer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017211036-associate-project-manager-technical-reviewer) | Corona, NY, us |  | 2026-12-03 |  |
 | Sharp HealthCare | [Product Manager I - Digital Marketing - Day Shift - Full Time](https://sharp.wd1.myworkdayjobs.com/External/job/Virtual/Product-Manager-I---Digital-Marketing---Day-Shift---Full-Time_JR211933) | Virtual (remote) | $55.31 to $79.92/hour | 2026-12-03 | FY2026 H-1B LCAs (1) |
 | St. Joseph Center | [Licensed ICMS Program Manager - Care Campus](https://jobs.smartrecruiters.com/STJOSEPHCENTER/744000164671479-licensed-icms-program-manager-care-campus) | Los Angeles, CA, us |  | 2026-12-02 |  |
 | The Jewish Federations of North America | [Program Manager, Israel & Overseas- JFNA](https://job-boards.greenhouse.io/thejewishfederationsofnorthamerica/jobs/5498259008) | Jewish Federations of North America | $60,000 to $70,000 | 2026-12-02 |  |
@@ -70,7 +69,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | The Quality Group | [Category Product Lead (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5048588101) | Hamburg (hybrid) |  | 2026-11-26 |  |
 | The Quality Group GmbH | [Category Product Lead (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5048587101) | Hamburg (hybrid) |  | 2026-11-26 |  |
 | ICF | [Assistant Project Manager](https://careers.icf.com/us/en/job/R2603916) | Bethesda, Maryland, United States of America | $98,614 to $167,644 | 2026-11-26 | no visa sponsorship, US citizens/persons only |
-| JPMorgan Chase | [Retail Real Estate Project Manager II Design Operations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782831) | Columbus, OH, United States |  | 2026-11-26 |  |
 | Kikoff | [Product Operations Specialist](https://job-boards.greenhouse.io/kikoff/jobs/4524378009) | San Francisco | $103,000 to $122,000 | 2026-11-26 | FY2026 H-1B LCAs (25) |
 | Fin | [Associate Product Manager - Compliance](https://jobs.ashbyhq.com/fin/cfee7b88-324b-4244-8f06-f4d18d202f53) | New York, NY |  | 2026-11-25 |  |
 | Telnyx | [Associate Technical Project Manager](https://job-boards.greenhouse.io/telnyx54/jobs/8040550003) | Remote |  | 2026-11-24 | FY2026 H-1B LCAs (7) |
@@ -92,7 +90,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ServiceNow | [Inbound Product Manager (Masters Summer 2027)](https://jobs.smartrecruiters.com/ServiceNow/744000161885234-inbound-product-manager-masters-summer-2027-) · Summer 2027 | San Diego, CALIFORNIA, us | $33.87 to $43/hour | 2026-11-17 | FY2026 H-1B LCAs (656) |
 | HPE | [Networking MBA Product Manager Graduate](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Roseville-California/Campus-Switching-Product-Manager-Graduate_1214267-1) | Roseville, California | $108,500 to $218,500 | 2026-11-16 |  |
 | Palo Alto Networks | [Associate IT Product Manager](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Associate-IT-Product-Manager_JR-024824) | Office - USA - CA - Headquarters |  | 2026-11-15 | FY2026 H-1B LCAs (580), no visa sponsorship |
-| Google | [Technical Program Manager I, Data Center Networking, Cloud Network](https://www.google.com/about/careers/applications/jobs/results/114909851020075718) | Addison, TX, USA / Austin, TX, USA | $116,000 to $165,000 | 2026-11-14 | FY2026 H-1B LCAs (8,870) |
 | ICF | [Program Manager – Commercial and Industrial Energy Efficiency](https://careers.icf.com/us/en/job/R2603727) | Columbia, South Carolina, United States of America | $73,738 to $125,354 | 2026-11-13 | no visa sponsorship |
 | Perplexity | [Product Manager, Legal](https://jobs.ashbyhq.com/Perplexity/f4312e0a-7d39-4af9-9a7d-b0fe041a228a) | San Francisco |  | 2026-11-12 |  |
 | Alarm.com | [Product Manager](https://job-boards.greenhouse.io/alarmcom/jobs/8916792002) | Tysons, Virginia | $90,000 to $110,000 | 2026-11-12 | FY2026 H-1B LCAs (8) |
@@ -110,7 +107,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016750676-project-manager) | New York City, NY, us |  | 2026-11-10 |  |
 | Applied Materials | [Technical Project Manager I - New College Graduate (Bachelors) Kalispell, MT](https://amat.wd1.myworkdayjobs.com/External/job/KalispellMT/Technical-Project-Manager-I---New-College-Graduate--Bachelors--Kalispell--MT_R2633097) | Kalispell,MT | $65,500 to $90,000 | 2026-11-10 |  |
 | Honda | [Technical Project Manager](https://careers.honda.com/us/en/job/13329) | Raymond, Ohio, United States |  | 2026-11-10 |  |
-| JPMorgan Chase | [Project Management Associate I](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807257) | Columbus, OH, United States |  | 2026-11-09 |  |
 | J.C. Cannistraro LLC | [Assistant Project Manager](https://cannistraro.bamboohr.com/careers/679) | Waltham, Massachusetts, United States |  | 2026-11-09 |  |
 | Pacific Health Group | [Enhanced Care Management Program Manager](https://apply.workable.com/j/AE8FFD20CE) | Nevada County, California, United States | $85,000 to $90,000 | 2026-11-07 |  |
 | Black & Veatch | [Project Manager - Water/Wastewater 1](https://careers.bv.com/job/Las-Vegas-Project-Manager-WaterWastewater-1-NV-89044/1454932633/) | Las Vegas, NV, US |  | 2026-11-06 | FY2026 H-1B LCAs (113), no visa sponsorship |

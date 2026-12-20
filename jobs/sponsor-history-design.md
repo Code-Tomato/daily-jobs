@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Design and creative
 
-63 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
+62 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -15,7 +15,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Smithsonian Institution | [Visual Information Specialist (Graphic Design), IS-1084-11](https://trustcareers.si.edu/en/postings/b7881ab9-aff8-4e6a-b3cc-f6791b9da93c) | Washington, DC |  | 2026-12-15 | FY2026 H-1B LCAs (3) |
 | Eight Sleep | [Creative Producer Intern 2027 (New York)](https://jobs.ashbyhq.com/eightsleep/27512baf-ad6f-4ad4-87e8-53e32e877d6a) | New York City |  | 2026-12-14 | FY2026 H-1B LCAs (3) |
 | Formlabs | [Industrial Design Intern (Summer 2027)](https://careers.formlabs.com/job/8474744/apply/?gh_jid=8474744) · Summer 2027 | Somerville, MA |  | 2026-12-12 | FY2026 H-1B LCAs (19) |
-| Microsoft | [UX Research INTERN](https://apply.careers.microsoft.com/careers/job/1970393557114188) | Redmond, WA, US |  | 2026-12-12 | FY2026 H-1B LCAs (6,067) |
 | SeatGeek | [UX Design - New Grad](https://seatgeek.com/jobs/8248135?gh_jid=8248135) | New York, New York | $110,000 to $130,000 | 2026-12-11 | FY2026 H-1B LCAs (19) |
 | Riot Games | [Illustration Art Intern, Teamfight Tactics - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356873?gh_jid=8356873) · Summer 2027 | Los Angeles, USA | $40.34/hour | 2026-12-10 | FY2026 H-1B LCAs (74) |
 | Allied Maker | [Junior Interior Designer](https://job-boards.greenhouse.io/alliedmaker/jobs/4376551009) | Glen Cove, New York | $75,000 to $85,000 | 2026-12-10 | FY2026 H-1B LCAs (1) |

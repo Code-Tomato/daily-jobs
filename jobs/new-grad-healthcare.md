@@ -1,11 +1,20 @@
 # New grad and entry level: Healthcare
 
-12,306 open, newest first (by the date the scraper first saw them), updated 2026-12-19. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+12,245 open, newest first (by the date the scraper first saw them), updated 2026-12-20. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Monarch Communities | [Care Manager (CNA/HHA)](https://jobs.smartrecruiters.com/MonarchCommunities/744000168039469-care-manager-cna-hha-) | Englishtown, NJ, us |  | 2026-12-20 |  |
+| National Vision | [Remote Optometrist](https://jobs.smartrecruiters.com/NationalVision1/744000168034120-remote-optometrist) | North Charleston, SC, us (remote) |  | 2026-12-20 |  |
+| Baylor Scott & White Health | [Patient Care Tech HUC](https://jobs.bswhealth.com/us/en/job/26023109) | Frisco, Texas, United States |  | 2026-12-20 | FY2026 H-1B LCAs (13) |
+| City of Hope | [Clinical Nurse II - BSN](https://www.cityofhopejobs.org/job/12868/clinical-nurse-ii-bsn-nursing-us-ca-duarte/) | Duarte, CA, US |  | 2026-12-20 |  |
+| Monarch Communities | [Care Manager (CNA)](https://jobs.smartrecruiters.com/MonarchCommunities/744000168005629-care-manager-cna-) | Rehoboth Beach, DE, us | $20 to $22.50/hour | 2026-12-20 |  |
+| One Medical | [Medical Assistant](http://www.onemedical.com/careers/all-departments/8504742?gh_jid=8504742) | Kennesaw, GA |  | 2026-12-20 |  |
+| UnitedHealth Group | [Associate Patient Care Coordinator, Supporting ProHealth Care WI](https://careers.unitedhealthgroup.com/job/oconomowoc/associate-patient-care-coordinator-supporting-prohealth-care-wi/34088/102870454160) | Oconomowoc, Wisconsin | $16 to $29/hour | 2026-12-20 |  |
+| Distalmotion SA | [Associate Clinical Sales Specialist - San Diego](https://apply.workable.com/j/39CB5FFEA6) | Buffalo, New York, United States |  | 2026-12-20 |  |
+| University Health (San Antonio) | [Physician Assistant Specialty](https://careers.universityhealth.com/job/san-antonio/physician-assistant-specialty/43277/104765997216) | San Antonio, TX |  | 2026-12-20 |  |
 | Christus Health | [Registered Nurse - ICU Neurology](https://careers.christushealth.org/opportunity/registered-nurse-icu-neurology-413680) | San Antonio, TX, US |  | 2026-12-19 | FY2026 H-1B LCAs (40) |
 | Christus Health | [Registered Nurse - ICU Neurology](https://careers.christushealth.org/opportunity/registered-nurse-icu-neurology-413681) | San Antonio, TX, US |  | 2026-12-19 | FY2026 H-1B LCAs (40) |
 | Christus Health | [Registered Nurse - ICU Neurology](https://careers.christushealth.org/opportunity/registered-nurse-icu-neurology-413682) | San Antonio, TX, US |  | 2026-12-19 | FY2026 H-1B LCAs (40) |
@@ -45,11 +54,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BAYADA Home Health Care | [LPN Residency, New Grad / Home Care](https://jobs.bayada.com/en/jobs?gh_jid=8992797002) | Mount Airy, NC 27030 / 36.494306114 / -80.623488171 | $26 to $28/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [New Grad Residency - Registered Nurse RN](https://jobs.bayada.com/en/jobs?gh_jid=8993210002) | Voorhees, NJ 08043 / 39.84875245 / -74.965695627 | $30 to $34/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [New Graduate, RN / Home Care](https://jobs.bayada.com/en/jobs?gh_jid=8992788002) | Winston Salem, NC 27103 / 36.063046783 / -80.310684264 | $27 to $29/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Occupational Therapist, Full Time, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8994112002) | Springfield, MO 65804 / 37.162045349 / -93.252092685 |  | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Occupational Therapist, Full Time, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8993946002) | Lebanon, MO 65536 / 37.682497096 / -92.662247641 |  | 2026-12-19 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Occupational Therapist, Full Time, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8994112002) | Springfield, MO 65804 / 37.162045349 / -93.252092685 |  | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Occupational Therapist, OT - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8993031002) | Firestone, CO 80504 / 40.16479395 / -105.03269977 | $65 to $72/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Occupational Therapist (OT), Per Diem, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8993878002) | Joplin, MO 64804 / 37.045934433 / -94.512205699 |  | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Occupational Therapist (OT), Per Diem, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8993883002) | Monett, MO 65708 / 36.921007348 / -93.919451727 |  | 2026-12-19 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Occupational Therapist (OT), Per Diem, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8993878002) | Joplin, MO 64804 / 37.045934433 / -94.512205699 |  | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Occupational Therapist, Per Diem, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8993947002) | Lebanon, MO 65536 / 37.682497096 / -92.662247641 |  | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [On-Call Registered Nurse, Hospice](https://jobs.bayada.com/en/jobs?gh_jid=8992839002) | Fayetteville, NC 28314 / 35.058676795 / -79.012106178 |  | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Part-Time Licensed Practical Nurse - Home Intensive Care](https://jobs.bayada.com/en/jobs?gh_jid=8992919002) | Glen Allen, VA 23059 / 37.684421934 / -77.561528992 | $40 to $44/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
@@ -66,8 +75,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BAYADA Home Health Care | [RN Clinical Manager Designee](https://jobs.bayada.com/en/jobs?gh_jid=8992709002) | Winston Salem, NC 27101 / 36.103093209 / -80.227060071 | $30/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [RN Residency, New Grad](https://jobs.bayada.com/en/jobs?gh_jid=8992791002) | Greensboro, NC 27401 / 36.070605863 / -79.771377554 | $27 to $29/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [RN Residency, New Grad](https://jobs.bayada.com/en/jobs?gh_jid=8992792002) | Mount Airy, NC 27030 / 36.494306114 / -80.623488171 | $27 to $29/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Speech Language Pathologist - Home Health SLP](https://jobs.bayada.com/en/jobs?gh_jid=8993052002) | Brighton, CO 80601 / 39.982119066 / -104.79290622 | $60 to $70/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Speech Language Pathologist - Home Health SLP](https://jobs.bayada.com/en/jobs?gh_jid=8993048002) | Longmont, CO 80501 / 40.175310377 / -105.10826981 | $60 to $70/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Speech Language Pathologist - Home Health SLP](https://jobs.bayada.com/en/jobs?gh_jid=8993052002) | Brighton, CO 80601 / 39.982119066 / -104.79290622 | $60 to $70/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Substitute School Nurse (RN) - Per Diem](https://jobs.bayada.com/en/jobs?gh_jid=8993180002) | Sicklerville, NJ 08081 / 39.738815196 / -74.986871161 | $35/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Weekend Registered Nurse, Full Time, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8994108002) | Springfield, MO 65804 / 37.162045349 / -93.252092685 |  | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Weekend Registered Nurse, Full Time, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8993951002) | Lebanon, MO 65536 / 37.682497096 / -92.662247641 |  | 2026-12-19 | FY2026 H-1B LCAs (1) |
@@ -524,14 +533,14 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BAYADA Home Health Care | [Home Health Aide (HHA) - Pediatrics](https://jobs.bayada.com/en/jobs?gh_jid=8988491002) | Allentown, PA 18101 / 40.601954329 / -75.47148775 |  | 2026-12-17 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Home Health Visits, Physical Therapist](https://jobs.bayada.com/en/jobs?gh_jid=8988408002) | Silver Spring, MD 20901 / 39.019055805 / -77.007781249 |  | 2026-12-17 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Inspira, Registered Nurse- Hospice](https://jobs.bayada.com/en/jobs?gh_jid=8989362002) | West Deptford, NJ 08051 / 39.787923337 / -75.17933122 | $42 to $47/hour | 2026-12-17 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Occupational Therapist- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8989790002) | Williston, VT 05495 / 44.444322521 / -73.100638046 | $60 to $65/hour | 2026-12-17 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Occupational Therapist- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8989792002) | White River Junction, VT 05001 / 43.657375935 / -72.339481576 | $60 to $65/hour | 2026-12-17 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Occupational Therapist- Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8989790002) | Williston, VT 05495 / 44.444322521 / -73.100638046 | $60 to $65/hour | 2026-12-17 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Physical Therapist](https://jobs.bayada.com/en/jobs?gh_jid=8989586002) | Sewell, NJ 08080 / 39.750528484 / -75.097555943 | $60 to $70/hour | 2026-12-17 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Registered Nurse / Home Care Shifts](https://jobs.bayada.com/en/jobs?gh_jid=8989111002) | Lumberton, NC 28358 / 34.619061752 / -78.981050737 | $31 to $33/hour | 2026-12-17 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Registered Nurse, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8989840002) | Chester, VT 05143 / 43.264073762 / -72.60953782 | $60 to $65/hour | 2026-12-17 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Registered Nurse, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8989690002) | St Johnsbury, VT 05819 / 44.422548109 / -72.007849857 | $60 to $65/hour | 2026-12-17 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Registered Nurse, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8989675002) | South Burlington, VT 05403 / 44.449019269 / -73.181364679 | $60 to $65/hour | 2026-12-17 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Registered Nurse, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8989847002) | Chelsea, VT 05038 / 43.992730663 / -72.458894454 | $60 to $65/hour | 2026-12-17 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Registered Nurse, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8989675002) | South Burlington, VT 05403 / 44.449019269 / -73.181364679 | $60 to $65/hour | 2026-12-17 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Registered Nurse, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8989690002) | St Johnsbury, VT 05819 / 44.422548109 / -72.007849857 | $60 to $65/hour | 2026-12-17 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Registered Nurse, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8989840002) | Chester, VT 05143 / 43.264073762 / -72.60953782 | $60 to $65/hour | 2026-12-17 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Registered Nurse, Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8989150002) | Nashville, TN 37201 / 36.164952659 / -86.77738413 |  | 2026-12-17 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [RHH, Certified Nurse's Aid, Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8989514002) | Gaithersburg, MD 20877 / 39.143095973 / -77.189152539 | $23 to $27/hour | 2026-12-17 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [School Behavioral Technician Trainee, Behavioral Health](https://jobs.bayada.com/en/jobs?gh_jid=8989570002) | Waimea HI 96796 / 21.955716 / -159.6680055 | $30 to $35/hour | 2026-12-17 | FY2026 H-1B LCAs (1) |
@@ -747,12 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | WelbeHealth | [Caregiver](https://job-boards.greenhouse.io/welbehealth/jobs/8985954002) | North Hollywood, CA, USA | $22 to $25/hour | 2026-12-17 |  |
 | Western Veterinary Partners | [Veterinary Receptionist / Client Service Representative](https://job-boards.greenhouse.io/westernveterinarypartnersllc/jobs/4537893009) | Little River, SC | $16 to $20/hour | 2026-12-17 |  |
 | Western Veterinary Partners | [Veterinary Receptionist / Client Service Representative](https://job-boards.greenhouse.io/westernveterinarypartnersllc/jobs/4555996009) | Round Rock, TX | $20 to $25/hour | 2026-12-17 |  |
-| Western Veterinary Partners | [Veterinary Receptionist / Client Service Representative](https://job-boards.greenhouse.io/westernveterinarypartnersllc/jobs/4556134009) | Alpharetta, GA | $15 to $17/hour | 2026-12-17 |  |
-| You Health | [Full-Time Telehealth Physician (MD/DO)](https://jobs.ashbyhq.com/you-health/79b57fdc-936d-4e64-9dff-36ef26e4c873) | US - Remote |  | 2026-12-17 |  |
-| The Origin Way | [Patient Support Coordinator - Clinic](https://ats.rippling.com/the-origin-way/jobs/676107c2-dad1-44be-b8d4-efef235cff9f) | Plano, TX | $17 to $20/hour | 2026-12-17 |  |
-| The Origin Way | [Patient Support Coordinator - Clinic](https://ats.rippling.com/the-origin-way/jobs/d095f70d-d3b2-4141-ba78-506c6d843f7d) | San Francisco, CA | $21 to $25/hour | 2026-12-17 |  |
-| The Origin Way | [Patient Support Coordinator - Clinic](https://ats.rippling.com/the-origin-way/jobs/a9539dfd-7a87-42b9-afd7-8589c8ccc8ba) | Houston, TX | $17 to $20/hour | 2026-12-17 |  |
-| The Origin Way | [Patient Support Coordinator - Clinic](https://ats.rippling.com/the-origin-way/jobs/cbe2deb4-f345-43cd-8163-dac825292c9e) | Los Angeles, CA | $19 to $22/hour | 2026-12-17 |  |
-| Township of Upper St Clair | [Paramedic - Full Time](https://townshipusc.bamboohr.com/careers/256) | Bethel Park, Pennsylvania, United States |  | 2026-12-17 | clearance |
-| The Origin Way | [Patient Support Coordinator - Clinic](https://ats.rippling.com/the-origin-way/jobs/dc610009-c6fe-48e4-9fa4-b53f8dee977a) | Austin, TX | $17 to $21/hour | 2026-12-17 |  |
-| One Medical | [Float Trainee Phlebotomist/Front Desk](http://www.onemedical.com/careers/all-departments/8442862?gh_jid=8442862) | Washington, DC | $21.50 to $24.25/hour | 2026-12-17 |  |

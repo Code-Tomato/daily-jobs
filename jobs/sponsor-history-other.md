@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: Other
 
-528 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
+525 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Baylor Scott & White Health | [Access Services Representative I - Part Time Nights](https://jobs.bswhealth.com/us/en/job/26022396) | Forney, Texas, United States |  | 2026-12-20 | FY2026 H-1B LCAs (13) |
 | Circle Logistics | [Track and Trace Specialist](https://jobs.smartrecruiters.com/CircleLogistics1/3743990017536299-track-and-trace-specialist) | Chicago Heights, IL, us | $18 to $22/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | Crystal Dynamics | [Production Intern [Summer 2027]](https://job-boards.greenhouse.io/crystaldynamics/jobs/4765932005) · Summer 2027 | Remote/Flexible - United States | $20 to $23/hour | 2026-12-19 | FY2026 H-1B LCAs (2) |
 | Equinox | [Licensed Esthetician, Century City](https://jobs.smartrecruiters.com/Equinox/744000167933145-licensed-esthetician-century-city) | Los Angeles, CA, us | $16.78 to $76/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
@@ -36,7 +37,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Baylor Scott & White Health | [Access Services Representative l](https://jobs.bswhealth.com/us/en/job/26022680) | Plano, Texas, United States |  | 2026-12-17 | FY2026 H-1B LCAs (13) |
 | Figure AI | [Middleware Intern [Summer 2027]](https://job-boards.greenhouse.io/figureai/jobs/4736967006) · Summer 2027 | San Jose, CA | $40 to $45/hour | 2026-12-17 | FY2026 H-1B LCAs (29) |
 | HF Sinclair | [Intern Environmental](https://careers.hfsinclair.com/job/Dallas-Intern-Environmental-TX-75219/1459415400/) | Dallas, TX, US |  | 2026-12-17 | FY2026 H-1B LCAs (6) |
-| Texas State University | [Dean, The Graduate College](https://jobs.hr.txstate.edu/postings/59572) | San Marcos, TX |  | 2026-12-17 | FY2026 H-1B LCAs (34) |
 | AbbVie | [2027 Epidemiology Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017473776-2027-epidemiology-intern-phd-) | North Chicago, IL, us |  | 2026-12-16 | FY2026 H-1B LCAs (178) |
 | Anchor QEA | [Internship - Environmental Sciences](https://anchorqea.bamboohr.com/careers/874) | Bellingham, Washington, United States | $23/hour | 2026-12-16 | FY2026 H-1B LCAs (2) |
 | Anchor QEA | [Internship - Environmental Sciences](https://anchorqea.bamboohr.com/careers/875) | Seattle, Washington, United States | $23/hour | 2026-12-16 | FY2026 H-1B LCAs (2) |
@@ -72,7 +72,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Covista | [Student Support Liaison](https://jobs.smartrecruiters.com/Covista/744000166728589-student-support-liaison-) | Nashville, TN, us | $18.70 to $25/hour | 2026-12-12 | FY2026 H-1B LCAs (8) |
 | McWane, Inc. | [Tyler Union - Drill Utility - 1st Shift](https://jobs.smartrecruiters.com/McWaneInc/3743990017392986-tyler-union-drill-utility-1st-shift) | Anniston, AL, us |  | 2026-12-12 | FY2026 H-1B LCAs (2) |
 | Timmons Group | [Land Survey Internship - Summer 2027](https://jobs.smartrecruiters.com/TimmonsGroup1/744000166706499-land-survey-internship-summer-2027) · Summer 2027 | Elizabeth City, NC, us |  | 2026-12-12 | FY2026 H-1B LCAs (1) |
-| Microsoft | [Product Design INTERN](https://apply.careers.microsoft.com/careers/job/1970393557114189) | Redmond, WA, US |  | 2026-12-12 | FY2026 H-1B LCAs (6,067) |
 | Intuitive Surgical | [IQC Inspector 1](https://jobs.smartrecruiters.com/Intuitive/744000166580239-iqc-inspector-1) | Gilroy, CA, us |  | 2026-12-11 | FY2026 H-1B LCAs (19) |
 | Batchelor & Kimball | [Commissioning Specialist Cx](https://bkimechanical.bamboohr.com/careers/540) | Fayetteville, Georgia, United States |  | 2026-12-11 | FY2026 H-1B LCAs (1) |
 | Baylor Scott & White Health | [Access Services Representative I](https://jobs.bswhealth.com/us/en/job/26021895) | Waco, Texas, United States |  | 2026-12-11 | FY2026 H-1B LCAs (13) |
@@ -236,11 +235,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Entegris | [Quality Intern - Summer 2027](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/San-Luis-Obispo-CA/Quality-Intern---Summer-2027_REQ-15846) · Summer 2027 | San Luis Obispo, CA | $20 to $30/hour | 2026-11-13 | FY2026 H-1B LCAs (29) |
 | Entegris | [Continuous Improvement Intern - Summer 2027](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Chaska-MN/Continuous-Improvement-Intern---Summer-2027_REQ-15853) · Summer 2027 | Chaska, MN | $20 to $30/hour | 2026-11-13 | FY2026 H-1B LCAs (29) |
 | Entegris | [IC Metals Slurry Development Intern - Summer 2027](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Aurora-IL/IC-Metals-Slurry-Development-Intern---Summer-2027_REQ-15863) · Summer 2027 | Aurora, IL | $20 to $30/hour | 2026-11-13 | FY2026 H-1B LCAs (29) |
+| Microsoft | [Applied Science: PhD Internship Opportunities - Multiple Locations](https://apply.careers.microsoft.com/careers/job/1970393556986140) | Redmond, WA, US; Mountain View, CA, US | $6,810 to $14,610/month | 2026-11-12 | FY2026 H-1B LCAs (6,067) |
 | Medtronic | [Inventory Clerk I- 3rd Shift](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Memphis-Tennessee-United-States-of-America/Inventory-Clerk-I--3rd-Shift_R78966-1) | Memphis, Tennessee, United States of America | $36,400 to $54,600 | 2026-11-12 | FY2026 H-1B LCAs (229) |
 | McKesson | [Account Services Representative](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-TN-LaVergne/Account-Services-Representative_JR0157049) | USA, TN, LaVergne (remote) |  | 2026-11-12 | FY2026 H-1B LCAs (106) |
 | BorgWarner | [Enterprise Learning & Development Intern](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Enterprise-Learning---Development-Intern_R2026-4469) | Auburn Hills - Michigan - USA |  | 2026-11-12 | FY2026 H-1B LCAs (3) |
 | Eliot Community Human Services | [Recovery Coach - Homeless Services ICM](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5462983008) | Boston | $20.52 to $22.45/hour | 2026-11-12 | FY2026 H-1B LCAs (12) |
-| Microsoft | [Applied Science: PhD Internship Opportunities - Multiple Locations](https://apply.careers.microsoft.com/careers/job/1970393556986140) | Redmond, WA, US; Mountain View, CA, US | $6,810 to $14,610/month | 2026-11-12 | FY2026 H-1B LCAs (6,067) |
 | Baylor Scott & White Health | [Access Services Representative I - Wed-Sat, 7a-5pm](https://jobs.bswhealth.com/us/en/job/26019650) | Mckinney, Texas, United States |  | 2026-11-11 | FY2026 H-1B LCAs (13) |
 | Kiewit | [Quality Inspector-Idaho Falls-KNS](https://kiewitcareers.kiewit.com/job/Idaho-Falls-Quality-Inspector-Idaho-Falls-KNS-ID/1449405200/) | Idaho Falls, ID, US |  | 2026-11-11 | FY2026 H-1B LCAs (17) |
 | Entegris | [New Product Introduction Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Bedford-MA/New-Product-Introduction-Intern_REQ-15833) | Bedford, MA | $20 to $30/hour | 2026-11-11 | FY2026 H-1B LCAs (29) |
@@ -532,5 +531,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [Product Design Intern (Monetization Ads) - 2027 Summer](https://lifeattiktok.com/search/7673245417891858741) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | Google | [Student Researcher, BS/MS, Winter-Summer 2027](https://www.google.com/about/careers/applications/jobs/results/131518356678156998) · Summer 2027 | Mountain View, CA, USA / Ann Arbor, MI, USA / Atlanta, GA, USA | $98,000 to $131,000 | 2026-10-19 | FY2026 H-1B LCAs (8,870) |
 | Google | [Student Researcher, PhD, Winter-Summer 2027](https://www.google.com/about/careers/applications/jobs/results/134313315235963590) · Summer 2027 | Mountain View, CA, USA / Ann Arbor, MI, USA / Atlanta, GA, USA | $118,000 to $157,000 | 2026-10-19 | FY2026 H-1B LCAs (8,870) |
-| Google | [Student Researcher, PhD, Fall 2026](https://www.google.com/about/careers/applications/jobs/results/83535564552184518) · Fall 2026 | Mountain View, CA, USA / Ann Arbor, MI, USA / Atlanta, GA, USA | $118,000 to $157,000 | 2026-10-19 | FY2026 H-1B LCAs (8,870) |
-| Google | [Student Researcher, BS/MS, Fall 2026](https://www.google.com/about/careers/applications/jobs/results/132362676918461126) · Fall 2026 | Mountain View, CA, USA / Ann Arbor, MI, USA / Atlanta, GA, USA | $98,000 to $131,000 | 2026-10-19 | FY2026 H-1B LCAs (8,870) |

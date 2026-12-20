@@ -1,6 +1,6 @@
 # New grad and entry level: Mechanical, aerospace and manufacturing
 
-1,729 open, newest first (by the date the scraper first saw them), updated 2026-12-19. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,715 open, newest first (by the date the scraper first saw them), updated 2026-12-20. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -22,7 +22,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Varda | [Spacecraft Mission Operations and Autonomy Engineer, Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8239283003?gh_jid=8239283003) | El Segundo, California, United States | $109,148 to $152,749 | 2026-12-19 | US citizens/persons only |
 | Varda | [Spacecraft Systems Flight Safety Engineer, Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8239291003?gh_jid=8239291003) | El Segundo, California, United States | $105,000 to $152,749 | 2026-12-19 | US citizens/persons only |
 | Scottsdale Air | [HVAC Maintenance Trainee](https://job-boards.greenhouse.io/scottsdaleair/jobs/5475925008) | Phoenix, AZ | $50,000 to $80,000 | 2026-12-19 |  |
-| Service Champions | [HVAC Maintenance Trainee Technician](https://job-boards.greenhouse.io/servicechampions/jobs/5475917008) | Brea, California, United States |  | 2026-12-19 |  |
 | Carvana | [Entry-Level Automotive Detailer / Lot Attendant](https://www.carvana.com/careers/apply?gh_jid=8350111) | Winder, GA | $15 to $16/hour | 2026-12-19 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | S. W. Cole Engineering, Inc. | [Entry Level - Materials Testing Technician - Easton](https://swcole.bamboohr.com/careers/460) | Easton, Massachusetts, United States |  | 2026-12-19 | no visa sponsorship |
 | VC3, Inc. | [IT Systems Engineer I - Greenville, NC](https://careers.vc3.com/en/postings/f8833214-00a4-4ba8-b951-16503cc84f5e) | Pamlico County, North Carolina (remote) |  | 2026-12-19 |  |
@@ -267,7 +266,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Carvana | [Entry-Level Automotive Detailer / Lot Attendant](https://www.carvana.com/careers/apply?gh_jid=8469129) | Plainfield, IN | $16 to $17/hour | 2026-12-10 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | Critical Energy | [Supplier Quality Engineer](https://jobs.ashbyhq.com/critical-energy/a0380754-47da-469f-b786-f656acc169a8) | Hawthorne, CA |  | 2026-12-10 |  |
 | ENSCO, Inc. | [Electro-Mechanical Assembly Technician](https://job-boards.greenhouse.io/ensco/jobs/5505151008) | Chambersburg, Pennsylvania, United States | $28 to $32/hour | 2026-12-10 | US citizens/persons only, clearance |
-| Ford | [Engineering Specialist, Industrial](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72425) | Dearborn, MI, United States | $72,480 to $162,120 | 2026-12-10 | no visa sponsorship |
 | Formlabs | [Mechanical Engineer - Entry Level](https://careers.formlabs.com/job/8456705/apply/?gh_jid=8456705) | Somerville, MA | $110,000 to $140,000 | 2026-12-10 | FY2026 H-1B LCAs (19) |
 | John Deere | [Grade Management Systems Engineer](https://careers.deere.com/careers/job/137484852441) | Dubuque, IA, US |  | 2026-12-10 | no visa sponsorship |
 | Kiewit | [Design Engineer 1 - Kiewit Offshore Services](https://kiewitcareers.kiewit.com/job/Ingleside-Design-Engineer-1-Kiewit-Offshore-Services-TX/1457368200/) | Ingleside, TX, US |  | 2026-12-10 | FY2026 H-1B LCAs (17) |
@@ -428,12 +426,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Synergy Companies | [HVAC Insall Helper](https://synergycompanies.bamboohr.com/careers/378) | Visalia, California, United States |  | 2026-12-02 |  |
 | Re:Build Manufacturing | [Manufacturing Technician / Machine Operator](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4759979005) | Rock Hill, SC |  | 2026-12-02 |  |
 | Small Potato Trucking | [TD: CDL-A Local Automotive Driver – $1,800 Weekly Minimum!](https://small-potato-trucking.breezy.hr/p/fda91ac88f1b-td-cdl-a-local-automotive-driver-1-800-weekly-minimum) | Davenport, IA | $93,000 to $96,000 | 2026-12-02 |  |
-| Teradyne | [Mechanical Engineer, New College Graduate, (Teradyne, North Reading, MA)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Mechanical-Engineer%2C-New-College-Graduate%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1455148600/) | North Reading, MA, US | $68,500 to $109,600 | 2026-12-02 | FY2026 H-1B LCAs (54), no visa sponsorship |
 | Black & Veatch | [Associate Registered Mechanical Engineer - Nuclear](https://careers.bv.com/job/Atlanta-Associate-Registered-Mechanical-Engineer-Nuclear-GA-30301/1462292733/) | Atlanta, GA, US |  | 2026-12-02 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Carvana | [Facilities Specialist](https://www.carvana.com/careers/apply?gh_jid=8434247) | Tempe, AZ |  | 2026-12-02 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | Continental Group Sector ContiTech | [Tooling Set Up Technician I-3rd Shift](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000164652809-tooling-set-up-technician-i-3rd-shift) | Wahpeton, North Dakota, us |  | 2026-12-02 |  |
 | Emerson (NI) | [Materials Handler](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014751) | Austin, TX, United States |  | 2026-12-02 |  |
-| Ford | [Dimensional Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72506) | Kansas City, MO, United States |  | 2026-12-02 | no visa sponsorship |
 | FormFactor | [Manufacturing Technician 1](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Manufacturing-Technician-1_JR101456) | Livermore, CA | $19.30 to $25.36/hour | 2026-12-02 | FY2026 H-1B LCAs (16) |
 | FormFactor | [Manufacturing Technician 1](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Manufacturing-Technician-1_JR101527) | Livermore, CA | $19.30 to $25.36/hour | 2026-12-02 | FY2026 H-1B LCAs (16) |
 | Hankook Tire | [EHS Specialist (Manufacturing)](https://careers-hankooktire.breezy.hr/p/019e00603854-ehs-specialist-manufacturing) | Clarksville, TN |  | 2026-12-02 |  |
@@ -557,6 +553,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Texas A&M AgriLife Research | [Mechanical Maintenance Technician](https://tamus.wd1.myworkdayjobs.com/AgriLife_Research_External/job/Vernon-TX/Mechanical-Maintenance-Technician_R-098995-1) | Vernon, TX |  | 2026-11-25 | FY2026 H-1B LCAs (39) |
 | Longshot | [Mechanical Engineer I](https://ats.rippling.com/longshot/jobs/467af253-4d58-4892-a3f2-b61bfcd418eb) | Alameda, CA |  | 2026-11-25 | US citizens/persons only |
 | Trilon Group | [Utility CAD Technician](https://trilongroup.pinpointhq.com/en/postings/2928dada-bcee-4fcb-b7d6-f0c4f6336b05) | Glen Allen, Virginia |  | 2026-11-25 | no visa sponsorship |
+| Hyundai Motor America | [Infotainment UI/UX Design Engineer](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-Infotainment-UIUX-Design-Engineer-MI-48198/1452561200/) | Superior Charter Township, MI, US |  | 2026-11-24 |  |
 | Analog Devices | [Associate Engineer, Quality Engineering](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Associate-Engineer--Quality-Engineering_R267322) | US, MA, Wilmington | $64,000 to $88,000 | 2026-11-24 | FY2026 H-1B LCAs (233) |
 | Intel | [Mask Manufacturing Technician](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/Mask-Manufacturing-Technician_JR0289458) | US, California, Santa Clara | $60,450 to $99,770 | 2026-11-24 | no visa sponsorship |
 | Johnson & Johnson | [Aseptic Manufacturing Operator CAR-T](https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Aseptic-Manufacturing-Operator-CAR-T_R-112441) | Raritan, New Jersey, United States of America | $55,935 to $89,815 | 2026-11-24 |  |
@@ -570,7 +567,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Entegris | [Manufacturing Technician I](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Decatur-TX/Manufacturing-Technician-I_REQ-14291) | Decatur, TX |  | 2026-11-24 | FY2026 H-1B LCAs (29) |
 | Entegris | [Manufacturing Technician I (CWW Days)](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Decatur-TX/Manufacturing-Technician-I--CWW-Days-_REQ-15681) | Decatur, TX |  | 2026-11-24 | FY2026 H-1B LCAs (29) |
 | Entegris | [Manufacturing Technician I](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Decatur-TX/Manufacturing-Technician-I_REQ-16112) | Decatur, TX |  | 2026-11-24 | FY2026 H-1B LCAs (29) |
-| Ford | [Controls Implementation Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74391) | Dearborn, MI, United States | $86,600 to $166,200 | 2026-11-24 | no visa sponsorship |
 | Form Energy | [Manufacturing Engineer](https://jobs.ashbyhq.com/formenergy/19d7af03-573b-4b51-88d6-6aff91d7a60d) | Weirton, WV |  | 2026-11-24 | FY2026 H-1B LCAs (31) |
 | General Matter | [Design Reliability Engineer (New Grad)](https://job-boards.greenhouse.io/generalmatter/jobs/5492316008) | Los Angeles, CA | $85,000 to $106,000 | 2026-11-24 | clearance |
 | GRVTY | [Aeronautical Production Specialist (Imagery Analyst)](https://job-boards.greenhouse.io/grvty/jobs/4519409009) | St. Louis, Missouri, United States |  | 2026-11-24 | clearance |
@@ -598,7 +594,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Sierra Space | [Mechanical Engineer I (Environmental/Propulsion)](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Middleton-WI/Mechanical-Engineer-I--Environmental-Propulsion-_R26418-1) | Middleton, WI | $70,213 to $96,542.50 | 2026-11-24 |  |
 | Blue Origin | [Sr. Systems Engineer, Spacecraft Guidance Navigation & Control (GN&C)-Project Sunrise](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/Sr-Systems-Engineer--Spacecraft-Guidance-Navigation---Control--GN-C--Project-Sunrise_R75628) | Denver, CO | $133,500 to $203,263.20 | 2026-11-24 | US citizens/persons only |
 | Siemens | [Electro Mechanical Inspector](https://jobs.siemens.com/en_US/externaljobs/JobDetail/530345) | Raleigh, North Carolina, United States of America | $22.46/hour | 2026-11-24 | FY2026 H-1B LCAs (68) |
-| Hyundai Motor America | [Infotainment UI/UX Design Engineer](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-Infotainment-UIUX-Design-Engineer-MI-48198/1452561200/) | Superior Charter Township, MI, US |  | 2026-11-24 |  |
 | Anduril Industries | [Mission Systems Engineer, Early Career](https://boards.greenhouse.io/andurilindustries/jobs/5303479007?gh_jid=5303479007) | Costa Mesa, California, United States | $117,000 to $150,000 | 2026-11-21 | defense-linked, clearance |
 | Anduril Industries | [Radar Systems Engineer, Early Career](https://boards.greenhouse.io/andurilindustries/jobs/5303553007?gh_jid=5303553007) | Costa Mesa, California, United States | $117,000 to $150,000 | 2026-11-21 | defense-linked, clearance |
 | Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633520) | Austin,TX | $20 to $27.50/hour | 2026-11-21 |  |
@@ -622,7 +617,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Carvana | [Entry-Level Automotive Detailer / Lot Attendant Post Production](https://www.carvana.com/careers/apply?gh_jid=8406633) | Tooele UT | $18 to $19/hour | 2026-11-21 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | Carvana | [Entry-Level Automotive Parts Associate](https://www.carvana.com/careers/apply?gh_jid=8406627) | Tooele, UT | $17 to $18/hour | 2026-11-21 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | Caterpillar | [Associate Design Engineer](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/Associate-Design-Engineer_R0000378475) | Mossville, Illinois | $81,370 to $122,060 | 2026-11-21 | no visa sponsorship |
-| Ford | [Manufacturing Engineer - Final Assembly](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73862) | Allen Park, MI, United States | $74,300 to $166,200 | 2026-11-21 | no visa sponsorship |
 | Forgen | [CAD Technician](https://job-boards.greenhouse.io/forgen/jobs/5304194007) | Texas; Louisiana |  | 2026-11-21 | FY2026 H-1B LCAs (7) |
 | KLA | [Mechanical Engineer - Vibration Analysis](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Mechanical-Engineer---Vibration-Analysis_2643431-1) | Ann Arbor, MI | $97,000 to $164,900 | 2026-11-21 |  |
 | Rivian | [Early Career - Vehicle Features & Systems Engineer](https://careers.rivian.com/careers-home/jobs/37510) | Irvine, California | $96,500 to $120,900 | 2026-11-21 |  |
@@ -666,7 +660,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Boston Scientific | [Product Builder I](https://bostonscientific.eightfold.ai/careers/job/563602813974387) | Quincy, MA, US | $33,488 to $56,888 | 2026-11-20 | no visa sponsorship |
 | Caterpillar | [Manufacturing Engineer - Pattern Tooling and Casting Simulation](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mapleton-Illinois/Manufacturing-Engineer---Pattern-Tooling-and-Casting-Simulation_R0000405868) | Mapleton, Illinois | $89,210 to $133,810 | 2026-11-20 | no visa sponsorship |
 | Fifth Third Bank | [Aerospace & Defense Sponsor Coverage Analyst](https://fifththird.wd5.myworkdayjobs.com/53careers/job/Los-Angeles-CA/Aerospace---Defense-Sponsor-Coverage-Analyst_R75150) | Los Angeles, CA |  | 2026-11-20 | defense-linked |
-| Ford | [Quality Metallurgical Technician](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74234) | Sterling Heights, MI, United States | $72,480 to $162,120 | 2026-11-20 | no visa sponsorship |
 | McCarthy Bush | [Utility Trainee - Linwood Mining and Minerals Corporation](https://mcbcorp.bamboohr.com/careers/590) | Davenport, Iowa, United States | $22.26/hour | 2026-11-20 |  |
 | Panasonic North America | [Quality Engineer I](https://careers.na.panasonic.com/careers-home/jobs/49011) | Irvine, California | $69,000 to $115,000 | 2026-11-20 |  |
 | Relativity Space | [New Grad 2027 - Materials & Processes Engineer I](https://boards.greenhouse.io/relativity/jobs/8948712002?gh_jid=8948712002) | Long Beach, California, United States | $90,000 to $136,000 | 2026-11-20 |  |
@@ -686,7 +679,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CaptiveAire | [Commercial HVAC Service Technician](https://www.captiveaire.com/Careers/Opening.asp?id=8947995002&gh_jid=8947995002) | Raleigh, NC |  | 2026-11-18 |  |
 | Continuum Resource Network | [Logistics Associate - Manufacturing Operations](https://apply.workable.com/j/F06B00FAF2) | Los Angeles, California, United States |  | 2026-11-18 |  |
 | Edwards Lifesciences | [2nd Shift Technician, Maintenance & Manufacturing Support](https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---Utah--Salt-Lake-City/XMLNAME-2nd-Shift-Technician--Maintenance---Manufacturing-Support_Req-52232-1) | USA - Utah – Salt Lake City |  | 2026-11-18 | FY2026 H-1B LCAs (41) |
-| Ford | [HEMS Mechanical Design Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73763) | Dearborn, MI, United States | $65,100 to $166,200 | 2026-11-18 | no visa sponsorship |
 | Honda | [Supplier Quality Engineer- 2nd Shift](https://careers.honda.com/us/en/job/13358) | East Liberty, Ohio, United States |  | 2026-11-18 |  |
 | Honda | [Supplier Quality Engineer](https://careers.honda.com/us/en/job/13357) | East Liberty, Ohio, United States |  | 2026-11-18 |  |
 | Momentum | [2027 Launch Graduate Program: Associate Talent Acquisition Coordinator](https://job-boards.greenhouse.io/momentumcompany3/jobs/8947897002) · Winter 2026 | Dallas, Texas |  | 2026-11-18 |  |
@@ -718,10 +710,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Airbus | [Aerospace Avionics Customer Support Engineer (Contract)](https://ag.wd3.myworkdayjobs.com/Airbus/job/Mobile-Area-AL/Aerospace-Avionics-Customer-Support-Engineer--Contract-_JR10452844) | Mobile Area, AL |  | 2026-11-16 |  |
 | Johnson & Johnson | [CAR T Manufacturing Operator](https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/CAR-T-Manufacturing-Operator_R-108506) | Raritan, New Jersey, United States of America | $47,245 to $75,900 | 2026-11-16 |  |
 | Fluor | [Infrastructure Construction Engineer- New Grad](https://careers.fluor.com/careers/job/1099556827326) | Austin, US-TX, United States | $53,500 to $99,500 | 2026-11-15 |  |
+| Hyundai Motor America | [Associate, Regional Vehicle Distribution](https://careers-americas.hyundai.com/hma/job/Plano-Associate%2C-Regional-Vehicle-Distribution-TX-75093/1450755400/) | Plano, TX, US |  | 2026-11-14 |  |
 | Mount Family Group, LTD | [Mechanical Assembler - Peabody, MA](https://westaff2.bamboohr.com/careers/2481) | Lowell, Massachusetts, United States |  | 2026-11-14 |  |
 | Accenture | [Custom Quality Engineer Autiomation and Functional tester Price 6591935](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/AR---Bentonville/Custom-Quality-Engineer-Autiomation-and-Functional-tester-Price-6591935_14905487) | AR - Bentonville | $40 to $45/hour | 2026-11-14 | FY2026 H-1B LCAs (1,991) |
 | Advanced Technology Services | [Reliability Engineer](https://job-boards.greenhouse.io/advancedtechnologyservices/jobs/4727989006) | United States- Glendale Heights, Illinois |  | 2026-11-14 |  |
-| Hyundai Motor America | [Associate, Regional Vehicle Distribution](https://careers-americas.hyundai.com/hma/job/Plano-Associate%2C-Regional-Vehicle-Distribution-TX-75093/1450755400/) | Plano, TX, US |  | 2026-11-14 |  |
 | K Group Companies | [Systems Engineer 1](https://jobs.lever.co/kgroupcompanies/86c0a0ab-d8a7-4325-8d29-4b14b9fe3d6b) | Grand Rapids, Michigan |  | 2026-11-14 |  |
 | Mission Critical Group | [Quality Engineer](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990016842056-quality-engineer) | Belle Chasse, Louisiana, us |  | 2026-11-14 |  |
 | Mussett Nicholas & Associates | [Mechanical Engineer (New Grad)](https://mussett-nicholas-associates.breezy.hr/p/34a2762a5108-mechanical-engineer-new-grad) | Raleigh, NC |  | 2026-11-14 |  |
@@ -737,7 +729,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Axiom Space | [CAD Admin](https://axiomspace.wd5.myworkdayjobs.com/External_Career_Site/job/Houston/CAD-Admin_JR100876) | Houston |  | 2026-11-13 |  |
 | Entegris | [Engineer I, Manufacturing Engineer](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/San-Luis-Obispo-CA/Engineer-I--Manufacturing-Engineer_REQ-13851) | San Luis Obispo, CA |  | 2026-11-13 | FY2026 H-1B LCAs (29) |
 | Eurofins | [2nd shift Mechanical Maintenance Specialist](https://jobs.smartrecruiters.com/Eurofins/744000161378355-2nd-shift-mechanical-maintenance-specialist) | Lancaster, PA, us |  | 2026-11-13 |  |
-| Ford | [Quality Engineer, Ford Energy](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74272) | Glendale, KY, United States | $74,300 to $166,200 | 2026-11-13 | no visa sponsorship |
 | Honda | [Mechanical Development Engineer](https://careers.honda.com/us/en/job/13386) | Raymond, Ohio, United States |  | 2026-11-13 |  |
 | Lennox | [Quality Engineer](https://globalcareers-lennox.icims.com/jobs/55060/quality-engineer/job) | Marshalltown, IA | $74,400 to $98,650 | 2026-11-13 |  |
 | Observable Space | [Mechanical Engineer - New Graduate 2027](https://jobs.ashbyhq.com/observable-space/ee4060b8-7eeb-442a-9025-376d2ba10adb) · Summer 2027 | Los Angeles, CA (hybrid) |  | 2026-11-13 |  |
@@ -745,6 +736,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SpaceX | [GNC Engineer (Falcon)](https://boards.greenhouse.io/spacex/jobs/8937245002?gh_jid=8937245002) | Hawthorne, CA | $125,000 to $195,000 | 2026-11-13 | US citizens/persons only |
 | SpaceX | [Manufacturing Engineer, Machining (Starship)](https://boards.greenhouse.io/spacex/jobs/8939418002?gh_jid=8939418002) | Hawthorne, CA | $100,000 to $160,000 | 2026-11-13 | US citizens/persons only |
 | SpaceX | [Manufacturing Engineer (Starship Components Operations)](https://boards.greenhouse.io/spacex/jobs/8939815002?gh_jid=8939815002) | Hawthorne, CA | $100,000 to $160,000 | 2026-11-13 | US citizens/persons only |
+| Hyundai Motor America | [Associate, Regional Vehicle Distribution](https://careers-americas.hyundai.com/hma/job/Atlanta-Associate%2C-Regional-Vehicle-Distribution-GA-30339/1449853300/) | Atlanta, GA, US |  | 2026-11-12 |  |
 | PEG, LLC | [Junior Residential Mechanical Designer](https://pegllc.bamboohr.com/careers/1020) | Fairfax, Virginia, United States |  | 2026-11-12 |  |
 | Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633501) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
 | Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633499) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
@@ -756,3 +748,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633481) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
 | Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633479) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
 | Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633488) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
+| Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633495) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
+| Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633489) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
+| Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633487) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
+| Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633432) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
+| Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633439) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
+| Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633443) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
+| Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633444) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
+| Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633445) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |

@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: Product, program and project management
 
-137 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
+135 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Microsoft | [Program Manager, Intern Skilling & Mentorship](https://apply.careers.microsoft.com/careers/job/1970393557114733) | Redmond, WA, US | $97,600 to $206,400 | 2026-12-20 | FY2026 H-1B LCAs (6,067) |
 | Apex Clean Energy | [Project Management Summer Associate](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167965289-project-management-summer-associate) · Summer | Charlottesville, VA, us | $19 to $29/hour | 2026-12-19 | FY2026 H-1B LCAs (4) |
 | Appian Corporation | [Product Manager](https://job-boards.greenhouse.io/appian/jobs/8501506) | McLean, Virginia |  | 2026-12-19 | FY2026 H-1B LCAs (22) |
 | OpusClip | [Product Manager Intern](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939) | Mountain View |  | 2026-12-19 | FY2026 H-1B LCAs (10) |
@@ -24,7 +25,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Google | [Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Comp](https://www.google.com/about/careers/applications/jobs/results/105901087323497158) | Papillion, NE, USA / Austin, TX, USA / Midlothian, TX, USA | $116,000 to $165,000 | 2026-12-11 | FY2026 H-1B LCAs (8,870) |
 | Proofpoint | [Technical Program Manager Intern](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Sunnyvale-CA/Technical-Program-Manager-Intern_R15116) · Summer 2027 | Sunnyvale, CA |  | 2026-12-11 | FY2026 H-1B LCAs (35) |
 | BorgWarner | [Program Management Intern](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/Program-Management-Intern_R2026-4004) | Arden - North Carolina - USA |  | 2026-12-11 | FY2026 H-1B LCAs (3) |
-| Google | [Technical Program Manager, Data Center, Risk and Compliance, CSRM](https://www.google.com/about/careers/applications/jobs/results/123380298548159174) | Moncks Corner, SC, USA | $116,000 to $165,000 | 2026-12-10 | FY2026 H-1B LCAs (8,870) |
 | Group O | [Technical Project Manager](https://groupo.pinpointhq.com/en/postings/dc786d6d-520a-434a-8a74-d937d8154a6e) | Los Angeles, California (Remote) |  | 2026-12-10 | FY2026 H-1B LCAs (1) |
 | Vital Chemicals USA LLC | [Technical Project Management Intern](https://vitalchemicalsusa.bamboohr.com/careers/219) | Bowling Green, Ohio, United States |  | 2026-12-08 | FY2026 H-1B LCAs (1) |
 | Bertelsmann | [Supply Chain Project Manager Trainee](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000165318804-supply-chain-project-manager-trainee) | Memphis, Tennessee (TN), us |  | 2026-12-05 | FY2026 H-1B LCAs (1) |
@@ -32,7 +32,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Tanium | [Product Management Intern – Summer 2027](https://job-boards.greenhouse.io/tanium/jobs/8181019) · Summer 2027 | Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Waln | $45 to $60/hour | 2026-12-05 | FY2026 H-1B LCAs (1) |
 | Equinox | [Junior Project Manager, Renovations](https://jobs.smartrecruiters.com/Equinox/744000164852120-junior-project-manager-renovations) | New York, NY, us | $85,000 to $100,000 | 2026-12-03 | FY2026 H-1B LCAs (1) |
 | Sharp HealthCare | [Product Manager I - Digital Marketing - Day Shift - Full Time](https://sharp.wd1.myworkdayjobs.com/External/job/Virtual/Product-Manager-I---Digital-Marketing---Day-Shift---Full-Time_JR211933) | Virtual (remote) | $55.31 to $79.92/hour | 2026-12-03 | FY2026 H-1B LCAs (1) |
-| Microsoft | [Senior Program Manager, Intern Program Innovation](https://apply.careers.microsoft.com/careers/job/1970393557075895) | Redmond, WA, US | $116,900 to $222,600 | 2026-12-02 | FY2026 H-1B LCAs (6,067) |
 | Rivian and Volkswagen Group Technologies | [Technical Program Management Intern (Summer 2027)](https://jobs.ashbyhq.com/rivianvw.tech/7dabfc30-b9b7-4227-a6f8-38f169f599aa) · Summer 2027 | Palo Alto, California |  | 2026-12-02 | FY2026 H-1B LCAs (133) |
 | University of Pikeville | [WS - Spring Term - INTERNSHIP – Tech Installation Project Management & Estimation Assistant – IWS](https://upike.bamboohr.com/careers/635) · Spring | Pikeville, Kentucky, United States |  | 2026-12-02 | FY2026 H-1B LCAs (1) |
 | Kikoff | [Product Operations Specialist](https://job-boards.greenhouse.io/kikoff/jobs/4524378009) | San Francisco | $103,000 to $122,000 | 2026-11-26 | FY2026 H-1B LCAs (25) |
@@ -48,7 +47,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [TikTok Local Services - Merchant & Listings Governance Program Manager](https://lifeattiktok.com/search/7626137712793569589) | Los Angeles, California, United States of America |  | 2026-11-19 | FY2026 H-1B LCAs (409) |
 | TikTok | [Logistics Product Manager Graduate (Supply Chain and Logistics) - 2027 Start (MBA)](https://lifeattiktok.com/search/7704910847553931573) | Seattle, Washington, United States of America |  | 2026-11-18 | FY2026 H-1B LCAs (409) |
 | ServiceNow | [Inbound Product Manager (Masters Summer 2027)](https://jobs.smartrecruiters.com/ServiceNow/744000161885234-inbound-product-manager-masters-summer-2027-) · Summer 2027 | San Diego, CALIFORNIA, us | $33.87 to $43/hour | 2026-11-17 | FY2026 H-1B LCAs (656) |
-| Google | [Technical Program Manager I, Data Center Networking, Cloud Network](https://www.google.com/about/careers/applications/jobs/results/114909851020075718) | Addison, TX, USA / Austin, TX, USA | $116,000 to $165,000 | 2026-11-14 | FY2026 H-1B LCAs (8,870) |
 | ServiceNow | [Sr Outbound Product Manager Intern (MBA Summer 2027)](https://jobs.smartrecruiters.com/ServiceNow/744000161590090-sr-outbound-product-manager-intern-mba-summer-2027-) · Summer 2027 | San Diego, CALIFORNIA, us | $55.46 to $71/hour | 2026-11-14 | FY2026 H-1B LCAs (656) |
 | ServiceNow | [Sr Inbound Product Manager Intern (MBA Summer 2027)](https://jobs.smartrecruiters.com/ServiceNow/744000161584449-sr-inbound-product-manager-intern-mba-summer-2027-) · Summer 2027 | San Diego, CALIFORNIA, us | $55.46 to $71/hour | 2026-11-14 | FY2026 H-1B LCAs (656) |
 | NetApp | [Intern - Product Manager](https://netapp.eightfold.ai/careers/job/45500454) | San Jose, CA, USA Office (SANJOSE) |  | 2026-11-14 | FY2026 H-1B LCAs (164) |

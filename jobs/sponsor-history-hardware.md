@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Hardware, chips and embedded
 
-380 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
+370 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -90,7 +90,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BAYADA Home Health Care | [Direct Support Professional (DSP) - Part-time](https://jobs.bayada.com/en/jobs?gh_jid=8966136002) | Raleigh, NC 27610 / 35.756422694 / -78.577185011 | $100/hour | 2026-12-01 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP) - Spanish Bilingual](https://jobs.bayada.com/en/jobs?gh_jid=8965250002) | Salisbury, NC 28146 / 35.615653335 / -80.428960371 | $16/hour | 2026-12-01 | FY2026 H-1B LCAs (1) |
 | Rambus | [System Validation Engineering Intern](https://careers-rambus.icims.com/jobs/23431/system-validation-engineering-intern/job) | San Jose, CA |  | 2026-12-01 | FY2026 H-1B LCAs (15) |
-| Texas Instruments | [Digital Design Development Program](https://careers.ti.com/en/sites/CX_1/job/25020440) | Tucson, AZ, United States |  | 2026-12-01 | FY2026 H-1B LCAs (165) |
 | Trimble | [Firmware Engineering Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163) | US - OH, Dayton | $21.39 to $26.73/hour | 2026-12-01 | FY2026 H-1B LCAs (56) |
 | Trimble | [Electrical Engineering Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Electrical-Engineering-Intern_R58162) | US - OH, Dayton | $21.39 to $26.73/hour | 2026-12-01 | FY2026 H-1B LCAs (56) |
 | Zebra Technologies | [RF Engineer I](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/RF-Engineer-I_JR104046) | Holtsville, New York | $68,400 to $102,600 | 2026-12-01 | FY2026 H-1B LCAs (46) |
@@ -143,14 +142,12 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Lunar Energy | [Power Electronics Test Intern](https://job-boards.greenhouse.io/lunarenergy/jobs/6220078004) | Mountain View, CA | $30 to $40/hour | 2026-11-17 | FY2026 H-1B LCAs (11) |
 | Black & Veatch | [Associate Process Engineer - LNG](https://careers.bv.com/job/Overland-Park-Associate-Process-Engineer-LNG-KS-66062/1446445833/) | Houston, TX, US |  | 2026-11-16 | FY2026 H-1B LCAs (113) |
 | Rambus | [Mixed Signal EMIR Intern](https://careers-rambus.icims.com/jobs/23124/mixed-signal-emir-intern/job) | Morrisville, NC |  | 2026-11-14 | FY2026 H-1B LCAs (15) |
-| Microsoft | [Electrical Engineering INTERN (PhD)](https://apply.careers.microsoft.com/careers/job/1970393556986148) | Redmond, WA, US | $5,690 to $12,250/month | 2026-11-14 | FY2026 H-1B LCAs (6,067) |
 | BAYADA Home Health Care | [Registered Nurse - Weekend SOC - Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8942606002) | Ellicott City, MD 21041 / 39.278067 / -76.814005; Laurel, MD 20707 / 3 | $55 to $65/hour | 2026-11-14 | FY2026 H-1B LCAs (1) |
 | Forge Nano | [Semiconductor Equipment Engineer I](https://forge-nano.breezy.hr/p/99afe6f35037-semiconductor-equipment-engineer-i) | Thornton, CO | $70,000 to $90,000 | 2026-11-14 | FY2026 H-1B LCAs (1) |
 | Konecranes | [Electrical Assembler - Watertown, WI](https://jobs.smartrecruiters.com/Konecranes/744000161539079-electrical-assembler-watertown-wi) | Watertown, Wisconsin, us |  | 2026-11-14 | FY2026 H-1B LCAs (1) |
 | Lightmatter | [Physical Design, Intern (Summer 2027)](https://boards.greenhouse.io/lightmatter/jobs/5481668008?gh_jid=5481668008) · Summer 2027 | Boston, MA | $50 to $55/hour | 2026-11-14 | FY2026 H-1B LCAs (27) |
 | Rambus | [ATE Test Engineer Intern](https://careers-rambus.icims.com/jobs/23117/ate-test-engineer-intern/job) | San Jose, CA | $25.80 to $47.80/hour | 2026-11-14 | FY2026 H-1B LCAs (15) |
 | Rambus | [Mixed-Signal Design Intern](https://careers-rambus.icims.com/jobs/23125/mixed-signal-design-intern/job) | San Jose, CA | $32.20 to $59.80/hour | 2026-11-14 | FY2026 H-1B LCAs (15) |
-| Texas Instruments | [Analog Design Eng Intern (GaN Device)](https://careers.ti.com/en/sites/CX_1/job/25016345) | Santa Clara, CA, United States |  | 2026-11-14 | FY2026 H-1B LCAs (165) |
 | Texas Instruments | [Analog Design Eng Intern - High-speed/RF/mm-wave](https://careers.ti.com/en/sites/CX_1/job/25016349) | Dallas, TX, United States |  | 2026-11-14 | FY2026 H-1B LCAs (165) |
 | Texas Instruments | [Analog Design Eng Intern - High-Speed/RF](https://careers.ti.com/en/sites/CX_1/job/25016352) | Santa Clara, CA, United States |  | 2026-11-14 | FY2026 H-1B LCAs (165) |
 | Texas Instruments | [Analog Design Eng Intern - Power](https://careers.ti.com/en/sites/CX_1/job/25019495) | Dallas, TX, United States |  | 2026-11-14 | FY2026 H-1B LCAs (165) |
@@ -196,7 +193,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Lam Research | [Summer 2027 - Process Engineering Intern - MS/PhD](https://careers.lamresearch.com/careers/job/1099556860224) · Summer 2027 | Tualatin, OR, US |  | 2026-11-06 | FY2026 H-1B LCAs (278) |
 | Metalenz | [Optical Metrology Intern Summer 2027](https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4) · Summer 2027 | Boston, MA | $5,500 to $8,500/month | 2026-11-06 | FY2026 H-1B LCAs (1) |
 | Ultima Genomics | [Firmware Engineer I](https://job-boards.greenhouse.io/ultimagenomics/jobs/6250742004) | Fremont, California, United States | $95,000 | 2026-11-06 | FY2026 H-1B LCAs (5) |
-| Foundation | [Electrical Engineer Intern](https://ats.rippling.com/foundation-robotics/jobs/6be9c342-d335-4955-83c9-3d4482811307) | San Francisco, CA |  | 2026-11-06 | FY2026 H-1B LCAs (3) |
 | Simbe Robotics | [Hardware / Mechanical Engineering Intern — Spring & Summer 2027](https://jobs.lever.co/SimbeRobotics/715377a7-1dc0-41b9-8146-ac2d2d752ca3) · Summer 2027 | San Francisco Bay Area |  | 2026-11-05 | FY2026 H-1B LCAs (2) |
 | Pivotal Systems | [Junior Electrical Engineer](https://pivotalsys.bamboohr.com/careers/91) | Reno, Nevada, United States |  | 2026-11-05 | FY2026 H-1B LCAs (5) |
 | Mainspring Energy | [Electrical R&D Technician](https://jobs.lever.co/mainspringenergy/23351fbd-4d39-4ff0-8d1f-f94c6be2e019) | Menlo Park, CA |  | 2026-11-05 | FY2026 H-1B LCAs (21) |
@@ -288,7 +284,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Qualcomm | [ASIC Design Engineer – SoC Interconnect, Cache & Memory Systems](https://careers.qualcomm.com/careers/job/446721432288) | San Diego, CA, US | $101,400 to $152,200 | 2026-10-23 | FY2026 H-1B LCAs (45) |
 | Qualcomm | [ASICS Design Verification Engineer](https://careers.qualcomm.com/careers/job/446721432310) | San Diego, CA, US | $101,400 to $152,200 | 2026-10-23 | FY2026 H-1B LCAs (45) |
 | Qualcomm | [RTL core/processor Microarchitecture Engineer](https://careers.qualcomm.com/careers/job/446721645906) | Austin, TX, US | $101,400 to $152,200 | 2026-10-22 | FY2026 H-1B LCAs (45) |
-| Texas Instruments | [Process Engineering Intern](https://careers.ti.com/en/sites/CX_1/job/25019143) | Lehi, UT, United States |  | 2026-10-22 | FY2026 H-1B LCAs (165) |
 | Wolfspeed | [2027 Engineering Intern - Etch](https://cree.wd108.myworkdayjobs.com/EXT/job/Marcy-New-York/XMLNAME-2027-Engineering-Intern---Etch_26-945) | Marcy, New York | $16.35 to $49.95/hour | 2026-10-21 | FY2026 H-1B LCAs (35) |
 | Wolfspeed | [Photolithography Engineering Intern](https://cree.wd108.myworkdayjobs.com/EXT/job/Marcy-New-York/Photolithography-Engineering-Intern_26-947) | Marcy, New York | $16.35 to $49.95/hour | 2026-10-21 | FY2026 H-1B LCAs (35) |
 | Samsung Semiconductor | [Autonomous Equipment Engineer](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/284-Mawsons-Way-Newberry-SC-USA/Autonomous-Equipment-Engineer_R121494) | 284 Mawsons Way Newberry, SC, USA |  | 2026-10-21 | FY2026 H-1B LCAs (151) |
@@ -373,16 +368,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [Special Project Strategist Graduate (TikTok Shop - Electronics, Books, Hardlines & Virtual Goods) - 2027 Start](https://lifeattiktok.com/search/7669561412465510709) | Los Angeles, California, United States of America (remote) |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Category Manager Intern (TikTok Shop - Operations-Electronics, Books, Hardlines & Virtual Goods) - 2027 Summer](https://lifeattiktok.com/search/7669957922289993989) · Summer 2027 | Los Angeles, California, United States of America (remote) |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Category Campaign Graduate (TikTok Shop - Electronics, Books, Hardlines & Virtual Goods) - 2027 Start (MBA)](https://lifeattiktok.com/search/7669558287268563253) | Los Angeles, California, United States of America (remote) |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| Teradyne | [PCB CAD Applications Engineer (Semi Test Engineering; North Reading, MA)](https://jobs.teradyne.com/Teradyne/job/North-Reading-PCB-CAD-Applications-Engineer-%28Semi-Test-Engineering-North-Reading%2C-MA%29-MA/1435573400/) | North Reading, MA, US | $97,800 to $156,400 | 2026-10-19 | FY2026 H-1B LCAs (54) |
-| Teradyne | [Optical Engineer (Teradyne, North Reading, MA)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Optical-Engineer-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1390762200/) | North Reading, MA, US | $79,100 to $126,600 | 2026-10-19 | FY2026 H-1B LCAs (54) |
 | Texas Instruments | [Analog Design Verification Engineer / BCP](https://careers.ti.com/en/sites/CX_1/job/25018216) | Knoxville, TN, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
 | Texas Instruments | [Analog Design Engineering Intern - ATD](https://careers.ti.com/en/sites/CX_1/job/25015924) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
 | Google | [Silicon Engineer, PhD, University Graduate, 2027 Start](https://www.google.com/about/careers/applications/jobs/results/127950560631366342) | Sunnyvale, CA, USA | $138,000 to $197,000 | 2026-10-19 | FY2026 H-1B LCAs (8,870) |
 | Google | [Hardware Engineering Intern, PhD, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/97352132356645574) · Summer 2027 | Mountain View, CA, USA / Ann Arbor, MI, USA / Atlanta, GA, USA | $106,000 to $141,000 | 2026-10-19 | FY2026 H-1B LCAs (8,870) |
 | Google | [Silicon Engineering Intern, PhD, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/136529930677560006) · Summer 2027 | Sunnyvale, CA, USA / Austin, TX, USA / Madison, WI, USA | $110,000 to $147,000 | 2026-10-19 | FY2026 H-1B LCAs (8,870) |
-| Texas Instruments | [Analog IC Design Engineering Intern - MS/PhD](https://careers.ti.com/en/sites/CX_1/job/25017544) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
-| Texas Instruments | [Design Verification Engineering Intern - MS/PhD](https://careers.ti.com/en/sites/CX_1/job/25017546) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
-| Texas Instruments | [Packaging Engineering Intern MS/PhD](https://careers.ti.com/en/sites/CX_1/job/25017568) | United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
 | Texas Instruments | [Design Verification Engineer](https://careers.ti.com/en/sites/CX_1/job/25017445) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
 | Texas Instruments | [Analog IC Design Engineer](https://careers.ti.com/en/sites/CX_1/job/25011442) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
 | Texas Instruments | [Product, Test & Validation Engineer](https://careers.ti.com/en/sites/CX_1/job/25011445) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |

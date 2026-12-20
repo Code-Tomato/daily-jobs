@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Finance, accounting and banking
 
-466 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
+463 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -297,7 +297,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TensorWave | [Accounts Payable Specialist](https://jobs.ashbyhq.com/TensorWave/2e5f9587-2235-40ca-ba01-55233c91ef5a) | Las Vegas, Nevada |  | 2026-11-02 | FY2026 H-1B LCAs (2) |
 | Siemens Energy | [Cost Accountant](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Cost-Accountant/306547) | Richland, Mississippi, United States |  | 2026-11-02 | FY2026 H-1B LCAs (88) |
 | M&T Bank | [Universal Banker](https://mtb.wd5.myworkdayjobs.com/MTB/job/Vergennes-VT/Universal-Banker_R91781) | Vergennes, VT | $18.68 to $31.14/hour | 2026-10-30 | FY2026 H-1B LCAs (52) |
-| Texas Instruments | [Cost Accountant (Dallas- DMOS6)](https://careers.ti.com/en/sites/CX_1/job/25016720) | Dallas, TX, United States |  | 2026-10-30 | FY2026 H-1B LCAs (165) |
 | Trimble | [IS Audit & Controls Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/IS-Audit---Controls-Intern_R58177) | US - CO, Westminster | $22.69 to $34.04/hour | 2026-10-30 | FY2026 H-1B LCAs (56) |
 | Morgan Stanley | [Investment Banking Real Estate Analyst - New York](https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Investment-Banking-Real-Estate-Analyst---New-York_JR046055) | New York, New York, United States of America | $110,000 to $125,000 | 2026-10-29 | FY2026 H-1B LCAs (1) |
 | Bank of America | [Financial Solutions Advisor - Bilingual Spanish (Series 7 and 66 required)](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Chandler/Financial-Solutions-Advisor---Bilingual-Spanish--Series-7-and-66-required-_26039773) | Chandler |  | 2026-10-29 | FY2026 H-1B LCAs (2) |
@@ -409,7 +408,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Danaher | [FP&A Intern](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Brea-California-United-States/FP-A-Intern_R1316429) | Brea, California, United States | $28/hour | 2026-10-20 | FY2026 H-1B LCAs (1) |
 | Danaher | [2027 Summer Tax Intern, Corporate Tax](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Orange-Village-Ohio-United-States/XMLNAME-2027-Summer-Tax-Intern--Corporate-Tax_R1319197) · Summer 2027 | Orange Village, Ohio, United States | $28/hour | 2026-10-20 | FY2026 H-1B LCAs (1) |
 | Point72 | [2028 Point72 Academy Investment Analyst Summer Internship Program - US](https://boards.greenhouse.io/point72/jobs/8876354002?gh_jid=8876354002) · Summer | United States | $120,000 to $140,000 | 2026-10-20 | FY2026 H-1B LCAs (80) |
-| Boston Consulting Group | [Finance Analyst - Disbursement Management and Control](https://careers.bcg.com/global/en/job/60259) | Atlanta, Georgia, United States of America | $58,000 to $71,000 | 2026-10-20 | FY2026 H-1B LCAs (724) |
 | Intuit | [Summer 2027: MBA Marketing Intern, Out-Market Investment Diagnostic (NTTF)](https://jobs.intuit.com/job/mountain-view/summer-2027-mba-marketing-intern-out-market-investment-diagnostic-nttf/27595/101999313376) · Summer 2027 | Mountain View, California | $29.50 to $56.50/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
 | Deloitte | [Tax - Tax Intern - San Juan Accounting - Winter 2027](https://apply.deloitte.com/en_US/careers/JobDetail/Tax-Tax-Intern-San-Juan-Accounting-Winter-2027/371528) · Winter 2027 | San Juan, Puerto Rico, United States | $25 to $48/hour | 2026-10-20 | FY2026 H-1B LCAs (8) |
 | Republic Services | [Financial Analyst Financial Accounting](https://jobs.republicservices.com/us/en/job/R-186665) | Phoenix, Arizona, United States of America (hybrid) |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
@@ -456,7 +454,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Intuit | [Summer 2027: MBA Product Marketing Intern, FinTech Lending](https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-marketing-intern-fintech-lending/27595/101313096000) · Summer 2027 | Mountain View, California | $29.50 to $56.50/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
 | WorldQuant | [Junior Execution Trader](https://job-boards.greenhouse.io/worldquant/jobs/4705539006) | New York | $125,000 to $150,000 | 2026-10-20 | FY2026 H-1B LCAs (21) |
 | Deloitte | [Tax - Tax Intern - Accounting - Summer 2028](https://apply.deloitte.com/en_US/careers/JobDetail/Tax-Tax-Intern-Accounting-Summer-2028/362622) · Summer 2028 | Atlanta, Georgia, United States; Baltimore, Maryland, United States; B | $25 to $48/hour | 2026-10-20 | FY2026 H-1B LCAs (8) |
-| Milliman | [Actuarial Intern - Summer 2027 Internship/Co-Op (May 2027 Start) - FRM, Life, LTS](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=9046020d-55da-4ba3-bbc2-549260724bb5) · Summer 2027 | Chicago, IL, USA; Chicago, IL, USA | $23 to $46/hour | 2026-10-20 | FY2026 H-1B LCAs (15) |
 | Deloitte | [Audit & Assurance – Intern – Financial Statement Audit – Summer 2028](https://apply.deloitte.com/en_US/careers/JobDetail/Audit-Assurance-Intern-Financial-Statement-Audit-Summer-2028/362041) · Summer 2028 | Morristown, New Jersey, United States; Philadelphia, Pennsylvania, Uni | $28.23 to $56.67/hour | 2026-10-20 | FY2026 H-1B LCAs (8) |
 | Deloitte | [Audit & Assurance – Intern – Financial Statement Audit (Japanese Services Group) – Summer 2027](https://apply.deloitte.com/en_US/careers/JobDetail/Audit-Assurance-Intern-Financial-Statement-Audit-Japanese-Services-Group-Summer-2027/361864) · Summer 2027 | Chicago, Illinois, United States; Detroit, Michigan, United States; Lo | $28.23 to $56.67/hour | 2026-10-20 | FY2026 H-1B LCAs (8) |
 | Deloitte | [Audit & Assurance – Intern – Financial Statement Audit – Winter 2028](https://apply.deloitte.com/en_US/careers/JobDetail/Audit-Assurance-Intern-Financial-Statement-Audit-Winter-2028/361295) · Winter 2028 | Honolulu, Hawaii, United States | $28.23 to $56.67/hour | 2026-10-20 | FY2026 H-1B LCAs (8) |

@@ -1,11 +1,13 @@
 # New grad and entry level: Other engineering
 
-453 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
+454 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Clera | [Founding Engineer](https://jobs.ashbyhq.com/Clera/5dba3ef8-9b49-43b2-9d04-ad86812cf076) | San Francisco | $150,000 to $250,000 | 2026-12-20 | no visa sponsorship |
+| Microsoft | [Technical Support Engineering](https://apply.careers.microsoft.com/careers/job/1970393557138282) | Charlotte, NC, US; Irving, TX, US; Fargo, ND, US | $70,500 to $153,200 | 2026-12-20 | FY2026 H-1B LCAs (6,067) |
 | Bosch | [Engineering Specialist I-II (depending on exp) C shift, Sunday- Tuesday, every other Saturday 6pm-6am](https://jobs.smartrecruiters.com/BoschGroup/744000167941950-engineering-specialist-i-ii-depending-on-exp-c-shift-sunday-tuesday-every-other-saturday-6pm-6am) | Roseville, CA, us | $26.50 to $32/hour | 2026-12-19 |  |
 | Esri | [DevSecOps Engineer I](https://www.esri.com/careers/5316256007?gh_jid=5316256007) | Redlands, CA | $79,040 to $133,016 | 2026-12-19 |  |
 | Nintendo of America | [Assoc Engineer (NTD)](https://careers.nintendo.com/?gh_jid=4557423009) | Redmond, WA |  | 2026-12-19 | FY2026 H-1B LCAs (6), no visa sponsorship |
@@ -77,22 +79,23 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Pinwheel | [Engineer, Integrations](https://job-boards.greenhouse.io/pinwheelapi/jobs/8223512003) | New York, NY (hybrid) | $90,000 to $100,000 | 2026-12-04 | no visa sponsorship |
 | Zachry Group | [Quality Project Specialist I](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16674) | Houston, TX, United States |  | 2026-12-04 |  |
 | Zachry Group | [Engineer I Process](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16695) | Houston, TX, United States |  | 2026-12-04 |  |
+| Teradyne | [Field Service Engineer, New College Graduate (Teradyne, Irvine CA)](https://jobs.teradyne.com/Teradyne/job/Irvine-Field-Service-Engineer%2C-New-College-Graduate-%28Teradyne%2C-Irvine-CA%29-CA-92602/1455506400/) | Irvine, CA, US | $59,700 to $95,600 | 2026-12-03 | FY2026 H-1B LCAs (54), no visa sponsorship |
 | Astro Mechanica | [Aerodynamics Engineer (Early Career)](https://jobs.ashbyhq.com/Astro-Mechanica/3211c29b-caac-427a-9f8d-1e5e60f7684d) | San Francisco |  | 2026-12-03 |  |
 | CoEnterprise | [Junior SFG Engineer](https://ats.rippling.com/coenterprise/jobs/ce445754-bb9d-4025-ba2c-80bdc52d2cb2) | Remote (United States) |  | 2026-12-03 | FY2026 H-1B LCAs (3) |
 | ConocoPhillips | [Graduate, Engineering 2027](https://conocophillips.wd1.myworkdayjobs.com/External/job/Houston-TX/Graduate--Engineering-2027_REQ-006232) | Houston, TX |  | 2026-12-03 |  |
 | Infineon | [Graduate - Continuous Improvement Engineer](https://jobs.infineon.com/careers/job/563808972316804) | Leominster, MA, US | $70,500 to $97,600 | 2026-12-03 | US citizens/persons only |
 | Northwestern Memorial Healthcare | [Power Plant Stationary Engineer Full Time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164907789-power-plant-stationary-engineer-full-time-days) | Palos Heights, IL, us |  | 2026-12-03 | FY2026 H-1B LCAs (69) |
 | Northwestern Memorial Healthcare | [Power Plant Stationary Engineer Full Time Evenings](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164899717-power-plant-stationary-engineer-full-time-evenings) | Palos Heights, IL, us |  | 2026-12-03 | FY2026 H-1B LCAs (69) |
-| Teradyne | [Customer Production Support Engineer (Teradyne, Chandler AZ)](https://jobs.teradyne.com/Teradyne/job/Chandler-Customer-Production-Support-Engineer-%28Teradyne%2C-Chandler-AZ%29-AZ-85224/1455307500/) | Chandler, AZ, US | $66,500 to $106,400 | 2026-12-03 | FY2026 H-1B LCAs (54), no visa sponsorship |
+| Teradyne | [Customer Production Support Engineer, New College Graduate (Teradyne, Chandler AZ)](https://jobs.teradyne.com/Teradyne/job/Chandler-Customer-Production-Support-Engineer%2C-New-College-Graduate-%28Teradyne%2C-Chandler-AZ%29-AZ-85224/1455307500/) | Chandler, AZ, US | $66,500 to $106,400 | 2026-12-03 | FY2026 H-1B LCAs (54), no visa sponsorship |
 | Westgate Resorts | [Engineering Tech II](https://jobs.smartrecruiters.com/WestgateResorts/744000164816539-engineering-tech-ii) | Kissimmee, FL, us | $19/hour | 2026-12-03 |  |
 | ControlPoint Technologies | [Entry Level Engineer](https://controlpoint-technologies.breezy.hr/p/8f302266d547-entry-level-engineer) | Rockland, MA | $68,850 to $93,150 | 2026-12-03 | FY2026 H-1B LCAs (1), no visa sponsorship |
 | Teradyne | [Field Service Engineer, New College Graduate, (Teradyne, Austin, TX)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Field-Service-Engineer%2C-New-College-Graduate%2C-%28Teradyne%2C-Austin%2C-TX%29-MA/1454993700/) | North Reading, MA, US | $59,700 to $95,600 | 2026-12-02 | FY2026 H-1B LCAs (54), no visa sponsorship |
-| Teradyne | [Field Application Engineer, New College Graduate, (Austin, TX)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Field-Application-Engineer%2C-New-College-Graduate%2C-%28Austin%2C-TX%29-MA/1454994200/) | North Reading, MA, US | $82,800 to $132,500 | 2026-12-02 | FY2026 H-1B LCAs (54), no visa sponsorship |
+| Teradyne | [Field Application Engineer, New College Graduate, (North Reading, MA)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Field-Application-Engineer%2C-New-College-Graduate%2C-%28North-Reading%2C-MA%29-MA/1454994200/) | North Reading, MA, US | $82,800 to $132,500 | 2026-12-02 | FY2026 H-1B LCAs (54), no visa sponsorship |
 | Xpanner | [Geospatial Engineer](https://job-boards.greenhouse.io/xpanner/jobs/4508799009) | Remote - US | $95,000 to $105,000 | 2026-12-02 |  |
+| Microsoft | [Technical Support Engineer - UEX](https://apply.careers.microsoft.com/careers/job/1970393557070176) | Irving, TX, US; Charlotte, NC, US | $70,500 to $153,200 | 2026-12-01 | FY2026 H-1B LCAs (6,067), US citizens/persons only |
 | Applied Materials | [Field Service Engineer](https://amat.wd1.myworkdayjobs.com/External/job/ManassasVA/Customer-Engineer_R2634874) | Manassas,VA | $31 to $42.40/hour | 2026-12-01 |  |
 | Infineon | [Graduate - Test Development Engineer](https://jobs.infineon.com/careers/job/563808972414360) | Leominster, MA, US | $72,000 to $96,700 | 2026-12-01 | US citizens/persons only |
 | Microchip | [Engineer I - Quality](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/MA---Lowell/Engineer-I---Quality_R5066-26-1) | MA - Lowell | $70,304 to $143,000 | 2026-12-01 | US citizens/persons only |
-| Microsoft | [Technical Support Engineer - UEX](https://apply.careers.microsoft.com/careers/job/1970393557070176) | Irving, TX, US; Charlotte, NC, US | $70,500 to $153,200 | 2026-12-01 | FY2026 H-1B LCAs (6,067), US citizens/persons only |
 | ONEOK | [Engineering Degree - Professional Development Program](https://oneok.wd1.myworkdayjobs.com/ONEOK/job/OK-PLAZA-PL/Engineering-Degree---Professional-Development-Program_R9230-1) | OK PLAZA PL | $66,000 to $98,000 | 2026-12-01 |  |
 | Siemens | [Building Automation Service Specialist](https://jobs.siemens.com/en_US/externaljobs/JobDetail/530036) | Charlotte, North Carolina, United States of America | $50,670 to $86,864 | 2026-12-01 | FY2026 H-1B LCAs (68), no visa sponsorship |
 | SpaceX | [Power Generation Engineer](https://boards.greenhouse.io/spacex/jobs/8962660002?gh_jid=8962660002) | Memphis, TN |  | 2026-12-01 | US citizens/persons only |
@@ -149,8 +152,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Ascension | [1st Class Steam Engineer](https://jobs.ascension.org/us/en/job/1315214) | Washington, DC, US | $29.60 to $39.06/hour | 2026-11-18 |  |
 | Ford | [Collision Avoidance Feature Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74536) | Dearborn, MI, United States (hybrid) | $102,793.68 to $175,912.32 | 2026-11-18 |  |
 | Johnson & Johnson | [R&D V&V Engineer](https://jj.wd5.myworkdayjobs.com/JJ/job/Boston-Massachusetts-United-States-of-America/R-D-V-V-Engineer_R-111753) | Boston, Massachusetts, United States of America | $78,000 to $126,500 | 2026-11-18 |  |
-| Microsoft | [Technical Support Engineer](https://apply.careers.microsoft.com/careers/job/1970393557046192) | Charlotte, NC, US; Atlanta, GA, US; Irving, TX, US; Redmond, WA, US; D | $70,500 to $153,200 | 2026-11-18 | FY2026 H-1B LCAs (6,067) |
-| Microsoft | [Technical Support Engineer](https://apply.careers.microsoft.com/careers/job/1970393557046194) | Charlotte, NC, US; Atlanta, GA, US; Irving, TX, US; Dallas, TX, US; Re | $70,500 to $153,200 | 2026-11-18 | FY2026 H-1B LCAs (6,067) |
 | Northwestern Memorial Healthcare | [Power Plant Stationary Engineer Full Time Nights](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000162125839-power-plant-stationary-engineer-full-time-nights) | Palos Heights, IL, us |  | 2026-11-18 | FY2026 H-1B LCAs (69) |
 | Northwestern Memorial Healthcare | [Power Plant Stationary Engineer Full Time Evenings](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000162124918-power-plant-stationary-engineer-full-time-evenings) | Palos Heights, IL, us |  | 2026-11-18 | FY2026 H-1B LCAs (69) |
 | Westgate Resorts | [Engineering Tech II](https://jobs.smartrecruiters.com/WestgateResorts/744000162171984-engineering-tech-ii) | Kissimmee, FL, us | $19/hour | 2026-11-18 |  |
@@ -320,11 +321,13 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Micron | [New College Grad - ENGINEER, DDEG IP DEVELOPMENT](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/SR-ENGINEER--DDEG-IP-DEVELOPMENT_JR115388) | Boise, ID - Main Site |  | 2026-10-23 |  |
 | GlobalFoundries | [Sr Failure Analysis Engineer (2027 New College Graduate)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Sr-Failure-Analysis-Engineer--2027-New-College-Graduate-_JR-2604786) | USA - New York - Malta | $69,000 to $120,000 | 2026-10-22 |  |
 | Seagate | [HDM Senior Engineer - Early Career](https://seagatecareers.com/job/Shakopee-HDM-Senior-Engineer-Early-Career-MN/1442447200/) | Shakopee, United States | $94,000 to $118,000 | 2026-10-22 |  |
+| Hyundai Motor America | [NVH Engineer I](https://careers-americas.hyundai.com/hatci/job/Irvine-NVH-Engineer-I-CA-92618/1360612000/) | Irvine, CA, US | $78,000 | 2026-10-20 |  |
 | Black & Veatch | [Substation Commissioning Engineer - East Region](https://careers.bv.com/job/Substation-Commissioning-Engineer-East-Region-FL/1437711833/) | NC, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Lam Research | [Field Service Engineer - Early Career Opportunity](https://careers.lamresearch.com/careers/job/1099554765641) | Austin, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (278) |
 | Black & Veatch | [Dam Safety Engineer](https://careers.bv.com/job/Rancho-Cordova-Dam-Safety-Engineer-CA-95670/1444521033/) | Rancho Cordova, CA, US | $91,047 to $152,053 | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Bechtel | [2026 University Hire (U.S.) - Project Controls (Estimating, Scheduling & Cost) Engineer](https://jobs.bechtel.com/us/en/job/287917) | United States | $78,468 to $94,164 | 2026-10-20 | no visa sponsorship |
 | Bechtel | [2026 University Hire (U.S.) - Startup Engineer](https://jobs.bechtel.com/us/en/job/287914) | United States | $81,372 to $97,656 | 2026-10-20 | US citizens/persons only |
+| Hyundai Motor America | [(Engineer I / Engineer II)](https://careers-americas.hyundai.com/hatci/job/Chino-%28Engineer-I-Engineer-II%29-CA-91710/1362835400/) | Chino, CA, US | $75,000 to $130,000 | 2026-10-20 |  |
 | KLA | [Product Development Applications Engineer](https://kla.wd1.myworkdayjobs.com/Search/job/Totowa-NJ/Product-Development-Applications-Engineer_2639658) | Totowa, NJ | $108,000 to $183,600 | 2026-10-20 |  |
 | KLA | [Applications Development Engineer](https://kla.wd1.myworkdayjobs.com/Search/job/Totowa-NJ/Applications-Development-Engineer_2637623) | Totowa, NJ | $108,000 to $183,600 | 2026-10-20 |  |
 | Samsung Semiconductor | [AMHS Engineer](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/1530-FM-973-Taylor-TX-USA/AMHS-Entry-level-Engineer_R120379) | 1530 FM 973 Taylor, TX, USA | $76,000 to $95,000 | 2026-10-20 | FY2026 H-1B LCAs (151) |
@@ -335,7 +338,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Black & Veatch | [Substation Commissioning Engineer - Central Region](https://careers.bv.com/job/Substation-Commissioning-Engineer-Central-Region-TX/1419475833/) | AL, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Lam Research | [Field Service Engineer - Early Career Opportunity](https://careers.lamresearch.com/careers/job/1099552011686) | Hillsboro, OR, US |  | 2026-10-20 | FY2026 H-1B LCAs (278) |
 | Lam Research | [Field Service Engineer - Early Career Opportunity](https://careers.lamresearch.com/careers/job/1099552783208) | Boise, ID, US |  | 2026-10-20 | FY2026 H-1B LCAs (278) |
-| Hyundai Motor America | [NVH Engineer I](https://careers-americas.hyundai.com/hatci/job/Irvine-NVH-Engineer-I-CA-92618/1360612000/) | Irvine, CA, US | $78,000 | 2026-10-20 |  |
 | Seagate | [Development Engineer - Early Career](https://seagatecareers.com/job/Bloomington-Development-Engineer-Early-Career-MN/1433419000/) | Normandale, United States | $70,000 to $79,000 | 2026-10-20 |  |
 | Rivian | [Early Career - CAE Engineer II, Interior Hard Trim & Door Trim](https://careers.rivian.com/careers-home/jobs/33721) | Irvine, California | $95,400 to $106,000 | 2026-10-20 | no visa sponsorship |
 | Symbotic | [Site Engineer](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Red-Bluff-CA/System-Engineer_R8141-1) | USA Red Bluff, CA | $69,000 to $101,200 | 2026-10-20 | FY2026 H-1B LCAs (63) |
@@ -445,7 +447,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Micron | [New College Grad - Computer Engineer, Central Engineering](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Computer-Engineer--Central-Engineering_JR115116-1) | Boise, ID - Main Site |  | 2026-10-19 |  |
 | Micron | [New College Grad - Engineer, Node Development PE](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Engineer--Node-Development-PE_JR111825) | Boise, ID - Main Site |  | 2026-10-19 |  |
 | SpaceX | [Dynamics Engineer (Starship)](https://boards.greenhouse.io/spacex/jobs/8869718002?gh_jid=8869718002) | Starbase, TX |  | 2026-10-19 | US citizens/persons only |
-| Texas Instruments | [System Engineer / INT PD](https://careers.ti.com/en/sites/CX_1/job/25017858) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
 | SpaceX | [New Graduate Engineer, Starship Components](https://boards.greenhouse.io/spacex/jobs/8783046002?gh_jid=8783046002) | Hawthorne, CA | $100,000 to $160,000 | 2026-10-19 | US citizens/persons only |
 | SpaceX | [Aviation Certification Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8737619002?gh_jid=8737619002) | Woodinville, WA | $100,000 to $165,000 | 2026-10-19 | US citizens/persons only |
 | SpaceX | [Electromagnetic Effects Engineer (Starlink Aviation)](https://boards.greenhouse.io/spacex/jobs/8731514002?gh_jid=8731514002) | Woodinville, WA | $105,000 to $175,000 | 2026-10-19 | US citizens/persons only |

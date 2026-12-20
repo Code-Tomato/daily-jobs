@@ -1,6 +1,6 @@
 # Internships and co-ops: Design and creative
 
-180 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
+173 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -25,7 +25,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Hyundai Motor America | [HDC - Visualization Design Intern (Internship - Summer 2027)](https://careers-americas.hyundai.com/hatci/job/Irvine-HDC-Visualization-Design-Intern-%28Internship-Summer-2027%29-CA-92618/1458248700/) · Summer 2027 | Irvine, CA, US | $34 to $36/hour | 2026-12-14 |  |
 | Activision | [Activision 2027 Summer Internships - UI/UX Tech Design](https://careers.activision.com/us/en/job/R028072) · Summer 2027 | Middleton, Wisconsin, United States of America | $20 to $50/hour | 2026-12-12 |  |
 | Formlabs | [Industrial Design Intern (Summer 2027)](https://careers.formlabs.com/job/8474744/apply/?gh_jid=8474744) · Summer 2027 | Somerville, MA |  | 2026-12-12 | FY2026 H-1B LCAs (19) |
-| Microsoft | [UX Research INTERN](https://apply.careers.microsoft.com/careers/job/1970393557114188) | Redmond, WA, US |  | 2026-12-12 | FY2026 H-1B LCAs (6,067) |
 | Riot Games | [Illustration Art Intern, Teamfight Tactics - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356873?gh_jid=8356873) · Summer 2027 | Los Angeles, USA | $40.34/hour | 2026-12-10 | FY2026 H-1B LCAs (74) |
 | Attain Sports | [Photography Intern, Chesapeake Baysox](https://job-boards.greenhouse.io/attainsports/jobs/5505066008) | Bowie, MD |  | 2026-12-09 |  |
 | Zoox | [UX Researcher Intern, Rider Experience [Summer 2027]](https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d) · Summer 2027 | Foster City, CA |  | 2026-12-09 |  |
@@ -34,8 +33,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Duolingo | [Creative Technology, Thrive Intern](https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002) · Winter 2028 | Pittsburgh, PA | $34 to $36/hour | 2026-12-08 | FY2026 H-1B LCAs (106) |
 | Duolingo | [Motion Designer Thrive Intern](https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002) · Winter 2028 | Detroit, MI | $34 to $36/hour | 2026-12-08 | FY2026 H-1B LCAs (106) |
 | Duolingo | [Technical Animator, Thrive Intern](https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002) · Winter 2028 | Pittsburgh, PA | $34 to $36/hour | 2026-12-08 | FY2026 H-1B LCAs (106) |
-| NBCUniversal | [Universal Studios Hollywood, Universal Creative, Placemaking Design Internship – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000165859829-universal-studios-hollywood-universal-creative-placemaking-design-internship-summer-2027) · Summer 2027 | Universal City, CALIFORNIA, us | $22 to $25/hour | 2026-12-08 | no visa sponsorship |
-| NBCUniversal | [NBC Connecticut Digital Producer Intern - Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000165802669-nbc-connecticut-digital-producer-intern-summer-2027) · Summer 2027 | Hartford, Connecticut, us |  | 2026-12-08 | no visa sponsorship |
 | Atalanta | [Design Intern](https://jobs.ashbyhq.com/atalanta/10f3431f-ca35-45ef-a0f1-57f2eb4a5a97) | Washington D.C. | $80,000 to $120,000 | 2026-12-07 | FY2026 H-1B LCAs (2) |
 | Hyundai Motor America | [UX Prototype Intern (Internship - Summer 2027)](https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-%28Internship-Summer-2027%29-CA-92618/1455403700/) · Summer 2027 | Irvine, CA, US | $30 to $36/hour | 2026-12-03 | no visa sponsorship |
 | SageSure | [UX Research Intern](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4728685006) | Jersey City, New Jersey, United States | $30/hour | 2026-12-03 |  |
@@ -56,8 +53,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AECOM | [Graphic Design Intern](https://jobs.smartrecruiters.com/AECOM2/744000163758379-graphic-design-intern) | Chicago, IL, us |  | 2026-11-26 | no visa sponsorship |
 | Simplehuman | [Industrial Designer / Model Maker Intern](https://simplehuman.bamboohr.com/careers/184) | Torrance, California, United States |  | 2026-11-26 | FY2026 H-1B LCAs (3) |
 | Tombras | [Art Director Intern](https://ats.rippling.com/tombrascareers/jobs/20a0213f-b95b-4a7f-8813-3c51039c8318) | Knoxville, TN | $18/hour | 2026-11-26 |  |
-| NBCUniversal | [Universal Studios Hollywood, Entertainment Creative Development, Audio & Video Design Internship – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000163605409-universal-studios-hollywood-entertainment-creative-development-audio-video-design-internship-summer-2027) · Summer 2027 | Universal City, CALIFORNIA, us | $22 to $25/hour | 2026-11-25 | no visa sponsorship |
-| NBCUniversal | [Universal Studios Hollywood, Entertainment Creative Development, Production Design Internship – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000163604904-universal-studios-hollywood-entertainment-creative-development-production-design-internship-summer-2027) · Summer 2027 | Universal City, CALIFORNIA, us | $22 to $25/hour | 2026-11-25 | no visa sponsorship |
 | Red Bull | [2027 Internship, Spring - Graphic Design](https://jobs.smartrecruiters.com/RedBull/744000163296309-2027-internship-spring-graphic-design) · Spring | Harrison, NJ, us |  | 2026-11-24 |  |
 | Ogilvy | [2027 Ogilvy Creative Summer Internship](https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005) · Summer | Chicago, United States | $20 to $25/hour | 2026-11-24 |  |
 | Ogilvy | [2027 Ogilvy Creative Summer Internship](https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005) · Summer | New York, New York | $20 to $25/hour | 2026-11-24 |  |
@@ -91,8 +86,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Riot Games | [Game Producer Intern, Teamfight Tactics (Masters/PhD) - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356876?gh_jid=8356876) · Summer 2027 | Los Angeles, USA | $54.62/hour | 2026-11-12 | FY2026 H-1B LCAs (74), no visa sponsorship |
 | Riot Games | [Technical Game Design Intern - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356525?gh_jid=8356525) · Summer 2027 | Los Angeles, USA | $44.86/hour | 2026-11-12 | FY2026 H-1B LCAs (74), no visa sponsorship |
 | Riot Games | [Motion Graphics Art Intern - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356815?gh_jid=8356815) · Summer 2027 | Los Angeles, USA | $36.49/hour | 2026-11-11 | FY2026 H-1B LCAs (74), no visa sponsorship |
-| NBCUniversal | [Universal Television Entertainment Digital, Creative & Design Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000160636835-universal-television-entertainment-digital-creative-design-internships-summer-2027) · Summer 2027 | New York, NY, us | $19/hour | 2026-11-10 | no visa sponsorship |
-| NBCUniversal | [Universal Television Entertainment Digital, Creative & Design Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000160635200-universal-television-entertainment-digital-creative-design-internships-summer-2027) · Summer 2027 | Universal City, CA, us | $19/hour | 2026-11-10 | no visa sponsorship |
 | Magnet Media, Inc. | [Creative Development Intern (Spring 2027)](http://www.magnetmediafilms.com/careers?gh_jid=8036243) · Spring 2027 | New York |  | 2026-11-09 |  |
 | Red Edge | [Design/Graphics Intern](https://red-edge.breezy.hr/p/3d448bae3fbd-design-graphics-intern) | Arlington, VA |  | 2026-11-09 |  |
 | Red Edge | [Video Production Intern](https://red-edge.breezy.hr/p/48e4c560bb3f-video-production-intern) | Arlington, VA |  | 2026-11-09 |  |

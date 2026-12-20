@@ -1,6 +1,6 @@
 # Internships and co-ops: Civil, construction and environmental
 
-664 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
+662 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -118,6 +118,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AECOM | [Water Resources Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000164641251-water-resources-engineering-intern) | El Paso, TX, us |  | 2026-12-02 | US citizens/persons only |
 | Black & Veatch | [Structural Engineer Intern, Transmission Line (Denver)](https://careers.bv.com/job/Greenwood-Village-Structural-Engineer-Intern%2C-Transmission-Line-%28Denver%29-CO-80110/1462314533/) | Greenwood Village, CO, US |  | 2026-12-02 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Wind Energy Transmission Texas | [Summer 2027 Civil/Structural Engineering Intern](https://windenergyoftexas.bamboohr.com/careers/151) · Summer 2027 | Austin, Texas, United States |  | 2026-12-02 |  |
+| WM (Waste Management) | [Civil Engineering / Environmental Intern](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356282) | Nashville, TN, United States |  | 2026-12-02 |  |
 | Mid Ohio Regional Planning Commission | [2027 Civil Engineering/Engineering - Local Government Summer Intern](https://morpc.bamboohr.com/careers/73) · Summer 2027 | Columbus, Ohio, United States | $16 to $21/hour | 2026-12-02 |  |
 | Prometheus Real Estate Group | [Prometheus Summer Internship - Acquisitions, Development & Construction](https://job-boards.greenhouse.io/prometheusrealestategroup/jobs/8219548003) · Summer | San Mateo, California, United States | $26.25/hour | 2026-12-01 |  |
 | 19six Architects | [Summer 2027 - Structural Engineering Internship](https://sixarchitects.bamboohr.com/careers/137) · Summer 2027 | Santa Barbara, California, United States |  | 2026-12-01 | FY2026 H-1B LCAs (2) |
@@ -174,7 +175,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Black & Veatch | [Civil Engineer Intern - Water (Richmond)](https://careers.bv.com/job/Richmond-Civil-Engineer-Intern-Water-%28Richmond%29-VA-23173/1455795033/) | Richmond, VA, US | $18.72 to $36.27/hour | 2026-11-11 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | AWP Safety | [Traffic Control Supervisor Apprentice](https://jobs.smartrecruiters.com/AWPSafety/744000160928919-traffic-control-supervisor-apprentice) | Frederick, CO, us | $35/hour | 2026-11-11 |  |
 | Coffman Engineers, Inc. | [Structural Engineering Intern](https://jobs.smartrecruiters.com/CoffmanEngineersInc/744000160956676-structural-engineering-intern) | Anchorage, AK, us |  | 2026-11-11 | FY2026 H-1B LCAs (3), no visa sponsorship |
-| Jacuzzi Group | [Construction - Apprentice Installer](https://apply.workable.com/j/38183B2BBF) | Houston, Texas, United States | $19/hour | 2026-11-11 |  |
 | AECOM | [Water Resources Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000160727549-water-resources-engineering-intern) | Philadelphia, PA, us |  | 2026-11-10 | no visa sponsorship |
 | Simpson Gumpertz & Heger | [Technical Intern, Advanced Structural Analysis Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8934834002?gh_jid=8934834002) · Summer 2027 | Waltham, Massachusetts, United States | $30.25 to $38.25/hour | 2026-11-10 | FY2026 H-1B LCAs (17) |
 | Summit Contracting | [Post Frame Construction Summer Internship](https://buildsummit.bamboohr.com/careers/447) · Summer | Platte, South Dakota, United States |  | 2026-11-10 |  |
@@ -212,11 +212,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Felsburg Holt & Ullevig | [Transportation Design Internship - I0028](https://apply.workable.com/j/8062A28A4E) | Omaha, Nebraska, United States | $23/hour | 2026-11-06 |  |
 | Felsburg Holt & Ullevig | [Water Resources Engineer Intern - I0027](https://apply.workable.com/j/6782EB1124) | Omaha, Nebraska, United States | $23/hour | 2026-11-06 |  |
 | F.H. Paschen | [Construction Intern - Atlanta Summer 2027](https://apply.workable.com/j/5E600A3C88) · Summer 2027 | Atlanta, Georgia, United States | $22 to $24/hour | 2026-11-06 |  |
-| F.H. Paschen | [Construction Intern - Chicago Summer 2027](https://apply.workable.com/j/7E8B5E385E) · Summer 2027 | Chicago, Illinois, United States | $22 to $24/hour | 2026-11-06 |  |
-| F.H. Paschen | [Construction Intern - Dallas Summer 2027](https://apply.workable.com/j/0690150213) · Summer 2027 | Irving, Texas, United States | $22 to $24/hour | 2026-11-06 |  |
-| F.H. Paschen | [Construction Intern - Merrillville Summer 2027](https://apply.workable.com/j/6A4C7275BE) · Summer 2027 | Merrillville, Indiana, United States | $22 to $24/hour | 2026-11-06 |  |
-| F.H. Paschen | [Construction Intern - Raleigh Summer 2027](https://apply.workable.com/j/62DDA68671) · Summer 2027 | Raleigh, North Carolina, United States | $22 to $24/hour | 2026-11-06 |  |
-| F.H. Paschen | [Construction Intern - Tampa Summer 2027](https://apply.workable.com/j/F2312D633B) · Summer 2027 | Tampa, Florida, United States | $22 to $24/hour | 2026-11-06 |  |
+| F.H. Paschen | [Construction Intern - Chicago Summer 2027](https://apply.workable.com/j/7E8B5E385E) · Summer 2027 | Chicago, Illinois, United States | $24 to $26/hour | 2026-11-06 |  |
+| F.H. Paschen | [Construction Intern - Dallas Summer 2027](https://apply.workable.com/j/0690150213) · Summer 2027 | Irving, Texas, United States | $24 to $26/hour | 2026-11-06 |  |
+| F.H. Paschen | [Construction Intern - Merrillville Summer 2027](https://apply.workable.com/j/6A4C7275BE) · Summer 2027 | Merrillville, Indiana, United States | $24 to $26/hour | 2026-11-06 |  |
+| F.H. Paschen | [Construction Intern - Raleigh Summer 2027](https://apply.workable.com/j/62DDA68671) · Summer 2027 | Raleigh, North Carolina, United States | $24 to $26/hour | 2026-11-06 |  |
+| F.H. Paschen | [Construction Intern - Tampa Summer 2027](https://apply.workable.com/j/F2312D633B) · Summer 2027 | Tampa, Florida, United States | $24 to $26/hour | 2026-11-06 |  |
 | Osborn Consulting | [2027 Civil Engineering Summer Internship (Spokane)](https://osborn.bamboohr.com/careers/210) · Summer | Spokane, Washington, United States |  | 2026-11-05 | FY2026 H-1B LCAs (2) |
 | Baker Hughes | [Field Engineering Intern- Summer 2027 Opportunities](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-TX-HOUSTON-11150-EQUITY-DRIVE/Field-Engineering-Intern--Summer-2027-Opportunities_R169856) · Summer 2027 | US-TX-HOUSTON-11150 EQUITY DRIVE | $22 to $44/hour | 2026-11-05 | no visa sponsorship |
 | PND Engineers | [2027 Summer Civil Engineering Intern](https://pndengineers1.bamboohr.com/careers/105) · Summer 2027 | Anchorage, Alaska, United States | $20/hour | 2026-11-05 |  |
@@ -668,5 +668,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ByteDance | [Research Intern (SDN Traffic Intelligence & Control) - 2027 Start (PhD)](https://joinbytedance.com/search/7668118098724079877) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
 | Applied Materials | [2027 Spring Structural Dynamics Analyst Co-op - BS or MS (Gloucester, MA)](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Spring-Structural-Dynamics-Analyst-Co-op---BS-or-MS--Gloucester--MA-_R2629885) · Spring 2027 | Gloucester,MA | $31 to $41/hour | 2026-10-19 |  |
 | Blue Origin | [2026 Intern Conversion - Structural Engineer I](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Structural-Engineer-I_R70304) | Greater Seattle Area | $74,537 to $113,837.85 | 2026-10-19 | US citizens/persons only |
-| Texas Instruments | [Facilities Civil, Structural, Architectural Internship](https://careers.ti.com/en/sites/CX_1/job/25015813) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165), no visa sponsorship |
-| Texas Instruments | [Facilities Construction Science Intern](https://careers.ti.com/en/sites/CX_1/job/25017814) | Lehi, UT, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165), no visa sponsorship |

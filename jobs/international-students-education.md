@@ -1,6 +1,6 @@
 # International students and practical training: Education
 
-2 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
+2 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 

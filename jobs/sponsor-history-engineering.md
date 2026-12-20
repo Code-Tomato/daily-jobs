@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: Other engineering
 
-144 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
+139 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Microsoft | [Technical Support Engineering](https://apply.careers.microsoft.com/careers/job/1970393557138282) | Charlotte, NC, US; Irving, TX, US; Fargo, ND, US | $70,500 to $153,200 | 2026-12-20 | FY2026 H-1B LCAs (6,067) |
 | McWane, Inc. | [Kennedy Valve- Engineering Intern](https://jobs.smartrecruiters.com/McWaneInc/3743990017540716-kennedy-valve-engineering-intern-) | Elmira, NY, us |  | 2026-12-19 | FY2026 H-1B LCAs (2) |
 | Siemens Energy | [Field Service Engineer - Early Career Engineering Training Program](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Field-Service-Engineer-Early-Career-Engineering-Training-Program/309836) | Orlando, Florida, United States; Illinois, United States; Pennsylvania | $72,000 to $79,000 | 2026-12-19 | FY2026 H-1B LCAs (88) |
 | Kiewit | [Tunnel Ventilation Engineer Intern - Summer 2027](https://kiewitcareers.kiewit.com/job/Raleigh-Tunnel-Ventilation-Engineer-Intern-Summer-2027-NC-27601/1436024400/) · Summer 2027 | Raleigh, NC, US |  | 2026-12-18 | FY2026 H-1B LCAs (17) |
@@ -43,8 +44,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Analog Devices | [Process Sustaining Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Alpha/Process-Sustaining-Engineering-Intern_R269554-1) | US, MA, Chelmsford, Alpha | $22 to $41/hour | 2026-11-20 | FY2026 H-1B LCAs (233) |
 | Axogen | [Intern, New Product Development (R&D)](https://www.axogeninc.com/about-axogen/careers/?gh_jid=8853157002) · Spring 2027 | Tampa, Florida, United States | $18 to $20/hour | 2026-11-19 | FY2026 H-1B LCAs (1) |
 | Deeplocal | [Engineering Intern - Summer 2027](https://job-boards.greenhouse.io/deeplocal/jobs/8395842) · Summer 2027 | Pittsburgh | $25 to $33/hour | 2026-11-18 | FY2026 H-1B LCAs (1) |
-| Microsoft | [Technical Support Engineer](https://apply.careers.microsoft.com/careers/job/1970393557046192) | Charlotte, NC, US; Atlanta, GA, US; Irving, TX, US; Redmond, WA, US; D | $70,500 to $153,200 | 2026-11-18 | FY2026 H-1B LCAs (6,067) |
-| Microsoft | [Technical Support Engineer](https://apply.careers.microsoft.com/careers/job/1970393557046194) | Charlotte, NC, US; Atlanta, GA, US; Irving, TX, US; Dallas, TX, US; Re | $70,500 to $153,200 | 2026-11-18 | FY2026 H-1B LCAs (6,067) |
 | Northwestern Memorial Healthcare | [Power Plant Stationary Engineer Full Time Nights](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000162125839-power-plant-stationary-engineer-full-time-nights) | Palos Heights, IL, us |  | 2026-11-18 | FY2026 H-1B LCAs (69) |
 | Northwestern Memorial Healthcare | [Power Plant Stationary Engineer Full Time Evenings](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000162124918-power-plant-stationary-engineer-full-time-evenings) | Palos Heights, IL, us |  | 2026-11-18 | FY2026 H-1B LCAs (69) |
 | Samsung Semiconductor | [2027 SARC/ACL R&D Internship Program – Multiple Engineering Teams](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/XMLNAME-2027-SARC-ACL-R-D-Internship-Program---Multiple-Engineering-Teams_R122278-1) | 3900 N Capital of Texas Hwy, Austin, TX, USA | $38.40 to $78/hour | 2026-11-17 | FY2026 H-1B LCAs (151) |
@@ -144,9 +143,5 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Neuralink | [Neuroengineer Intern](https://boards.greenhouse.io/neuralink/jobs/7483748003?gh_jid=7483748003) | South San Francisco, California, United States | $35/hour | 2026-10-20 | FY2026 H-1B LCAs (23) |
 | Baylor College of Medicine | [Tissue Engineer I](https://jobs.bcm.edu/job/Houston-Tissue-Engineer-I-TX-77001/1441432200/) | Houston, TX | $70,618 to $83,080 | 2026-10-20 | FY2026 H-1B LCAs (130) |
 | ByteDance | [XR Camera and Machine Vision Engineer Graduate (PICO) - 2027 Start (PhD)](https://joinbytedance.com/search/7665402536010680629) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
-| Texas Instruments | [Process Development Engineer Intern - DLP](https://careers.ti.com/en/sites/CX_1/job/25013674) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
-| Texas Instruments | [System Engineer / INT PD](https://careers.ti.com/en/sites/CX_1/job/25017858) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
-| Texas Instruments | [Process Development Engineer Intern - MS/PhD – Dallas](https://careers.ti.com/en/sites/CX_1/job/25017569) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
-| Texas Instruments | [Process Development Engineer Intern - MS/PhD – Lehi](https://careers.ti.com/en/sites/CX_1/job/25017570) | Lehi, UT, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
 | Texas Instruments | [Applications Engineer](https://careers.ti.com/en/sites/CX_1/job/25011440) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
 | Texas Instruments | [System Engineer](https://careers.ti.com/en/sites/CX_1/job/25011447) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |

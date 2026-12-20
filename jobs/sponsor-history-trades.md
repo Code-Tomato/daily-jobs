@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Skilled trades, service and retail
 
-783 open, newest first (by the date the scraper first saw them), updated 2026-12-19. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+782 open, newest first (by the date the scraper first saw them), updated 2026-12-20. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -79,7 +79,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Olsson | [Design Technician - Site Design](https://job-boards.greenhouse.io/olsson/jobs/5447037008) | North Kansas City, MO; Overland Park, KS |  | 2026-12-13 | FY2026 H-1B LCAs (11) |
 | Carlisle | [Quality Control Technician - CAM - CCM](https://jobs.smartrecruiters.com/Carlisle/3743990017392476-quality-control-technician-cam-ccm) | Baltimore, Maryland, us | $26.21/hour | 2026-12-12 | FY2026 H-1B LCAs (1) |
 | Christus Health | [Sterile Processing Technician - Ambulatory Surgery Center](https://careers.christushealth.org/opportunity/sterile-processing-technician-ambulatory-surgery-center-411899) | San Antonio, TX, US |  | 2026-12-12 | FY2026 H-1B LCAs (40) |
-| Google | [Data Center Technician I](https://www.google.com/about/careers/applications/jobs/results/106087574803489478) | Columbus, OH, USA | $73,500 to $100,000 | 2026-12-12 | FY2026 H-1B LCAs (8,870) |
 | Konecranes | [Industrial Technician - Columbus, OH](https://jobs.smartrecruiters.com/Konecranes/744000166738129-industrial-technician-columbus-oh) | Columbus, Ohio, us | $22 to $48/hour | 2026-12-12 | FY2026 H-1B LCAs (1) |
 | Northwestern Memorial Healthcare | [Housekeeper Full time Night shift](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166706356-housekeeper-full-time-night-shift) | Winfield, IL, us |  | 2026-12-12 | FY2026 H-1B LCAs (69) |
 | Northwestern Memorial Healthcare | [Housekeeper Casual Nights weekends only](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166690492-housekeeper-casual-nights-weekends-only) | Winfield, IL, us |  | 2026-12-12 | FY2026 H-1B LCAs (69) |
@@ -756,3 +755,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Republic Services | [OnSite Environmental Technician I](https://jobs.republicservices.com/us/en/job/R-185237) | San Jose, California, United States of America | $22.05 to $30.30/hour | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Republic Services | [OnSite Environmental Technician I](https://jobs.republicservices.com/us/en/job/R-183398) | Sunnyvale, California, United States of America | $22.05 to $30.30/hour | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Republic Services | [Mechanic Diesel Fleet Heavy Truck](https://jobs.republicservices.com/us/en/job/R-173513) | Alameda, California, United States of America | $29.45 to $40.47/hour | 2026-10-20 | FY2026 H-1B LCAs (17) |
+| Republic Services | [ES Field Technician I-1](https://jobs.republicservices.com/us/en/job/R-181059) | Brooklyn, New York, United States of America | $22.05 to $30.30/hour | 2026-10-20 | FY2026 H-1B LCAs (17) |

@@ -1,6 +1,6 @@
 # Internships and co-ops: Healthcare
 
-3,135 open, newest first (by the date the scraper first saw them), updated 2026-12-19. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,133 open, newest first (by the date the scraper first saw them), updated 2026-12-20. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -161,7 +161,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1115098) | 13821 LEO RD., Leo Cedarville, Indiana,United States | $20.50 to $24.25/hour | 2026-11-26 |  |
 | Munson Healthcare | [Medical Assistant Apprenticeship - Frankfort Medical Group](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017093906-medical-assistant-apprenticeship-frankfort-medical-group) | Frankfort, Michigan, us | $17.01 to $17.26/hour | 2026-11-26 |  |
 | Centene | [Clinical Extern](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Long-Island-City---25-01-Jackson-Ave-10936/Clinical-Extern_1640816) | Long Island City - 25-01 Jackson Ave (10936) |  | 2026-11-25 |  |
-| NBCUniversal | [Universal Studios Hollywood, Operations, Environmental Health & Safety Internship – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000163604659-universal-studios-hollywood-operations-environmental-health-safety-internship-summer-2027) · Summer 2027 | Universal City, CALIFORNIA, us | $22 to $25/hour | 2026-11-25 | no visa sponsorship |
 | Amgen | [Undergrad Intern – Global Patient Safety (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---Global-Patient-Safety--Summer-2027-_R-260144) · Summer 2027 | United States - Remote | $28.87/hour | 2026-11-25 |  |
 | Ascension | [Student Registered Nurse Intern](https://jobs.ascension.org/us/en/job/21020) | Hoffman Estates, IL, US |  | 2026-11-25 |  |
 | Ascension | [Student Registered Nurse Intern](https://jobs.ascension.org/us/en/job/17245) | Hoffman Estates, IL, US |  | 2026-11-25 |  |
@@ -756,3 +755,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105494) | 1300 STATE HIGHWAY 55 NE, Buffalo, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105256) | 2620 WEST BREESE ROAD, Lima, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105632) | 205 EAST MAIN ST, Circleville, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
+| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105604) | 2730 COUNTY ROAD E, White Bear Lake, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |

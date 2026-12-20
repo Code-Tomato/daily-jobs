@@ -1,6 +1,6 @@
 # International students and practical training: Healthcare
 
-27 open, newest first (by the date the scraper first saw them), updated 2026-12-19.
+27 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -9,7 +9,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bridge to Enter Advanced Mathematics (BEAM) | [Counselor/Teaching Assistant, BEAM Discovery (Los Angeles)](https://job-boards.greenhouse.io/beam/jobs/4757143005) | Central Los Angeles | $20 to $22/hour | 2026-12-08 | welcomes CPT / OPT, no visa sponsorship |
 | Bridge to Enter Advanced Mathematics (BEAM) | [Counselor/Teaching Assistant, BEAM Discovery (New York)](https://job-boards.greenhouse.io/beam/jobs/4753777005) | New York | $20 to $22/hour | 2026-12-08 | welcomes CPT / OPT, no visa sponsorship |
 | Bridge to Enter Advanced Mathematics (BEAM) | [Counselor/Teaching Assistant Summer Away](https://job-boards.greenhouse.io/beam/jobs/4754565005) | New York or California | $20 to $22/hour | 2026-12-08 | welcomes CPT / OPT, no visa sponsorship |
-| Costello Medical | [Senior Medical Writer](https://apply.workable.com/j/02880C06C5) | New York, New York, United States | $90,000 to $100,000 | 2026-11-10 | conditional OPT, consider those on a temporary visa, such as an OPT, no visa sponsorship |
+| Costello Medical | [Senior Medical Writer](https://apply.workable.com/j/02880C06C5) | New York, New York, United States | $90,000 to $110,000 | 2026-11-10 | conditional OPT, consider those on a temporary visa, such as an OPT, no visa sponsorship |
 | Costello Medical | [Analyst/Medical Writer](https://apply.workable.com/j/5A95B4D174) | Boston, Massachusetts, United States | $71,000 to $76,500 | 2026-11-06 | conditional OPT, consider those on a temporary visa, such as an OPT, no visa sponsorship |
 | Costello Medical | [Analyst/Medical Writer Internship](https://apply.workable.com/j/83B11D802D) | Boston, Massachusetts, United States | $54,000 to $66,000 | 2026-11-06 | conditional OPT, consider those on a temporary visa, such as an OPT, no visa sponsorship |
 | Dev | [Registered Nurse (RN) - Transplant Coordinator - Lung](https://jobs.smartrecruiters.com/Dev2/743999950539848-registered-nurse-rn-transplant-coordinator-lung) | Phoenix, Arizona, us | $84,552 to $126,921 | 2026-11-05 | welcomes post-completion OPT |

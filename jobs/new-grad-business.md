@@ -1,11 +1,18 @@
 # New grad and entry level: Business, consulting and operations
 
-10,822 open, newest first (by the date the scraper first saw them), updated 2026-12-19. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+10,699 open, newest first (by the date the scraper first saw them), updated 2026-12-20. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Texas Children's Hospital | [Front Office Specialist I - TCP Cinco Ranch](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429279) | Katy, TX, United States |  | 2026-12-20 | FY2026 H-1B LCAs (15) |
+| Texas Children's Hospital | [Histology Assistant](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429644) | Houston, TX, United States |  | 2026-12-20 | FY2026 H-1B LCAs (15) |
+| UT Health San Antonio | [Benefits Coordinator-Associate](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8751) | San Antonio, TX, United States |  | 2026-12-20 | FY2026 H-1B LCAs (1) |
+| Clera | [Business Development Representative](https://jobs.ashbyhq.com/Clera/a4b5d936-0d62-447b-8280-2d912bb7f861) | San Francisco | $70,000 to $115,000 | 2026-12-20 |  |
+| Theracare INC | [MDS Coordinator](https://jobs.smartrecruiters.com/TheracareINC/744000168000299-mds-coordinator) | Hope, IN, us |  | 2026-12-20 |  |
+| JCC Greater Boston | [2027 Outdoor Pool Manager](https://apply.workable.com/j/3603EECD31) | Newton Centre, Massachusetts, United States | $22 to $27/hour | 2026-12-20 |  |
+| The Pokémon Company International | [Logistics Coordinator](https://job-boards.greenhouse.io/pokemoncareers/jobs/8208860003) | Bellevue, Washington, United States | $92,200 to $132,000 | 2026-12-20 |  |
 | City of New York | [Clerical Associate](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550496-clerical-associate) | New York City, NY, us |  | 2026-12-19 |  |
 | PHIHONG USA | [Temporary Operations & Office Assistant](https://phihong.bamboohr.com/careers/555) | Fremont, California, United States | $25/hour | 2026-12-19 | FY2026 H-1B LCAs (2) |
 | Raising Cane's | [Restaurant Zone Manager - Hourly Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000167992559-restaurant-zone-manager-hourly-manager-) | Frisco, TX, us |  | 2026-12-19 |  |
@@ -186,7 +193,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | RxVantage | [Associate Marketing Manager, Events](https://jobs.ashbyhq.com/rxvantage/c4f436f6-e52a-4b90-9bb8-6cefb89d4180) | Remote- US |  | 2026-12-19 |  |
 | Sample Supports | [Job Development Coordinator-Denver Metro](https://samplesupports.bamboohr.com/careers/237) | Thornton, Colorado, United States |  | 2026-12-19 |  |
 | Seattle Credit Union | [Member Consultant, Southcenter](https://ats.rippling.com/seattle-credit-union-careers/jobs/c5e73b7b-3f1f-49ec-ad7b-7401957bdc81) | Tukwila, WA |  | 2026-12-19 |  |
-| Seed | [Strategy & Operations Associate](https://job-boards.greenhouse.io/seed/jobs/8239177003) | Remote |  | 2026-12-19 |  |
 | Sentral | [Front Desk Agent (Experience Ambassador)](https://sentral.breezy.hr/p/0f9dbd17562e-front-desk-agent-experience-ambassador) | Los Angeles, CA |  | 2026-12-19 |  |
 | Snow Peak USA, Inc | [Snow Peak Campstore Associate](https://ats.rippling.com/snow-peak-usa/jobs/f32d9757-2bb1-405d-948e-477125f4d0e1) | Long Beach, WA | $19 to $20/hour | 2026-12-19 |  |
 | Snowflake | [Associate Account Engineer](https://jobs.ashbyhq.com/snowflake/2b0155a2-5491-4451-b2fa-5a4354d87e68) | US-CA-Menlo Park |  | 2026-12-19 | FY2026 H-1B LCAs (513) |
@@ -401,6 +407,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SpaceX | [Spaceport Operations Technician (Experiences)](https://boards.greenhouse.io/spacex/jobs/8828069002?gh_jid=8828069002) | Starbase, TX |  | 2026-12-18 | US citizens/persons only |
 | Clinica Romero | [SUD - Specialist Service Case Manager (Alvarado & Marengo)](https://clinicaromero.bamboohr.com/careers/1372) | Los Angeles, California, United States |  | 2026-12-18 |  |
 | Vigilante Coffee | [Assistant Cafe Manager](https://vigilante-coffee.breezy.hr/p/9938bbfbef34-assistant-cafe-manager) | Oceanside, CA |  | 2026-12-18 |  |
+| Charter Communications | [Advertising Account Executive](https://jobs.spectrum.com/job/st-petersburg/advertising-account-executive/4673/104693702688) | Saint Petersburg, Florida |  | 2026-12-17 | no visa sponsorship |
 | City of New York | [Field Tech for the Emergency Operations and Enhanced Enforcement Division (EOD) HUD Unit](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017505121-field-tech-for-the-emergency-operations-and-enhanced-enforcement-division-eod-hud-unit) | New York City, NY, us |  | 2026-12-17 |  |
 | City of New York | [Capital Planner](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017505106-capital-planner) | New York, NY, us |  | 2026-12-17 |  |
 | City of New York | [Records Analyst-Trainer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504271-records-analyst-trainer) | New York City, NY, us |  | 2026-12-17 |  |
@@ -442,7 +449,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Centria Autism | [Entry Level Operations Role](https://job-boards.greenhouse.io/centriaautism/jobs/8988313002) | Greenwood, Indiana, United States | $22 to $24/hour | 2026-12-17 |  |
 | Centria Autism | [Entry Level Operations Role](https://job-boards.greenhouse.io/centriaautism/jobs/8988288002) | Saint Joseph, Michigan, United States | $22 to $24/hour | 2026-12-17 |  |
 | Centria Autism | [Entry Level Operations Role](https://job-boards.greenhouse.io/centriaautism/jobs/8988295002) | Grand Rapids, Michigan, United States | $22 to $24/hour | 2026-12-17 |  |
-| Charter Communications | [Advertising Account Executive](https://jobs.spectrum.com/job/st-petersburg/advertising-account-executive/4673/104693702688) | Saint Petersburg, Florida |  | 2026-12-17 | no visa sponsorship |
 | Citizens | [HM Response Specialist](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/50995) | Irving, TX, United States | $22/hour | 2026-12-17 |  |
 | Citizens | [Citizens Teller - Part Time](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/51005) | OH, United States | $20.67 to $25.48/hour | 2026-12-17 |  |
 | City National Bank | [Relationship Associate - PBB](https://careers.cnb.com/careers-home/jobs/17141) | Los Angeles, California | $16.66 to $25.02/hour | 2026-12-17 | FY2026 H-1B LCAs (72) |
@@ -617,8 +623,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Carvana | [Asset Protection & Safety Associate I - 3rd Shift](https://www.carvana.com/careers/apply?gh_jid=8487614) | Manville, NJ | $21/hour | 2026-12-16 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | Carvana | [Security Associate - 2nd Shift](https://www.carvana.com/careers/apply?gh_jid=8487704) | Tolleson, AZ | $18/hour | 2026-12-16 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | Carvana | [Winter Security Associate](https://www.carvana.com/careers/apply?gh_jid=8487699) | Greenfield, IN | $18/hour | 2026-12-16 | FY2026 H-1B LCAs (28), no visa sponsorship |
-| Charter Communications | [Advertising Account Executive](https://jobs.spectrum.com/job/oneonta/advertising-account-executive/4673/104659365392) | Oneonta, New York | $23,100 to $79,000 | 2026-12-16 | no visa sponsorship |
-| Charter Communications | [Advertising Account Executive](https://jobs.spectrum.com/job/utica/advertising-account-executive/4673/104659365632) | Utica, New York | $23,100 to $79,000 | 2026-12-16 | no visa sponsorship |
 | Children's Health (Dallas) | [Security Officer](https://jobsearch.childrens.com/us/en/job/34321) | Plano, TX, US |  | 2026-12-16 |  |
 | CIC | [Community Operations Coordinator - Philadelphia, PA](https://jobs.lever.co/cic/f4d0f12e-3a2e-49b8-b6bc-58ff33c553a2) | Philadelphia, PA | $50,500 | 2026-12-16 |  |
 | Citizens | [Citizens Teller](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/50940) | NH, United States | $20.67 to $25.48/hour | 2026-12-16 |  |
@@ -670,9 +674,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Lone Star Circle of Care | [Program Advisor](https://job-boards.greenhouse.io/lonestarcircleofcare/jobs/4551907009) | 7000 Woodhue Dr., Austin, TX |  | 2026-12-16 | FY2026 H-1B LCAs (5) |
 | LVMH Perfumes & Cosmetics | [Trade Marketing & E-Retail Coordinator (Temp)](https://jobs.smartrecruiters.com/LVMHPerfumesCosmetics/744000167246711-trade-marketing-e-retail-coordinator-temp-) | New York, NY, us | $30 to $35/hour | 2026-12-16 |  |
 | Manay CPA | [Jr. Sales & Business Development Associate](https://jobs.lever.co/manaycpa.com/0137163a-551b-4b1e-97f4-0247c46a1abc) | Marietta, GA (hybrid) |  | 2026-12-16 | FY2026 H-1B LCAs (1) |
+| Marksman Security LLC | [Retail Security Officer](https://job-boards.greenhouse.io/marksman/jobs/4555481009) | Portland, OR | $19.25/hour | 2026-12-16 |  |
 | Marksman Security LLC | [Retail Security Officer](https://job-boards.greenhouse.io/marksman/jobs/4555416009) | Las Vegas, NV | $17.25/hour | 2026-12-16 |  |
 | Marksman Security LLC | [Retail Security Officer](https://job-boards.greenhouse.io/marksman/jobs/4555517009) | Salt Lake City, UT | $19.25/hour | 2026-12-16 |  |
-| Marksman Security LLC | [Retail Security Officer](https://job-boards.greenhouse.io/marksman/jobs/4555481009) | Portland, OR | $19.25/hour | 2026-12-16 |  |
 | Marksman Security LLC | [Security Officer - 1st Shift](https://job-boards.greenhouse.io/marksman/jobs/4529276009) | Liberty, NC |  | 2026-12-16 |  |
 | Marksman Security LLC | [Security Officer - Retail](https://job-boards.greenhouse.io/marksman/jobs/4555471009) | Honolulu, HI | $28.50/hour | 2026-12-16 |  |
 | Matia | [Business Operations Associate](https://jobs.ashbyhq.com/matia/b557189c-2da3-4544-8f95-5c355d561a5c) | Miami |  | 2026-12-16 | no visa sponsorship |
@@ -748,11 +752,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Clark Art Institute | [Lunder Special Assistant](https://clarkart.bamboohr.com/careers/71) | Williamstown, Massachusetts, United States |  | 2026-12-16 |  |
 | FTI Consulting | [Consultant, Privacy Engineer / Forensic & Litigation Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Washington-DC/Senior-Consultant--Cybersecurity-Privacy-Generalist--Forensic---Litigation-Consulting_JR260902) | Washington, DC | $78,500 to $110,500 | 2026-12-16 | FY2026 H-1B LCAs (3), no visa sponsorship |
 | Hudson Pacific Properties | [Office Assistant](https://jobs.ashbyhq.com/hudson-pacific-properties/876b1972-038b-4c29-8946-5922ebbc7cb1) | San Francisco, CA |  | 2026-12-16 |  |
-| JCC Greater Boston | [Early Childhood Certified Infant/Toddler Assistant Teacher in Newton](https://apply.workable.com/j/45657AA989) | Newton Centre, Massachusetts, United States | $47,944 to $58,136 | 2026-12-16 |  |
 | Owlet Baby Care | [NetSuite Supply Chain / Planning Analyst](https://apply.workable.com/j/01C321109B) | United States | $25 to $45/hour | 2026-12-16 |  |
 | Paleovalley & Wild Pastures | [Production Associate (2nd and 3rd Shift)](https://apply.workable.com/j/B1FD57D443) | Mesa, Arizona, United States | $18 to $19/hour | 2026-12-16 | no visa sponsorship |
 | DMC Engineering - Campus | [Business Analyst (Mines Spring 2027)](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508983008) · Spring 2027 | Chicago (Headquarters) | $83,000 to $110,000 | 2026-12-16 | no visa sponsorship |
 | DMC Engineering - Campus | [Business Analyst (Missouri S&T Spring 2027)](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509009008) · Spring 2027 | Chicago (Headquarters) | $83,000 to $110,000 | 2026-12-16 | no visa sponsorship |
-| DMC Engineering - Campus | [Business Analyst (Mizzou Spring 2027)](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509014008) · Spring 2027 | Chicago (Headquarters) | $83,000 to $110,000 | 2026-12-16 | no visa sponsorship |
-| DMC Engineering - Campus | [Business Analyst (NC State Spring 2027)](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508992008) · Spring 2027 | Chicago (Headquarters) | $83,000 to $110,000 | 2026-12-16 | no visa sponsorship |
-| DMC Engineering - Campus | [Business Analyst (University of Cincinnati Spring 2027)](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509021008) · Spring 2027 | Chicago (Headquarters) | $83,000 to $110,000 | 2026-12-16 | no visa sponsorship |
