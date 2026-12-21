@@ -1,11 +1,17 @@
 # New grad and entry level: Science and research
 
-813 open, newest first (by the date the scraper first saw them), updated 2026-12-20. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+819 open, newest first (by the date the scraper first saw them), updated 2026-12-21. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Henry Ford Health | [Registered Nurse - Cardiac Cath Lab - NOVI](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017556046-registered-nurse-cardiac-cath-lab-novi) | Novi, MI, us |  | 2026-12-21 |  |
+| LGC Group | [Technician I/II, RUO Synthesis Chemistry - Swing Shift](https://jobs.smartrecruiters.com/LGCGroup/744000168159707-technician-i-ii-ruo-synthesis-chemistry-swing-shift) | Petaluma, CA, us | $20.90 to $38.46/hour | 2026-12-21 | no visa sponsorship |
+| QubicaAMF | [Repair Lab Technician](https://jobs.eu.lever.co/qubicaamf/bb53b9ab-7561-4f1e-affc-d6afb154e2f3) | Mechanicsville, VA |  | 2026-12-21 |  |
+| DocTrials | [Bilingual Clinical Research Coordinator (Spanish/English)](https://doctrials.bamboohr.com/careers/99) | Phoenix, Arizona, United States |  | 2026-12-21 |  |
+| DocTrials | [Clinical Research Coordinator](https://doctrials.bamboohr.com/careers/75) | Phoenix, Arizona, United States |  | 2026-12-21 |  |
+| DocTrials | [Bilingual Clinical Research Coordinator](https://doctrials.bamboohr.com/careers/89) | Phoenix, Arizona, United States |  | 2026-12-21 |  |
 | Eurofins | [Associate Scientist](https://jobs.smartrecruiters.com/Eurofins/744000167977979-associate-scientist) | Lancaster, PA, us |  | 2026-12-19 |  |
 | AbbVie | [Associate Scientist I, Biologics Drug Product Development](https://jobs.smartrecruiters.com/AbbVie/3743990017533496-associate-scientist-i-biologics-drug-product-development) | South San Francisco, CA, us |  | 2026-12-19 | FY2026 H-1B LCAs (178) |
 | Baylor Scott & White Health | [Lab Tech II](https://jobs.bswhealth.com/us/en/job/26022683) | Irving, Texas, United States |  | 2026-12-19 | FY2026 H-1B LCAs (13) |
@@ -34,8 +40,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Henry Ford Health | [Registered Nurse - Cardiac Cath Lab (Southfield)](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017506166--registered-nurse-cardiac-cath-lab-southfield-) | Southfield, MI, us |  | 2026-12-18 |  |
 | Middlebury College | [CNS Graduate Research Assistant - Education Program (Winter-Spring 2027 C91155)](https://apply.workable.com/j/EB450D26D5) · Spring 2027 | Monterey, California, United States | $17.45/hour | 2026-12-18 |  |
 | Curaleaf | [Production Technician- Lab](https://job-boards.greenhouse.io/curaleaf/jobs/8980924002) | Taneytown, MD | $17/hour | 2026-12-18 |  |
-| Munson Healthcare | [Medical Assistant - Mobile Hearing Lab (Travel Required to Northern Michigan Region)](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017500726-medical-assistant-mobile-hearing-lab-travel-required-to-northern-michigan-region-) | Traverse City, Michigan, us |  | 2026-12-17 |  |
 | UC San Diego | [Lab Assistant I - RMAS - Hybrid - 142572](https://employment.ucsd.edu/lab-assistant-i-rmas-hybrid-142572/job/AAFC3283530E7391DA3CA9C9ADE4A9F0) | San Diego, CA, US (hybrid) | $27.04 to $32.31/hour | 2026-12-17 |  |
+| Munson Healthcare | [Medical Assistant - Mobile Hearing Lab (Travel Required to Northern Michigan Region)](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017500726-medical-assistant-mobile-hearing-lab-travel-required-to-northern-michigan-region-) | Traverse City, Michigan, us |  | 2026-12-17 |  |
 | AbbVie | [Associate Scientist I - Biology](https://jobs.smartrecruiters.com/AbbVie/3743990017498355-associate-scientist-i-biology) | San Francisco, CA, us |  | 2026-12-17 | FY2026 H-1B LCAs (178) |
 | CommonSpirit Health (St. Luke's Health) | [Lab Assistant](https://www.commonspirit.careers/job/bakersfield/lab-assistant/35300/104707836272) | BAKERSFIELD, CA |  | 2026-12-17 |  |
 | CommonSpirit Health (St. Luke's Health) | [Lab Technician Southwest Facility](https://www.commonspirit.careers/job/bakersfield/lab-technician-southwest-facility/35300/104704299200) | BAKERSFIELD, CA |  | 2026-12-17 |  |
@@ -750,9 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | NXP | [Entry Level NVM Reliability Lab Engineer](https://nxp.wd3.myworkdayjobs.com/careers/job/Austin-Oakhill-Office/Entry-Level-NVM-Reliability-Lab-Engineer_R-10066302) | Austin (Oakhill, Office) |  | 2026-10-20 |  |
 | CommonSpirit Health (St. Luke's Health) | [Cath Lab RN](https://www.commonspirit.careers/job/houston/cath-lab-rn/35300/101056185824) | HOUSTON, TX |  | 2026-10-20 |  |
 | CommonSpirit Health (St. Luke's Health) | [Cath Lab Technologist II](https://www.commonspirit.careers/job/houston/cath-lab-technologist-ii/35300/101056185760) | HOUSTON, TX |  | 2026-10-20 |  |
-| City of Hope | [Research Associate I - Precision Oncology of Gastrointestinal Cancers](https://www.cityofhopejobs.org/job/12098/research-associate-i-precision-oncology-of-gastrointestinal-cancers-research-us-ca-monrovia/) | Monrovia, CA, US |  | 2026-10-20 |  |
-| Perplexity | [Perplexity Research Fellowship](https://jobs.ashbyhq.com/Perplexity/ab076e26-adf1-414f-a006-7b1bdc9247c8) | San Francisco |  | 2026-10-20 |  |
-| Tenet Healthcare | [Medical Lab Scientist - Weekend nights 12-hour shifts ED](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603023403) | Fort Mill, SC, United States |  | 2026-10-20 |  |
-| Cedars-Sinai | [Research Associate II - Center for Autonomous Robotic Surgery](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20183) | West Hollywood, CA, United States |  | 2026-10-20 |  |
-| CommonSpirit Health (St. Luke's Health) | [Cath Lab RN](https://www.commonspirit.careers/job/lake-jackson/cath-lab-rn/35300/100682663040) | LAKE JACKSON, TX |  | 2026-10-20 |  |
-| Tenet Healthcare | [Medical Lab Tech](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603016150) | San Antonio, TX, United States |  | 2026-10-20 |  |

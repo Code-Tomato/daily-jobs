@@ -1,11 +1,18 @@
 # Internships and co-ops: Civil, construction and environmental
 
-662 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
+669 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Horwitz | [2027 Engineering Internship](https://horwitzinc.bamboohr.com/careers/153) | New Hope, Minnesota, United States |  | 2026-12-21 |  |
+| Byrne & Jones | [Construction Project Intern](https://byrneandjones.bamboohr.com/careers/228) | St. Louis, Missouri, United States |  | 2026-12-21 |  |
+| Vestal Corporation | [Intern - Structural Engineering - Summer 2027](https://vestalcorporation.bamboohr.com/careers/132) · Summer 2027 | San Antonio, Texas, United States |  | 2026-12-21 |  |
+| Vestal Corporation | [Intern - Architectural - Summer 2027](https://vestalcorporation.bamboohr.com/careers/133) · Summer 2027 | San Antonio, Texas, United States |  | 2026-12-21 |  |
+| Vestal Corporation | [Intern - Civil Engineer - Summer 2027](https://vestalcorporation.bamboohr.com/careers/128) · Summer 2027 | St. Louis, Missouri, United States |  | 2026-12-21 |  |
+| Vestal Corporation | [Intern - Structural Engineering - Summer 2027](https://vestalcorporation.bamboohr.com/careers/129) · Summer 2027 | St. Louis, Missouri, United States |  | 2026-12-21 |  |
+| Vestal Corporation | [Intern - Architectural - Summer 2027](https://vestalcorporation.bamboohr.com/careers/131) · Summer 2027 | St. Louis, Missouri, United States |  | 2026-12-21 |  |
 | Apex Clean Energy | [Civil Engineering Summer Associate](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167965612-civil-engineering-summer-associate) · Summer | Charlottesville, VA, us | $19 to $29/hour | 2026-12-19 | FY2026 H-1B LCAs (4) |
 | Apex Clean Energy | [Construction Summer Associate](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167964959-construction-summer-associate) · Summer | Charlottesville, VA, us | $19 to $29/hour | 2026-12-19 | FY2026 H-1B LCAs (4) |
 | BGE, Inc | [FORT WORTH - Construction Management, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5515283008) | 777 Main St., Suite 1900, Fort Worth, Texas 76102 |  | 2026-12-19 |  |
@@ -653,7 +660,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Kroger | [Summer 2027 Construction Project Engineer Intern](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/237325) · Summer 2027 | Tolleson, AZ, United States |  | 2026-10-20 |  |
 | Zachry Group | [Intern - Civil Engineering](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/15847) | Charlotte, NC, United States |  | 2026-10-20 |  |
 | Quanta Services | [Associate Project Engineer Intern](https://careers-quanta.icims.com/jobs/18399/associate-project-engineer-intern/job) · Summer 2027 | Tigard, OR | $25/hour | 2026-10-20 |  |
-| Emerson (NI) | [Project Engineering Co-op - Spring 2027](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010587) · Spring 2027 | Pittsburgh, PA, United States |  | 2026-10-20 | no visa sponsorship |
+| Emerson (NI) | [Project Engineering Co-op - Spring, Summer & Fall 2027 Opportunities](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010587) · Fall 2027 | Pittsburgh, PA, United States |  | 2026-10-20 | no visa sponsorship |
 | Kroger | [Summer 2027 Construction Project Engineer Intern](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/228487) · Summer 2027 | Hutchinson, KS, United States |  | 2026-10-20 |  |
 | Oncor Early Careers | [Summer 2027- Transmission Construction Intern](https://recruiting2.ultipro.com/ONC1003OEDC/JobBoard/2ca6d629-6f1e-4d28-a593-e27d9a5894a9/OpportunityDetail?opportunityId=2ee23d96-8c53-470b-8341-7bbf85d3d1fd) · Summer 2027 | Tyler, TX, USA; Ft Worth, TX, USA; Dallas, TX, USA |  | 2026-10-20 |  |
 | Zachry Group | [Engineer I Civil/Structural- Intern](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/15623) | Stonington, CT, United States |  | 2026-10-20 |  |

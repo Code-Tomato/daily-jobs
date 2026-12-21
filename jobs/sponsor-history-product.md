@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: Product, program and project management
 
-135 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
+136 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Google | [Program Manager I, Supply Chain, Data Centers](https://www.google.com/about/careers/applications/jobs/results/130261656495104710) | Sunnyvale, CA, USA | $108,000 to $153,000 | 2026-12-21 | FY2026 H-1B LCAs (8,870) |
 | Microsoft | [Program Manager, Intern Skilling & Mentorship](https://apply.careers.microsoft.com/careers/job/1970393557114733) | Redmond, WA, US | $97,600 to $206,400 | 2026-12-20 | FY2026 H-1B LCAs (6,067) |
 | Apex Clean Energy | [Project Management Summer Associate](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167965289-project-management-summer-associate) · Summer | Charlottesville, VA, us | $19 to $29/hour | 2026-12-19 | FY2026 H-1B LCAs (4) |
 | Appian Corporation | [Product Manager](https://job-boards.greenhouse.io/appian/jobs/8501506) | McLean, Virginia |  | 2026-12-19 | FY2026 H-1B LCAs (22) |
@@ -90,7 +91,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bedrock Robotics | [2027 Internship Product Intern](https://jobs.ashbyhq.com/bedrock-robotics/e199e72a-0361-40dc-8fd3-e02e534af85a) | San Francisco, CA |  | 2026-10-20 | FY2026 H-1B LCAs (3) |
 | Siemens | [Fire Alarm Systems Project Management Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/523160) · Summer 2027 | Kansas City, Kansas, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (68) |
 | Intuit | [Summer 2027 Product Manager Intern](https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632) · Summer 2027 | Mountain View, California | $44.50 to $74/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
-| Intuit | [Summer 2027: Technical Program Manager (TPM) Intern](https://jobs.intuit.com/job/mountain-view/summer-2027-technical-program-manager-tpm-intern/27595/100620927664) · Summer 2027 | Mountain View, California | $40.50 to $74.42/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
+| Intuit | [Summer 2027: Technical Program Manager (TPM) Intern](https://jobs.intuit.com/job/mountain-view/summer-2027-technical-program-manager-tpm-intern/27595/100620927664) · Summer 2027 | Mountain View, California | $46.50 to $74.50/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
 | Kinder Morgan | [2027 BOLT Intern – Engineering (OSG)](https://careers.kindermorgan.com/careers-home/jobs/6178) | HOUSTON, Texas |  | 2026-10-20 | FY2026 H-1B LCAs (5) |
 | Kinder Morgan | [Engineer-Production CO2](https://careers.kindermorgan.com/careers-home/jobs/6168) | SNYDER, Texas |  | 2026-10-20 | FY2026 H-1B LCAs (5) |
 | Navy Federal Credit Union | [Summer Associate Internship (Fraud Associate Project Manager)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/32311) · Summer | Pensacola, FL, United States |  | 2026-10-20 | FY2026 H-1B LCAs (120) |

@@ -1,11 +1,13 @@
 # Internships and co-ops: Finance, accounting and banking
 
-738 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
+736 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| DUIT | [Finance/Bookkeeping SkillBridge Internship](https://dstaffing.bamboohr.com/careers/222) | Baltimore, Maryland, United States |  | 2026-12-21 |  |
+| HOLT Group | [Finance Intern - High School](https://holtgrp.pinpointhq.com/en/postings/9faf8ced-9a90-4025-aa72-a9206b7b1202) | San Antonio, Texas |  | 2026-12-21 |  |
 | A.N. Publishing | [Business and Finance Journalist (Intern)](https://jobs.smartrecruiters.com/ANPublishing1/744000167977479-business-and-finance-journalist-intern-) | New York, NY, us |  | 2026-12-19 |  |
 | State Street | [State Street Investment Management - Index Strategy Analyst - 2027 Summer Internship](https://careers.statestreet.com/global/en/job/R-800658) · Summer 2027 | Boston, Massachusetts, United States of America | $41,600 to $65,000 | 2026-12-19 |  |
 | Apex Clean Energy | [Asset Management Summer Associate](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167965886-asset-management-summer-associate) · Summer | Charlottesville, VA, us | $19 to $29/hour | 2026-12-19 | FY2026 H-1B LCAs (4) |
@@ -91,7 +93,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Kroger | [Summer 2027 Finance Intern - King Soopers](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/261525) · Summer 2027 | Denver, CO, United States |  | 2026-12-11 |  |
 | Planet Labs | [Intern, Finance & Accounting](https://job-boards.greenhouse.io/planetlabs/jobs/8458747) · Summer 2027 | San Francisco, CA (hybrid) | $40 to $60/hour | 2026-12-11 | US citizens/persons only |
 | Planet Labs | [Intern, Financial Planning & Analysis](https://job-boards.greenhouse.io/planetlabs/jobs/8460730) · Summer 2027 | San Francisco, CA (hybrid) | $35 to $50/hour | 2026-12-11 | US citizens/persons only |
-| RBC | [Financial Solutions Intern](https://jobs.rbc.com/ca/en/job/R-0000194809) | Chevy Chase, Maryland, United States of America | $22/hour | 2026-12-11 |  |
 | Weldaloy Specialty Forgings | [Financial Analyst Intern](https://weldaloy-specialty-forgings.breezy.hr/p/99ccc2db0ec5-financial-analyst-intern) | Warren, MI |  | 2026-12-11 | US citizens/persons only |
 | Kuvare | [Finance Intern](https://ats.rippling.com/kuvare-jobs/jobs/29948379-6275-4744-b4dd-6efe1f91e329) | Rosemont, IL |  | 2026-12-11 |  |
 | Allshore | [Accounting Intern (Part-Time, On-Site – Kansas City)](https://allshoretalent.recruitee.com/o/accounting-intern-part-time-on-site-kansas-city) | Kansas City, MO, US |  | 2026-12-10 |  |
@@ -226,7 +227,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Principal Financial Group | [Intern - Client Experience (Investment Ops)](https://careers.principal.com/careers-home/jobs/56949) · Summer 2027 | Des Moines, Iowa | $21/hour | 2026-11-25 |  |
 | T-Mobile | [Summer 2027 Finance Internship](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Finance-Internship_REQ384255) · Summer 2027 | Overland Park, Kansas | $27 to $50/hour | 2026-11-25 |  |
 | T. Rowe Price | [2027 Summer MBA Intern – Fixed Income (Credit Research)](https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Baltimore-MD/XMLNAME-2026-Summer-MBA-Intern---Fixed-Income--Credit-Research-_84641) · Summer 2027 | Baltimore, MD | $180,000 | 2026-11-25 |  |
-| Santander US | [2028 Investment Banking Summer Analyst – New York](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madison-Ave-Corp/XMLNAME-2028-Investment-Banking-Summer-Analyst---New-York_Req1636385) · Summer 2028 | Madison Ave Corp |  | 2026-11-24 | no visa sponsorship |
 | Barclays | [Credit Research Analyst Summer Internship Program 2028 New York](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Credit-Research-Analyst-Summer-Internship-Program-2028-New-York_JR-0000139046) · Summer | New York, 745 7th Avenue | $110,000 | 2026-11-24 | no visa sponsorship |
 | Barclays | [Sales, Trading and Structuring Analyst Summer Internship Program 2028 New York](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Sales--Trading-and-Structuring-Analyst-Summer-Internship-Program-2028-New-York_JR-0000139050) · Summer | New York, 745 7th Avenue | $110,000 | 2026-11-24 |  |
 | Barclays | [Banking Analyst (Coverage/M&A) Summer Internship Program 2028 New York City](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Banking-Analyst--Coverage-M-A--Summer-Internship-Program-2028-New-York-City_JR-0000137802) · Summer | New York, 745 7th Avenue | $110,000 | 2026-11-24 | no visa sponsorship |
@@ -496,8 +496,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | RBC | [2028 Capital Markets, Global Markets Origination Summer Analyst](https://jobs.rbc.com/ca/en/job/R-0000191762) · Summer | New York, New York, United States of America | $110,000 | 2026-11-03 |  |
 | ServiceNow | [Finance Intern - Undergrad Summer 2027](https://jobs.smartrecruiters.com/ServiceNow/744000159255618-finance-intern-undergrad-summer-2027) · Summer 2027 | Santa Clara, CALIFORNIA, us | $37.56/hour | 2026-11-03 | FY2026 H-1B LCAs (656) |
 | SWBC | [Tax Intern](https://swbc.wd1.myworkdayjobs.com/swbccareers/job/San-Antonio-TX/Tax-Intern_R0015727-3) | San Antonio, TX |  | 2026-11-03 |  |
-| RBC | [2028 Capital Markets, Global Investment Banking Summer Analyst - San Francisco Technology](https://jobs.rbc.com/ca/en/job/R-0000191660) · Summer | San Francisco, California, United States of America | $110,000 | 2026-11-02 |  |
 | RBC | [2028 Capital Markets, Real Estate Capital Partners Summer Analyst](https://jobs.rbc.com/ca/en/job/R-0000191700) · Summer 2028 | Dallas, Texas, United States of America |  | 2026-11-02 |  |
+| RBC | [2028 Capital Markets, Global Investment Banking Summer Analyst - San Francisco Technology](https://jobs.rbc.com/ca/en/job/R-0000191660) · Summer | San Francisco, California, United States of America | $110,000 | 2026-11-02 |  |
 | RBC | [2028 Capital Markets, Global Investment Banking Summer Analyst](https://jobs.rbc.com/ca/en/job/R-0000191659) · Summer | Houston, Texas, United States of America | $110,000 | 2026-11-02 |  |
 | RBC | [2028 Capital Markets, Global Investment Banking Summer Analyst](https://jobs.rbc.com/ca/en/job/R-0000191661) · Summer | New York, New York, United States of America | $110,000 | 2026-11-02 |  |
 | CarMax | [Accounting Intern](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Accounting-Intern_JR-189109) | Corporate - Richmond (hybrid) | $23 to $35/hour | 2026-11-02 | no visa sponsorship |
@@ -630,7 +630,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Constellation Energy | [Drexel Accounting Analyst Co-op (Spring/Summer 2027) - Philadelphia](https://jobs.constellationenergy.com/careers-home/jobs/140026) · Summer 2027 | Kennett Square, Pennsylvania |  | 2026-10-20 |  |
 | Hilltop Holdings | [IT Audit Intern](https://ejlu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/HilltopHoldingsAllJobs/job/32250) | Dallas, TX, United States |  | 2026-10-20 | no visa sponsorship |
 | Humana | [Summer 2027 MBA Internship – Insurance Services](https://careers.humana.com/us/en/job/R-433591) · Summer 2027 | Louisville, Kentucky, United States of America | $37,440 to $96,800 | 2026-10-20 | no visa sponsorship |
-| Intuit | [Summer 2027: MBA Marketing Intern, Out-Market Investment Diagnostic (NTTF)](https://jobs.intuit.com/job/mountain-view/summer-2027-mba-marketing-intern-out-market-investment-diagnostic-nttf/27595/101999313376) · Summer 2027 | Mountain View, California | $29.50 to $56.50/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
 | SIG | [ETF Sales + Capital Markets Co-op](https://careers.sig.com/careers-home/jobs/11668) | Bala Cynwyd (Greater Philadelphia), Pennsylvania |  | 2026-10-20 | no visa sponsorship |
 | SIG | [Trading Operations Co-op with Drexel University](https://careers.sig.com/careers-home/jobs/11666) | Bala Cynwyd (Greater Philadelphia), Pennsylvania |  | 2026-10-20 |  |
 | Deloitte | [Tax - Tax Intern - San Juan Accounting - Winter 2027](https://apply.deloitte.com/en_US/careers/JobDetail/Tax-Tax-Intern-San-Juan-Accounting-Winter-2027/371528) · Winter 2027 | San Juan, Puerto Rico, United States | $25 to $48/hour | 2026-10-20 | FY2026 H-1B LCAs (8) |
@@ -664,7 +663,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735518005) · Summer 2027 | Washington, District of Columbia, United States | $1,850/week | 2026-10-20 | FY2026 H-1B LCAs (18) |
 | The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735792005) · Summer 2027 | Washington, District of Columbia, United States | $1,850/week | 2026-10-20 | FY2026 H-1B LCAs (18) |
 | Base Power | [Accounting Intern](https://jobs.ashbyhq.com/base-power/1b275bc7-7ea3-49f2-a41a-209431458d36) | Austin, TX |  | 2026-10-20 | FY2026 H-1B LCAs (12) |
-| Intuit | [Summer 2027: MBA Finance Strategy Intern](https://jobs.intuit.com/job/mountain-view/summer-2027-mba-finance-strategy-intern/27595/101319972336) · Summer 2027 | Mountain View, California | $37.50 to $68/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
 | Base Power | [Finance & Business Operations, MBA Intern](https://jobs.ashbyhq.com/base-power/35b85c17-d6bc-4645-83f0-782049febce7) | Austin, TX |  | 2026-10-20 | FY2026 H-1B LCAs (12) |
 | Five Rings | [Summer 2027 - Trading Operations Engineer Intern](https://job-boards.greenhouse.io/fiveringsllc/jobs/5420708008) · Summer 2027 | New York | $300,000 | 2026-10-20 | FY2026 H-1B LCAs (8) |
 | Robinhood | [Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187) · Summer 2027 | Menlo Park, CA |  | 2026-10-20 |  |

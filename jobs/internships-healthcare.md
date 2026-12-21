@@ -1,6 +1,6 @@
 # Internships and co-ops: Healthcare
 
-3,133 open, newest first (by the date the scraper first saw them), updated 2026-12-20. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,129 open, newest first (by the date the scraper first saw them), updated 2026-12-21. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -116,7 +116,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | HealthCorps | [Teens Make Health Happen Marketing & Communications Internship](https://apply.workable.com/j/1497997B99) · Spring 2027 | Wilmington, Delaware, United States |  | 2026-12-03 |  |
 | HealthCorps | [Teens Make Health Happen Marketing and Communication Internship](https://apply.workable.com/j/4E4DD3A240) | Tucson, Arizona, United States |  | 2026-12-03 |  |
 | Changing Lives at Home Mental Health Inc. | [Masters Level Graduate Student Intern - 2nd Year](https://clhmentalhealth.bamboohr.com/careers/35) | Baltimore, Maryland, United States |  | 2026-12-03 |  |
-| Intuitive Surgical | [Clinical Development Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000164668609-clinical-development-engineering-intern) | Sunnyvale, CA, us |  | 2026-12-02 | FY2026 H-1B LCAs (19) |
 | Intuitive Surgical | [Medical Imaging Intern](https://jobs.smartrecruiters.com/Intuitive/744000164668289-medical-imaging-intern) | Sunnyvale, CA, us |  | 2026-12-02 | FY2026 H-1B LCAs (19) |
 | Central Health (Travis County) | [Medical Assistant Apprentice (On Site, Austin, TX)](https://careers-centralhealth.icims.com/jobs/11403/medical-assistant-apprentice-%28on-site%2c-austin%2c-tx%29/job) | Austin, TX |  | 2026-12-02 |  |
 | CommonSpirit Health (St. Luke's Health) | [Summer Nurse Intern Grand Island](https://www.commonspirit.careers/job/grand-island/summer-nurse-intern-grand-island/35300/104035477664) · Summer 2028 | GRAND ISLAND, NE |  | 2026-12-02 |  |
@@ -126,7 +125,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Henry Ford Health | [Respiratory Therapy Extern](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017151646-respiratory-therapy-extern) | Southfield, MI, us |  | 2026-12-02 |  |
 | Neptune Medical | [Clinical Development Engineering Co-op](https://job-boards.greenhouse.io/neptunemedical/jobs/4759752005) | Burlingame, California, United States | $38 to $45/hour | 2026-12-02 | FY2026 H-1B LCAs (4) |
 | UTMB Health | [Pharmacy Intern - LEGACI Program - Inpatient and Specialty Pharmacies](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2606502&lang=en) | United States-Texas-Galveston; United States-Texas-Galveston |  | 2026-12-02 |  |
-| Emerson (NI) | [Environmental, Health, and Safety Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013501) | Reno, NV, United States |  | 2026-12-01 |  |
 | Cabarrus Rowan Community Health Centers | [Medical Assistant Apprenticeship Program](https://crchc.bamboohr.com/careers/634) | Salisbury, North Carolina, United States |  | 2026-12-01 |  |
 | Cabarrus Rowan Community Health Centers | [Medical Assistant Apprenticeship Program](https://crchc.bamboohr.com/careers/635) | Concord, North Carolina, United States |  | 2026-12-01 |  |
 | Continental Group Sector ContiTech | [CO-OP EHS (Environmental Health & Safety)](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000164348375-co-op-ehs-environmental-health-safety-) | Marysville, Ohio, us |  | 2026-12-01 |  |
@@ -756,3 +754,5 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105256) | 2620 WEST BREESE ROAD, Lima, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105632) | 205 EAST MAIN ST, Circleville, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105604) | 2730 COUNTY ROAD E, White Bear Lake, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
+| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105279) | 2021 MARKET DR, Stillwater, Minnesota,United States | $30 to $42/hour | 2026-11-16 |  |
+| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105869) | 1127 N. BRIDGE STREET, Elkin, North Carolina,United States | $30 to $42/hour | 2026-11-16 |  |

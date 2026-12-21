@@ -1,11 +1,42 @@
 # New grad and entry level: Healthcare
 
-12,245 open, newest first (by the date the scraper first saw them), updated 2026-12-20. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+12,275 open, newest first (by the date the scraper first saw them), updated 2026-12-21. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Harris Health | [Registered Nurse ACS Vallbona Health Center](https://jobs.harrishealth.org/registered-nurse-acs-vallbona-health-center/job/A865F1231E6CD76E4C7E75007745EED3) | Houston, TX, US |  | 2026-12-21 |  |
+| Northwestern Memorial Healthcare | [Mammography Technologist, Mammography, Full-Time, Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000168161919-mammography-technologist-mammography-full-time-days) | Chicago, IL, us |  | 2026-12-21 | FY2026 H-1B LCAs (69) |
+| Texas Children's Hospital | [Pathology Patient Care Technician - Part Time](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429479) | Katy, TX, United States |  | 2026-12-21 | FY2026 H-1B LCAs (15) |
+| Texas Health Resources | [Registered Nurse (RN) – Medical Surgical (Telemetry) Full-Time Days](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012330&lang=en) | Plano |  | 2026-12-21 | FY2026 H-1B LCAs (6) |
+| Carbon Health | [Pod Care Coordinator San Francisco, CA - Full Time](https://ats.rippling.com/carbon-health/jobs/ac151b6d-fa1b-4d57-92ab-f16cc8c3f456) | San Francisco, CA | $23 to $30/hour | 2026-12-21 |  |
+| UnitedHealth Group | [Emergency Department Patient Registration Representative](https://careers.unitedhealthgroup.com/job/owensboro/emergency-department-patient-registration-representative/34088/104857372208) | Owensboro, Kentucky | $16 to $29/hour | 2026-12-21 |  |
+| UnitedHealth Group | [Associate Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/redlands/associate-patient-care-coordinator/34088/104852698432) | Redlands, California | $16 to $29/hour | 2026-12-21 |  |
+| Avenue360 | [Pharmacy Technician (Heights)](https://ats.rippling.com/avenue360/jobs/aa521a16-0ff4-459e-ba2b-28ff6fa431a8) | Houston, TX |  | 2026-12-21 |  |
+| Lakeshore Family Dentistry | [Full-Time Dental Assistant w/ Benefits](https://lakeshorefamilydentistry-1579651060.teamtailor.com/jobs/8862359-full-time-dental-assistant-w-benefits) | Greendale, United States; Glendale, United States | $23 to $30/hour | 2026-12-21 |  |
+| Xterra Health | [VA Medical Evidence Consultant](https://xterrahealth.bamboohr.com/careers/55) | Salem, Ohio, United States (Remote) | $65,000 | 2026-12-21 |  |
+| Carolina Therapeutics | [Pediatric Speech-Language Pathologist (SLP)](https://carolinatherapeutics.bamboohr.com/careers/164) | Greenville, North Carolina, United States |  | 2026-12-21 |  |
+| Carolina Therapeutics | [Occupational Therapist](https://carolinatherapeutics.bamboohr.com/careers/165) | Greenville, North Carolina, United States |  | 2026-12-21 |  |
+| Carolina Therapeutics | [Pediatric Speech-Language Pathologist (SLP)](https://carolinatherapeutics.bamboohr.com/careers/167) | Wilmington, North Carolina, United States |  | 2026-12-21 |  |
+| Carolina Therapeutics | [Pediatric Speech-Language Pathologist (SLP)](https://carolinatherapeutics.bamboohr.com/careers/168) | Kill Devil Hills, North Carolina, United States |  | 2026-12-21 |  |
+| Carolina Therapeutics | [Occupational Therapist](https://carolinatherapeutics.bamboohr.com/careers/169) | Kill Devil Hills, North Carolina, United States |  | 2026-12-21 |  |
+| Carolina Therapeutics | [Certified Occupational Therapy Assistant (COTA)](https://carolinatherapeutics.bamboohr.com/careers/170) | Kill Devil Hills, North Carolina, United States |  | 2026-12-21 |  |
+| York Community Resource Center | [Dental Assistant Instructor](https://yorkcommunityresourcecenter.bamboohr.com/careers/31) | York, Pennsylvania, United States |  | 2026-12-21 |  |
+| City of Joplin, MO | [Interpreter/Translator - WIC, Part-Time](https://joplinmo.bamboohr.com/careers/110) | Joplin, Missouri, United States |  | 2026-12-21 |  |
+| Garfield Counseling Center Inc | [Certified Peer Recovery Specialist (CPRS)](https://garfieldcounseling.bamboohr.com/careers/37) | Chicago, Illinois, United States |  | 2026-12-21 |  |
+| Stanbrick Dental Services | [General Dentist - New Graduate Opportunity](https://stanbrick.bamboohr.com/careers/483) | Glendale, Colorado, United States |  | 2026-12-21 |  |
+| Cardiology Associates | [Licensed Practical Nurse](https://cardassoc.bamboohr.com/careers/395) | Fairhope, Alabama, United States |  | 2026-12-21 |  |
+| Carolina Therapeutics | [Pediatric Speech-Language Pathologist (SLP)](https://carolinatherapeutics.bamboohr.com/careers/154) | Wilmington, North Carolina, United States |  | 2026-12-21 |  |
+| Avenue360 | [Pharmacy Technician (Midtown)](https://ats.rippling.com/avenue360/jobs/f8af96e7-bc7c-4706-9085-c302edb52019) | Houston, TX |  | 2026-12-21 |  |
+| Revonecompanies | [Call Center Patient Advocate](https://ats.rippling.com/revonecompanies_recruiting/jobs/a6d2f6e9-a2f2-4e2a-907a-5f57e50d7dd6) | Greenwood, IN |  | 2026-12-21 |  |
+| Diversified Treatment Alternative Centers | [Mental Health Counselor](https://dtac.bamboohr.com/careers/130) | Williamsport, Pennsylvania, United States | $20 to $25/hour | 2026-12-21 |  |
+| Diversified Treatment Alternative Centers | [Therapeutic Recreation Specialist](https://dtac.bamboohr.com/careers/104) | Lewisburg, Pennsylvania, United States | $21 to $25/hour | 2026-12-21 |  |
+| Implicity | [Patient Engagement Specialist](https://implicity.teamtailor.com/jobs/8318710-patient-engagement-specialist) | New York, United States |  | 2026-12-21 |  |
+| Carolina Therapeutics | [Occupational Therapist / Certified Occupational Therapist](https://carolinatherapeutics.bamboohr.com/careers/135) | Fort Mill, South Carolina, United States |  | 2026-12-21 |  |
+| Diversified Treatment Alternative Centers | [Board Certified Behavior Analyst - LBS - Paragon Behavioral Health](https://dtac.bamboohr.com/careers/97) | Lancaster, Pennsylvania, United States | $56 to $63/hour | 2026-12-21 | clearance |
+| RHM Gynecology | [Advanced Practitioner Fellowship](https://rhmgynecology.bamboohr.com/careers/46) | United States (Remote) |  | 2026-12-21 |  |
+| Zia Recovery Center | [Primary Therapist](https://ziarecoverycenter.bamboohr.com/careers/26) | Las Cruces, New Mexico, United States |  | 2026-12-21 |  |
 | Monarch Communities | [Care Manager (CNA/HHA)](https://jobs.smartrecruiters.com/MonarchCommunities/744000168039469-care-manager-cna-hha-) | Englishtown, NJ, us |  | 2026-12-20 |  |
 | National Vision | [Remote Optometrist](https://jobs.smartrecruiters.com/NationalVision1/744000168034120-remote-optometrist) | North Charleston, SC, us (remote) |  | 2026-12-20 |  |
 | Baylor Scott & White Health | [Patient Care Tech HUC](https://jobs.bswhealth.com/us/en/job/26023109) | Frisco, Texas, United States |  | 2026-12-20 | FY2026 H-1B LCAs (13) |
@@ -725,34 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | UnitedHealth Group | [Registered Nurse - Baltimore City (West side)](https://careers.unitedhealthgroup.com/job/glen-burnie/registered-nurse-baltimore-city-west-side/34088/104684921776) | Glen Burnie, Maryland | $38.09 to $68.56/hour | 2026-12-17 |  |
 | UnitedHealth Group | [Hospice Nurse Practitioner Per Diem](https://careers.unitedhealthgroup.com/job/greenville/hospice-nurse-practitioner-per-diem/34088/104684921248) | Greenville, North Carolina | $46 to $69/hour | 2026-12-17 |  |
 | UnitedHealth Group | [RN Case Manager](https://careers.unitedhealthgroup.com/job/jacksonville/rn-case-manager/34088/104684921152) | Jacksonville, Florida | $34.46 to $62.03/hour | 2026-12-17 |  |
-| UnitedHealth Group | [Associate Clinical Administrative Coordinator](https://careers.unitedhealthgroup.com/job/las-vegas/associate-clinical-administrative-coordinator/34088/104698071872) | Las Vegas, Nevada (remote) | $16 to $29/hour | 2026-12-17 |  |
-| UnitedHealth Group | [Internal Medicine APC (NP or PA) / Reliant Medical Group](https://careers.unitedhealthgroup.com/job/leominster/internal-medicine-apc-np-or-pa-reliant-medical-group/34088/104701304352) | Leominster, Massachusetts | $109,500 to $164,000 | 2026-12-17 |  |
-| UnitedHealth Group | [Patient Support Center Representative](https://careers.unitedhealthgroup.com/job/maryland-heights/patient-support-center-representative/34088/104688898720) | Maryland Heights, Missouri (remote) | $16 to $29/hour | 2026-12-17 |  |
-| UnitedHealth Group | [RN Case Manager](https://careers.unitedhealthgroup.com/job/melbourne/rn-case-manager/34088/104684921040) | Melbourne, Florida | $34.46 to $62.03/hour | 2026-12-17 |  |
-| UnitedHealth Group | [Registered Nurse - RN](https://careers.unitedhealthgroup.com/job/metairie/registered-nurse-rn/34088/104684921472) | Metairie, Louisiana | $71,677 to $107,516 | 2026-12-17 |  |
-| UnitedHealth Group | [Associate Clinical Administrative Coordinator](https://careers.unitedhealthgroup.com/job/minneapolis/associate-clinical-administrative-coordinator/34088/104693360016) | Minneapolis, Minnesota | $16 to $29/hour | 2026-12-17 |  |
-| UnitedHealth Group | [Health Information Management Representative](https://careers.unitedhealthgroup.com/job/minneapolis/health-information-management-representative/34088/104698071216) | Minneapolis, Minnesota | $18 to $32/hour | 2026-12-17 |  |
-| UnitedHealth Group | [Medical Assistant at Primary Care Plus - Monroe](https://careers.unitedhealthgroup.com/job/monroe/medical-assistant-at-primary-care-plus-monroe/34088/104684921616) | Monroe, Louisiana | $16 to $29/hour | 2026-12-17 |  |
-| UnitedHealth Group | [Associate Patient Care Coordinator, Supporting ProHealth Care WI](https://careers.unitedhealthgroup.com/job/mukwonago/associate-patient-care-coordinator-supporting-prohealth-care-wi/34088/104680273232) | Mukwonago, Wisconsin | $16.15 to $28.80/hour | 2026-12-17 |  |
-| UnitedHealth Group | [Part-Time Associate Patient Care Coordinator, Supporting ProHealth Care WI](https://careers.unitedhealthgroup.com/job/mukwonago/part-time-associate-patient-care-coordinator-supporting-prohealth-care-wi/34088/104680273376) | Mukwonago, Wisconsin | $16 to $29/hour | 2026-12-17 |  |
-| UnitedHealth Group | [Outpatient Network Contractor - Remote](https://careers.unitedhealthgroup.com/job/overland-park/outpatient-network-contractor-remote/34088/104684921856) | Overland Park, Kansas (remote) | $60,200 to $107,400 | 2026-12-17 |  |
-| UnitedHealth Group | [Medical Social Worker](https://careers.unitedhealthgroup.com/job/port-orange/medical-social-worker/34088/104684920880) | Port Orange, Florida | $28.75 to $43.10/hour | 2026-12-17 |  |
-| UnitedHealth Group | [LPN](https://careers.unitedhealthgroup.com/job/redding/lpn/34088/104693360096) | Redding, California | $25.30 to $38/hour | 2026-12-17 |  |
-| UnitedHealth Group | [Hospice Nurse Practitioner Per Diem](https://careers.unitedhealthgroup.com/job/roanoke/hospice-nurse-practitioner-per-diem/34088/104684921504) | Roanoke, Virginia | $46 to $69/hour | 2026-12-17 |  |
-| UnitedHealth Group | [LPN Per Diem - St. Martinville](https://careers.unitedhealthgroup.com/job/saint-martinville/lpn-per-diem-st-martinville/34088/104688899200) | Saint Martinville, Louisiana | $22.90 to $34.35/hour | 2026-12-17 |  |
-| UnitedHealth Group | [Occupational Therapist Vidalia GA PT](https://careers.unitedhealthgroup.com/job/vidalia/occupational-therapist-vidalia-ga-pt/34088/104680273120) | Vidalia, Georgia | $70,244 to $105,366 | 2026-12-17 |  |
-| UnitedHealth Group | [Associate Patient Care Coordinator, Supporting ProHealth Care WI](https://careers.unitedhealthgroup.com/job/waukesha/associate-patient-care-coordinator-supporting-prohealth-care-wi/34088/104693359904) | Waukesha, Wisconsin | $16 to $29/hour | 2026-12-17 |  |
-| UnitedHealth Group | [Department Support Specialist I - Kelsey Seybold Clinic - Bay Area Campus](https://careers.unitedhealthgroup.com/job/webster/department-support-specialist-i-kelsey-seybold-clinic-bay-area-campus/34088/104693359872) | Webster, Texas | $18 to $32/hour | 2026-12-17 |  |
-| Upstream Rehabilitation | [Medical Records Associate](https://yourfuture.urpt.com/job/5328746007/?gh_jid=5328746007) | Birmingham, AL |  | 2026-12-17 |  |
-| UT Southwestern | [RN Cardiac ICU, FT Nights 10K Bonus](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=260000IB&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-12-17 |  |
-| UTMB Health | [Patient Care Technician I (PCT) - Emergency Room - Clear Lake Campus (Days)](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2607576&lang=en) | United States-Texas-League City |  | 2026-12-17 |  |
-| UTMB Health | [Patient Services Specialist I - Star Squad: Ambulatory Float Pool (Travel Required)](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2607586&lang=en) | United States-Texas-Webster |  | 2026-12-17 |  |
-| UTMB Health | [Correctional Clinical Associate (CCA) - Ellis Unit](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2607534&lang=en) | United States-Texas-Huntsville |  | 2026-12-17 | clearance |
-| Veterinary Emergency Group (VEG) | [Emergency Credentialed Veterinary Technician - Folsom, CA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6292474004?gh_jid=6292474004) | Folsom, California, United States | $27 to $56/hour | 2026-12-17 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Veterinarian - Asheville, NC](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6293823004?gh_jid=6293823004) | Asheville, North Carolina, United States |  | 2026-12-17 |  |
-| Veterinary Emergency Group (VEG) | [Veterinary Nursing Trainer - Arrowhead, AZ](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6254939004?gh_jid=6254939004) | Glendale, Arizona, United States |  | 2026-12-17 |  |
-| Veterinary Practice Partners | [Veterinary Technician](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8989281002?gh_jid=8989281002) | Parkland, FL | $21 to $24/hour | 2026-12-17 |  |
-| WelbeHealth | [Caregiver](https://job-boards.greenhouse.io/welbehealth/jobs/8954198002) | La Quinta, CA, USA | $22 to $25/hour | 2026-12-17 |  |
-| WelbeHealth | [Caregiver](https://job-boards.greenhouse.io/welbehealth/jobs/8985954002) | North Hollywood, CA, USA | $22 to $25/hour | 2026-12-17 |  |
-| Western Veterinary Partners | [Veterinary Receptionist / Client Service Representative](https://job-boards.greenhouse.io/westernveterinarypartnersllc/jobs/4537893009) | Little River, SC | $16 to $20/hour | 2026-12-17 |  |
-| Western Veterinary Partners | [Veterinary Receptionist / Client Service Representative](https://job-boards.greenhouse.io/westernveterinarypartnersllc/jobs/4555996009) | Round Rock, TX | $20 to $25/hour | 2026-12-17 |  |

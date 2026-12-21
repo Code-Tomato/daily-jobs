@@ -1,11 +1,13 @@
 # New grad and entry level: Design and creative
 
-183 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
+184 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Clera | [Founding Product Designer](https://jobs.ashbyhq.com/Clera/03def4aa-9b6e-4705-9d32-2d496e34e4c2) | San Francisco | $150,000 to $250,000 | 2026-12-21 | visa sponsorship possible |
+| OHM Advisors | [Plumbing Designer](https://apply.workable.com/j/0B3BB93685) | St. Petersburg, Florida, United States |  | 2026-12-21 |  |
 | 5WPR | [Junior Graphic Designer](https://job-boards.greenhouse.io/5wpr/jobs/5514972008) | Tampa, FL | $55,000 to $60,000 | 2026-12-19 |  |
 | Farmers District 40 | [Agent in Training](https://jobs.ashbyhq.com/farmersd40/5a90fdd0-5cbc-4ebf-9e2a-cb18db6c8eda) | Ben Smith Agency - Culver City |  | 2026-12-19 |  |
 | Saronic | [Junior Interior Designer](https://jobs.ashbyhq.com/saronic/252a61a3-4ae4-418f-82a8-d951cefc2c19) | Austin, TX |  | 2026-12-19 | defense-linked, US citizens/persons only |
@@ -89,7 +91,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Panasonic North America | [Technician I Visual Inspection, Rotating Days / C-Shift / 7AM-7PM](https://careers.na.panasonic.com/careers-home/jobs/51991) | Sparks, Nevada |  | 2026-11-11 |  |
 | AccuWeather | [Weather Graphics Production Artist](https://job-boards.greenhouse.io/accuweather/jobs/8367396) | State College, PA |  | 2026-11-10 | FY2026 H-1B LCAs (1) |
 | Online Labels Group | [Flexographic Press Operator](https://online-labels.breezy.hr/p/0a3c014235e6-flexographic-press-operator) | 12177 28th Street N St. Petersburg, FL |  | 2026-11-07 |  |
-| OHM Advisors | [Plumbing Designer](https://apply.workable.com/j/879A49B21C) | St. Petersburg, Florida, United States |  | 2026-11-07 |  |
 | RTM Business Group | [Junior Producer](https://apply.workable.com/j/C95C318714) | Georgia, United States (hybrid) | $50,000 to $70,000 | 2026-11-07 |  |
 | ConsumerAffairs | [Video Producer](https://apply.workable.com/j/45BACC36FD) | Tulsa, Oklahoma, United States |  | 2026-11-06 |  |
 | Airrack | [Junior Producer](https://apply.workable.com/j/BE04CD0080) | Los Angeles, California, United States |  | 2026-11-06 |  |

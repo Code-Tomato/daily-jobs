@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: Hardware, chips and embedded
 
-370 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
+371 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Symbotic | [Robotics Controls Engineer](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807) | USA Wilmington, MA - HQ | $93,000 to $136,400 | 2026-12-21 | FY2026 H-1B LCAs (63) |
 | Alarm.com | [Device Engineer I](https://job-boards.greenhouse.io/alarmcom/jobs/8967389002) | Tysons, Virginia | $80,000 to $100,000 | 2026-12-19 | FY2026 H-1B LCAs (8) |
 | Apex Clean Energy | [Electrical Engineering Summer Associate](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167965517-electrical-engineering-summer-associate) · Summer | Charlottesville, VA, us | $19 to $29/hour | 2026-12-19 | FY2026 H-1B LCAs (4) |
 | BAYADA Home Health Care | [DSP - Special Needs Caregiver](https://jobs.bayada.com/en/jobs?gh_jid=8992657002) | Greensboro, NC 27401 / 36.070605863 / -79.771377554 | $16 to $16.50/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |

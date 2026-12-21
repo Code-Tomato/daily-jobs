@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Finance, accounting and banking
 
-463 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
+461 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -408,7 +408,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Danaher | [FP&A Intern](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Brea-California-United-States/FP-A-Intern_R1316429) | Brea, California, United States | $28/hour | 2026-10-20 | FY2026 H-1B LCAs (1) |
 | Danaher | [2027 Summer Tax Intern, Corporate Tax](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Orange-Village-Ohio-United-States/XMLNAME-2027-Summer-Tax-Intern--Corporate-Tax_R1319197) · Summer 2027 | Orange Village, Ohio, United States | $28/hour | 2026-10-20 | FY2026 H-1B LCAs (1) |
 | Point72 | [2028 Point72 Academy Investment Analyst Summer Internship Program - US](https://boards.greenhouse.io/point72/jobs/8876354002?gh_jid=8876354002) · Summer | United States | $120,000 to $140,000 | 2026-10-20 | FY2026 H-1B LCAs (80) |
-| Intuit | [Summer 2027: MBA Marketing Intern, Out-Market Investment Diagnostic (NTTF)](https://jobs.intuit.com/job/mountain-view/summer-2027-mba-marketing-intern-out-market-investment-diagnostic-nttf/27595/101999313376) · Summer 2027 | Mountain View, California | $29.50 to $56.50/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
 | Deloitte | [Tax - Tax Intern - San Juan Accounting - Winter 2027](https://apply.deloitte.com/en_US/careers/JobDetail/Tax-Tax-Intern-San-Juan-Accounting-Winter-2027/371528) · Winter 2027 | San Juan, Puerto Rico, United States | $25 to $48/hour | 2026-10-20 | FY2026 H-1B LCAs (8) |
 | Republic Services | [Financial Analyst Financial Accounting](https://jobs.republicservices.com/us/en/job/R-186665) | Phoenix, Arizona, United States of America (hybrid) |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Deloitte | [Tax - Tax Intern - Japanese Services Group - Summer 2027, Winter 2028](https://apply.deloitte.com/en_US/careers/JobDetail/Tax-Tax-Intern-Japanese-Services-Group-Summer-2027-Winter-2028/371100) · Summer 2027 | Atlanta, Georgia, United States; Chicago, Illinois, United States; Dal | $25 to $48/hour | 2026-10-20 | FY2026 H-1B LCAs (8) |
@@ -425,7 +424,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735518005) · Summer 2027 | Washington, District of Columbia, United States | $1,850/week | 2026-10-20 | FY2026 H-1B LCAs (18) |
 | The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735792005) · Summer 2027 | Washington, District of Columbia, United States | $1,850/week | 2026-10-20 | FY2026 H-1B LCAs (18) |
 | Base Power | [Accounting Intern](https://jobs.ashbyhq.com/base-power/1b275bc7-7ea3-49f2-a41a-209431458d36) | Austin, TX |  | 2026-10-20 | FY2026 H-1B LCAs (12) |
-| Intuit | [Summer 2027: MBA Finance Strategy Intern](https://jobs.intuit.com/job/mountain-view/summer-2027-mba-finance-strategy-intern/27595/101319972336) · Summer 2027 | Mountain View, California | $37.50 to $68/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
 | Base Power | [Finance & Business Operations, MBA Intern](https://jobs.ashbyhq.com/base-power/35b85c17-d6bc-4645-83f0-782049febce7) | Austin, TX |  | 2026-10-20 | FY2026 H-1B LCAs (12) |
 | Five Rings | [Summer 2027 - Trading Operations Engineer Intern](https://job-boards.greenhouse.io/fiveringsllc/jobs/5420708008) · Summer 2027 | New York | $300,000 | 2026-10-20 | FY2026 H-1B LCAs (8) |
 | Five Rings | [Recent Graduate - Trading Assistant (NYC)](https://job-boards.greenhouse.io/fiveringsllc/jobs/5414190008) | New York |  | 2026-10-20 | FY2026 H-1B LCAs (8) |

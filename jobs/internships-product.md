@@ -1,11 +1,13 @@
 # Internships and co-ops: Product, program and project management
 
-246 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
+247 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| George J. Igel & Co., Inc. | [Project Intern - Portsmouth, OH](https://igelco.bamboohr.com/careers/127) | Portsmouth, Ohio, United States |  | 2026-12-21 |  |
+| George J. Igel & Co., Inc. | [Project Intern](https://igelco.bamboohr.com/careers/110) | Columbus, Ohio, United States |  | 2026-12-21 |  |
 | Microsoft | [Program Manager, Intern Skilling & Mentorship](https://apply.careers.microsoft.com/careers/job/1970393557114733) | Redmond, WA, US | $97,600 to $206,400 | 2026-12-20 | FY2026 H-1B LCAs (6,067) |
 | Apex Clean Energy | [Project Management Summer Associate](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167965289-project-management-summer-associate) · Summer | Charlottesville, VA, us | $19 to $29/hour | 2026-12-19 | FY2026 H-1B LCAs (4) |
 | OpusClip | [Product Manager Intern](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939) | Mountain View |  | 2026-12-19 | FY2026 H-1B LCAs (10) |
@@ -203,7 +205,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Rivian | [Business and Administrative Intern - Strategy Analyst, CCO Strategy and Program Management](https://careers.rivian.com/careers-home/jobs/34239) · Summer 2027 | Palo Alto, California |  | 2026-10-20 |  |
 | DocuSign | [Program Manager Intern](https://careers.docusign.com/careers-home/jobs/30507) | Seattle, Washington | $28 to $33/hour | 2026-10-20 | excludes CPT / OPT, no visa sponsorship |
 | Oceaneering | [Project Management Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11635) | Houston, TX, United States |  | 2026-10-20 |  |
-| Bosch | [Project Management Intern](https://jobs.smartrecruiters.com/BoschGroup/744000153203866-project-management-intern) | Plymouth, MI, us |  | 2026-10-20 |  |
 | Bedrock Robotics | [2027 Internship Product Intern](https://jobs.ashbyhq.com/bedrock-robotics/e199e72a-0361-40dc-8fd3-e02e534af85a) | San Francisco, CA |  | 2026-10-20 | FY2026 H-1B LCAs (3) |
 | BNY | [2027 BNY Summer Internship Program - Product Management (Pittsburgh, PA)](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/82782) · Summer | Pittsburgh, PA, United States |  | 2026-10-20 | no visa sponsorship |
 | BNY | [2027 BNY Summer Internship Program - Product Management (Lake Mary, FL)](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/82784) · Summer | Lake Mary, FL, United States |  | 2026-10-20 | no visa sponsorship |
@@ -214,7 +215,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Rivian | [Technical Program Management Intern - Program Validation (Spring 2027 Co-Op)](https://careers.rivian.com/careers-home/jobs/33671) · Spring 2027 | Irvine, California | $26 to $45/hour | 2026-10-20 | no visa sponsorship |
 | Waymo | [2027 Summer Intern, MBA, Salesforce Product Owner](https://careers.withwaymo.com/jobs?gh_jid=8198582) · Summer 2027 | Los Angeles, California, United States | $50/hour | 2026-10-20 |  |
 | Intuit | [Summer 2027 Product Manager Intern](https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632) · Summer 2027 | Mountain View, California | $44.50 to $74/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
-| Intuit | [Summer 2027: Technical Program Manager (TPM) Intern](https://jobs.intuit.com/job/mountain-view/summer-2027-technical-program-manager-tpm-intern/27595/100620927664) · Summer 2027 | Mountain View, California | $40.50 to $74.42/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
+| Intuit | [Summer 2027: Technical Program Manager (TPM) Intern](https://jobs.intuit.com/job/mountain-view/summer-2027-technical-program-manager-tpm-intern/27595/100620927664) · Summer 2027 | Mountain View, California | $46.50 to $74.50/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
 | Kinder Morgan | [2027 BOLT Intern – Engineering (OSG)](https://careers.kindermorgan.com/careers-home/jobs/6178) | HOUSTON, Texas |  | 2026-10-20 | FY2026 H-1B LCAs (5) |
 | Navy Federal Credit Union | [Summer Associate Internship (Fraud Associate Project Manager)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/32311) · Summer | Pensacola, FL, United States |  | 2026-10-20 | FY2026 H-1B LCAs (120) |
 | Navy Federal Credit Union | [Summer Associate Internship (Project Management)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/32366) · Summer | Vienna, VA, United States |  | 2026-10-20 | FY2026 H-1B LCAs (120) |

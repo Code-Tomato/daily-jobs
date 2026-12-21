@@ -1,11 +1,14 @@
 # Early careers at employers with H-1B filing history: Healthcare
 
-3,127 open, newest first (by the date the scraper first saw them), updated 2026-12-20. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,128 open, newest first (by the date the scraper first saw them), updated 2026-12-21. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Northwestern Memorial Healthcare | [Mammography Technologist, Mammography, Full-Time, Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000168161919-mammography-technologist-mammography-full-time-days) | Chicago, IL, us |  | 2026-12-21 | FY2026 H-1B LCAs (69) |
+| Texas Children's Hospital | [Pathology Patient Care Technician - Part Time](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429479) | Katy, TX, United States |  | 2026-12-21 | FY2026 H-1B LCAs (15) |
+| Texas Health Resources | [Registered Nurse (RN) – Medical Surgical (Telemetry) Full-Time Days](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012330&lang=en) | Plano |  | 2026-12-21 | FY2026 H-1B LCAs (6) |
 | Baylor Scott & White Health | [Patient Care Tech HUC](https://jobs.bswhealth.com/us/en/job/26023109) | Frisco, Texas, United States |  | 2026-12-20 | FY2026 H-1B LCAs (13) |
 | Christus Health | [Nurse Extern II - Nursing Internship](https://careers.christushealth.org/opportunity/nurse-extern-ii-nursing-internship-413903) | New Braunfels, TX, US |  | 2026-12-19 | FY2026 H-1B LCAs (40) |
 | Christus Health | [Registered Nurse - ICU Neurology](https://careers.christushealth.org/opportunity/registered-nurse-icu-neurology-413680) | San Antonio, TX, US |  | 2026-12-19 | FY2026 H-1B LCAs (40) |
@@ -753,6 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BAYADA Home Health Care | [Caregiver - HHA / CNA](https://jobs.bayada.com/en/jobs?gh_jid=8976867002) | Tampa, FL 33626 / 28.060522034 / -82.611759596 | $17 to $19/hour | 2026-12-09 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Certified Nursing Assistant (CNA) Home Care](https://jobs.bayada.com/en/jobs?gh_jid=8976864002) | Temple Terrace, FL 33637 / 28.044703262 / -82.364346051 | $17 to $19/hour | 2026-12-09 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Certified Nursing Assistant (CNA)/Home Health Aide (HHA) - Pediatrics](https://jobs.bayada.com/en/jobs?gh_jid=8977264002) | Brookville, PA 15825 / 41.1615508 / -79.0693429 |  | 2026-12-09 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Certified Nursing Assistant (CNA)/Home Health Aide (HHA) - Pediatrics](https://jobs.bayada.com/en/jobs?gh_jid=8977238002) | Saint Marys, PA 15857 / 41.428703395 / -78.550679727 |  | 2026-12-09 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Certified Nursing Assistant (CNA)/Home Health Aide (HHA) - Pediatrics](https://jobs.bayada.com/en/jobs?gh_jid=8977186002) | Indiana, PA 15701 / 40.622348628 / -79.162165964 |  | 2026-12-09 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [CNA / HHA – In-Home Caregiver](https://jobs.bayada.com/en/jobs?gh_jid=8961028002) | St Petersburg, FL 33702 / 27.844857245 / -82.644721936 | $17 to $19/hour | 2026-12-09 | FY2026 H-1B LCAs (1) |

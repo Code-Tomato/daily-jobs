@@ -1,11 +1,13 @@
 # Internships and co-ops: Data, ML and AI
 
-1,377 open, newest first (by the date the scraper first saw them), updated 2026-12-20. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,365 open, newest first (by the date the scraper first saw them), updated 2026-12-21. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Motional | [2027 Research Engineering Intern – PhD – Behaviors](https://motional.com/open-positions/?gh_jid=8238532003#/8238532003) | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United |  | 2026-12-21 |  |
+| DUIT | [AI Learning Apprentice](https://dstaffing.bamboohr.com/careers/258) | Baltimore, Maryland, United States |  | 2026-12-21 | clearance |
 | Jack Henry | [HR Business Technology & AI Innovation Intern (Summer 2027)](https://careers.jackhenry.com/job/louisville/hr-business-technology-and-ai-innovation-intern-summer-2027/42859/104823578112) · Summer 2027 | Louisville, Kentucky |  | 2026-12-20 |  |
 | Microsoft | [Research Intern - AI Systems Architecture & Codesign](https://apply.careers.microsoft.com/careers/job/1970393557140508) | Mountain View, CA, US; Redmond, WA, US | $6,810 to $14,610/month | 2026-12-20 | FY2026 H-1B LCAs (6,067) |
 | Microsoft | [Research Intern - Efficient AI](https://apply.careers.microsoft.com/careers/job/1970393557139312) | Redmond, WA, US | $6,810 to $14,610/month | 2026-12-20 | FY2026 H-1B LCAs (6,067) |
@@ -298,7 +300,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Wabtec | [Spring 2027 3D Modeling/Drafting Co-op](https://jobs.smartrecruiters.com/Wabtec/3743990017190056-spring-2027-3d-modeling-drafting-co-op) · Spring 2027 | Erie, PA, us | $15 to $20/hour | 2026-12-03 |  |
 | ByteDance | [AI Storage Research Intern (Infrastructure Storage) - 2027 Start (PhD)](https://joinbytedance.com/search/7714139467847010565) | San Jose, California, United States of America |  | 2026-12-03 | FY2026 H-1B LCAs (660) |
 | DocuSign | [Sales Compensation Intern - Business Process Agentification & Reporting Analytics](https://careers.docusign.com/careers-home/jobs/33070) | San Francisco, California | $22 to $28/hour | 2026-12-02 | excludes CPT / OPT, no visa sponsorship |
-| Intuitive Surgical | [Data Science & Analytics Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000164668224-data-science-analytics-engineering-intern) | Sunnyvale, CA, us |  | 2026-12-02 | FY2026 H-1B LCAs (19) |
 | Microsoft | [Research Intern - AI-Assisted Hardware Design and Security](https://apply.careers.microsoft.com/careers/job/1970393557113289) | Redmond, WA, US | $5,690 to $14,610/month | 2026-12-02 | FY2026 H-1B LCAs (6,067) |
 | Symbotic | [Intern- Robot Perception](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robot-Perception_R7964) | USA Wilmington, MA - HQ | $32 to $44/hour | 2026-12-02 | FY2026 H-1B LCAs (63) |
 | Teradyne | [AI Engineering Intern, Spring 2027, (Teradyne, North Reading, MA)](https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1455140800/) · Spring 2027 | North Reading, MA, US | $25.50 to $47/hour | 2026-12-02 | FY2026 H-1B LCAs (54), no visa sponsorship |
@@ -307,7 +308,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Calico | [Intern, Machine Learning for Medical Imaging and Genetics in Human Cohorts (MS or PhD)](https://www.calicolabs.com/careers/?gh_jid=8967959002) · Fall 2027 | South San Francisco, CA | $45 to $65/hour | 2026-12-02 |  |
 | Calico | [Intern, Machine Learning for Molecule Design (MS or PhD)](https://www.calicolabs.com/careers/?gh_jid=8967962002) · Fall 2027 | South San Francisco, CA | $45 to $65/hour | 2026-12-02 |  |
 | Calico | [Intern, Parkinson's Disease Research (PhD Only)](https://www.calicolabs.com/careers/?gh_jid=8967963002) · Fall 2027 | South San Francisco, CA | $45 to $65/hour | 2026-12-02 |  |
-| Intuitive Surgical | [Product Analytics & Data Science Intern](https://jobs.smartrecruiters.com/Intuitive/744000164650119-product-analytics-data-science-intern) | Sunnyvale, CA, us |  | 2026-12-02 | FY2026 H-1B LCAs (19) |
 | Microsoft | [Data Science: PhD Internship Opportunities - Redmond](https://apply.careers.microsoft.com/careers/job/1970393556982928) | Redmond, WA, US | $6,810 to $14,610/month | 2026-12-02 | FY2026 H-1B LCAs (6,067) |
 | Microsoft | [Research Intern - Mind Gliders](https://apply.careers.microsoft.com/careers/job/1970393557109739) · Summer 2027 | Redmond, WA, US; Cambridge, MA, US | $5,690 to $14,610/month | 2026-12-02 | FY2026 H-1B LCAs (6,067) |
 | Moloco | [Machine Learning Engineer Intern (2027 Summer U.S.)](https://job-boards.greenhouse.io/moloco/jobs/8220103003) · Summer 2027 | Menlo Park, California, United States; Seattle, Washington, United Sta | $111,600 to $171,120 | 2026-12-02 | FY2026 H-1B LCAs (250) |
@@ -331,9 +331,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Visa | [Consulting & Analytics, MBA Intern - Summer 2027](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Atlanta-GA/Consulting---Analytics--MBA-Intern---Summer-2027_REF091143W-1) · Summer 2027 | US - Atlanta, GA | $52/hour | 2026-12-01 |  |
 | BCM One | [AI Automation Intern](https://BCMOne.bamboohr.com/careers/628) | Blue Bell, Pennsylvania, United States (Remote) |  | 2026-12-01 |  |
 | Bosch | [Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools](https://jobs.smartrecruiters.com/BoschGroup/744000164349935-digital-design-intern-ai-automation-summer-2027-diablo-tools) · Summer 2027 | Atlanta, GA, us |  | 2026-12-01 |  |
-| Bosch | [Video Production Intern - AI & Automation - Summer 2027 - Diablo Tools](https://jobs.smartrecruiters.com/BoschGroup/744000164350259-video-production-intern-ai-automation-summer-2027-diablo-tools) · Summer 2027 | Atlanta, GA, us |  | 2026-12-01 |  |
-| Bosch | [Creative Intern - AI + Automation - Summer 2027 - Diablo Tools](https://jobs.smartrecruiters.com/BoschGroup/744000164346496-creative-intern-ai-automation-summer-2027-diablo-tools) · Summer 2027 | Atlanta, GA, us |  | 2026-12-01 |  |
-| Bosch | [Digital Marketing Intern - AI & Automation - Summer 2027 - Diablo Tools](https://jobs.smartrecruiters.com/BoschGroup/744000164341348-digital-marketing-intern-ai-automation-summer-2027-diablo-tools) · Summer 2027 | Atlanta, GA, us |  | 2026-12-01 |  |
 | Capital One | [Current PhD - Data Science Internship - Summer 2027](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Current-PhD---Data-Science-Internship---Summer-2027_R244287-1) · Summer 2027 | McLean, VA |  | 2026-12-01 | no visa sponsorship |
 | Centene | [Data and Analytics Summer 2027 Intern (Undergraduate)](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Data-and-Analytics-Summer-2027-Intern--Undergraduate-_1660515) · Summer 2027 | Remote-MO | $21 to $26/hour | 2026-12-01 | no visa sponsorship |
 | Cisco | [Data Engineer I (Intern) - United States](https://careers.cisco.com/global/en/job/2030131) | Research Triangle Park, North Carolina, United States of America | $44,000 to $185,000 | 2026-12-01 |  |
@@ -341,7 +338,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Coco | [ML Engineer Internship](https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a) | LA |  | 2026-12-01 |  |
 | Datadog | [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916) | New York, New York, USA | $110,000 to $135,000 | 2026-12-01 | FY2026 H-1B LCAs (75) |
 | GoFundMe | [Data Science Intern, Masters or PHD Summer 2027](https://job-boards.greenhouse.io/gofundme/jobs/8380488) · Summer 2027 | San Francisco, CA (hybrid) | $50/hour | 2026-12-01 |  |
-| Intuitive Surgical | [AI/ML Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000164381059-ai-ml-engineer-intern) · Summer 2027 | Sunnyvale, CA, us |  | 2026-12-01 | FY2026 H-1B LCAs (19) |
 | J Street | [AI & Technology Intern](https://jstreet.bamboohr.com/careers/261) | Washington, District of Columbia, United States | $19/hour | 2026-12-01 |  |
 | Keysight | [Applied AI Intern – RAG & Agents](https://jobs.keysight.com/careers-home/jobs/58554) | Santa Rosa, California | $27.93 to $37.86/hour | 2026-12-01 | no visa sponsorship |
 | Snorkel AI | [Research Internship — Human AI Systems](https://job-boards.greenhouse.io/snorkelai/jobs/6275141004?gh_jid=6275141004) | San Francisco, CA (Hybrid) | $85/hour | 2026-12-01 | FY2026 H-1B LCAs (26) |
@@ -578,7 +574,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Salesforce | [Summer 2027 Intern - AI Research Incubator](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Foundry-Incubation_JR366655) · Summer 2027 | California - Palo Alto | $54 to $70/hour | 2026-11-11 | FY2026 H-1B LCAs (2,057) |
 | Toyota Research Institute | [Human-Centered AI Research Intern, Causal Reasoning Models (Summer 2027)](https://jobs.lever.co/tri/be41a03c-460e-4ff7-b817-f012aa1c4b37) · Summer 2027 | Los Altos, CA | $40 to $70/hour | 2026-11-11 | FY2026 H-1B LCAs (21) |
 | Walmart Global Tech | [Summer 2027 Corporate Intern: Data Science & Data Analytics – Last Mile Delivery](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--Data-Science---Data-Analytics---Last-Mile-Delivery_R-2690193) · Summer 2027 | Bentonville, AR | $21 to $40/hour | 2026-11-11 |  |
-| Stripe | [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194283) · Summer 2028 | New York, Seattle, South San Francisco HQ |  | 2026-11-11 |  |
 | TikTok | [Machine Learning Engineer Intern (E-Commerce Recommendation Mall) - 2027 Start](https://lifeattiktok.com/search/7706693387932633397) | San Jose, California, United States of America |  | 2026-11-11 | FY2026 H-1B LCAs (409) |
 | Nasdaq | [Technical Research Intern - 2027 Summer Internship](https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/USA---Richmond---Virginia/Technical-Research-Intern---2027-Summer-Internship_R0027292) · Summer 2027 | USA - Richmond - Virginia |  | 2026-11-10 | FY2026 H-1B LCAs (16) |
 | Celonis | [Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern](https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003) · Summer | Raleigh, US, North Carolina (hybrid) |  | 2026-11-10 | FY2026 H-1B LCAs (10), no visa sponsorship |
@@ -621,7 +616,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Pinterest | [UX Quantitative Research Intern (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8140217) | Remote, US; San Francisco, CA, US; Seattle, WA, US; New York, NY, US |  | 2026-11-07 | FY2026 H-1B LCAs (266) |
 | Mistral | [AI Scientist Intern - (Internship, Masters or Phd)](https://jobs.ashbyhq.com/mistral.ai/7c401bbf-ee63-4fcd-a44a-a16b9b787697) | Palo Alto |  | 2026-11-07 |  |
 | TikTok | [Research Engineer Intern (TikTok Generalized Arch-AI for SE) - 2027 Start (PhD)](https://lifeattiktok.com/search/7704981006856145205) | San Jose, California, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
-| Bosch | [Vision‑Language‑Action (VLA) Research Intern](https://jobs.smartrecruiters.com/BoschGroup/744000160212170-vision-language-action-vla-research-intern) | Sunnyvale, CA, us | $60 to $70/hour | 2026-11-06 |  |
 | Match Group | [Data Scientist Intern](https://jobs.lever.co/matchgroup/573621f6-9931-4e39-840a-1d04171be2ff) | San Francisco, California (hybrid) |  | 2026-11-06 |  |
 | Match Group | [Machine Learning Engineer Intern](https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72) | Palo Alto, California (hybrid) |  | 2026-11-06 |  |
 | Rhoda AI | [Optical Sensing Intern - Robot Perception](https://jobs.ashbyhq.com/rhoda-ai/df2aa2a4-ca56-4fa6-b106-89a7fc6a9bb4) | Sunnyvale, CA |  | 2026-11-06 | FY2026 H-1B LCAs (9) |
@@ -756,3 +750,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AXQ Capital | [Quantitative Research Intern (PhD, Summer 2027)](https://job-boards.greenhouse.io/axq/jobs/6181069004) · Summer 2027 | New York | $75/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Skydio | [Autonomy Engineer Intern, Computer Vision / Deep Learning, 2027](https://jobs.ashbyhq.com/skydio/ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9) | San Mateo, California, United States | $47 to $70/hour | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (36) |
 | Hadrian Automation | [Data Science/ Data Engineer Intern](https://jobs.ashbyhq.com/hadrian-automation/f718bcfe-3f5b-4682-a294-697499caf813) · Fall 2026 | Los Angeles, CA | $46.15 to $50.71/hour | 2026-11-04 | US citizens/persons only |
+| Sedaro | [Modeling & Simulation Intern](https://sedarotech.bamboohr.com/careers/94) | Arlington, Virginia, United States |  | 2026-11-04 | US citizens/persons only |
+| Olsson | [Commissioning Student Internship](https://job-boards.greenhouse.io/olsson/jobs/5408599008) · Summer 2027 | Kansas City, MO |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
+| C3 AI | [Data Science - Intern (Summer 2027)](https://c3.ai/job-description/8738918002?gh_jid=8738918002) · Summer 2027 | Redwood City, California, United States | $8,000 to $10,000/month | 2026-11-04 |  |
+| Integra FEC | [(SPRING) Data Analyst Intern](https://job-boards.greenhouse.io/integra/jobs/5406100008) · Spring | Austin, Texas |  | 2026-11-04 | no visa sponsorship |
+| Integra FEC | [(SPRING) Data Scientist Intern - PhD](https://job-boards.greenhouse.io/integra/jobs/5406092008) · Spring | Austin, Texas |  | 2026-11-04 | no visa sponsorship |
+| Integra FEC | [(SUMMER) Data Analyst Intern](https://job-boards.greenhouse.io/integra/jobs/5406109008) · Summer | Austin, Texas |  | 2026-11-04 | no visa sponsorship |

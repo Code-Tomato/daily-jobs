@@ -1,11 +1,21 @@
 # Internships and co-ops: Other
 
-1,534 open, newest first (by the date the scraper first saw them), updated 2026-12-20. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,540 open, newest first (by the date the scraper first saw them), updated 2026-12-21. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| George J. Igel & Co., Inc. | [Safety Intern](https://igelco.bamboohr.com/careers/112) | Columbus, Ohio, United States |  | 2026-12-21 |  |
+| 3R Sustainability | [Sustainability Assurance Intern](https://ats.rippling.com/3rllc/jobs/2d7b1f48-3ca5-4c33-b57d-7dd40e85f82b) · Summer 2027 | Remote (United States) | $30/hour | 2026-12-21 | no visa sponsorship |
+| Kids Count Too | [Intern-BG](https://kct.bamboohr.com/careers/20) | BOWLING GREEN, Ohio, United States |  | 2026-12-21 |  |
+| Kids Count Too | [Intern-CB](https://kct.bamboohr.com/careers/21) | Columbus, Ohio, United States |  | 2026-12-21 |  |
+| Linea Energy | [Renewable Energy Undergraduate Intern - Project Development](https://ats.rippling.com/linea-energy/jobs/bc6f3480-e024-441a-9bec-180f5acc3364) · Spring 2027 | Austin, TX |  | 2026-12-21 |  |
+| Hcgjobs | [LiDAR + BIM Coordination Intern](https://ats.rippling.com/hcgjobs/jobs/5af222c6-4d5c-434a-8aab-70ef0023025f) | Vernon, TX | $30/hour | 2026-12-21 |  |
+| Hcgjobs | [LiDAR + BIM Coordination Intern](https://ats.rippling.com/hcgjobs/jobs/5b902e03-531f-49df-aa20-9300cc1ec591) | McCarran, NV | $30/hour | 2026-12-21 |  |
+| Linea Energy | [GIS Intern](https://ats.rippling.com/linea-energy/jobs/1247c5f0-eedf-4f15-9f81-065445d89d01) · Fall 2026 | Austin, TX |  | 2026-12-21 |  |
+| Pala Band of Mission Indians | [GIS Intern l (Unpaid)](https://palatribe.bamboohr.com/careers/115) | Pala, California, United States |  | 2026-12-21 |  |
+| Pala Band of Mission Indians | [GIS Intern ll (Unpaid)](https://palatribe.bamboohr.com/careers/116) | Pala, California, United States |  | 2026-12-21 |  |
 | T-Mobile | [Summer 2027 CSOC Internship](https://careers.t-mobile.com/summer-2027-csoc-internship/job/A29F584451D61086A37D5F6949C526FB) · Summer 2027 | Bellevue, WA, US; Overland Park, KS, US; Frisco, TX, US | $27 to $50/hour | 2026-12-20 |  |
 | Middlebury College | [Knoll Intern (Spring 2027 900822)](https://apply.workable.com/j/DB6EE4F1EF) · Spring 2027 | Middlebury, Vermont, United States | $15.90/hour | 2026-12-20 | US citizens/persons only |
 | A.N. Publishing | [Entertainment Journalist (Internship)](https://jobs.smartrecruiters.com/ANPublishing1/744000167977789-entertainment-journalist-internship-) | Los Angeles, CA, us |  | 2026-12-19 |  |
@@ -746,13 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Unbound Now | [Youth Prevention Internship-North Texas](https://unboundnow.bamboohr.com/careers/144) | Fort Worth, Texas, United States |  | 2026-11-05 |  |
 | Thea Energy | [Physics Intern - Spring/Summer 2027](https://jobs.lever.co/thea.energy/a2396f89-49c9-4ff4-adc5-37b91e227df5) · Summer 2027 | Kearny, NJ | $18 to $30/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | Reply | [Social Network Intern](https://jobs.lever.co/reply/7bb0afb0-cea1-4e7a-b51e-1c529f37d843) | Chicago, Illinois | $17.05/hour | 2026-11-05 |  |
-| Crop Quest | [Agronomy Intern - General Consideration](https://cropquest.bamboohr.com/careers/167) | Dodge City, Kansas, United States |  | 2026-11-05 | no visa sponsorship |
-| Third City Christian Church | [Summer Internship](https://thirdcitychristianchurch.bamboohr.com/careers/31) · Summer 2027 | Grand Island, Nebraska, United States |  | 2026-11-05 |  |
-| Martin Concrete | [Intern](https://martinconcrete.bamboohr.com/careers/206) | Kennesaw, Georgia, United States |  | 2026-11-05 |  |
-| Ascension Recovery Services | [Internship](https://ascensionrecovery.bamboohr.com/careers/905) | Remote |  | 2026-11-05 |  |
-| Vital Chemicals USA LLC | [NPI Project Intern](https://vitalchemicalsusa.bamboohr.com/careers/188) | Bowling Green, Ohio, United States |  | 2026-11-05 | FY2026 H-1B LCAs (1) |
-| Dreamgolf | [Agronomy Internship at Sand Valley](https://jobs.lever.co/dreamgolf/07493547-74d6-4f1d-8eba-9a9d5043c4f2) | Nekoosa, WI |  | 2026-11-05 |  |
-| Adjective & Co. | [General Intern](https://jobs.smartrecruiters.com/AdjectiveCo/744000136556430-general-intern) | Jacksonville Beach, FL, us |  | 2026-11-05 |  |
-| Rushton | [2027 Spring Assurance Internship](https://rushton.bamboohr.com/careers/89) · Spring 2027 | Gainesville, Georgia, United States |  | 2026-11-05 |  |
-| Linc | [College Internship 2026/2027](https://linc.bamboohr.com/careers/41) · Fall 2026 | Ohio, United States (Remote) |  | 2026-11-05 |  |
-| Jim Myers and Sons, Inc. | [Part Time Internship](https://jmsequipment.bamboohr.com/careers/143) | Charlotte, North Carolina, United States |  | 2026-11-05 |  |

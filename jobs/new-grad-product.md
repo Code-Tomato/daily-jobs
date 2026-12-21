@@ -1,11 +1,15 @@
 # New grad and entry level: Product, program and project management
 
-266 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
+269 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Google | [Program Manager I, Supply Chain, Data Centers](https://www.google.com/about/careers/applications/jobs/results/130261656495104710) | Sunnyvale, CA, USA | $108,000 to $153,000 | 2026-12-21 | FY2026 H-1B LCAs (8,870) |
+| ION Group | [Product Management Analyst, 2027 Leadership Development Program, Uniondale](https://jobs.lever.co/ion/47f3dd5c-a704-4682-a65e-db6454d02836) · Winter 2026 | Uniondale, New York |  | 2026-12-21 |  |
+| The Old Dominion Group | [Assistant Project Manager](https://olddominiongroup.bamboohr.com/careers/340) | Midlothian, Virginia, United States |  | 2026-12-21 |  |
+| Auberge Collection | [Project Manager](https://jobs.smartrecruiters.com/AubergeCollection/744000149723360-project-manager) | Waimea, HI, us | $90,000 to $100,000 | 2026-12-21 |  |
 | Appian Corporation | [Product Manager](https://job-boards.greenhouse.io/appian/jobs/8501506) | McLean, Virginia |  | 2026-12-19 | FY2026 H-1B LCAs (22) |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529531-project-manager) | New York City, NY, us |  | 2026-12-18 |  |
 | FieldPulse | [Associate Product Manager](https://ats.rippling.com/fieldpulse/jobs/98527465-4bad-4609-834a-925c32847c42) | Dallas, TX |  | 2026-12-18 |  |
@@ -48,7 +52,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | REXEL | [Project Manager - Wire & Cable](https://jobs.smartrecruiters.com/REXEL1/744000165788739-project-manager-wire-cable) | Richmond, VA, us |  | 2026-12-08 |  |
 | Saronic | [Associate Product Manager](https://jobs.ashbyhq.com/saronic/faedc1a5-99c2-41c8-a7ce-8329084b0224) | Austin, TX |  | 2026-12-07 | defense-linked, US citizens/persons only |
 | Bertelsmann | [Supply Chain Project Manager Trainee](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000165318804-supply-chain-project-manager-trainee) | Memphis, Tennessee (TN), us |  | 2026-12-05 | FY2026 H-1B LCAs (1) |
-| Bosch | [Associate Product Manager](https://jobs.smartrecruiters.com/BoschGroup/744000165328699-associate-product-manager) | Farmington Hills, MI, us |  | 2026-12-05 |  |
 | Eurofins | [Project Management Specialist I](https://jobs.smartrecruiters.com/Eurofins/744000165327749-project-management-specialist-i) | Portage, MI, us |  | 2026-12-05 |  |
 | FourGen Holdings | [Low Voltage Assistant Project Manager](https://fourgen.bamboohr.com/careers/112) | Oak Brook, Illinois, United States |  | 2026-12-05 |  |
 | Hyperproof | [Product Manager II](https://hyperproof.io/job-listings/?gh_jid=4760696005) | United States (remote) | $129,000 to $149,000 | 2026-12-05 |  |

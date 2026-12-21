@@ -1,11 +1,13 @@
 # New grad and entry level: Education
 
-378 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
+379 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Svetness Personal Training | [Chair Yoga Instructor](https://svetness.bamboohr.com/careers/409) | Pittsburgh, Pennsylvania, United States (Remote) |  | 2026-12-21 |  |
+| Country Manor | [Toddler Teacher - Kids Country - Sign on Bonus!](https://countrymanor.bamboohr.com/careers/107) | Sartell, Minnesota, United States |  | 2026-12-21 |  |
 | Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/c29e396a10d7-after-school-educator) | Washington, DC | $20/hour | 2026-12-19 |  |
 | Apollo After School | [Part Time Substitute Educator](https://apollo-after-school.breezy.hr/p/56108caa2116-part-time-substitute-educator) | Somerville, MA | $20/hour | 2026-12-19 |  |
 | Texas Health Resources | [Admissions Specialist PRN – Admitting ER](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013227&lang=en) | Frisco |  | 2026-12-18 | FY2026 H-1B LCAs (6) |
@@ -23,8 +25,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Revolution Prep | [Professional Remote Tutor - SAT/ACT Math & Academics](https://ats.rippling.com/revolution-prep-careers/jobs/fa449d25-d8f8-4e5c-b41f-663402563e0a) | TX (remote) | $25 to $29/hour | 2026-12-17 |  |
 | Texas Tech University | [Academic Advisor - EET and Foundational Engineering](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=930567) | Lubbock, Texas, US | $16.39 to $26.25/hour | 2026-12-17 | FY2026 H-1B LCAs (87) |
 | East Harlem Tutorial Program | [After School Youth Worker (Fall and Spring)](https://job-boards.greenhouse.io/eastharlemtutorialprogram/jobs/8008133) | New York, New York, United States | $17/hour | 2026-12-17 |  |
-| The Arc of the Capital Area | [Substitute Community Program Instructor – Central Texas](https://arcaustin.bamboohr.com/careers/77) | Austin, Texas, United States |  | 2026-12-16 |  |
 | UC San Diego | [Graduate Academic Affairs Advisor - 142450](https://employment.ucsd.edu/graduate-academic-affairs-advisor-142450/job/CF11152A7245DB83697585BECCAAECA1) | San Diego, CA, US | $35 to $37/hour | 2026-12-16 |  |
+| The Arc of the Capital Area | [Substitute Community Program Instructor – Central Texas](https://arcaustin.bamboohr.com/careers/77) | Austin, Texas, United States |  | 2026-12-16 |  |
 | Parallel | [Speech-Language Pathologist – California (26-27 School Year)](https://job-boards.greenhouse.io/parallellearning/jobs/4764768005) | United States | $52 to $66/hour | 2026-12-16 |  |
 | Texas State University | [Academic Advisor I - Science Advising](https://jobs.hr.txstate.edu/postings/59561) | San Marcos, TX |  | 2026-12-16 | FY2026 H-1B LCAs (34) |
 | KIPP | [Elementary Art Teacher](https://jobs.smartrecruiters.com/KIPP/744000167007330-elementary-art-teacher) | Columbus, OH, us |  | 2026-12-15 |  |
@@ -83,7 +85,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223840003) | Southport, North Carolina, United States | $14 to $144/hour | 2026-12-04 | FY2026 H-1B LCAs (1) |
 | Mission Bit | [Workshop Instructor](https://apply.workable.com/j/3F50E47925) | San Francisco, California, United States | $30/hour | 2026-12-04 |  |
 | Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/5d2a009732a3-after-school-educator) | Mendham, NJ | $21/hour | 2026-12-03 |  |
-| Senior Resource Group, LLC | [Fitness Instructor - The Village at Sherman Oaks](https://jobs.smartrecruiters.com/SeniorResourceGroupLLC/744000164867530-fitness-instructor-the-village-at-sherman-oaks) | Los Angeles, CA, us |  | 2026-12-03 |  |
 | Magical Beginnings | [Preschool Teacher- PAID WINTER BREAK](https://jobs.lever.co/magicalbeginningslc/77848195-778b-4d55-9630-84ce1421fedc) | Kingston, MA |  | 2026-12-03 |  |
 | The Arc of the Capital Area | [Part Time Substitute Program Instructor](https://arcaustin.bamboohr.com/careers/72) | Austin, Texas, United States | $18.75 to $20.50/hour | 2026-12-01 |  |
 | Capitol Language Services | [After-School Dance Instructor](https://capitollanguageservices.bamboohr.com/careers/71) | Washington, District of Columbia, United States | $85/hour | 2026-12-01 |  |

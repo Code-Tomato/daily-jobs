@@ -1,11 +1,12 @@
 # Internships and co-ops: Science and research
 
-142 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
+143 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| HPE | [HPE Labs - Quantum Computing Research Associate Intern](https://careers.hpe.com/us/en/job/1218730/HPE-Labs-Quantum-Computing-Research-Associate-Intern) | Milpitas, California, United States of America | $90,002 to $193,752 | 2026-12-21 |  |
 | Intuitive Surgical | [Medical Device Biological Safety, Sterilization and Reprocessing Intern](https://jobs.smartrecruiters.com/Intuitive/744000167741019-medical-device-biological-safety-sterilization-and-reprocessing-intern) | Sunnyvale, CA, us |  | 2026-12-18 | FY2026 H-1B LCAs (19) |
 | AbbVie | [2027 Biologics Analytical Research & Development Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017490836-2027-biologics-analytical-research-development-intern) | North Chicago, IL, us |  | 2026-12-17 | FY2026 H-1B LCAs (178) |
 | Pacific Northwest National Laboratory | [PhD Intern - Quantum Computing](https://careers.pnnl.gov/careers-home/jobs/16190) | United States; Richland, Washington; Seattle, Washington (remote) | $24.04 to $36.06/hour | 2026-12-17 | US citizens/persons only, clearance |

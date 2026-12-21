@@ -1,11 +1,16 @@
 # Internships and co-ops: Sales, marketing and communications
 
-1,049 open, newest first (by the date the scraper first saw them), updated 2026-12-20. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,050 open, newest first (by the date the scraper first saw them), updated 2026-12-21. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Cypherpunk | [Content Production Intern](https://jobs.ashbyhq.com/cypherpunk/4a05ac3a-285a-4f46-9283-04b358bac824) · Summer 2027 | New York City |  | 2026-12-21 |  |
+| Wondercide | [NPD Marketing Intern](https://wondercide.bamboohr.com/careers/109) · Summer 2027 | Round Rock, Texas, United States | $20 to $22/hour | 2026-12-21 |  |
+| Wynn Resorts | [Nightlife/Daylife Apprentice Bartender/Marketing Model - 2027 Season](https://jobs.smartrecruiters.com/WynnResorts/744000163104999-nightlife-daylife-apprentice-bartender-marketing-model-2027-season) | Las Vegas, NV, us |  | 2026-12-21 |  |
+| Ceisler Media Issue Advocacy | [Ceisler Media Communications Intern](https://ats.rippling.com/ceisler-media-issue-advocacy/jobs/39dc41ff-fdb1-4b24-a1b5-258c9c428247) | Philadelphia, PA | $15/hour | 2026-12-21 |  |
+| DUIT | [Skillbridge Proposal Writer Internship](https://dstaffing.bamboohr.com/careers/165) | Baltimore, Maryland, United States |  | 2026-12-21 |  |
 | Intuitive Surgical | [Brand and Creative Studio Editor Intern](https://jobs.smartrecruiters.com/Intuitive/744000168004689-brand-and-creative-studio-editor-intern) | Sunnyvale, CA, us |  | 2026-12-20 | FY2026 H-1B LCAs (19) |
 | Advertise Purple | [Content Partnership Intern](https://advertisepurple.bamboohr.com/careers/130) | Santa Monica, California, United States (Remote) |  | 2026-12-19 |  |
 | AG Consulting Partners, Inc. | [Marketing & Social Media Intern](https://apply.workable.com/j/57ADE989D4) | Redmond, Washington, United States |  | 2026-12-19 |  |
@@ -165,7 +170,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Ambiq | [Marketing Summer Intern](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469896009) · Summer | Austin, Texas, United States |  | 2026-12-09 |  |
 | Askari Defense, Inc. | [Branding/Marketing Intern](https://ats.rippling.com/askaridefense/jobs/66fe8162-6948-459a-9b57-1ec0f23491dd) | Atlanta, GA |  | 2026-12-09 | FY2026 H-1B LCAs (1), US citizens/persons only |
 | Attain Sports | [Merchandise Intern, Chesapeake Baysox](https://job-boards.greenhouse.io/attainsports/jobs/5505077008) | Bowie, MD |  | 2026-12-09 |  |
-| Bosch | [Technical Marketing Intern - NPD - Summer 2027 - Diablo Tools](https://jobs.smartrecruiters.com/BoschGroup/744000166045809-technical-marketing-intern-npd-summer-2027-diablo-tools) · Summer 2027 | Atlanta, GA, us |  | 2026-12-09 |  |
 | Create Music Group | [Music Marketing Intern, Fanpages - Spring 2027](https://ats.rippling.com/flighthouse/jobs/fffb4d2b-6243-4081-bfa7-f17d7deba799) · Spring 2027 | Los Angeles, CA |  | 2026-12-09 | FY2026 H-1B LCAs (4) |
 | Fussball Club Cincinnati LLC (“FC Cincinnati”) | [Partnerships Game Day Activation Intern](https://job-boards.greenhouse.io/fccincinnati/jobs/8228469003) | Cincinnati, OH |  | 2026-12-09 |  |
 | Hearst | [News Intern](https://job-boards.greenhouse.io/hearst/jobs/4512590009) | Needham, MA, United States | $20/hour | 2026-12-09 |  |
@@ -219,7 +223,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | PowerLines | [Communications Intern](https://apply.workable.com/j/5B2DFD4112) | United States (remote) | $25/hour | 2026-12-04 |  |
 | Supporting Strategies | [Client Enablement Intern](https://job-boards.greenhouse.io/supportingstrategies1/jobs/4669193006) | United States |  | 2026-12-04 |  |
 | HTO EMP LLC | [Marketing Intern](https://HTOemp.bamboohr.com/careers/219) · Winter 2026 | Fort Worth, Texas, United States |  | 2026-12-04 |  |
-| MetLife | [Group Benefits Sales Intern - Chicago, IL](https://www.metlifecareers.com/en_US/ml/JobDetail/Group-Benefits-Sales-Intern-Chicago-IL/20628) | Chicago, United States |  | 2026-12-04 |  |
 | TikTok | [Creator Marketing Project Intern (TikTok Shop - US Operation) - 2027 Start](https://lifeattiktok.com/search/7714962359157082421) | Los Angeles, California, United States of America |  | 2026-12-04 | FY2026 H-1B LCAs (409) |
 | J Street | [Communications Intern](https://jstreet.bamboohr.com/careers/262) | Washington, District of Columbia, United States | $19/hour | 2026-12-03 |  |
 | A.N. Publishing | [Graphic Design & Social Media Intern (Intern)](https://jobs.smartrecruiters.com/ANPublishing1/744000164947809-graphic-design-social-media-intern-intern-) | New York, NY, us |  | 2026-12-03 |  |
@@ -230,7 +233,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Creative Spirit | [Summer Student - Marketing - Voya](https://creative-spirit.breezy.hr/p/a8f22f2cf524-summer-student-marketing-voya) · Summer | New York, NY | $23/hour | 2026-12-03 |  |
 | Formlabs | [Print Production Intern (Summer 2027)](https://careers.formlabs.com/job/8399923/apply/?gh_jid=8399923) · Summer 2027 | Somerville, MA |  | 2026-12-03 | FY2026 H-1B LCAs (19) |
 | Kuvare | [Intern - Marketing Summer 2027](https://ats.rippling.com/kuvare-jobs/jobs/78e3a53b-8167-46f0-a653-bac03c972f1a) · Summer 2027 | Des Moines, IA |  | 2026-12-03 |  |
-| MUBI | [Communications Intern, US](https://jobs.ashbyhq.com/MUBI/bd6c6675-608a-4240-b0c6-bb201c437e3f) | New York City |  | 2026-12-03 | conditional CPT / OPT, F-1 Student Visa with CPT or OPT |
 | Nabors | [Intern - Corporate Communications](https://jobs.nabors.com/en/sites/nabors-careers/job/1002003) | Houston, TX, United States |  | 2026-12-03 |  |
 | Nasdaq | [Presales Coordination & Business Support - 2027 Summer Internship](https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/USA---New-York-City---New-York/Presales-Coordination---Business-Support---2027-Summer-Internship_R0027218) · Summer 2027 | USA - New York City - New York |  | 2026-12-03 | FY2026 H-1B LCAs (16) |
 | Veolia Environnement SA | [Field Service Representative -Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164837212-field-service-representative-intern) | Atlanta, GA, us |  | 2026-12-03 |  |
@@ -754,5 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Keeper Security | [Communications Intern](https://job-boards.greenhouse.io/keepersecurity/jobs/4360734009) | Remote, US |  | 2026-11-04 |  |
 | Agency Eight | [Affiliate Intern, Creator Marketing](https://job-boards.greenhouse.io/agencyeight/jobs/4343417009) | New York City (hybrid) |  | 2026-11-04 |  |
 | Agency Eight | [Fall Influencer Marketing Intern](https://job-boards.greenhouse.io/agencyeight/jobs/4343409009) · Fall | New York City |  | 2026-11-04 |  |
-| Cottingham & Butler | [2027 Summer Sales Internship](https://boards.greenhouse.io/cottinghambutlerinsuranceservicesinc/jobs/5290419008?gh_jid=5290419008) · Summer 2027 | Dubuque, Iowa, United States |  | 2026-11-04 |  |
-| Lawyers Alliance for New York | [College Social Media Intern](https://LawyersAllianceForNewYork.bamboohr.com/careers/27) | New York, New York, United States (hybrid) |  | 2026-11-04 |  |

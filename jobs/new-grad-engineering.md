@@ -1,6 +1,6 @@
 # New grad and entry level: Other engineering
 
-454 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
+451 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -28,7 +28,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Siemens | [Application Engineer - Protection and Automation Proposals (Early Career)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/522677) | Wendell, North Carolina, United States of America (hybrid) |  | 2026-12-18 | FY2026 H-1B LCAs (68), no visa sponsorship |
 | Black & Veatch | [Graduate Engineer, Process - Wastewater](https://careers.bv.com/job/Arlington-Graduate-Engineer%2C-Process-Wastewater-VA-22201/1467030833/) | Arlington, VA, US | $96,900 to $113,622.60 | 2026-12-17 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Bonfe | [Evening Board Engineer](https://bonfe.bamboohr.com/careers/194) | South Saint Paul, Minnesota, United States | $26 to $28/hour | 2026-12-17 |  |
-| Bosch | [Engineering Specialist I-II (depending on exp) C shift, Sunday- Tuesday, every other Saturday 6pm-6am](https://jobs.smartrecruiters.com/BoschGroup/744000167532416-engineering-specialist-i-ii-depending-on-exp-c-shift-sunday-tuesday-every-other-saturday-6pm-6am) | Roseville, CA, us | $26.50 to $32/hour | 2026-12-17 |  |
 | ICF | [Restoration Engineer](https://careers.icf.com/us/en/job/R2603644) | Seattle, Washington, United States of America | $67,355 to $114,503 | 2026-12-17 | no visa sponsorship |
 | Subsense | [Signal Processing Engineer](https://jobs.lever.co/subsense/e2f6f537-ba25-450f-a4c8-28b370547e89) | 319 N Bernardo Ave, Mountain View, CA 94043 |  | 2026-12-17 |  |
 | Teradyne | [Factory Applications Engineer, New College Graduate, (Teradyne, North Reading, MA)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineer%2C-New-College-Graduate%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1459187400/) | North Reading, MA, US | $82,800 to $132,500 | 2026-12-17 | FY2026 H-1B LCAs (54), no visa sponsorship |
@@ -50,7 +49,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Burgess & Niple | [Water/Wastewater Treatment Engineer, Early Career](https://job-boards.greenhouse.io/burgessniple/jobs/4514397009) | Columbus, OH |  | 2026-12-15 |  |
 | NOV | [Product Development Engineer- Diamond Program](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/46340) | Conroe, TX, United States |  | 2026-12-14 |  |
 | Daimler Truck North America | [Product Integrity Engineer I](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Portland-OR-US/Product-Integrity-Engineer-I_DT-20999) | Portland, OR US | $71,000 to $91,000 | 2026-12-13 | FY2026 H-1B LCAs (30) |
-| Bosch | [Engineering Specialist I-II (depending on exp) C shift, Sunday- Tuesday, every other Saturday 6pm-6am](https://jobs.smartrecruiters.com/BoschGroup/744000166757109-engineering-specialist-i-ii-depending-on-exp-c-shift-sunday-tuesday-every-other-saturday-6pm-6am) | Roseville, CA, us | $26.50 to $32/hour | 2026-12-12 |  |
 | Cleo (US) | [Support Engineer I](https://job-boards.greenhouse.io/cleo/jobs/4763136005) | Remote - USA | $60,000 to $70,000 | 2026-12-12 |  |
 | Cleo (US) | [Support Engineer I [2nd Shift]](https://job-boards.greenhouse.io/cleo/jobs/4761892005) | Remote - USA | $60,000 to $70,000 | 2026-12-12 |  |
 | RE/SPEC Inc. | [Early Career Engineer](https://jobs.smartrecruiters.com/RESPECInc/744000166721619-early-career-engineer) | Cheyenne, WY, us |  | 2026-12-12 |  |
@@ -124,7 +122,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | KLA | [Customer Engagement Applications Engineer - SFS](https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Customer-Engagement-Applications-Engineer---SFS_2643109) | Austin, TX | $83,100 to $141,300 | 2026-11-24 |  |
 | KLA | [Customer Engagement Applications Engineer - eBeam Inspection](https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Customer-Engagement-Applications-Engineer---eBeam-Inspection_2643114) | Austin, TX | $83,100 to $141,300 | 2026-11-24 |  |
 | KLA | [Customer Engagement Applications Engineer - eBeam Review](https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Customer-Engagement-Applications-Engineer---eBeam-Review_2643113) | Austin, TX | $83,100 to $141,300 | 2026-11-24 |  |
-| Bosch | [Engineering Specialist I-II (depending on exp) C shift, Sunday- Tuesday, every other Saturday 6pm-6am](https://jobs.smartrecruiters.com/BoschGroup/744000163335379-engineering-specialist-i-ii-depending-on-exp-c-shift-sunday-tuesday-every-other-saturday-6pm-6am) | Roseville, CA, us | $26.50 to $32/hour | 2026-11-24 |  |
 | Broadcom | [PIC Characterization Engineer](https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-CA-San-Jose-Innovation-Drive/PIC-Characterization-Engineer_R027904) | USA-CA San Jose Innovation Drive | $121,900 to $195,000 | 2026-11-24 | FY2026 H-1B LCAs (94) |
 | Burgess & Niple | [Water/Wastewater Engineer, Early Career](https://job-boards.greenhouse.io/burgessniple/jobs/4506409009) | Columbus, OH |  | 2026-11-24 |  |
 | KLA | [Customer Engagement Applications Engineer](https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Customer-Engagement-Applications-Engineer_2643015-1) | Austin, TX | $83,100 to $141,300 | 2026-11-24 |  |
@@ -136,9 +133,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SimpliSafe | [IS&T Engineer I](https://job-boards.greenhouse.io/simplisafe/jobs/8411385) | Richmond, VA | $59,000 to $78,000 | 2026-11-24 | FY2026 H-1B LCAs (8) |
 | Microchip | [Engineer I - Design](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/NY---Hauppauge/Engineer-I---Design_R4658-26) | NY - Hauppauge | $70,304 to $143,000 | 2026-11-21 |  |
 | Micron | [New College Grad - ENGINEER, TD IE OPS](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---ENGINEER--TD-IE-OPS_JR117346) | Boise, ID - Main Site |  | 2026-11-21 |  |
-| SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8941647002?gh_jid=8941647002) | Palo Alto, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
-| SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945916002?gh_jid=8945916002) | Hawthorne, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945874002?gh_jid=8945874002) | Washington, DC | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
+| SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945916002?gh_jid=8945916002) | Hawthorne, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
+| SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8941647002?gh_jid=8941647002) | Palo Alto, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | UPS | [Aircraft Engineer Level 1](https://www.jobs-ups.com/us/en/job/R26042826) | LOUISVILLE, Kentucky, United States of America |  | 2026-11-21 | no visa sponsorship |
 | Qualcomm | [Test Support Engineers (QGOV)](https://careers.qualcomm.com/careers/job/446722225089) | San Diego, CA, US | $35.10 to $52.60/hour | 2026-11-20 | FY2026 H-1B LCAs (45), clearance |
 | Symbotic | [Site Engineer](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmer-TX/Site-Engineer_R8544) | USA Wilmer, TX | $69,000 to $101,200 | 2026-11-20 | FY2026 H-1B LCAs (63) |

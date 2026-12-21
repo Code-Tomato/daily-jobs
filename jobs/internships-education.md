@@ -1,11 +1,12 @@
 # Internships and co-ops: Education
 
-80 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
+81 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| HOLT Group | [Service Intern- High School](https://holtgrp.pinpointhq.com/en/postings/667a8330-3df8-45b0-b49b-3afdd8304a42) | San Antonio, Texas |  | 2026-12-21 |  |
 | The Wonderful Company | [Wonderful Education Internship, High School Success](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167974638-wonderful-education-internship-high-school-success) | Shafter, CA, us | $19/hour | 2026-12-19 | clearance |
 | Holder Construction | [HolderRISE High School Internship - Arizona](https://job-boards.greenhouse.io/holderconstruction/jobs/4556703009) | Phoenix, AZ |  | 2026-12-19 | no visa sponsorship |
 | Holder Construction | [HolderRISE High School Internship - Georgia](https://job-boards.greenhouse.io/holderconstruction/jobs/4556529009) | Georgia |  | 2026-12-19 | no visa sponsorship |

@@ -1,11 +1,19 @@
 # New grad and entry level: Data, ML and AI
 
-1,604 open, newest first (by the date the scraper first saw them), updated 2026-12-20. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,610 open, newest first (by the date the scraper first saw them), updated 2026-12-21. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| ION Group | [Product Management Quantitative Analyst, 2027 Leadership Development Program, Uniondale](https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6) · Winter 2026 | Uniondale, New York |  | 2026-12-21 |  |
+| Weekday AI | [Junior Machine Learning Engineer](https://apply.workable.com/j/D276E439B7) | United States | $60 to $120/hour | 2026-12-21 |  |
+| True Talent Solutions Partners | [AI Deployment Strategist](https://jobs.ashbyhq.com/true-talent-solutions-partners/df2b1f11-95ef-4f64-bef5-bc64f4eaa5df) | San Francisco | $120,000 to $150,000 | 2026-12-21 |  |
+| UnitedHealth Group | [Provider Data Specialist](https://careers.unitedhealthgroup.com/job/draper/provider-data-specialist/34088/104852698400) | Draper, Utah (remote) | $72,800 to $130,000 | 2026-12-21 |  |
+| True Talent Solutions Partners | [Machine Learning Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/c4bf7b11-dd7a-411d-9fc6-d4f80170736b) | Seattle | $120,000 to $220,000 | 2026-12-21 | visa sponsorship possible |
+| True Talent Solutions Partners | [Research Scientist, Post-Training](https://jobs.ashbyhq.com/true-talent-solutions-partners/413864fe-eef5-44d2-9a9f-af641a122766) | San Francisco | $150,000 to $250,000 | 2026-12-21 | visa sponsorship possible |
+| Norm | [AI-Enabled Paralegal](https://jobs.ashbyhq.com/norm/ed61b593-b9fe-4d53-ac9f-45a605b6887d) | New York City | $100,000 to $120,000 | 2026-12-21 |  |
+| Baylor College of Medicine | [Bioinformatics Analyst I](https://jobs.bcm.edu/job/Houston-Bioinformatics-Analyst-I-TX-77001/1460247400/) | Houston, TX | $57,320 to $67,435 | 2026-12-21 | FY2026 H-1B LCAs (130) |
 | Kooth | [Junior Business Intelligence Analyst](https://apply.workable.com/j/CDD1EA9E7E) | Chicago, Illinois, United States (remote) | $75,000 | 2026-12-20 |  |
 | Anthropic | [Associate Applied AI, Rotational Program](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) | San Francisco, CA | $190,000 | 2026-12-19 | visa sponsorship possible |
 | Bechtel | [AI Engineer](https://jobs.bechtel.com/us/en/job/302421) | Reston, Virginia, United States | $84,600 to $122,400 | 2026-12-19 |  |
@@ -203,7 +211,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Southwest Research Institute | [ENGINEER - RESEARCH ENGINEER - Subsea Stress & Fatigue Analysis](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=18-01655) | San Antonio, Texas |  | 2026-12-09 | FY2026 H-1B LCAs (12), US citizens/persons only |
 | ByteDance | [Research Scientist - Graduate (Video and Edge, Multimedia Lab) - 2027 Start (PhD)](https://joinbytedance.com/search/7716613823698241797) | San Jose, California, United States of America |  | 2026-12-09 | FY2026 H-1B LCAs (660) |
 | TikTok | [Machine Learning Engineer (Multiple Positions)](https://lifeattiktok.com/search/7716707959732881669) | San Jose, California, United States of America | $171,414 to $316,800 | 2026-12-09 | FY2026 H-1B LCAs (409) |
-| Uber | [Machine Learning Engineer I - Semantics, AV Labs](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Uber/job/305884) | Sunnyvale, CA, United States | $153,000 to $161,000 | 2026-12-08 |  |
 | City and County of San Francisco | [Project & Data Analyst (1822), GovOps Contracting & Procurement Reform Team, Office of the City Administrator](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017296126-project-data-analyst-1822-govops-contracting-procurement-reform-team-office-of-the-city-administrator) | San Francisco, CA, us |  | 2026-12-08 | FY2026 H-1B LCAs (7) |
 | Keysight | [AI Productivity Specialist, Corporate Communications](https://jobs.keysight.com/careers-home/jobs/58059) | Santa Rosa, California (remote) | $58,000 to $115,000 | 2026-12-08 |  |
 | Navy Federal Credit Union | [Associate AI Engineer](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34618) | Vienna, VA, United States |  | 2026-12-08 | FY2026 H-1B LCAs (120), no visa sponsorship |
@@ -231,11 +238,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ByteDance | [Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD)](https://joinbytedance.com/search/7714979794139597109) | San Jose, California, United States of America |  | 2026-12-04 | FY2026 H-1B LCAs (660) |
 | ByteDance | [Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD)](https://joinbytedance.com/search/7714980060436498741) | Seattle, Washington, United States of America |  | 2026-12-04 | FY2026 H-1B LCAs (660) |
 | TikTok | [AI Data Operation Manager - Graduate (TikTok AI Data Service and Operations) - 2027 Start](https://lifeattiktok.com/search/7714600765092022581) | San Jose, California, United States of America |  | 2026-12-04 | FY2026 H-1B LCAs (409) |
+| Lincoln Financial | [Associate Data Engineer, AI Data Products](https://jobs.lincolnfinancial.com/job/Radnor-Associate-Data-Engineer%2C-AI-Data-Products-PA/1433876400/) | Radnor, PA, US |  | 2026-12-03 |  |
 | Air | [Data Engineer](https://job-boards.greenhouse.io/air/jobs/4531343009) | Pittsburgh, Pennsylvania, United States |  | 2026-12-03 | US citizens/persons only |
 | DataVisor | [Data Scientist (Entry Level) - LLMs for Fraud Detection](https://apply.workable.com/j/26662D53C4) | Mountain View, California, United States | $130,000 | 2026-12-03 | FY2026 H-1B LCAs (5) |
 | DataVisor | [Data Scientist, Fraud Analytics](https://apply.workable.com/j/FC5ABB4A50) | Mountain View, California, United States | $120,000 to $170,000 | 2026-12-03 | FY2026 H-1B LCAs (5) |
 | Marcus Thomas, LLC | [Associate Data Engineer (Cleveland, OH / Hybrid)](https://ats.rippling.com/marcus-thomas-careers/jobs/59d4c6f9-0547-4c73-9832-2e467f01ff92) | Warrensville Heights, OH (hybrid) | $65,000 to $75,000 | 2026-12-03 | FY2026 H-1B LCAs (2), no visa sponsorship |
-| Lincoln Financial | [Associate Data Engineer, AI Data Products](https://jobs.lincolnfinancial.com/job/Radnor-Associate-Data-Engineer%2C-AI-Data-Products-PA/1433876400/) | Radnor, PA, US |  | 2026-12-03 |  |
 | TikTok | [Partner Operations Manager - Graduate (TikTok AI Data Service and Operations) - 2027 Start](https://lifeattiktok.com/search/7714592492383684869) | San Jose, California, United States of America |  | 2026-12-03 | FY2026 H-1B LCAs (409) |
 | TikTok | [AI Data Strategy Program Manager - Graduate (TikTok AI Data Service and Operations) - 2027 Start](https://lifeattiktok.com/search/7714311398222809397) | San Jose, California, United States of America |  | 2026-12-03 | FY2026 H-1B LCAs (409) |
 | TikTok | [Content Judgement Operations - Graduate (TikTok AI Data Service and Operations) - 2027 Start](https://lifeattiktok.com/search/7714604975856781573) | San Jose, California, United States of America |  | 2026-12-03 | FY2026 H-1B LCAs (409) |
@@ -299,7 +306,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Navaide | [Junior Data Analyst](https://navaide.breezy.hr/p/d27f3578d26d-junior-data-analyst) | Washington, D.C., DC | $75,000 to $90,000 | 2026-11-25 | US citizens/persons only, clearance |
 | Texas A&M AgriLife Research | [Agricultural Research Worker 1 - Beeville](https://tamus.wd1.myworkdayjobs.com/AgriLife_Research_External/job/Beeville-TX/Agricultural-Research-Worker-1---Beeville_R-099019-1) | Beeville, TX |  | 2026-11-25 | FY2026 H-1B LCAs (39) |
 | ClickHouse | [Account Executive, AI Native (Austin, TX)](https://jobs.ashbyhq.com/clickhouse/d2d57fe8-0fe1-4436-b646-d361493e3b9b) | Austin |  | 2026-11-24 | FY2026 H-1B LCAs (6) |
-| Apple | [CV/ML Systems Integration Engineer](https://jobs.apple.com/en-us/details/200696418-3337/cv-ml-systems-integration-engineer) | Seattle |  | 2026-11-24 |  |
 | GlobalFoundries | [Corporate Application Engineer, Physical AI (2027 New College Graduate)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/Richardson/Corporate-Application-Engineer--Physical-AI--2027-New-College-Graduate-_JR-2605627) | Richardson | $86,000 to $148,000 | 2026-11-24 |  |
 | GM | [Entry-Level - Defense Lab Modeling and Simulation Researcher](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Entry-Level---Defense-Lab-Modeling-and-Simulation-Researcher_JR-202624677) | Warren, Michigan, United States of America |  | 2026-11-24 | no visa sponsorship, US citizens/persons only, clearance |
 | Jane Technologies | [Analytics Engineer](https://jobs.lever.co/iheartjane/c3ffd8fb-54fe-4693-8d7b-d024f2ad538f) | Santa Cruz, California |  | 2026-11-24 |  |
@@ -750,9 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Skillerszone | [Data Entry Specialist (Remote)](https://jobs.lever.co/skillerszone/b28558f2-7fe3-4bb8-aa8f-4b8c1f46ab4f) | Denver, Colorado (remote) |  | 2026-11-05 |  |
 | Skillerszone | [Data Entry Specialist (Remote)](https://jobs.lever.co/skillerszone/b2f1d638-0fe8-42b1-90a2-c9fa89f1aa22) | Charlotte, NC (remote) |  | 2026-11-05 |  |
 | Skillerszone | [Data Entry Specialist (Remote)](https://jobs.lever.co/skillerszone/bea9d8a2-23bf-4dc5-96d9-4c3098524cb0) | Los Angeles, CA (remote) |  | 2026-11-05 |  |
-| Skillerszone | [Data Entry Specialist (Remote)](https://jobs.lever.co/skillerszone/d2f58e1c-1e45-4ca1-b63d-438e7ab2f9fa) | Nashville, Tennessee (remote) |  | 2026-11-05 |  |
-| Skillerszone | [Data Entry Specialist (Remote)](https://jobs.lever.co/skillerszone/d5e65d4a-0488-44aa-9656-93947d957bd3) | Columbus, OH (remote) |  | 2026-11-05 |  |
-| Skillerszone | [Data Entry Specialist (Remote)](https://jobs.lever.co/skillerszone/da1752c6-b608-423a-a1ad-e3ef36383c01) | Paterson, NJ (remote) |  | 2026-11-05 |  |
-| Skillerszone | [Data Entry Specialist (Remote)](https://jobs.lever.co/skillerszone/da222481-c5d8-4cd6-9268-28fd2dbfc31f) | Washington, D.C (remote) |  | 2026-11-05 |  |
-| Skillerszone | [Data Entry Specialist (Remote)](https://jobs.lever.co/skillerszone/dabdd78b-68f1-4fd4-949e-b3654ed52752) | Boston, MA (remote) |  | 2026-11-05 |  |
-| Skillerszone | [Data Entry Specialist (Remote)](https://jobs.lever.co/skillerszone/ea731f98-9088-4d1f-9318-f0c4c613965f) | San Jose, CA (remote) |  | 2026-11-05 |  |

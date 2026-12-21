@@ -1,11 +1,21 @@
 # New grad and entry level: Finance, accounting and banking
 
-2,529 open, newest first (by the date the scraper first saw them), updated 2026-12-20. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+2,534 open, newest first (by the date the scraper first saw them), updated 2026-12-21. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| IMC | [Trader - Equities](https://job-boards.eu.greenhouse.io/imc/jobs/5072968101) | Chicago, United States; New York, United States | $250,000 | 2026-12-21 |  |
+| IMC | [Trader - Equity Options](https://job-boards.eu.greenhouse.io/imc/jobs/4987753101) | Chicago, United States; New York, United States | $250,000 | 2026-12-21 |  |
+| IMC | [Trader - ETFs](https://job-boards.eu.greenhouse.io/imc/jobs/5072958101) | Chicago, United States; New York, United States | $250,000 | 2026-12-21 |  |
+| IMC | [Trader - Index Options](https://job-boards.eu.greenhouse.io/imc/jobs/5072959101) | Chicago, United States; New York, United States | $250,000 | 2026-12-21 |  |
+| Huntington Bank | [Customer Experience Banker (N. River - Holland, MI)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Holland-MI/Customer-Experience-Banker_R0078737) | Holland, MI |  | 2026-12-21 | no visa sponsorship |
+| Huntington Bank | [Customer Experience Banker - Hartley Bridge Road](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Macon-GA/Customer-Experience-Banker---Hartley-Bridge-Road_R0078767) | Macon, GA |  | 2026-12-21 | no visa sponsorship |
+| Regions Financial | [Relationship Banker I - Kentucky Oaks Branch - Paducah KY](https://careers.regions.com/us/en/job/R107970) | Paducah, Kentucky, United States of America | $35,640.99 to $42,192 | 2026-12-21 |  |
+| GCHP | [Assistant Property Manager (Tax Credit & HUD required)](https://gchp.bamboohr.com/careers/419) | St. Martinville, Louisiana, United States |  | 2026-12-21 |  |
+| GCHP | [Assistant Property Manager (Tax Credit & HUD required)](https://gchp.bamboohr.com/careers/433) | Baton Rouge, Louisiana, United States |  | 2026-12-21 |  |
+| GCHP | [Assistant Property Manager (Tax Credit & HUD required)](https://gchp.bamboohr.com/careers/421) | Baton Rouge, Louisiana, United States |  | 2026-12-21 |  |
 | AIR Communities | [Real Estate Accountant](https://jobs.smartrecruiters.com/AIRCommunities/744000167975629-real-estate-accountant) | Denver, CO, us | $65,000 to $80,000 | 2026-12-19 |  |
 | Chubb | [Underwriter, Private/Not For Profit](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39049) | Chicago, IL, United States | $69,300 to $90,000 | 2026-12-19 |  |
 | GoodLeap | [Servicing Recoveries Specialist](https://jobs.lever.co/goodleap/0133943e-ddf3-4a01-8226-9daff644980d) | Bentonville, AR | $21 to $24/hour | 2026-12-19 | FY2026 H-1B LCAs (23) |
@@ -108,7 +118,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AgWest Farm Credit | [Insurance Processor](https://job-boards.greenhouse.io/agwestfarmcredit/jobs/4475732009) | Spokane, WA | $40,000 to $66,200 | 2026-12-18 | no visa sponsorship |
 | Hunter Douglas | [EPM Financial System Administrator](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8052358003?gh_jid=8052358003) | New York, NY, United States |  | 2026-12-18 | FY2026 H-1B LCAs (7) |
 | Goldman Sachs | [Asset & Wealth Management, Platform Management, Analyst / Associate - New York](https://higher.gs.com/roles/191517) | New York, NY, United States | $85,000 to $120,000 | 2026-12-18 |  |
-| Hive Health | [Accounting Assistant/Specialist - Accounts Receivable](https://jobs.ashbyhq.com/hivehealth/6b717f0a-93b8-4b9b-9b16-74b9fedffd4b) | Pasig Office - Hybrid |  | 2026-12-17 |  |
 | Jump App | [Billing Operations Analyst](https://jobs.ashbyhq.com/jump-app/9cfff883-cab8-45c0-9a73-fcec4141c22a) | Hybrid - Draper UT | $60,000 to $80,000 | 2026-12-17 |  |
 | Liberty Mutual | [Field Property Claims Adjuster](https://searchjobs.libertymutualgroup.com/careers/job/618521471100) | Sterling Heights, Michigan, United States |  | 2026-12-17 |  |
 | NielsenIQ | [Sales Coordinator, Financial Services Team](https://jobs.smartrecruiters.com/NielsenIQ/744000167659289-sales-coordinator-financial-services-team) | New York, NY, us | $41,000 to $65,000 | 2026-12-17 |  |
@@ -560,7 +569,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | The Quality Group GmbH | [Business Operations Controller (gn) – Production Business Partnering](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5058976101) | Hamburg (hybrid) |  | 2026-12-04 |  |
 | Worley | [Document Controller I](https://jobs.worley.com/careers/job/1133917273435) | Cameron, TX, US |  | 2026-12-04 |  |
 | Black & Veatch | [Payroll Clerk - Kingston](https://careers.bv.com/BVCI/job/Harriman-Payroll-Clerk-Kingston-TN-37748/1463194633/) | Harriman, TN, US |  | 2026-12-04 | FY2026 H-1B LCAs (113), no visa sponsorship |
-| Freddie Mac | [Multifamily Asset Management Analyst](https://careers.freddiemac.com/us/en/job/JR17824) | McLean, Virginia, United States of America | $62,000 to $94,000 | 2026-12-04 |  |
 | JND | [[Entry Level] Korean Bilingual Financial Analyst 1 - Monthly Forecasting, Closing & P&L Analysis (18631-1)](https://jnd-inc.breezy.hr/p/9e377e908c26-entry-level-korean-bilingual-financial-analyst-1-monthly-forecasting-closing-p-l-analysis-18631-1) | Plano, TX |  | 2026-12-04 |  |
 | JPMorgan Chase | [Relationship Banker - Wilshire Center - Los Angeles, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813741) | Los Angeles, CA, United States |  | 2026-12-04 |  |
 | JPMorgan Chase | [Relationship Banker - Rand and Palatine - Arlington Heights, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813771) | Arlington Heights, IL, United States |  | 2026-12-04 |  |
@@ -604,12 +612,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | KPMG | [Associate, Tax Business Enablement Team](https://www.kpmguscareers.com/jobdetail/?jobId=140339) | Boston, MA |  | 2026-12-03 |  |
 | KPMG | [Associate, Federal Finance Transformation](https://www.kpmguscareers.com/jobdetail/?jobId=140366) | McLean, VA |  | 2026-12-03 |  |
 | MetLife | [Long Term Disability Claims Specialist I](https://www.metlifecareers.com/en_US/ml/JobDetail/Long-Term-Disability-Claims-Specialist-I-2-8-27/21854) | Virtual, United States (remote) |  | 2026-12-03 |  |
+| Franklin Templeton | [Financial Analyst - FP&A](https://careers.franklintempleton.com/us/en/job/870303) | Baltimore, Maryland, United States of America (hybrid) | $70,000 to $85,000 | 2026-12-02 | no visa sponsorship |
 | JPMorgan Chase | [Relationship Banker - Geary and Parker -San Francisco, CA (Cantonese Bilingual Preferred)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812413) | San Francisco, CA, United States |  | 2026-12-02 |  |
 | JPMorgan Chase | [Relationship Banker - Santa Barbara Market - Ventura, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813126) | Ventura, CA, United States |  | 2026-12-02 |  |
 | JPMorgan Chase | [Asset Management Recruiting - Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813423) | Jersey City, NJ, United States |  | 2026-12-02 |  |
-| RBC | [Associate, Global Investment Banking, Energy Group (Houston)](https://jobs.rbc.com/ca/en/job/R-0000194009) | Houston, Texas, United States of America |  | 2026-12-02 |  |
 | Baylor Scott & White Health | [Payroll Assistant 1](https://jobs.bswhealth.com/us/en/job/26014849) | Temple, Texas, United States |  | 2026-12-02 | FY2026 H-1B LCAs (13) |
-| Franklin Templeton | [Financial Analyst](https://careers.franklintempleton.com/us/en/job/870303) | Baltimore, Maryland, United States of America (hybrid) | $70,000 to $85,000 | 2026-12-02 |  |
 | JPMorgan Chase | [Associate Relationship Banker - Capitola Branch - Capitola, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801557) | Capitola, CA, United States |  | 2026-12-02 |  |
 | JPMorgan Chase | [Relationship Banker - Mission St - Spanish Bilingual Preferred - San Francisco, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811030) | San Francisco, CA, United States |  | 2026-12-02 |  |
 | JPMorgan Chase | [Relationship Banker - Calumet and 441- Appleton, WI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812152) | Appleton, WI, United States |  | 2026-12-02 |  |
@@ -749,10 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TD Bank | [Associate Banker II - Nashua, NH (300 Main St)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Nashua-New-Hampshire/Associate-Banker-II---Nashua--NH--300-Main-St-_R_1523183) | Nashua, New Hampshire | $22 to $27.75/hour | 2026-11-28 |  |
 | TD Bank | [Relationship Banker I - Innis Ave, Poughkeepsie (Bilingual Spanish Preferred)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Poughkeepsie-New-York/Relationship-Banker-I---Innis-Ave--Poughkeepsie--Bilingual-Spanish-Preferred-_R_1524261) | Poughkeepsie, New York | $22.50 to $29/hour | 2026-11-28 |  |
 | TD Bank | [Relationship Banker I - Middletown/Route 211 (Bilingual Spanish or Mandarin Preferred)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Middletown-New-York/Relationship-Banker-I---Middletown-Route-211--Bilingual-Spanish-or-Mandarin-Preferred-_R_1523883) | Middletown, New York | $22.50 to $29/hour | 2026-11-28 |  |
-| TD Bank | [Relationship Banker I - Rye Brook (Bilingual Spanish Preferred)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Rye-Brook-New-York/Relationship-Banker-I---Rye-Brook--Bilingual-Spanish-Preferred-_R_1524265) | Rye Brook, New York | $24.25 to $32.50/hour | 2026-11-28 |  |
-| TD Bank | [Associate Banker II (20 Hours Weekly) - Pearl River](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Pearl-River-New-York/Associate-Banker-II--20-Hours-Weekly----Pearl-River_R_1524203) | Pearl River, New York | $23.75 to $31/hour | 2026-11-28 |  |
-| TD Bank | [Associate Banker II (20 Hours Weekly) - Monticello (Bilingual Spanish Preferred)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Monticello-New-York/Associate-Banker-II--20-Hours-Weekly----Monticello--Bilingual-Spanish-Preferred-_R_1524148) | Monticello, New York | $22 to $27.75/hour | 2026-11-28 |  |
-| TD Bank | [Associate Banker II (30 Hours Weekly) - Franklin/Route 23](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Franklin-New-Jersey/Associate-Banker-II--30-Hours-Weekly----Franklin-Route-23_R_1523346-1) | Franklin, New Jersey | $23.75 to $31/hour | 2026-11-28 |  |
-| TD Bank | [Associate Banker II (20 Hours Weekly) - Newburgh/Broadway (Bilingual Spanish Preferred)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Newburgh-New-York/Associate-Banker-II--20-Hours-Weekly----Newburgh-Broadway--Bilingual-Spanish-Preferred-_R_1524330) | Newburgh, New York | $22 to $27.75/hour | 2026-11-28 |  |
-| TD Bank | [Banking Associate (40) Skyland](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Asheville-North-Carolina/Banking-Associate--40--Skyland_R_1524324) | Asheville, North Carolina | $22 to $27.75/hour | 2026-11-28 |  |
-| U.S. Bank | [Tax Associate](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Milwaukee-WI/Tax-Associate_2026-0035450) | Milwaukee, WI | $60,435 to $71,100 | 2026-11-28 |  |

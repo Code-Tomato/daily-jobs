@@ -1,11 +1,14 @@
 # Internships and co-ops: Hardware, chips and embedded
 
-975 open, newest first (by the date the scraper first saw them), updated 2026-12-20. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+977 open, newest first (by the date the scraper first saw them), updated 2026-12-21. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Black & Veatch | [4611 - Electrical Apprentice 4](https://careers.bv.com/BirdElectric/job/4611-Electrical-Apprentice-4-TX/1468042333/) | TX, US |  | 2026-12-21 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Althea Power | [Electrical Apprentice](https://althea-power.breezy.hr/p/5967fed00d74-electrical-apprentice) | Des Moines, IA |  | 2026-12-21 |  |
+| Vestal Corporation | [Intern - Electrical Engineering - Summer 2027](https://vestalcorporation.bamboohr.com/careers/130) · Summer 2027 | St. Louis, Missouri, United States |  | 2026-12-21 |  |
 | Astera Labs Early Career - North America 2027 | [Signal Integrity Engineer Intern (Fall 2027)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005) · Fall 2027 | San Jose, CA, United States | $35 to $55/hour | 2026-12-20 |  |
 | Apex Clean Energy | [Electrical Engineering Summer Associate](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167965517-electrical-engineering-summer-associate) · Summer | Charlottesville, VA, us | $19 to $29/hour | 2026-12-19 | FY2026 H-1B LCAs (4) |
 | Black & Veatch | [4608 - Electrical Apprentice 1](https://careers.bv.com/OCI/job/Cleveland-4608-Electrical-Apprentice-1-MS/1467885333/) | Cleveland, MS, US |  | 2026-12-19 | FY2026 H-1B LCAs (113), no visa sponsorship |
@@ -209,7 +212,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Zachry Group | [Intern -Electrical](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16675) | Williamsburg, VA, United States |  | 2026-12-04 |  |
 | Zebra Technologies | [2027 Summer Internship (US) - Electrical Engineer](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Electrical-Engineer_JR103658) · Summer 2027 | Holtsville, New York (hybrid) | $30 to $33/hour | 2026-12-04 | FY2026 H-1B LCAs (46), no visa sponsorship |
 | Nokia | [Opto-Electronic Subsystems Intern](https://jobs.nokia.com/en/sites/CX_1/job/42179) | United States |  | 2026-12-03 |  |
-| Emerson (NI) | [Hardware Engineering Intern - Digital](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993) | Austin, TX, United States |  | 2026-12-03 | no visa sponsorship |
 | Nokia | [Opto-Electronic Subsystems Intl. Co-op](https://jobs.nokia.com/en/sites/CX_1/job/42146) | United States |  | 2026-12-03 |  |
 | Rivet Industries | [Intern, Hardware Engineering (Summer 2027)](https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735) · Summer 2027 | San Jose, CA |  | 2026-12-03 | FY2026 H-1B LCAs (1), no visa sponsorship, US citizens/persons only |
 | Seagate | [Magnetic Recording Head/Wafer Manufacturing Intern - Summer 2027](https://seagatecareers.com/job/Bloomington-Magnetic-Recording-HeadWafer-Manufacturing-Intern-Summer-2027-MN/1455357600/) · Summer 2027 | Normandale, United States | $27 to $35/hour | 2026-12-03 |  |
@@ -754,5 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Intel | [Process Integ and Yield Eng PhD Intern Grade 029 new 2027](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Process-Integ-and-Yield-Eng-PhD-Intern-Grade-029-new-2027_JR0288083) | US, Oregon, Hillsboro | $120,898 to $120,902 | 2026-10-20 |  |
 | Intel | [Module Engineer PhD Intern New 2027](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Module-Engineer-PhD-Intern-New-2027_JR0287951) | US, Oregon, Hillsboro | $120,898 to $120,902 | 2026-10-20 |  |
 | Intel | [Process Integration and Yield Eng PhD Intern, 2027](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Process-Integration-and-Yield-Eng-PhD-Intern--2027_JR0288068) | US, Oregon, Hillsboro | $120,898 to $120,902 | 2026-10-20 |  |
-| Intel | [Process Integration & Yield Engineering PhD Intern](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Process-Integration---Yield-Engineering-PhD-Intern_JR0288086) | US, Oregon, Hillsboro | $120,898 to $120,902 | 2026-10-20 |  |
-| Intel | [Module Engineering - PhD Intern (Advanced Wet Etch and Cleans)](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Module-Engineering---PhD-Intern_JR0287975) | US, Oregon, Hillsboro | $120,898 to $120,902 | 2026-10-20 |  |

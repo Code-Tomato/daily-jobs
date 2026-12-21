@@ -1,11 +1,18 @@
 # Internships and co-ops: Skilled trades, service and retail
 
-627 open, newest first (by the date the scraper first saw them), updated 2026-12-20.
+634 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Rossmonster | [Sub Assembly Apprentice](https://rossmonster.bamboohr.com/careers/54) | LONGMONT, Colorado, United States | $24 to $27/hour | 2026-12-21 |  |
+| Althea Power | [Lineworker (Journeyman and Apprentice)](https://althea-power.breezy.hr/p/157fa110a258-lineworker-journeyman-and-apprentice) | Des Moines, IA |  | 2026-12-21 |  |
+| Regency Plumbing & Piping, Inc. | [Plumbing Service Technician Apprentice](https://regencyplumbinginc.bamboohr.com/careers/44) | ORANGE, California, United States | $25 to $35/hour | 2026-12-21 |  |
+| New Life Fellowship | [New Life Bookstore Intern](https://nlifefellowship.bamboohr.com/careers/31) | Arlington, Texas, United States |  | 2026-12-21 |  |
+| Entergy | [2nd year Relay Apprentice - Technician](https://jobs.entergy.com/job/Conroe-2nd-year-Relay-Apprentice-Technician-Texa/1458327300/) | Conroe, Texas, United States |  | 2026-12-21 |  |
+| HOLT Group | [College Internship - Shop Service Technician](https://holtgrp.pinpointhq.com/en/postings/98b2a879-1087-4c37-8b6c-2d69fea7a9cf) | Laredo, Texas |  | 2026-12-21 |  |
+| HOLT Group | [Apprentice Shop Service Technician](https://holtgrp.pinpointhq.com/en/postings/0bbb005d-7347-45ea-bc6f-ffc6fb450fd1) | Irving, Texas |  | 2026-12-21 |  |
 | Acds | [Help Desk Technician Apprentice](https://jobs.lever.co/acds/718b678e-2b21-41cd-826d-ec14ec024df6) | Jonesboro, AR |  | 2026-12-19 |  |
 | AIR Communities | [Apartment Service Technician Apprentice - Oak Row North Dallas](https://jobs.smartrecruiters.com/AIRCommunities/744000167969805-apartment-service-technician-apprentice-oak-row-north-dallas) | Dallas, TX, us | $22/hour | 2026-12-19 |  |
 | Black & Veatch | [4693 - Laborer Apprentice 3 (Solar)](https://careers.bv.com/OCI/job/Lake-Cormorant-4693-Laborer-Apprentice-3-%28Solar%29-MS-38641/1467871533/) | Lake Cormorant, MS, US |  | 2026-12-19 | FY2026 H-1B LCAs (113), no visa sponsorship |
@@ -457,7 +464,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Senra Systems | [Apprentice Harnessing Technician](https://job-boards.greenhouse.io/senrasystems/jobs/4741338008) | Cypress, California, United States | $18 to $23.50/hour | 2026-11-04 | US citizens/persons only |
 | DigitalPath, Inc. | [Outdoor Network Technician Apprentice](https://ats.rippling.com/digitalpathopenpositions/jobs/91a22c5b-80cf-4837-9a86-2fceabb2616b) | Chico, CA | $25 to $27/hour | 2026-11-04 |  |
 | Solugen | [Process Technician Internship](https://solugen.breezy.hr/p/0aa9bae53556-process-technician-internship) | Houston, TX |  | 2026-11-04 |  |
-| Day & Nite Plumbing & Heating | [Plumber Apprentice](https://dayandniteplumbing.bamboohr.com/careers/23) | Lynnwood, Washington, United States | $18 to $32/hour | 2026-11-04 |  |
 | Bertke Electric | [Apprentice Electrician](https://job-boards.greenhouse.io/bertkeasp/jobs/4181931008) | Ghent, KY |  | 2026-11-04 |  |
 | Prive | [Wayne Apprentice](https://prive.bamboohr.com/careers/31) | Wayne, Pennsylvania, United States |  | 2026-11-04 |  |
 | Prive | [Malvern Apprentice](https://prive.bamboohr.com/careers/32) | Malvern, Pennsylvania, United States |  | 2026-11-04 |  |
@@ -467,6 +473,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Prive | [Newtown Square Apprentice](https://prive.bamboohr.com/careers/23) | Newtown SQ, Pennsylvania, United States |  | 2026-11-04 |  |
 | GFA World | [Ministry Apprenticeship](https://gfa.bamboohr.com/careers/31) | Wills Point, Texas, United States |  | 2026-11-04 | US citizens/persons only |
 | The Aparecio Foundation, NFP | [Food & Prop Stylist Intern/Volunteer](https://jobs.smartrecruiters.com/TheAparecioFoundationNFP/86096487-food-prop-stylist) | Chicago, IL, us |  | 2026-11-04 |  |
+| Day & Nite Plumbing & Heating | [Plumber Apprentice](https://dayandniteplumbing.bamboohr.com/careers/23) | Lynnwood, Washington, United States | $18 to $32/hour | 2026-11-04 |  |
 | Nxcus | [Plumber Apprentice](https://nxcus.pinpointhq.com/en/postings/aba5c50c-dee6-49c7-892f-dc2d689d6a4d) | Rochester, New York | $18 to $25/hour | 2026-11-04 |  |
 | TheCoTeam, LLC | [AV Apprentice Technician](https://thecoteam.pinpointhq.com/en/postings/5c7a8d61-e152-4134-895c-9b38ade918b0) | Hollywood, Florida | $20 to $24/hour | 2026-11-04 |  |
 | Chipotle | [Apprentice](https://chipotle.wd5.myworkdayjobs.com/ChipotleCareers/job/1313---Henrietta/Apprentice_JR-2026-01459795) | 1313 - Henrietta | $21.30 to $23.70/hour | 2026-11-03 |  |
