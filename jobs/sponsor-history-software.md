@@ -1,11 +1,18 @@
 # Early careers at employers with H-1B filing history: Software engineering
 
-756 open, newest first (by the date the scraper first saw them), updated 2026-12-21. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+756 open, newest first (by the date the scraper first saw them), updated 2026-12-22. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| January | [Software Engineer](https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f) | New York City |  | 2026-12-22 | FY2026 H-1B LCAs (2) |
+| Base Power | [Software Engineer, Backend](https://jobs.ashbyhq.com/base-power/23bc4e94-d63c-4933-926b-edcb69138410) | Austin, TX |  | 2026-12-22 | FY2026 H-1B LCAs (12) |
+| Element Biosciences | [Software Development Intern](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004) · Summer 2027 | San Diego - Headquarters | $25 to $40/hour | 2026-12-22 | FY2026 H-1B LCAs (6) |
+| tastylive | [Junior Software Engineer](https://job-boards.greenhouse.io/tastylive/jobs/6303684004) | Chicago, IL |  | 2026-12-22 | FY2026 H-1B LCAs (4) |
+| Udacity | [Tutor (External Contractor) - Android Developer with Kotlin Fundamentals Nanodegree](https://job-boards.greenhouse.io/udacity/jobs/8995225002) | Remote |  | 2026-12-22 | FY2026 H-1B LCAs (2) |
+| Everlaw | [Software Engineer I](https://job-boards.greenhouse.io/everlaw/jobs/4705236006) | Oakland, California, United States | $140,000 | 2026-12-22 | FY2026 H-1B LCAs (15) |
+| Bimeda | [Quality Assurance Associate](https://bimeda.bamboohr.com/careers/642) | Le Sueur, Minnesota, United States |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
 | AbbVie | [2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate)](https://jobs.smartrecruiters.com/AbbVie/3743990017553036-2027-business-technology-solutions-intern-data-software-engineering-undergraduate-) | North Chicago, IL, us |  | 2026-12-21 | FY2026 H-1B LCAs (178) |
 | AbbVie | [Associate Specialist, Distribution Quality Assurance](https://jobs.smartrecruiters.com/AbbVie/3743990017542986-associate-specialist-distribution-quality-assurance) | North Chicago, IL, us |  | 2026-12-19 | FY2026 H-1B LCAs (178) |
 | Benchling | [Software Engineer, Data Platform](https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005) | San Francisco, CA (hybrid) |  | 2026-12-19 | FY2026 H-1B LCAs (21) |
@@ -21,8 +28,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Intuitive Surgical | [Software Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000167742699-software-engineering-intern) | Sunnyvale, CA, us |  | 2026-12-18 | FY2026 H-1B LCAs (19) |
 | Monolithic Power Systems | [iOS / iPadOS Engineering Intern](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190) | San Jose - California | $30 to $45/hour | 2026-12-18 | FY2026 H-1B LCAs (24) |
 | Northwestern Memorial Healthcare | [Solutions Engineer Associate](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167762919-solutions-engineer-associate-) | Chicago, IL, us |  | 2026-12-18 | FY2026 H-1B LCAs (69) |
-| Northwestern Memorial Healthcare | [Network Engineer Associate](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167762479--network-engineer-associate-) | Chicago, IL, us |  | 2026-12-18 | FY2026 H-1B LCAs (69) |
-| Northwestern Memorial Healthcare | [Software Developer Associate](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005--software-developer-associate-) | Chicago, IL, us |  | 2026-12-18 | FY2026 H-1B LCAs (69) |
 | Texas Children's Hospital | [Unit Support Assistant - Housekeeping](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429733) | Houston, TX, United States |  | 2026-12-18 | FY2026 H-1B LCAs (15) |
 | Texas Children's Hospital | [Unit Support Assistant - Housekeeping](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429731) | Houston, TX, United States |  | 2026-12-18 | FY2026 H-1B LCAs (15) |
 | Texas Children's Hospital | [Unit Support Assistant - Housekeeping](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429732) | Houston, TX, United States |  | 2026-12-18 | FY2026 H-1B LCAs (15) |
@@ -250,7 +255,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Palantir Technologies | [Software Engineer, Internship - Data Connectors](https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a) | New York, NY | $10,500/month | 2026-11-11 | defense-linked, FY2026 H-1B LCAs (191) |
 | ByteDance | [Site Reliability Engineer - Intern (Data Platform, Computer Platform) - 2027 Start](https://joinbytedance.com/search/7678104426079799557) | San Jose, California, United States of America |  | 2026-11-11 | FY2026 H-1B LCAs (660) |
 | Avery Dennison | [Label Machine Operator, Backend Night shift, Wed 11pm-5am, Thurs-Sat 5pm-5am](https://jobs.smartrecruiters.com/AveryDennison/744000160671572-label-machine-operator-backend-night-shift-wed-11pm-5am-thurs-sat-5pm-5am) | Lewis Center, OH, us |  | 2026-11-10 | FY2026 H-1B LCAs (16) |
-| ECM Tek LLC | [Intern Developer - Python Development](https://ecmtek.bamboohr.com/careers/51) | Nashville, Tennessee, United States |  | 2026-11-10 | FY2026 H-1B LCAs (2) |
 | Epic Games | [AI Programmer Intern](https://epicgames.com/careers/jobs/6251540004?gh_jid=6251540004) | Cary,North Carolina,United States |  | 2026-11-10 | FY2026 H-1B LCAs (17) |
 | Lila Sciences | [Co-op, Software, Applied AI Platform Engineer](https://job-boards.greenhouse.io/lilasciences/jobs/4472540009) | San Francisco, CA USA |  | 2026-11-10 | FY2026 H-1B LCAs (46) |
 | Simpson Gumpertz & Heger | [Entry-level Engineer, Building Technology](https://www.sgh.com/careers/job-openings/view-job/8861501002?gh_jid=8861501002) | Boston, Massachusetts, United States |  | 2026-11-09 | FY2026 H-1B LCAs (17) |
@@ -312,15 +316,12 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Integrated Resources INC | [QA/QC Specialist I](https://jobs.smartrecruiters.com/IntegratedResourcesINC/82034940-qa-qc-specialist-i) | Lexington, MA, us |  | 2026-11-05 | FY2026 H-1B LCAs (8) |
 | Integrated Resources INC | [QA Associate](https://jobs.smartrecruiters.com/IntegratedResourcesINC/81975867-qa-associate) | East Windsor, NJ, us |  | 2026-11-05 | FY2026 H-1B LCAs (8) |
 | Cadence | [IT Internship (Techstop Support)](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/IT-Internship--Techstop-Support-_R57021) | SAN JOSE |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
-| Plus One Robotics | [IT Intern](https://plusonerobotics.bamboohr.com/careers/113) | San Antonio, Texas, United States |  | 2026-11-04 | FY2026 H-1B LCAs (3) |
 | ServiceNow | [Software Engineer, Agent Eval Platform](https://jobs.smartrecruiters.com/ServiceNow/744000159509479-software-engineer-agent-eval-platform) | Mountain View, CALIFORNIA, us | $113,500 | 2026-11-04 | FY2026 H-1B LCAs (656) |
 | Trimble | [AI Developer Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/AI-Developer-Intern_R58195) | US - OH, Dayton | $21.39 to $32.12/hour | 2026-11-04 | FY2026 H-1B LCAs (56) |
 | Trimble | [AI Developer Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/AI-Developer-Intern_R58194) | US - CO, Westminster | $22.69 to $34.04/hour | 2026-11-04 | FY2026 H-1B LCAs (56) |
 | Tulip Interfaces | [IT Support Engineer](https://tulip.co/careers/job-posting/?gh_jid=8036932003) | Somerville, MA | $72,000 to $92,000 | 2026-11-04 | FY2026 H-1B LCAs (6) |
 | Instrumental, Inc. | [Backend Engineer](https://jobs.gem.com/instrumental-inc-/am9icG9zdDqbgX8gmTYBRDHOVjV3ZLHv) | Palo Alto, CA | $136,000 to $177,000 | 2026-11-04 | FY2026 H-1B LCAs (9) |
-| AbbVie | [2027 Product Development, Science, and Technology Intern (Undergraduate)](https://jobs.smartrecruiters.com/AbbVie/3743990016416916-2027-product-development-science-and-technology-intern-undergraduate-) | North Chicago, IL, us |  | 2026-11-04 | FY2026 H-1B LCAs (178) |
 | Burns Engineering, Inc. | [Software Engineering Intern - Summer 2027](https://www.burns-group.com/careers/current-openings/?gh_jid=4467848009) · Summer 2027 | Pittsburgh, PA |  | 2026-11-04 | FY2026 H-1B LCAs (3) |
-| Madhive | [Software Engineer, Financial Systems](https://jobs.ashbyhq.com/madhive/b95e6485-c017-49a0-a966-61f68404279c) | Madhive HQ (New York, NY) | $120,000 to $130,000 | 2026-11-04 | FY2026 H-1B LCAs (3) |
 | Rivian and Volkswagen Group Technologies | [Software Engineering Intern - Applications, Infotainment & Mobile (Summer 2027)](https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160) · Summer 2027 | Palo Alto, California |  | 2026-11-04 | FY2026 H-1B LCAs (133) |
 | Rivian and Volkswagen Group Technologies | [Software Engineering Intern - Connected Systems (Summer 2027)](https://jobs.ashbyhq.com/rivianvw.tech/62e45b20-cbdc-4d16-9466-00bc158b7a7f) · Summer 2027 | Palo Alto, California |  | 2026-11-04 | FY2026 H-1B LCAs (133) |
 | Rivian and Volkswagen Group Technologies | [Software Engineering Intern - Vehicle Controls (Summer 2027)](https://jobs.ashbyhq.com/rivianvw.tech/cb3559f0-2514-45f1-8d36-a11fa1dded0c) · Summer 2027 | Palo Alto, California |  | 2026-11-04 | FY2026 H-1B LCAs (133) |
@@ -383,7 +384,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Dedalus Labs, Inc. | [Platform Engineer Intern / Co-op](https://jobs.ashbyhq.com/dedalus-labs/fab1accf-2b21-453b-869f-a08759fa605c) | San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | US Conec, Ltd. | [Quality Assurance Engineer](https://job-boards.greenhouse.io/usconec/jobs/4343628009) | Hickory, North Carolina, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | LG Energy Solution Arizona | [Factory Automation Engineer, I](https://job-boards.greenhouse.io/lgenergyaz/jobs/5366958008) | Queen Creek, Arizona |  | 2026-11-04 | FY2026 H-1B LCAs (13) |
-| Tavern Research | [Engineer I, Digital Engagement](https://ats.rippling.com/tavernresearch/jobs/328ac66c-4c82-4598-8101-3d9fa64bd436) | Chicago, IL |  | 2026-11-04 | FY2026 H-1B LCAs (3) |
 | Gradient Robotics | [Systems Software Engineer](https://jobs.ashbyhq.com/gradientrobotics/7c995dbf-5434-46e8-81b4-d845734029b6) | San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Gritt Robotics | [Robot Learning Engineer Intern](https://jobs.ashbyhq.com/gritt/5c4737ce-f546-453b-b30d-791a121fb9fd) | South San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Gritt Robotics | [ML & Cloud Infrastructure Engineer Intern](https://jobs.ashbyhq.com/gritt/46af6e69-40fc-4e53-940e-a99757137523) | South San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (1) |

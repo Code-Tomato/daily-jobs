@@ -1,11 +1,13 @@
 # Early careers at employers with H-1B filing history: HR, legal and policy
 
-120 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
+120 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City and County of San Francisco | [Clerk (Employment Information Center Representative) - Department of Human Resources (1404)](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017572736-clerk-employment-information-center-representative-department-of-human-resources-1404-) | San Francisco, CA, us |  | 2026-12-22 | FY2026 H-1B LCAs (7) |
+| Marketech International Corporation USA | [Entry-Level Recruiter](https://job-boards.greenhouse.io/marketechinternationalcorporationusa/jobs/4562147009) | Phoenix, AZ |  | 2026-12-22 | FY2026 H-1B LCAs (26) |
 | United Talent Agency | [2027 Summer Technology Internship](https://jobs.ashbyhq.com/united-talent-agency/60a5daf6-c89e-4c52-9041-4ab3ba3310fc) · Summer 2027 | Los Angeles Office | $25/hour | 2026-12-19 | FY2026 H-1B LCAs (6) |
 | Keeley Construction | [Spring 2027 Talent Acquisition Co-Op (Full-Time)](https://job-boards.greenhouse.io/keeleyconstruction/jobs/4749988005) · Spring 2027 | St. Louis, Missouri, United States |  | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | Anchor QEA | [Internship - Legal](https://anchorqea.bamboohr.com/careers/888) · Summer 2027 | Houston, Texas, United States | $23/hour | 2026-12-18 | FY2026 H-1B LCAs (2) |
@@ -25,7 +27,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Navy Federal Credit Union | [Intern - Year Round (HR Data Risk Governance)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/35253) | Vienna, VA, United States |  | 2026-12-15 | FY2026 H-1B LCAs (120) |
 | pony.ai | [Technical Recruiter](https://apply.workable.com/j/F45EE3481E) | Fremont, California, United States | $60,000 to $100,000 | 2026-12-11 | FY2026 H-1B LCAs (12) |
 | Bertelsmann | [Regulatory Specialist](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000166283192-regulatory-specialist-) | Morrisville, North Carolina (NC), us |  | 2026-12-10 | FY2026 H-1B LCAs (1) |
-| City of Philadelphia | [Policy and Analysis Intern](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166230009-policy-and-analysis-intern) · Spring 2027 | Philadelphia, PA, us | $17.63/hour | 2026-12-10 | FY2026 H-1B LCAs (23) |
 | Southwest Research Institute | [STUDENT SPECIALIST - Recruitment](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=70-00125) | San Antonio, Texas |  | 2026-12-10 | FY2026 H-1B LCAs (12) |
 | Beauty Manufacturing Solutions Corp | [Quality Compliance Technician I - 3rd Shift](https://ats.rippling.com/bmsc-careers/jobs/04d93783-b346-43eb-be08-e789f871940e) | Coppell, TX |  | 2026-12-08 | FY2026 H-1B LCAs (1) |
 | Beauty Manufacturing Solutions Corp | [Quality Compliance Technician I (Finished Goods) - 1st Shift](https://ats.rippling.com/bmsc-careers/jobs/caa4cc13-afe4-49a4-9221-48f02d19325f) | Coppell, TX |  | 2026-12-05 | FY2026 H-1B LCAs (1) |
@@ -48,7 +49,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Barnes & Thornburg LLP | [Intellectual Property Technical Specialist – Life Sciences](https://jobs.ashbyhq.com/barnes/ed982493-06f0-4aaf-a8f3-98e42243d508) | Ann Arbor |  | 2026-11-20 | FY2026 H-1B LCAs (3) |
 | TikTok | [Talent Acquisition Intern (TikTok Shop) - 2027 Start](https://lifeattiktok.com/search/7709668540185856261) | San Jose, California, United States of America |  | 2026-11-20 | FY2026 H-1B LCAs (409) |
 | Quintairos, Prieto, Wood & Boyer, P.A. | [Paralegal– Foreclosure / Default Servicing](https://ats.rippling.com/qpwblaw/jobs/80685070-7423-40cc-b1fb-abeae0260340) | FL |  | 2026-11-18 | FY2026 H-1B LCAs (3) |
-| VITRA Health | [Quality Improvement & NCQA Specialist](https://vitra-health.breezy.hr/p/6c73affa12a2-quality-improvement-ncqa-specialist) | Braintree, MA |  | 2026-11-18 | FY2026 H-1B LCAs (1) |
 | BorgWarner | [Legal Intern](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Legal-Intern_R2026-4015) · Summer 2027 | Auburn Hills - Michigan - USA |  | 2026-11-17 | FY2026 H-1B LCAs (3) |
 | Duetti | [2027 Summer Internship - Legal](https://jobs.lever.co/duetti/473392d1-a6ea-4b4a-a72a-65d6f36f2e26) · Summer 2027 | New York, NY | $109,000 to $111,360 | 2026-11-17 | FY2026 H-1B LCAs (2) |
 | Elevance Health | [Legal, Public Affairs and Compliance (LPAC) Intern – Summer 2027](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Legal--Public-Affairs-and-Compliance--LPAC--Intern---Summer-2027-_JR212773) · Summer 2027 | IN-INDIANAPOLIS, 220 VIRGINIA AVE | $20.64 to $38.32/hour | 2026-11-15 | FY2026 H-1B LCAs (233) |

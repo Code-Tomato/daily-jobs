@@ -1,49 +1,44 @@
 # Early careers at employers with H-1B filing history: Civil, construction and environmental
 
-196 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
+187 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| THP Limited, Inc | [Project Engineer/ Designer](https://thp.breezy.hr/p/e78e0ca48a65-project-engineer-designer) | Cleveland, OH |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
+| Kiewit | [Field Engineer Intern - Heavy Civil - Central District (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lone-Tree-Field-Engineer-Intern-Heavy-Civil-Central-District-%28Summer-2027%29-CO-80112/1426596700/) · Summer 2027 | Colorado Springs, CO, US | $21 to $25/hour | 2026-12-22 | FY2026 H-1B LCAs (17) |
+| Simpson Gumpertz & Heger | [Technical Intern, Structural Engineering Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8806894002?gh_jid=8806894002) · Summer 2027 | Washington, District of Columbia, United States | $30.25 to $38.25/hour | 2026-12-22 | FY2026 H-1B LCAs (17) |
 | Apex Clean Energy | [Civil Engineering Summer Associate](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167965612-civil-engineering-summer-associate) · Summer | Charlottesville, VA, us | $19 to $29/hour | 2026-12-19 | FY2026 H-1B LCAs (4) |
 | Apex Clean Energy | [Construction Summer Associate](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167964959-construction-summer-associate) · Summer | Charlottesville, VA, us | $19 to $29/hour | 2026-12-19 | FY2026 H-1B LCAs (4) |
 | Kiewit | [Estimator 2](https://kiewitcareers.kiewit.com/job/Westlake-Estimator-2-TX/1459970200/) | Westlake, TX, US |  | 2026-12-19 | FY2026 H-1B LCAs (17) |
 | Kiewit | [Telecommunications Field Engineer 1](https://kiewitcareers.kiewit.com/job/Abilene-Telecommunications-Field-Engineer-1-TX-79601/1460064700/) | Kansas City, KS, US |  | 2026-12-19 | FY2026 H-1B LCAs (17) |
-| Olsson | [Associate Structural Engineer-Federal Engineering & Design](https://job-boards.greenhouse.io/olsson/jobs/5515359008) | Remote |  | 2026-12-19 | FY2026 H-1B LCAs (11) |
 | Sequoia Services | [Construction Laborer / Off Road Truck Driver](https://seqserv.bamboohr.com/careers/344) | Mooresboro, North Carolina, United States |  | 2026-12-19 | FY2026 H-1B LCAs (3) |
 | Shield AI | [Engineer I, Structural Analysis (R5164)](https://jobs.ashbyhq.com/shield/c2302c64-26bc-4646-bd9b-2168995bf2fc) | Seattle, WA, US |  | 2026-12-19 | defense-linked, FY2026 H-1B LCAs (2) |
 | Geo-Technology Associates Inc. | [Geotechnical Engineering Technician Internship](https://apply.workable.com/j/5E32C42A4A) · Summer 2027 | Alliance, Ohio, United States | $18 to $20/hour | 2026-12-18 | FY2026 H-1B LCAs (1) |
 | HF Sinclair | [Intern, Construction - Project Controls](https://careers.hfsinclair.com/job/Tulsa-Intern%2C-Construction-Project-Controls-OK-74107/1459260800/) | El Dorado, KS, US |  | 2026-12-17 | FY2026 H-1B LCAs (6) |
 | Kiewit | [Project Engineer - Kiewit Power Delivery](https://kiewitcareers.kiewit.com/job/Westlake-Project-Engineer-Kiewit-Power-Delivery-TX/1459172500/) | Westlake, TX, US |  | 2026-12-17 | FY2026 H-1B LCAs (17) |
 | Sequoia Services | [Construction Laborer](https://seqserv.bamboohr.com/careers/334) | Vass, North Carolina, United States |  | 2026-12-17 | FY2026 H-1B LCAs (3) |
-| Anchor QEA | [Internship - Environmental Engineering](https://anchorqea.bamboohr.com/careers/879) | Irvine, California, United States | $23/hour | 2026-12-16 | FY2026 H-1B LCAs (2) |
-| Anchor QEA | [Internship - Environmental Engineering](https://anchorqea.bamboohr.com/careers/880) | Madison, Wisconsin, United States | $23/hour | 2026-12-16 | FY2026 H-1B LCAs (2) |
 | Anchor QEA | [Internship - Environmental Engineering](https://anchorqea.bamboohr.com/careers/881) | Seattle, Washington, United States | $23/hour | 2026-12-16 | FY2026 H-1B LCAs (2) |
 | Olsson | [Civil Engineering Internship - Rail Traffic](https://job-boards.greenhouse.io/olsson/jobs/5511437008) | Irvine, CA |  | 2026-12-16 | FY2026 H-1B LCAs (11) |
 | Olsson | [Student Internship - Geotechnical](https://job-boards.greenhouse.io/olsson/jobs/5504228008) | Fayetteville, AR |  | 2026-12-16 | FY2026 H-1B LCAs (11) |
 | Turner & Townsend | [Design Review Consultant and Coordinator (Retail Bank Construction Projects)](https://jobs.smartrecruiters.com/TurnerTownsend/744000167276545-design-review-consultant-and-coordinator-retail-bank-construction-projects-) | USA wide, us (remote) | $65,000 to $80,000 | 2026-12-16 | FY2026 H-1B LCAs (81) |
 | Geo-Technology Associates Inc. | [Geotechnical Engineering Technician Internship](https://apply.workable.com/j/731FF6DB63) | York, Pennsylvania, United States |  | 2026-12-16 | FY2026 H-1B LCAs (1) |
 | Kiewit | [Structural Engineer - Kiewit Industrial & Water Engineering](https://kiewitcareers.kiewit.com/job/Lenexa-Structural-Engineer-Kiewit-Industrial-&-Water-Engineering-KS/1416426300/) | Lenexa, KS, US |  | 2026-12-15 | FY2026 H-1B LCAs (17) |
-| Coffman Engineers, Inc. | [Civil Engineering Entry Level Engineer (0-1Years)](https://jobs.smartrecruiters.com/CoffmanEngineersInc/744000167036324-civil-engineering-entry-level-engineer-0-1years-) | Los Angeles, CA, us | $75,000 to $82,000 | 2026-12-15 | FY2026 H-1B LCAs (3) |
 | Simpson Gumpertz & Heger | [Technical Intern, Structural Engineering Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8827748002?gh_jid=8827748002) · Summer 2027 | Chicago, Illinois, United States | $30.25 to $38.25/hour | 2026-12-15 | FY2026 H-1B LCAs (17) |
 | Olsson | [Entry-Level Civil Engineer - Site Design](https://job-boards.greenhouse.io/olsson/jobs/5493753008) | Des Moines, IA |  | 2026-12-13 | FY2026 H-1B LCAs (11) |
 | Olsson | [Entry-Level Civil Engineer - Site Design](https://job-boards.greenhouse.io/olsson/jobs/5447062008) | North Kansas City, MO; Overland Park, KS |  | 2026-12-13 | FY2026 H-1B LCAs (11) |
 | Olsson | [Entry-Level Civil Engineer - Site Design](https://job-boards.greenhouse.io/olsson/jobs/5433174008) | Springfield, MO |  | 2026-12-13 | FY2026 H-1B LCAs (11) |
 | Olsson | [Entry-level Civil Engineer - Site Design/Municipal](https://job-boards.greenhouse.io/olsson/jobs/4934474008) | Grand Island, NE; Kearney, NE; Lincoln, NE; Norfolk, NE; South Sioux C |  | 2026-12-13 | FY2026 H-1B LCAs (11) |
 | City and County of San Francisco | [Student Intern Program, Summer 2027 - Engineering, Architecture, Landscape Architecture, Construction Manageme](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017412521-student-intern-program-summer-2027-engineering-architecture-landscape-architecture-construction-management-project-management-and-land-surveying-public-works-5380-5381-5382-) · Summer 2027 | San Francisco, CA, us |  | 2026-12-12 | FY2026 H-1B LCAs (7) |
-| Coffman Engineers, Inc. | [Civil Engineering Entry Level Engineer (0-1Years)](https://jobs.smartrecruiters.com/CoffmanEngineersInc/744000166756518-civil-engineering-entry-level-engineer-0-1years-) | Los Angeles, CA, us | $75,000 to $82,000 | 2026-12-12 | FY2026 H-1B LCAs (3) |
 | Simpson Gumpertz & Heger | [Entry-Level Engineer, Geotechnical](https://www.sgh.com/careers/job-openings/view-job/8982862002?gh_jid=8982862002) | Waltham, Massachusetts, United States |  | 2026-12-12 | FY2026 H-1B LCAs (17) |
 | Simpson Gumpertz & Heger | [Technical Intern, Project Coordination Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8983965002?gh_jid=8983965002) · Summer 2027 | Newport Beach, California, United States | $30.25 to $38.25/hour | 2026-12-12 | FY2026 H-1B LCAs (17) |
 | Apex Companies | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/apexcompanies/jobs/5505648008) | Boise, ID | $60,000 to $80,000 | 2026-12-11 | FY2026 H-1B LCAs (5) |
 | Olsson | [Civil Engineering Internship- Site Design](https://job-boards.greenhouse.io/olsson/jobs/5464364008) | Norfolk, NE |  | 2026-12-11 | FY2026 H-1B LCAs (11) |
 | Olsson | [Entry-Level Transportation Engineer - Traffic & ITS](https://job-boards.greenhouse.io/olsson/jobs/5496579008) | Overland Park, KS |  | 2026-12-11 | FY2026 H-1B LCAs (11) |
 | Timmons Group | [New Graduate Civil Project Engineer I](https://jobs.smartrecruiters.com/TimmonsGroup1/744000166459398-new-graduate-civil-project-engineer-i) | Richmond, VA, us | $80,000 | 2026-12-11 | FY2026 H-1B LCAs (1) |
-| City and County of San Francisco | [Junior Engineer (Civil) [5201] - Citywide (Eligible List ID # C00496)](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017357456-junior-engineer-civil-5201-citywide-eligible-list-id-c00496-) | San Francisco, CA, us |  | 2026-12-10 | FY2026 H-1B LCAs (7) |
-| Simpson Gumpertz & Heger | [Technical Intern, Advanced Analysis Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8716382002?gh_jid=8716382002) · Summer 2027 | Atlanta, Georgia, United States | $30.25 to $38.25/hour | 2026-12-10 | FY2026 H-1B LCAs (17) |
 | Olsson | [Entry-Level Construction Material Testing Technician](https://job-boards.greenhouse.io/olsson/jobs/4772020008) | Lincoln, NE |  | 2026-12-10 | FY2026 H-1B LCAs (11) |
 | Olsson | [Entry-Level Construction Material Testing Technician](https://job-boards.greenhouse.io/olsson/jobs/4643428008) | La Vista, NE |  | 2026-12-10 | FY2026 H-1B LCAs (11) |
-| Turner & Townsend | [Design Review Consultant and Coordinator (Retail Bank Construction Projects)](https://jobs.smartrecruiters.com/TurnerTownsend/744000166092872-design-review-consultant-and-coordinator-retail-bank-construction-projects-) | USA wide, us (remote) | $65,000 to $80,000 | 2026-12-09 | FY2026 H-1B LCAs (81) |
 | Cornerstone Detention Products | [Estimator](https://cornerstonedetention.bamboohr.com/careers/202) | Tempe, Arizona, United States |  | 2026-12-09 | FY2026 H-1B LCAs (1) |
 | Timmons Group | [Civil Project Engineer I/II - Traffic Analysis & Planning](https://jobs.smartrecruiters.com/TimmonsGroup1/744000166060911-civil-project-engineer-i-ii-traffic-analysis-planning) | Raleigh, NC, us |  | 2026-12-09 | FY2026 H-1B LCAs (1) |
 | Timmons Group | [Civil Project Engineer I/II - Traffic Analysis & Planning](https://jobs.smartrecruiters.com/TimmonsGroup1/744000166062209-civil-project-engineer-i-ii-traffic-analysis-planning) | Columbia, SC, us |  | 2026-12-09 | FY2026 H-1B LCAs (1) |
@@ -54,18 +49,17 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Apex Companies | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/apexcompanies/jobs/5472044008) | Boise, ID | $60,000 to $80,000 | 2026-12-09 | FY2026 H-1B LCAs (5) |
 | Olsson | [Entry-Level Land Surveyor](https://job-boards.greenhouse.io/olsson/jobs/5503793008) | Oklahoma City, OK |  | 2026-12-08 | FY2026 H-1B LCAs (11) |
 | Turner & Townsend | [Assistant Project Manager - Data Center Construction](https://jobs.smartrecruiters.com/TurnerTownsend/744000165299529-assistant-project-manager-data-center-construction) | Haskell, Texas, us |  | 2026-12-05 | FY2026 H-1B LCAs (81) |
+| ChargePoint | [Metro Field Engineer](https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970008002) | US-CA-Remote | $37.31 to $50.47/hour | 2026-12-03 | FY2026 H-1B LCAs (21) |
 | ChargePoint | [Metro Field Engineer](https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970048002) | US-CA-Remote | $29.71 to $40.19/hour | 2026-12-03 | FY2026 H-1B LCAs (21) |
 | ChargePoint | [Metro Field Engineer](https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970042002) | US-CA-Remote | $29.71 to $40.19/hour | 2026-12-03 | FY2026 H-1B LCAs (21) |
 | ChargePoint | [Metro Field Engineer](https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970029002) | US-CA-Remote | $29.71 to $40.19/hour | 2026-12-03 | FY2026 H-1B LCAs (21) |
 | ChargePoint | [Metro Field Engineer](https://www.chargepoint.com/about/opportunities/job/?gh_jid=8969654002) | US-CA-Remote | $37.31 to $50.47/hour | 2026-12-03 | FY2026 H-1B LCAs (21) |
-| ChargePoint | [Metro Field Engineer](https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970008002) | US-CA-Remote | $37.31 to $50.47/hour | 2026-12-03 | FY2026 H-1B LCAs (21) |
 | Kiewit | [Weeks Marine Dredging - Field Engineer 1](https://kiewitcareers.kiewit.com/Weeks/job/Covington-Weeks-Marine-Dredging-Field-Engineer-1-LA-70433/1455368600/) | New Orleans, LA, US | $77,000 to $89,000 | 2026-12-03 | FY2026 H-1B LCAs (17) |
 | Kiewit | [Field Engineer Intern - Weeks Marine Dredging (Summer 2027)](https://kiewitcareers.kiewit.com/Weeks/job/Covington-Field-Engineer-Intern-Weeks-Marine-Dredging-%28Summer-2027%29-LA-70433/1455378400/) · Summer 2027 | Houma, LA, US |  | 2026-12-03 | FY2026 H-1B LCAs (17) |
 | EPS Group | [Construction Project Manager (Subsurface Utilities)](https://epsgroupinc.bamboohr.com/careers/275) | Mesa, Arizona, United States |  | 2026-12-02 | FY2026 H-1B LCAs (1) |
 | Kiewit | [Field Engineer 1 - Northern California District (KIECON) 1](https://kiewitcareers.kiewit.com/job/Antioch-Field-Engineer-1-Northern-California-District-%28KIECON%29-1-CA-94509/1454451200/) | Sacramento, CA, US | $87,000 to $96,000 | 2026-12-01 | FY2026 H-1B LCAs (17) |
 | 19six Architects | [Summer 2027 - Structural Engineering Internship](https://sixarchitects.bamboohr.com/careers/137) · Summer 2027 | Santa Barbara, California, United States |  | 2026-12-01 | FY2026 H-1B LCAs (2) |
 | M&T Bank | [Construction Administrator I](https://mtb.wd5.myworkdayjobs.com/MTB/job/York-PA/Construction-Administrator-I_R92447) | York, PA | $62,200 to $103,600 | 2026-11-26 | FY2026 H-1B LCAs (52) |
-| City and County of San Francisco | [Assistant Engineer (Civil) [5203] - Citywide (Eligible List ID # C00501)](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017080516-assistant-engineer-civil-5203-citywide-eligible-list-id-c00501-) | San Francisco, CA, us |  | 2026-11-25 | FY2026 H-1B LCAs (7) |
 | fairlife | [Project Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/fairlife/jobs/5231491007) · Summer 2027 | Goodyear, Arizona, United States | $28/hour | 2026-11-25 | FY2026 H-1B LCAs (4) |
 | Olsson | [Entry-Level Geotechnical Driller](https://job-boards.greenhouse.io/olsson/jobs/5448695008) | Oklahoma City, OK |  | 2026-11-24 | FY2026 H-1B LCAs (11) |
 | Stanley Consultants | [Student Intern 2027 - Transportation Traffic](https://jobs.lever.co/stanleygroup/d35b6223-29dd-474e-8920-29eaed01111f) | Chicago, IL |  | 2026-11-24 | FY2026 H-1B LCAs (3) |
@@ -138,7 +132,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Keeley Construction | [Project Engineer (May 2027 Grad)](https://job-boards.greenhouse.io/keeleyconstruction/jobs/4748658005) | St. Louis, Missouri, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | New Leaf Energy, Inc. | [Civil Engineer I](https://job-boards.greenhouse.io/newleafenergy/jobs/5277498007) | Boston, Massachusetts, United States | $76,022 to $85,793 | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | New Leaf Energy, Inc. | [Civil Engineer I](https://job-boards.greenhouse.io/newleafenergy/jobs/5274097007) | Lowell, Massachusetts, United States | $76,022 to $85,793 | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| Timmons Group | [Civil Engineering Internship - Summer 2027](https://jobs.smartrecruiters.com/TimmonsGroup1/744000158391809-civil-engineering-internship-summer-2027) · Summer 2027 | Columbia, SC, us |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Timmons Group | [Civil Engineering Internship - Summer 2027](https://jobs.smartrecruiters.com/TimmonsGroup1/744000158066779-civil-engineering-internship-summer-2027) · Summer 2027 | Ashburn, VA, us | $30/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | UiPath | [Associate Sales Representative - Federal Civilian](https://jobs.ashbyhq.com/uipath/153746e3-5302-4163-8f53-8550d9a15fc9) | Remote-Maryland |  | 2026-11-04 | FY2026 H-1B LCAs (36) |
 | Olsson | [Entry-Level Surveyor](https://job-boards.greenhouse.io/olsson/jobs/5456726008) | Holdrege, NE; Kearney, NE |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
@@ -158,7 +151,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Olsson | [Civil Engineering Internship - Data Centers Site Design](https://job-boards.greenhouse.io/olsson/jobs/5408678008) · Summer 2027 | Fort Worth, TX |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
 | THP Limited, Inc | [Project Engineer](https://thp.breezy.hr/p/cfa16b81a292-project-engineer) | Cincinnati, OH |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | THP Limited, Inc | [Project Engineer](https://thp.breezy.hr/p/733c5b319754-project-engineer) | Raleigh, NC |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| Timmons Group | [New Graduate Project Engineer I - Traffic Analysis & Planning](https://jobs.smartrecruiters.com/TimmonsGroup1/744000146048559-new-graduate-project-engineer-i-traffic-analysis-planning) | Richmond, VA, us | $77,000 | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Loenbro | [NextGen Project Engineer](https://job-boards.greenhouse.io/loenbro/jobs/4378221009) | Austin, TX; Cedar Rapids, Iowa, United States; Dallas, TX; Phoenix, AZ |  | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | Forgen | [Project Engineer](https://job-boards.greenhouse.io/forgen/jobs/5203382007) | Baton Rouge, Louisiana; Houston, Texas; Dallas, Texas (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (7) |
 | Nox Group | [ESTIMATOR](https://noxgroup.us/careers/?gh_jid=5373402008) | Phoenix, Arizona, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
@@ -166,16 +158,15 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | DLR Group | [Architectural Designer, Entry-Level K-12](https://job-boards.greenhouse.io/dlrgroup/jobs/5320328008) | Phoenix, Arizona, United States (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (12) |
 | Olsson | [Entry-Level Civil Engineer - Data Center](https://job-boards.greenhouse.io/olsson/jobs/5275707008) | Des Moines, IA; Lincoln, NE; Omaha, NE; Phoenix, AZ |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
 | Olsson | [Entry-Level Geotechnical Engineer - Rail](https://job-boards.greenhouse.io/olsson/jobs/5229228008) | La Vista, NE; Lincoln, NE; Oklahoma City, OK; Olathe, KS; Omaha, NE |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
+| Xometry | [DFM Project Engineer](https://job-boards.greenhouse.io/xometry/jobs/5141543007) | North Bethesda, MD | $65,000 to $85,000 | 2026-11-04 | FY2026 H-1B LCAs (13) |
 | Xometry | [DFM Project Engineer](https://job-boards.greenhouse.io/xometry/jobs/5141576007) | Denver, CO | $65,000 to $85,000 | 2026-11-04 | FY2026 H-1B LCAs (13) |
 | Xometry | [DFM Project Engineer](https://job-boards.greenhouse.io/xometry/jobs/5141579007) | Los Angeles, CA | $65,000 to $85,000 | 2026-11-04 | FY2026 H-1B LCAs (13) |
 | Xometry | [DFM Project Engineer](https://job-boards.greenhouse.io/xometry/jobs/5141549007) | Waltham, MA | $65,000 to $85,000 | 2026-11-04 | FY2026 H-1B LCAs (13) |
 | Xometry | [DFM Project Engineer](https://job-boards.greenhouse.io/xometry/jobs/5141545007) | Lexington, KY |  | 2026-11-04 | FY2026 H-1B LCAs (13) |
-| Xometry | [DFM Project Engineer](https://job-boards.greenhouse.io/xometry/jobs/5141543007) | North Bethesda, MD | $65,000 to $85,000 | 2026-11-04 | FY2026 H-1B LCAs (13) |
 | LotusWorks | [Construction Management Intern](https://job-boards.eu.greenhouse.io/lotusworks/jobs/4834787101) | Chandler, Arizona, United States |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | AKS Engineering & Forestry, LLC | [Structural Project Designer](https://job-boards.greenhouse.io/aksengineeringforestryllc/jobs/4174715009) | Medford, OR |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Uprite Construction | [Project Engineer](https://job-boards.greenhouse.io/upriteconstruction/jobs/5134733008) | Plano, TX |  | 2026-11-04 | FY2026 H-1B LCAs (3) |
 | Nox Group | [ESTIMATOR](https://noxgroup.us/careers/?gh_jid=4956975008) | Tulsa, Oklahoma, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| THP Limited, Inc | [Project Engineer](https://thp.breezy.hr/p/6c644a9a3e5d-project-engineer) | Cleveland, OH |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Olsson | [Entry-Level Construction Material Testing Technician](https://job-boards.greenhouse.io/olsson/jobs/4811702008) | Lincoln, NE |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
 | Burke Construction Group, Inc. | [Project Engineer](https://burkecgi.bamboohr.com/careers/24) | Las Vegas, Nevada, United States |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Siemens Energy | [Associate Project Engineer](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Associate-Project-Engineer/306455) | Raleigh, North Carolina, United States |  | 2026-11-03 | FY2026 H-1B LCAs (88) |

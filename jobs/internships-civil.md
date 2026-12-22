@@ -1,11 +1,20 @@
 # Internships and co-ops: Civil, construction and environmental
 
-669 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
+650 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| BGE, Inc | [HOUSTON - Structural Engineering - Transportation, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5517373008) | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 |  | 2026-12-22 |  |
+| BGE, Inc | [KATY - Structural Engineering - Transportation, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5517440008) | 23501 Cinco Ranch Blvd., Suite A-250, Katy, Texas 77494 |  | 2026-12-22 |  |
+| BGE Inc. Campus | [HOUSTON - Structural Engineering - Transportation, Internship](https://job-boards.greenhouse.io/bgeinccampus/jobs/5517372008) | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 |  | 2026-12-22 |  |
+| BGE Inc. Campus | [KATY - Structural Engineering - Transportation, Internship](https://job-boards.greenhouse.io/bgeinccampus/jobs/5517439008) | 23501 Cinco Ranch Blvd., Suite A-250, Katy, Texas 77494 |  | 2026-12-22 |  |
+| DN LLC | [Construction Management Intern](https://jobs.lever.co/dnllc/c94dfd02-8224-4aab-8d4d-e8d1d3b26571) | Littleton, CO |  | 2026-12-22 |  |
+| Nuro | [2027 Summer Intern, MS/PhD, Scenario Reconstruction](https://nuro.ai/careersitem?gh_jid=8470431) · Summer 2027 | Mountain View, California (HQ) |  | 2026-12-22 |  |
+| Kiewit | [Field Engineer Intern - Heavy Civil - Central District (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lone-Tree-Field-Engineer-Intern-Heavy-Civil-Central-District-%28Summer-2027%29-CO-80112/1426596700/) · Summer 2027 | Colorado Springs, CO, US | $21 to $25/hour | 2026-12-22 | FY2026 H-1B LCAs (17) |
+| Simpson Gumpertz & Heger | [Technical Intern, Structural Engineering Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8806894002?gh_jid=8806894002) · Summer 2027 | Washington, District of Columbia, United States | $30.25 to $38.25/hour | 2026-12-22 | FY2026 H-1B LCAs (17) |
+| Langan Engineering & Environmental Services | [Intern/Co-op – Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4356865009) · Summer 2027 | Irvine, California, United States | $25 to $32/hour | 2026-12-22 |  |
 | Horwitz | [2027 Engineering Internship](https://horwitzinc.bamboohr.com/careers/153) | New Hope, Minnesota, United States |  | 2026-12-21 |  |
 | Byrne & Jones | [Construction Project Intern](https://byrneandjones.bamboohr.com/careers/228) | St. Louis, Missouri, United States |  | 2026-12-21 |  |
 | Vestal Corporation | [Intern - Structural Engineering - Summer 2027](https://vestalcorporation.bamboohr.com/careers/132) · Summer 2027 | San Antonio, Texas, United States |  | 2026-12-21 |  |
@@ -17,9 +26,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Apex Clean Energy | [Construction Summer Associate](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167964959-construction-summer-associate) · Summer | Charlottesville, VA, us | $19 to $29/hour | 2026-12-19 | FY2026 H-1B LCAs (4) |
 | BGE, Inc | [FORT WORTH - Construction Management, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5515283008) | 777 Main St., Suite 1900, Fort Worth, Texas 76102 |  | 2026-12-19 |  |
 | BGE, Inc | [FRISCO - Land Development, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5515493008) | 2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034 |  | 2026-12-19 |  |
+| BGE, Inc | [FRISCO - Structural Engineering - Transportation, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5515421008) | 2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034 |  | 2026-12-19 |  |
 | BGE, Inc | [HOUSTON - Construction Management, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5515642008) | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 |  | 2026-12-19 |  |
 | BGE Inc. Campus | [FORT WORTH - Construction Management, Internship](https://job-boards.greenhouse.io/bgeinccampus/jobs/5515282008) | 777 Main St., Suite 1900, Fort Worth, Texas 76102 |  | 2026-12-19 |  |
 | BGE Inc. Campus | [FRISCO - Land Development, Internship](https://job-boards.greenhouse.io/bgeinccampus/jobs/5515492008) | 2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034 |  | 2026-12-19 |  |
+| BGE Inc. Campus | [FRISCO - Structural Engineering - Transportation, Internship](https://job-boards.greenhouse.io/bgeinccampus/jobs/5515422008) | 2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034 |  | 2026-12-19 |  |
 | BGE Inc. Campus | [HOUSTON - Construction Management, Internship](https://job-boards.greenhouse.io/bgeinccampus/jobs/5515641008) | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 |  | 2026-12-19 |  |
 | KPFF Consulting Engineers | [Civil Engineering Intern – Summer 2027](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017540026-civil-engineering-intern-summer-2027) · Summer 2027 | New York, NY, us | $28.50/hour | 2026-12-19 |  |
 | Kiewit | [Field Engineer Intern - Power Market (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lenexa-Field-Engineer-Intern-Power-Market-%28Summer-2027%29-KS/1415759600/) · Summer 2027 | Houston, TX, US | $20 to $25/hour | 2026-12-19 | FY2026 H-1B LCAs (17), no visa sponsorship |
@@ -32,19 +43,13 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Geo-Technology Associates Inc. | [Geotechnical Engineering Technician Internship](https://apply.workable.com/j/5E32C42A4A) · Summer 2027 | Alliance, Ohio, United States | $18 to $20/hour | 2026-12-18 | FY2026 H-1B LCAs (1) |
 | Netflix | [Internet Measurement Research Intern - OpenConnect Edge & Traffic Control, Summer 2027](https://explore.jobs.netflix.net/careers/job/790320171999) · Summer 2027 | Los Gatos, California, United States of America | $40 to $110/hour | 2026-12-18 |  |
 | LaBella Associates | [Intern - Construction Services](https://apply.workable.com/j/65FA714931) | Rochester, New York, United States | $18 to $19/hour | 2026-12-18 |  |
-| LaBella Associates | [Intern - Landscape Architecture](https://apply.workable.com/j/BB218E9BC6) | Rochester, New York, United States | $16 to $20/hour | 2026-12-18 |  |
 | OHM Advisors | [Civil Engineering Intern (Hiring for May 2027) - Northern Michigan](https://apply.workable.com/j/60F69B047C) | Mount Pleasant, Michigan, United States |  | 2026-12-18 |  |
-| ARCO/Murray National Construction | [Construction Project Manager Intern (Summer 2027)](https://job-boards.greenhouse.io/amn/jobs/4379206009) · Summer 2027 | Chicago, IL, US | $27 to $28/hour | 2026-12-18 |  |
 | Trilon Group | [Transportation Engineering Intern](https://trilongroup.pinpointhq.com/en/postings/197069c8-a3f3-42cb-9d38-08f6f9eea825) · Summer 2027 | Los Angeles, California | $24 to $26/hour | 2026-12-18 |  |
 | Trilon Group | [Transportation Engineering Intern](https://trilongroup.pinpointhq.com/en/postings/b17fe0db-5f07-4c6d-b674-2a9315fe5e82) · Summer 2027 | Oakland, California | $24 to $26/hour | 2026-12-18 |  |
 | Trilon Group | [Transportation Engineering Intern](https://trilongroup.pinpointhq.com/en/postings/4336824d-b75f-4a27-bc44-d00eecbb1d63) · Summer 2027 | Atlanta, Georgia | $24 to $26/hour | 2026-12-18 |  |
 | AECOM | [Traffic Engineer Intern](https://jobs.smartrecruiters.com/AECOM2/744000167449799-traffic-engineer-intern) · Summer 2027 | Birmingham, AL, us |  | 2026-12-17 | no visa sponsorship, US citizens/persons only |
 | Esrtreit | [Design & Construction Intern](https://jobs.lever.co/esrtreit/6e1d2595-1b5d-4732-9a3d-191ab4efef31) | New York, New York, United States | $22.50/hour | 2026-12-17 |  |
 | HF Sinclair | [Intern, Construction - Project Controls](https://careers.hfsinclair.com/job/Tulsa-Intern%2C-Construction-Project-Controls-OK-74107/1459260800/) | El Dorado, KS, US |  | 2026-12-17 | FY2026 H-1B LCAs (6) |
-| AECOM | [Construction Intern – AECOM Hunt](https://jobs.smartrecruiters.com/AECOM2/744000167313169-construction-intern-aecom-hunt) | Jacksonville, FL, us |  | 2026-12-16 | no visa sponsorship |
-| AECOM | [Construction Intern - AECOM Tishman](https://jobs.smartrecruiters.com/AECOM2/744000167289265-construction-intern-aecom-tishman) | New York, NY, us |  | 2026-12-16 | no visa sponsorship |
-| Anchor QEA | [Internship - Environmental Engineering](https://anchorqea.bamboohr.com/careers/879) | Irvine, California, United States | $23/hour | 2026-12-16 | FY2026 H-1B LCAs (2) |
-| Anchor QEA | [Internship - Environmental Engineering](https://anchorqea.bamboohr.com/careers/880) | Madison, Wisconsin, United States | $23/hour | 2026-12-16 | FY2026 H-1B LCAs (2) |
 | Anchor QEA | [Internship - Environmental Engineering](https://anchorqea.bamboohr.com/careers/881) | Seattle, Washington, United States | $23/hour | 2026-12-16 | FY2026 H-1B LCAs (2) |
 | Bacon Farmer Workman/Marcum Engineering | [Civil Engineering Intern - Transportation](https://bfweng.bamboohr.com/careers/292) | Cape Girardeau, Missouri, United States |  | 2026-12-16 |  |
 | Bacon Farmer Workman/Marcum Engineering | [Civil Engineering Intern - Transportation](https://bfweng.bamboohr.com/careers/295) | Springfield, Illinois, United States |  | 2026-12-16 |  |
@@ -64,10 +69,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Simpson Gumpertz & Heger | [Technical Intern, Structural Engineering Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8827748002?gh_jid=8827748002) · Summer 2027 | Chicago, Illinois, United States | $30.25 to $38.25/hour | 2026-12-15 | FY2026 H-1B LCAs (17) |
 | Trilon Group | [Transportation Engineering Intern](https://trilongroup.pinpointhq.com/en/postings/1c9b3e97-4c5c-47df-b3fc-8ec19e8a5d50) | Houston, Texas | $24 to $26/hour | 2026-12-15 |  |
 | City and County of San Francisco | [Student Intern Program, Summer 2027 - Engineering, Architecture, Landscape Architecture, Construction Manageme](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017412521-student-intern-program-summer-2027-engineering-architecture-landscape-architecture-construction-management-project-management-and-land-surveying-public-works-5380-5381-5382-) · Summer 2027 | San Francisco, CA, us |  | 2026-12-12 | FY2026 H-1B LCAs (7) |
-| Coffman Engineers, Inc. | [Civil Engineering Intern](https://jobs.smartrecruiters.com/CoffmanEngineersInc/744000166756619-civil-engineering-intern) · Summer 2027 | Los Angeles, CA, us | $27/hour | 2026-12-12 | FY2026 H-1B LCAs (3), no visa sponsorship |
 | AECOM | [Civil Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000166733920-civil-engineering-intern) | Grand Rapids, MI, us |  | 2026-12-12 |  |
 | Simpson Gumpertz & Heger | [Technical Intern, Project Coordination Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8983965002?gh_jid=8983965002) · Summer 2027 | Newport Beach, California, United States | $30.25 to $38.25/hour | 2026-12-12 | FY2026 H-1B LCAs (17) |
-| AECOM | [Construction Intern - AECOM Hunt](https://jobs.smartrecruiters.com/AECOM2/744000166486400-construction-intern-aecom-hunt) · Summer 2027 | Philadelphia, PA, us |  | 2026-12-11 |  |
 | AECOM | [Structural Dam Safety Engineer Intern](https://jobs.smartrecruiters.com/AECOM2/744000166486219-structural-dam-safety-engineer-intern) | Germantown, MD, us |  | 2026-12-11 | no visa sponsorship, US citizens/persons only |
 | Black & Veatch | [Civil Engineer Intern - Water (Charleston)](https://careers.bv.com/job/Charleston-Civil-Engineer-Intern-Water-%28Charleston%29-SC-29401/1465171233/) | Charleston, SC, US |  | 2026-12-11 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Bohler | [Civil Engineering Intern - Land Development, Summer 2027](https://jobs.gem.com/bohler-/am9icG9zdDrHCxQ3UHSrDINuNSBw-1Ui) · Summer 2027 | DC - Washington |  | 2026-12-11 | no visa sponsorship, US citizens/persons only |
@@ -75,24 +78,22 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Fluor | [Structural Engineering Intern (Part-Time)](https://careers.fluor.com/careers/job/1099557654301) | Aliso Viejo, US-CA, United States | $42,000 to $72,000 | 2026-12-11 |  |
 | Olsson | [Civil Engineering Internship- Site Design](https://job-boards.greenhouse.io/olsson/jobs/5464364008) | Norfolk, NE |  | 2026-12-11 | FY2026 H-1B LCAs (11) |
 | Veolia Environnement SA | [Project Engineering Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166526449-project-engineering-intern) | Minnetonka, MN, us | $25/hour | 2026-12-11 | no visa sponsorship |
-| OneFourTwo Design Group | [Architectural Intern (Summer 2027)](https://job-boards.greenhouse.io/onefourtwo/jobs/4544480009) · Summer 2027 | New York, NY, US; White Plains, NY, US |  | 2026-12-10 |  |
-| OneFourTwo Design Group | [Architectural Intern (Summer 2027)](https://job-boards.greenhouse.io/onefourtwo/jobs/4544350009) · Summer 2027 | Richmond, VA, US |  | 2026-12-10 |  |
-| OneFourTwo Design Group | [Architectural Intern (Summer 2027)](https://job-boards.greenhouse.io/onefourtwo/jobs/4544338009) · Summer 2027 | Raleigh, NC, US |  | 2026-12-10 |  |
-| OneFourTwo Design Group | [Architectural Intern (Summer 2027)](https://job-boards.greenhouse.io/onefourtwo/jobs/4544357009) · Summer 2027 | King of Prussia, PA, US |  | 2026-12-10 |  |
-| OneFourTwo Design Group | [Architectural Intern (Summer 2027)](https://job-boards.greenhouse.io/onefourtwo/jobs/4544300009) · Summer 2027 | Ponte Vedra Beach, FL, US |  | 2026-12-10 |  |
-| OneFourTwo Design Group | [Architectural Intern (Summer 2027)](https://job-boards.greenhouse.io/onefourtwo/jobs/4540502009) · Summer 2027 | Houston, TX, US |  | 2026-12-10 |  |
 | OneFourTwo Design Group | [Architectural Intern (Summer 2027)](https://job-boards.greenhouse.io/onefourtwo/jobs/4540493009) · Summer 2027 | Atlanta, GA, US |  | 2026-12-10 |  |
 | OneFourTwo Design Group | [Architectural Intern (Summer 2027)](https://job-boards.greenhouse.io/onefourtwo/jobs/4544307009) · Summer 2027 | Charlotte, NC, US |  | 2026-12-10 |  |
-| Simpson Gumpertz & Heger | [Technical Intern, Advanced Analysis Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8716382002?gh_jid=8716382002) · Summer 2027 | Atlanta, Georgia, United States | $30.25 to $38.25/hour | 2026-12-10 | FY2026 H-1B LCAs (17) |
+| OneFourTwo Design Group | [Architectural Intern (Summer 2027)](https://job-boards.greenhouse.io/onefourtwo/jobs/4540502009) · Summer 2027 | Houston, TX, US |  | 2026-12-10 |  |
+| OneFourTwo Design Group | [Architectural Intern (Summer 2027)](https://job-boards.greenhouse.io/onefourtwo/jobs/4544300009) · Summer 2027 | Ponte Vedra Beach, FL, US |  | 2026-12-10 |  |
+| OneFourTwo Design Group | [Architectural Intern (Summer 2027)](https://job-boards.greenhouse.io/onefourtwo/jobs/4544357009) · Summer 2027 | King of Prussia, PA, US |  | 2026-12-10 |  |
+| OneFourTwo Design Group | [Architectural Intern (Summer 2027)](https://job-boards.greenhouse.io/onefourtwo/jobs/4544338009) · Summer 2027 | Raleigh, NC, US |  | 2026-12-10 |  |
+| OneFourTwo Design Group | [Architectural Intern (Summer 2027)](https://job-boards.greenhouse.io/onefourtwo/jobs/4544350009) · Summer 2027 | Richmond, VA, US |  | 2026-12-10 |  |
+| OneFourTwo Design Group | [Architectural Intern (Summer 2027)](https://job-boards.greenhouse.io/onefourtwo/jobs/4544480009) · Summer 2027 | New York, NY, US; White Plains, NY, US |  | 2026-12-10 |  |
 | AECOM | [Water Resources Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000166210240-water-resources-engineering-intern) | Dallas, TX, us |  | 2026-12-09 | no visa sponsorship |
 | Coffman Engineers, Inc. | [Structural Engineering Intern](https://jobs.smartrecruiters.com/CoffmanEngineersInc/744000166064349-structural-engineering-intern) | Seattle, WA, us | $26 to $32/hour | 2026-12-09 | FY2026 H-1B LCAs (3), no visa sponsorship |
 | Langan Engineering & Environmental Services | [Intern/Co-op – Geotechnical Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4531328009) · Summer 2027 | Milwaukee, WI |  | 2026-12-09 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op – Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532893009) · Summer 2027 | Cincinnati, Ohio, United States |  | 2026-12-09 |  |
-| Langan Engineering & Environmental Services | [Intern/Co-op – Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4530607009) · Summer 2027 | Phoenix, Arizona, United States |  | 2026-12-09 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op – Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532610009) · Summer 2027 | Columbus, Ohio, United States |  | 2026-12-09 |  |
+| Langan Engineering & Environmental Services | [Intern/Co-op – Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4530607009) · Summer 2027 | Phoenix, Arizona, United States |  | 2026-12-09 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op – Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4540281009) · Summer 2027 | Detroit, MI |  | 2026-12-09 |  |
 | Monteith Construction | [Construction Operations Intern](https://ats.rippling.com/monteith/jobs/0b92bcd1-c429-4a91-b43e-17cd74251b5c) · Summer 2027 | Winston Salem, NC |  | 2026-12-09 |  |
-| KPFF Consulting Engineers | [Transportation Engineering Internship](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017297046-transportation-engineering-internship-) · Summer 2027 | Spokane, WA, us | $28 to $32/hour | 2026-12-08 |  |
 | BioMed Realty | [Internship - Construction Accounting, San Diego (Summer 2027)](https://job-boards.greenhouse.io/biomedrealty/jobs/4734087006) · Summer 2027 | San Diego, CA | $21 to $30/hour | 2026-12-08 |  |
 | Veolia Environnement SA | [Field Engineering Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165843169-field-engineering-intern) | Salt Lake City, UT, us | $21.32 to $24.21/hour | 2026-12-08 | no visa sponsorship |
 | Veolia Environnement SA | [Field Engineering Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165834969-field-engineering-intern) | Commerce City, CO, us | $21.32 to $24.21/hour | 2026-12-08 | no visa sponsorship |
@@ -115,14 +116,12 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | KPFF Consulting Engineers | [2027 Structural Engineer Summer Internship - Current Juniors](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017206126-2027-structural-engineer-summer-internship-current-juniors) · Summer | Los Angeles, CA, us (hybrid) | $29.50/hour | 2026-12-03 |  |
 | KPFF Consulting Engineers | [2027 Structural Engineer Summer Internship - Seniors and MS Students](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017206076-2027-structural-engineer-summer-internship-seniors-and-ms-students) · Summer | Irvine, CA, us (hybrid) | $31.50/hour | 2026-12-03 |  |
 | KPFF Consulting Engineers | [2027 Structural Engineer Summer Internship - Seniors and MS Students](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017206026-2027-structural-engineer-summer-internship-seniors-and-ms-students) · Summer | Los Angeles, CA, us (hybrid) | $31.50/hour | 2026-12-03 |  |
-| AECOM | [Civil Engineering Co-Op - Remediation](https://jobs.smartrecruiters.com/AECOM2/744000164869300-civil-engineering-co-op-remediation) | Atlanta, GA, us |  | 2026-12-03 | US citizens/persons only |
 | Jacuzzi Group | [Construction - Apprentice Installer](https://apply.workable.com/j/4D7A49BAEF) | Phoenix, Arizona, United States | $19/hour | 2026-12-03 |  |
 | Kiewit | [Field Engineer Intern - Weeks Marine Dredging (Summer 2027)](https://kiewitcareers.kiewit.com/Weeks/job/Covington-Field-Engineer-Intern-Weeks-Marine-Dredging-%28Summer-2027%29-LA-70433/1455378400/) · Summer 2027 | Houma, LA, US |  | 2026-12-03 | FY2026 H-1B LCAs (17) |
 | Veolia Environnement SA | [Field Engineering Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164877834-field-engineering-intern) | Auburn, AL, us | $21.32 to $24.21/hour | 2026-12-03 | no visa sponsorship |
 | Veolia Environnement SA | [Field Engineering Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164865035-field-engineering-intern) | Warren, PA, us | $21.32 to $24.21/hour | 2026-12-03 | no visa sponsorship |
 | Zachry Group | [Civil Engineer Intern](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16669) | Charlotte, NC, United States |  | 2026-12-03 |  |
 | KPFF Consulting Engineers | [Civil Engineering Internship](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017173946-civil-engineering-internship) | Seattle, WA, us | $27 to $32/hour | 2026-12-02 |  |
-| AECOM | [Water Resources Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000164641251-water-resources-engineering-intern) | El Paso, TX, us |  | 2026-12-02 | US citizens/persons only |
 | Black & Veatch | [Structural Engineer Intern, Transmission Line (Denver)](https://careers.bv.com/job/Greenwood-Village-Structural-Engineer-Intern%2C-Transmission-Line-%28Denver%29-CO-80110/1462314533/) | Greenwood Village, CO, US |  | 2026-12-02 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Wind Energy Transmission Texas | [Summer 2027 Civil/Structural Engineering Intern](https://windenergyoftexas.bamboohr.com/careers/151) · Summer 2027 | Austin, Texas, United States |  | 2026-12-02 |  |
 | WM (Waste Management) | [Civil Engineering / Environmental Intern](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356282) | Nashville, TN, United States |  | 2026-12-02 |  |
@@ -157,12 +156,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BKF | [2027 Summer Civil Engineering Intern - Land Development](https://apply.workable.com/j/E6920C5D2D) · Summer 2027 | Portland, Oregon, United States | $22 to $33/hour | 2026-11-20 |  |
 | ARCO Companies | [Construction Project Manager Intern (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380030009) · Summer 2027 | Fort Myers, FL, US |  | 2026-11-20 |  |
 | ARCO/Murray Construction Company | [Construction Project Manager Intern (Summer 2027)](https://job-boards.greenhouse.io/amcc/jobs/4379232009) · Summer 2027 | Fort Myers, FL, US |  | 2026-11-20 |  |
-| AECOM | [Traffic/ITS Intern](https://jobs.smartrecruiters.com/AECOM2/744000162370859-traffic-its-intern) | Grand Rapids, MI, us |  | 2026-11-19 | no visa sponsorship |
 | AECOM | [Civil Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000162363429-civil-engineering-intern) · Fall 2026 | Murray, UT, us |  | 2026-11-19 | no visa sponsorship |
 | DLR Group | [Structural Engineering Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5486592008) · Summer 2027 | Chicago, Illinois, United States | $20 to $26/hour | 2026-11-19 | FY2026 H-1B LCAs (12), no visa sponsorship |
 | Dubak Electrical | [Construction Management Summer 2027 - Internship](https://dubak.bamboohr.com/careers/315) · Summer 2027 | La Grange Park, Illinois, United States | $20/hour | 2026-11-19 |  |
 | Simpson Gumpertz & Heger | [Technical Intern, Structural Engineering Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8816500002?gh_jid=8816500002) · Summer 2027 | Houston, Texas, United States | $30.25 to $38.25/hour | 2026-11-19 | FY2026 H-1B LCAs (17) |
-| AECOM | [Highway Civil Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000162187579-highway-civil-engineering-intern) | Conshohocken, PA, us |  | 2026-11-18 | no visa sponsorship |
 | Bohler | [Civil Engineering Intern, Wastewater Design - Land Development, Summer 2027](https://jobs.gem.com/bohler-/am9icG9zdDrPqXWKxV69yj5iMtvtfUAj) · Summer 2027 | NY - Melville |  | 2026-11-17 | no visa sponsorship, US citizens/persons only |
 | Flowserve | [Project Engineer Co-op](https://flowserve.wd1.myworkdayjobs.com/applied/job/Rancho-Dominguez-California-US/Project-Engineer-Co-op_R-21052) | Rancho Dominguez, California US | $17.47 to $26.20/hour | 2026-11-17 |  |
 | Paradigm Power Delivery Inc. | [Intern - Summer 2027](https://apply.workable.com/j/74BBC98E0B) · Summer 2027 | Overland Park, Kansas, United States |  | 2026-11-17 |  |
@@ -177,10 +174,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Galaxy | [2027 Construction Intern-Afton, Texas](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6256113004) | Afton, Texas |  | 2026-11-13 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op – Geotechnical Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4485319009) · Summer 2027 | Phoenix, Arizona, United States |  | 2026-11-13 |  |
 | Black & Veatch | [Structural Engineer Intern, Transmission Line (Bloomington)](https://careers.bv.com/job/Bloomington-Structural-Engineer-Intern%2C-Transmission-Line-%28Bloomington%29-MN/1456613233/) | Bloomington, MN, US | $19.71 to $36.86/hour | 2026-11-12 | FY2026 H-1B LCAs (113), no visa sponsorship |
-| AWP Safety | [Traffic Control Flagger - Apprentice](https://jobs.smartrecruiters.com/AWPSafety/744000161103414-traffic-control-flagger-apprentice) | Santa Ana, CA, us |  | 2026-11-12 |  |
 | JHA Companies | [Architectural Intern](https://jha-companies.breezy.hr/p/097c5a27759e-architectural-intern) · Summer 2027 | Moosic, PA |  | 2026-11-12 |  |
 | Black & Veatch | [Civil Engineer Intern - Water (Richmond)](https://careers.bv.com/job/Richmond-Civil-Engineer-Intern-Water-%28Richmond%29-VA-23173/1455795033/) | Richmond, VA, US | $18.72 to $36.27/hour | 2026-11-11 | FY2026 H-1B LCAs (113), no visa sponsorship |
-| AWP Safety | [Traffic Control Supervisor Apprentice](https://jobs.smartrecruiters.com/AWPSafety/744000160928919-traffic-control-supervisor-apprentice) | Frederick, CO, us | $35/hour | 2026-11-11 |  |
 | Coffman Engineers, Inc. | [Structural Engineering Intern](https://jobs.smartrecruiters.com/CoffmanEngineersInc/744000160956676-structural-engineering-intern) | Anchorage, AK, us |  | 2026-11-11 | FY2026 H-1B LCAs (3), no visa sponsorship |
 | AECOM | [Water Resources Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000160727549-water-resources-engineering-intern) | Philadelphia, PA, us |  | 2026-11-10 | no visa sponsorship |
 | Simpson Gumpertz & Heger | [Technical Intern, Advanced Structural Analysis Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8934834002?gh_jid=8934834002) · Summer 2027 | Waltham, Massachusetts, United States | $30.25 to $38.25/hour | 2026-11-10 | FY2026 H-1B LCAs (17) |
@@ -189,7 +184,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Summit Contracting | [Post Frame Construction Summer Internship](https://buildsummit.bamboohr.com/careers/449) · Summer | Brookings, South Dakota, United States |  | 2026-11-10 |  |
 | Summit Contracting | [Post Frame Construction Summer Internship](https://buildsummit.bamboohr.com/careers/450) · Summer | Seward, Nebraska, United States |  | 2026-11-10 |  |
 | Summit Contracting | [Post Frame Construction Summer Internship](https://buildsummit.bamboohr.com/careers/451) · Summer | Norfolk, Nebraska, United States |  | 2026-11-10 |  |
-| The Boring Company | [Architectural Design Intern](https://jobs.gem.com/the-boring-company/a5c7f7e0-c4a6-4f4e-8adb-f631b457b3c4) | Las Vegas, NV |  | 2026-11-10 |  |
+| The Boring Company | [Architectural Design Intern - Spring 2027](https://jobs.gem.com/the-boring-company/a5c7f7e0-c4a6-4f4e-8adb-f631b457b3c4) · Spring 2027 | Las Vegas, NV |  | 2026-11-10 |  |
 | Simpson Gumpertz & Heger | [Technical Intern, Structural Engineering Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8924066002?gh_jid=8924066002) · Summer 2027 | Oakland, California, United States | $30.25 to $38.25/hour | 2026-11-09 | FY2026 H-1B LCAs (17) |
 | Simpson Gumpertz & Heger | [Technical Intern, Advanced Structural Analysis Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8917119002?gh_jid=8917119002) · Summer 2027 | Tampa, Florida, United States | $30.25 to $38.25/hour | 2026-11-09 | FY2026 H-1B LCAs (17) |
 | Simpson Gumpertz & Heger | [Technical Co-op, Advanced Structural Analysis Spring 2027](https://www.sgh.com/careers/job-openings/view-job/8879385002?gh_jid=8879385002) · Spring 2027 | Waltham, Massachusetts, United States | $30.25 to $38.25/hour | 2026-11-09 | FY2026 H-1B LCAs (17) |
@@ -277,7 +272,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Water Resources Group | [2027 Internship - Construction Management and Estimating, Civil Construction](https://wrgroup.bamboohr.com/careers/99) | Deerwood, Minnesota, United States |  | 2026-11-05 |  |
 | KCI Construction | [2027 Project Engineer Summer Intern](https://kciconstruction.bamboohr.com/careers/177) · Summer | Creve Coeur, Missouri, United States |  | 2026-11-05 |  |
 | Anderson Group Inc. | [Apprentice Carpenter (Commercial) / Nor-Son Construction, LLC](https://norson.bamboohr.com/careers/87) | Baxter, Minnesota, United States |  | 2026-11-05 |  |
-| DN LLC | [Construction Management Intern](https://jobs.lever.co/dnllc/48f24592-487a-49b3-80d1-dbafdf2ea54d) | Littleton, CO |  | 2026-11-05 |  |
 | Schmid & Rhodes Construction | [Seasonal Construction Laborer / Intern](https://schmidandrhodes.bamboohr.com/careers/37) | Knoxville, Tennessee, United States |  | 2026-11-05 |  |
 | BHS Construction | [Construction Intern](https://bhsconstruction.bamboohr.com/careers/35) | Manhattan, Kansas, United States |  | 2026-11-05 |  |
 | McGuire & Hester | [Project Engineer Intern](https://mcguire-hester.breezy.hr/p/99d5b4e4245d-project-engineer-intern) | Bay Area, CA | $26.50 to $30.50/hour | 2026-11-05 |  |
@@ -295,7 +289,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | W.E. O'Neil Construction | [Assistant Project Engineer (Summer Intern)](https://weoneil.pinpointhq.com/en/postings/283a7256-bfce-406c-856b-dac7bbc692ed) · Summer | Phoenix, Arizona |  | 2026-11-05 |  |
 | Ausland Group | [Project Engineer Internship, Construction](https://ausland.bamboohr.com/careers/197) | Grants Pass, Oregon, United States |  | 2026-11-04 |  |
 | Ausland Group | [Project Engineer Internship, Construction](https://ausland.bamboohr.com/careers/198) | Eugene, Oregon, United States |  | 2026-11-04 |  |
-| Murray Company | [Construction Project Engineer Intern – Summer 2027](https://murrayco.bamboohr.com/careers/85) · Summer 2027 | St. Louis, Missouri, United States |  | 2026-11-04 |  |
 | ARCO Companies | [Construction Project Manager Intern or Co-op (2027)](https://job-boards.greenhouse.io/arco/jobs/4479411009) | Greenville, SC, US |  | 2026-11-04 |  |
 | ARCO Design/Build | [Construction Project Manager Intern or Co-op (2027)](https://job-boards.greenhouse.io/arcodb/jobs/4479392009) | Greenville, SC, US |  | 2026-11-04 |  |
 | Align Builders | [Project Engineer Intern](https://jobs.gem.com/align-builders/am9icG9zdDq0gWvu6UIp1wxQ20CPX9nd) | Orange County, San Diego County , Los Angeles County | $25/hour | 2026-11-04 |  |
@@ -307,7 +300,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Benesch | [Structural Engineering Internship](https://www.benesch.com/job-openings/5278752007?gh_jid=5278752007) | Kansas City, KS |  | 2026-11-04 |  |
 | Fluor | [Engineering Technician I - Civil Structural Intern](https://careers.fluor.com/careers/job/1099556860687) | Houston, US-TX, United States | $43,000 to $66,000 | 2026-11-04 |  |
 | KPFF Consulting Engineers | [Survey - Land Surveying Intern](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990016464336-survey-land-surveying-intern) | Los Angeles, CA, us | $25/hour | 2026-11-04 |  |
-| Timmons Group | [Civil Engineering Internship - Summer 2027](https://jobs.smartrecruiters.com/TimmonsGroup1/744000158391809-civil-engineering-internship-summer-2027) · Summer 2027 | Columbia, SC, us |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Bohler | [Civil Engineering Intern - Land Development, Summer 2027](https://jobs.gem.com/bohler-/am9icG9zdDrqv5WhBed4AcV8di5BIZZS) · Summer 2027 | FL - Tampa |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | Timmons Group | [Civil Engineering Internship - Summer 2027](https://jobs.smartrecruiters.com/TimmonsGroup1/744000158066779-civil-engineering-internship-summer-2027) · Summer 2027 | Ashburn, VA, us | $30/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Benesch | [Bridge Design & Structural Engineering Internship](https://www.benesch.com/job-openings/5275071007?gh_jid=5275071007) | Glastonbury, CT | $18 to $30/hour | 2026-11-04 |  |
@@ -338,8 +330,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | KPFF Consulting Engineers | [Structural Engineering Intern](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990015862167-structural-engineering-intern) | Long Beach, CA, us | $27 to $32/hour | 2026-11-04 |  |
 | Aalo Atomics | [Summer 2027 Field Engineering Intern - Austin, TX](https://ats.rippling.com/aalo-atomics/jobs/8da524b0-7184-4a49-b682-dc2e62696285) · Summer 2027 | Austin, TX |  | 2026-11-04 |  |
 | DLR Group | [Civil Engineering Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5441775008) · Summer 2027 | Orlando, Florida, United States |  | 2026-11-04 | FY2026 H-1B LCAs (12), no visa sponsorship |
-| DLR Group | [Structural Engineering Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5441805008) · Summer 2027 | Dallas, Texas, United States |  | 2026-11-04 | FY2026 H-1B LCAs (12), no visa sponsorship |
 | DLR Group | [Structural Engineering Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5441213008) · Summer 2027 | Minneapolis, Minnesota, United States | $20 to $26/hour | 2026-11-04 | FY2026 H-1B LCAs (12), no visa sponsorship |
+| DLR Group | [Structural Engineering Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5441805008) · Summer 2027 | Dallas, Texas, United States |  | 2026-11-04 | FY2026 H-1B LCAs (12), no visa sponsorship |
 | Langan Engineering & Environmental Services | [Intern/Co-op – Geotechnical Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4407424009) · Summer 2027 | Syracuse, NY | $23 to $30/hour | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op - Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4375358009) · Summer 2027 | Fort Lauderdale, Florida, United States |  | 2026-11-04 |  |
 | AECOM | [Construction Safety Intern – AECOM Hunt](https://jobs.smartrecruiters.com/AECOM2/744000152778599-construction-safety-intern-aecom-hunt) · Summer 2027 | Chicago, IL, us |  | 2026-11-04 | no visa sponsorship |
@@ -359,16 +351,16 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | KPFF Consulting Engineers | [Structural Engineering Internship - Summer 2027](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990015734928-structural-engineering-internship-summer-2027) · Summer 2027 | Austin, TX, us | $25 to $33/hour | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op – Geotechnical Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4419508009) · Summer 2027 | Houston, TX |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op – Traffic Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4421070009) · Summer 2027 | New York, NY | $25 to $32/hour | 2026-11-04 |  |
-| Morrison-Maierle | [Civil Engineer Internship](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4422571009) | Sheridan, WY | $25 to $30/hour | 2026-11-04 |  |
-| Morrison-Maierle | [Civil Engineer Internship](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4422425009) | Missoula, MT | $25 to $30/hour | 2026-11-04 |  |
-| Morrison-Maierle | [Civil Engineer Internship](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4422540009) | Spokane, WA | $25 to $30/hour | 2026-11-04 |  |
-| Morrison-Maierle | [Civil Engineer Internship](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4422406009) | Great Falls, MT | $25 to $30/hour | 2026-11-04 |  |
-| Morrison-Maierle | [Civil Engineer Internship](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4422544009) | Bend, OR | $25 to $30/hour | 2026-11-04 |  |
-| Morrison-Maierle | [Civil Engineer Internship](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4422399009) | Billings, MT | $25 to $30/hour | 2026-11-04 |  |
-| Morrison-Maierle | [Civil Engineer Internship](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4422393009) | Bozeman, MT | $25 to $30/hour | 2026-11-04 |  |
 | Morrison-Maierle | [Civil Engineer Internship](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4422558009) | Gillette, WY | $25 to $30/hour | 2026-11-04 |  |
+| Morrison-Maierle | [Civil Engineer Internship](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4422399009) | Billings, MT | $25 to $30/hour | 2026-11-04 |  |
+| Morrison-Maierle | [Civil Engineer Internship](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4422406009) | Great Falls, MT | $25 to $30/hour | 2026-11-04 |  |
 | Morrison-Maierle | [Civil Engineer Internship](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4422414009) | Helena, MT | $25 to $30/hour | 2026-11-04 |  |
 | Morrison-Maierle | [Civil Engineer Internship](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4422418009) | Kalispell, MT | $25 to $30/hour | 2026-11-04 |  |
+| Morrison-Maierle | [Civil Engineer Internship](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4422425009) | Missoula, MT | $25 to $30/hour | 2026-11-04 |  |
+| Morrison-Maierle | [Civil Engineer Internship](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4422393009) | Bozeman, MT | $25 to $30/hour | 2026-11-04 |  |
+| Morrison-Maierle | [Civil Engineer Internship](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4422540009) | Spokane, WA | $25 to $30/hour | 2026-11-04 |  |
+| Morrison-Maierle | [Civil Engineer Internship](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4422544009) | Bend, OR | $25 to $30/hour | 2026-11-04 |  |
+| Morrison-Maierle | [Civil Engineer Internship](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4422571009) | Sheridan, WY | $25 to $30/hour | 2026-11-04 |  |
 | Benesch | [Civil Site/Land Development Internship](https://www.benesch.com/job-openings/5249626007?gh_jid=5249626007) | Franklin, TN; Nashville, TN |  | 2026-11-04 |  |
 | Benesch | [Structural Engineering Internship](https://www.benesch.com/job-openings/5249604007?gh_jid=5249604007) | Franklin, TN |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op - Highway/Roadway Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4417846009) · Summer 2027 | Austin, TX |  | 2026-11-04 |  |
@@ -379,8 +371,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BGE Inc. Campus | [North Austin - Construction Management, Internship](https://job-boards.greenhouse.io/bgeinccampus/jobs/5371248008) | 101 W Louis Henna Blvd, Suite 400, Austin, Texas 78728 |  | 2026-11-04 |  |
 | KPFF Consulting Engineers | [2027 Civil Engineer Internship](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990015612236-2027-civil-engineer-internship) · Summer 2027 | Sacramento, CA, us | $23 to $25/hour | 2026-11-04 | no visa sponsorship |
 | KPFF Consulting Engineers | [2027 Civil Engineer Internship](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990015612146-2027-civil-engineer-internship-) · Summer 2027 | San Francisco, CA, us | $23 to $25/hour | 2026-11-04 | no visa sponsorship |
-| O-I | [Quality Leadership Development Program (Co-op Project Engineer) Spring 2027](https://jobs.smartrecruiters.com/O-I/744000151472489-quality-leadership-development-program-co-op-project-engineer-spring-2027) · Spring 2027 | Perrysburg, OH, us |  | 2026-11-04 | no visa sponsorship |
-| O-I | [Quality Leadership Development Program (Co-op Project Engineer) – Fall 2027](https://jobs.smartrecruiters.com/O-I/744000151472169-quality-leadership-development-program-co-op-project-engineer-fall-2027) · Fall 2027 | Perrysburg, OH, us |  | 2026-11-04 | no visa sponsorship |
 | AECOM | [Internship and Entry-Level Graduate Opportunities - Construction, Civil & Environmental Engineering Career Fai](https://jobs.smartrecruiters.com/AECOM2/744000150692494-internship-and-entry-level-graduate-opportunities-construction-civil-environmental-engineering-career-fair) | Columbus, OH, us |  | 2026-11-04 | no visa sponsorship |
 | AECOM | [Internship and Entry-Level Graduate Opportunities - MSU Civil & Environmental Engineering Career Fair 2026](https://jobs.smartrecruiters.com/AECOM2/744000150692859-internship-and-entry-level-graduate-opportunities-msu-civil-environmental-engineering-career-fair-2026) | Detroit, MI, us |  | 2026-11-04 | no visa sponsorship |
 | AECOM | [Internship and Entry-Level Graduate Opportunities - Pigman Civil Engineering Career Expo](https://jobs.smartrecruiters.com/AECOM2/744000150692589-internship-and-entry-level-graduate-opportunities-pigman-civil-engineering-career-expo) | Lexington, KY, us |  | 2026-11-04 | no visa sponsorship |
@@ -398,14 +388,13 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | MacKay | [Civil Engineering Intern - Summer 2027](https://job-boards.greenhouse.io/mackaysposito/jobs/4408361009) · Summer 2027 | Fort Collins, CO | $25 to $28/hour | 2026-11-04 |  |
 | AECOM | [Civil Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000149852635-civil-engineering-intern) | Des Moines, IA, us |  | 2026-11-04 | US citizens/persons only |
 | AMT Engineering | [Structural Engineer Intern - May 2027](https://jobs.lever.co/amtengineering/2ade5216-ef05-428f-b717-d7b1a92b4785) | Mechanicsburg, Pennsylvania |  | 2026-11-04 |  |
-| AMT Engineering | [Structural Engineer Intern - May 2027](https://jobs.lever.co/amtengineering/30b54897-bf01-4f2b-83c0-4587a5f0ff0b) | Columbus, OH |  | 2026-11-04 |  |
 | AMT Engineering | [Structural Engineer Intern - May 2027](https://jobs.lever.co/amtengineering/3cf68be4-f1dc-4a61-a88b-a6d719f43cf4) | Pittsburgh, Pennsylvania |  | 2026-11-04 |  |
 | AMT Engineering | [Structural Engineer Intern - May 2027](https://jobs.lever.co/amtengineering/faa2ae09-3c20-41cd-9d18-ee654b59bd84) | Charleston, SC |  | 2026-11-04 |  |
 | Benesch | [Civil Internship #1399](https://www.benesch.com/job-openings/5239964007?gh_jid=5239964007) | Bellevue, NE; Grand Island, NE; Lincoln, NE; Omaha, NE |  | 2026-11-04 |  |
 | Benesch | [Railroad Track Design - Civil Engineering Internship](https://www.benesch.com/job-openings/5240157007?gh_jid=5240157007) | Milwaukee, WI; Naperville, IL; Omaha, NE; Charlotte, NC; Raleigh, NC | $18 to $28/hour | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Intern/Co-op - Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403132009) · Summer 2027 | Pittsburgh, PA |  | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Intern/Co-op - Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403137009) · Summer 2027 | Cleveland, OH |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op - Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403141009) · Summer 2027 | Milwaukee, WI |  | 2026-11-04 |  |
+| Langan Engineering & Environmental Services | [Intern/Co-op - Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403137009) · Summer 2027 | Cleveland, OH |  | 2026-11-04 |  |
+| Langan Engineering & Environmental Services | [Intern/Co-op - Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403132009) · Summer 2027 | Pittsburgh, PA |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Intern - Site/Civil Engineering](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403127009) | Chicago, IL | $22 to $27/hour | 2026-11-04 |  |
 | AMT Engineering | [Civil Engineer Intern - May 2027](https://jobs.lever.co/amtengineering/889bc49d-34fa-47d9-ba4b-4df8b5057f5a) | Towson, Maryland |  | 2026-11-04 |  |
 | AMT Engineering | [Civil Engineer Intern - May 2027](https://jobs.lever.co/amtengineering/f0861951-0962-49ba-82ab-507aaa3fa5a0) | Washington, District of Columbia |  | 2026-11-04 |  |
@@ -413,32 +402,31 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AMT Engineering | [Transportation Engineer Intern - May 2027](https://jobs.lever.co/amtengineering/a421d9fb-74b0-4fa4-a0e5-1be184cef877) | Pittsburgh, Pennsylvania |  | 2026-11-04 |  |
 | AMT Engineering | [Transportation Engineer Intern - May 2027](https://jobs.lever.co/amtengineering/d31f9b99-d307-4737-be56-168fada33c6a) | Herndon, Virginia |  | 2026-11-04 |  |
 | AMT Engineering | [Transportation Engineer Intern - May 2027](https://jobs.lever.co/amtengineering/d42f9083-91c5-4a3a-8a55-3a834f495736) · Summer 2027 | Richmond, Virginia |  | 2026-11-04 |  |
-| BRPH | [Architectural Intern](https://job-boards.greenhouse.io/brph/jobs/4399684009) | Melbourne, Florida, United States |  | 2026-11-04 |  |
 | BRPH | [Architectural Intern](https://job-boards.greenhouse.io/brph/jobs/4399696009) | Orlando, Florida, United States |  | 2026-11-04 |  |
+| BRPH | [Architectural Intern](https://job-boards.greenhouse.io/brph/jobs/4399684009) | Melbourne, Florida, United States |  | 2026-11-04 |  |
 | BRPH | [Construction Services Intern](https://job-boards.greenhouse.io/brph/jobs/4399703009) | Melbourne, Florida, United States |  | 2026-11-04 |  |
 | BRPH | [Structural Engineer Intern](https://job-boards.greenhouse.io/brph/jobs/4399647009) | Melbourne, Florida, United States |  | 2026-11-04 |  |
 | BRPH | [Structural Engineer Intern](https://job-boards.greenhouse.io/brph/jobs/4399668009) | Orlando, Florida, United States |  | 2026-11-04 |  |
 | KPFF Consulting Engineers | [Engineering - Civil Engineering Internship](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990015271676-engineering-civil-engineering-internship) | Los Angeles, CA, us | $28.50/hour | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Intern/Co-op - Geotechnical Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403095009) · Summer 2027 | Cleveland, OH; United States of America |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op - Geotechnical Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403087009) · Summer 2027 | Pittsburgh, PA; United States of America |  | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Intern/Co-op - Geotechnical Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4402396009) · Summer 2027 | Arlington, VA | $23 to $32/hour | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op - Geotechnical Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4375460009) · Summer 2027 | Orlando, Florida, United States |  | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Intern/Co-op - Site/Civil Engineering (Spring 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403078009) · Spring 2027 | Milwaukee, WI |  | 2026-11-04 |  |
+| Langan Engineering & Environmental Services | [Intern/Co-op - Geotechnical Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4402396009) · Summer 2027 | Arlington, VA | $23 to $32/hour | 2026-11-04 |  |
+| Langan Engineering & Environmental Services | [Intern/Co-op - Geotechnical Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403095009) · Summer 2027 | Cleveland, OH; United States of America |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op - Site/Civil Engineering (Spring 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403070009) · Spring 2027 | Pittsburgh, PA |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op - Site/Civil Engineering (Spring 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403064009) · Spring 2027 | Chicago, IL | $22 to $27/hour | 2026-11-04 |  |
+| Langan Engineering & Environmental Services | [Intern/Co-op - Site/Civil Engineering (Spring 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403078009) · Spring 2027 | Milwaukee, WI |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op – Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4355699009) · Summer 2027 | New York, NY | $25 to $32/hour | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-Op - Traffic Engineering (Spring 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403059009) · Spring 2027 | Chicago, IL; Cleveland, OH; Pittsburgh, PA | $22 to $27/hour | 2026-11-04 |  |
 | CA Hull | [Construction Health & Safety Intern](https://cahull.bamboohr.com/careers/87) · Summer 2027 | COMMERCE TOWNSHIP, Michigan, United States |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op – Geotechnical Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4355068009) · Summer 2027 | Parsippany, NJ | $24 to $31/hour | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Intern/Co-op - Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4386908009) · Summer 2027 | Denver, Colorado, United States | $23 to $30/hour | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Intern/Co-op - Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4361763009) · Summer 2027 | Salt Lake City, UT |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op - Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4342428009) · Summer 2027 | Parsippany, NJ | $24 to $31/hour | 2026-11-04 |  |
+| Langan Engineering & Environmental Services | [Intern/Co-op - Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4361763009) · Summer 2027 | Salt Lake City, UT |  | 2026-11-04 |  |
+| Langan Engineering & Environmental Services | [Intern/Co-op - Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4386908009) · Summer 2027 | Denver, Colorado, United States | $23 to $30/hour | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op – Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4337918009) · Summer 2027 | Austin, TX |  | 2026-11-04 |  |
 | RE/SPEC Inc. | [Student Engineering Intern (Civil, Geotechnical, or Geomatics/Survey)](https://jobs.smartrecruiters.com/RESPECInc/744000149450219-student-engineering-intern-civil-geotechnical-or-geomatics-survey-) | Anchorage, AK, us |  | 2026-11-04 |  |
 | RE/SPEC Inc. | [Student Engineering Intern (Civil)](https://jobs.smartrecruiters.com/RESPECInc/744000149443222-student-engineering-intern-civil-) · Summer 2026 | Anchorage, AK, us |  | 2026-11-04 |  |
 | RE/SPEC Inc. | [Student Structural BIM Technician Intern (Denver, Loveland, & Sioux Falls)](https://jobs.smartrecruiters.com/RESPECInc/744000149420667-student-structural-bim-technician-intern-denver-loveland-sioux-falls-) · Summer 2027 | Denver, CO, us |  | 2026-11-04 |  |
 | RE/SPEC Inc. | [Student Structural BIM Technician Intern (Rapid City)](https://jobs.smartrecruiters.com/RESPECInc/744000149419399-student-structural-bim-technician-intern-rapid-city-) · Summer 2027 | Rapid City, SD, us |  | 2026-11-04 |  |
-| FourGen Holdings | [CECCO Intern - Summer 2027](https://fourgen.bamboohr.com/careers/103) · Summer 2027 | Oak Brook, Illinois, United States |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op - Site/Civil Engineering](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403828009) | Richmond, VA | $23 to $32/hour | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op - Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4402526009) · Summer 2027 | Arlington, VA | $23 to $32/hour | 2026-11-04 |  |
 | AECOM | [Construction Intern – AECOM Hunt](https://jobs.smartrecruiters.com/AECOM2/744000148871230-construction-intern-aecom-hunt) | Chicago, IL, us |  | 2026-11-04 | no visa sponsorship |
@@ -464,8 +452,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Benesch | [Structural Engineering Internship](https://www.benesch.com/job-openings/5232735007?gh_jid=5232735007) | Pittsburgh, PA |  | 2026-11-04 |  |
 | Benesch | [Transportation Engineering Internship](https://www.benesch.com/job-openings/5232417007?gh_jid=5232417007) | Allentown, PA; King of Prussia, PA |  | 2026-11-04 |  |
 | Benesch | [Transportation Engineering Internship](https://www.benesch.com/job-openings/5232772007?gh_jid=5232772007) | Pittsburgh, PA |  | 2026-11-04 |  |
-| CA Hull | [Project Engineer Intern](https://cahull.bamboohr.com/careers/86) · Summer 2027 | COMMERCE TOWNSHIP, Michigan, United States |  | 2026-11-04 |  |
-| Murray Company | [Construction Project Engineer Intern – Summer 2027](https://murrayco.bamboohr.com/careers/86) · Summer 2027 | Overland Park, Kansas, United States |  | 2026-11-04 |  |
 | Secretariat | [Intern, Construction Delay](https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396514009) | Washington, District of Columbia, United States | $28 to $32/hour | 2026-11-04 | no visa sponsorship |
 | Secretariat | [Intern, Construction Delay](https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396459009) | Los Angeles, California, United States | $28 to $32/hour | 2026-11-04 | no visa sponsorship |
 | Timmons Group | [Civil Engineering Internship - Summer 2027](https://jobs.smartrecruiters.com/TimmonsGroup1/744000148301329-civil-engineering-internship-summer-2027) · Summer 2027 | Charleston, SC, us |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
@@ -485,10 +471,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Benesch | [Civil Construction Engineering Internship](https://www.benesch.com/job-openings/5227428007?gh_jid=5227428007) | Grand Rapids, MI; Marquette, MI; Novi, MI |  | 2026-11-04 |  |
 | General Matter | [Summer 2027 Internship - Civil Engineering](https://job-boards.greenhouse.io/generalmatter/jobs/5377122008) · Summer 2027 | Los Angeles, CA | $30 to $40/hour | 2026-11-04 |  |
 | KPFF Consulting Engineers | [Land Survey Intern - 2027](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990015022976-land-survey-intern-2027) | Portland, OR, us |  | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Intern/Co-op – Geotechnical Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4389286009) · Summer 2027 | New Haven, Connecticut, United States | $23 to $30/hour | 2026-11-04 |  |
 | Olsson | [Civil Engineering Internship - Data Centers Site Design](https://job-boards.greenhouse.io/olsson/jobs/5408688008) · Summer 2027 | Omaha, NE |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
-| Benesch | [Bridge Design & Structural Engineering Internship](https://www.benesch.com/job-openings/5227414007?gh_jid=5227414007) | Chicago, IL | $18 to $30/hour | 2026-11-04 |  |
 | Benesch | [Bridge Design & Structural Engineering Internship](https://www.benesch.com/job-openings/5227333007?gh_jid=5227333007) | Boston, MA |  | 2026-11-04 |  |
+| Benesch | [Bridge Design & Structural Engineering Internship](https://www.benesch.com/job-openings/5227414007?gh_jid=5227414007) | Chicago, IL | $18 to $30/hour | 2026-11-04 |  |
 | Benesch | [Civil Construction Engineering Internship](https://www.benesch.com/job-openings/5208127007?gh_jid=5208127007) | Milwaukee, WI; Neenah, WI; Madison, WI |  | 2026-11-04 |  |
 | Benesch | [Civil Engineering Construction Internship](https://www.benesch.com/job-openings/5227489007?gh_jid=5227489007) | Glastonbury, CT |  | 2026-11-04 |  |
 | Benesch | [Transportation Engineering - Roadway/Highway Design Internship](https://www.benesch.com/job-openings/5227637007?gh_jid=5227637007) | Atlanta, GA; Augusta, GA |  | 2026-11-04 |  |
@@ -499,7 +484,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Ruekert & Mielke, Inc | [Civil Engineering Student Intern (Summer 2027)](https://ruekertmielke.bamboohr.com/careers/299) · Summer 2027 | Green Bay, Wisconsin, United States |  | 2026-11-04 |  |
 | General Matter | [Summer 2027 Internship - Architectural Engineering](https://job-boards.greenhouse.io/generalmatter/jobs/5377117008) · Summer 2027 | Los Angeles, CA | $28 to $40/hour | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op – Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4382459009) · Summer 2027 | Boston, MA |  | 2026-11-04 |  |
-| AECOM | [Traffic and ITS Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000145516669-traffic-and-its-engineering-intern-) | Pittsburgh, PA, us |  | 2026-11-04 | no visa sponsorship |
 | ARCO Companies | [Construction Project Manager Intern or Co-Op (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4381589009) · Summer 2027 | Columbia, MD, US |  | 2026-11-04 |  |
 | ARCO Companies | [Construction Project Manager Intern or Co-Op (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4381601009) · Summer 2027 | White Plains, NY, US |  | 2026-11-04 |  |
 | ARCO Companies | [Construction Project Manager Intern or Co-Op (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4381608009) · Summer 2027 | Pittsburgh, PA, US |  | 2026-11-04 |  |
@@ -516,22 +500,22 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ARCO Design/Build | [Construction Superintendent Intern (Summer 2027)](https://job-boards.greenhouse.io/arcodb/jobs/4379067009) · Summer 2027 | Columbia, MD, US |  | 2026-11-04 |  |
 | ARCO Companies | [Construction Project Manager Co-Op (2027)](https://job-boards.greenhouse.io/arco/jobs/4380271009) | Charleston, SC, US |  | 2026-11-04 |  |
 | ARCO Companies | [Construction Project Manager Intern or Co-op (2027)](https://job-boards.greenhouse.io/arco/jobs/4380777009) | Raleigh, NC, US |  | 2026-11-04 |  |
-| ARCO Companies | [Construction Project Manager Intern or Co-Op (2027)](https://job-boards.greenhouse.io/arco/jobs/4380492009) | Charlotte, NC, US |  | 2026-11-04 |  |
 | ARCO Companies | [Construction Project Manager Intern or Co-Op (2027)](https://job-boards.greenhouse.io/arco/jobs/4380798009) | Richmond, VA, US |  | 2026-11-04 |  |
+| ARCO Companies | [Construction Project Manager Intern or Co-Op (2027)](https://job-boards.greenhouse.io/arco/jobs/4380492009) | Charlotte, NC, US |  | 2026-11-04 |  |
 | ARCO Companies | [Construction Project Manager Intern or Co-Op 2027 (GSC)](https://job-boards.greenhouse.io/arco/jobs/4380741009) | Charleston, SC, US |  | 2026-11-04 |  |
-| ARCO Companies | [Construction Project Manager Intern or Co-Op (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380961009) · Summer 2027 | Salt Lake City, UT, US |  | 2026-11-04 |  |
-| ARCO Companies | [Construction Project Manager Intern or Co-Op (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380596009) · Summer 2027 | Atlanta, GA, US |  | 2026-11-04 |  |
 | ARCO Companies | [Construction Project Manager Intern or Co-Op (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380924009) · Summer 2027 | Houston, TX, US |  | 2026-11-04 |  |
-| ARCO Companies | [Construction Project Manager Intern or Co-Op (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380945009) · Summer 2027 | Ponte Vedra Beach, FL, US |  | 2026-11-04 |  |
+| ARCO Companies | [Construction Project Manager Intern or Co-Op (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380961009) · Summer 2027 | Salt Lake City, UT, US |  | 2026-11-04 |  |
 | ARCO Companies | [Construction Project Manager Intern or Co-Op (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380953009) · Summer 2027 | Memphis, TN, US |  | 2026-11-04 |  |
-| ARCO Companies | [Construction Superintendent Intern (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380734009) · Summer 2027 | Charleston, SC, US |  | 2026-11-04 |  |
-| ARCO Companies | [Construction Superintendent Intern (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380557009) · Summer 2027 | Greenville, SC, US |  | 2026-11-04 |  |
-| ARCO Companies | [Construction Superintendent Intern (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380772009) · Summer 2027 | Raleigh, NC, US |  | 2026-11-04 |  |
-| ARCO Companies | [Construction Superintendent Intern (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380894009) · Summer 2027 | Ponte Vedra Beach, FL, US |  | 2026-11-04 |  |
-| ARCO Companies | [Construction Superintendent Intern (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380185009) · Summer 2027 | Atlanta, GA, US |  | 2026-11-04 |  |
+| ARCO Companies | [Construction Project Manager Intern or Co-Op (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380596009) · Summer 2027 | Atlanta, GA, US |  | 2026-11-04 |  |
+| ARCO Companies | [Construction Project Manager Intern or Co-Op (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380945009) · Summer 2027 | Ponte Vedra Beach, FL, US |  | 2026-11-04 |  |
 | ARCO Companies | [Construction Superintendent Intern (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380480009) · Summer 2027 | Charlotte, NC, US |  | 2026-11-04 |  |
+| ARCO Companies | [Construction Superintendent Intern (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380894009) · Summer 2027 | Ponte Vedra Beach, FL, US |  | 2026-11-04 |  |
 | ARCO Companies | [Construction Superintendent Intern (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380793009) · Summer 2027 | Richmond, VA, US |  | 2026-11-04 |  |
+| ARCO Companies | [Construction Superintendent Intern (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380772009) · Summer 2027 | Raleigh, NC, US |  | 2026-11-04 |  |
+| ARCO Companies | [Construction Superintendent Intern (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380734009) · Summer 2027 | Charleston, SC, US |  | 2026-11-04 |  |
+| ARCO Companies | [Construction Superintendent Intern (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380185009) · Summer 2027 | Atlanta, GA, US |  | 2026-11-04 |  |
 | ARCO Companies | [Construction Superintendent Intern (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380240009) · Summer 2027 | Charleston, SC, US |  | 2026-11-04 |  |
+| ARCO Companies | [Construction Superintendent Intern (Summer 2027)](https://job-boards.greenhouse.io/arco/jobs/4380557009) · Summer 2027 | Greenville, SC, US |  | 2026-11-04 |  |
 | ARCO Design/Build | [Construction Project Manager Co-Op (2027)](https://job-boards.greenhouse.io/arcodb/jobs/4379161009) | Charleston, SC, US |  | 2026-11-04 |  |
 | ARCO Design/Build | [Construction Project Manager Intern or Co-op (2027)](https://job-boards.greenhouse.io/arcodb/jobs/4379177009) | Raleigh, NC, US |  | 2026-11-04 |  |
 | ARCO Design/Build | [Construction Project Manager Intern or Co-Op (2027)](https://job-boards.greenhouse.io/arcodb/jobs/4379165009) | Charlotte, NC, US |  | 2026-11-04 |  |
@@ -556,7 +540,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Erickson-Hall Construction Co. | [2027 Summer Internship - Project Engineer](https://ehcc.bamboohr.com/careers/344) · Summer 2027 | Riverside, California, United States |  | 2026-11-04 |  |
 | Bohler | [Civil Engineering Intern - Land Development, Summer 2027](https://jobs.gem.com/bohler-/am9icG9zdDrXufcGAwS7qLaVceL_gVUk) · Summer 2027 | PA - Lehigh Valley |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | Bohler | [Civil Engineering Intern - Land Development, Summer 2027](https://jobs.gem.com/bohler-/am9icG9zdDrINXs4EJtA8joSo0I_cKQs) · Summer 2027 | OH - Columbus |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
-| Bohler | [Civil Engineering Intern - Land Development, Summer 2027](https://jobs.gem.com/bohler-/am9icG9zdDrznZUN5c4zPGifYFBF9nbf) · Summer 2027 | PA - Harrisburg |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | Bohler | [Civil Engineering Intern - Land Development, Summer 2027](https://jobs.gem.com/bohler-/am9icG9zdDrECAwb-6xw4-8NHHkqV2D2) · Summer 2027 | DE - Rehoboth Beach |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | Benesch | [Structural Bridge Engineering Internship](https://www.benesch.com/job-openings/5212342007?gh_jid=5212342007) · Summer 2027 | Cincinnati, OH; Denver, CO; Omaha, NE | $18 to $30/hour | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op - Geotechnical Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4361721009) · Summer 2027 | Salt Lake City, UT |  | 2026-11-04 |  |
@@ -569,8 +552,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Benesch | [Civil Site/Land Development Internship](https://www.benesch.com/job-openings/5196861007?gh_jid=5196861007) | Charlotte, NC; Raleigh, NC; Wilmington, NC |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op – Geotechnical Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4328830009) · Summer 2027 | New York, NY | $25 to $32/hour | 2026-11-04 |  |
 | Keeley Construction | [Summer 2027 Construction Management Internship PHX](https://job-boards.greenhouse.io/keeleyconstruction/jobs/4716316005) · Summer 2027 | Phoenix, Arizona, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| AWP Safety | [Traffic Control Supervisor Apprentice](https://jobs.smartrecruiters.com/AWPSafety/744000137119939-traffic-control-supervisor-apprentice) | Grand Junction, CO, us | $35/hour | 2026-11-04 |  |
-| AWP Safety | [Traffic Control Supervisor Apprentice](https://jobs.smartrecruiters.com/AWPSafety/744000135503644-traffic-control-supervisor-apprentice) | Denver, CO, us | $35/hour | 2026-11-04 |  |
 | Gorove Slade | [Transportation Engineering Intern](https://goroveslade.bamboohr.com/careers/34) | Fairfax, Virginia, United States |  | 2026-11-04 |  |
 | City of New York | [Environmental Engineering Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990013505776-environmental-engineering-intern) | Corona, NY, us |  | 2026-11-04 |  |
 | Rinvio | [Apprentice Electrician - Commercial Construction](https://rinvio.breezy.hr/p/b82cc869573d-apprentice-electrician-commercial-construction) | Harlingen, TX | $25/hour | 2026-11-04 |  |
@@ -579,7 +560,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Creature | [Construction Management Internship - Spring 2027](https://creature.bamboohr.com/careers/87) · Spring 2027 | Birmingham, Alabama, United States |  | 2026-11-04 |  |
 | RE/SPEC Inc. | [Student Engineering Intern - Civil](https://jobs.smartrecruiters.com/RESPECInc/744000113805397-student-engineering-intern-civil-) | Fort Myers, FL, us |  | 2026-11-04 |  |
 | Creature | [Construction Management Internship - Summer 2027](https://creature.bamboohr.com/careers/88) · Summer 2027 | Birmingham, Alabama, United States |  | 2026-11-04 |  |
-| DiGeronimo Companies | [Co-op/Internship (Independence Construction)](https://independence-excavating.breezy.hr/p/a37c5bff0961-co-op-internship-independence-construction) · Spring 2027 | Brecksville, OH |  | 2026-11-04 |  |
+| DiGeronimo Companies | [Co-op/Internship (Independence Construction)](https://independence-excavating.breezy.hr/p/a37c5bff0961-co-op-internship-independence-construction) · Fall 2027 | Brecksville, OH |  | 2026-11-04 |  |
 | Benesch | [Landscape Architect Internship](https://www.benesch.com/job-openings/4374920007?gh_jid=4374920007) | Glastonbury, CT |  | 2026-11-04 |  |
 | Morley Builders | [Project Engineer Intern - San Diego](https://morleybuilders.bamboohr.com/careers/7) | San Diego, California, United States |  | 2026-11-04 |  |
 | Morley Builders | [Project Engineer Intern - Santa Monica](https://morleybuilders.bamboohr.com/careers/17) | Santa Monica, California, United States | $23/hour | 2026-11-04 |  |

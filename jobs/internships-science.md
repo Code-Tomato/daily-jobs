@@ -1,18 +1,19 @@
 # Internships and co-ops: Science and research
 
-143 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
+135 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Eurofins | [Biochemistry Intern](https://jobs.smartrecruiters.com/Eurofins/744000168311339-biochemistry-intern) | Lancaster, PA, us |  | 2026-12-22 |  |
+| Warp Sciences | [Scientist, Chemistry Internship](https://jobs.ashbyhq.com/warp-sciences/e4a81c06-d10a-454d-9942-56a86ad4fe74) | South San Francisco |  | 2026-12-22 |  |
+| HPE | [HPE Labs Research Associate Intern](https://careers.hpe.com/us/en/job/1219930/HPE-Labs-Research-Associate-Intern) | Milpitas, California, United States of America | $90,002 to $193,752 | 2026-12-22 |  |
 | HPE | [HPE Labs - Quantum Computing Research Associate Intern](https://careers.hpe.com/us/en/job/1218730/HPE-Labs-Quantum-Computing-Research-Associate-Intern) | Milpitas, California, United States of America | $90,002 to $193,752 | 2026-12-21 |  |
 | Intuitive Surgical | [Medical Device Biological Safety, Sterilization and Reprocessing Intern](https://jobs.smartrecruiters.com/Intuitive/744000167741019-medical-device-biological-safety-sterilization-and-reprocessing-intern) | Sunnyvale, CA, us |  | 2026-12-18 | FY2026 H-1B LCAs (19) |
 | AbbVie | [2027 Biologics Analytical Research & Development Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017490836-2027-biologics-analytical-research-development-intern) | North Chicago, IL, us |  | 2026-12-17 | FY2026 H-1B LCAs (178) |
 | Pacific Northwest National Laboratory | [PhD Intern - Quantum Computing](https://careers.pnnl.gov/careers-home/jobs/16190) | United States; Richland, Washington; Seattle, Washington (remote) | $24.04 to $36.06/hour | 2026-12-17 | US citizens/persons only, clearance |
-| Scripps Research | [INTERN RESEARCH - Cravatt Lab](https://recruiting2.ultipro.com/SCR1003TSRI/JobBoard/98759e7d-7ede-4c0b-ac7b-2c6293c7b522/OpportunityDetail?opportunityId=ff3a81ff-1a9d-4755-a948-82fddbacb01d) | San Diego, CA, USA | $18.35 to $23/hour | 2026-12-17 |  |
 | AbbVie | [2027 Peptide Process Chemistry Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017462826-2027-peptide-process-chemistry-intern-phd-) | North Chicago, IL, us |  | 2026-12-16 | FY2026 H-1B LCAs (178) |
-| Infleqtion | [Summer 2027 Quantum Physicist Intern](https://apply.workable.com/j/084601DB2C) · Summer 2027 | Madison, Wisconsin, United States | $25 to $35/hour | 2026-12-16 |  |
 | National Laboratory of the Rockies (NREL) | [Undergraduate/Graduate Intern (year-round) –Chemical Engineering/Biomass conversion/Catalytic upgrading/Organi](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergraduate-Graduate-Intern--year-round---Chemical-Engineering-Biomass-conversion-Catalytic-upgrading-Organic-Chemistry_R14725) | Golden, CO | $51,200 to $81,900 | 2026-12-16 |  |
 | National Laboratory of the Rockies (NREL) | [Post-Undergraduate Intern (Year-Round) Chemist](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Post-Undergraduate-Intern--Year-Round--Chemist_R14699) | Golden, CO | $39,600 to $63,400 | 2026-12-16 |  |
 | Johns Hopkins Applied Physics Laboratory | [2027 Internship - Neural Engineering](https://careers.jhuapl.edu/careers-home/jobs/61116) | Laurel, Maryland | $22.60 to $47.95/hour | 2026-12-16 | defense-linked, US citizens/persons only |
@@ -22,7 +23,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Johns Hopkins Applied Physics Laboratory | [2027 Internship - Engineer/Physicist/Computer Scientist -Weapon Control](https://careers.jhuapl.edu/careers-home/jobs/59901) | Laurel, Maryland | $22.60 to $47.95/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | Johns Hopkins Applied Physics Laboratory | [2027 Internship - Engineer/Analyst/ Scientist - C2 Resilience Sciences](https://careers.jhuapl.edu/careers-home/jobs/59832) | Laurel, Maryland | $22.60 to $47.95/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | MIT Lincoln Laboratory | [Summer Research Program Intern 2027, Biological and Chemical Technologies (Group 02-23)](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Biological-and-Chemical-Technologies-%28Group-02-23%29-MA-02420/1442387900/) · Summer 2027 | Lexington, MA, US | $25 to $43.50/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
-| Eurofins | [Laboratory Intern](https://jobs.smartrecruiters.com/Eurofins/744000167043184-laboratory-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
+| Interlune | [Lunar Science Intern - Experimental Geochemistry](https://interlune.breezy.hr/p/c0c9eb50d79c-lunar-science-intern-experimental-geochemistry) | Houston, TX |  | 2026-12-15 |  |
 | Eurofins | [Laboratory Intern](https://jobs.smartrecruiters.com/Eurofins/744000167044339-laboratory-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
 | Eurofins | [Chemistry Intern](https://jobs.smartrecruiters.com/Eurofins/744000167039619-chemistry-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
 | Eurofins | [Stability Intern](https://jobs.smartrecruiters.com/Eurofins/744000167039189-stability-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
@@ -30,10 +31,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Eurofins | [BioSafety Intern](https://jobs.smartrecruiters.com/Eurofins/744000167035203-biosafety-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
 | Eurofins | [Chemistry Intern](https://jobs.smartrecruiters.com/Eurofins/744000167030169-chemistry-intern-) | Lancaster, PA, us |  | 2026-12-15 |  |
 | Eurofins | [Sample Storage Internship](https://jobs.smartrecruiters.com/Eurofins/744000167017179-sample-storage-internship) | Lancaster, PA, us |  | 2026-12-15 |  |
-| Eurofins | [Microbiology Laboratory Intern](https://jobs.smartrecruiters.com/Eurofins/744000167015349-microbiology-laboratory-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
-| Eurofins | [Chemistry Method Development & Validation Intern](https://jobs.smartrecruiters.com/Eurofins/744000167013696-chemistry-method-development-validation-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
 | HP Hood | [Research & Development 2027 Summer Internship (Scientist Team)](https://job-boards.greenhouse.io/hoodhp/jobs/5506584008) · Summer 2027 | Wilmington, MA | $27/hour | 2026-12-15 | FY2026 H-1B LCAs (4) |
-| Interlune | [Lunar Science Intern - Experimental Geochemistry](https://interlune.breezy.hr/p/c0c9eb50d79c-lunar-science-intern-experimental-geochemistry) | Houston, TX |  | 2026-12-15 |  |
 | LLNL | [Biosciences and Biotechnology Division Graduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017440726-biosciences-and-biotechnology-division-graduate-intern-summer-2027) · Summer 2027 | Livermore, CA, us |  | 2026-12-15 | defense-linked, clearance |
 | LLNL | [Biosciences and Biotechnology Division Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017440616-biosciences-and-biotechnology-division-undergraduate-intern-summer-2027) · Summer 2027 | Livermore, CA, us | $23.26 to $31.62/hour | 2026-12-15 | defense-linked, clearance |
 | LLNL | [Biosciences and Biotechnology Division Graduate Intern - Winter/Spring 2027](https://jobs.smartrecruiters.com/LLNL/3743990017440566-biosciences-and-biotechnology-division-graduate-intern-winter-spring-2027) · Spring 2027 | Livermore, CA, us |  | 2026-12-15 | defense-linked, clearance |
@@ -44,7 +42,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AbbVie | [2027 Safety Pharmacology Neurobehavioral Intern (Masters)](https://jobs.smartrecruiters.com/AbbVie/3743990017285797-2027-safety-pharmacology-neurobehavioral-intern-masters-) | North Chicago, IL, us |  | 2026-12-08 | FY2026 H-1B LCAs (178) |
 | AbbVie | [2027 Investigative Toxicology Complex In Vitro Models Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017284877-2027-investigative-toxicology-complex-in-vitro-models-intern-phd-) | North Chicago, IL, us |  | 2026-12-08 | FY2026 H-1B LCAs (178) |
 | AbbVie | [2027 Clinical Pharmacology Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017276057-2027-clinical-pharmacology-intern-phd-) | North Chicago, IL, us |  | 2026-12-08 | FY2026 H-1B LCAs (178) |
-| AbbVie | [2027 Biologics Analytical Research & Development Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017276176-2027-biologics-analytical-research-development-intern) | North Chicago, IL, us |  | 2026-12-08 | FY2026 H-1B LCAs (178) |
 | TerraPower LLC. | [Health Physicist Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535637009) | Everett, WA | $23.15 to $40.22/hour | 2026-12-05 |  |
 | TerraPower LLC. | [R&D Radiochemistry Intern - TPI](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535625009) | Everett, WA | $23.15 to $52.85/hour | 2026-12-05 |  |
 | National Laboratory of the Rockies (NREL) | [Post Undergraduate/Graduate (Year-Round) Intern – Molecular Biology](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Post-Undergraduate-Graduate--Year-Round--Intern---Molecular-Biology_R14633) | Golden, CO | $39,600 to $63,400 | 2026-12-04 |  |
@@ -88,12 +85,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Amgen | [Grad Intern – R&D Translational Immunology (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Grad-Intern---R-D-Translational-Immunology--Summer-2027-_R-260620) · Summer 2027 | US - California - South San Francisco | $35.34 to $41.20/hour | 2026-11-05 |  |
 | Rasirc | [Chemical Engineering Intern (R&D)](https://rasirc.bamboohr.com/careers/120) | San Diego, California, United States | $20 to $25/hour | 2026-11-05 | US citizens/persons only |
 | BillionToOne | [Research Associate Intern](https://jobs.ashbyhq.com/billiontoone/9aaeac68-f686-4aa7-b6ab-6dbc8dd65fa3) · Fall 2027 | Menlo Park | $25/hour | 2026-11-05 | FY2026 H-1B LCAs (8) |
-| ANS | [Lab Engineer (Intern)](https://jobs.lever.co/ans/3700266c-cbf2-4735-893a-f73d34be5862) · Fall 2025 | Alvarado, TX |  | 2026-11-05 |  |
 | University of Pikeville | [WS - Spring Term INTERNSHIP - Biology Agricultural Research Technologist - FWS](https://upike.bamboohr.com/careers/564) · Spring | Pikeville, Kentucky, United States |  | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | University of Pikeville | [WS - NSF Biology Student Researcher - IWS](https://upike.bamboohr.com/careers/476) | Pikeville, Kentucky, United States | $10.50/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | University of Pikeville | [WS - NSF Biology Student Researcher - IWS](https://upike.bamboohr.com/careers/477) | Pikeville, Kentucky, United States | $10.50/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
-| ANS | [Lab Engineer (Intern)](https://jobs.lever.co/ans/f5eee747-4583-488f-8f60-daecd92943f0) · Fall 2025 | Columbus, OH |  | 2026-11-05 |  |
-| ANS | [Lab Engineer (Intern)](https://jobs.lever.co/ans/d8f5bdc3-3f49-4697-94bc-2200e8df90d0) · Fall 2025 | South Plainfield, NJ |  | 2026-11-05 |  |
 | AbbVie | [2027 Formulation Sciences Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990016617271-2027-formulation-sciences-intern-phd-) | North Chicago, IL, us |  | 2026-11-04 | FY2026 H-1B LCAs (178) |
 | AbbVie | [2027 Synthetic Chemistry Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990016617336-2027-synthetic-chemistry-intern-phd-) | North Chicago, IL, us |  | 2026-11-04 | FY2026 H-1B LCAs (178) |
 | Tenet Healthcare | [Cath Lab Tech Extern](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603027812) | Rock Hill, SC, United States |  | 2026-11-04 |  |
@@ -101,7 +95,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AbbVie | [2027 PDS&T Bioassay Scientist Co-Op (June - Dec)](https://jobs.smartrecruiters.com/AbbVie/3743990016415816-2027-pds-t-bioassay-scientist-co-op-june-dec-) | Irvine, CA, us |  | 2026-11-04 | FY2026 H-1B LCAs (178) |
 | AbbVie | [2027 Biologics Analytical Development Co-Op (July-Dec)](https://jobs.smartrecruiters.com/AbbVie/3743990016415256-2027-biologics-analytical-development-co-op-july-dec-) | Waltham, MA, us |  | 2026-11-04 | FY2026 H-1B LCAs (178) |
 | BillionToOne | [Research Associate Intern](https://job-boards.greenhouse.io/billiontoone/jobs/4747865005) · Fall 2027 | Menlo Park, CA | $25/hour | 2026-11-04 | FY2026 H-1B LCAs (8) |
-| Syngenta Group | [Digital Genomics Prediction Intern](https://jobs.smartrecruiters.com/SyngentaGroup/744000156883109-digital-genomics-prediction-intern) | Durham, North Carolina, us | $20 to $45/hour | 2026-11-04 |  |
 | Flagship Pioneering Co-Op Program | [Apriori Bio, Inc.: Translational Immunology Co-Op](https://job-boards.greenhouse.io/fspco-op012325/jobs/8882282002) | Cambridge, MA USA | $25 to $35/hour | 2026-11-04 |  |
 | SGS | [Microbiology Intern (8 Month Contract)](https://jobs.smartrecruiters.com/SGS/744000153516116-microbiology-intern-8-month-contract-) | Fairfield, NJ, us | $17/hour | 2026-11-04 |  |
 | Kernal Biologics, Inc. | [Co-op, Synthetic Biology (mRNA Therapeutics)](https://job-boards.greenhouse.io/kernalbio/jobs/8008352003) | Boston, MA (Seaport) | $20 to $25/hour | 2026-11-04 | FY2026 H-1B LCAs (2) |
@@ -146,6 +139,5 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | UTMB Health | [Student Assistant, Clinical Laboratory Sciences](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2506085&lang=en) | United States-Texas-Galveston |  | 2026-10-20 |  |
 | UTMB Health | [Student Assistant, Clinical Laboratory Sciences](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2506097&lang=en) | United States-Texas-Galveston |  | 2026-10-20 |  |
 | UTMB Health | [Student Assistant, Clinical Laboratory Sciences](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2506101&lang=en) | United States-Texas-Galveston |  | 2026-10-20 |  |
-| MD Anderson | [Research Intern - Systems Biology](https://jobs.mdanderson.org/search/jobdetails/research-intern---systems-biology/d0ad0a9e-045a-4390-8610-e432440c00ef) | Houston, Texas, US | $28,000 to $37,440 | 2026-10-20 |  |
 | Skyworks | [Reliability Lab Summer/Fall Co-Op (June - Dec '27)](https://careers.skyworksinc.com/job/Newbury-Park-Reliability-Lab-SummerFall-Co-Op-%28June-Dec-'27%29-CA-91320/1432089900/) · Summer | Newbury Park, CA, US | $23 to $49/hour | 2026-10-20 |  |
 | Applied Materials | [2027 Summer Intern - Physicist/Scientist - PhD, (Santa Clara)](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2027-Summer-Intern---Physicist-Scientist---PhD---Santa-Clara-_R2629429) · Summer 2027 | Santa Clara,CA |  | 2026-10-19 |  |

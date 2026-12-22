@@ -227,6 +227,7 @@
 {"company": "Cockroach Labs", "ats": "greenhouse", "slug": "cockroachlabs"},
 {"company": "Cognite", "ats": "greenhouse", "slug": "cognite"},
 {"company": "Cognition", "ats": "ashby", "slug": "cognition"},
+{"company": "Cognizant", "ats": "xmlfeed", "feed": "https://careers.cognizant.com/us-en/jobs/xml/?rss=true"},
 {"company": "Cohen & Steers Summer Associate Program", "ats": "greenhouse", "slug": "cnssummerassociates"},
 {"company": "Cohere", "ats": "ashby", "slug": "cohere"},
 {"company": "Cohere Health", "ats": "greenhouse", "slug": "coherehealth"},

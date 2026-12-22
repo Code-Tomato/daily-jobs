@@ -101,15 +101,52 @@ def retry_after(value):
 WORKDAY_INTERVAL = 0.4
 
 
+BLOCKED_HOURS = 20  # one request per cluster and day while Workday answers with a bot check
+
+
 class WorkdayPaused(RuntimeError):
     """A local wait, distinct from a new server response."""
 
 
-def workday_slot(cluster, cooldown=None, success=False):
-    """Space list, detail and retry starts across threads and scanner processes on one Workday cluster."""
+def bot_check(e):
+    """Is this error Cloudflare's "are you human" page? It comes as an HTTP 429 but isn't a rate limit: since 2026-12-16
+    the big Workday clusters answer this scraper with it on the very first request of the day. Waiting minutes doesn't
+    help and trying harder is rude, so the cluster is left alone until tomorrow. Never try to get past the check."""
+    return bool(e.headers) and (e.headers.get("cf-mitigated") or "").lower() == "challenge"
+
+
+def workday_blocked():
+    """The clusters that are being left alone because they answered with a bot check."""
+    folder = os.path.dirname(_pace_file("x"))
+    return sorted(c for c in os.listdir(folder) if workday_pause(c) > 3600)
+
+
+def workday_cluster(host):
+    """wd1.myworkdayjobs.com for acme.wd1.myworkdayjobs.com, or None for a host that isn't Workday's."""
+    match = re.search(r"(?:^|\.)(wd\d+\.myworkdayjobs\.com|myworkdaysite\.com)$", (host or "").lower())
+    return match.group(1) if match else None
+
+
+def _pace_file(cluster):
     cache = os.path.join(os.environ.get("XDG_CACHE_HOME") or os.path.expanduser("~/.cache"), "daily-jobs", "pace")
     os.makedirs(cache, mode=0o700, exist_ok=True)
-    path = os.path.join(cache, cluster)
+    return os.path.join(cache, cluster)
+
+
+def workday_pause(cluster):
+    """Seconds left of a cluster's rate-limit pause, 0 when it can be asked again."""
+    try:
+        with open(_pace_file(cluster)) as f:
+            next_at, failures = json.load(f)
+    except (OSError, ValueError, TypeError):
+        return 0
+    left = next_at - time.time()
+    return left if left > 0 and (left > 300 or failures >= 3) else 0
+
+
+def workday_slot(cluster, cooldown=None, success=False):
+    """Space list, detail and retry starts across threads and scanner processes on one Workday cluster."""
+    path = _pace_file(cluster)
     while True:
         with open(path, "a+") as f:
             fcntl.flock(f, fcntl.LOCK_EX)
@@ -147,8 +184,7 @@ def get_text(url, data=None, headers=None, opener=None):
     body = None if data is None else (json.dumps(data).encode() if isinstance(data, (dict, list)) else data if isinstance(data, bytes) else str(data).encode())
     req = urllib.request.Request(url, data=body, headers={**UA, **(headers or {})})
     open_ = opener.open if opener else urllib.request.urlopen
-    match = re.search(r"(?:^|\.)(wd\d+\.myworkdayjobs\.com|myworkdaysite\.com)$", req.host.lower())
-    cluster = match.group(1) if match else None
+    cluster = workday_cluster(req.host)
     for attempt in range(5):
         if cluster:
             try:
@@ -164,6 +200,9 @@ def get_text(url, data=None, headers=None, opener=None):
                     workday_slot(cluster, success=True)
                 return data
         except urllib.error.HTTPError as e:
+            if cluster and bot_check(e):
+                workday_slot(cluster, cooldown=BLOCKED_HOURS * 3600)
+                raise WorkdayPaused(f"Workday shows a bot check on {cluster}; next try tomorrow") from e
             if e.code == 429:
                 backoff = 10 * (2 ** attempt if cluster else attempt + 1)
                 delay = max(backoff, retry_after(e.headers.get("Retry-After") if e.headers else None))

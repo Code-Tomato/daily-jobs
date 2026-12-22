@@ -1,11 +1,14 @@
 # New grad and entry level: Design and creative
 
-184 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
+183 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Christ Fellowship | [Jr. Producer](https://job-boards.greenhouse.io/christfellowship/jobs/8986619002) | Palm Beach Gardens, FL |  | 2026-12-22 |  |
+| Konrad | [UI/UX Designer](https://www.konrad.com/careers/job/8240188003?gh_jid=8240188003) | New York | $80,000 to $100,000 | 2026-12-22 |  |
+| Compass Health Center | [Graphic Designer](https://job-boards.greenhouse.io/compasshealthcenter/jobs/4547921003) | Chicago, Illinois, United States | $65,000 to $75,000 | 2026-12-22 |  |
 | Clera | [Founding Product Designer](https://jobs.ashbyhq.com/Clera/03def4aa-9b6e-4705-9d32-2d496e34e4c2) | San Francisco | $150,000 to $250,000 | 2026-12-21 | visa sponsorship possible |
 | OHM Advisors | [Plumbing Designer](https://apply.workable.com/j/0B3BB93685) | St. Petersburg, Florida, United States |  | 2026-12-21 |  |
 | 5WPR | [Junior Graphic Designer](https://job-boards.greenhouse.io/5wpr/jobs/5514972008) | Tampa, FL | $55,000 to $60,000 | 2026-12-19 |  |
@@ -22,7 +25,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SOSi | [UI/UX Designer](https://jobs.smartrecruiters.com/SOSi1/3743990017496656-ui-ux-designer) | Chantilly, VA, us |  | 2026-12-17 |  |
 | American Giant | [Junior Graphic Designer](https://americangiant.bamboohr.com/careers/87) | Brooklyn, New York, United States | $55,000 to $65,000 | 2026-12-16 |  |
 | MIT Lincoln Laboratory | [UX/Human Factors Engineer](https://careers.ll.mit.edu/job/Lexington-UXHuman-Factors-Engineer-MA-02420/1448357300/) | Lexington, MA, US | $92,000 to $128,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
-| Konrad | [UI/UX Designer](https://www.konrad.com/careers/job/8234873003?gh_jid=8234873003) | New York | $80,000 to $100,000 | 2026-12-15 |  |
 | Small Potato Trucking | [UX: CDL-A Night Shift Driver – No-Touch Regional Freight](https://small-potato-trucking.breezy.hr/p/6e05ba2ce27a-ux-cdl-a-night-shift-driver-no-touch-regional-freight) | Chesterfield, MO | $1,400/week | 2026-12-15 |  |
 | Smithsonian Institution | [Visual Information Specialist (Graphic Design), IS-1084-11](https://trustcareers.si.edu/en/postings/b7881ab9-aff8-4e6a-b3cc-f6791b9da93c) | Washington, DC |  | 2026-12-15 | FY2026 H-1B LCAs (3) |
 | UTHealth Houston | [Data Visualization Specialist I in Information Technology](https://careers.uth.tmc.edu/us/en/job/260002KM) | Texas Medical Center-Houston, Texas, United States (hybrid) |  | 2026-12-11 |  |
@@ -35,6 +37,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | JCC Greater Boston | [Videographer, Camp Kaleidoscope, Summer Day Camp 2027](https://apply.workable.com/j/948BFE85BC) | Newton, Massachusetts, United States | $20/hour | 2026-12-10 |  |
 | Fanatics Collectibles | [Junior Packaging Designer](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4528562009) | New York, NY, United States | $58,000 to $70,000 | 2026-12-10 |  |
 | Allied Maker | [Junior Interior Designer](https://job-boards.greenhouse.io/alliedmaker/jobs/4376551009) | Glen Cove, New York | $75,000 to $85,000 | 2026-12-10 | FY2026 H-1B LCAs (1) |
+| Bohler | [Landscape Designer](https://jobs.gem.com/bohler-/am9icG9zdDp-ICFxDHcFG5XNX_f52uYc) | CT - West Hartford |  | 2026-12-09 | no visa sponsorship, US citizens/persons only |
 | Chariot | [Designer](https://jobs.ashbyhq.com/chariot/6ed346dc-c94b-4749-b166-38b868fee7ec) | New York City |  | 2026-12-09 |  |
 | Baisch Engineering | [Process Drafter/Designer (Entry-Level)](https://baisch-engineering.breezy.hr/p/adc410df37ef-process-drafter-designer-entry-level) | Kaukauna, WI |  | 2026-12-09 |  |
 | Online Labels Group | [Flexographic Press Operator](https://online-labels.breezy.hr/p/c48eef079e25-flexographic-press-operator) | 2001 E Lake Mary Blvd Sanford, FL |  | 2026-12-08 |  |
@@ -96,7 +99,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Airrack | [Junior Producer](https://apply.workable.com/j/BE04CD0080) | Los Angeles, California, United States |  | 2026-11-06 |  |
 | NewSpring Church | [Children's Ministry Designer-Illustrator](https://newspring.bamboohr.com/careers/97) | Anderson, South Carolina, United States |  | 2026-11-05 |  |
 | ARC'TERYX | [Colour Designer 1, Footwear](https://jobs.lever.co/arcteryx.com/d13eb8f4-c1a1-42a5-b27c-6326ac92a8a5) | Portland, Oregon | $70,000 to $92,000 | 2026-11-05 |  |
-| Lasko Products | [Industrial Designer I](https://job-boards.greenhouse.io/laskoproducts/jobs/5272267007) | West Chester, PA |  | 2026-11-05 |  |
 | Hive | [UI / UX Designer](https://jobs.lever.co/hive/b0c66b0f-6f18-443c-818a-8633c356163e) | San Francisco | $60,000 to $100,000 | 2026-11-05 |  |
 | EBizCharge | [Graphic Designer I](https://ats.rippling.com/ebizcharge/jobs/7413e1ae-6d98-4a26-b478-e1bc2f67ba82) | Irvine, CA |  | 2026-11-05 |  |
 | WRJ Design Associates, LTD | [Interior Designer (Salt Lake City)](https://wrjdesign.bamboohr.com/careers/123) | Salt Lake City, Utah, United States |  | 2026-11-05 |  |
@@ -129,7 +131,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Embedding VC | [Product Designer](https://jobs.ashbyhq.com/embedding-vc/e5cc6c69-27a2-4fe1-992e-7246c1130515) | Mountain View, CA | $120,000 to $170,000 | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Sleeper | [UX Researcher I](https://jobs.ashbyhq.com/sleeper/168b7639-7759-4880-a94f-7de72607f538) | San Francisco | $75,000 to $95,000 | 2026-11-04 |  |
 | Benesch | [Railroad Grade Crossing – Designer](https://www.benesch.com/job-openings/5255944007?gh_jid=5255944007) | Remote | $36 to $40/hour | 2026-11-04 |  |
-| Atari | [Industrial Designer](https://job-boards.greenhouse.io/atariinc/jobs/5442825008) | Atari - US (Remote) |  | 2026-11-04 |  |
 | Hachette Book Group | [Junior Designer, Artisan Books](https://jobs.gem.com/hachette-book-group/am9icG9zdDq4gNO5VDyVBFM9h0FQsnZv) | 1290 Avenue of the Americas | $55,500 | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | Reformation | [Ecommerce Producer](https://job-boards.greenhouse.io/reformation/jobs/8177590) | Los Angeles, CA | $75,000 | 2026-11-04 |  |
 | Careerswift | [Product Designer (UX/UI)](https://jobs.ashbyhq.com/careerswift.ai/48766185-a27a-4bac-8116-db060aaea5bb) | United States | $60,000 to $80,000 | 2026-11-04 |  |
@@ -146,7 +147,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SWA Group | [Entry-Level Landscape Designer (1-3 years)](https://swa-group.breezy.hr/p/6da9365001fb-entry-level-landscape-designer-1-3-years) | Sausalito, CA |  | 2026-11-04 | FY2026 H-1B LCAs (24) |
 | OpenArt AI | [Product UI/UX Designer - Junior Level](https://jobs.ashbyhq.com/openart/4cc44d51-f824-4d54-bbfa-25a1937bec2d) | San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (15), visa sponsorship possible |
 | Accenture Federal Services | [Data Visualization Specialist](https://boards.greenhouse.io/accenturefederalservices/jobs/4683855006?gh_jid=4683855006) | Suitland, MD |  | 2026-11-04 | defense-linked, clearance |
-| Liaison Technology Group | [Lighting Designer](https://liaisonhomes.bamboohr.com/careers/65) | Nashville, Tennessee, United States |  | 2026-11-04 |  |
 | EOS | [Tier 2 Audio Visual Field Technician](https://eosits.com/company/careers/?gh_jid=8532192002) | Hayward, California, United States | $32 to $41/hour | 2026-11-04 |  |
 | Cottingham & Butler | [Graphic Designer](https://boards.greenhouse.io/cottinghambutlerinsuranceservicesinc/jobs/5204048008?gh_jid=5204048008) | Dubuque, Iowa, United States |  | 2026-11-04 |  |
 | Christ Fellowship | [Audio Visual Technician](https://job-boards.greenhouse.io/christfellowship/jobs/8446553002) | Palm Beach Gardens, FL |  | 2026-11-04 |  |
@@ -184,7 +184,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Service Corporation International | [Memorial Designer](https://sci.wd5.myworkdayjobs.com/SCI/job/TX---Pflugerville/Memorial-Designer_Req167535) | TX - Pflugerville |  | 2026-10-20 |  |
 | DNOW | [Engineering Designer](https://distributionnow.wd5.myworkdayjobs.com/DNOW_Careers/job/US-CO-Denver-1422-Delgany-Street-Suite-100/Engineering-Designer_R08523) | US CO Denver 1422 Delgany Street, Suite 100 |  | 2026-10-20 |  |
 | xAI | [Data Visualization Engineer](https://job-boards.greenhouse.io/xai/jobs/5265194007) | Palo Alto, CA | $100,000 to $198,000 | 2026-10-20 | US citizens/persons only |
-| The New York Times | [Journalist, Graphics Intensive](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4728037005) | New York, NY | $82,414.80 | 2026-10-20 |  |
 | TikTok | [Product Designer Graduate (TikTok-Design) - 2027 Start](https://lifeattiktok.com/search/7667791791502821637) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Effect Designer Graduate (TikTok-Design) - 2027 Start](https://lifeattiktok.com/search/7667849876715374853) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | SpaceX | [Industrial Designer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8570369002?gh_jid=8570369002) | Bastrop, TX (hybrid) |  | 2026-10-19 | US citizens/persons only |

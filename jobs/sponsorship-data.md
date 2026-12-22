@@ -1,11 +1,12 @@
 # Early careers with possible visa sponsorship: Data, ML and AI
 
-12 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
+13 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| True Talent Solutions Partners | [AI Deployment Strategist](https://jobs.ashbyhq.com/true-talent-solutions-partners/888adc93-2171-4936-8481-3dd90af64624) | San Francisco | $120,000 to $150,000 | 2026-12-22 | visa sponsorship possible |
 | True Talent Solutions Partners | [Machine Learning Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/c4bf7b11-dd7a-411d-9fc6-d4f80170736b) | Seattle | $120,000 to $220,000 | 2026-12-21 | visa sponsorship possible |
 | True Talent Solutions Partners | [Research Scientist, Post-Training](https://jobs.ashbyhq.com/true-talent-solutions-partners/413864fe-eef5-44d2-9a9f-af641a122766) | San Francisco | $150,000 to $250,000 | 2026-12-21 | visa sponsorship possible |
 | Anthropic | [Associate Applied AI, Rotational Program](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) | San Francisco, CA | $190,000 | 2026-12-19 | visa sponsorship possible |

@@ -1,16 +1,16 @@
 # Early careers at employers with H-1B filing history: Product, program and project management
 
-136 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
+135 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| TikTok | [Public Figure Program Manager Project Intern (TikTok - Operations - Emerging Verticals) - 2027 Start](https://lifeattiktok.com/search/7720335628453775669) | Los Angeles, California, United States of America |  | 2026-12-22 | FY2026 H-1B LCAs (409) |
 | Google | [Program Manager I, Supply Chain, Data Centers](https://www.google.com/about/careers/applications/jobs/results/130261656495104710) | Sunnyvale, CA, USA | $108,000 to $153,000 | 2026-12-21 | FY2026 H-1B LCAs (8,870) |
 | Microsoft | [Program Manager, Intern Skilling & Mentorship](https://apply.careers.microsoft.com/careers/job/1970393557114733) | Redmond, WA, US | $97,600 to $206,400 | 2026-12-20 | FY2026 H-1B LCAs (6,067) |
 | Apex Clean Energy | [Project Management Summer Associate](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167965289-project-management-summer-associate) · Summer | Charlottesville, VA, us | $19 to $29/hour | 2026-12-19 | FY2026 H-1B LCAs (4) |
 | Appian Corporation | [Product Manager](https://job-boards.greenhouse.io/appian/jobs/8501506) | McLean, Virginia |  | 2026-12-19 | FY2026 H-1B LCAs (22) |
-| OpusClip | [Product Manager Intern](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939) | Mountain View |  | 2026-12-19 | FY2026 H-1B LCAs (10) |
 | Rubrik | [Product Management Intern (Identity Resilience), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) · Summer 2027 | Palo Alto, CA | $60 to $67/hour | 2026-12-19 | FY2026 H-1B LCAs (111) |
 | Rubrik | [Product Management Operations Intern (MBA), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451) · Summer 2027 | Palo Alto, CA | $60 to $67/hour | 2026-12-19 | FY2026 H-1B LCAs (111) |
 | Rubrik | [Product Management Strategy Intern (MBA), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) · Summer 2027 | Palo Alto, CA | $60 to $67/hour | 2026-12-19 | FY2026 H-1B LCAs (111) |
@@ -66,7 +66,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Arcesium LLC | [Product Management Intern](https://job-boards.greenhouse.io/arcesiumllc/jobs/5257266007) | New York |  | 2026-11-04 | FY2026 H-1B LCAs (3) |
 | Carlisle | [Product Management Intern](https://jobs.smartrecruiters.com/Carlisle/3743990016055226-product-management-intern) · Spring 2027 | Carlisle, Pennsylvania, us |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | IXL Learning | [Associate Product Manager, New Grad](https://www.ixl.com/company/jobs?gh_jid=8862211002) | San Mateo, CA |  | 2026-11-04 | FY2026 H-1B LCAs (27) |
-| SunEnergy1 | [Assistant Project Manager – Scheduling](https://sunenergy1.breezy.hr/p/ee74fb6e3291-assistant-project-manager-scheduling) | Bethel, NC |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Fortuna Health | [Product Operations Associate](https://jobs.ashbyhq.com/fortuna-health/aa48c14b-e38e-4f27-84ef-a6b032bb9b60) | New York, NY |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | FourKites | [Associate Product Manager](https://job-boards.greenhouse.io/fourkites/jobs/8095407) | Chicago, IL or Remote, USA | $90,000 to $120,000 | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | LightGuide, Inc. | [Product Innovation Co-op](https://ats.rippling.com/lightguide/jobs/1675cecb-fa30-4ea6-9946-7f8a4ac83408) | Wixom, MI |  | 2026-11-04 | FY2026 H-1B LCAs (2) |

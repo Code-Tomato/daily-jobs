@@ -1,6 +1,6 @@
 # International students and practical training: Data, ML and AI
 
-22 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
+21 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -11,13 +11,12 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bayesian Health, Inc. | [Data Science Intern](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269) · Summer 2027 | Remote | $30/hour | 2026-12-10 | conditional CPT / OPT, including through CPT or OPT, no visa sponsorship |
 | Goaly | [Applied AI Engineer Intern — Summer 2027](https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db) · Summer 2027 | Palo Alto, CA, USA |  | 2026-12-10 | welcomes CPT / OPT, visa sponsorship possible |
 | Goaly | [AI Research Scientist Intern - Summer 2027 (PHD/MS)](https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363) · Summer 2027 | Palo Alto, CA, USA |  | 2026-12-10 | welcomes CPT / OPT, visa sponsorship possible |
-| DensityAI | [Finance Analytics Lead](https://job-boards.greenhouse.io/densityai/jobs/4353668009) | Mountain View, CA | $200,000 to $300,000 | 2026-12-08 | welcomes OPT / STEM OPT |
+| DensityAI | [Finance Analytics Lead](https://job-boards.greenhouse.io/densityai/jobs/4353668009) | Mountain View, CA | $200,000 to $275,000 | 2026-12-08 | welcomes OPT / STEM OPT |
 | Exa | [Research Engineer, Generalist](https://jobs.ashbyhq.com/exa/913d2b71-39d5-4d3a-ab8d-ffffa34cd069) | San Francisco, California |  | 2026-12-07 | conditional OPT / STEM OPT, visa sponsorship possible, happy to sponsor international candidates (e.g., STEM OPT, OPT) |
 | Analysis Group (Data Science) | [Data Science Intern (Master's) - Boston (2027 Start Date)](https://datasciencecareers-analysisgroup.icims.com/jobs/3287/data-science-intern-%28master%27s%29---boston-%282027-start-date%29/job) | Boston, MA |  | 2026-12-03 | conditional CPT, excludes OPT, authorized to work through F-1 Curricular Practical Training (CPT) approved by their school |
 | Analysis Group (Data Science) | [Senior Data Science Intern (PhD) - Boston (2027 Start Date)](https://datasciencecareers-analysisgroup.icims.com/jobs/3289/senior-data-science-intern-%28phd%29---boston-%282027-start-date%29/job) | Boston, MA |  | 2026-12-03 | conditional CPT, excludes OPT, authorized to work through F-1 Curricular Practical Training (CPT) approved by their school |
 | Cbai | [Program Manager, AI Safety & AIxBio](https://jobs.ashbyhq.com/cbai/7ccbaebc-42d2-4327-a0e8-0628ec5d1a87) | Cambridge, Massachusetts | $125,000 | 2026-12-03 | welcomes OPT |
 | Stack AV | [Research Intern (PhD), Autonomy](https://job-boards.greenhouse.io/stackav/jobs/5287594007) · Summer 2027 | Pittsburgh, PA or Remote (US) |  | 2026-11-13 | conditional CPT, offer competitive pay and support CPT |
-| Costello Medical | [Statistician Intern](https://apply.workable.com/j/6B6716FCAB) | Boston, Massachusetts, United States | $54,000 to $66,000 | 2026-11-06 | conditional OPT, consider those on a temporary visa, such as an OPT, no visa sponsorship |
 | Realm Labs | [Machine Learning Research Intern (Winter/Spring 2027)](https://jobs.gem.com/realm-labs/am9icG9zdDr3lWZf8Bc5OYsQA2x6p-Dl) · Spring 2027 | Sunnyvale, CA |  | 2026-11-04 | conditional CPT, FY2026 H-1B LCAs (2), able to obtain CPT (Curricular Practical Training) approval |
 | Illumio | [Security Research, Intern](https://jobs.ashbyhq.com/illumio/09d4895b-6de4-4d22-bbc3-aa45f2b24260) · Winter 2027 | Sunnyvale, California - HQ |  | 2026-11-04 | conditional CPT / OPT, FY2026 H-1B LCAs (42), including eligible F-1 students who obtain appropriate CPT or OPT authorization, may be considered, no visa sponsorship |
 | Realm Labs | [Intern: AI Red Teaming (Fall 2026)](https://jobs.gem.com/realm-labs/am9icG9zdDqk-lOxyC8b29uTMW5N72ri) · Fall 2026 | Sunnyvale, CA |  | 2026-11-04 | conditional CPT, FY2026 H-1B LCAs (2), able to obtain CPT (Curricular Practical Training) approval |

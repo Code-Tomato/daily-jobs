@@ -1,28 +1,29 @@
 # Early careers at employers with H-1B filing history: Finance, accounting and banking
 
-461 open, newest first (by the date the scraper first saw them), updated 2026-12-21.
+457 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Inizio | [Payroll Administrator](https://job-boards.greenhouse.io/inizio/jobs/8506418) | Yardley, Pennsylvania (hybrid) | $55,000 to $65,000 | 2026-12-22 | FY2026 H-1B LCAs (2) |
+| Molina Healthcare | [Processor, Payables](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040446) | United States |  | 2026-12-22 | FY2026 H-1B LCAs (43) |
+| Tapestry | [2027 Intern, Business Operations: Finance & Operations](https://job-boards.greenhouse.io/tapestryenergy/jobs/8994292002) | Mountain View, CA (HQ) (hybrid) |  | 2026-12-22 | FY2026 H-1B LCAs (17) |
+| Woongjin, Inc | [Logistic Billing Analyst](https://jobs.smartrecruiters.com/WJCompany/744000168313219-logistic-billing-analyst) | Cerritos, CA, us |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
 | Apex Clean Energy | [Asset Management Summer Associate](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167965886-asset-management-summer-associate) · Summer | Charlottesville, VA, us | $19 to $29/hour | 2026-12-19 | FY2026 H-1B LCAs (4) |
 | City and County of San Francisco | [Transportation Controller Trainee - Transit Division - SF Municipal Transportation Agency (9152)](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017546886-transportation-controller-trainee-transit-division-sf-municipal-transportation-agency-9152-) | San Francisco, CA, us | $112,788 to $172,830 | 2026-12-19 | FY2026 H-1B LCAs (7) |
 | GoodLeap | [Servicing Recoveries Specialist](https://jobs.lever.co/goodleap/0133943e-ddf3-4a01-8226-9daff644980d) | Bentonville, AR | $21 to $24/hour | 2026-12-19 | FY2026 H-1B LCAs (23) |
 | Justworks | [Customer Support Advocate, Payroll](https://boards.greenhouse.io/justworks/jobs/8359117?gh_jid=8359117) | New York, New York | $29.81 to $35.10/hour | 2026-12-19 | FY2026 H-1B LCAs (11) |
-| Louis Dreyfus Company | [Trader Trainee Intern (Summer 2027)](https://jobs.smartrecruiters.com/LouisDreyfusCompany/744000167935397-trader-trainee-intern-summer-2027-) · Summer 2027 | Wilton, CT, us |  | 2026-12-19 | FY2026 H-1B LCAs (9) |
 | SAX Advisory Group | [Tax Internship - January to April 2027 (On-site)](https://job-boards.greenhouse.io/saxllp/jobs/4239927009) | Livingston, New Jersey, United States | $20 to $21/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | Sony Pictures Entertainment | [Project Coordinator, Finance Transformation](https://www.sonypicturesjobs.com/job/culver-city/project-coordinator-finance-transformation/22978/104749758912) | Culver City, California |  | 2026-12-18 | FY2026 H-1B LCAs (12) |
 | Silvercrest Asset Management Group | [Buy Side Equity Research Analyst - Technology Sector](https://ats.rippling.com/silvercrest-asset-management-group/jobs/33fe546e-0239-4557-a76f-d48eb415aa30) | Milwaukee, WI |  | 2026-12-18 | FY2026 H-1B LCAs (2) |
 | Hunter Douglas | [EPM Financial System Administrator](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8052358003?gh_jid=8052358003) | New York, NY, United States |  | 2026-12-18 | FY2026 H-1B LCAs (7) |
 | Siemens Energy | [Finance/Accounting Intern - Summer 2027](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Finance-Accounting-Intern-Summer-2027/309613) · Summer 2027 | Orlando, Florida, United States |  | 2026-12-18 | FY2026 H-1B LCAs (88) |
-| BAYADA Home Health Care | [Insurance Confirmation Associate](https://jobs.bayada.com/en/jobs?gh_jid=8989158002) | Boulder, CO 80301 / 40.047727472 / -105.22139926 (remote) | $21 to $24/hour | 2026-12-17 | FY2026 H-1B LCAs (1) |
 | Crown Innovations, Inc. | [Payroll Specialist I](https://jobs.smartrecruiters.com/CrownInnovationsInc/744000167528279-payroll-specialist-i) | Arlington, VA, us |  | 2026-12-17 | FY2026 H-1B LCAs (2) |
 | Duetti | [Accounts Payable & Accounting Associate](https://jobs.lever.co/duetti/248fea12-2eee-40e5-a0db-51af48cae9e6) | New York, NY (hybrid) |  | 2026-12-17 | FY2026 H-1B LCAs (2) |
 | Patriot Growth Insurance Services, LLC | [Direct Bill Accountant](https://job-boards.greenhouse.io/patriotgrowthinsuranceservicesllc/jobs/4555175009) | Remote | $55,000 to $65,000 | 2026-12-17 | FY2026 H-1B LCAs (1) |
 | QuintEvents | [HR & Payroll Specialist](https://quintevents.bamboohr.com/careers/378) | Charlotte, North Carolina, United States |  | 2026-12-17 | FY2026 H-1B LCAs (1) |
 | Salesforce | [Summer 2027 Intern - Finance Operations Associate](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2) · Summer 2027 | Indiana - Indianapolis |  | 2026-12-17 | FY2026 H-1B LCAs (2,057) |
-| Woongjin, Inc | [Logistic Billing Analyst](https://jobs.smartrecruiters.com/WJCompany/744000167483500-logistic-billing-analyst) | Cerritos, CA, us |  | 2026-12-17 | FY2026 H-1B LCAs (1) |
 | Celanese | [Accountant](https://career-celanese.icims.com/jobs/25209/accountant/job) | Irving, TX |  | 2026-12-17 | FY2026 H-1B LCAs (4) |
 | NRG Energy | [Audit Capabilities & Technology Intern](https://careers.nrgenergy.com/nrg/job/Houston-Audit-Capabilities-&-Technology-Intern-TX-77010/1459204200/) | Houston, TX, US |  | 2026-12-17 | FY2026 H-1B LCAs (33) |
 | Kiewit | [Finance Analyst 1 - Eastern District](https://kiewitcareers.kiewit.com/job/Woodcliff-Lake-Finance-Analyst-1-Eastern-District-NJ-07677/1444131300/) | Portsmouth, NH, US | $75,000 to $87,906 | 2026-12-16 | FY2026 H-1B LCAs (17) |
@@ -70,8 +71,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Machinify | [Finance and Accounting Internship - Summer of 2027](https://job-boards.greenhouse.io/machinifyinc/jobs/4526198009) · Summer | US | $22/hour | 2026-12-02 | FY2026 H-1B LCAs (31) |
 | RealPage | [Financial Account Manager I](https://careers-realpagepms.icims.com/jobs/15563/financial-account-manager-i/job) | Richardson, TX | $56,100 to $95,500 | 2026-12-02 | FY2026 H-1B LCAs (9) |
 | Volga Partners | [Finance & Insurance SME - Financial Advisor, Managers & Investment Analyst / T1](https://apply.workable.com/j/755422D81D) | United States (remote) | $28 to $115/hour | 2026-12-02 | FY2026 H-1B LCAs (1) |
-| Qualtrics | [Accountant](https://www.qualtrics.com/careers/us/en/job/8415119) | Provo, Utah, United States (hybrid) |  | 2026-12-01 | FY2026 H-1B LCAs (42) |
-| Qualtrics | [Billing Specialist](https://www.qualtrics.com/careers/us/en/job/8415205) | Provo, Utah, United States (hybrid) |  | 2026-12-01 | FY2026 H-1B LCAs (42) |
+| Qualtrics | [Accountant](https://www.qualtrics.com/careers/us/en/job/8415119) | Provo, Utah, United States |  | 2026-12-01 | FY2026 H-1B LCAs (42) |
+| Qualtrics | [Billing Specialist](https://www.qualtrics.com/careers/us/en/job/8415205) | Provo, Utah, United States |  | 2026-12-01 | FY2026 H-1B LCAs (42) |
 | M&T Bank | [Universal Banker (Newton Star Market branch)](https://mtb.wd5.myworkdayjobs.com/MTB/job/Newtonville-MA/Universal-Banker--Newton-Star-Market-branch-_R92559) | Newtonville, MA | $21.68 to $36.13/hour | 2026-12-01 | FY2026 H-1B LCAs (52) |
 | Bank of America | [Market Financial Center Manager](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Southlake/Market-Financial-Center-Manager_26042823-1) | Southlake |  | 2026-12-01 | FY2026 H-1B LCAs (2) |
 | Hisense USA | [Bilingual Accounts Payable Specialist](https://hisenseusacorporation.bamboohr.com/careers/364) | Alpharetta, Georgia, United States |  | 2026-12-01 | FY2026 H-1B LCAs (13) |
@@ -107,7 +108,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor- Partially Registered: Park Ave Market](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/New-York/Merrill-Advisor-Development-Program---Financial-Advisor--Partially-Registered--Park-Ave-Market_26043621) | New York | $38.46 to $43.27/hour | 2026-11-24 | FY2026 H-1B LCAs (2) |
 | Bank of America | [Market Financial Center Manager](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Portland/Market-Financial-Center-Manager_26043071) | Portland |  | 2026-11-24 | FY2026 H-1B LCAs (2) |
 | Bank of America | [Financial Solutions Advisor I - 4 Penn Center](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Philadelphia/Financial-Solutions-Advisor-I---4-Penn-Center_26043564) | Philadelphia |  | 2026-11-24 | FY2026 H-1B LCAs (2) |
-| Barnes & Thornburg LLP | [Billing Matter Maintenance Assistant](https://jobs.ashbyhq.com/barnes/a4e91f1d-293f-4bf1-a61f-02225e4590e6) | Indianapolis |  | 2026-11-24 | FY2026 H-1B LCAs (3) |
 | LPL Financial | [Associate Financial Representative](https://lplfinancial.wd1.myworkdayjobs.com/External/job/Denver-CO---Field-Mgmt/Associate-Financial-Representative_R-054518-1) | Denver CO - Field Mgmt |  | 2026-11-24 | FY2026 H-1B LCAs (103) |
 | M&T Bank | [Bilingual Universal Banker Great Neck](https://mtb.wd5.myworkdayjobs.com/MTB/job/Great-Neck-NY/Bilingual-Universal-Banker-Great-Neck_R92028) | Great Neck, NY | $22.79 to $37.99/hour | 2026-11-24 | FY2026 H-1B LCAs (52) |
 | M&T Bank | [Universal Banker (Eastfield branch)](https://mtb.wd5.myworkdayjobs.com/MTB/job/Springfield-MA/Universal-Banker--Eastfield-branch-_R92362-1) | Springfield, MA | $18.68 to $31.14/hour | 2026-11-24 | FY2026 H-1B LCAs (52) |
@@ -165,7 +165,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Dallas Market](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Dallas/Merrill-Advisor-Development-Program---Financial-Advisor--Dallas-Market_26042447) | Dallas |  | 2026-11-15 | FY2026 H-1B LCAs (2) |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Greater Dallas Market](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/FRISCO/Merrill-Advisor-Development-Program---Financial-Advisor--Greater-Dallas-Market_26042421) | FRISCO |  | 2026-11-15 | FY2026 H-1B LCAs (2) |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Fort Worth & Associates](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Fort-Worth/Merrill-Advisor-Development-Program---Financial-Advisor--Fort-Worth---Associates_26042392-2) | Fort Worth |  | 2026-11-15 | FY2026 H-1B LCAs (2) |
-| Barnes & Thornburg LLP | [Accounting Assistant-AP/GL](https://jobs.ashbyhq.com/barnes/5b383b8e-bd25-4b95-9d67-803ca69c5db9) | Indianapolis |  | 2026-11-14 | FY2026 H-1B LCAs (3) |
 | Salesforce | [Internal Auditor - Technology Audit](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Georgia---Atlanta/Internal-Auditor---Technology-Audit_JR363989) | Georgia - Atlanta |  | 2026-11-14 | FY2026 H-1B LCAs (2,057) |
 | Symbotic | [Co-Op- Finance](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Co-Op--Finance_R8500) | USA Wilmington, MA - HQ | $25 to $32.45/hour | 2026-11-14 | FY2026 H-1B LCAs (63) |
 | NetApp | [Intern - Finance](https://netapp.eightfold.ai/careers/job/45404370) · Summer 2027 | RTP, North Carolina, USA Office (NOCAROLINA) |  | 2026-11-14 | FY2026 H-1B LCAs (164) |
@@ -253,8 +252,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bank of America | [Financial Solutions Advisor - Colorado South Market](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Denver/Financial-Solutions-Advisor---Colorado-South-Market_26038429-1) | Denver | $70,000 to $80,000 | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Palantir Technologies | [Finance Operator Intern](https://jobs.lever.co/palantir/bd7766c4-6aea-4b37-8d47-a8864bb9bd69) · Summer 2027 | New York, NY |  | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (191) |
 | Nox Group | [PROJECT ACCOUNTANT](https://noxgroup.us/careers/?gh_jid=5466820008) | Reno, Nevada, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| Stellaromics, Inc. | [Accounting Associate](https://ats.rippling.com/stellaromics-inc/jobs/2a7a943a-76d1-4bf5-b9a6-3d7b8151037c) | Boston, MA |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| NC America | [Junior Accountant](https://job-boards.greenhouse.io/ncamerica/jobs/4467492009) | Irvine, California | $68,000 to $85,000 | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | TransPerfect | [Accounts Payable Specialist](https://transperfect.com/o/accounts-payable-specialist-3) | San Juan, PR, US |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Covista | [Student Finance Analyst I](https://jobs.smartrecruiters.com/Covista/744000156834750-student-finance-analyst-i) | Lisle, IL, us | $17.15 to $25/hour | 2026-11-04 | FY2026 H-1B LCAs (8) |
 | AtriCure | [Accounting Co-op](https://job-boards.greenhouse.io/atricure/jobs/4455464009) | Mason, OH |  | 2026-11-04 | FY2026 H-1B LCAs (8) |
@@ -266,7 +263,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | RYZE Claim Solutions | [Lender Placed Claims Examiner](https://ryzeclaims.bamboohr.com/careers/85) | Southlake, Texas, United States (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Fictiv | [Accounting Associate](https://job-boards.greenhouse.io/fictiv/jobs/8624954002) | Schaumburg, IL | $50,000 to $65,000 | 2026-11-04 | FY2026 H-1B LCAs (3) |
 | NerdWallet | [Licensed Insurance Sales Agent](https://jobs.ashbyhq.com/nerdwallet/96d94df7-b766-4e8c-b8f9-33e1ee7168ad) | NerdWallet US |  | 2026-11-04 | FY2026 H-1B LCAs (5) |
-| Geekplus America Inc | [Finance Assistant (Graduate Role) CN Bilingual](https://geekplus.bamboohr.com/careers/385) | Suwanee, Georgia, United States |  | 2026-11-04 | FY2026 H-1B LCAs (9) |
 | Ownwell | [Insurance Agent](https://job-boards.greenhouse.io/ownwell/jobs/4605270006) | Austin, TX |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Bertram Capital Management | [Investment Team Associate - Industrials (2026)](https://job-boards.greenhouse.io/bertramcapitalmanagement/jobs/7903404002) | Bay Area | $220,000 to $250,000 | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Filevine | [Collections Specialist](https://jobs.lever.co/filevine/f05ee7f9-50ef-43c6-b597-64a42b01ad44) | Salt Lake City, Utah |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
