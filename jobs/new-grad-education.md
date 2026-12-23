@@ -1,11 +1,18 @@
 # New grad and entry level: Education
 
-364 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
+365 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Care-O-World | [Entry Level Child Care Educators - Washington](https://careoworld.bamboohr.com/careers/151) | Washington, North Carolina, United States | $10.65 to $15/hour | 2026-12-23 |  |
+| KIPP | [[2027-2028] Secondary Dean of Culture](https://jobs.smartrecruiters.com/KIPP/744000168616339--2027-2028-secondary-dean-of-culture) | Philadelphia, PA, us | $63,250 to $83,000 | 2026-12-23 |  |
+| KIPP | [[2027-2028] Elementary Dean of Culture](https://jobs.smartrecruiters.com/KIPP/744000168614260--2027-2028-elementary-dean-of-culture) | Philadelphia, PA, us | $63,250 to $83,000 | 2026-12-23 |  |
+| Texas Health Resources | [Admissions Specialist PRN – Admitting ER](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013154&lang=en) | Plano |  | 2026-12-23 | FY2026 H-1B LCAs (6) |
+| UTRGV | [STUDENT SUCCESS SPECIALIST](https://careers.utrgv.edu/postings/53483) | Edinburg, Texas |  | 2026-12-23 |  |
+| UTRGV | [ACADEMIC ADVISOR](https://careers.utrgv.edu/postings/53480) | Edinburg, Texas |  | 2026-12-23 |  |
+| YMCA of Greater Boston | [Group Exercise Instructor - Yoga](https://ymcaboston.pinpointhq.com/en/postings/e06a3542-8c75-46d3-a63c-997fe70029a6) | Roxbury, MA |  | 2026-12-23 |  |
 | iFixit | [Junior Education Specialist](https://ifixit.breezy.hr/p/fab8be401db7-junior-education-specialist) | San Luis Obispo, CA | $23 to $27/hour | 2026-12-22 |  |
 | Playbook | [HIIT Instructor (Contractor)](https://jobs.lever.co/playbook/4952aa99-898c-47c1-90b1-bcd9f7a144ae) | Houston, TX | $50/hour | 2026-12-22 |  |
 | Texas Health Resources | [Admissions Specialist I - PRN - Nights](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26010164&lang=en) | Arlington |  | 2026-12-22 | FY2026 H-1B LCAs (6) |
@@ -51,7 +58,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | KIPP | [KIPP - Instructional Aide/After School Instructor - K-8 (27-28 SY)](https://jobs.smartrecruiters.com/KIPP/744000166299409-kipp-instructional-aide-after-school-instructor-k-8-27-28-sy-) | Stockton, CA, us | $20 to $24/hour | 2026-12-10 |  |
 | KIPP | [KIPP - After School Program Instructor (Part Time) - K-8 - Elementary/Middle School](https://jobs.smartrecruiters.com/KIPP/744000166291393-kipp-after-school-program-instructor-part-time-k-8-elementary-middle-school-) | Stockton, CA, us | $20 to $23/hour | 2026-12-10 |  |
 | Texas Health Resources | [Admissions Specialist I](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013095&lang=en) | Fort Worth |  | 2026-12-10 | FY2026 H-1B LCAs (6) |
-| UCAR / NCAR | [UCAR Center for Science Education Program Specialist I](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/UCAR-Center-for-Science-Education-Program-Specialist-I_REQ-2026-269-2) | Boulder, CO | $26.33 to $32.91/hour | 2026-12-10 | no visa sponsorship |
 | Magical Beginnings | [Preschool Teacher- PAID WINTER BREAK](https://jobs.lever.co/magicalbeginningslc/76e049b8-3e19-4fb5-ab28-98351bedf111) | Leominster, MA |  | 2026-12-10 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - GEX](https://ymcaboston.pinpointhq.com/en/postings/5bcf271d-ee52-45be-aff0-d906311368f0) | Reading, MA |  | 2026-12-10 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Cycle](https://ymcaboston.pinpointhq.com/en/postings/b17a0d62-0ee1-487d-b14d-8a53ac4008b9) | West Roxbury, MA |  | 2026-12-10 |  |
@@ -82,11 +88,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Mission Bit | [Workshop Instructor](https://apply.workable.com/j/3F50E47925) | San Francisco, California, United States | $30/hour | 2026-12-04 |  |
 | Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/5d2a009732a3-after-school-educator) | Mendham, NJ | $21/hour | 2026-12-03 |  |
 | Magical Beginnings | [Preschool Teacher- PAID WINTER BREAK](https://jobs.lever.co/magicalbeginningslc/77848195-778b-4d55-9630-84ce1421fedc) | Kingston, MA |  | 2026-12-03 |  |
-| The Arc of the Capital Area | [Part Time Substitute Program Instructor](https://arcaustin.bamboohr.com/careers/72) | Austin, Texas, United States | $18.75 to $20.50/hour | 2026-12-01 |  |
 | Capitol Language Services | [After-School Dance Instructor](https://capitollanguageservices.bamboohr.com/careers/71) | Washington, District of Columbia, United States | $85/hour | 2026-12-01 |  |
 | Capitol Language Services | [After-School Art Instructor](https://capitollanguageservices.bamboohr.com/careers/72) | Washington, District of Columbia, United States | $35/hour | 2026-12-01 |  |
 | Opportunity Development Centers Inc | [Youth Services Mentor-After School](https://odcinc.bamboohr.com/careers/594) | Marshfield, Wisconsin, United States | $17/hour | 2026-12-01 |  |
-| The Vanguard School | [Junior High Math Teacher](https://thevanguardschool.bamboohr.com/careers/272) | Colorado Springs, Colorado, United States | $48,000 | 2026-12-01 |  |
 | Dundee Township Park District | [Dance Instructor](https://dtpd.bamboohr.com/careers/146) | Carpentersville, Illinois, United States |  | 2026-12-01 |  |
 | Transformational Health Network, Inc. | [Internal Medicine Core Faculty / Residency Program / Central Florida](https://job-boards.greenhouse.io/transformationalhealthnetworkinc/jobs/4390941009) | Lake City FL |  | 2026-11-30 |  |
 | Avid4 Adventure | [Colorado Expedition Camp Instructor](https://jobs.ashbyhq.com/avid4/1287cd4c-297d-47d5-8899-8406bcbfa48a) | Colorado Expeditions | $612 to $734.40/week | 2026-11-26 |  |
@@ -106,7 +110,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Rocketship Public Schools | [Teacher Resident](https://jobs.lever.co/rocketship/0f5c0a8a-b4a4-47e4-bc11-75d923bee078) | San Jose, CA |  | 2026-11-24 |  |
 | Equip Health | [Admissions Specialist (PST)](https://jobs.ashbyhq.com/equip/c55be18a-6d8f-4895-8963-f807924482a2) | Remote - USA |  | 2026-11-21 | FY2026 H-1B LCAs (2) |
 | Town Square Academy | [Floater](https://job-boards.greenhouse.io/townsquareacademy/jobs/5304031007) | 7597 Taylor Road Riverdale, GA 30274 |  | 2026-11-21 |  |
-| Rady Children's Health San Diego | [Preschool Classroom Floater - Alexa's PLAYC](https://jobs.rchsd.org/job/murrieta/preschool-classroom-floater-alexa-s-playc/1717/103512519664) | Murrieta, California | $24.26 to $33.36/hour | 2026-11-20 |  |
 | UCLA | [Graduate Advisor](https://jobs.ucla.edu/careers-home/jobs/12562) | Los Angeles, California |  | 2026-11-20 |  |
 | New Mexico Junior College | [Part-Time Adult Education Instructor in Hobbs PM (Revised)](https://nmjc.bamboohr.com/careers/77) | Hobbs, New Mexico, United States |  | 2026-11-19 | no visa sponsorship |
 | Parallel | [Speech-Language Pathologist – Indiana (26-27 School Year)](https://job-boards.greenhouse.io/parallellearning/jobs/4756344005) | United States | $52 to $66/hour | 2026-11-19 |  |
@@ -147,7 +150,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | YMCA of Greater Boston | [Group Exercise Instructor - HIIT](https://ymcaboston.pinpointhq.com/en/postings/33fda709-7e80-4d90-aafa-776a0119e5b1) | Brighton, MA |  | 2026-11-07 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Body Pump](https://ymcaboston.pinpointhq.com/en/postings/ed8d0925-16a1-498e-9db6-50abe319210f) | Brighton, MA |  | 2026-11-07 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Core Strength](https://ymcaboston.pinpointhq.com/en/postings/2137ca75-3a73-4517-a827-0ed866680229) | Brighton, MA |  | 2026-11-07 |  |
-| YMCA of Greater Boston | [Group Exercise Instructor - Zumba](https://ymcaboston.pinpointhq.com/en/postings/1a86031d-c2ab-4499-95f7-0d67dee03818) | Woburn, MA |  | 2026-11-07 |  |
 | Mansfield Hall | [Academic Coach](https://mansfieldhallaccount.bamboohr.com/careers/233) | Madison, Wisconsin, United States | $22/hour | 2026-11-06 |  |
 | Naperville Public Library | [Facilities Maintenance Worker - Nichols Library](https://napervillepl.bamboohr.com/careers/282) | Naperville, Illinois, United States |  | 2026-11-06 |  |
 | Domino's | [Shift Manager(06615) - 1300 Gattis School Rd., Ste 700](https://jobs.smartrecruiters.com/Dominos/744000160106999-shift-manager-06615-1300-gattis-school-rd-ste-700) | Round Rock, TX, us |  | 2026-11-06 |  |
@@ -353,7 +355,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | YMCA of Greater Boston | [Group Exercise Instructor - REFORMER PILATES](https://ymcaboston.pinpointhq.com/en/postings/529798e6-d35c-4ec7-a5ba-3141f846ed7f) | Boston, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Girl's Jr. Celtics Basketball Instructor](https://ymcaboston.pinpointhq.com/en/postings/b86d7c93-b84e-4ae0-8c33-8a6196d6ac18) | Hyde Park, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Tai Chi](https://ymcaboston.pinpointhq.com/en/postings/03eec98f-3a10-4a48-82da-055dd353be60) | West Roxbury, MA |  | 2026-11-04 |  |
-| YMCA of Greater Boston | [Group Exercise Instructor - Fit for Life](https://ymcaboston.pinpointhq.com/en/postings/75b93418-3da7-4e6a-8b74-cf366e927d5c) | Woburn, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Aqua Zumba (certification required)](https://ymcaboston.pinpointhq.com/en/postings/a61a4db0-60e5-4b9e-857a-7f79ee89c003) | Woburn, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Aqua Fitness](https://ymcaboston.pinpointhq.com/en/postings/293ea85e-6dfa-46ac-9b35-e0f109eb30e4) | Woburn, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Body Combat (certification required or equivalent experience)](https://ymcaboston.pinpointhq.com/en/postings/1d0f2e1d-e00b-4f54-a440-5d5cd181398b) | Woburn, MA |  | 2026-11-04 |  |

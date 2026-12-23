@@ -1,11 +1,14 @@
 # Internships and co-ops: Design and creative
 
-171 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
+172 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Ascension Publishing Group | [Graphic Design Intern, App/Alto Team](https://apply.workable.com/j/6EEA69AC60) | United States |  | 2026-12-23 |  |
+| Phoenix Contact | [Creative Media Intern - Summer 2027](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241714003) · Summer 2027 | Middletown, Pennsylvania |  | 2026-12-23 |  |
+| POOLHOUSE | [Intern, Design](https://apply.workable.com/j/5BDEC7DFD8) | Richmond, Virginia, United States | $13.75 to $18.40/hour | 2026-12-23 |  |
 | Farmers District 40 | [Agent Apprentice](https://jobs.ashbyhq.com/farmersd40/1f8286ae-01c3-4003-a6c9-1a9101040c2b) | Morgan Raleigh Agency - Battle Creek | $35,000 to $55,000 | 2026-12-22 |  |
 | Honda | [Creative Design and Research Co-op/Intern - Fall 2027](https://careers.honda.com/us/en/job/13760) · Fall 2027 | Torrance, California, United States | $26.58 to $34.38/hour | 2026-12-22 |  |
 | Lenovo | [Creative Design Intern - Summer 2027](https://jobs.lenovo.com/en_US/careers/JobDetail/Creative-Design-Intern/85062) · Summer 2027 | United States of America, Illinois, Chicago |  | 2026-12-22 |  |
@@ -52,8 +55,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Hearst | [Houston Chronicle Visuals Internship - Summer 2027](https://job-boards.greenhouse.io/hearst/jobs/4466410009) · Summer 2027 | Houston, TX, United States | $15/hour | 2026-11-30 |  |
 | Simplehuman | [Industrial Designer / Model Maker Intern](https://simplehuman.bamboohr.com/careers/184) | Torrance, California, United States |  | 2026-11-26 | FY2026 H-1B LCAs (3) |
 | Tombras | [Art Director Intern](https://ats.rippling.com/tombrascareers/jobs/20a0213f-b95b-4a7f-8813-3c51039c8318) | Knoxville, TN | $18/hour | 2026-11-26 |  |
-| Ogilvy | [2027 Ogilvy Creative Summer Internship](https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005) · Summer | Chicago, United States | $20 to $25/hour | 2026-11-24 |  |
 | Ogilvy | [2027 Ogilvy Creative Summer Internship](https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005) · Summer | New York, New York | $20 to $25/hour | 2026-11-24 |  |
+| Ogilvy | [2027 Ogilvy Creative Summer Internship](https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005) · Summer | Chicago, United States | $20 to $25/hour | 2026-11-24 |  |
 | Trinidad Benham | [Intern - UI/UX Design Intern](https://trinidadbenham.pinpointhq.com/en/postings/ad797849-e0b7-402a-b3d5-816383ffcfe0) | Greenwood Village, Colorado (hybrid) |  | 2026-11-24 |  |
 | Feyen Zylstra | [Digital Media Intern (Videography Focus)](https://fz.bamboohr.com/careers/259) · Summer 2027 | Grand Rapids, Michigan, United States |  | 2026-11-21 |  |
 | State Street | [UX/UI Design Intern - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801275) | Burlington, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-20 |  |
@@ -114,12 +117,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Jomboy Media | [Social Graphics Internship- Summer 2027](https://job-boards.greenhouse.io/jomboymedia/jobs/4478071009) · Summer 2027 | New York, New York, United States |  | 2026-11-04 |  |
 | SharkNinja | [Spring 2027: HW UX/UI Design Co-op (January through June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721298006) · Spring 2027 | Needham, MA, United States | $28 to $34/hour | 2026-11-04 |  |
 | Pencor Services | [Spring Creative News Internship](https://pencor.bamboohr.com/careers/1093) · Spring | Lehighton, Pennsylvania, United States |  | 2026-11-04 |  |
-| SharkNinja | [Spring 2027: Industrial Design Co-op (January through June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006) · Spring 2027 | New York, New York, United States | $30 to $36/hour | 2026-11-04 |  |
 | SharkNinja | [Spring 2027: Industrial Design Co-op (January through June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720208006) · Spring 2027 | Needham, MA, United States | $28 to $34/hour | 2026-11-04 |  |
+| SharkNinja | [Spring 2027: Industrial Design Co-op (January through June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006) · Spring 2027 | New York, New York, United States | $30 to $36/hour | 2026-11-04 |  |
 | Nex | [Summer 2027 / UI Motion Artist Intern](https://job-boards.greenhouse.io/nex/jobs/5461373008) · Summer 2027 | San Jose, California | $25 to $35/hour | 2026-11-04 |  |
 | Nominal | [Product Designer - Internship (Summer 2027)](https://jobs.gem.com/nominal/am9icG9zdDoPXJ5iXKNTyqm8k7nUAyu4) · Summer 2027 | New York, NY, Los Angeles, CA, Austin, TX |  | 2026-11-04 | US citizens/persons only |
 | Anduril Industries | [2027 Product Designer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5265097007?gh_jid=5265097007) · Summer 2027 | Costa Mesa, California, United States | $34 to $42/hour | 2026-11-04 | defense-linked, US citizens/persons only |
-| National Life Insurance Company | [Graphic Design Intern – Summer 2027](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4404976009) · Summer 2027 | Addison, TX; Montpelier, VT | $19 to $28/hour | 2026-11-04 | FY2026 H-1B LCAs (5), no visa sponsorship |
 | Timmons Group | [Landscape Designer Internship - Summer 2027](https://jobs.smartrecruiters.com/TimmonsGroup1/744000148861879-landscape-designer-internship-summer-2027) · Summer 2027 | Charlottesville, VA, us | $25/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Force Factor | [Summer 2027 Digital Graphic Design Intern](https://forcefactor.com/pages/job-openings?gh_jid=6165087004) · Summer 2027 | Boston, MA or Bentonville, AR |  | 2026-11-04 |  |
 | Dynamic Catholic | [Internship - Videographer](https://jobs.lever.co/dynamiccatholic/ccbc8f9a-ea32-477a-ab54-6901c7ad7ca2) | Erlanger, Kentucky |  | 2026-11-04 |  |
@@ -127,7 +129,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Rilla | [Product Designer, Internship](https://jobs.ashbyhq.com/rilla/c15fc0ad-6da3-4bab-9c64-f8288453b2ae) | New York City | $1,500/month | 2026-11-04 |  |
 | Palantir Technologies | [Product Designer, Internship - US Government](https://jobs.lever.co/palantir/9db71277-3a9a-481b-a2a3-25c3125b0e8a) | Palo Alto, CA | $8,500/month | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (191), clearance |
 | Claim Health | [Visual Design Intern](https://jobs.ashbyhq.com/claim-health/b0180c40-f6a2-4946-b272-d61e9655d6ca) | New York City |  | 2026-11-04 |  |
-| Newform | [Creative Production Intern](https://jobs.ashbyhq.com/newform/ae7b1b6e-2a72-4186-ae5f-bf25bd95e656) | New York City |  | 2026-11-04 |  |
 | CT United FC | [Fan Activation & Promotions Intern [Fall]](https://ct-united-fc.breezy.hr/p/77277682fe55-fan-activation-promotions-intern-fall) · Fall | Stamford, US |  | 2026-11-04 |  |
 | CT United FC | [Fan Activation & Promotions Intern [Summer]](https://ct-united-fc.breezy.hr/p/cc17ad9c6970-fan-activation-promotions-intern-summer) · Summer | Stamford, US |  | 2026-11-04 |  |
 | MBJ Network | [Lead Graphic Designer - Intern / Remote](https://jobs.smartrecruiters.com/MBJNetwork/744000097967235-lead-graphic-designer-intern-remote) | Lombard, IL, us (remote) |  | 2026-11-04 |  |

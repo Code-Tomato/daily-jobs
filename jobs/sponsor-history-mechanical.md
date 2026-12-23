@@ -1,11 +1,15 @@
 # Early careers at employers with H-1B filing history: Mechanical, aerospace and manufacturing
 
-423 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
+415 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Kiewit | [Mining Engineer - Kiewit Mining Group 2027](https://kiewitcareers.kiewit.com/job/Gillette-Mining-Engineer-Kiewit-Mining-Group-2027-WY/1460751200/) | Soda Springs, ID, US | $86,000 to $95,000 | 2026-12-23 | FY2026 H-1B LCAs (17) |
+| Kiewit | [Proposal Intern - Infrastructure Business Development (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lone-Tree-Proposal-Intern-Infrastructure-Business-Development-%28Summer-2027%29-CO-80112/1460825100/) · Summer 2027 | Lone Tree, CO, US | $19 to $23/hour | 2026-12-23 | FY2026 H-1B LCAs (17) |
+| Monolithic Power Systems | [CAD Admin Intern](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose-CA/CAD-Admin-Intern_R-2223) | San Jose, CA |  | 2026-12-23 | FY2026 H-1B LCAs (24) |
+| Penumbra | [Product Stewardship Specialist I](https://jobs.lever.co/penumbrainc/b8723d24-58c2-4d2c-9e5d-7cbfd0e04d0e) | Alameda, CA |  | 2026-12-23 | FY2026 H-1B LCAs (49) |
 | Konecranes | [Industrial Technician - Mining - Pheonix AZ](https://jobs.smartrecruiters.com/Konecranes/744000168249529-industrial-technician-mining-pheonix-az) | Phoenix, AZ, us | $22 to $48/hour | 2026-12-22 | FY2026 H-1B LCAs (1) |
 | Tapestry | [2027 MBA Intern, Strategic Partnerships & Commercial Launch](https://job-boards.greenhouse.io/tapestryenergy/jobs/8995732002) · Summer 2027 | Mountain View, CA (HQ) (hybrid) |  | 2026-12-22 | FY2026 H-1B LCAs (17) |
 | Formlabs | [Manufacturing Engineer](https://careers.formlabs.com/job/8500801/apply/?gh_jid=8500801) | Somerville, MA | $92,000 to $140,000 | 2026-12-19 | FY2026 H-1B LCAs (19) |
@@ -25,7 +29,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Rocket EMS | [Mechanical Assembler (Second Shift)](https://job-boards.greenhouse.io/rocketems/jobs/4551078009) | San Jose, CA | $23 to $28/hour | 2026-12-16 | FY2026 H-1B LCAs (3) |
 | Rocket EMS | [Mechanical Assembler](https://job-boards.greenhouse.io/rocketems/jobs/4540636009) | Santa Clara, CA | $22 to $24/hour | 2026-12-16 | FY2026 H-1B LCAs (3) |
 | Rocket EMS | [Mechanical Assembler (Second Shift)](https://job-boards.greenhouse.io/rocketems/jobs/4540644009) | Santa Clara, CA | $23 to $24/hour | 2026-12-16 | FY2026 H-1B LCAs (3) |
-| Rocket EMS | [Mechanical Assembler (Second Shift)](https://job-boards.greenhouse.io/rocketems/jobs/4523929009) | Santa Clara, CA | $23 to $25/hour | 2026-12-16 | FY2026 H-1B LCAs (3) |
 | Shield AI | [2027 Summer Intern - Solution Systems Engineer (6537, 6540, 6541)](https://jobs.ashbyhq.com/shield/354d464d-ca91-4ce3-bd3f-d811b13755be) · Summer 2027 | San Diego, CA, US |  | 2026-12-16 | defense-linked, FY2026 H-1B LCAs (2) |
 | Shield AI | [June 2027 Co-Op - Component Engineer - 5955](https://jobs.ashbyhq.com/shield/0591cbb2-aa91-4421-8746-6074b0c7e5e7) | Seattle, WA, US |  | 2026-12-16 | defense-linked, FY2026 H-1B LCAs (2) |
 | Shield AI | [Summer 2027 - Mechanical Engineering Intern](https://jobs.ashbyhq.com/shield/38ba128e-815b-4a14-b4d2-446ffc190a33) · Summer 2027 | Seattle, WA, US |  | 2026-12-16 | defense-linked, FY2026 H-1B LCAs (2) |
@@ -47,15 +50,14 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CrowdStrike | [IT Launch Intern (Summer 2027)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046) · Summer 2027 | USA - Sunnyvale, CA | $22 to $30/hour | 2026-12-15 | FY2026 H-1B LCAs (99) |
 | CrowdStrike | [HR Learning & Development Launch Intern (Summer 2027)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/HR-Learning---Development-Launch-Intern--Summer-2027-_R30620) · Summer 2027 | USA - Sunnyvale, CA | $22 to $30/hour | 2026-12-15 | FY2026 H-1B LCAs (99) |
 | Penumbra | [Design Quality Engineer I](https://jobs.lever.co/penumbrainc/6be2715c-a891-4b5d-aa96-36b67e9918f4) | Alameda, CA | $71,991 to $95,705 | 2026-12-15 | FY2026 H-1B LCAs (49) |
-| Hunter Douglas | [Associate Manufacturing Engineer](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8233202003?gh_jid=8233202003) | Broomfield, CO, United States |  | 2026-12-12 | FY2026 H-1B LCAs (7) |
-| MetOx International, Inc. | [Mechanical Engineering Co-Op/Intern (Summer & Fall 2027)](https://job-boards.greenhouse.io/metoxinternationalinc/jobs/5508849008) · Fall 2027 | Houston, TX |  | 2026-12-12 | FY2026 H-1B LCAs (3) |
 | Siemens | [Mechanical Assembler](https://jobs.siemens.com/en_US/externaljobs/JobDetail/531896) | Wendell, North Carolina, United States of America | $19/hour | 2026-12-12 | FY2026 H-1B LCAs (68) |
 | Siemens | [Incoming Quality Inspector I](https://jobs.siemens.com/en_US/externaljobs/JobDetail/532310) | Wendell, North Carolina, United States of America | $22.46/hour | 2026-12-12 | FY2026 H-1B LCAs (68) |
+| Hunter Douglas | [Associate Manufacturing Engineer](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8233202003?gh_jid=8233202003) | Broomfield, CO, United States |  | 2026-12-12 | FY2026 H-1B LCAs (7) |
+| MetOx International, Inc. | [Mechanical Engineering Co-Op/Intern (Summer & Fall 2027)](https://job-boards.greenhouse.io/metoxinternationalinc/jobs/5508849008) · Fall 2027 | Houston, TX |  | 2026-12-12 | FY2026 H-1B LCAs (3) |
 | Microsoft | [Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms](https://apply.careers.microsoft.com/careers/job/1970393557132052) | Redmond, WA, US | $6,810 to $14,610/month | 2026-12-12 | FY2026 H-1B LCAs (6,067) |
 | Diamond Foundry | [Metrology Intern](https://jobs.lever.co/diamondfoundry/05e79467-c1fc-4235-b8b6-26b6a45ca8be) | Bay Area, California |  | 2026-12-11 | FY2026 H-1B LCAs (9) |
 | FormFactor | [Manufacturing Operator 1](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Manufacturing-Operator-1_JR101543) | Livermore, CA | $17.05 to $22.37/hour | 2026-12-11 | FY2026 H-1B LCAs (16) |
 | Radian Generation | [Power Systems Engineer](https://ats.rippling.com/radian-generation/jobs/02f597da-1c50-47f8-888d-cda258351a2e) | Remote (United States) | $125,000 to $145,000 | 2026-12-11 | FY2026 H-1B LCAs (1) |
-| Siemens | [Entry Level Industrial Engineer-Weld Process- Rolling Stock](https://jobs.siemens.com/en_US/externaljobs/JobDetail/532506) | Sacramento, California, United States of America |  | 2026-12-11 | FY2026 H-1B LCAs (68) |
 | Siemens | [Industrial Engineer Internship- Rolling Stock (Summer 2027)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/518242) · Summer 2027 | Lexington, North Carolina, United States of America |  | 2026-12-11 | FY2026 H-1B LCAs (68) |
 | Formlabs | [Mechanical Engineer - Entry Level](https://careers.formlabs.com/job/8456705/apply/?gh_jid=8456705) | Somerville, MA | $110,000 to $140,000 | 2026-12-10 | FY2026 H-1B LCAs (19) |
 | Kiewit | [Design Engineer 1 - Kiewit Offshore Services](https://kiewitcareers.kiewit.com/job/Ingleside-Design-Engineer-1-Kiewit-Offshore-Services-TX/1457368200/) | Ingleside, TX, US |  | 2026-12-10 | FY2026 H-1B LCAs (17) |
@@ -97,7 +99,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | FormFactor | [Manufacturing Technician 1](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Manufacturing-Technician-1_JR101527) | Livermore, CA | $19.30 to $25.36/hour | 2026-12-02 | FY2026 H-1B LCAs (16) |
 | Formlabs | [Business Systems Engineer Intern (Summer 2027)](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) · Summer 2027 | Somerville, MA |  | 2026-12-02 | FY2026 H-1B LCAs (19) |
 | Skydio | [Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ)](https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb) | San Mateo, California, United States | $47 to $70/hour | 2026-12-02 | defense-linked, FY2026 H-1B LCAs (36) |
-| Siemens | [Manufacturing Equipment Operator](https://jobs.siemens.com/en_US/externaljobs/JobDetail/524079) | Durham - North Carolina - United States of America; Raleigh - North Ca |  | 2026-12-02 | FY2026 H-1B LCAs (68) |
 | AbbVie | [2027 Bio CMC (Chemistry, Manufacturing, and Control) Drug Substance Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017140551-2027-bio-cmc-chemistry-manufacturing-and-control-drug-substance-intern) | South San Francisco, CA, us |  | 2026-12-01 | FY2026 H-1B LCAs (178) |
 | AbbVie | [2027 Tissue Materials Science Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017139457-2027-tissue-materials-science-intern) | Irvine, CA, us |  | 2026-12-01 | FY2026 H-1B LCAs (178) |
 | CrowdStrike | [Sustainability Reporting Launch Intern](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Austin-TX/Sustainability-Reporting-Launch-Intern_R30601) | USA - Austin, TX |  | 2026-12-01 | FY2026 H-1B LCAs (99) |
@@ -152,7 +153,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Neptune Medical | [Robotics Product Development Engineering Co-op](https://job-boards.greenhouse.io/neptunemedical/jobs/4756286005) | Burlingame, California, United States | $38 to $45/hour | 2026-11-20 | FY2026 H-1B LCAs (4) |
 | Pure Storage | [Associate Systems Engineer](https://job-boards.greenhouse.io/purestorage/jobs/8393948) | Chicago, Illinois; Lehi, Utah; Raleigh, North Carolina | $90,450 to $110,550 | 2026-11-20 | FY2026 H-1B LCAs (47) |
 | Texas Instruments | [Systems Engineering Intern - MEMS](https://careers.ti.com/en/sites/CX_1/job/25016340) | Santa Clara, CA, United States |  | 2026-11-20 | FY2026 H-1B LCAs (165) |
-| Siemens | [Union HVAC Apprentice](https://jobs.siemens.com/en_US/externaljobs/JobDetail/530042) | Houston, Texas, United States of America |  | 2026-11-20 | FY2026 H-1B LCAs (68) |
 | Toyota Research Institute | [Robotics Intern, Generalist Robot Learning (GRL)](https://jobs.lever.co/tri/4cac9569-cc90-4dcd-96b8-d9777c35c943) · Summer 2027 | Los Altos, CA | $45 to $70/hour | 2026-11-20 | FY2026 H-1B LCAs (21) |
 | Lightmatter | [Systems Engineering, Intern Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473822008?gh_jid=5473822008) · Summer 2027 | Mountain View, CA | $40 to $45/hour | 2026-11-20 | FY2026 H-1B LCAs (27) |
 | Toyota Research Institute | [Robotics Intern, Program Management and Operations](https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8) | Cambridge, MA | $40 to $63/hour | 2026-11-18 | FY2026 H-1B LCAs (21) |
@@ -198,7 +198,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Formlabs | [PhD Intern - Materials Science (Summer 2027)](https://careers.formlabs.com/job/8212694/apply/?gh_jid=8212694) · Summer 2027 | Somerville, MA |  | 2026-11-11 | FY2026 H-1B LCAs (19) |
 | Formlabs | [Print Optimization Intern (Summer 2027)](https://careers.formlabs.com/job/8201476/apply/?gh_jid=8201476) · Summer 2027 | Somerville, MA |  | 2026-11-11 | FY2026 H-1B LCAs (19) |
 | Formlabs | [Print Process Intern (Summer 2027)](https://careers.formlabs.com/job/8201420/apply/?gh_jid=8201420) · Summer 2027 | Somerville, MA |  | 2026-11-11 | FY2026 H-1B LCAs (19) |
-| August Bioservices | [Associate Quality Engineer](https://jobs.lever.co/AugustBioservices/6156dd08-08e4-4837-a073-aa701c7e1787) | Nashville, Tennessee |  | 2026-11-11 | FY2026 H-1B LCAs (12) |
 | Skydio | [Systems Engineering Intern](https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a) | San Mateo, California, United States | $47 to $70/hour | 2026-11-10 | defense-linked, FY2026 H-1B LCAs (36) |
 | Forgen | [CAD Technician](https://job-boards.greenhouse.io/forgen/jobs/5287760007) | West Palm Beach, Florida |  | 2026-11-10 | FY2026 H-1B LCAs (7) |
 | Toyota Research Institute | [Robotics Intern, Teleoperation and Spatial Computing](https://jobs.lever.co/tri/4ea8d663-1060-4c55-aede-91fd8f945871) | Cambridge, MA | $40 to $63/hour | 2026-11-10 | FY2026 H-1B LCAs (21) |
@@ -220,7 +219,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Fehr & Peers | [Entry-level Transportation Design Engineer](https://jobs.lever.co/fehrandpeers/09044abc-cc40-4a0f-8624-67d1b913790c) | Sacramento, California |  | 2026-11-05 | FY2026 H-1B LCAs (15) |
 | Critical Systems | [Internship Application - Mechanical Engineer](https://criticalsystemsllc.bamboohr.com/careers/45) | Rockville, Maryland, United States |  | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | Dowling Corporation | [HVAC Apprentice](https://dowlingcorp.bamboohr.com/careers/33) | Hampton, New Hampshire, United States |  | 2026-11-05 | FY2026 H-1B LCAs (1) |
-| Webull Financial | [Production Engineer](https://ats.rippling.com/webull/jobs/4ebf7248-2c86-4f5b-9227-6a1f8662b4bf) | Saint Petersburg, FL |  | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | Boston Materials | [Mechanical Design Engineer](https://jobs.lever.co/boston-materials/d551f24a-e161-4e64-b9ee-dd8a6d23cb6a) | Billerica, MA |  | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | Forge Nano | [Manufacturing Technician I](https://forge-nano.breezy.hr/p/7cff3ac06a9a-manufacturing-technician-i) | Thornton, CO | $22 to $27/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | Thea Energy | [Manufacturing Engineering Intern - Spring 2027](https://jobs.lever.co/thea.energy/9571cb70-2c19-4739-ba46-8e6b43b9c219) · Spring 2027 | Kearny, NJ | $21 to $25/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
@@ -240,7 +238,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | LotusWorks | [Mechanical Commissioning Internship - Full Time](https://job-boards.eu.greenhouse.io/lotusworks/jobs/5026652101) | Sunnyvale, California, United States | $20 to $30/hour | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Ginkgo Bioworks Inc. | [Mechatronics Engineer I](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5279632007) | Boston, Massachusetts | $70,000 to $100,000 | 2026-11-04 | FY2026 H-1B LCAs (7) |
 | Astera Institute | [Robotics Systems Intern](https://jobs.ashbyhq.com/astera/59578b73-571f-462d-a3d2-5f19b1ee6ed8) | Emeryville HQ |  | 2026-11-04 | FY2026 H-1B LCAs (7) |
-| Arc Boat Company | [Manufacturing Engineering Intern](https://job-boards.greenhouse.io/arcboatcompany/jobs/5466630008) | Torrance, CA | $36/hour | 2026-11-04 | FY2026 H-1B LCAs (9) |
 | Coffman Engineers, Inc. | [Structural CAD Drafter (1-3 years)](https://jobs.smartrecruiters.com/CoffmanEngineersInc/744000158375229-structural-cad-drafter-1-3-years-) | Westminster, CO, us | $28.37 to $32.69/hour | 2026-11-04 | FY2026 H-1B LCAs (3) |
 | Olsson | [Mechanical Engineering Internship - Data Center Facilities](https://job-boards.greenhouse.io/olsson/jobs/5465496008) · Summer 2027 | North Kansas City, MO |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
 | Maglev Aero Inc. | [Engineering Intern – Mechanical, Aerospace (Fall/Winter)](https://jobs.smartrecruiters.com/MaglevAeroInc/744000157683689-engineering-intern-mechanical-aerospace-fall-winter-) · Fall | Boston, MA, us |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
@@ -257,7 +254,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Alarm.com | [Quality Engineer](https://job-boards.greenhouse.io/alarmcom/jobs/8870659002) | Tysons, Virginia | $85,000 | 2026-11-04 | FY2026 H-1B LCAs (8) |
 | Beauty Manufacturing Solutions Corp | [Quality Control Technician I (Raw Materials)](https://ats.rippling.com/bmsc-careers/jobs/b7e7cbf9-ba36-41c9-a1e2-dee407bd5b4b) | Coppell, TX |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Studyfetch | [Robotics Intern, Learning Kits & Curriculum](https://ats.rippling.com/studyfetch/jobs/2ba84837-7cb6-4278-bd58-ad554ee0b8f5) | Beverly Hills, CA | $3,500/month | 2026-11-04 | FY2026 H-1B LCAs (2) |
-| Arc Boat Company | [Mechanical Engineering Intern - Powertrain](https://job-boards.greenhouse.io/arcboatcompany/jobs/5442958008) | Torrance, CA | $36/hour | 2026-11-04 | FY2026 H-1B LCAs (9) |
 | Relling | [Mechatronics Engineer - New Grad](https://jobs.ashbyhq.com/Relling/5f0c9337-ea45-45e2-9608-c53530d4d422) | San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Relling | [Mechatronics Engineering Intern](https://jobs.ashbyhq.com/Relling/91369822-84d7-4d24-b2e8-287201f00acd) | San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Batchelor & Kimball | [Mechanical Intern](https://bkimechanical.bamboohr.com/careers/506) | Muskogee, Oklahoma, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
@@ -273,7 +269,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Louis Dreyfus Company | [Industrial Engineer Rotation Program](https://jobs.smartrecruiters.com/LouisDreyfusCompany/744000148840689-industrial-engineer-rotation-program) | Grand Junction, IA, us |  | 2026-11-04 | FY2026 H-1B LCAs (9) |
 | Louis Dreyfus Company | [Industrial Engineer Rotation Program](https://jobs.smartrecruiters.com/LouisDreyfusCompany/744000148840419-industrial-engineer-rotation-program) | Claypool, IN, us |  | 2026-11-04 | FY2026 H-1B LCAs (9) |
 | Solidigm | [Memory Core Design Engineering Intern](https://jobs.smartrecruiters.com/Solidigm/744000147954459-memory-core-design-engineering-intern) | Rancho Cordova, CA, us |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
-| Skydio | [Flight Test Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/3eb06d6e-b6f0-4814-a80a-f1c43075873b) · Summer 2027 | San Mateo, California, United States | $41 to $47/hour | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (36) |
 | Skydio | [Product Design Engineer Intern](https://jobs.ashbyhq.com/skydio/e541e878-567c-4c03-add8-baf19c63418f) | San Mateo, California, United States | $47 to $58/hour | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (36) |
 | Hyliion | [Engineer, Mechanical](https://job-boards.greenhouse.io/hyliion/jobs/6179419004) | Austin, Texas, United States |  | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | Gradient Robotics | [Mechanical Engineer Intern (Winter 2027)](https://jobs.ashbyhq.com/gradientrobotics/477ee28b-2e05-4ac0-bf9e-d6bc2aa67de0) · Winter 2027 | San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
@@ -327,7 +322,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | FormFactor | [Manufacturing Technician 1](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Manufacturing-Technician-1_JR101147-1) | Livermore, CA | $19.30 to $25.36/hour | 2026-10-27 | FY2026 H-1B LCAs (16) |
 | Lila Sciences | [Co-Op, Automated Systems Engineer](https://job-boards.greenhouse.io/lilasciences/jobs/4462594009) | Cambridge, MA USA |  | 2026-10-27 | FY2026 H-1B LCAs (46) |
 | Lila Sciences | [Co-op, Mechatronics Engineer](https://job-boards.greenhouse.io/lilasciences/jobs/4465068009) | Cambridge, MA USA |  | 2026-10-27 | FY2026 H-1B LCAs (46) |
-| Siemens | [Electro-Mechanical Quality Control Test Technician - 2nd Shift](https://jobs.siemens.com/en_US/externaljobs/JobDetail/527140) | Wendell, North Carolina, United States of America |  | 2026-10-27 | FY2026 H-1B LCAs (68) |
 | Toyota Research Institute | [Robotics Intern, Post-Training and Continual Learning](https://jobs.lever.co/tri/f6541d1f-b72f-456f-829f-bf118ac10c43) | Los Altos, CA | $45 to $70/hour | 2026-10-27 | FY2026 H-1B LCAs (21) |
 | Toyota Research Institute | [Robotics Intern, Trustworthy Learning under Uncertainty](https://jobs.lever.co/tri/6f60ff79-c902-466a-912c-7ab849ce6424) · Summer 2027 | Los Altos, CA | $45 to $70/hour | 2026-10-27 | FY2026 H-1B LCAs (21) |
 | Toyota Research Institute | [Robotics Intern, World Foundation Models](https://jobs.lever.co/tri/016bbb58-857a-4367-b1aa-0cdc9f818478) | Los Altos, CA | $45 to $70/hour | 2026-10-27 | FY2026 H-1B LCAs (21) |
@@ -385,15 +379,14 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Field AI | [Robotics Research, Robot Learning & Manipulation Intern (Spring, Summer, & Fall 2027)](https://jobs.lever.co/field-ai/b37569c3-d07f-4968-82dc-44020f34e54e) · Fall 2027 | Irvine, CA |  | 2026-10-20 | FY2026 H-1B LCAs (45) |
 | Kinder Morgan | [2027 BOLT Intern - Gas Pipelines (OPS).](https://careers.kindermorgan.com/careers-home/jobs/6458) | ENFIELD, Connecticut | $30/hour | 2026-10-20 | FY2026 H-1B LCAs (5) |
 | Base Power | [Mechanical Engineering Intern](https://jobs.ashbyhq.com/base-power/717274d7-09dc-4176-b307-07301074b87f) | Austin, TX |  | 2026-10-20 | FY2026 H-1B LCAs (12) |
-| Formlabs | [Materials Scientist - June 2027 Grads](https://careers.formlabs.com/job/8241540/apply/?gh_jid=8241540) | Boston, MA | $75,000 to $130,000 | 2026-10-20 | FY2026 H-1B LCAs (19) |
 | Formlabs | [Materials Scientist - June 2027 Grads](https://careers.formlabs.com/job/8241539/apply/?gh_jid=8241539) | Somerville, MA | $75,000 to $130,000 | 2026-10-20 | FY2026 H-1B LCAs (19) |
+| Formlabs | [Materials Scientist - June 2027 Grads](https://careers.formlabs.com/job/8241540/apply/?gh_jid=8241540) | Boston, MA | $75,000 to $130,000 | 2026-10-20 | FY2026 H-1B LCAs (19) |
 | Formlabs | [SLS Materials Scientist - June 2027 Grads](https://careers.formlabs.com/job/8241541/apply/?gh_jid=8241541) | Boston, MA | $75,000 to $130,000 | 2026-10-20 | FY2026 H-1B LCAs (19) |
 | Formlabs | [SLS Materials Scientist - June 2027 Grads](https://careers.formlabs.com/job/8241542/apply/?gh_jid=8241542) | Somerville, MA | $75,000 to $130,000 | 2026-10-20 | FY2026 H-1B LCAs (19) |
 | Field AI | [Robotics Research, Humanoid Manipulation Intern (Spring 2027) / PhD](https://jobs.lever.co/field-ai/40a22216-c73b-4ec1-bfc1-dc0e1938eaba) · Spring 2027 | Boston, MA |  | 2026-10-20 | FY2026 H-1B LCAs (45) |
 | Field AI | [Robotics Research, Humanoid Manipulation Intern (Summer 2027) / PhD](https://jobs.lever.co/field-ai/ada8184d-153b-4172-8f55-2b0ae74c6820) · Summer 2027 | Boston, MA |  | 2026-10-20 | FY2026 H-1B LCAs (45) |
 | Applied Intuition | [Robot Learning Engineer - Manipulation](https://jobs.ashbyhq.com/applied/ef7fb9ed-e254-4b90-aef2-efa9c30e7cd8) | Sunnyvale |  | 2026-10-20 | FY2026 H-1B LCAs (131) |
 | Qualcomm | [Automotive Engineering Internship – Summer 2027](https://careers.qualcomm.com/careers/job/446720740553) · Summer 2027 | San Diego, CA, US | $17 to $98/hour | 2026-10-20 | FY2026 H-1B LCAs (45) |
-| Velo3D | [Quality Engineer](https://jobs.lever.co/velo3d/f7b553d7-a609-4f2e-8411-7a57d4e08f89) | Fremont, CA | $72,000 to $100,000 | 2026-10-20 | FY2026 H-1B LCAs (1) |
 | Gecko Robotics | [Test & Reliability Engineering Intern](https://jobs.ashbyhq.com/gecko-robotics/07b4bc1b-500f-493c-ab28-383b543a3e85) · Summer 2027 | Pittsburgh |  | 2026-10-20 | FY2026 H-1B LCAs (2) |
 | Kinder Morgan | [2027 BOLT Intern Gas Pipelines Operations (SHERIDAN, TX)](https://careers.kindermorgan.com/careers-home/jobs/6279) | SHERIDAN, Texas |  | 2026-10-20 | FY2026 H-1B LCAs (5) |
 | Kinder Morgan | [2027 BOLT Intern - Gas Pipelines (New Caney, TX)](https://careers.kindermorgan.com/careers-home/jobs/6226) | NEW CANEY, Texas |  | 2026-10-20 | FY2026 H-1B LCAs (5) |
@@ -402,7 +395,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Formlabs | [Manufacturing Engineering Intern (Winter/Spring 2027)](https://careers.formlabs.com/job/8161817/apply/?gh_jid=8161817) · Spring 2027 | Somerville, MA |  | 2026-10-20 | FY2026 H-1B LCAs (19) |
 | Intuitive Surgical | [Mechanical Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000147091674-mechanical-engineering-intern) · Summer 2027 | Sunnyvale, CA, us |  | 2026-10-20 | FY2026 H-1B LCAs (19) |
 | Intuitive Surgical | [Manufacturing/Equipment/Supplier Engineering Intern (Mechanical or Biomedical Engineering Majors)](https://jobs.smartrecruiters.com/Intuitive/744000147092239-manufacturing-equipment-supplier-engineering-intern-mechanical-or-biomedical-engineering-majors-) · Summer 2027 | Sunnyvale, CA, us |  | 2026-10-20 | FY2026 H-1B LCAs (19) |
-| Siemens | [Manufacturing Certified Weld Inspector](https://jobs.siemens.com/en_US/externaljobs/JobDetail/520460) | Sacramento, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (68) |
 | Veeva Systems | [Associate Quality Engineer](https://jobs.lever.co/veeva/943c9241-1990-43e8-a312-81210ddab613) | California - Pleasanton | $70,000 to $100,000 | 2026-10-20 | FY2026 H-1B LCAs (62) |
 | Veeva Systems | [Associate Quality Engineer](https://jobs.lever.co/veeva/deb0a6c4-1f8e-42fb-9e76-6f6c6f7dc44d) | Massachusetts - Boston | $70,000 to $100,000 | 2026-10-20 | FY2026 H-1B LCAs (62) |
 | Velo3D | [Manufacturing Technician 1 (6:00am - 2:30pm Shift)](https://jobs.lever.co/velo3d/35d2d18c-f91b-4249-a06d-8f336232cebe) | Fremont, CA | $25 to $30/hour | 2026-10-20 | FY2026 H-1B LCAs (1) |

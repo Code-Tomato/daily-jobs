@@ -1,6 +1,6 @@
 # International students and practical training: Mechanical, aerospace and manufacturing
 
-8 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
+8 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -9,7 +9,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | YQN | [Technical project Specialist (Mechanical Engineering)](https://job-boards.greenhouse.io/yqn/jobs/4428978009) | Buford,GA / Pooler, GA | $70,000 to $100,000 | 2026-11-30 | welcomes international students |
 | DensityAI | [Mechanical Engineer, Systems](https://job-boards.greenhouse.io/densityai/jobs/4407972009) | Mountain View, California, United States | $170,000 to $260,000 | 2026-11-04 | welcomes OPT / STEM OPT |
 | DensityAI | [Thermal Engineer](https://job-boards.greenhouse.io/densityai/jobs/4361029009) | Mountain View, CA | $175,000 to $260,000 | 2026-11-04 | welcomes OPT / STEM OPT |
-| DensityAI | [Packaging Mechanical Engineer](https://job-boards.greenhouse.io/densityai/jobs/4354671009) | Mountain View, CA | $190,000 to $245,000 | 2026-11-04 | welcomes OPT / STEM OPT |
+| DensityAI | [Packaging Mechanical Engineer](https://job-boards.greenhouse.io/densityai/jobs/4354671009) | Mountain View, CA | $200,000 to $250,000 | 2026-11-04 | welcomes OPT / STEM OPT |
 | DensityAI | [Global Supply Chain Manager- Contract Manufacturing](https://job-boards.greenhouse.io/densityai/jobs/4294252009) | Mountain View, CA | $180,000 to $250,000 | 2026-11-04 | welcomes OPT / STEM OPT |
 | PDT Partners | [Summer 2027 Systems Engineering Intern](https://job-boards.greenhouse.io/pdtpartners/jobs/8083292) · Summer 2027 | New York, NY |  | 2026-10-20 | conditional CPT / OPT / international students, international students authorized to work under CPT or OPT |
 | Exa | [Design Engineer](https://jobs.ashbyhq.com/exa/237cc096-2234-48ee-9c98-8c7221845484) | San Francisco, California |  | 2026-10-20 | conditional OPT / STEM OPT, visa sponsorship possible, happy to sponsor international candidates (e.g., STEM OPT, OPT) |

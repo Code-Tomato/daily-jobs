@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Design and creative
 
-62 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
+61 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -43,7 +43,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Mammoth Brands | [Junior Creative Strategist](https://job-boards.greenhouse.io/mammothbrands/jobs/8192193) | New York, NY | $90,800 to $113,500 | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | Hachette Book Group | [Junior Designer, Artisan Books](https://jobs.gem.com/hachette-book-group/am9icG9zdDq4gNO5VDyVBFM9h0FQsnZv) | 1290 Avenue of the Americas | $55,500 | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | Timmons Group | [Landscape Designer Internship - Summer 2027](https://jobs.smartrecruiters.com/TimmonsGroup1/744000148861879-landscape-designer-internship-summer-2027) · Summer 2027 | Charlottesville, VA, us | $25/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| DLR Group | [Designer, Justice & Civic](https://job-boards.greenhouse.io/dlrgroup/jobs/5366446008) | Phoenix, Arizona, United States (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (12) |
 | SWA Group | [Entry-Level Landscape Designer (1-3 years)](https://swa-group.breezy.hr/p/6da9365001fb-entry-level-landscape-designer-1-3-years) | Sausalito, CA |  | 2026-11-04 | FY2026 H-1B LCAs (24) |
 | OpenArt AI | [Product UI/UX Designer - Junior Level](https://jobs.ashbyhq.com/openart/4cc44d51-f824-4d54-bbfa-25a1937bec2d) | San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (15), visa sponsorship possible |
 | SWA Group | [Landscape Designer (1-3 Years of Professional Experience)](https://swa-group.breezy.hr/p/f58dabb8e28c-landscape-designer-1-3-years-of-professional-experience) | Houston, TX |  | 2026-11-04 | FY2026 H-1B LCAs (24) |

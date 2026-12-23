@@ -1,6 +1,6 @@
 # Internships and co-ops: Science and research
 
-135 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
+131 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -80,14 +80,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Analog Devices | [Wet Lab Sensor Research Co-Op](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Wet-Lab-Sensor-Research-Co-Op_R268534-1) | US, MA, Boston | $22 to $41/hour | 2026-11-06 | FY2026 H-1B LCAs (233) |
 | LLNL | [Center for Global Security Research (CGSR) Undergraduate Research Associate - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990016680716-center-for-global-security-research-cgsr-undergraduate-research-associate-summer-2027) · Summer 2027 | Livermore, CA, us (hybrid) | $23.26 to $31.62/hour | 2026-11-06 | defense-linked, clearance |
 | Amgen | [Undergrad Clinical Immunology Intern (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---Thousand-Oaks/Undergrad-Clinical-Immunology-Intern--Summer-2027-_R-259640) · Summer 2027 | US - California - Thousand Oaks |  | 2026-11-06 |  |
-| Veolia Environnement SA | [Chemist Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000159868969-chemist-intern) | New Philadelphia, OH, us | $20 to $25/hour | 2026-11-06 |  |
 | BLANKSLATE Partners | [Chemistry/Chemical Engineering Intern - Ionomr Innovations](https://apply.workable.com/j/43CFBEFFDB) | Boston, Massachusetts, United States | $23 to $27/hour | 2026-11-06 |  |
 | Amgen | [Grad Intern – R&D Translational Immunology (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Grad-Intern---R-D-Translational-Immunology--Summer-2027-_R-260620) · Summer 2027 | US - California - South San Francisco | $35.34 to $41.20/hour | 2026-11-05 |  |
-| Rasirc | [Chemical Engineering Intern (R&D)](https://rasirc.bamboohr.com/careers/120) | San Diego, California, United States | $20 to $25/hour | 2026-11-05 | US citizens/persons only |
 | BillionToOne | [Research Associate Intern](https://jobs.ashbyhq.com/billiontoone/9aaeac68-f686-4aa7-b6ab-6dbc8dd65fa3) · Fall 2027 | Menlo Park | $25/hour | 2026-11-05 | FY2026 H-1B LCAs (8) |
 | University of Pikeville | [WS - Spring Term INTERNSHIP - Biology Agricultural Research Technologist - FWS](https://upike.bamboohr.com/careers/564) · Spring | Pikeville, Kentucky, United States |  | 2026-11-05 | FY2026 H-1B LCAs (1) |
-| University of Pikeville | [WS - NSF Biology Student Researcher - IWS](https://upike.bamboohr.com/careers/476) | Pikeville, Kentucky, United States | $10.50/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
-| University of Pikeville | [WS - NSF Biology Student Researcher - IWS](https://upike.bamboohr.com/careers/477) | Pikeville, Kentucky, United States | $10.50/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | AbbVie | [2027 Formulation Sciences Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990016617271-2027-formulation-sciences-intern-phd-) | North Chicago, IL, us |  | 2026-11-04 | FY2026 H-1B LCAs (178) |
 | AbbVie | [2027 Synthetic Chemistry Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990016617336-2027-synthetic-chemistry-intern-phd-) | North Chicago, IL, us |  | 2026-11-04 | FY2026 H-1B LCAs (178) |
 | Tenet Healthcare | [Cath Lab Tech Extern](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603027812) | Rock Hill, SC, United States |  | 2026-11-04 |  |

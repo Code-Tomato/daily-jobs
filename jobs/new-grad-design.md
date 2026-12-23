@@ -1,11 +1,16 @@
 # New grad and entry level: Design and creative
 
-183 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
+186 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| iGaming Idol | [Junior Conference Producer](https://igamingidol.bamboohr.com/careers/108) | Remote |  | 2026-12-23 |  |
+| LPA, Inc. | [Entry Level Architecture Designer](https://jobs.ashbyhq.com/lpadesignstudios/2f62f49d-ee73-4762-9035-8187f11e39a0) | San Jose, CA |  | 2026-12-23 |  |
+| LPA, Inc. | [Entry Level Architecture Designer](https://jobs.ashbyhq.com/lpadesignstudios/082f71b3-0533-4538-8d49-baa3b2b42514) | San Diego, CA |  | 2026-12-23 |  |
+| Online Labels Group | [Flexographic Press Operator](https://online-labels.breezy.hr/p/83701764d482-flexographic-press-operator) | 12177 28th Street N St. Petersburg, FL |  | 2026-12-23 |  |
+| Fieldstone Architecture & Engineering | [Designer I - Interior Design](https://fieldstoneae.bamboohr.com/careers/69) | Temple Terrace, Florida, United States |  | 2026-12-23 |  |
 | Christ Fellowship | [Jr. Producer](https://job-boards.greenhouse.io/christfellowship/jobs/8986619002) | Palm Beach Gardens, FL |  | 2026-12-22 |  |
 | Konrad | [UI/UX Designer](https://www.konrad.com/careers/job/8240188003?gh_jid=8240188003) | New York | $80,000 to $100,000 | 2026-12-22 |  |
 | Compass Health Center | [Graphic Designer](https://job-boards.greenhouse.io/compasshealthcenter/jobs/4547921003) | Chicago, Illinois, United States | $65,000 to $75,000 | 2026-12-22 |  |
@@ -43,7 +48,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Online Labels Group | [Flexographic Press Operator](https://online-labels.breezy.hr/p/c48eef079e25-flexographic-press-operator) | 2001 E Lake Mary Blvd Sanford, FL |  | 2026-12-08 |  |
 | Front Office Sports | [Creative Strategist](https://careers.frontofficesports.com/en/postings/0c4c0e1e-230d-4279-b147-3d6bd58ad429) | New York, New York |  | 2026-12-08 |  |
 | Quarks Tech | [Junior Creative Motion Designer (Part-time)](https://jobs.ashbyhq.com/quarks-tech/e59ce78f-5223-46b3-9749-670a8652fec9) | Remote |  | 2026-12-07 |  |
-| Snappy Kraken | [Junior Web Designer](https://ats.rippling.com/snappy-kraken-careers/jobs/505e01a7-11e1-46b0-b540-c2147a944754) | Remote (United States) | $45,000 to $50,000 | 2026-12-07 |  |
 | Aspen Custom Electronics, Inc. | [Audio Visual Technician](https://ats.rippling.com/aspen-custom-electronics-inc/jobs/5304e548-0e2d-4f01-99d3-69dff4693e9f) | Remote (Oklahoma City, Oklahoma, US) |  | 2026-12-07 |  |
 | Lam Research | [Technical Game Designer 1](https://careers.lamresearch.com/careers/job/1099557480223) | Fremont, CA, US | $84,000 to $136,500 | 2026-12-05 | FY2026 H-1B LCAs (278) |
 | CompTech Computer Technologies | [Technical Illustrator, Jr.](https://job-boards.greenhouse.io/comptechcomputertechnologies/jobs/5501923008) | Warner Robins, GA |  | 2026-12-04 | clearance |
@@ -73,7 +77,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Rapt Studio | [Designer (Interior Design/Architecture)](https://jobs.lever.co/RaptStudio/70203c3e-859e-419c-8016-b936e3a2121a) | San Francisco, CA | $50,000 to $80,000 | 2026-11-20 |  |
 | KLA | [Product UX/UI Designer](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Product-UX-UI-Designer_2642334-1) | Ann Arbor, MI | $105,900 to $180,000 | 2026-11-20 |  |
 | CentralReach | [Instructional Designer I](https://job-boards.greenhouse.io/centralreach/jobs/4511461009) | Fort Lauderdale, Florida, United States, Holmdel, New Jersey, United S | $65,000 to $80,000 | 2026-11-19 |  |
-| EOS | [Tier 2 Audio Visual Field Technician](https://eosits.com/company/careers/?gh_jid=8950481002) | Los Angeles, California, United States | $32 to $41/hour | 2026-11-19 |  |
+| EOS | [Tier 2 Audio Visual Field Technician - Los Angeles](https://eosits.com/company/careers/?gh_jid=8950481002) | Los Angeles, California, United States | $32 to $41/hour | 2026-11-19 |  |
 | RVi Planning + Landscape Architecture | [Landscape Designer (Bonita Springs, FL)](https://job-boards.greenhouse.io/rvi/jobs/5296320007) | Bonita Springs, Florida, United States | $64,000 to $75,000 | 2026-11-19 |  |
 | RVi Planning + Landscape Architecture | [Landscape Designer (Tampa, FL)](https://job-boards.greenhouse.io/rvi/jobs/5296334007) | Tampa, Florida, United States | $64,000 to $75,000 | 2026-11-19 |  |
 | NetEase Games | [User Researcher](https://job-boards.greenhouse.io/neteasegames/jobs/5299255007) | Bothell - Onsite; Irvine - Onsite; Mountain View-Onsite |  | 2026-11-18 |  |
@@ -140,7 +144,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | The Quality Group GmbH | [Packaging Designer (gn) - ESN](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/4967675101) | Hamburg (hybrid) |  | 2026-11-04 |  |
 | Virtualitics, Inc | [Product Designer](https://jobs.lever.co/virtualitics/1a10e5a8-1127-4e6e-a7a0-56f800398d19) | Remote |  | 2026-11-04 |  |
 | CannonDesign | [Designer - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8652909002) | St. Louis, MO |  | 2026-11-04 |  |
-| DLR Group | [Designer, Justice & Civic](https://job-boards.greenhouse.io/dlrgroup/jobs/5366446008) | Phoenix, Arizona, United States (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (12) |
 | PMG | [Graduate Leadership Program - Creative Motion Designer](https://job-boards.greenhouse.io/pmg/jobs/8594740002) | Dallas, Texas |  | 2026-11-04 |  |
 | PMG | [Graduate Leadership Program - Junior Designer](https://job-boards.greenhouse.io/pmg/jobs/8594731002) | Dallas, Texas |  | 2026-11-04 |  |
 | TEGNA Inc. | [News Producer](https://boards.greenhouse.io/tegnainc/jobs/5187933007?gh_jid=5187933007) | KHOU-TV Houston |  | 2026-11-04 |  |

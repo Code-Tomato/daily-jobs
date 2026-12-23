@@ -1,15 +1,18 @@
 # Early careers at employers with H-1B filing history: Software engineering
 
-756 open, newest first (by the date the scraper first saw them), updated 2026-12-22. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+751 open, newest first (by the date the scraper first saw them), updated 2026-12-23. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Bimeda | [Quality Assurance Associate](https://bimeda.bamboohr.com/careers/727) | Le Sueur, Minnesota, United States |  | 2026-12-23 | FY2026 H-1B LCAs (1) |
+| Intuitive Surgical | [Computer Vision Software Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000168572679-computer-vision-software-engineering-intern) | Sunnyvale, CA, us |  | 2026-12-23 | FY2026 H-1B LCAs (19) |
+| Shield AI | [Engineer I, Software Test and Automation - New Grad - 6218](https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d) | San Diego, CA, US |  | 2026-12-23 | defense-linked, FY2026 H-1B LCAs (2) |
+| Tapestry | [2027 Intern, Software Engineering (Backend)](https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002) | New York, NY (hybrid) |  | 2026-12-23 | FY2026 H-1B LCAs (17) |
 | January | [Software Engineer](https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f) | New York City |  | 2026-12-22 | FY2026 H-1B LCAs (2) |
 | Base Power | [Software Engineer, Backend](https://jobs.ashbyhq.com/base-power/23bc4e94-d63c-4933-926b-edcb69138410) | Austin, TX |  | 2026-12-22 | FY2026 H-1B LCAs (12) |
 | Element Biosciences | [Software Development Intern](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004) · Summer 2027 | San Diego - Headquarters | $25 to $40/hour | 2026-12-22 | FY2026 H-1B LCAs (6) |
-| tastylive | [Junior Software Engineer](https://job-boards.greenhouse.io/tastylive/jobs/6303684004) | Chicago, IL |  | 2026-12-22 | FY2026 H-1B LCAs (4) |
 | Udacity | [Tutor (External Contractor) - Android Developer with Kotlin Fundamentals Nanodegree](https://job-boards.greenhouse.io/udacity/jobs/8995225002) | Remote |  | 2026-12-22 | FY2026 H-1B LCAs (2) |
 | Everlaw | [Software Engineer I](https://job-boards.greenhouse.io/everlaw/jobs/4705236006) | Oakland, California, United States | $140,000 | 2026-12-22 | FY2026 H-1B LCAs (15) |
 | Bimeda | [Quality Assurance Associate](https://bimeda.bamboohr.com/careers/642) | Le Sueur, Minnesota, United States |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
@@ -72,7 +75,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Salesforce | [Platform Trust and Safety Analyst (MTS) - Platform Defense and Safety (CSIRT)](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Platform-Trust-and-Safety-Analyst--MTS----Platform-Defense-and-Safety--CSIRT-_JR370723) | Washington - Bellevue | $117,200 to $194,200 | 2026-12-15 | FY2026 H-1B LCAs (2,057) |
 | Skydio | [Wireless Software Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) · Summer 2027 | San Mateo, California, United States | $47 to $70/hour | 2026-12-15 | defense-linked, FY2026 H-1B LCAs (36) |
 | Alarm.com | [Software Rotation Program Associate](https://job-boards.greenhouse.io/alarmcom/jobs/8923631002) | Tysons, Virginia | $105,000 to $110,000 | 2026-12-15 | FY2026 H-1B LCAs (8) |
-| Siemens | [Building Automation Systems Specialist Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/521985) | Atlanta - Georgia - United States of America; Norcross - Georgia - Uni | $22 to $24/hour | 2026-12-15 | FY2026 H-1B LCAs (68) |
 | Maybell Quantum Industries | [Associate Product Engineer](https://job-boards.greenhouse.io/maybellquantum/jobs/5345023008) | Denver, CO | $80,000 to $90,000 | 2026-12-15 | FY2026 H-1B LCAs (2) |
 | Eulerity | [Web Development Engineer Intern](https://job-boards.greenhouse.io/eulerity/jobs/4735861006) | New York, New York | $18 to $20/hour | 2026-12-12 | FY2026 H-1B LCAs (3) |
 | Kravet LLC | [Cyber Security Help Desk Specialist](https://kravet.recruitee.com/o/cyber-security-help-desk-specialist) | Woodbury, NY, US | $55,000 to $65,000 | 2026-12-12 | FY2026 H-1B LCAs (2) |
@@ -89,7 +91,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Texas Children's Hospital | [Unit Support Assistant - Houskeeping](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/428728) | Houston, TX, United States |  | 2026-12-11 | FY2026 H-1B LCAs (15) |
 | Texas Instruments | [Digital Failure Analysis Intern - MS/PhD - Lehi, UT](https://careers.ti.com/en/sites/CX_1/job/25016014) | Lehi, UT, United States |  | 2026-12-11 | FY2026 H-1B LCAs (165) |
 | Humble Robotics | [Embedded Software Engineer, 2027 Internship](https://jobs.lever.co/humble-robotics/8d1fb5d7-9b07-4fac-8c39-e395dca7f2b3) | San Francisco |  | 2026-12-11 | FY2026 H-1B LCAs (2) |
-| Siemens | [Building Automation Systems Specialist Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/521789) | Harleysville, Pennsylvania, United States of America | $22 to $24/hour | 2026-12-10 | FY2026 H-1B LCAs (68) |
 | Affirm | [Software Engineer, Early Career (NYC)](https://job-boards.greenhouse.io/affirm/jobs/8008649003) | New York, New York, United States (remote) | $61/hour | 2026-12-10 | FY2026 H-1B LCAs (85) |
 | Affirm | [Software Engineer, Early Career (SF)](https://job-boards.greenhouse.io/affirm/jobs/8010617003) | San Francisco, California, United States (remote) | $61/hour | 2026-12-10 | FY2026 H-1B LCAs (85) |
 | Base Power | [Quantitative Developer Intern](https://jobs.ashbyhq.com/base-power/b6b2332e-1226-4575-b2c9-9e5258f2540e) | Austin, TX |  | 2026-12-09 | FY2026 H-1B LCAs (12) |
@@ -360,11 +361,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Amperesand | [Software Intern, Factory & Ops](https://job-boards.greenhouse.io/amperesand/jobs/4409254009) · Spring 2027 | Reno, Nevada, United States |  | 2026-11-04 | FY2026 H-1B LCAs (27) |
 | Lyte AI | [Intern - Software Engineering](https://ats.rippling.com/lyte/jobs/13e9e743-b6bd-4e76-a4ce-27d4dc61c73e) | Sunnyvale, CA |  | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | Cogent Security | [Forward Deployed Agent Engineer, Early Career](https://jobs.ashbyhq.com/cogent-security/0ee6520e-8da8-4498-9580-57e9ff255d21) · Spring 2027 | New York, NY | $100,000 to $160,000 | 2026-11-04 | FY2026 H-1B LCAs (4) |
-| Xometry | [Associate Solutions Engineer, Aerospace & Defense](https://job-boards.greenhouse.io/xometry/jobs/5236803007) | Lexington, KY |  | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (13) |
-| Xometry | [Associate Solutions Engineer, Aerospace & Defense](https://job-boards.greenhouse.io/xometry/jobs/5236806007) | Los Angeles, CA | $71,250 to $73,500 | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (13) |
-| Xometry | [Associate Solutions Engineer, Aerospace & Defense](https://job-boards.greenhouse.io/xometry/jobs/5236799007) | North Bethesda, MD | $71,250 to $73,500 | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (13) |
 | Xometry | [Associate Solutions Engineer, Aerospace & Defense](https://job-boards.greenhouse.io/xometry/jobs/5236804007) | Denver, CO | $71,250 to $73,500 | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (13) |
+| Xometry | [Associate Solutions Engineer, Aerospace & Defense](https://job-boards.greenhouse.io/xometry/jobs/5236806007) | Los Angeles, CA | $71,250 to $73,500 | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (13) |
 | Xometry | [Associate Solutions Engineer, Aerospace & Defense](https://job-boards.greenhouse.io/xometry/jobs/5236805007) | Waltham, MA | $71,250 to $73,500 | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (13) |
+| Xometry | [Associate Solutions Engineer, Aerospace & Defense](https://job-boards.greenhouse.io/xometry/jobs/5236803007) | Lexington, KY |  | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (13) |
+| Xometry | [Associate Solutions Engineer, Aerospace & Defense](https://job-boards.greenhouse.io/xometry/jobs/5236799007) | North Bethesda, MD | $71,250 to $73,500 | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (13) |
 | Barnes & Thornburg LLP | [2027 BT RISE Internship - Information Security](https://jobs.ashbyhq.com/barnes/c77ef2c2-6aeb-4350-9fd4-842931c14177) | Indianapolis |  | 2026-11-04 | FY2026 H-1B LCAs (3) |
 | Bertram Capital Management | [Forward Deployed AI Engineer](https://job-boards.greenhouse.io/bertramcapitalmanagement/jobs/8789855002) | Foster City, CA | $140,000 to $160,000 | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Solvea | [Founding MTS – Data Platform](https://jobs.ashbyhq.com/Solvea/e30a81f4-7f0d-4c8f-9bcd-b71b4e011013) | San Francisco | $150,000 to $300,000 | 2026-11-04 | FY2026 H-1B LCAs (3) |
@@ -389,8 +390,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Gritt Robotics | [ML & Cloud Infrastructure Engineer Intern](https://jobs.ashbyhq.com/gritt/46af6e69-40fc-4e53-940e-a99757137523) | South San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Bild AI | [AI/SWE Intern](https://jobs.ashbyhq.com/bild-ai/b333f0f7-0ca6-4509-8697-9303396b5364) | San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Serval | [Software Engineer Intern](https://jobs.ashbyhq.com/Serval/d7fb089c-db8a-4877-a5f3-73a09e67f54b) | San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| Pylon Labs | [Software Engineer, Intern](https://jobs.ashbyhq.com/pylon-labs/fcea8b52-81f1-4b0c-b575-d7b180faec4d) · Summer 2028 | San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (5) |
-| Pylon Labs | [Software Engineer, New Grad](https://jobs.ashbyhq.com/pylon-labs/38814ce7-217b-40f2-9ba5-8a7733a5691d) · Summer 2027 | San Francisco | $150,000 to $180,000 | 2026-11-04 | FY2026 H-1B LCAs (5) |
+| Pylon Labs | [Member of Technical Staff, Intern](https://jobs.ashbyhq.com/pylon-labs/fcea8b52-81f1-4b0c-b575-d7b180faec4d) · Summer 2027 | San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (5) |
+| Pylon Labs | [Member of Technical Staff, New Grad](https://jobs.ashbyhq.com/pylon-labs/38814ce7-217b-40f2-9ba5-8a7733a5691d) · Summer 2027 | San Francisco | $150,000 to $180,000 | 2026-11-04 | FY2026 H-1B LCAs (5) |
 | Obsidian Security | [Software Engineer - AI Security Product](https://job-boards.greenhouse.io/obsidiansecurity/jobs/5290880008) | Palo Alto, California, USA | $155,000 to $180,000 | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Palantir Technologies | [Forward Deployed Software Engineer, New Grad - Commercial](https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40) · Spring 2027 | Chicago, IL | $135,000 to $145,000 | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (191) |
 | Palantir Technologies | [Software Engineer, New Grad - Privacy & Civil Liberties Engineering](https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90) · Fall 2026 | New York, NY |  | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (191) |
@@ -450,14 +451,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Gelber Group | [Associate Software Engineer / Software Engineer - Trading Integrations Team](https://job-boards.greenhouse.io/gelbergroup/jobs/4724799006) | Chicago, IL | $100,000 to $150,000 | 2026-10-27 | FY2026 H-1B LCAs (2) |
 | Natera | [CQV Engineer](https://job-boards.greenhouse.io/natera/jobs/6228888004) | San Carlos, CA | $88,300 to $110,350 | 2026-10-27 | FY2026 H-1B LCAs (71) |
 | Roblox | [Software Engineer, Frontend - Economy](https://careers.roblox.com/jobs/8259453?gh_jid=8259453) | San Mateo, CA, United States | $153,120 to $200,690 | 2026-10-27 | FY2026 H-1B LCAs (215) |
-| Mercury | [Software Engineer - AI Experiences](https://job-boards.greenhouse.io/mercury/jobs/6233238004) | San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada | $122,400 to $176,000 | 2026-10-24 | FY2026 H-1B LCAs (3) |
 | Fortinet | [Jr. Software QA Engineer](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/24747) | Union City, CA, United States | $88,000 to $125,000 | 2026-10-23 | FY2026 H-1B LCAs (102) |
 | Zillow | [Software Development Engineer - Intern](https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/Software-Development-Engineer---Intern_P751630) | Seattle-WA-2nd Ave (hybrid) | $104,000 to $166,000 | 2026-10-22 | FY2026 H-1B LCAs (83) |
 | Texas A&M International University | [Programmer I](https://tamus.wd1.myworkdayjobs.com/TAMIU_External/job/Laredo-TX/Programmer-I_R-098117-1) | Laredo, TX | $16.83/hour | 2026-10-21 | FY2026 H-1B LCAs (5) |
-| Siemens | [Building Automation Systems Specialist Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/526487) | Detroit - Michigan - United States of America; Plymouth - Michigan - U | $22 to $24/hour | 2026-10-21 | FY2026 H-1B LCAs (68) |
 | ByteDance | [Software Engineer (Seed Model - Infrastructures - SRE)](https://joinbytedance.com/search/7696614592324290821) | Seattle, Washington, United States of America |  | 2026-10-21 | FY2026 H-1B LCAs (660) |
 | ByteDance | [Software Engineer (Seed Model - Infrastructures - SRE)](https://joinbytedance.com/search/7696613114863290677) | San Jose, California, United States of America |  | 2026-10-21 | FY2026 H-1B LCAs (660) |
-| Siemens | [Building Automation Systems Specialist Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/521166) | Canton, Massachusetts, United States of America | $22 to $24/hour | 2026-10-20 | FY2026 H-1B LCAs (68) |
 | Kiewit | [Estimator - Kiewit Infrastructure Engineers - Fall 2026](https://kiewitcareers.kiewit.com/job/Lone-Tree-Estimator-Kiewit-Infrastructure-Engineers-Fall-2026-CO-80112/1426450500/) · Fall 2026 | Lone Tree, CO, US | $85,000 to $92,000 | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Kiewit | [Estimating Intern - Kiewit Infrastructure Engineers (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lone-Tree-Estimating-Intern-Kiewit-Infrastructure-Engineers-%28Summer-2027%29-CO-80112/1426451300/) · Summer 2027 | Lone Tree, CO, US | $21 to $25/hour | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Kiewit | [Engineering Controller - Kiewit Infrastructure Engineers](https://kiewitcareers.kiewit.com/job/Lone-Tree-Engineering-Controller-Kiewit-Infrastructure-Engineers-CO-80112/1415999900/) | Lone Tree, CO, US | $85,000 to $92,000 | 2026-10-20 | FY2026 H-1B LCAs (17) |
@@ -520,14 +518,12 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Affirm | [Software Engineer Intern (Summer 2027), Early Career](https://job-boards.greenhouse.io/affirm/jobs/8011590003) · Summer 2027 | San Francisco, California, United States (remote) | $60.58/hour | 2026-10-20 | FY2026 H-1B LCAs (85) |
 | ZipRecruiter | [Software Engineer - New Grad](https://job-boards.greenhouse.io/ziprecruiter/jobs/8127108) · Spring 2025 | Santa Monica, CA (hybrid) | $130,000 to $150,000 | 2026-10-20 | FY2026 H-1B LCAs (21) |
 | ZipRecruiter | [Software Engineer - Intern](https://job-boards.greenhouse.io/ziprecruiter/jobs/8180455) | Santa Monica, CA | $45 to $50/hour | 2026-10-20 | FY2026 H-1B LCAs (21) |
-| Siemens | [Digital Marketing Intern – Asset Management Software (Summer 2027)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/522479) · Summer 2027 | Raleigh, North Carolina, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (68) |
 | Tanium | [Security Engineering Intern](https://job-boards.greenhouse.io/tanium/jobs/8176398) · Spring 2028 | Durham, NC (Hybrid) | $55/hour | 2026-10-20 | FY2026 H-1B LCAs (1) |
 | Qualcomm | [Security (Product, Systems, Cyber) Engineering Internship - Summer 2027](https://careers.qualcomm.com/careers/job/446720740636) · Summer 2027 | San Diego, CA, US | $17 to $98/hour | 2026-10-20 | FY2026 H-1B LCAs (45) |
 | Bedrock Robotics | [2027 Internship Software Engineer, Fleet Platform](https://jobs.ashbyhq.com/bedrock-robotics/8927dd7e-a48d-49a2-92eb-09ec059432f4) | New York, NY |  | 2026-10-20 | FY2026 H-1B LCAs (3) |
 | Gecko Robotics | [Full Stack Software Engineering Intern](https://jobs.ashbyhq.com/gecko-robotics/01138338-ff3c-4982-8ba3-5401386bf082) · Summer 2027 | New York City |  | 2026-10-20 | FY2026 H-1B LCAs (2) |
 | Gecko Robotics | [Software Engineering Intern](https://jobs.ashbyhq.com/gecko-robotics/24561868-f075-4edf-a991-59ff0174e92a) · Summer 2027 | Pittsburgh |  | 2026-10-20 | FY2026 H-1B LCAs (2) |
 | Navy Federal Credit Union | [Summer Associate Internship (Product Security Engineer)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/32619) · Summer | Vienna, VA, United States |  | 2026-10-20 | FY2026 H-1B LCAs (120) |
-| Siemens | [Building Automation Systems Specialist Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/522819) | Charlotte, North Carolina, United States of America | $22 to $24/hour | 2026-10-20 | FY2026 H-1B LCAs (68) |
 | SingleStore | [Software Engineer-Engine-New Grad 2027](https://job-boards.greenhouse.io/singlestore/jobs/8205427) | United States |  | 2026-10-20 | FY2026 H-1B LCAs (7) |
 | SingleStore | [Software Engineer-Helios-New Grad 2027](https://job-boards.greenhouse.io/singlestore/jobs/8205389) | United States |  | 2026-10-20 | FY2026 H-1B LCAs (7) |
 | SingleStore | [Software Engineer Intern- Helios- 2027](https://job-boards.greenhouse.io/singlestore/jobs/8205514) | United States |  | 2026-10-20 | FY2026 H-1B LCAs (7) |
@@ -537,7 +533,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Tanium | [Software Engineering Intern – Summer 2027](https://job-boards.greenhouse.io/tanium/jobs/8181017) · Summer 2027 | Durham, NC (Hybrid); Walnut Creek, CA (Hybrid) | $55 to $60/hour | 2026-10-20 | FY2026 H-1B LCAs (1) |
 | Navy Federal Credit Union | [Summer Associate Internship (Product Security Engineer)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/32334) · Summer | Vienna, VA, United States |  | 2026-10-20 | FY2026 H-1B LCAs (120) |
 | Navy Federal Credit Union | [Summer Associate Internship (Product Security Engineer)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/32434) · Summer | Vienna, VA, United States |  | 2026-10-20 | FY2026 H-1B LCAs (120) |
-| Siemens | [Building Automation Systems Specialist Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/521974) | Beltsville - Maryland - United States of America; Laurel - Maryland -  | $22 to $24/hour | 2026-10-20 | FY2026 H-1B LCAs (68) |
 | Scale AI | [Software Engineer - New Grad](https://job-boards.greenhouse.io/scaleai/jobs/4730836005) · Fall 2026 | San Francisco, CA | $144,000 to $180,000 | 2026-10-20 | FY2026 H-1B LCAs (92) |
 | Applied Intuition | [Cybersecurity Software Engineer - New Grad (2027)](https://jobs.ashbyhq.com/applied/a561fff8-aa38-4a5d-8b29-66c191f7328e) · Summer 2027 | Sunnyvale |  | 2026-10-20 | FY2026 H-1B LCAs (131) |
 | Applied Intuition | [Forward Deployed Engineer - New Grad (2027)](https://jobs.ashbyhq.com/applied/31140958-d768-452c-8498-0b1c7f403943) · Summer 2027 | Sunnyvale |  | 2026-10-20 | FY2026 H-1B LCAs (131) |
@@ -756,3 +751,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [Software Engineer Graduate (Ads Infra) - 2027 Start](https://lifeattiktok.com/search/7673409179353139461) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Frontend Engineer Intern (Global CRM) - 2027 Summer](https://lifeattiktok.com/search/7669711026846058757) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [iOS Software Engineer, Monetization Client - Ads Core Technology, Demonstration](https://lifeattiktok.com/search/7484327938503182600) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Backend Software Engineer Graduate (Machine Moderation Platform) - 2027 Start](https://lifeattiktok.com/search/7663036950303050037) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| Texas Instruments | [Web Marketing Intern - Front-end Developer](https://careers.ti.com/en/sites/CX_1/job/25018753) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
+| Google | [Software Engineer, AI/Machine Learning, PhD, Early Career, 2027 Start](https://www.google.com/about/careers/applications/jobs/results/123087196289671878) | Sunnyvale, CA, USA / Atlanta, GA, USA / Kirkland, WA, USA | $147,000 to $210,000 | 2026-10-19 | FY2026 H-1B LCAs (8,870) |
+| Google | [Software Engineer, Infrastructure, PhD, Early Career, 2027 Start](https://www.google.com/about/careers/applications/jobs/results/84680705375642310) | Sunnyvale, CA, USA / Atlanta, GA, USA / Austin, TX, USA | $147,000 to $210,000 | 2026-10-19 | FY2026 H-1B LCAs (8,870) |
+| Google | [Software Engineering Intern, PhD, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/91436104816698054) · Summer 2027 | Mountain View, CA, USA / Atlanta, GA, USA / Austin, TX, USA | $118,000 to $157,000 | 2026-10-19 | FY2026 H-1B LCAs (8,870) |

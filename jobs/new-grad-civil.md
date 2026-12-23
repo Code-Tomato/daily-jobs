@@ -1,11 +1,19 @@
 # New grad and entry level: Civil, construction and environmental
 
-815 open, newest first (by the date the scraper first saw them), updated 2026-12-22. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+804 open, newest first (by the date the scraper first saw them), updated 2026-12-23. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AECOM | [Entry-Level Civil Engineer](https://jobs.smartrecruiters.com/AECOM2/744000168534427-entry-level-civil-engineer) | Houston, TX, us |  | 2026-12-23 |  |
+| DNV | [Junior Surveyor](https://ecyq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8307) | Seattle, WA, United States | $85,000 to $100,000 | 2026-12-23 | no visa sponsorship |
+| Kiewit | [Field Engineer 1 - Northern California District 1](https://kiewitcareers.kiewit.com/job/El-Portal-Field-Engineer-1-Northern-California-District-1-CA-95318/1460808300/) | Fairfield, CA, US | $87,000 to $96,000 | 2026-12-23 | FY2026 H-1B LCAs (17) |
+| KPFF Consulting Engineers | [Entry-Level Civil Engineer](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017591456-entry-level-civil-engineer) | New York, NY, us (hybrid) | $80,000 | 2026-12-23 | no visa sponsorship |
+| Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4558356009) | St. Petersburg, Florida, United States; Tampa, Florida, United States |  | 2026-12-23 |  |
+| Langan Engineering & Environmental Services | [Entry-Level Geotechnical Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4557975009) | New Haven, Connecticut, United States | $68,250 to $82,500 | 2026-12-23 |  |
+| Network Connex | [Estimator I](https://jobs.lever.co/networkconnex/e6bc6a4f-50fc-4120-a6cf-dd19586585f3) | Remote |  | 2026-12-23 |  |
+| JGM | [Firewatch](https://jgmusa.bamboohr.com/careers/319) | Little Rock, Arkansas, United States | $20/hour | 2026-12-23 |  |
 | AECOM | [Entry-Level Civil Engineer](https://jobs.smartrecruiters.com/AECOM2/744000168317409-entry-level-civil-engineer) | Columbia, SC, us |  | 2026-12-22 | no visa sponsorship |
 | AECOM | [Environmental Scientist I](https://jobs.smartrecruiters.com/AECOM2/744000168244250-environmental-scientist-i) | Niceville, FL, us |  | 2026-12-22 | no visa sponsorship, US citizens/persons only |
 | BGE, Inc | [HOUSTON - Structural Engineering - Transportation, New Grad](https://job-boards.greenhouse.io/bgeinc/jobs/5517423008) | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 |  | 2026-12-22 |  |
@@ -28,8 +36,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BGE Inc. Campus | [DALLAS - Structural Engineering, New Grad](https://job-boards.greenhouse.io/bgeinccampus/jobs/5515472008) | 2200 Ross Ave, Suite 2550, Dallas, TX 75201 |  | 2026-12-19 |  |
 | BGE Inc. Campus | [FRISCO - Land Development, New Grad](https://job-boards.greenhouse.io/bgeinccampus/jobs/5515511008) | 2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034 |  | 2026-12-19 |  |
 | BGE Inc. Campus | [FRISCO - Structural Engineering - Transportation, New Grad](https://job-boards.greenhouse.io/bgeinccampus/jobs/5499046008) | 2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034 |  | 2026-12-19 |  |
-| CaptiveAire | [Field Engineer](https://www.captiveaire.com/Careers/Opening.asp?id=8992943002&gh_jid=8992943002) | St. George, UT |  | 2026-12-19 |  |
 | CaptiveAire | [Field Engineer](https://www.captiveaire.com/Careers/Opening.asp?id=8992934002&gh_jid=8992934002) | Denver, CO |  | 2026-12-19 |  |
+| CaptiveAire | [Field Engineer](https://www.captiveaire.com/Careers/Opening.asp?id=8992943002&gh_jid=8992943002) | St. George, UT |  | 2026-12-19 |  |
 | Kiewit | [Estimator 2](https://kiewitcareers.kiewit.com/job/Westlake-Estimator-2-TX/1459970200/) | Westlake, TX, US |  | 2026-12-19 | FY2026 H-1B LCAs (17) |
 | Kiewit | [Telecommunications Field Engineer 1](https://kiewitcareers.kiewit.com/job/Abilene-Telecommunications-Field-Engineer-1-TX-79601/1460064700/) | Kansas City, KS, US |  | 2026-12-19 | FY2026 H-1B LCAs (17) |
 | KPFF Consulting Engineers | [Entry-Level Civil Engineer](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017540096-entry-level-civil-engineer) | New York, NY, us (hybrid) | $80,000 | 2026-12-19 | no visa sponsorship |
@@ -67,8 +75,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Ramboll | [Associate Consultant, Environmental Engineer/Geologist](https://jobs.smartrecruiters.com/Ramboll3/744000167281869-associate-consultant-environmental-engineer-geologist) | Houston, Texas, us | $61,337 to $76,671 | 2026-12-16 |  |
 | Ramboll | [Associate, Geotechnical Engineer](https://jobs.smartrecruiters.com/Ramboll3/744000167276450-associate-geotechnical-engineer) | Syracuse, New York, us | $58,416 to $73,020 | 2026-12-16 |  |
 | SpaceX | [Pipe Welder, Mobile Construction](https://boards.greenhouse.io/spacex/jobs/8987149002?gh_jid=8987149002) | Starbase, TX |  | 2026-12-16 | US citizens/persons only |
-| SpaceX | [Technician, Mobile Construction](https://boards.greenhouse.io/spacex/jobs/8987251002?gh_jid=8987251002) | Starbase, TX |  | 2026-12-16 | US citizens/persons only |
 | SpaceX | [Technician, Mobile Construction](https://boards.greenhouse.io/spacex/jobs/8987247002?gh_jid=8987247002) | Starbase, TX |  | 2026-12-16 | US citizens/persons only |
+| SpaceX | [Technician, Mobile Construction](https://boards.greenhouse.io/spacex/jobs/8987251002?gh_jid=8987251002) | Starbase, TX |  | 2026-12-16 | US citizens/persons only |
 | Turner & Townsend | [Design Review Consultant and Coordinator (Retail Bank Construction Projects)](https://jobs.smartrecruiters.com/TurnerTownsend/744000167276545-design-review-consultant-and-coordinator-retail-bank-construction-projects-) | USA wide, us (remote) | $65,000 to $80,000 | 2026-12-16 | FY2026 H-1B LCAs (81) |
 | Zachry Group | [Construction Representative I](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16884) | Turkey, TX, United States |  | 2026-12-16 |  |
 | Zachry Group | [Construction Craft Rep I](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16885) | Turkey, TX, United States |  | 2026-12-16 |  |
@@ -114,7 +122,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AECOM | [Entry-Level Traffic Engineer](https://jobs.smartrecruiters.com/AECOM2/744000165991969-entry-level-traffic-engineer) | Birmingham, AL, us |  | 2026-12-09 | no visa sponsorship |
 | CaptiveAire | [Field Engineer](https://www.captiveaire.com/Careers/Opening.asp?id=8976165002&gh_jid=8976165002) | Cincinnati, OH |  | 2026-12-09 |  |
 | Cornerstone Detention Products | [Estimator](https://cornerstonedetention.bamboohr.com/careers/202) | Tempe, Arizona, United States |  | 2026-12-09 | FY2026 H-1B LCAs (1) |
-| Langan Engineering & Environmental Services | [Civil Engineer - Hydraulics and Hydrology](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4540817009) | Cincinnati, Ohio, United States; Cleveland, OH; Columbus, Ohio, United |  | 2026-12-09 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532928009) | Cincinnati, Ohio, United States |  | 2026-12-09 |  |
 | Timmons Group | [Civil Project Engineer I/II - Traffic Analysis & Planning](https://jobs.smartrecruiters.com/TimmonsGroup1/744000166060911-civil-project-engineer-i-ii-traffic-analysis-planning) | Raleigh, NC, us |  | 2026-12-09 | FY2026 H-1B LCAs (1) |
 | Timmons Group | [Civil Project Engineer I/II - Traffic Analysis & Planning](https://jobs.smartrecruiters.com/TimmonsGroup1/744000166062209-civil-project-engineer-i-ii-traffic-analysis-planning) | Columbia, SC, us |  | 2026-12-09 | FY2026 H-1B LCAs (1) |
@@ -126,8 +133,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Trilon Group | [Entry Level Civil Engineer](https://trilongroup.pinpointhq.com/en/postings/f2c43ca1-7381-4bad-a0bc-4bd9c779bbf9) | New York, New York |  | 2026-12-09 |  |
 | AECOM | [Entry-Level Traffic Engineer](https://jobs.smartrecruiters.com/AECOM2/744000165839619-entry-level-traffic-engineer-) | New York, NY, us |  | 2026-12-08 | no visa sponsorship |
 | Olsson | [Entry-Level Land Surveyor](https://job-boards.greenhouse.io/olsson/jobs/5503793008) | Oklahoma City, OK |  | 2026-12-08 | FY2026 H-1B LCAs (11) |
-| Veolia Environnement SA | [Environmental Specialist I - Special Services](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165841479-environmental-specialist-i-special-services) | Mount Olive, NJ, us | $22 to $25/hour | 2026-12-08 |  |
-| Veolia Environnement SA | [Environmental Specialist I - Special Services](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165836400-environmental-specialist-i-special-services) | Mount Olive, NJ, us | $22 to $25/hour | 2026-12-08 |  |
 | Ecosystem | [Junior Construction Project Engineer](https://jobs.lever.co/ecosystem/baa99d90-3d06-4618-a921-fe1d7221dfd8) | Davis, CA | $85,000 to $100,000 | 2026-12-08 |  |
 | ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4380196009) · Winter 2026 | Chicago, IL, US | $84,000 to $95,000 | 2026-12-08 |  |
 | ARCO/Murray National Construction | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/amn/jobs/4379204009) · Winter 2026 | Chicago, IL, US | $84,000 to $95,000 | 2026-12-08 |  |
@@ -147,11 +152,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Keller Associates | [Water/Wastewater Project Engineer EI](https://kellerassociates.bamboohr.com/careers/440) | Provo, Utah, United States |  | 2026-12-04 |  |
 | KPFF Consulting Engineers | [Entry Level - Structural Designer](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017229056-entry-level-structural-designer) | Irvine, CA, us (hybrid) | $77,000 to $87,000 | 2026-12-04 |  |
 | KPFF Consulting Engineers | [Entry Level - Structural Designer](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017221646-entry-level-structural-designer) | Los Angeles, CA, us (hybrid) | $77,000 to $87,000 | 2026-12-04 |  |
-| Legacy Engineering | [Geotechnical Engineer I/II - Entry to Early Career](https://ats.rippling.com/legacy-engineering/jobs/2489bea3-2f3f-43d1-8fa3-e5a3ec1eb5c3) | Fredericksburg, VA | $65,000 to $90,000 | 2026-12-04 |  |
 | Northwest Open Access Network | [Field Engineer I (Tri-Cities)](https://noanet.bamboohr.com/careers/150) | Tri-Cities, Washington, United States (Remote) | $34.62 to $46.15/hour | 2026-12-04 |  |
-| Veolia Environnement SA | [Environmental Specialist I (Day Shift)](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165078414-environmental-specialist-i-day-shift-) | Phoenix, AZ, us |  | 2026-12-04 |  |
-| Veolia Environnement SA | [Environmental Specialist I (Night Shift)](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165077732-environmental-specialist-i-night-shift-) | Phoenix, AZ, us |  | 2026-12-04 |  |
-| Veolia Environnement SA | [Environmental Specialist I](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165071239-environmental-specialist-i) | Phoenix, AZ, us |  | 2026-12-04 |  |
 | Woolpert | [Architectural Designer (Mission Critical)](https://job-boards.greenhouse.io/woolpert/jobs/4356351009) | Chicago, IL; Miami, FL; New York, NY | $57,800 to $72,200 | 2026-12-04 | no visa sponsorship |
 | AECOM | [Entry-Level Traffic Engineer](https://jobs.smartrecruiters.com/AECOM2/744000164823039-entry-level-traffic-engineer) | Hunt Valley, MD, us |  | 2026-12-03 | no visa sponsorship |
 | ChargePoint | [Metro Field Engineer](https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970008002) | US-CA-Remote | $37.31 to $50.47/hour | 2026-12-03 | FY2026 H-1B LCAs (21) |
@@ -211,8 +212,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CaptiveAire | [Field Engineer](https://www.captiveaire.com/Careers/Opening.asp?id=8958926002&gh_jid=8958926002) | Raleigh, NC |  | 2026-11-24 |  |
 | GlobalFoundries | [Environmental Engineer (2027 New College Graduate)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Environmental-Engineer--2027-New-College-Graduate-_JR-2606418) | USA - New York - Malta | $58,400 to $100,800 | 2026-11-24 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4405021009) | Philadelphia, PA |  | 2026-11-24 |  |
-| Perry Homes | [Construction General Labor - Katy, TX - Grange 50'](https://apply.workable.com/j/C35281821D) | Katy, Texas, United States |  | 2026-11-24 |  |
-| Veolia Environnement SA | [Environmental Specialist I](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163246004-environmental-specialist-i) | North Jackson, OH, us |  | 2026-11-24 |  |
 | BGC Engineering | [Junior Civil/Geotechnical Engineer - All US Locations](https://bgcengineering.bamboohr.com/careers/547) | Golden, Colorado, United States | $74,000 to $85,000 | 2026-11-24 |  |
 | Olsson | [Entry-Level Geotechnical Driller](https://job-boards.greenhouse.io/olsson/jobs/5448695008) | Oklahoma City, OK |  | 2026-11-24 | FY2026 H-1B LCAs (11) |
 | City of New York | [Project Manager (Geotechnical)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017022021-project-manager-geotechnical-) | New York City, NY, us |  | 2026-11-21 |  |
@@ -221,11 +220,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Lehman Daman Construction Services, Inc. | [Project Engineer - Preconstruction](https://ld2021.bamboohr.com/careers/84) | Westerville, Ohio, United States |  | 2026-11-21 |  |
 | Morrison-Maierle | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4517884009) | Bend, OR | $70,000 to $85,000 | 2026-11-21 |  |
 | Urban Infraconstruction | [Project Engineer - Dallas, Texas (Water Resources)](https://urban.bamboohr.com/careers/208) | Farmers Branch, Texas, United States |  | 2026-11-21 | FY2026 H-1B LCAs (6) |
-| Veolia Environnement SA | [Environmental Specialist I](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000162732846-environmental-specialist-i) | Mount Olive, NJ, us | $22 to $24/hour | 2026-11-21 |  |
 | Black & Veatch | [Graduate Engineer, Structural - Water (Phoenix)](https://careers.bv.com/job/Phoenix-Graduate-Engineer%2C-Structural-Water-%28Phoenix%29-AZ-85001/1458651933/) | Phoenix, AZ, US |  | 2026-11-21 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Black & Veatch | [Graduate Engineer, Structural - Substation (Ann Arbor)](https://careers.bv.com/job/Ann-Arbor-Graduate-Engineer%2C-Structural-Substation-%28Ann-Arbor%29-MI-48103/1458921433/) | Ann Arbor, MI, US |  | 2026-11-21 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Motorola Solutions | [Field Engineer - DFW](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Texas-Remote-Work/Field-Engineer---DFW_R70696) | Texas Remote Work | $70,000 to $100,000 | 2026-11-20 | FY2026 H-1B LCAs (143), no visa sponsorship, clearance |
-| Veolia Environnement SA | [Environmental Specialist I](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000162602919-environmental-specialist-i) | Cambridge, MA, us | $21 to $24/hour | 2026-11-20 |  |
 | Travelers | [Construction Surety Underwriter/Associate Account Executive - Financial Analyst](https://travelers.wd5.myworkdayjobs.com/External/job/LA---Metairie/Construction-Surety-Underwriter-Associate-Account-Executive---Financial-Analyst_R-53823-1) | LA - Metairie | $72,200 to $119,000 | 2026-11-20 |  |
 | Bohler | [Entry Level Civil Engineer - Land Development](https://jobs.gem.com/bohler-/am9icG9zdDqV4tIs_cuvZn7nTF_HKhLC) | OH - Columbus |  | 2026-11-20 | no visa sponsorship, US citizens/persons only |
 | AECOM | [Entry-Level Geotechnical Engineer](https://jobs.smartrecruiters.com/AECOM2/744000162397157-entry-level-geotechnical-engineer) | Germantown, MD, us |  | 2026-11-19 | no visa sponsorship |
@@ -246,8 +243,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Zachry Group | [Engineer I Civil/Structural](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16502) | Charlotte, NC, United States |  | 2026-11-18 |  |
 | Olsson | [Entry-Level Geotechnical Driller](https://job-boards.greenhouse.io/olsson/jobs/5483154008) | La Vista, NE; Lincoln, NE |  | 2026-11-17 | FY2026 H-1B LCAs (11) |
 | Quantum Space | [Structural Analyst I](https://job-boards.greenhouse.io/quantumspacellc/jobs/4509811009) | Rockville, MD or Hawthorne, CA | $85,000 to $110,000 | 2026-11-17 | US citizens/persons only |
-| Veolia Environnement SA | [Environmental Specialist I](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000161904079-environmental-specialist-i) | Phoenix, AZ, us |  | 2026-11-17 |  |
-| Veolia Environnement SA | [Environmental Specialist I](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000161903849-environmental-specialist-i) | Phoenix, AZ, us |  | 2026-11-17 |  |
 | OHM Advisors | [Graduate Civil Engineer (Hiring for May 2027) - Indiana & Kentucky](https://apply.workable.com/j/420D4EC6A4) | Louisville, Kentucky, United States |  | 2026-11-15 |  |
 | AMT Engineering | [Transportation Construction Inspector](https://jobs.lever.co/amtengineering/64a25cc9-6a65-44fa-8721-0f011ec57513) | Charlottesville, VA |  | 2026-11-14 |  |
 | AMT Engineering | [Transportation Construction Inspector](https://jobs.lever.co/amtengineering/af922111-e9f1-4198-9460-0e8a8743da73) | Culpeper, VA |  | 2026-11-14 |  |
@@ -259,9 +254,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bohler | [Entry Level Civil Engineer - Land Development](https://jobs.gem.com/bohler-/am9icG9zdDrwlHn-4hdkFh8R8hVpoFWH) | TN - Nashville |  | 2026-11-13 | no visa sponsorship, US citizens/persons only |
 | Bechtel | [CSA - Field Engineer (Early Career Hire)](https://jobs.bechtel.com/us/en/job/301050) | Portland, Texas, United States |  | 2026-11-12 |  |
 | Kiewit | [Estimator - Kiewit Building Group](https://kiewitcareers.kiewit.com/job/Federal-Way-Estimator-Kiewit-Building-Group-WA-98001/1449830800/) | Federal Way, WA, US | $95,000 to $99,000 | 2026-11-12 | FY2026 H-1B LCAs (17) |
-| SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938191002?gh_jid=8938191002) | College Station, TX |  | 2026-11-12 | US citizens/persons only |
-| SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938178002?gh_jid=8938178002) | Cape Canaveral, FL |  | 2026-11-12 | US citizens/persons only |
 | SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938174002?gh_jid=8938174002) | Bastrop, TX |  | 2026-11-12 | US citizens/persons only |
+| SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938178002?gh_jid=8938178002) | Cape Canaveral, FL |  | 2026-11-12 | US citizens/persons only |
+| SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938191002?gh_jid=8938191002) | College Station, TX |  | 2026-11-12 | US citizens/persons only |
 | SpaceX | [Civil Engineer, Site Development](https://boards.greenhouse.io/spacex/jobs/8938131002?gh_jid=8938131002) | Starbase, TX |  | 2026-11-12 | US citizens/persons only |
 | Zachry Group | [Engineer I Civil/Structural](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16439) | Downers Grove, IL, United States | $75,400 to $106,145 | 2026-11-12 | no visa sponsorship |
 | GeoStabilization International | [Traveling Heavy Civil Construction Technician – All Experience Levels](https://www.geostabilization.com/why-gsi/careers/?gh_jid=4287483009#geostabilization-jobs/4287483009/job) | Boise, ID | $20 to $32.69/hour | 2026-11-12 |  |
@@ -282,7 +277,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Kiewit | [Estimator 2 - Kiewit Building Group](https://kiewitcareers.kiewit.com/job/Omaha-Estimator-2-Kiewit-Building-Group-NE-68046/1449045700/) | Omaha, NE, US |  | 2026-11-10 | FY2026 H-1B LCAs (17) |
 | Axiom Space | [Project Engineer](https://axiomspace.wd5.myworkdayjobs.com/External_Career_Site/job/Houston/Project-Engineer_JR100858) | Houston |  | 2026-11-10 |  |
 | KPFF Consulting Engineers | [Entry-Level Structural Engineer 0-2 yrs exp](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990016744406-entry-level-structural-engineer-0-2-yrs-exp) | St. Louis, MO, us |  | 2026-11-10 |  |
-| Legacy Engineering | [Civil Engineer I - Land Development](https://ats.rippling.com/legacy-engineering/jobs/d9e7e97f-7390-49ce-b1f4-62748261e289) | Fredericksburg, VA | $60,000 to $75,000 | 2026-11-10 |  |
 | Simpson Gumpertz & Heger | [Entry-level Engineer, Structural Engineering](https://www.sgh.com/careers/job-openings/view-job/8933171002?gh_jid=8933171002) | New York, New York, United States |  | 2026-11-09 | FY2026 H-1B LCAs (17) |
 | Simpson Gumpertz & Heger | [Entry-Level, Structural Engineer](https://www.sgh.com/careers/job-openings/view-job/8922349002?gh_jid=8922349002) | Portland, Maine, United States |  | 2026-11-09 | FY2026 H-1B LCAs (17) |
 | Simpson Gumpertz & Heger | [Entry-level Engineer, Structural Engineering](https://www.sgh.com/careers/job-openings/view-job/8908866002?gh_jid=8908866002) | Minneapolis, Minnesota, United States |  | 2026-11-09 | FY2026 H-1B LCAs (17) |
@@ -301,7 +295,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bohler | [Entry Level Civil Engineer, Wastewater - Land Development](https://jobs.gem.com/bohler-/am9icG9zdDoQC1fCiCTOSdcG4_kF94Dr) | NY - Melville |  | 2026-11-07 | no visa sponsorship, US citizens/persons only |
 | Carlisle | [Inside Sales/Estimator](https://jobs.smartrecruiters.com/Carlisle/3743990016693876-inside-sales-estimator) | Phoenix, Arizona, us |  | 2026-11-07 | FY2026 H-1B LCAs (1) |
 | Revamp Engineering | [Project Engineer I - EPC Services](https://revamp-engineering-inc.breezy.hr/p/852408ad4aff-project-engineer-i-epc-services) | United States |  | 2026-11-07 | FY2026 H-1B LCAs (4) |
-| Perry Homes | [Construction General Labor - Katy, TX - Elyson 70'](https://apply.workable.com/j/ADB6983D4A) | Katy, Texas, United States |  | 2026-11-07 |  |
 | LaBella Associates | [Junior Environmental Engineer](https://apply.workable.com/j/4CFB9F5F59) | Rochester, New York, United States | $65,000 to $85,000 | 2026-11-07 |  |
 | Perry Homes | [Construction General Labor - San Antonio, TX - Kallison Ranch](https://apply.workable.com/j/EC0EE248F1) | San Antonio, Texas, United States |  | 2026-11-07 |  |
 | LaBella Associates | [Entry Level Environmental Scientist/Geologist/Engineer](https://apply.workable.com/j/1A78F07D84) | Ithaca, New York, United States | $24 to $26/hour | 2026-11-07 |  |
@@ -369,7 +362,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Draslovka | [Construction Manager](https://draslovka.bamboohr.com/careers/358) | Memphis, Tennessee, United States |  | 2026-11-05 |  |
 | ANS | [Geotechnical Engineer (Entry Level)](https://jobs.lever.co/ans/e016ea8f-2eb5-46c3-98f1-04c681b15939) | Columbus, OH |  | 2026-11-05 |  |
 | BGE, Inc | [HOUSTON - Land Development, New Grad](https://job-boards.greenhouse.io/bgeinc/jobs/5364847008) | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 |  | 2026-11-05 |  |
-| Wilson Construction Co. | [Junior Estimator - Transmission & Distribution](https://wilsonconst.bamboohr.com/careers/291) | Canby, Oregon, United States |  | 2026-11-05 |  |
 | Ecosystem | [Junior Construction Project Engineer](https://jobs.lever.co/ecosystem/5dfe26e5-1fb3-45b9-8c99-e1872a76148e) | Providence, RI | $85,000 | 2026-11-05 |  |
 | aeis llc | [Structural Inspector](https://aeis.bamboohr.com/careers/210) | New York, New York, United States |  | 2026-11-05 | no visa sponsorship |
 | Ulliman Schutte | [Heavy Civil Pipelayer](https://ullimanschutte.bamboohr.com/careers/245) | Dayton, Ohio, United States |  | 2026-11-05 |  |
@@ -377,7 +369,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | PND Engineers | [Civil Engineer – Coastal](https://pndengineers1.bamboohr.com/careers/109) | Anchorage, Alaska, United States |  | 2026-11-05 | no visa sponsorship |
 | Wade Trim | [Entry Level Civil Engineer - #3038](https://jobs.lever.co/wadetrim/366d21c8-4cb1-4644-b7fe-09d9be9a887e) | Taylor, MI |  | 2026-11-05 |  |
 | Wade Trim | [Entry Level Civil Engineer - #3039](https://jobs.lever.co/wadetrim/6765497a-5eb6-43a2-a236-49027ef5be38) | Taylor, MI |  | 2026-11-05 |  |
-| S. W. Cole Engineering, Inc. | [Entry-Level - Construction Laboratory Technician - White River Junction](https://swcole.bamboohr.com/careers/462) | White River Junction, Vermont, United States |  | 2026-11-05 | no visa sponsorship |
 | ERG | [Entry Level Environmental Engineer/Scientist](https://jobs.lever.co/erg/a43d3070-1dda-4e92-894c-cb2ae7bd7c64) | Fairfax, VA |  | 2026-11-05 |  |
 | Rea Landscape Management | [Landscape Construction Crew Driver](https://realandscape.bamboohr.com/careers/101) | Charleston, South Carolina, United States |  | 2026-11-05 |  |
 | Rea Landscape Management | [Landscape Construction Crew Member](https://realandscape.bamboohr.com/careers/105) | Charleston, South Carolina, United States |  | 2026-11-05 |  |
@@ -505,16 +496,16 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BGE Inc. Campus | [HOUSTON - Land Development, New Grad](https://job-boards.greenhouse.io/bgeinccampus/jobs/5364846008) | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 |  | 2026-11-04 |  |
 | Provost & Pritchard | [Associate Engineer - Geotechnical](https://ppeng.bamboohr.com/careers/109) | Sonora, California, United States |  | 2026-11-04 |  |
 | Provost & Pritchard | [Assistant Engineer - Geotechnical](https://ppeng.bamboohr.com/careers/117) | Sonora, California, United States |  | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4429892009) | Kansas City , MO |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4425786009) | Phoenix, Arizona, United States |  | 2026-11-04 |  |
+| Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4429892009) | Kansas City , MO |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4435675009) | Salt Lake City, UT |  | 2026-11-04 |  |
 | Olsson | [Entry-Level Civil Engineer - Water Resources](https://job-boards.greenhouse.io/olsson/jobs/5445167008) | Overland Park, KS |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
 | Olsson | [Entry Level Civil Engineer (Rail Terminal/Intermodal)](https://job-boards.greenhouse.io/olsson/jobs/5442585008) | Loveland, CO; Omaha, NE |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
 | Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4356503009) | Fort Lauderdale, Florida, United States |  | 2026-11-04 |  |
 | Consolidated Resource, LLC | [Project Estimator](https://ats.rippling.com/conresllc/jobs/0f0a2385-aa43-43e0-aacb-8b4e3d2b9bdc) | Platteville, CO (hybrid) |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4384514009) | Arlington, VA | $68,250 to $88,750 | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4414784009) | Detroit, MI |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4414812009) | Columbus, Ohio, United States |  | 2026-11-04 |  |
+| Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4414784009) | Detroit, MI |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4420848009) | Chicago, IL; Kansas City , MO; New York, NY; Parsippany, NJ; Princeton | $68,250 to $93,000 | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4376917009) | San Antonio, TX |  | 2026-11-04 |  |
 | AMT Engineering | [Entry Level Water Resources Engineer - May 2027](https://jobs.lever.co/amtengineering/043f322f-ce63-44e1-af6c-c555c4eeaf52) | Rockville, Maryland |  | 2026-11-04 |  |
@@ -570,10 +561,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AECOM | [Entry-Level Structural Engineer](https://jobs.smartrecruiters.com/AECOM2/744000145821446-entry-level-structural-engineer) | Roanoke, VA, us |  | 2026-11-04 | no visa sponsorship |
 | AECOM | [Entry-Level Civil Engineer – Roadway Designer](https://jobs.smartrecruiters.com/AECOM2/744000145725719-entry-level-civil-engineer-roadway-designer) | Columbia, SC, us |  | 2026-11-04 | no visa sponsorship |
 | ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4381576009) | Columbia, MD, US |  | 2026-11-04 |  |
-| ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4381579009) | Columbus, OH, US |  | 2026-11-04 |  |
-| ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4381580009) | Indianapolis, IN, US |  | 2026-11-04 |  |
 | ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4381583009) | Louisville, KY, US |  | 2026-11-04 |  |
 | ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4381584009) | White Plains, NY, US |  | 2026-11-04 |  |
+| ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4381579009) | Columbus, OH, US |  | 2026-11-04 |  |
+| ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4381580009) | Indianapolis, IN, US |  | 2026-11-04 |  |
 | ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4381585009) | King of Prussia, PA, US |  | 2026-11-04 |  |
 | ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4381588009) | Pittsburgh, PA, US |  | 2026-11-04 |  |
 | ARCO Design/Build | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arcodb/jobs/4379072009) | Columbus, OH, US |  | 2026-11-04 |  |
@@ -586,18 +577,18 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bohler | [Entry Level Civil Engineer - Land Development, December 2026 Grad](https://jobs.gem.com/bohler-/am9icG9zdDqTQ2M8mHjTh31WOlZ4Z1Gh) | TN - Nashville |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | Bohler | [Entry Level Civil Engineer - Land Development, December 2026 Grad](https://jobs.gem.com/bohler-/am9icG9zdDpRCRC4G7M9X5l87e1jNXCP) | FL - Tampa |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | CaptiveAire | [Field Engineer](https://www.captiveaire.com/Careers/Opening.asp?id=8745783002&gh_jid=8745783002) | Phoenix,AZ |  | 2026-11-04 |  |
-| ARCO Companies | [Construction Project Manager (New Grad 2026)](https://job-boards.greenhouse.io/arco/jobs/4380054009) | Tampa, FL, US |  | 2026-11-04 |  |
 | ARCO Companies | [Construction Project Manager (New Grad 2026)](https://job-boards.greenhouse.io/arco/jobs/4380055009) | Orlando, FL, US |  | 2026-11-04 |  |
+| ARCO Companies | [Construction Project Manager (New Grad 2026)](https://job-boards.greenhouse.io/arco/jobs/4380054009) | Tampa, FL, US |  | 2026-11-04 |  |
+| ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4380521009) | Greenville, SC, US |  | 2026-11-04 |  |
+| ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4380788009) | Richmond, VA, US |  | 2026-11-04 |  |
+| ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4380235009) | Charleston, SC, US |  | 2026-11-04 |  |
+| ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4380588009) | Charleston, SC, US |  | 2026-11-04 |  |
+| ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4380621009) | Ponte Vedra Beach, FL, US |  | 2026-11-04 |  |
 | ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4380009009) | Atlanta, GA, US |  | 2026-11-04 |  |
+| ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4380640009) | Savannah, GA, US |  | 2026-11-04 |  |
 | ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4380761009) | Raleigh, NC, US |  | 2026-11-04 |  |
 | ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4380635009) | Salt Lake City, UT, US |  | 2026-11-04 |  |
 | ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4380453009) | Charlotte, NC, US |  | 2026-11-04 |  |
-| ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4380588009) | Charleston, SC, US |  | 2026-11-04 |  |
-| ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4380235009) | Charleston, SC, US |  | 2026-11-04 |  |
-| ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4380521009) | Greenville, SC, US |  | 2026-11-04 |  |
-| ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4380788009) | Richmond, VA, US |  | 2026-11-04 |  |
-| ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4380621009) | Ponte Vedra Beach, FL, US |  | 2026-11-04 |  |
-| ARCO Companies | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arco/jobs/4380640009) | Savannah, GA, US |  | 2026-11-04 |  |
 | ARCO Design/Build | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arcodb/jobs/4379159009) | Charleston, SC, US |  | 2026-11-04 |  |
 | ARCO Design/Build | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arcodb/jobs/4379163009) | Charlotte, NC, US |  | 2026-11-04 |  |
 | ARCO Design/Build | [Construction Project Manager (New Grad 2027)](https://job-boards.greenhouse.io/arcodb/jobs/4379170009) | Charleston, SC, US |  | 2026-11-04 |  |
@@ -654,51 +645,49 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Express Oil Change & Tire Engineers | [Preconstruction Coordinator](https://jobs.smartrecruiters.com/EOCTEBP/744000140536970-preconstruction-coordinator) | Birmingham, AL, us |  | 2026-11-04 |  |
 | Capstone Solutions | [Civil Technician 1 / 2](https://capstonesolutions.bamboohr.com/careers/182) | Kent, Washington, United States |  | 2026-11-04 |  |
 | Construction Resources | [Install Helper](https://job-boards.greenhouse.io/constructionresources/jobs/5365976008) | 6340 Best Friend Road Ste.180, Norcross, GA, 30071 |  | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Entry-Level Geotechnical Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4317892009) | Chicago, IL; Indianapolis, IN; Milwaukee, WI | $65,000 to $88,500 | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Geotechnical Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302025009) | Miami, Florida, United States |  | 2026-11-04 |  |
-| DLR Group | [Architectural Designer, Entry-Level K-12](https://job-boards.greenhouse.io/dlrgroup/jobs/5320328008) | Phoenix, Arizona, United States (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (12) |
+| Langan Engineering & Environmental Services | [Entry-Level Geotechnical Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4317892009) | Chicago, IL; Indianapolis, IN; Milwaukee, WI | $65,000 to $88,500 | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4296571009) | Richmond, VA | $68,250 to $93,000 | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4304038009) | Albany, New York, United States | $68,250 to $88,750 | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Environmental Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4303066009) | Chicago, IL | $71,000 to $85,000 | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Traffic Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302974009) | Cleveland, OH; Pittsburgh, PA |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Geotechnical Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4304784009) | Arlington, VA | $68,250 to $93,000 | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302491009) | Princeton, NJ | $68,250 to $88,750 | 2026-11-04 |  |
+| Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4300797009) | Houston, TX |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4300933009) | Celina, TX |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4297660009) | Austin, TX |  | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4296423009) | Melville, NY; New York, NY; White Plains, NY | $68,250 to $88,750 | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4300797009) | Houston, TX |  | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302934009) | Pittsburgh, PA |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4292373009) | Irvine, California, United States | $68,250 to $93,000 | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4297975009) | Cleveland, OH |  | 2026-11-04 |  |
+| Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4296423009) | Melville, NY; New York, NY; White Plains, NY | $68,250 to $88,750 | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4294546009) | Tyler, TX |  | 2026-11-04 |  |
+| Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302537009) | Parsippany, NJ | $68,250 to $88,750 | 2026-11-04 |  |
+| Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302491009) | Princeton, NJ | $68,250 to $88,750 | 2026-11-04 |  |
+| Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302934009) | Pittsburgh, PA |  | 2026-11-04 |  |
+| Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4297975009) | Cleveland, OH |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302807009) | Milwaukee, WI |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4301750009) | Chicago, IL | $71,500 to $85,500 | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302537009) | Parsippany, NJ | $68,250 to $88,750 | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4298885009) | Denver, Colorado, United States | $68,250 to $78,000 | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4301498009) | Dallas, TX |  | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Environmental Engineer, Scientist or Geologist](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302559009) | Parsippany, NJ | $68,250 to $88,750 | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Environmental Engineer, Scientist, or Geologist](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302436009) | Syracuse, NY | $68,250 to $88,750 | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Entry-Level Geotechnical Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4296545009) | New York, NY; White Plains, NY | $68,250 to $88,750 | 2026-11-04 |  |
+| Langan Engineering & Environmental Services | [Entry-Level Geotechnical Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302461009) | Melville, NY | $68,250 to $93,000 | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Geotechnical Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4294262009) | Irvine, California, United States | $72,384 to $88,750 | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Geotechnical Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4301470009) | Austin, TX; Houston, TX |  | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Entry-Level Geotechnical Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4301311009) | Denver, Colorado, United States | $68,250 to $78,000 | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Geotechnical Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4295674009) | Philadelphia, PA |  | 2026-11-04 |  |
+| Langan Engineering & Environmental Services | [Entry-Level Geotechnical Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4301311009) | Denver, Colorado, United States | $68,250 to $78,000 | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Geotechnical Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302515009) | Syracuse, NY | $68,250 to $88,750 | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Entry-Level Geotechnical Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4302461009) | Melville, NY | $68,250 to $93,000 | 2026-11-04 |  |
+| Langan Engineering & Environmental Services | [Entry-Level Geotechnical Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4296545009) | New York, NY; White Plains, NY | $68,250 to $88,750 | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Entry-Level Geotechnical Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4297561009) | Parsippany, NJ | $68,250 to $88,750 | 2026-11-04 |  |
-| Langan Engineering & Environmental Services | [Geotechnical Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4296403009) | New York, NY | $68,280 to $93,000 | 2026-11-04 |  |
 | Langan Engineering & Environmental Services | [Geotechnical Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4296174009) | Charlotte, NC |  | 2026-11-04 |  |
+| Langan Engineering & Environmental Services | [Geotechnical Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4296403009) | New York, NY | $68,280 to $93,000 | 2026-11-04 |  |
 | Olsson | [Entry-Level Civil Engineer - Data Center](https://job-boards.greenhouse.io/olsson/jobs/5275707008) | Des Moines, IA; Lincoln, NE; Omaha, NE; Phoenix, AZ |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
 | Morrison-Maierle | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4261227009) | Missoula, MT | $70,000 to $85,000 | 2026-11-04 |  |
 | Arrow Electric | [Roadway, Traffic Signals, And Lighting Trainee](https://ats.rippling.com/arrow-electric/jobs/97e54ed7-6bea-4d5c-9a3c-cbf35c240d8d) | Lexington, KY |  | 2026-11-04 |  |
 | Olsson | [Entry-Level Geotechnical Engineer - Rail](https://job-boards.greenhouse.io/olsson/jobs/5229228008) | La Vista, NE; Lincoln, NE; Oklahoma City, OK; Olathe, KS; Omaha, NE |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
 | A2H | [Civil Designer](https://a2h.breezy.hr/p/8bec5c6351a7-civil-designer) | Memphis, TN |  | 2026-11-04 |  |
 | Xometry | [DFM Project Engineer](https://job-boards.greenhouse.io/xometry/jobs/5141543007) | North Bethesda, MD | $65,000 to $85,000 | 2026-11-04 | FY2026 H-1B LCAs (13) |
-| Xometry | [DFM Project Engineer](https://job-boards.greenhouse.io/xometry/jobs/5141576007) | Denver, CO | $65,000 to $85,000 | 2026-11-04 | FY2026 H-1B LCAs (13) |
 | Xometry | [DFM Project Engineer](https://job-boards.greenhouse.io/xometry/jobs/5141579007) | Los Angeles, CA | $65,000 to $85,000 | 2026-11-04 | FY2026 H-1B LCAs (13) |
+| Xometry | [DFM Project Engineer](https://job-boards.greenhouse.io/xometry/jobs/5141576007) | Denver, CO | $65,000 to $85,000 | 2026-11-04 | FY2026 H-1B LCAs (13) |
 | Xometry | [DFM Project Engineer](https://job-boards.greenhouse.io/xometry/jobs/5141549007) | Waltham, MA | $65,000 to $85,000 | 2026-11-04 | FY2026 H-1B LCAs (13) |
 | Xometry | [DFM Project Engineer](https://job-boards.greenhouse.io/xometry/jobs/5141545007) | Lexington, KY |  | 2026-11-04 | FY2026 H-1B LCAs (13) |
-| Holder Construction | [VDC Engineer](https://job-boards.greenhouse.io/holderconstruction/jobs/4248866009) | Franklin Furnace, OH |  | 2026-11-04 | no visa sponsorship |
 | BRPH | [Structural Engineer](https://job-boards.greenhouse.io/brph/jobs/4247925009) | Lynnwood, Washington, United States | $81,000 to $126,500 | 2026-11-04 |  |
 | Marshall Dennehey | [Professional Liability Attorney – Construction Defect/A&E – Roseland, NJ](https://marshall-dennehey.breezy.hr/p/45089cc6eaa9-professional-liability-attorney-construction-defect-a-e-roseland-nj) | Roseland, NJ | $105,000 to $150,000 | 2026-11-04 |  |
 | ProSidian Consulting, LLC | [Environmental Specialist I](https://jobs.smartrecruiters.com/prosidianconsulting/744000117357409-environmental-specialist-i) | Washington, us |  | 2026-11-04 | clearance |
@@ -756,3 +745,14 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Fluor | [Architectural Drafter (Entry Level)](https://careers.fluor.com/careers/job/1099556482444) | Rosemount, US-MN, United States | $39,000 to $73,000 | 2026-10-21 |  |
 | Kiewit | [Entry-Level Field Engineer - McNally Tunnelling - Cleveland, OH - 2027](https://kiewitcareers.kiewit.com/McNally/job/Cleveland-Entry-Level-Field-Engineer-McNally-Tunnelling-Cleveland%2C-OH-2027-OH-44101/1431986100/) | Cleveland, OH, US |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Black & Veatch | [Associate Substation Structural Engineer](https://careers.bv.com/job/Tualatin-Associate-Substation-Structural-Engineer-OR/1366019333/) | Chicago, IL, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Kiewit | [Field Engineer 1 - Northern California District](https://kiewitcareers.kiewit.com/job/Fairfield-Field-Engineer-1-Northern-California-District-CA-94533/1421354200/) | San Jose, CA, US | $87,000 to $96,000 | 2026-10-20 | FY2026 H-1B LCAs (17) |
+| Black & Veatch | [Tanks Construction Support Manager - Simple/Combined Cycle](https://careers.bv.com/OCI/job/Beech-Island-Tanks-Construction-Support-Manager-SimpleCombined-Cycle-SC-29841/1437631533/) | Lawton, OK, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Kiewit | [Field Engineer - Southeast District](https://kiewitcareers.kiewit.com/job/Naples-Field-Engineer-Southeast-District-FL/1410691800/) | Nashville, TN, US |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
+| Black & Veatch | [Associate BESS Structural Engineer](https://careers.bv.com/job/Overland-Park-Associate-BESS-Structural-Engineer-KS-66062/1436852833/) | Cary, NC, US | $91,047 to $152,053 | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Kiewit | [Surveyor - Kiewit Offshore Services (KOS)](https://kiewitcareers.kiewit.com/job/Ingleside-Surveyor-Kiewit-Offshore-Services-%28KOS%29-TX/1429828400/) | Ingleside, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
+| Black & Veatch | [Associate Structural Engineer - Power Generation](https://careers.bv.com/job/Chicago-Associate-Structural-Engineer-Power-Generation-IL-60290/1446438933/) | Arlington, VA, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Black & Veatch | [Civil Engineer - Water](https://careers.bv.com/job/Richmond-Civil-Engineer-Water-VA-23173/1395100533/) | Richmond, VA, US | $82,770 to $138,230 | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Black & Veatch | [Graduate Engineer, Civil - Water (Southeast Region)](https://careers.bv.com/job/Atlanta-Graduate-Engineer%2C-Civil-Water-%28Southeast-Region%29-GA-30301/1436393833/) | Greenville, SC, US | $74,000 to $95,910.15 | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Black & Veatch | [Graduate Engineer, Civil - Geotech](https://careers.bv.com/job/Ann-Arbor-Graduate-Engineer%2C-Civil-Geotech-MI-48103/1435068833/) | Overland Park, KS, US | $18.72 to $36.95/hour | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Black & Veatch | [Construction Associate (Field)](https://careers.bv.com/job/Field-Assignment-Construction-Associate-%28Field%29-KS/1445263933/) | Field Assignment, KS, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Bechtel | [2026 University Hire (U.S.) - Civil/Structural Engineer](https://jobs.bechtel.com/us/en/job/287813) | United States | $77,856 to $93,432 | 2026-10-20 | no visa sponsorship |

@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: Education
 
-62 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
+63 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Texas Health Resources | [Admissions Specialist PRN – Admitting ER](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013154&lang=en) | Plano |  | 2026-12-23 | FY2026 H-1B LCAs (6) |
 | Texas Health Resources | [Admissions Specialist I - PRN - Nights](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26010164&lang=en) | Arlington |  | 2026-12-22 | FY2026 H-1B LCAs (6) |
 | Texas Health Resources | [Admissions Specialist PRN – Admitting ER](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013227&lang=en) | Frisco |  | 2026-12-18 | FY2026 H-1B LCAs (6) |
 | Texas Tech University | [Academic Advisor](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=930396) | Lubbock, Texas, US | $16.39 to $26.25/hour | 2026-12-18 | FY2026 H-1B LCAs (87) |

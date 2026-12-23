@@ -1,11 +1,13 @@
 # Early careers at employers with H-1B filing history: HR, legal and policy
 
-120 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
+122 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Electronic Arts | [Commercial Legal Intern (JD Level) - Summer 2027](https://jobs.ea.com/en_US/careers/JobDetail/Commercial-Legal-Intern-JD-Level-Summer-2027/216931) · Summer 2027 | Los Angeles - Del Rey, United States of America (hybrid) |  | 2026-12-23 | FY2026 H-1B LCAs (129) |
+| TikTok | [Talent Acquisition Intern (Product and Design) - 2027 Start](https://lifeattiktok.com/search/7721973320694024453) | Los Angeles, California, United States of America |  | 2026-12-23 | FY2026 H-1B LCAs (409) |
 | City and County of San Francisco | [Clerk (Employment Information Center Representative) - Department of Human Resources (1404)](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017572736-clerk-employment-information-center-representative-department-of-human-resources-1404-) | San Francisco, CA, us |  | 2026-12-22 | FY2026 H-1B LCAs (7) |
 | Marketech International Corporation USA | [Entry-Level Recruiter](https://job-boards.greenhouse.io/marketechinternationalcorporationusa/jobs/4562147009) | Phoenix, AZ |  | 2026-12-22 | FY2026 H-1B LCAs (26) |
 | United Talent Agency | [2027 Summer Technology Internship](https://jobs.ashbyhq.com/united-talent-agency/60a5daf6-c89e-4c52-9041-4ab3ba3310fc) · Summer 2027 | Los Angeles Office | $25/hour | 2026-12-19 | FY2026 H-1B LCAs (6) |

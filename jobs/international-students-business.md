@@ -1,6 +1,6 @@
 # International students and practical training: Business, consulting and operations
 
-35 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
+30 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -11,11 +11,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Think Zone | [Business Management Trainee / New Grads Welcome](https://job-boards.greenhouse.io/thinkzone/jobs/8233187003) | Irvine, CA | $25 to $30/hour | 2026-12-16 | welcomes CPT / OPT, visa sponsorship possible |
 | Think Zone | [Business Management Trainee / New Grads Welcome](https://job-boards.greenhouse.io/thinkzone/jobs/8231351003) | Seattle, WA | $28 to $35/hour | 2026-12-16 | welcomes CPT / OPT, visa sponsorship possible |
 | Think Zone | [Business Management Trainee / New Grads Welcome](https://job-boards.greenhouse.io/thinkzone/jobs/8231345003) | Santa Clara, CA | $28 to $35/hour | 2026-12-16 | welcomes CPT / OPT, visa sponsorship possible |
-| The National Football League | [2027 Graduate Summer Intern (NJ) - NFL Films](https://job-boards.greenhouse.io/nflcareers/jobs/5483500008) · Winter 2027 | Mount Laurel, New Jersey, United States (hybrid) | $33/hour | 2026-12-10 | conditional international students, international students must have all visas and employment authorizations before the start of the internship |
-| The National Football League | [2027 Graduate Summer Intern (NY)](https://job-boards.greenhouse.io/nflcareers/jobs/5476745008) · Winter 2027 | New York, New York, United States (hybrid) | $35/hour | 2026-12-10 | conditional international students, international students must have all visas and employment authorizations before the start of the internship |
-| The National Football League | [2027 Undergraduate Summer Intern (CA)](https://job-boards.greenhouse.io/nflcareers/jobs/5476742008) · Winter 2027 | Inglewood, California, United States (hybrid) | $26/hour | 2026-12-10 | conditional international students, international students must have all visas and employment authorizations before the start of the internship |
-| The National Football League | [2027 Undergraduate Summer Intern (NJ) - NFL Films](https://job-boards.greenhouse.io/nflcareers/jobs/5486980008) · Winter 2027 | Mount Laurel, New Jersey, United States (hybrid) | $23/hour | 2026-12-10 | conditional international students, international students must have all visas and employment authorizations before the start of the internship |
-| The National Football League | [2027 Undergraduate Summer Intern (NY)](https://job-boards.greenhouse.io/nflcareers/jobs/5476696008) · Winter 2027 | New York, New York, United States (hybrid) | $26/hour | 2026-12-10 | conditional international students, international students must have all visas and employment authorizations before the start of the internship |
 | DensityAI | [Office Manager](https://job-boards.greenhouse.io/densityai/jobs/4528510009) | Mountain View, CA | $95,000 to $115,000 | 2026-12-02 | welcomes OPT / STEM OPT |
 | Walmart Global Tech | [Corporate Intern/Walmart International Academy Management Trainee - Merchandising](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Corporate-Intern-Walmart-International-Academy-Management-Trainee---Merchandising_R-2717378) | Bentonville, AR | $21 to $40/hour | 2026-11-21 | conditional OPT, may be eligible to work in the U.S. during the OPT, no visa sponsorship |
 | Bridge to Enter Advanced Mathematics (BEAM) | [Saturday Teaching Assistant (Part Time - BEAM Gateway)](https://job-boards.greenhouse.io/beam/jobs/4753714005) | Los Angeles | $19/hour | 2026-11-19 | welcomes CPT / OPT, no visa sponsorship |

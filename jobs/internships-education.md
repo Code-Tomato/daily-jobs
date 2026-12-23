@@ -1,11 +1,12 @@
 # Internships and co-ops: Education
 
-73 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
+74 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Phipps Conservatory | [Discovery Education Intern](https://phippsconservatory.bamboohr.com/careers/111) | Pittsburgh, Pennsylvania, United States |  | 2026-12-23 |  |
 | The Wonderful Company | [Wonderful Education Internship, High School Success](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300228-wonderful-education-internship-high-school-success) | Shafter, CA, us | $19/hour | 2026-12-22 | clearance |
 | HOLT Group | [Service Intern- High School](https://holtgrp.pinpointhq.com/en/postings/667a8330-3df8-45b0-b49b-3afdd8304a42) | San Antonio, Texas |  | 2026-12-21 |  |
 | Holder Construction | [HolderRISE High School Internship - Arizona](https://job-boards.greenhouse.io/holderconstruction/jobs/4556703009) | Phoenix, AZ |  | 2026-12-19 | no visa sponsorship |

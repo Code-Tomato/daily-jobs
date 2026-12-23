@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: Civil, construction and environmental
 
-187 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
+187 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Kiewit | [Field Engineer 1 - Northern California District 1](https://kiewitcareers.kiewit.com/job/El-Portal-Field-Engineer-1-Northern-California-District-1-CA-95318/1460808300/) | Fairfield, CA, US | $87,000 to $96,000 | 2026-12-23 | FY2026 H-1B LCAs (17) |
 | THP Limited, Inc | [Project Engineer/ Designer](https://thp.breezy.hr/p/e78e0ca48a65-project-engineer-designer) | Cleveland, OH |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
 | Kiewit | [Field Engineer Intern - Heavy Civil - Central District (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lone-Tree-Field-Engineer-Intern-Heavy-Civil-Central-District-%28Summer-2027%29-CO-80112/1426596700/) · Summer 2027 | Colorado Springs, CO, US | $21 to $25/hour | 2026-12-22 | FY2026 H-1B LCAs (17) |
 | Simpson Gumpertz & Heger | [Technical Intern, Structural Engineering Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8806894002?gh_jid=8806894002) · Summer 2027 | Washington, District of Columbia, United States | $30.25 to $38.25/hour | 2026-12-22 | FY2026 H-1B LCAs (17) |
@@ -155,12 +156,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Forgen | [Project Engineer](https://job-boards.greenhouse.io/forgen/jobs/5203382007) | Baton Rouge, Louisiana; Houston, Texas; Dallas, Texas (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (7) |
 | Nox Group | [ESTIMATOR](https://noxgroup.us/careers/?gh_jid=5373402008) | Phoenix, Arizona, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Keeley Construction | [Summer 2027 Construction Management Internship PHX](https://job-boards.greenhouse.io/keeleyconstruction/jobs/4716316005) · Summer 2027 | Phoenix, Arizona, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| DLR Group | [Architectural Designer, Entry-Level K-12](https://job-boards.greenhouse.io/dlrgroup/jobs/5320328008) | Phoenix, Arizona, United States (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (12) |
 | Olsson | [Entry-Level Civil Engineer - Data Center](https://job-boards.greenhouse.io/olsson/jobs/5275707008) | Des Moines, IA; Lincoln, NE; Omaha, NE; Phoenix, AZ |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
 | Olsson | [Entry-Level Geotechnical Engineer - Rail](https://job-boards.greenhouse.io/olsson/jobs/5229228008) | La Vista, NE; Lincoln, NE; Oklahoma City, OK; Olathe, KS; Omaha, NE |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
 | Xometry | [DFM Project Engineer](https://job-boards.greenhouse.io/xometry/jobs/5141543007) | North Bethesda, MD | $65,000 to $85,000 | 2026-11-04 | FY2026 H-1B LCAs (13) |
-| Xometry | [DFM Project Engineer](https://job-boards.greenhouse.io/xometry/jobs/5141576007) | Denver, CO | $65,000 to $85,000 | 2026-11-04 | FY2026 H-1B LCAs (13) |
 | Xometry | [DFM Project Engineer](https://job-boards.greenhouse.io/xometry/jobs/5141579007) | Los Angeles, CA | $65,000 to $85,000 | 2026-11-04 | FY2026 H-1B LCAs (13) |
+| Xometry | [DFM Project Engineer](https://job-boards.greenhouse.io/xometry/jobs/5141576007) | Denver, CO | $65,000 to $85,000 | 2026-11-04 | FY2026 H-1B LCAs (13) |
 | Xometry | [DFM Project Engineer](https://job-boards.greenhouse.io/xometry/jobs/5141549007) | Waltham, MA | $65,000 to $85,000 | 2026-11-04 | FY2026 H-1B LCAs (13) |
 | Xometry | [DFM Project Engineer](https://job-boards.greenhouse.io/xometry/jobs/5141545007) | Lexington, KY |  | 2026-11-04 | FY2026 H-1B LCAs (13) |
 | LotusWorks | [Construction Management Intern](https://job-boards.eu.greenhouse.io/lotusworks/jobs/4834787101) | Chandler, Arizona, United States |  | 2026-11-04 | FY2026 H-1B LCAs (2) |

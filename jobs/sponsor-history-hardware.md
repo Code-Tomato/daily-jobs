@@ -1,11 +1,17 @@
 # Early careers at employers with H-1B filing history: Hardware, chips and embedded
 
-368 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
+367 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8996786002) | Allentown, PA 18102 / 40.606417257 / -75.478311068 | $17.50 to $19/hour | 2026-12-23 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Special Needs Caregiver / DSP](https://jobs.bayada.com/en/jobs?gh_jid=8965260002) | Concord, NC 28025 / 35.384593939 / -80.561243123 | $16/hour | 2026-12-23 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Special Needs Caregivers / DSP](https://jobs.bayada.com/en/jobs?gh_jid=8996787002) | Reading, PA 19601 / 40.346454645 / -75.934254592 | $17 to $19/hour | 2026-12-23 | FY2026 H-1B LCAs (1) |
+| Element Biosciences | [Embedded System Intern](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004) · Summer 2027 | San Diego - Headquarters | $25 to $40/hour | 2026-12-23 | FY2026 H-1B LCAs (6) |
+| Siemens | [Electrical Assembler I - 3rd Shift](https://jobs.siemens.com/en_US/externaljobs/JobDetail/533972) | Wendell, North Carolina, United States of America |  | 2026-12-23 | FY2026 H-1B LCAs (68) |
+| Texas Tech University | [Post-Graduate Athletic Intern, Equipment](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=931097) | Lubbock, Texas, US | $15.80/hour | 2026-12-23 | FY2026 H-1B LCAs (87) |
 | Kiewit | [Structural Engineer Intern - Kiewit Power Engineering (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lenexa-Structural-Engineer-Intern-Kiewit-Power-Engineering-%28Summer-2027%29-KS/1423048600/) · Summer 2027 | Lenexa, KS, US |  | 2026-12-22 | FY2026 H-1B LCAs (17) |
 | Avery Dennison | [Test Engineer I](https://jobs.smartrecruiters.com/AveryDennison/744000168306736-test-engineer-i) | Little Rock, AR, us |  | 2026-12-22 | FY2026 H-1B LCAs (16) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8996115002) | Bedford, PA 15522 / 39.99754413 / -78.524634104 | $19/hour | 2026-12-22 | FY2026 H-1B LCAs (1) |
@@ -51,12 +57,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | LotusWorks | [Junior Electrical Commissioning Engineer](https://job-boards.eu.greenhouse.io/lotusworks/jobs/5073629101) | New Albany, Ohio, United States |  | 2026-12-15 | FY2026 H-1B LCAs (2) |
 | LotusWorks | [Junior Instrumentation and Controls Commissioning Engineer](https://job-boards.eu.greenhouse.io/lotusworks/jobs/5073632101) | New Albany, Ohio, United States |  | 2026-12-15 | FY2026 H-1B LCAs (2) |
 | LotusWorks | [Junior Waste/UPW Commissioning Engineer](https://job-boards.eu.greenhouse.io/lotusworks/jobs/5073647101) | New Albany, Ohio, United States |  | 2026-12-15 | FY2026 H-1B LCAs (2) |
-| Ultragenyx Pharmaceutical | [Co-op, Process Engineer](https://job-boards.greenhouse.io/ultragenyxpharmaceutical/jobs/4753464005?gh_jid=4753464005) | Bedford, MA | $25 to $30/hour | 2026-12-15 | FY2026 H-1B LCAs (5) |
 | Kiewit | [Civil/Transmission Line Engineer Intern - Kiewit Power Engineering (Summer 2027)](https://kiewitcareers.kiewit.com/job/Houston-CivilTransmission-Line-Engineer-Intern-Kiewit-Power-Engineering-%28Summer-2027%29-TX-77001/1426398000/) · Summer 2027 | Houston, TX, US |  | 2026-12-12 | FY2026 H-1B LCAs (17) |
 | Base Power | [Hardware Engineering Intern](https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4) | San Carlos, CA | $32 to $38/hour | 2026-12-12 | FY2026 H-1B LCAs (12) |
 | Base Power | [Electrical Engineering Intern](https://jobs.ashbyhq.com/base-power/5b89ac7c-732a-460a-bf28-ed729ee057af) | San Carlos, CA | $32 to $38/hour | 2026-12-12 | FY2026 H-1B LCAs (12) |
 | BAYADA Home Health Care | [Home Health Visits SOC/Admissions Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982848002) | Canton, MA 02021 / 42.163450397 / -71.131008431 | $58 to $65/hour | 2026-12-12 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Home Health Visits SOC/Admissions Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982912002) | Providence, RI 02901 / 41.825054 / -71.414793 | $58 to $63/hour | 2026-12-12 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Part-time Special Needs Caregiver (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8982777002) | Blue Springs, MO 64013 / 39.012714 / -94.269583009 | $19/hour | 2026-12-12 | FY2026 H-1B LCAs (1) |
 | Kiewit | [Electrical Field Engineer - Power Construction](https://kiewitcareers.kiewit.com/job/Lenexa-Electrical-Field-Engineer-Power-Construction-KS/1457982100/) | Seminole, TX, US |  | 2026-12-12 | FY2026 H-1B LCAs (17) |
 | Synopsys | [Summer 2027: GPU-Accelerated Design Analysis & Verification Intern](https://synopsys.avature.net/careers/JobDetail/GPU-Accelerated-Design-Analysis-Verification-Intern-20084/20084) · Summer 2027 | Sunnyvale |  | 2026-12-12 | FY2026 H-1B LCAs (200) |
@@ -77,12 +81,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Zap Energy | [Associate Electrical Engineer](https://ats.rippling.com/zap-energy-careers/jobs/f17ebfa7-6915-471d-b2a7-16a4a07ec344) | Everett, WA | $90,000 to $110,000 | 2026-12-05 | FY2026 H-1B LCAs (2) |
 | Gotion, Inc. | [Electrical Technician (2nd shift)](https://job-boards.greenhouse.io/gotion/jobs/8971164002) | Manteno, Illinois | $30 to $42/hour | 2026-12-04 | FY2026 H-1B LCAs (7) |
 | Gotion, Inc. | [Electrical Technician (3rd shift)](https://job-boards.greenhouse.io/gotion/jobs/8971353002) | Manteno, Illinois | $30 to $42/hour | 2026-12-04 | FY2026 H-1B LCAs (7) |
-| Siemens | [Electrical Assembler I - 3rd Shift](https://jobs.siemens.com/en_US/externaljobs/JobDetail/525330) | Wendell, North Carolina, United States of America |  | 2026-12-04 | FY2026 H-1B LCAs (68) |
 | Analog Devices | [Associate Engineer, Defect Reduction & Yield Enhancement](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-WA-Camas/Engineer--Defect-Reduction---Yield-Enhancement_R264914) | US, WA, Camas | $64,000 to $88,000 | 2026-12-03 | FY2026 H-1B LCAs (233) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8958392002) | Fayetteville, NC 28302 / 35.055478 / -78.877262 | $16/hour | 2026-12-03 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [DSP/Hab Tech](https://jobs.bayada.com/en/jobs?gh_jid=8969782002) | Norristown, PA 19401 / 40.12560837 / -75.335389006 | $18/hour | 2026-12-03 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Special Needs Caregiver (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8968952002) | Hendersonville, NC 28792 / 35.35672526 / -82.413190648 | $16 to $20/hour | 2026-12-03 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Special Needs Caregiver (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8969424002) | Morehead City, NC 28557 / 34.732032237 / -76.758202462 | $16/hour | 2026-12-03 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Special Needs Caregiver (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8968952002) | Hendersonville, NC 28792 / 35.35672526 / -82.413190648 | $16 to $20/hour | 2026-12-03 | FY2026 H-1B LCAs (1) |
 | Sygaldry Technologies | [Quantum Hardware Summer 2027 Internship Program](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7) · Summer 2027 | Ann Arbor |  | 2026-12-03 | FY2026 H-1B LCAs (3) |
 | Trace3 | [User Interface Automated Test Engineer (26-381)](https://job-boards.greenhouse.io/trace3/jobs/8304291?gh_jid=8304291) | Colorado Springs, CO | $95,001 to $115,000 | 2026-12-03 | FY2026 H-1B LCAs (1) |
 | Microsoft | [Research Intern - Crypto Agility for Hardware Root of Trust](https://apply.careers.microsoft.com/careers/job/1970393557113294) | Redmond, WA, US | $5,690 to $14,610/month | 2026-12-02 | FY2026 H-1B LCAs (6,067) |
@@ -174,7 +177,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Formlabs | [Hardware R&D Engineering Intern (Summer 2027)](https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394) · Summer 2027 | Somerville, MA |  | 2026-11-11 | FY2026 H-1B LCAs (19) |
 | Formlabs | [Hardware Reliability Intern (Summer 2027)](https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619) · Summer 2027 | Somerville, MA |  | 2026-11-11 | FY2026 H-1B LCAs (19) |
 | Boston Dynamics | [Manufacturing Test Engineer Co-Op](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Manufacturing-Test-Engineer-Co-Op_R3360) | Waltham Office (POST) | $32 to $37/hour | 2026-11-10 | FY2026 H-1B LCAs (9) |
-| BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8934815002) | Allentown, PA 18102 / 40.606417257 / -75.478311068 | $17.50 to $19/hour | 2026-11-10 | FY2026 H-1B LCAs (1) |
 | Outset Medical | [Design Verification/Reliability Tester](https://job-boards.greenhouse.io/outsetmedical/jobs/8927866002) | San Jose, California | $31 to $42/hour | 2026-11-10 | FY2026 H-1B LCAs (2) |
 | Republic Services | [Computer Hardware Technician](https://jobs.republicservices.com/us/en/job/R-187890) | Crestwood, Illinois, United States of America | $62,100 to $85,350 | 2026-11-10 | FY2026 H-1B LCAs (17) |
 | Cornerstone Detention Products | [Electronics Technician](https://cornerstonedetention.bamboohr.com/careers/183) | Garner, North Carolina, United States |  | 2026-11-09 | FY2026 H-1B LCAs (1) |
@@ -187,7 +189,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Ayar Labs | [Intern, Photonics Design - Multiphysics Design](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1b1789e972004) | San Jose, CA, United States | $50 to $60/hour | 2026-11-07 | FY2026 H-1B LCAs (18) |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Silicon Valley Market](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/San-Jose/Merrill-Advisor-Development-Program---Financial-Advisor--Silicon-Valley-Market_26041616-1) | San Jose | $80,000 to $90,000 | 2026-11-07 | FY2026 H-1B LCAs (2) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8933127002) | Asheville, NC 28806 / 35.581282476 / -82.610950259 | $18/hour | 2026-11-07 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Special Needs Caregivers / DSP](https://jobs.bayada.com/en/jobs?gh_jid=8933152002) | Reading, PA 19601 / 40.346454645 / -75.934254592 | $17 to $19/hour | 2026-11-07 | FY2026 H-1B LCAs (1) |
 | Danaher | [Firmware Engineer Co-op](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Indianapolis-Indiana-United-States/Firmware-Engineer-Co-op_R1321509) | Indianapolis, Indiana, United States |  | 2026-11-07 | FY2026 H-1B LCAs (1) |
 | Analog Devices | [Equipment Engineering Co-Op GFU (May-Dec)](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-OR-Beaverton/Equipment-Engineering-Co-Op-GFU--May-Dec-_R268545) | US, OR, Beaverton | $22 to $41/hour | 2026-11-06 | FY2026 H-1B LCAs (233) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8931803002) | Wilmington, NC 28401 / 34.228886611 / -77.938820083 | $16/hour | 2026-11-06 | FY2026 H-1B LCAs (1) |
@@ -244,7 +245,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Reflect Orbital | [Embedded Firmware Engineering Intern](https://jobs.ashbyhq.com/reflect-orbital/d5ade048-5555-4a77-b002-d117254b6e6b) | Hawthorne, CA |  | 2026-11-04 | FY2026 H-1B LCAs (3) |
 | Olsson | [Electrical Engineering Internship - Data Center Facilities](https://job-boards.greenhouse.io/olsson/jobs/5395994008) · Summer 2027 | North Kansas City, MO |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
 | SK hynix memory solutions America Inc. | [SSD Firmware Development Engineer Intern](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4387708009) | San Jose | $35 to $45/hour | 2026-11-04 | FY2026 H-1B LCAs (10) |
-| Loenbro | [Instructor, Electrical Apprenticeship](https://job-boards.greenhouse.io/loenbro/jobs/4384232009) | Centennial, CO | $95,000 to $120,000 | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | Gritt Robotics | [Robotics Planning & Controls Engineer Intern](https://jobs.ashbyhq.com/gritt/df9254b5-e323-411a-a36f-57bd24a3de56) | South San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Nor-Cal Controls ES, LLC | [Automation Designer I (Controls Engineer)](https://norcalcontrols.bamboohr.com/careers/210) | El Dorado Hills, California, United States | $110,000 to $120,000 | 2026-11-04 | FY2026 H-1B LCAs (3) |
 | H3X Technologies | [Test Engineering Intern (Spring)](https://jobs.ashbyhq.com/h3x-technologies/be8855c5-f8c7-4f09-bd3f-04ecbcf4b42d) · Summer 2027 | Louisville, Colorado | $23 to $37/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
@@ -276,7 +276,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bank of America | [Analyst/ Associate - Equity Research, IT Hardware & Technology Supply Chain](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/New-York/Associate--VP---Equity-Research--IT-Hardware---Technology-Supply-Chain_26020844) | New York | $130,000 to $225,000 | 2026-10-29 | FY2026 H-1B LCAs (2) |
 | Siemens Energy | [Electrical Engineer- II](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Electrical-Engineer-II/298357) | Richland, Mississippi, United States; Houston, Texas, United States; D |  | 2026-10-28 | FY2026 H-1B LCAs (88) |
 | Analog Devices | [Embedded Systems Co-Op](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Embedded-Systems-Co-Op_R267689) | US, MA, Boston | $22 to $41/hour | 2026-10-27 | FY2026 H-1B LCAs (233) |
-| Siemens | [Electrical Assembler- 2nd Shift](https://jobs.siemens.com/en_US/externaljobs/JobDetail/527139) | Wendell, North Carolina, United States of America |  | 2026-10-27 | FY2026 H-1B LCAs (68) |
 | Ambarella | [Physical Design Engineer Intern](https://ambarella.wd108.myworkdayjobs.com/Ambarella/job/US-Headquarters/Physical-Design-Engineer-Intern_JR100393) | US Headquarters |  | 2026-10-23 | FY2026 H-1B LCAs (19) |
 | Motorola Solutions | [RF Design Engineer](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Entry-Level-RF-Design-Engineer_R67610) | Schaumburg, IL | $73,800 to $97,600 | 2026-10-23 | FY2026 H-1B LCAs (143) |
 | Qualcomm | [ASIC Design Engineer – SoC Interconnect, Cache & Memory Systems](https://careers.qualcomm.com/careers/job/446721432288) | San Diego, CA, US | $101,400 to $152,200 | 2026-10-23 | FY2026 H-1B LCAs (45) |

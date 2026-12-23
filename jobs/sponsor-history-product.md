@@ -1,11 +1,14 @@
 # Early careers at employers with H-1B filing history: Product, program and project management
 
-135 open, newest first (by the date the scraper first saw them), updated 2026-12-22.
+134 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Avery Dennison | [Associate Product Manager, Media Solutions](https://jobs.smartrecruiters.com/AveryDennison/744000168625859-associate-product-manager-media-solutions) | Little Rock, AR, us | $82,275 | 2026-12-23 | FY2026 H-1B LCAs (16) |
+| Frost Bank | [IT and Digital Product Owner II - Level 1](https://careers.frostbank.com/us/en/job/R262361) | San Antonio, Texas, United States of America |  | 2026-12-23 | FY2026 H-1B LCAs (18) |
+| Hunter Douglas | [Product Manager I](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8242095003?gh_jid=8242095003) | Broomfield, CO, United States |  | 2026-12-23 | FY2026 H-1B LCAs (7) |
 | TikTok | [Public Figure Program Manager Project Intern (TikTok - Operations - Emerging Verticals) - 2027 Start](https://lifeattiktok.com/search/7720335628453775669) | Los Angeles, California, United States of America |  | 2026-12-22 | FY2026 H-1B LCAs (409) |
 | Google | [Program Manager I, Supply Chain, Data Centers](https://www.google.com/about/careers/applications/jobs/results/130261656495104710) | Sunnyvale, CA, USA | $108,000 to $153,000 | 2026-12-21 | FY2026 H-1B LCAs (8,870) |
 | Microsoft | [Program Manager, Intern Skilling & Mentorship](https://apply.careers.microsoft.com/careers/job/1970393557114733) | Redmond, WA, US | $97,600 to $206,400 | 2026-12-20 | FY2026 H-1B LCAs (6,067) |
@@ -20,7 +23,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Google | [Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Comp](https://www.google.com/about/careers/applications/jobs/results/132824583739712198) | Moncks Corner, SC, USA | $116,000 to $165,000 | 2026-12-16 | FY2026 H-1B LCAs (8,870) |
 | Shield AI | [Senior Program Manager, Intern Experience](https://jobs.ashbyhq.com/shield/af061c1a-f291-4540-be30-2df5adc22cc5) | Seattle, WA, US |  | 2026-12-16 | defense-linked, FY2026 H-1B LCAs (2) |
 | Google | [Technical Program Manager I, Data Center, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/93211091051389638) | Atlanta, GA, USA | $116,000 to $165,000 | 2026-12-15 | FY2026 H-1B LCAs (8,870) |
-| Hunter Douglas | [Product Manager I](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8223609003?gh_jid=8223609003) | Broomfield, CO, United States |  | 2026-12-15 | FY2026 H-1B LCAs (7) |
 | Siemens Energy | [Project Management Organization Intern- Summer 2027](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Project-Management-Organization-Intern-Summer-2027/309265) · Summer 2027 | Orlando, Florida, United States |  | 2026-12-15 | FY2026 H-1B LCAs (88) |
 | Pinterest | [Product Manager Intern 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | San Francisco, CA, US |  | 2026-12-12 | FY2026 H-1B LCAs (266) |
 | Google | [Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Comp](https://www.google.com/about/careers/applications/jobs/results/105901087323497158) | Papillion, NE, USA / Austin, TX, USA / Midlothian, TX, USA | $116,000 to $165,000 | 2026-12-11 | FY2026 H-1B LCAs (8,870) |
@@ -29,7 +31,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Group O | [Technical Project Manager](https://groupo.pinpointhq.com/en/postings/dc786d6d-520a-434a-8a74-d937d8154a6e) | Los Angeles, California (Remote) |  | 2026-12-10 | FY2026 H-1B LCAs (1) |
 | Vital Chemicals USA LLC | [Technical Project Management Intern](https://vitalchemicalsusa.bamboohr.com/careers/219) | Bowling Green, Ohio, United States |  | 2026-12-08 | FY2026 H-1B LCAs (1) |
 | Bertelsmann | [Supply Chain Project Manager Trainee](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000165318804-supply-chain-project-manager-trainee) | Memphis, Tennessee (TN), us |  | 2026-12-05 | FY2026 H-1B LCAs (1) |
-| Siemens | [Project Manager – Utility Development Program](https://jobs.siemens.com/en_US/externaljobs/JobDetail/528046) | Wendell, North Carolina, United States of America |  | 2026-12-05 | FY2026 H-1B LCAs (68) |
 | Tanium | [Product Management Intern – Summer 2027](https://job-boards.greenhouse.io/tanium/jobs/8181019) · Summer 2027 | Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Waln | $45 to $60/hour | 2026-12-05 | FY2026 H-1B LCAs (1) |
 | Equinox | [Junior Project Manager, Renovations](https://jobs.smartrecruiters.com/Equinox/744000164852120-junior-project-manager-renovations) | New York, NY, us | $85,000 to $100,000 | 2026-12-03 | FY2026 H-1B LCAs (1) |
 | Sharp HealthCare | [Product Manager I - Digital Marketing - Day Shift - Full Time](https://sharp.wd1.myworkdayjobs.com/External/job/Virtual/Product-Manager-I---Digital-Marketing---Day-Shift---Full-Time_JR211933) | Virtual (remote) | $55.31 to $79.92/hour | 2026-12-03 | FY2026 H-1B LCAs (1) |
@@ -37,7 +38,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | University of Pikeville | [WS - Spring Term - INTERNSHIP – Tech Installation Project Management & Estimation Assistant – IWS](https://upike.bamboohr.com/careers/635) · Spring | Pikeville, Kentucky, United States |  | 2026-12-02 | FY2026 H-1B LCAs (1) |
 | Kikoff | [Product Operations Specialist](https://job-boards.greenhouse.io/kikoff/jobs/4524378009) | San Francisco | $103,000 to $122,000 | 2026-11-26 | FY2026 H-1B LCAs (25) |
 | Intuitive Surgical | [Product Management MBA Intern](https://jobs.smartrecruiters.com/Intuitive/744000163546809-product-management-mba-intern) | Sunnyvale, CA, us | $143,520 | 2026-11-25 | FY2026 H-1B LCAs (19) |
-| Siemens | [Building Automation Systems Project Management Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/530650) · Summer 2027 | Tyndall AFB, Florida, United States of America |  | 2026-11-25 | FY2026 H-1B LCAs (68) |
 | Snowflake | [Product Management Intern (Summer 2027)](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf) · Summer 2027 | US-CA-Menlo Park |  | 2026-11-25 | FY2026 H-1B LCAs (513) |
 | Telnyx | [Associate Technical Project Manager](https://job-boards.greenhouse.io/telnyx54/jobs/8040550003) | Remote |  | 2026-11-24 | FY2026 H-1B LCAs (7) |
 | Kikoff | [Associate Program Manager, Customer Experience](https://job-boards.greenhouse.io/kikoff/jobs/4517998009) | San Francisco | $103,000 to $155,000 | 2026-11-21 | FY2026 H-1B LCAs (25) |
@@ -88,7 +88,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Dick's Sporting Goods | [Product Management - Summer 2027 Corporate Internship](https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Product-Management---Summer-2027-Corporate-Internship_202608791-1) · Summer 2027 | Customer Support Center (hybrid) |  | 2026-10-20 | FY2026 H-1B LCAs (15) |
 | Danaher | [Product Management & Marketing Intern (Summer 2027 Intern)](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Logan-Utah-United-States/Product-Management---Marketing-Intern--Summer-2027-Intern-_R1317692) · Summer 2027 | Logan, Utah, United States |  | 2026-10-20 | FY2026 H-1B LCAs (1) |
 | Bedrock Robotics | [2027 Internship Product Intern](https://jobs.ashbyhq.com/bedrock-robotics/e199e72a-0361-40dc-8fd3-e02e534af85a) | San Francisco, CA |  | 2026-10-20 | FY2026 H-1B LCAs (3) |
-| Siemens | [Fire Alarm Systems Project Management Internship](https://jobs.siemens.com/en_US/externaljobs/JobDetail/523160) · Summer 2027 | Kansas City, Kansas, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (68) |
 | Intuit | [Summer 2027 Product Manager Intern](https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632) · Summer 2027 | Mountain View, California | $44.50 to $74/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
 | Intuit | [Summer 2027: Technical Program Manager (TPM) Intern](https://jobs.intuit.com/job/mountain-view/summer-2027-technical-program-manager-tpm-intern/27595/100620927664) · Summer 2027 | Mountain View, California | $46.50 to $74.50/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
 | Kinder Morgan | [2027 BOLT Intern – Engineering (OSG)](https://careers.kindermorgan.com/careers-home/jobs/6178) | HOUSTON, Texas |  | 2026-10-20 | FY2026 H-1B LCAs (5) |

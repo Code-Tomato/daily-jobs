@@ -1,11 +1,18 @@
 # Internships and co-ops: Healthcare
 
-3,117 open, newest first (by the date the scraper first saw them), updated 2026-12-22. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,115 open, newest first (by the date the scraper first saw them), updated 2026-12-23. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Baylor Scott & White Health | [Clinical Pastoral Edu Intern](https://jobs.bswhealth.com/us/en/job/26023216) | Dallas, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
+| DLH | [Fire Protection Engineer Intern (1555)](https://job-boards.greenhouse.io/dlhcorporation/jobs/5318777007) | Bethesda, Maryland | $25 to $30/hour | 2026-12-23 | clearance |
+| Henry Ford Health | [College Intern Marketing Brand Coordinator (Hybrid in Troy, MI) - Health Alliance Plan](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017590336-college-intern-marketing-brand-coordinator-hybrid-in-troy-mi-health-alliance-plan) | Troy, MI, us (hybrid) |  | 2026-12-23 |  |
+| Henry Ford Health | [College Intern Marketing Operations (Hybrid in Troy, MI) - Health Alliance Plan](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017588874-college-intern-marketing-operations-hybrid-in-troy-mi-health-alliance-plan) | Troy, MI, us (hybrid) |  | 2026-12-23 |  |
+| T and N Services and Solutions | [Practicums and Internships (Summer 2027 Term)](https://tandnservicesandsolutions.bamboohr.com/careers/119) · Summer 2027 | Washington, District of Columbia, United States |  | 2026-12-23 |  |
+| Eliot Community Human Services | [Master’s Level Clinical Intern](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/4787810008) | Lexington, Massachusetts |  | 2026-12-23 | FY2026 H-1B LCAs (12) |
+| Eliot Community Human Services | [Specialty Clinical Intern](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/4787837008) | Lexington, Massachusetts |  | 2026-12-23 | FY2026 H-1B LCAs (12) |
 | UT Health San Antonio | [Mental Health Therapist Intern (Fort Hood)](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8764) | San Antonio, TX, United States |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
 | Henry Ford Health | [2027 Summer College Intern Claims/Health Administration (Hybrid in Troy, MI) - Health Alliance Plan](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565946-2027-summer-college-intern-claims-health-administration-hybrid-in-troy-mi-health-alliance-plan) · Summer 2027 | Troy, MI, us (hybrid) |  | 2026-12-22 |  |
 | Henry Ford Health | [College Intern Product Operations (Hybrid in Troy, MI) - Health Alliance Plan](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436-college-intern-product-operations-hybrid-in-troy-mi-health-alliance-plan) | Troy, MI, us (hybrid) |  | 2026-12-22 |  |
@@ -67,8 +74,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Franklin County Public Health | [HSP Intern](https://franklincounty.bamboohr.com/careers/257) | Columbus, Ohio, United States | $15.38/hour | 2026-12-12 |  |
 | Compass Health Center | [Group Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/7544314003) | Brookfield, Wisconsin, United States |  | 2026-12-12 |  |
 | Compass Health Center | [Group Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/5855727003) | Silver Spring, Maryland, United States |  | 2026-12-12 |  |
-| Munson Healthcare | [Medical Assistant Apprenticeship - Family Practice Center](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017386736-medical-assistant-apprenticeship-family-practice-center) | Traverse City, Michigan, us | $17.01 to $17.26/hour | 2026-12-11 |  |
-| Personal Growth Counseling Services | [Clinical Intern](https://personalgrowthcs.bamboohr.com/careers/198) | Toledo, Ohio, United States |  | 2026-12-11 |  |
 | Veterinary Emergency Group (VEG) | [Veterinary Technician Student Externship - Woodbury, MN](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/5721889004?gh_jid=5721889004) | Woodbury, Minnesota, United States |  | 2026-12-11 |  |
 | Colorado Legal Services | [Summer Law Student Internship – Low Income Taxpayer Clinic](https://coloradolegalservices.bamboohr.com/careers/179) · Summer | Denver, Colorado, United States |  | 2026-12-10 |  |
 | CommonSpirit Health (St. Luke's Health) | [Nursing Student Extern](https://www.commonspirit.careers/job/westminster/nursing-student-extern/35300/104401096256) | Westminster, CO |  | 2026-12-10 |  |
@@ -85,7 +90,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AbbVie | [2027 Medical Device & Combination Product Quality Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017314926-2027-medical-device-combination-product-quality-intern) | North Chicago, IL, us |  | 2026-12-09 | FY2026 H-1B LCAs (178) |
 | Bear River Health Department | [Poison & Injury Prevention Internship](https://brhd.bamboohr.com/careers/103) | Logan, Utah, United States |  | 2026-12-09 |  |
 | Cactus | [SA - Quality Intern](https://recruiting2.ultipro.com/CAC1001CACC/JobBoard/a107cbd1-c097-4da7-a6f4-2a4ab021b86e/OpportunityDetail?opportunityId=42d021e8-d3f2-4ed2-b6d2-5abca4453cfc) | Houston, TX, USA |  | 2026-12-09 |  |
-| Munson Healthcare | [Medical Assistant Apprenticeship - Elmwood Primary Care](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017322504-medical-assistant-apprenticeship-elmwood-primary-care) | Traverse City, Michigan, us | $17.01 to $17.26/hour | 2026-12-09 |  |
 | Baylor Scott & White Health | [Inpatient Pharmacist Intern](https://jobs.bswhealth.com/us/en/job/26021816) | Buda, Texas, United States |  | 2026-12-08 | FY2026 H-1B LCAs (13) |
 | Christus Health | [Nurse Extern I - Nursing Internship](https://careers.christushealth.org/opportunity/nurse-extern-i-nursing-internship-408544) | Shreveport, LA, US |  | 2026-12-08 | FY2026 H-1B LCAs (40) |
 | CommonSpirit Health (St. Luke's Health) | [Patient Care Tech Apprenticeship](https://www.commonspirit.careers/job/lakewood/patient-care-tech-apprenticeship/35300/103216058464) | Lakewood, CO |  | 2026-12-08 |  |
@@ -105,12 +109,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Unitek Learning | [Medical Assistant Career & Externship Coordinator](https://jobs.smartrecruiters.com/UnitekLearning/744000165345079-medical-assistant-career-externship-coordinator) | Hayward, CA, us | $32 to $36/hour | 2026-12-05 |  |
 | Tactile Medical | [Patient Services Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4535008009) · Summer 2027 | Minneapolis, Minnesota (hybrid) | $24/hour | 2026-12-05 | no visa sponsorship |
 | UnitedHealth Group | [UnitedHealth Group Leadership Experience (ULE) Internship, Eden Prairie MN](https://careers.unitedhealthgroup.com/job/eden-prairie/unitedhealth-group-leadership-experience-ule-internship-eden-prairie-mn/34088/104190950736) | Eden Prairie, Minnesota | $77,000 to $132,000 | 2026-12-05 | no visa sponsorship |
-| Baylor College of Medicine | [Radiation Physics Doctoral Intern](https://jobs.bcm.edu/job/Houston-Radiation-Physics-Doctoral-Intern-TX-77001/1456070600/) | Houston, TX | $60,000 | 2026-12-05 | FY2026 H-1B LCAs (130) |
 | TikTok | [BD Project Intern (TikTok Shop - Health Growth Accounts) - 2027 Start](https://lifeattiktok.com/search/7715249071558084869) | Seattle, Washington, United States of America |  | 2026-12-05 | FY2026 H-1B LCAs (409) |
 | Blink Health | [Pharmacy Intern, Part-Time/ Onsite- Pittsburgh, Robinson Township](https://job-boards.greenhouse.io/blinkhealth/jobs/8969789002) | Pittsburgh, PA |  | 2026-12-03 |  |
 | CommonSpirit Health (St. Luke's Health) | [Pharmacist Intern](https://www.commonspirit.careers/job/los-angeles/pharmacist-intern/35300/104104897376) | LOS ANGELES, CA |  | 2026-12-03 |  |
 | Henry Ford Health | [Respiratory Therapy Extern - Respiratory EKG Services](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017182096-respiratory-therapy-extern-respiratory-ekg-services) | Jackson, MI, us |  | 2026-12-03 |  |
-| Munson Healthcare | [Licensed Pharmacy Intern](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017191416-licensed-pharmacy-intern) | Traverse City, Michigan, us |  | 2026-12-03 |  |
 | NuvoAir | [Clinical Operations Intern](https://jobs.lever.co/NuvoAir/6f7d4083-cce8-461e-8ddf-4b42981f8a29) | United States |  | 2026-12-03 |  |
 | HealthCorps | [Teens Make Health Happen Marketing & Communications Internship](https://apply.workable.com/j/1497997B99) · Spring 2027 | Wilmington, Delaware, United States |  | 2026-12-03 |  |
 | HealthCorps | [Teens Make Health Happen Marketing and Communication Internship](https://apply.workable.com/j/4E4DD3A240) | Tucson, Arizona, United States |  | 2026-12-03 |  |
@@ -754,5 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105279) | 2021 MARKET DR, Stillwater, Minnesota,United States | $30 to $42/hour | 2026-11-16 |  |
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105869) | 1127 N. BRIDGE STREET, Elkin, North Carolina,United States | $30 to $42/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105660) | 3575 BROADWAY, Grove City, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105642) | 15800 87TH ST NE, Otsego, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105592) | 3066 STATE RT. 160, Gallipolis, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
