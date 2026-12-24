@@ -1,11 +1,14 @@
 # New grad and entry level: Education
 
-365 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
+365 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/5e9c56d5a54c-after-school-educator) | Weehawken, NJ | $21/hour | 2026-12-24 |  |
+| Texas Health Resources | [Admissions Specialist I](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013621&lang=en) | Fort Worth |  | 2026-12-24 | FY2026 H-1B LCAs (6) |
+| Trinity Logistics | [Agent Education & Training Specialist](https://trinitylogistics.com/join-us/job/?gh_jid=8929315002) | Seaford, DE (hybrid) |  | 2026-12-24 |  |
 | Care-O-World | [Entry Level Child Care Educators - Washington](https://careoworld.bamboohr.com/careers/151) | Washington, North Carolina, United States | $10.65 to $15/hour | 2026-12-23 |  |
 | KIPP | [[2027-2028] Secondary Dean of Culture](https://jobs.smartrecruiters.com/KIPP/744000168616339--2027-2028-secondary-dean-of-culture) | Philadelphia, PA, us | $63,250 to $83,000 | 2026-12-23 |  |
 | KIPP | [[2027-2028] Elementary Dean of Culture](https://jobs.smartrecruiters.com/KIPP/744000168614260--2027-2028-elementary-dean-of-culture) | Philadelphia, PA, us | $63,250 to $83,000 | 2026-12-23 |  |
@@ -100,7 +103,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Texas Tech University | [Academic Advisor](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=929004) | Lubbock, Texas, US | $16.39 to $26.25/hour | 2026-11-25 | FY2026 H-1B LCAs (87) |
 | University of Texas at Austin | [Development Specialist, Cockrell School of Engineering](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/UT-MAIN-CAMPUS/Development-Specialist--Cockrell-School-of-Engineering_R_00049314) | UT MAIN CAMPUS |  | 2026-11-24 |  |
 | Apollo After School | [Part Time Substitute Educator](https://apollo-after-school.breezy.hr/p/8e86017412cf-part-time-substitute-educator) | Ventura, CA | $21/hour | 2026-11-24 |  |
-| Core One | [Special Security Support Technician: Security Education Training and Awareness](https://job-boards.greenhouse.io/coreone/jobs/8956692002) | Quantico, VA | $100,000 to $104,000 | 2026-11-24 | clearance |
 | Everstand | [Music Teacher - Strawbridge](https://job-boards.greenhouse.io/everstand/jobs/4510295009) | 3300 Gaither Rd, Baltimore, MD 21244 | $56,384 to $121,924 | 2026-11-24 |  |
 | Prep Academy Tutors | [Prep Academy Tutors of Boise Tutor Fellowship Program](https://prep-academy-tutors.breezy.hr/p/71b7fcc7adc6-prep-academy-tutors-of-boise-tutor-fellowship-program) · Spring 2027 | Boise, ID |  | 2026-11-24 |  |
 | Rocketship Public Schools | [Teacher Resident](https://jobs.lever.co/rocketship/538b6582-f419-461d-8d32-9a79cc20d23a) | Concord, CA |  | 2026-11-24 |  |
@@ -119,7 +121,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | LaAmistad | [Afterschool Classroom Teacher](https://laamistadinc.bamboohr.com/careers/499) | Atlanta, Georgia, United States |  | 2026-11-17 | no visa sponsorship |
 | Magical Beginnings | [Toddler Teacher - Paid Winter Break](https://jobs.lever.co/magicalbeginningslc/e238f1c0-f156-45e6-a609-2dbfb3e7ee96) | South Peabody, MA |  | 2026-11-17 |  |
 | Vivvi Early Learning | [Substitute Early Childhood Teacher - New York City](https://job-boards.greenhouse.io/vivvi/jobs/5530359003) | New York City | $20 to $23/hour | 2026-11-17 |  |
-| Baylor Scott & White Health | [Certified Diabetes Educator I - RD](https://jobs.bswhealth.com/us/en/job/26020011) | Remote, United States |  | 2026-11-14 | FY2026 H-1B LCAs (13) |
 | Texas Children's Hospital | [Childbirth Parenting Educator - PER DIEM, Saturday Sunday ONLY](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/428640) | Houston, TX, United States |  | 2026-11-13 | FY2026 H-1B LCAs (15) |
 | Assessment Intervention Management | [Math Test Prep Tutor and/or English Test Prep Tutor](https://assessment-intervention-management.breezy.hr/p/672addd8fec2-math-test-prep-tutor-and-or-english-test-prep-tutor) | San Antonio, TX | $25 to $40/hour | 2026-11-13 | no visa sponsorship |
 | TTUHSC | [Asst/Assoc/Professor - Trauma/CC Surgery, Level 1 Trauma, Lubbock](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5281&PageType=JobDetails&jobid=927401) | Lubbock, Texas, US | $100,000 | 2026-11-13 |  |
@@ -127,7 +128,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Uncommon Schools | [Middle School Science Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000161375519-middle-school-science-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-13 | FY2026 H-1B LCAs (4) |
 | Uncommon Schools | [High School Spanish Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000161375429-high-school-spanish-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-13 | FY2026 H-1B LCAs (4) |
 | Uncommon Schools | [High School ELA Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000161375219-high-school-ela-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-13 | FY2026 H-1B LCAs (4) |
-| CSC Generation | [Seasonal Chef Instructor (Sur La Table)](https://jobs.lever.co/cscgeneration-2/d02d9a5a-787c-4448-bf57-f16641e278d9) | Westlake, OH |  | 2026-11-12 |  |
 | Studyfetch | [Tutors](https://ats.rippling.com/studyfetch/jobs/f7a32366-8db5-4928-9c14-b60b5ddf2d65) | Beverly Hills, CA | $200 to $250/hour | 2026-11-12 | FY2026 H-1B LCAs (2) |
 | Brella | [Teacher - Pasadena](https://brella.breezy.hr/p/4ff105a72e15-teacher-pasadena) | Pasadena, CA |  | 2026-11-11 |  |
 | Big Ideas Educational Services | [Afterschool PE Teacher - 3PM-6PM](https://bigideas.bamboohr.com/careers/148) | Miami-Gardens, Florida, United States |  | 2026-11-11 |  |

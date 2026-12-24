@@ -1,11 +1,22 @@
 # Internships and co-ops: Other
 
-1,465 open, newest first (by the date the scraper first saw them), updated 2026-12-23. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,461 open, newest first (by the date the scraper first saw them), updated 2026-12-24. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Alliance Animal Health | [DVM Student Externship - PPUC of Aiken](https://jobs.smartrecruiters.com/AllianceAnimalHealth/744000168790779-dvm-student-externship-ppuc-of-aiken) | Aiken, SC, us |  | 2026-12-24 |  |
+| Alliance Animal Health | [DVM Student Externship - Mitchell Village Animal Hospital](https://jobs.smartrecruiters.com/AllianceAnimalHealth/744000168774879-dvm-student-externship-mitchell-village-animal-hospital) | Morehead City, NC, us |  | 2026-12-24 |  |
+| Attain Sports | [Summer 2027 Broadcast Intern - Frederick Keys](https://job-boards.greenhouse.io/attainsports/jobs/5519802008) · Summer 2027 | Frederick, MD |  | 2026-12-24 |  |
+| Attain Sports | [Summer 2027 Groundskeeper Intern - Frederick Keys](https://job-boards.greenhouse.io/attainsports/jobs/5519805008) · Summer 2027 | Frederick, MD |  | 2026-12-24 |  |
+| Attain Sports | [Summer 2027 Partnership Activations Intern - Frederick Keys](https://job-boards.greenhouse.io/attainsports/jobs/5519801008) · Summer 2027 | Frederick, MD |  | 2026-12-24 |  |
+| Barnhart Crane & Rigging | [Intern - Fabrication Shop](https://barnhart-crane-rigging.breezy.hr/p/2da079d1b788-intern-fabrication-shop) | Memphis, TN |  | 2026-12-24 |  |
+| DFO Referrals | [Science Intern](https://job-boards.greenhouse.io/dforeferrals/jobs/6301903004) · Summer 2027 | New York City, NY | $20/hour | 2026-12-24 | no visa sponsorship |
+| Kiewit | [Document Control Intern](https://kiewitcareers.kiewit.com/job/Omaha-Document-Control-Intern-NE-68046/1461041800/) | Omaha, NE, US |  | 2026-12-24 | FY2026 H-1B LCAs (17) |
+| OceanX | [Missions Intern](https://job-boards.greenhouse.io/oceanx/jobs/6304812004) | New York City, NY (hybrid) | $20/hour | 2026-12-24 | no visa sponsorship |
+| OceanX | [Science Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301902004) · Summer 2027 | New York City, NY | $20/hour | 2026-12-24 | no visa sponsorship |
+| DLB Associates | [Power Solutions Commissioning Intern (Substation)](https://ats.rippling.com/dlb-associates/jobs/a19716da-ac50-4bff-842c-47e10b5c0b78) | Remote (United States) |  | 2026-12-24 |  |
 | Delek US | [Process Controls Intern](https://jobs.delekus.com/job/Tyler-Process-Controls-Intern-TX-75702/1443837700/) · Summer 2026 | Tyler, TX, US |  | 2026-12-23 |  |
 | AccuWeather | [Forecasting Intern, State College, PA](https://job-boards.greenhouse.io/accuweather/jobs/8509829) | State College, PA |  | 2026-12-23 | FY2026 H-1B LCAs (1) |
 | AccuWeather | [Forecasting Intern, Wichita, KS](https://job-boards.greenhouse.io/accuweather/jobs/8509792) | Wichita, KS |  | 2026-12-23 | FY2026 H-1B LCAs (1) |
@@ -26,7 +37,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SharkNinja | [Summer 2027: Product Development Intern, Ninja (May to August)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) · Summer 2027 | Needham, MA, United States |  | 2026-12-22 |  |
 | Teradyne | [Logic Design Intern, Summer 2027 (North Reading, MA)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Logic-Design-Intern%2C-Summer-2027-%28North-Reading%2C-MA%29-MA/1460298500/) · Summer 2027 | North Reading, MA, US | $25.50 to $47/hour | 2026-12-22 | FY2026 H-1B LCAs (54), no visa sponsorship |
 | The Wonderful Company | [Wonderful CSR Internship, Grants](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168316188-wonderful-csr-internship-grants) | Los Angeles, CA, us | $19/hour | 2026-12-22 |  |
-| Kiewit | [Safety Intern - Kiewit Industrial District](https://kiewitcareers.kiewit.com/job/Denver-Safety-Intern-Kiewit-Industrial-District-CO-80002/1444048200/) | Lenexa, KS, US | $18 to $22/hour | 2026-12-22 | FY2026 H-1B LCAs (17) |
 | Baylor College of Medicine | [Intern/Aide - Part-time](https://jobs.bcm.edu/job/Houston-InternAide-Part-time-TX-77001/1460530900/) | Houston, TX | $14.44 to $15.38/hour | 2026-12-22 | FY2026 H-1B LCAs (130) |
 | KPMG | [Intern, Trade and Customs - JD / Charlotte Summer 2027](https://www.kpmguscareers.com/jobdetail/?jobId=140790) · Summer 2027 | Charlotte, NC |  | 2026-12-22 | no visa sponsorship |
 | George J. Igel & Co., Inc. | [Safety Intern](https://igelco.bamboohr.com/careers/112) | Columbus, Ohio, United States |  | 2026-12-21 |  |
@@ -60,17 +70,17 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Hudson Pacific Properties | [2027 NextGen Summer Internship - Leasing](https://jobs.ashbyhq.com/hudson-pacific-properties/c80693d7-d157-4eb8-8b18-afbb420d7002) · Summer | San Francisco, CA | $25/hour | 2026-12-19 |  |
 | Hudson Pacific Properties | [2027 NextGen Summer Internship - Innovation, Sustainability, and Social Impact](https://jobs.ashbyhq.com/hudson-pacific-properties/2b0158a6-30bc-4843-8b58-c10efc3ad0f5) · Summer | Los Angeles CA | $25/hour | 2026-12-19 |  |
 | Hudson Pacific Properties | [2027 NextGen Summer Internship - People and Culture](https://jobs.ashbyhq.com/hudson-pacific-properties/5eb39cf1-f3d5-42d0-bba0-492e212cc4c2) · Summer | Los Angeles CA | $25/hour | 2026-12-19 |  |
-| LS3P | [2027 Summer Intern - Architecture](https://www.ls3p.com/openpositions/?gh_jid=5210223007) · Summer 2027 | Greenville, South Carolina, United States |  | 2026-12-19 |  |
-| LS3P | [2027 Summer Intern - Architecture](https://www.ls3p.com/openpositions/?gh_jid=5320433007) · Summer 2027 | Columbia, South Carolina, United States |  | 2026-12-19 |  |
 | LS3P | [2027 Summer Intern - Architecture](https://www.ls3p.com/openpositions/?gh_jid=5209657007) · Summer 2027 | Myrtle Beach, South Carolina, United States |  | 2026-12-19 |  |
 | LS3P | [2027 Summer Intern - Architecture](https://www.ls3p.com/openpositions/?gh_jid=5320436007) · Summer 2027 | Jacksonville, Florida, United States |  | 2026-12-19 |  |
-| LS3P | [2027 Summer Intern - Architecture](https://www.ls3p.com/openpositions/?gh_jid=5198411007) · Summer 2027 | Wilmington, North Carolina, United States |  | 2026-12-19 |  |
-| LS3P | [2027 Summer Intern - Architecture](https://www.ls3p.com/openpositions/?gh_jid=5320420007) · Summer 2027 | Greensboro, North Carolina, United States |  | 2026-12-19 |  |
-| LS3P | [2027 Summer Intern - Architecture](https://www.ls3p.com/openpositions/?gh_jid=5210280007) · Summer 2027 | Charlotte, North Carolina, United States |  | 2026-12-19 |  |
-| LS3P | [2027 Summer Intern - Architecture](https://www.ls3p.com/openpositions/?gh_jid=5275286007) · Summer 2027 | Charleston, South Carolina, United States |  | 2026-12-19 |  |
+| LS3P | [2027 Summer Intern - Architecture](https://www.ls3p.com/openpositions/?gh_jid=5320433007) · Summer 2027 | Columbia, South Carolina, United States |  | 2026-12-19 |  |
+| LS3P | [2027 Summer Intern - Architecture](https://www.ls3p.com/openpositions/?gh_jid=5210223007) · Summer 2027 | Greenville, South Carolina, United States |  | 2026-12-19 |  |
 | LS3P | [2027 Summer Intern - Architecture](https://www.ls3p.com/openpositions/?gh_jid=5320432007) · Summer 2027 | Atlanta, Georgia, United States |  | 2026-12-19 |  |
 | LS3P | [2027 Summer Intern - Architecture](https://www.ls3p.com/openpositions/?gh_jid=5320573007) · Summer 2027 | Savannah, Georgia, United States |  | 2026-12-19 |  |
+| LS3P | [2027 Summer Intern - Architecture](https://www.ls3p.com/openpositions/?gh_jid=5275286007) · Summer 2027 | Charleston, South Carolina, United States |  | 2026-12-19 |  |
+| LS3P | [2027 Summer Intern - Architecture](https://www.ls3p.com/openpositions/?gh_jid=5198411007) · Summer 2027 | Wilmington, North Carolina, United States |  | 2026-12-19 |  |
+| LS3P | [2027 Summer Intern - Architecture](https://www.ls3p.com/openpositions/?gh_jid=5210280007) · Summer 2027 | Charlotte, North Carolina, United States |  | 2026-12-19 |  |
 | LS3P | [2027 Summer Intern - Architecture](https://www.ls3p.com/openpositions/?gh_jid=5320601007) · Summer 2027 | Raleigh, North Carolina, United States |  | 2026-12-19 |  |
+| LS3P | [2027 Summer Intern - Architecture](https://www.ls3p.com/openpositions/?gh_jid=5320420007) · Summer 2027 | Greensboro, North Carolina, United States |  | 2026-12-19 |  |
 | LS3P | [2027 Summer Intern - Interior Design](https://www.ls3p.com/openpositions/?gh_jid=5320581007) · Summer 2027 | Charleston, South Carolina, United States |  | 2026-12-19 |  |
 | M Booth | [Summer 2027 Intern, Consumer](https://job-boards.greenhouse.io/mbooth/jobs/8987690002) · Summer 2027 | New York, NY | $20/hour | 2026-12-19 |  |
 | M Booth | [Summer 2027 Intern, Influencer](https://job-boards.greenhouse.io/mbooth/jobs/8987708002) · Summer 2027 | New York, NY | $20/hour | 2026-12-19 |  |
@@ -184,8 +194,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Southern Poverty Law Center | [Intern, Justice, Equity, Diversity & Inclusion - JEDI (Summer 2027)](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8985982002) · Summer 2027 | Atlanta, GA; Jackson, MS; New Orleans, LA; Miami, FL; Montgomery, AL;  | $18.40/hour | 2026-12-15 |  |
 | Sabathani Community Center | [Intern: Energy Navigator](https://ats.rippling.com/scc/jobs/f29af7a7-f0aa-40ad-8ca8-66c9499a37ea) | Minneapolis, MN |  | 2026-12-15 |  |
 | Sabathani Community Center | [Intern: Resilience Hub and Emergency Preparedness](https://ats.rippling.com/scc/jobs/d3e35a39-f092-4df1-95a0-420d8afcbdba) | Minneapolis, MN |  | 2026-12-15 |  |
-| Internship Program at Reproductive Freedom for All | [Spring 2027 National Campus Organizing Intern (IA, NH, or SC)](https://job-boards.greenhouse.io/reprofreedomforallinternships/jobs/5306938007) · Spring 2027 | Iowa, New Hampshire, or South Carolina | $19.61/hour | 2026-12-15 |  |
-| Internship Program at Reproductive Freedom for All | [Spring 2027 National Campus Organizing Intern (WI)](https://job-boards.greenhouse.io/reprofreedomforallinternships/jobs/5306917007) · Spring 2027 | Wisconsin | $19.61/hour | 2026-12-15 |  |
 | New City Church | [New City Internship - Summer 2027](https://newcityus.bamboohr.com/careers/81) · Summer 2027 | Matthews, North Carolina, United States |  | 2026-12-15 |  |
 | Baylor College of Medicine | [Intern/Aide - Part-time](https://jobs.bcm.edu/job/Houston-InternAide-Part-time-TX-77001/1458483100/) | Houston, TX | $14 to $20/hour | 2026-12-15 | FY2026 H-1B LCAs (130) |
 | Siemens Energy | [Turbine Blades & Vanes US Intern - Summer 2027](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Turbine-Blades-Vanes-US-Intern-Summer-2027/309249) · Summer 2027 | Orlando, Florida, United States |  | 2026-12-15 | FY2026 H-1B LCAs (88) |
@@ -235,8 +243,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Attain Sports | [Sponsorship Activations Intern, Chesapeake Baysox](https://job-boards.greenhouse.io/attainsports/jobs/5505090008) | Bowie, MD |  | 2026-12-09 |  |
 | BGE, Inc | [WEST PALM BEACH, Land/Site Development, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5505713008) | 4440 PGA Blvd, Ste 104, Palm Beach Gardens, Florida 33410 |  | 2026-12-09 |  |
 | BGE Inc. Campus | [WEST PALM BEACH, Land/Site Development, Internship](https://job-boards.greenhouse.io/bgeinccampus/jobs/5505712008) | 4440 PGA Blvd, Ste 104, Palm Beach Gardens, Florida 33410 |  | 2026-12-09 |  |
-| BRPH | [Interior Design Intern](https://job-boards.greenhouse.io/brph/jobs/4540467009) | Atlanta, Georgia, United States |  | 2026-12-09 |  |
 | BRPH | [Interior Design Intern](https://job-boards.greenhouse.io/brph/jobs/4540440009) | Orlando, Florida, United States |  | 2026-12-09 |  |
+| BRPH | [Interior Design Intern](https://job-boards.greenhouse.io/brph/jobs/4540467009) | Atlanta, Georgia, United States |  | 2026-12-09 |  |
 | Create Music Group | [Studio Intern](https://ats.rippling.com/createmusicgroup/jobs/bb67a03f-7f12-44d1-8d46-e699afd74516) | Los Angeles, CA |  | 2026-12-09 | FY2026 H-1B LCAs (4) |
 | Electronic Imaging Materials, Inc. | [Work Instruction Intern](https://eiminc.bamboohr.com/careers/133) | Keene, New Hampshire, United States |  | 2026-12-09 |  |
 | JF Restaurants | [Externship (Culinary Institute of America Students)](https://job-boards.greenhouse.io/jfrestaurants/jobs/5503973008) | Southold, NY; New York, NY; Boston, MA; Orlando, FL |  | 2026-12-09 |  |
@@ -310,7 +318,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Calico | [Intern, Lysosomal Metabolism (BS)](https://www.calicolabs.com/careers/?gh_jid=8967950002) · Fall 2027 | South San Francisco, CA | $45 to $65/hour | 2026-12-02 |  |
 | Calico | [Intern, Proteomics (BS or MS)](https://www.calicolabs.com/careers/?gh_jid=8967952002) · Fall 2027 | South San Francisco, CA | $45 to $65/hour | 2026-12-02 |  |
 | Egis Group | [Intern, Transportation](https://jobs.smartrecruiters.com/EgisGroup/744000164561510-intern-transportation) · Spring 2029 | Indianapolis, IN, us |  | 2026-12-02 |  |
-| Kiewit | [Quality Intern Summer 2027](https://kiewitcareers.kiewit.com/job/Dallas-Quality-Intern-Summer-2027-TX-75201/1454779900/) · Summer 2027 | Abilene, TX, US | $15 to $23/hour | 2026-12-02 | FY2026 H-1B LCAs (17) |
+| Kiewit | [Quality Intern Summer 2027](https://kiewitcareers.kiewit.com/job/Dallas-Quality-Intern-Summer-2027-TX-75201/1454779900/) · Summer 2027 | Lenexa, KS, US | $15 to $23/hour | 2026-12-02 | FY2026 H-1B LCAs (17) |
 | LLNL | [Atmospheric, Earth & Energy Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017161656-atmospheric-earth-energy-undergraduate-intern-summer-2027) · Summer 2027 | Livermore, CA, us | $23.26 to $31.62/hour | 2026-12-02 | defense-linked, clearance |
 | LLNL | [Atmospheric, Earth, & Energy Graduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017161647-atmospheric-earth-energy-graduate-intern-summer-2027) · Summer 2027 | Livermore, CA, us |  | 2026-12-02 | defense-linked, clearance |
 | Morningstar | [Design Internship](https://morningstar.wd5.myworkdayjobs.com/morningstar/job/Chicago/Design-Internship_REQ-059440) | Chicago (hybrid) | $25/hour | 2026-12-02 |  |
@@ -324,7 +332,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Huntington Bank | [Capstone Partners - Summer Internship 2028](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Boston-MA/Capstone-Partners---Summer-Internship-2028_R0078049) · Summer 2028 | Boston, MA | $30/hour | 2026-12-01 | no visa sponsorship |
 | iHeartMedia | [Podcast Development Intern](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Podcast-Development-Intern_Req39732-3) | New York, NY (55th St) |  | 2026-12-01 |  |
 | iHeartMedia | [Podcast Production Intern](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Podcast-Production-Intern_Req39731) | New York, NY (55th St) |  | 2026-12-01 |  |
-| Kiewit | [Fire Sprinkler Design Intern - Continental](https://kiewitcareers.kiewit.com/Continental/job/Omaha-Fire-Sprinkler-Design-Intern-Continental-NE-68046/1436480700/) | Hanover, MD, US | $17 to $24/hour | 2026-12-01 | FY2026 H-1B LCAs (17) |
 | Microsoft | [Product Design: Internship Opportunities for University Students](https://apply.careers.microsoft.com/careers/job/1970393557004807) · Summer 2027 | Redmond, WA, US | $5,690 to $12,250/month | 2026-12-01 | FY2026 H-1B LCAs (6,067) |
 | Wayve | [Intern, MEGA](https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb) · Summer 2027 | Sunnyvale, California USA |  | 2026-12-01 |  |
 | Adobe | [2027 Intern – Experience Design](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804) | San Francisco | $30 to $36/hour | 2026-12-01 |  |
@@ -344,18 +351,12 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | NextEra Energy | [Technical Intern - Wind (2- Year Degree ONLY): Gray County - Montezuma, KS](https://jobs.nexteraenergy.com/job/Montezuma-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Gray-County-Montezuma%2C-KS-KS-67867/1454539500/) | Montezuma, KS, US |  | 2026-12-01 |  |
 | NextEra Energy | [Technical Intern - Wind (2- Year Degree ONLY): Pratt Wind - Pratt, KS](https://jobs.nexteraenergy.com/job/Pratt-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Pratt-Wind-Pratt%2C-KS-KS-67124/1454541000/) | Pratt, KS, US |  | 2026-12-01 |  |
 | NextEra Energy | [Technical Intern - Wind (2- Year Degree ONLY): Ninnescah - Cunningham, KS](https://jobs.nexteraenergy.com/job/Cunningham-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Ninnescah-Cunningham%2C-KS-KS-67035/1454544900/) | Cunningham, KS, US |  | 2026-12-01 |  |
-| NextEra Energy | [Technical Intern - Wind (2- Year Degree ONLY): Carousel - Burlington, CO](https://jobs.nexteraenergy.com/job/Burlington-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Carousel-Burlington%2C-CO-CO-80807/1454548100/) | Burlington, CO, US | $16.54 to $24.81/hour | 2026-12-01 |  |
-| NextEra Energy | [Technical Intern - Wind (2- Year Degree ONLY): Limon - Limon, CO](https://jobs.nexteraenergy.com/job/Limon-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Limon-Limon%2C-CO-CO-80828/1454549800/) | Limon, CO, US | $16.54 to $24.81/hour | 2026-12-01 |  |
-| NextEra Energy | [Technical Intern - Wind (2- Year Degree ONLY): Stateline - Touchet, WA](https://jobs.nexteraenergy.com/job/Touchet-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Stateline-Touchet%2C-WA-WA-99360/1454551800/) | Touchet, WA, US | $34,400 to $51,600 | 2026-12-01 |  |
 | NextEra Energy | [Technical Intern - Wind (2- Year Degree ONLY): High Winds - Birds Landing, CA](https://jobs.nexteraenergy.com/job/Birds-Landing-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-High-Winds-Birds-Landing%2C-CA-CA-94512/1454552800/) | Birds Landing, CA, US | $34,400 to $51,600 | 2026-12-01 |  |
-| NextEra Energy | [Technical Intern - Wind (2- Year Degree ONLY): Peetz - Peetz, CO](https://jobs.nexteraenergy.com/job/Peetz-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Peetz-Peetz%2C-CO-CO-80747/1454554000/) | Peetz, CO, US | $16.54 to $24.81/hour | 2026-12-01 |  |
 | NextEra Energy | [Technical Intern - Wind (2- Year Degree ONLY): Cedar Springs IV - Douglas, WY](https://jobs.nexteraenergy.com/job/Douglas-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Cedar-Springs-IV-Douglas%2C-WY-WY-82633/1454555200/) | Douglas, WY, US |  | 2026-12-01 |  |
 | NextEra Energy | [Technical Intern - Wind (2- Year Degree ONLY) - Inertia - Haskell, TX](https://jobs.nexteraenergy.com/job/Haskell-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Inertia-Haskell%2C-TX-TX-79521/1454557100/) | Haskell, TX, US |  | 2026-12-01 |  |
 | NextEra Energy | [Technical Intern - Wind (2- Year Degree ONLY): Lacy Creek - Sterling City, TX](https://jobs.nexteraenergy.com/job/Garden-City-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Lacy-Creek-Sterling-City%2C-TX-TX-79739/1454558400/) | Garden City, TX, US |  | 2026-12-01 |  |
 | NextEra Energy | [Technical Intern - Wind (2- Year Degree ONLY): Hubbard - Mt. Calm, TX](https://jobs.nexteraenergy.com/job/Mt-Calm-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Hubbard-Mt_-Calm%2C-TX-TX-76673/1454559900/) | Mt Calm, TX, US |  | 2026-12-01 |  |
-| NextEra Energy | [Technical Intern - Wind (2- Year Degree ONLY): Majestic - Panhandle, TX](https://jobs.nexteraenergy.com/job/Panhandle-Technical-Intern-Wind-%282-Year-Degree-ONLY%29-Majestic-Panhandle%2C-TX-TX-79068/1454565100/) | Panhandle, TX, US |  | 2026-12-01 |  |
 | Panasonic North America | [Facilities Intern](https://careers.na.panasonic.com/careers-home/jobs/51292) | De Soto, Kansas |  | 2026-12-01 | no visa sponsorship |
-| SAP IT Business Systeme | [SAP iXp Intern - Customer Advisory](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164372580-sap-ixp-intern-customer-advisory) | New York, NY, us |  | 2026-12-01 |  |
 | Sharp HealthCare | [Sterile Processing Tech Intern - Sharp Tri-City - Evening Shift - Full Time](https://sharp.wd1.myworkdayjobs.com/External/job/STCMC-Tri-City-MedicalCenter-Main-Campus---4002-Vista-Way/Sterile-Processing-Tech-Intern---Sharp-Tri-City---Evening-Shift---Full-Time_JR212311-1) | STCMC Tri-City Medical Center Main Campus - 4002 Vista Way | $25 to $30.33/hour | 2026-12-01 | FY2026 H-1B LCAs (1) |
 | The Commons Church | [The Commons Youth Intern](https://thecommonschurch.bamboohr.com/careers/89) | Okemos, Michigan, United States |  | 2026-12-01 |  |
 | Woolpert | [Survey Internship (Summer 2027)](https://job-boards.greenhouse.io/woolpert/jobs/4426161009) · Summer 2027 | Boston, MA | $23 to $27/hour | 2026-12-01 | no visa sponsorship |
@@ -399,7 +400,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Blizzard Entertainment | [Blizzard 2027 Summer Internships - Tech Art](https://careers.blizzard.com/global/en/job/R028383) · Summer 2027 | Irvine, California, United States of America | $20 to $50/hour | 2026-11-25 | FY2026 H-1B LCAs (46) |
 | Blizzard Entertainment | [Blizzard 2027 Summer Internships - Environment Art](https://careers.blizzard.com/global/en/job/R028381) · Summer 2027 | Irvine, California, United States of America | $20 to $50/hour | 2026-11-25 | FY2026 H-1B LCAs (46) |
 | Expedia Group | [Applied Science Intern - PhD - 2027 - Austin, San Jose, Seattle](https://expedia.wd108.myworkdayjobs.com/search/job/Austin-Domain-11---HomeAway/Applied-Science-Intern---PhD---2027---Austin--San-Jose--Seattle_R-110382-1) | Austin Domain 11 - HomeAway | $56 to $61/hour | 2026-11-25 |  |
-| Golden Hippo | [eCommerce Amazon Intern - Spring 2027](https://www.golden-careers.com/jobs/4757504005?gh_jid=4757504005) · Spring 2027 | Remote | $18 to $20/hour | 2026-11-25 |  |
 | KLA | [Service Support Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Phoenix-AZ/Service-Support-Intern_2643372-1) | Phoenix, AZ |  | 2026-11-25 |  |
 | KLA | [Field Service Internship](https://kla.wd1.myworkdayjobs.com/Search/job/Chandler-AZ/Field-Service-Internship_2643395-1) | Chandler, AZ | $20.80 to $27.20/hour | 2026-11-25 |  |
 | LCRA | [Occupational Safety Intern](https://careers.lcra.org/careers-home/jobs/4474) | Austin, Texas |  | 2026-11-25 |  |
@@ -452,7 +452,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Etched | [SI/PI Intern](https://jobs.ashbyhq.com/Etched/45639738-0414-43e2-a5e7-b4acc928d62d) · Summer 2027 | San Jose |  | 2026-11-21 |  |
 | Unbound Now | [Survivor Advocacy Internship](https://unboundnow.bamboohr.com/careers/129) | New Orleans, Louisiana, United States |  | 2026-11-21 |  |
 | Consigli Construction | [Estimating Intern (Summer 2027)](https://apply.workable.com/j/BCB1DC2F6D) · Summer 2027 | Washington, District of Columbia, United States | $24 to $29/hour | 2026-11-21 |  |
-| Golden Hippo | [Conversion Rate Optimization Intern](https://www.golden-careers.com/jobs/4756280005?gh_jid=4756280005) | Remote | $18 to $20/hour | 2026-11-21 |  |
 | iCapital | [Enterprise Initiatives and Governance - Summer 2027 Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8938000002) · Summer 2027 | New York, New York, United States |  | 2026-11-21 |  |
 | LLNL | [Government Funded Student Intern (WDTS) - Spring 2027](https://jobs.smartrecruiters.com/LLNL/3743990017013616-government-funded-student-intern-wdts-spring-2027) · Spring 2027 | Livermore, CA, us (hybrid) | $17.75/hour | 2026-11-21 | defense-linked, clearance |
 | Lucid Motors | [Intern, Exterior Design, Summer 2027](https://lucidmotors.com/careers/search/5290848007?gh_jid=5290848007) · Summer 2027 | Newark, CA | $35 to $51/hour | 2026-11-21 |  |
@@ -756,3 +755,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Crested Butte FBF Resources, LLC | [Externship-Culinary](https://fm.bamboohr.com/careers/50) | Crested Butte, Colorado, United States |  | 2026-11-05 |  |
 | Community for New Direction | [CND Intern](https://cndcolumbus.bamboohr.com/careers/120) | Columbus, Ohio, United States |  | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | ESS | [E&S Intern](https://essustainability.bamboohr.com/careers/51) | Remote |  | 2026-11-05 |  |
+| 4th Second | [Youth Empowerment Intern](https://4thsecond.bamboohr.com/careers/33) | Vallejo, California, United States |  | 2026-11-05 |  |

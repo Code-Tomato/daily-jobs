@@ -1,6 +1,6 @@
 # International students and practical training: Software engineering
 
-22 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
+21 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -8,7 +8,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 |---|---|---|---|---|---|
 | Hypercubic | [Founding Software Engineer (Backend) - Intern](https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f) | San Francisco |  | 2026-12-10 | conditional OPT, can support H1B transfers and OPT, no visa sponsorship |
 | Exa | [Software Engineer, Internal Platform](https://jobs.ashbyhq.com/exa/eb9377c8-d553-4cc1-9964-a96e36012c30) | San Francisco, California |  | 2026-12-08 | conditional OPT / STEM OPT, visa sponsorship possible, happy to sponsor international candidates (e.g., STEM OPT, OPT) |
-| Medstation | [IT Support Assistant — Clinic Systems & Operations](https://ats.rippling.com/brazilian-clinic/jobs/f95a9ad7-8f65-44ca-9fde-a67327123c52) | Pompano Beach, FL |  | 2026-11-30 | welcomes CPT / OPT |
 | Hyphenate | [Software Engineer, Early Career](https://jobs.ashbyhq.com/hyphenate/67d0c7d0-fddb-4b8d-aed8-0647337a988e) | New York City |  | 2026-11-30 | welcomes OPT |
 | DensityAI | [Member of Technical Staff, Software](https://job-boards.greenhouse.io/densityai/jobs/4371933009) | Mountain View, CA | $250,000 to $320,000 | 2026-11-25 | welcomes OPT / STEM OPT |
 | Illumio | [AI-Based Scale & Performance Test Automation Intern](https://jobs.ashbyhq.com/illumio/78a9e57d-c213-405b-9cf3-6e68109a4ce7) | Sunnyvale, California - HQ |  | 2026-11-24 | conditional CPT / OPT, FY2026 H-1B LCAs (42), including eligible F-1 students who obtain appropriate CPT or OPT authorization, may be considered, no visa sponsorship |
@@ -18,7 +17,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Creatify Lab Inc | [Software Engineer Intern](https://jobs.ashbyhq.com/creatify/75a1f1ad-13d2-4513-952c-71b6dfcaa84f) | Mountain View |  | 2026-11-04 | welcomes CPT / OPT |
 | Exa | [Software Engineer, Security](https://jobs.ashbyhq.com/exa/c4081592-fa8c-4fed-9041-70c62feee157) | San Francisco, California |  | 2026-10-30 | conditional OPT / STEM OPT, visa sponsorship possible, happy to sponsor international candidates (e.g., STEM OPT, OPT) |
 | Exa | [Software Engineer, Knowledge Engine – Query](https://jobs.ashbyhq.com/exa/d785f622-9b1c-4e27-9cb6-686546028576) | San Francisco, California |  | 2026-10-23 | conditional OPT / STEM OPT, visa sponsorship possible, happy to sponsor international candidates (e.g., STEM OPT, OPT) |
-| DoorDash | [Software Engineer, Intern - Labs (Summer 2027)](https://job-boards.greenhouse.io/doordashusa/jobs/8263774) · Summer 2027 | San Francisco, CA; Sunnyvale, CA | $107,400 to $158,000 | 2026-10-20 | conditional CPT, F-1 students are eligible if they are using Curricular Practical Training |
+| DoorDash | [Software Engineer, Intern - Labs (Summer 2027)](https://job-boards.greenhouse.io/doordashusa/jobs/8263774) · Summer 2027 | San Francisco, CA | $107,400 to $158,000 | 2026-10-20 | conditional CPT, F-1 students are eligible if they are using Curricular Practical Training |
 | DoorDash | [Software Engineer, Intern (Summer 2027) - US](https://job-boards.greenhouse.io/doordashusa/jobs/8171041) · Summer 2027 | New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seatt | $107,400 to $158,000 | 2026-10-20 | conditional CPT, F-1 students are eligible if they are using Curricular Practical Training |
 | Exa | [Software Engineer, Intern](https://jobs.ashbyhq.com/exa/a9e01521-66f1-481b-89da-ec01d4620f16) | San Francisco, California |  | 2026-10-20 | conditional OPT / STEM OPT, visa sponsorship possible, happy to sponsor international candidates (e.g., STEM OPT, OPT) |
 | Exa | [Forward Deployed Engineer, NYC](https://jobs.ashbyhq.com/exa/c542d672-691c-46c1-9741-856d66f2c2ea) | New York City |  | 2026-10-20 | conditional OPT / STEM OPT, visa sponsorship possible, happy to sponsor international candidates (e.g., STEM OPT, OPT) |

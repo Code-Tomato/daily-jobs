@@ -1,11 +1,19 @@
 # New grad and entry level: Science and research
 
-783 open, newest first (by the date the scraper first saw them), updated 2026-12-23. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+783 open, newest first (by the date the scraper first saw them), updated 2026-12-24. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Cedars-Sinai | [Clinical Research Coordinator I - Guerin Children's - Pediatric Neurology - Full-Time, On-Site, Days](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23101) | Los Angeles, CA, United States |  | 2026-12-24 |  |
+| Eurofins | [Laboratory Analyst I, Eurofins Environment Testing - Lima, OH](https://jobs.smartrecruiters.com/Eurofins/744000168839699-laboratory-analyst-i-eurofins-environment-testing-lima-oh) | Lima, OH, us | $20 to $22/hour | 2026-12-24 |  |
+| Eurofins | [Lab Tech/ CLS I, II, III](https://jobs.smartrecruiters.com/Eurofins/744000168803539-lab-tech-cls-i-ii-iii) | Lenexa, KS, us |  | 2026-12-24 |  |
+| Eurofins | [Laboratory Analyst (PLM) - Eurofins Built Environment Testing East - Fort Lauderdale, FL](https://jobs.smartrecruiters.com/Eurofins/744000168781989-laboratory-analyst-plm-eurofins-built-environment-testing-east-fort-lauderdale-fl) | Fort Lauderdale, FL, us | $23 to $30/hour | 2026-12-24 |  |
+| MD Anderson | [Medical Laboratory Scientist - Blood Bank - Evenings](https://jobs.mdanderson.org/search/jobdetails/medical-laboratory-scientist---blood-bank---evenings/1a3aa557-c264-4c06-8adf-f17d8d7d6866) | Houston, Texas, US |  | 2026-12-24 |  |
+| Molten Industries | [Research Associate - Acid Purification](https://jobs.lever.co/moltenindustries/0e4308c7-27be-4f38-8dd3-bbdff0a76a86) | Oakland, California | $85,000 to $115,000 | 2026-12-24 |  |
+| MD Anderson | [Medical Laboratory Scientist - Microbiology - Tues - Sat - Nights](https://jobs.mdanderson.org/search/jobdetails/medical-laboratory-scientist---microbiology---tues---sat---nights/8cee21f6-36f4-4024-82a9-ab7b0ee8695d) | Houston, Texas, US |  | 2026-12-24 |  |
+| MD Anderson | [Graduate Student - Systems Biology](https://jobs.mdanderson.org/search/jobdetails/graduate-student---systems-biology/62ec165f-9a77-401b-aed5-8f1f1e93427e) | Houston, Texas, US |  | 2026-12-24 |  |
 | Rady Children's Health San Diego | [Clinical Laboratory Scientist, Microbiology (Part Time, Nights, Non Benefitted)](https://jobs.rchsd.org/job/orange/clinical-laboratory-scientist-microbiology-part-time-nights-non-benefitted/1717/104966132624) | Orange, CA | $50.40 to $83.16/hour | 2026-12-23 |  |
 | Rady Children's Health San Diego | [Lab Assistant/Phlebotomist (Part Time, Evenings)](https://jobs.rchsd.org/job/orange/lab-assistant-phlebotomist-part-time-evenings/1717/104966133008) | Orange, CA | $23 to $36.28/hour | 2026-12-23 |  |
 | Scripps Research | [RESEARCH TECHNICIAN - Badran Lab](https://recruiting2.ultipro.com/SCR1003TSRI/JobBoard/98759e7d-7ede-4c0b-ac7b-2c6293c7b522/OpportunityDetail?opportunityId=ddb2eb4a-a598-48bc-8147-0f1d45fc4549) | San Diego, CA, USA | $18.67 to $24/hour | 2026-12-23 |  |
@@ -44,7 +52,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AbbVie | [Associate Scientist I, Biologics Drug Product Development](https://jobs.smartrecruiters.com/AbbVie/3743990017533496-associate-scientist-i-biologics-drug-product-development) | South San Francisco, CA, us |  | 2026-12-19 | FY2026 H-1B LCAs (178) |
 | Baylor Scott & White Health | [Lab Tech II](https://jobs.bswhealth.com/us/en/job/26022683) | Irving, Texas, United States |  | 2026-12-19 | FY2026 H-1B LCAs (13) |
 | Baylor Scott & White Health | [Lab Tech II](https://jobs.bswhealth.com/us/en/job/26022684) | Irving, Texas, United States |  | 2026-12-19 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Lab Tech 2](https://jobs.bswhealth.com/us/en/job/26022847) | Waco, Texas, United States |  | 2026-12-19 | FY2026 H-1B LCAs (13) |
 | Eurofins | [Scientist I](https://jobs.smartrecruiters.com/Eurofins/744000167969274-scientist-i) | Lancaster, PA, us |  | 2026-12-19 |  |
 | Eurofins | [Scientist – Global Reference Standards](https://jobs.smartrecruiters.com/Eurofins/744000167950350-scientist-global-reference-standards) | Santa Monica, CA, us |  | 2026-12-19 |  |
 | Eurofins | [Laboratory Technician I](https://jobs.smartrecruiters.com/Eurofins/744000167900180-laboratory-technician-i) | Des Moines, IA, us |  | 2026-12-19 |  |
@@ -77,7 +84,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | PitchBook Data | [Primary Research Associate](https://job-boards.greenhouse.io/pitchbookdata/jobs/4732144006) | New York, New York, United States |  | 2026-12-17 | FY2026 H-1B LCAs (12), no visa sponsorship |
 | PitchBook Data | [Primary Research Associate, Spanish Speaking](https://job-boards.greenhouse.io/pitchbookdata/jobs/4732912006) | New York, New York, United States |  | 2026-12-17 | FY2026 H-1B LCAs (12), no visa sponsorship |
 | Pplm | [Laboratory Testing Personnel (Medical Lab Technologist)](https://jobs.lever.co/pplm/96f7fd18-aad2-4ac0-bfa9-c9f0c883f68b) | Boston, MA |  | 2026-12-17 |  |
-| Goldman Sachs | [Asset & Wealth Management, Investment Strategy Group, SQAA Research Associate, New York](https://higher.gs.com/roles/185943) | New York, NY, United States | $95,000 to $160,000 | 2026-12-17 |  |
 | Lila Sciences | [Scientist I, Translational Biology](https://job-boards.greenhouse.io/lilasciences/jobs/4548721009) | Cambridge, MA USA | $108,000 to $144,000 | 2026-12-16 | FY2026 H-1B LCAs (46) |
 | Revolution Medicines | [Scientist I, Process Chemistry](https://www.revmed.com/careers-list/?gh_jid=8234616003) | Redwood City, California, United States | $119,000 to $149,000 | 2026-12-16 | FY2026 H-1B LCAs (31) |
 | AbbVie | [Scientist I](https://jobs.smartrecruiters.com/AbbVie/3743990017459316-scientist-i) | North Chicago, IL, us |  | 2026-12-16 | FY2026 H-1B LCAs (178) |
@@ -93,7 +99,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Houston Methodist | [Clinical Research Nurse - Transplant Center](https://houstonmethodist.wd12.myworkdayjobs.com/GTI/job/HM-Texas-Medical-Center---Research-Institute/Clinical-Research-Nurse---Transplant-Center_JR-19680) | HM Texas Medical Center - Research Institute |  | 2026-12-16 |  |
 | ProBio | [Associate Scientist, Upstream Process Development](https://job-boards.greenhouse.io/probio/jobs/5327986007) | Pennington, New Jersey, United States | $60,000 to $80,000 | 2026-12-16 | FY2026 H-1B LCAs (3) |
 | Texas Health Resources | [Endoscopic Retrograde Cholangiopancreatography Technician (ERCP) - Endo/GI Lab](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013107&lang=en) | Plano |  | 2026-12-16 | FY2026 H-1B LCAs (6) |
-| UnitedHealth Group | [Cardiology Lab Vascular Ultrasound Tech Vein Clinic - Kelsey Seybold - Northwest Campus](https://careers.unitedhealthgroup.com/job/houston/cardiology-lab-vascular-ultrasound-tech-vein-clinic-kelsey-seybold-northwest-campus/34088/102047440640) | Houston, Texas | $29 to $52/hour | 2026-12-16 |  |
 | UTRGV | [Graduate Research Assistant](https://careers.utrgv.edu/postings/53405) | Edinburg, Texas |  | 2026-12-16 |  |
 | UTRGV | [Graduate Research Assistant - Railway Safety Center](https://careers.utrgv.edu/postings/53404) | Edinburg, Texas |  | 2026-12-16 |  |
 | UTRGV | [Graduate Research Assistant(MA Program)](https://careers.utrgv.edu/postings/53406) | Edinburg, Texas |  | 2026-12-16 |  |
@@ -145,7 +150,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | KIPP | [High School Chemistry Teacher](https://jobs.smartrecruiters.com/KIPP/744000166743529-high-school-chemistry-teacher) | Columbus, OH, us |  | 2026-12-12 |  |
 | LyondellBasell | [Laboratory Technician](https://careers.lyondellbasell.com/job/Evansville-Laboratory-Technician-IN-47711/1458007200/) | Evansville, IN, US | $23.06/hour | 2026-12-12 |  |
 | UCLA | [Lab Assistant 2](https://jobs.ucla.edu/careers-home/jobs/14893) | Los Angeles, California |  | 2026-12-12 |  |
-| UnitedHealth Group | [Laboratory Administrative Coordinator- Acton Medical Associates](https://careers.unitedhealthgroup.com/job/acton/laboratory-administrative-coordinator-acton-medical-associates/34088/104482210928) | Acton, Massachusetts | $16 to $29/hour | 2026-12-12 |  |
 | UT Southwestern | [Clinical Research Coordinator I, Pulmonary Sleep Medicine](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=993418&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-12-12 |  |
 | Eurofins | [Scientist I (GCMS) - Environment Testing](https://jobs.smartrecruiters.com/Eurofins/744000166550969-scientist-i-gcms-environment-testing) | South Bend, IN, us | $20.15 to $27/hour | 2026-12-11 |  |
 | BPS Bioscience | [Research Associate I/ Protein Science](https://bpsbioscience.bamboohr.com/careers/145) | San Diego, California, United States |  | 2026-12-11 |  |
@@ -250,7 +254,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | UT Southwestern | [Clinical Research Coordinator I, Internal Medicine](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=989018&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-12-02 |  |
 | Harvard University | [Research Assistant II Non-Lab](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017147046-research-assistant-ii-non-lab) | Cambridge, MA, us | $33/hour | 2026-12-01 | FY2026 H-1B LCAs (153), no visa sponsorship |
 | IQVIA | [Clinical Research Coordinator - Boulder, CO](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Boulder-CO/Clinical-Research-Coordinator---Boulder--CO_R1571524) | Boulder, CO |  | 2026-12-01 | no visa sponsorship |
-| Baylor Scott & White Health | [Lab Tech 1 (Float)](https://jobs.bswhealth.com/us/en/job/26020945) | Round Rock, Texas, United States |  | 2026-12-01 | FY2026 H-1B LCAs (13) |
 | Eurofins | [Associate Formulations Scientist](https://jobs.smartrecruiters.com/Eurofins/744000164389187-associate-formulations-scientist) | San Diego, CA, us | $52,000 to $56,000 | 2026-12-01 |  |
 | IQVIA | [Clinical Research Associate 2, IQVIA](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Durham-North-Carolina-United-States-of-America/Clinical-Research-Associate-2--IQVIA_R1570550) | Durham, North Carolina, United States of America | $74,500 to $197,500 | 2026-12-01 |  |
 | IQVIA | [Clinical Research Associate 2, IQVIA](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Durham-North-Carolina-United-States-of-America/Clinical-Research-Associate-2--IQVIA_R1570541) | Durham, North Carolina, United States of America | $74,500 to $197,500 | 2026-12-01 |  |
@@ -259,7 +262,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Northwestern Memorial Healthcare | [Special Procedures Tech-Cath Lab Part-Time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164377889-special-procedures-tech-cath-lab-part-time-days) | DeKalb, IL, us |  | 2026-12-01 | FY2026 H-1B LCAs (69) |
 | Seneca Holdings | [Microbiologist IV (Molecular Virologist)](https://senecaholdings.com/jobs/?gh_jid=4759132005) | Atlanta, GA |  | 2026-12-01 | US citizens/persons only |
 | UT Southwestern | [Clinical Research Coordinator I](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=978619&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-12-01 |  |
-| Alcanza Clinical Research | [Clinical Research Coordinator](https://alcanzaclinical.pinpointhq.com/en/postings/a9029876-c803-48fd-8623-ed6e99817d51) | Woodstock, Georgia |  | 2026-12-01 | FY2026 H-1B LCAs (1) |
 | Terrestrial Bio | [QC Analyst / Research Associate, Chromatography Focus](https://jobs.ashbyhq.com/terrestrialbio/c6a2e0c0-1049-4151-a1e2-aba86c2e26b9) | Woburn, MA | $60,000 to $75,000 | 2026-11-30 | FY2026 H-1B LCAs (2) |
 | Syenex, Inc. | [Research Associate](https://ats.rippling.com/syenex/jobs/b427255e-9f9e-4fb2-8354-cf60474fe7b4) | Evanston, IL |  | 2026-11-30 |  |
 | SGS | [Laboratory Technician, Jr](https://jobs.smartrecruiters.com/SGS/744000163921768-laboratory-technician-jr) | Point of Rocks, Wyoming, us |  | 2026-11-27 |  |
@@ -325,7 +327,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | GenScript | [Research Associate, LNP](https://job-boards.greenhouse.io/genscript/jobs/5300904007) | Seattle, Washington, United States |  | 2026-11-19 |  |
 | Millennium Health | [Clinical Laboratory Scientist](https://apply.workable.com/j/2898260D53) | San Diego, California, United States | $108,000 | 2026-11-19 | FY2026 H-1B LCAs (1) |
 | ProBio | [Scientist I, Analytical Operations](https://job-boards.greenhouse.io/probio/jobs/5300586007) | Pennington, New Jersey, United States | $70,000 to $83,000 | 2026-11-19 | FY2026 H-1B LCAs (3) |
-| Revolution Medicines | [Scientist I, Biophysics, Mechanism of Action](https://www.revmed.com/careers-list/?gh_jid=8208777003) | Redwood City, California, United States | $119,000 to $149,000 | 2026-11-19 | FY2026 H-1B LCAs (31) |
 | SGS | [Extractable and Leachable Chemist I](https://jobs.smartrecruiters.com/SGS/744000162407449-extractable-and-leachable-chemist-i) | Fairfield, NJ, us | $24 to $30/hour | 2026-11-19 |  |
 | SGS | [Microbiologist I](https://jobs.smartrecruiters.com/SGS/744000162406879-microbiologist-i) | Fairfield, NJ, us | $23 to $25/hour | 2026-11-19 |  |
 | Umoja Biopharma | [Analyst I, Quality Control Microbiology (Contract)](https://www.umoja-biopharma.com/careers/jobs/?gh_jid=6250860004) | Louisville, Colorado, United States | $26.92 to $33.17/hour | 2026-11-19 |  |
@@ -588,7 +589,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Accredited Labs | [Calibration Technician - Lab (ATSNUC)](https://job-boards.greenhouse.io/accreditedlabs/jobs/4377159009) | Manitowoc, WI |  | 2026-11-04 |  |
 | SGS | [Lab Technician I - Full-Time Seasonal Opportunity!](https://jobs.smartrecruiters.com/SGS/744000144575440-lab-technician-i-full-time-seasonal-opportunity-) | City of Industry, CA, us | $20 to $22/hour | 2026-11-04 |  |
 | SGS | [Chemist](https://jobs.smartrecruiters.com/SGS/744000144334279-chemist) | Deer Park, TX, us |  | 2026-11-04 |  |
-| Delart | [Lab Operations Technician](https://boards.greenhouse.io/delartech/jobs/4724638005?gh_jid=4724638005) | Redmond, WA, US; Redmond, WA, USA | $55,000 to $75,000 | 2026-11-04 |  |
 | BGC Engineering | [Junior Engineers & Geoscientists - All US Locations](https://bgcengineering.bamboohr.com/careers/515) | Golden, Colorado, United States | $70,000 to $85,000 | 2026-11-04 |  |
 | SGS | [Lab Technician I - PFAS](https://jobs.smartrecruiters.com/SGS/744000137955379-lab-technician-i-pfas) | South Brunswick Township, NJ, us | $20/hour | 2026-11-04 |  |
 | A-TEK Inc. | [Associate Scientist I Phoenix](https://job-boards.greenhouse.io/atek/jobs/5287732008) | Phoenix, Arizona, United States |  | 2026-11-04 | US citizens/persons only |
@@ -665,6 +665,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Danaher | [Analytical Chemist I](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Golden-Colorado-United-States/Analytical-Chemist-I_R1320514) | Golden, Colorado, United States | $63,000 to $80,000 | 2026-10-23 | FY2026 H-1B LCAs (1) |
 | Danaher | [Development Scientist I](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Chaska-Minnesota-United-States/Development-Scientist-I_R1318267-1) | Chaska, Minnesota, United States | $32 to $34.25/hour | 2026-10-21 | FY2026 H-1B LCAs (1) |
 | Thermo Fisher Scientific | [Scientist I, Research & Development](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Florence-South-Carolina-USA/Scientist-I--Research---Development_R-01371184) | Florence, South Carolina, USA |  | 2026-10-21 |  |
+| Baylor Scott & White Health | [GI Lab Health Unit Coord 8 Hour Days](https://jobs.bswhealth.com/us/en/job/26018272) | Dallas, Texas, United States |  | 2026-10-20 | FY2026 H-1B LCAs (13) |
 | Cedars-Sinai | [Heart Institute - Clinical Research Data Specialist I, Susan Cheng Team](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16178) | Los Angeles, CA, United States |  | 2026-10-20 |  |
 | UT Southwestern | [Clinical Research Coordinator I, Pediatric Emergency Medicine](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=976149&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-10-20 |  |
 | Texas Health Resources | [Endoscopic Retrograde Cholangiopancreatography Technician (ERCP) - Endo/GI Lab (PRN/Days)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=25008529&lang=en) | Plano |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
@@ -704,7 +705,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | University of Texas at Austin | [GNSS Digital Signal Processing Research Associate](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/PICKLE-RESEARCH-CAMPUS/GNSS-Digital-Signal-Processing-Research-Associate_R_00048510) | PICKLE RESEARCH CAMPUS |  | 2026-10-20 |  |
 | Baylor Scott & White Health | [Lab Tech 2 PRN](https://jobs.bswhealth.com/us/en/job/26016825) | Irving, Texas, United States |  | 2026-10-20 | FY2026 H-1B LCAs (13) |
 | KLA | [Quality Chemical Engineer](https://kla.wd1.myworkdayjobs.com/Search/job/Totowa-NJ/Quality-Chemical-Engineer_2640470) | Totowa, NJ | $60,400 to $88,600 | 2026-10-20 |  |
-| Baylor Scott & White Health | [Lab Tech 2](https://jobs.bswhealth.com/us/en/job/26015862) | Plano, Texas, United States |  | 2026-10-20 | FY2026 H-1B LCAs (13) |
 | Baylor Scott & White Health | [Lab Tech 2-Pathology-Molecular](https://jobs.bswhealth.com/us/en/job/26018509) | Temple, Texas, United States |  | 2026-10-20 | FY2026 H-1B LCAs (13) |
 | Baylor Scott & White Health | [Lab Tech 2](https://jobs.bswhealth.com/us/en/job/26015863) | Plano, Texas, United States |  | 2026-10-20 | FY2026 H-1B LCAs (13) |
 | Texas Health Resources | [Registered Nurse (RN)—Cardiac Cath Lab—Full Time Days](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26006525&lang=en) | Dallas |  | 2026-10-20 | FY2026 H-1B LCAs (6) |

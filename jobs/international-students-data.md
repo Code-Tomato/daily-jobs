@@ -1,11 +1,12 @@
 # International students and practical training: Data, ML and AI
 
-21 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
+21 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Realm Labs | [Machine Learning Research Intern (Spring/Summer 2027)](https://jobs.gem.com/realm-labs/am9icG9zdDpf8tte609FMhrhKi1PAioc) · Summer 2027 | Sunnyvale, CA |  | 2026-12-24 | conditional CPT, FY2026 H-1B LCAs (2), able to obtain CPT (Curricular Practical Training) approval |
 | Farm Credit Bank of Texas | [Data Engineer Intern - Cloud Data Platform, ML & AI](https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009) | Austin, TX |  | 2026-12-16 | conditional OPT, FY2026 H-1B LCAs (12), eligible to work in the U.S. under Optional Practical Training |
 | Akuna Capital | [Quantitative Development & Strategy Intern, Summer 2027](https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481) · Summer 2027 | Chicago, IL | $150,000 | 2026-12-12 | conditional CPT / OPT, FY2026 H-1B LCAs (35), including F-1 students using CPT, OPT or STEM |
 | Bayesian Health, Inc. | [Data Science Intern](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269) · Summer 2027 | Remote | $30/hour | 2026-12-10 | conditional CPT / OPT, including through CPT or OPT, no visa sponsorship |
@@ -24,6 +25,5 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Goaly | [AI Research Scientist - Early Career (PHD/MS)](https://jobs.ashbyhq.com/goaly/ffc80152-df35-45d6-8c2c-36ea8b67eb37) | Palo Alto, CA, USA |  | 2026-11-04 | welcomes CPT / OPT, visa sponsorship possible |
 | DensityAI | [AI Core DV Engineer](https://job-boards.greenhouse.io/densityai/jobs/4264629009) | Mountain View, CA; Austin, TX | $180,000 to $275,000 | 2026-11-04 | welcomes OPT / STEM OPT |
 | PDT Partners | [Summer 2027 Quantitative Research Intern - PhD/Postdoctoral](https://job-boards.greenhouse.io/pdtpartners/jobs/8263031) · Summer 2027 | New York, NY |  | 2026-10-20 | conditional CPT / OPT / international students, international students authorized to work under CPT or OPT |
-| Akuna Capital | [Junior Quantitative Researcher](https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541) | Chicago, IL | $150,000 | 2026-10-20 | conditional OPT, FY2026 H-1B LCAs (35), including F-1 students using OPT or STEM |
 | Jump Trading | [Campus Data Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8002998) | Chicago | $250,000 | 2026-10-20 | welcomes CPT / OPT / international students |
 | Exa | [Research, Evals](https://jobs.ashbyhq.com/exa/9c45a74e-d507-482a-bc0e-da2f464c9767) | San Francisco, California |  | 2026-10-20 | conditional OPT / STEM OPT, visa sponsorship possible, happy to sponsor international candidates (e.g., STEM OPT, OPT) |

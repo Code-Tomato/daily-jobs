@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: Education
 
-63 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
+63 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Texas Health Resources | [Admissions Specialist I](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013621&lang=en) | Fort Worth |  | 2026-12-24 | FY2026 H-1B LCAs (6) |
 | Texas Health Resources | [Admissions Specialist PRN – Admitting ER](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013154&lang=en) | Plano |  | 2026-12-23 | FY2026 H-1B LCAs (6) |
 | Texas Health Resources | [Admissions Specialist I - PRN - Nights](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26010164&lang=en) | Arlington |  | 2026-12-22 | FY2026 H-1B LCAs (6) |
 | Texas Health Resources | [Admissions Specialist PRN – Admitting ER](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013227&lang=en) | Frisco |  | 2026-12-18 | FY2026 H-1B LCAs (6) |
@@ -37,7 +38,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [LIVE Campaign, Education, & GTM Project Intern (TikTok LIVE-AMS) - 2027 Start](https://lifeattiktok.com/search/7706578355895388421) | Los Angeles, California, United States of America |  | 2026-11-19 | FY2026 H-1B LCAs (409) |
 | AHRC NYC | [Maintenance Worker (School) - Queens](https://jobs.smartrecruiters.com/AHRCNYC1/744000162095349-maintenance-worker-school-queens) | Queens, New York, us | $39,500 | 2026-11-18 | FY2026 H-1B LCAs (12) |
 | Covista | [FNP Capstone Practicum/Intensive - Part-time Faculty](https://jobs.smartrecruiters.com/Covista/744000161835039-fnp-capstone-practicum-intensive-part-time-faculty) | Remote, REMOTE, us |  | 2026-11-17 | FY2026 H-1B LCAs (8) |
-| Baylor Scott & White Health | [Certified Diabetes Educator I - RD](https://jobs.bswhealth.com/us/en/job/26020011) | Remote, United States |  | 2026-11-14 | FY2026 H-1B LCAs (13) |
 | Texas Children's Hospital | [Childbirth Parenting Educator - PER DIEM, Saturday Sunday ONLY](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/428640) | Houston, TX, United States |  | 2026-11-13 | FY2026 H-1B LCAs (15) |
 | Uncommon Schools | [High School Math Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000161375569-high-school-math-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-13 | FY2026 H-1B LCAs (4) |
 | Uncommon Schools | [Middle School Science Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000161375519-middle-school-science-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-13 | FY2026 H-1B LCAs (4) |

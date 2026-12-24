@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: HR, legal and policy
 
-122 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
+121 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| SentinelOne | [Legal Intern](https://www.sentinelone.com/jobs/?gh_jid=8236578003) | United States - Remote | $32 to $33/hour | 2026-12-24 | FY2026 H-1B LCAs (4) |
 | Electronic Arts | [Commercial Legal Intern (JD Level) - Summer 2027](https://jobs.ea.com/en_US/careers/JobDetail/Commercial-Legal-Intern-JD-Level-Summer-2027/216931) · Summer 2027 | Los Angeles - Del Rey, United States of America (hybrid) |  | 2026-12-23 | FY2026 H-1B LCAs (129) |
 | TikTok | [Talent Acquisition Intern (Product and Design) - 2027 Start](https://lifeattiktok.com/search/7721973320694024453) | Los Angeles, California, United States of America |  | 2026-12-23 | FY2026 H-1B LCAs (409) |
 | City and County of San Francisco | [Clerk (Employment Information Center Representative) - Department of Human Resources (1404)](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017572736-clerk-employment-information-center-representative-department-of-human-resources-1404-) | San Francisco, CA, us |  | 2026-12-22 | FY2026 H-1B LCAs (7) |
@@ -15,11 +16,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Anchor QEA | [Internship - Legal](https://anchorqea.bamboohr.com/careers/888) · Summer 2027 | Houston, Texas, United States | $23/hour | 2026-12-18 | FY2026 H-1B LCAs (2) |
 | City of Philadelphia | [Policy and Analysis Intern](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167730199-policy-and-analysis-intern) · Spring 2027 | Philadelphia, PA, us | $17.63/hour | 2026-12-18 | FY2026 H-1B LCAs (23) |
 | InterSystems | [Government Affairs Intern](https://job-boards.greenhouse.io/intersystems/jobs/8237331003) | Boston, MA |  | 2026-12-18 | FY2026 H-1B LCAs (53) |
-| Kiewit | [Talent Management Intern - Kiewit Talent Development (Summer 2027)](https://kiewitcareers.kiewit.com/job/Omaha-Talent-Management-Intern-Kiewit-Talent-Development-%28Summer-2027%29-NE-68046/1459704400/) · Summer 2027 | Omaha, NE, US |  | 2026-12-18 | FY2026 H-1B LCAs (17) |
 | McWane, Inc. | [MPI HR Generalist](https://jobs.smartrecruiters.com/McWaneInc/3743990017488186-mpi-hr-generalist) | Birmingham, AL, us |  | 2026-12-17 | FY2026 H-1B LCAs (2) |
 | Anchor QEA | [Internship - Legal](https://anchorqea.bamboohr.com/careers/882) · Summer 2027 | Houston, Texas, United States | $23/hour | 2026-12-16 | FY2026 H-1B LCAs (2) |
 | J.S. Held LLC | [Talent Development Internship (Master's or PHD)](https://jobs.smartrecruiters.com/JSHeldLLC/744000167221309-talent-development-internship-master-s-or-phd-) | New York, NY, us | $25/hour | 2026-12-16 | FY2026 H-1B LCAs (2) |
-| Kiewit | [Field HR Intern - Kiewit Industrial District (Summer 2027)](https://kiewitcareers.kiewit.com/job/Abilene-Field-HR-Intern-Kiewit-Industrial-District-%28Summer-2027%29-TX-79601/1459001800/) · Summer 2027 | Abilene, TX, US |  | 2026-12-16 | FY2026 H-1B LCAs (17) |
 | Emerson Collective | [Summer Intern, Chicago CRED: Policy](https://jobs.lever.co/emersoncollective/ec75d511-b085-4539-b61d-5ba65ecac1aa) · Summer | Chicago, IL | $25/hour | 2026-12-16 | FY2026 H-1B LCAs (1) |
 | Emerson Collective | [Summer Intern, Immigration: Federal Policy](https://jobs.lever.co/emersoncollective/9f2336bb-b947-4027-a6a6-a30fe53adf27) · Summer | Washington, D.C. | $25/hour | 2026-12-16 | FY2026 H-1B LCAs (1) |
 | Emerson Collective | [Summer Intern, Policy & Government Affairs: Climate and Energy](https://jobs.lever.co/emersoncollective/8d604cbf-9a73-42b8-ad5c-d5558809d260) · Summer | Washington, D.C. | $25/hour | 2026-12-16 | FY2026 H-1B LCAs (1) |

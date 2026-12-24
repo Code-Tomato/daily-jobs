@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Product, program and project management
 
-134 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
+133 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -95,7 +95,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Navy Federal Credit Union | [Summer Associate Internship (Fraud Associate Project Manager)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/32311) · Summer | Pensacola, FL, United States |  | 2026-10-20 | FY2026 H-1B LCAs (120) |
 | Navy Federal Credit Union | [Summer Associate Internship (Project Management)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/32366) · Summer | Vienna, VA, United States |  | 2026-10-20 | FY2026 H-1B LCAs (120) |
 | Navy Federal Credit Union | [Summer Associate Internship (Program Manager/Experience Owner)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/32454) · Summer | Pensacola, FL, United States |  | 2026-10-20 | FY2026 H-1B LCAs (120) |
-| Coinbase | [Associate Product Manager Intern](https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322) · Summer 2027 | Hybrid - San Francisco, CA | $55/hour | 2026-10-20 | FY2026 H-1B LCAs (136) |
 | Kinder Morgan | [2027 BOLT Intern – Engineering (Integrity-OSG)](https://careers.kindermorgan.com/careers-home/jobs/6182) | HOUSTON, Texas |  | 2026-10-20 | FY2026 H-1B LCAs (5) |
 | The Trade Desk | [Product Manager II](https://job-boards.greenhouse.io/thetradedesk/jobs/5204413007) | New York | $151,400 to $227,000 | 2026-10-20 | FY2026 H-1B LCAs (50) |
 | Texas Children's Hospital | [Facilities Project Manager I](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/426250) | Houston, TX, United States |  | 2026-10-20 | FY2026 H-1B LCAs (15) |

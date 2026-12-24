@@ -1,11 +1,15 @@
 # New grad and entry level: Product, program and project management
 
-254 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
+257 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619591-project-manager) | New York, NY, us |  | 2026-12-24 |  |
+| City of New York | [ASSISTANT PROJECT MANAGER](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619566-assistant-project-manager) | Yonkers, NY, us |  | 2026-12-24 |  |
+| City of New York | [ASSISTANT PROJECT MANAGER](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619556-assistant-project-manager) | Yonkers, NY, us |  | 2026-12-24 |  |
+| LaBella Associates | [Right of Way Agent](https://apply.workable.com/j/5003B13FC1) | Binghamton, New York, United States | $80,000 to $120,000 | 2026-12-24 |  |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017603441-project-manager) | New York City, NY, us |  | 2026-12-23 |  |
 | Black & Veatch | [Project Manager - Water/Wastewater](https://careers.bv.com/job/Kansas-City-Project-Manager-WaterWastewater-MO-64101/1468750133/) | Chicago, IL, US |  | 2026-12-23 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Black & Veatch | [Program Manager for Project Manager (PM) Development](https://careers.bv.com/job/Overland-Park-Program-Manager-for-Project-Manager-%28PM%29-Development-KS-66062/1468820633/) | Overland Park, KS, US |  | 2026-12-23 | FY2026 H-1B LCAs (113), no visa sponsorship |
@@ -71,13 +75,13 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Kikoff | [Product Operations Specialist](https://job-boards.greenhouse.io/kikoff/jobs/4524378009) | San Francisco | $103,000 to $122,000 | 2026-11-26 | FY2026 H-1B LCAs (25) |
 | Fin | [Associate Product Manager - Compliance](https://jobs.ashbyhq.com/fin/cfee7b88-324b-4244-8f06-f4d18d202f53) | New York, NY |  | 2026-11-25 |  |
 | Telnyx | [Associate Technical Project Manager](https://job-boards.greenhouse.io/telnyx54/jobs/8040550003) | Remote |  | 2026-11-24 | FY2026 H-1B LCAs (7) |
+| Black & Veatch | [Distribution Project Manager](https://careers.bv.com/job/Cary-Distribution-Project-Manager-NC/1458986733/) | Orlando, FL, US |  | 2026-11-21 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017021796-project-manager) | New York City, NY, us |  | 2026-11-21 |  |
 | DH Pace | [Entry level Project Manager](https://job-boards.greenhouse.io/dhpace/jobs/5490676008) | Olathe KS |  | 2026-11-21 |  |
 | Kikoff | [Associate Program Manager, Customer Experience](https://job-boards.greenhouse.io/kikoff/jobs/4517998009) | San Francisco | $103,000 to $155,000 | 2026-11-21 | FY2026 H-1B LCAs (25) |
 | Onbe | [Associate Product Manager](https://job-boards.greenhouse.io/onbe/jobs/4731257006) | Plano, Texas, United States (hybrid) |  | 2026-11-21 |  |
 | Onbe | [Associate Product Manager](https://job-boards.greenhouse.io/onbe/jobs/4731260006) | Conshohocken, Pennsylvania, United States (hybrid) |  | 2026-11-21 |  |
 | Onbe | [Associate Product Manager](https://job-boards.greenhouse.io/onbe/jobs/4731258006) | Buffalo Grove, Illinois, United States (hybrid) |  | 2026-11-21 |  |
-| Black & Veatch | [Distribution Project Manager](https://careers.bv.com/job/Cary-Distribution-Project-Manager-NC/1458986733/) | Orlando, FL, US |  | 2026-11-21 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | City of New York | [BOB - Associate Project Manager 3](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016990166-bob-associate-project-manager-3) | New York City, NY, us |  | 2026-11-20 | clearance |
 | Curtin Maritime | [Associate Project Manager](https://curtinmaritime.bamboohr.com/careers/412) | Long Beach, California, United States |  | 2026-11-20 |  |
 | Eating Recovery Center | [Child and Adolescent Program Manager](https://job-boards.greenhouse.io/erc8585757pathlight53t353/jobs/4515615009) | IL-Northbrook | $66,000 to $77,900 | 2026-11-20 | FY2026 H-1B LCAs (4) |
@@ -107,7 +111,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Honda | [Technical Project Manager](https://careers.honda.com/us/en/job/13329) | Raymond, Ohio, United States |  | 2026-11-10 |  |
 | J.C. Cannistraro LLC | [Assistant Project Manager](https://cannistraro.bamboohr.com/careers/679) | Waltham, Massachusetts, United States |  | 2026-11-09 |  |
 | Pacific Health Group | [Enhanced Care Management Program Manager](https://apply.workable.com/j/AE8FFD20CE) | Nevada County, California, United States | $85,000 to $90,000 | 2026-11-07 |  |
-| Black & Veatch | [Project Manager - Water/Wastewater 1](https://careers.bv.com/job/Las-Vegas-Project-Manager-WaterWastewater-1-NV-89044/1454932633/) | Las Vegas, NV, US |  | 2026-11-06 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | City of New York | [Project Manager, Flood Risk](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016686021-project-manager-flood-risk) | New York City, NY, us |  | 2026-11-06 |  |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016685566-project-manager) | New York City, NY, us |  | 2026-11-06 |  |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016685556-project-manager) | New York City, NY, us |  | 2026-11-06 |  |
@@ -143,11 +146,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016455616-project-manager) | New York City, NY, us |  | 2026-11-04 |  |
 | AECOM | [Entry-Level Deputy Project Manager](https://jobs.smartrecruiters.com/AECOM2/744000157843708-entry-level-deputy-project-manager) | Philadelphia, PA, us |  | 2026-11-04 | no visa sponsorship |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464240008) | Olathe KS |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464242008) | Omaha NE |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464244008) | Atlanta GA |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464243008) | Port St. Lucie FL |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464229008) | Nashville TN |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464243008) | Port St. Lucie FL |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464242008) | Omaha NE |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
 | Pleasant Valley Corporation | [Project Manager, Parking Lot Solutions](https://pleasant-valley-corporation.breezy.hr/p/ed5f415fafa0-project-manager-parking-lot-solutions) | Medina, OH |  | 2026-11-04 |  |
 | REI Engineers | [Project Manager- Building Enclosure](https://rei.bamboohr.com/careers/83) | Raleigh, North Carolina, United States |  | 2026-11-04 |  |
 | CodeHS, Inc. | [Associate Product Manager](https://ats.rippling.com/codehs/jobs/26051a07-467a-46e4-8ab3-da3019bc0199) | Chicago, IL | $90,000 to $110,000 | 2026-11-04 |  |
@@ -202,29 +205,29 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | T-Mobile | [Associate Product Manager - App](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Associate-Product-Manager---App_REQ373263-1) | Bellevue, Washington | $77,000 to $152,790 | 2026-10-29 |  |
 | TikTok | [Product Manager Graduate (TikTok LIVE - Platform Trust And Ecosystem) - 2027 Start](https://lifeattiktok.com/search/7680761598014015797) | San Jose, California, United States of America |  | 2026-10-26 | FY2026 H-1B LCAs (409) |
 | Black & Veatch | [Project Manager - Water/Wastewater](https://careers.bv.com/job/Des-Moines-Project-Manager-WaterWastewater-IA/1450472833/) | Des Moines, IA, US |  | 2026-10-23 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Black & Veatch | [Project Manager - Water/Wastewater](https://careers.bv.com/job/Columbus-Project-Manager-WaterWastewater-OH-43085/1421396233/) | Indianapolis, IN, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Black & Veatch | [Project Manager - Water/Wastewater](https://careers.bv.com/job/Des-Moines-Project-Manager-WaterWastewater-IA/1421409133/) | Creve Coeur, MO, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Black & Veatch | [Data Center Field Project Manager](https://careers.bv.com/job/Overland-Park-Data-Center-Field-Project-Manager-KS-66062/1408970833/) | San Antonio, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Black & Veatch | [Project Manager - Water/Wastewater](https://careers.bv.com/job/Charlotte-Project-Manager-WaterWastewater-NC-28201/1421012033/) | Cary, NC, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Black & Veatch | [Project Manager - Water/Wastewater](https://careers.bv.com/job/Greenville-Project-Manager-WaterWastewater-SC/1421015133/) | Columbia, SC, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Black & Veatch | [Data Center Project Manager](https://careers.bv.com/job/Overland-Park-Data-Center-Project-Manager-KS-66062/1441543633/) | Dallas, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Black & Veatch | [Project Manager - Water/Wastewater](https://careers.bv.com/job/Dallas-Project-Manager-WaterWastewater-TX-75201/1429680833/) | Fort Worth, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Black & Veatch | [Project Manager - Advanced Power Generation](https://careers.bv.com/job/Overland-Park-Project-Manager-Advanced-Power-Generation-KS-66062/1286435501/) | Ann Arbor, MI, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Black & Veatch | [Project Manager - Advanced Power Generation](https://careers.bv.com/job/Overland-Park-Project-Manager-Advanced-Power-Generation-KS-66062/1286435701/) | Ann Arbor, MI, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Black & Veatch | [Project Manager - Water/Wastewater](https://careers.bv.com/job/Fayetteville-Project-Manager-WaterWastewater-AR-72701/1438094733/) | Fayetteville, AR, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Black & Veatch | [Project Manager - LNG](https://careers.bv.com/job/Overland-Park-Project-Manager-LNG-KS-66062/1436742933/) | Houston, TX, US (hybrid) |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Black & Veatch | [Project Manager - LNG](https://careers.bv.com/job/Overland-Park-Project-Manager-LNG-KS-66062/1251158001/) | Houston, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Black & Veatch | [Project Manager - Water/Wastewater - Orlando](https://careers.bv.com/job/Orlando-Project-Manager-WaterWastewater-Orlando-FL-32801/1405256533/) | Orlando, FL, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Black & Veatch | [Project Manager - Power Generation](https://careers.bv.com/job/Chattanooga-Project-Manager-Power-Generation-TN-37401/1365539233/) | Cary, NC, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Black & Veatch | [Project Manager - Water/Wastewater](https://careers.bv.com/job/Gaithersburg-Project-Manager-WaterWastewater-MD/1255666301/) | Arlington, VA, US | $126,360 to $221,124 | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
-| Black & Veatch | [Project Manager - Water/Wastewater](https://careers.bv.com/job/Greenwood-Village-Project-Manager-WaterWastewater-CO-80110/1434951833/) | South Jordan, UT, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Black & Veatch | [Project Manager - Water/Wastewater](https://careers.bv.com/job/Greenwood-Village-Project-Manager-WaterWastewater-CO-80110/1434951833/) | Tucson, AZ, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Black & Veatch | [Project Manager - APG Services](https://careers.bv.com/job/Chattanooga-Project-Manager-APG-Services-TN-37401/1444519933/) | Chattanooga, TN, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Black & Veatch | [Distribution Project Manager](https://careers.bv.com/job/Ann-Arbor-Distribution-Project-Manager-MI-48103/1423580433/) | Ann Arbor, MI, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
-| Black & Veatch | [Project Manager, Industrial Water](https://careers.bv.com/job/Overland-Park-Project-Manager%2C-Industrial-Water-KS-66062/1402034333/) | Ann Arbor, MI, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Black & Veatch | [Project Manager, Industrial Water](https://careers.bv.com/job/Overland-Park-Project-Manager%2C-Industrial-Water-KS-66062/1402034333/) | Phoenix, AZ, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Black & Veatch | [Project Manager, Industrial Water](https://careers.bv.com/job/Greenwood-Village-Project-Manager%2C-Industrial-Water-CO-80110/1402035033/) | Greenwood Village, CO, US | $142,648 to $242,495 | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Black & Veatch | [Project Manager - Underground Transmission](https://careers.bv.com/job/Overland-Park-Project-Manager-Underground-Transmission-KS-66062/1292504801/) | Overland Park, KS, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Black & Veatch | [Project Manager - Underground Transmission](https://careers.bv.com/job/Burlington-Project-Manager-Underground-Transmission-MA-01803/1292506401/) | Burlington, MA, US | $126,360 to $221,136 | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Black & Veatch | [Project Manager - Transmission](https://careers.bv.com/job/Burlington-Project-Manager-Transmission-MA-01803/1292507701/) | Burlington, MA, US | $126,360 to $221,136 | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
-| Black & Veatch | [Project Manager - Water/Wastewater](https://careers.bv.com/job/Columbus-Project-Manager-WaterWastewater-OH-43085/1421396233/) | Indianapolis, IN, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
-| Black & Veatch | [Project Manager - Water/Wastewater](https://careers.bv.com/job/Des-Moines-Project-Manager-WaterWastewater-IA/1421409133/) | Kansas City, MO, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
-| Black & Veatch | [Data Center Field Project Manager](https://careers.bv.com/job/Overland-Park-Data-Center-Field-Project-Manager-KS-66062/1408970833/) | Canonsburg, PA, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
-| Black & Veatch | [Project Manager - Water/Wastewater](https://careers.bv.com/job/Charlotte-Project-Manager-WaterWastewater-NC-28201/1421012033/) | Nashville, TN, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
-| Black & Veatch | [Project Manager - Water/Wastewater](https://careers.bv.com/job/Greenville-Project-Manager-WaterWastewater-SC/1421015133/) | Charleston, SC, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
-| Black & Veatch | [Data Center Project Manager](https://careers.bv.com/job/Overland-Park-Data-Center-Project-Manager-KS-66062/1441543633/) | Garner, NC, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
-| Black & Veatch | [Project Manager - Water/Wastewater](https://careers.bv.com/job/Dallas-Project-Manager-WaterWastewater-TX-75201/1429680833/) | Houston, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
-| Black & Veatch | [Project Manager - Advanced Power Generation](https://careers.bv.com/job/Overland-Park-Project-Manager-Advanced-Power-Generation-KS-66062/1286435501/) | Ann Arbor, MI, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
-| Black & Veatch | [Project Manager - Advanced Power Generation](https://careers.bv.com/job/Overland-Park-Project-Manager-Advanced-Power-Generation-KS-66062/1286435701/) | Houston, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Intel | [Tool Install & Qualification Project Manager](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Tool-Install---Qualification-Project-Manager_JR0286750) | US, Oregon, Hillsboro | $52,000 to $200,000 | 2026-10-20 | no visa sponsorship |
 | Guidehouse | [Program Management SETA](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---MD-Bethesda/Program-Management-SETA_42728) | US - MD, Bethesda | $115,200 to $172,800 | 2026-10-20 | FY2026 H-1B LCAs (24), clearance |
 | Aptiv | [Product Manager ADAS](https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Boston-MA---USA/Product-Manager-ADAS_J000703323) | Boston, MA - USA |  | 2026-10-20 |  |

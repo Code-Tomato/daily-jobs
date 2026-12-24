@@ -7,7 +7,8 @@ no new links), link_regex (re.search against every absolute link/<loc>; group 1 
 (which child sitemaps of an index to follow; default all), optional location_regex (re.findall against the job page when its posting
 has no jobLocation or an empty one; the group-1 matches, joined by "; ", are the location), optional location (used when neither gives
 one), optional workers (parallel detail calls, default 4) and delay (seconds each worker waits before a detail call) for hosts that
-rate-limit, optional max_jobs (probe only). fetch.py applies is_us; a page without a JobPosting is skipped and logged, not fatal.
+rate-limit, optional max_jobs (probe only). fetch.py applies is_us; a page without a JobPosting is skipped and logged; the board fails
+when most pages are like that (MD Anderson's reader broke that way and reported "ok" with no jobs).
 Example: Garmin {"list_url": "https://careers.garmin.com/sitemap.xml", "link_regex": "/jobs/(\\d+)\\?lang=en-us$"}.
 D. E. Shaw's JSON-LD address is blank; its Next.js page data has the office: "location_regex": "\"name\":\"([^\"]+)\",\"abbreviation\"".
 """
@@ -30,7 +31,7 @@ def _walk(x):
 
 def posting(html):
     """First schema.org JobPosting in an HTML page, or None. Tolerates broken blocks and @type lists."""
-    for b in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', html, re.S | re.I):
+    for b in re.findall(r'<script[^>]*application/ld(?:\+|&#x2b;|&#43;)json[^>]*>(.*?)</script>', html, re.S | re.I):  # MD Anderson writes the + as &#x2B;
         try:
             # raw_decode: the first complete object wins, trailing junk is ignored (EOG closes its JobPosting with one "}" too many)
             d = json.JSONDecoder(strict=False).raw_decode(b.strip().removeprefix("<!--").removesuffix("-->").strip())[0]
@@ -61,8 +62,9 @@ def location(ld):
     return "; ".join(out)
 
 def posted(ld):
-    """datePosted as YYYY-MM-DD (also "2026-6-2" and full timestamps), else ""."""
-    m = re.match(r"(\d{4})-(\d{1,2})-(\d{1,2})", str(ld.get("datePosted") or ""))
+    """datePosted as YYYY-MM-DD (also "2026-6-2", full timestamps and the US "12/22/2026"), else ""."""
+    d = re.sub(r"^(\d{1,2})/(\d{1,2})/(\d{4})", r"\3-\1-\2", str(ld.get("datePosted") or ""))
+    m = re.match(r"(\d{4})-(\d{1,2})-(\d{1,2})", d)
     return f"{m[1]}-{int(m[2]):02d}-{int(m[3]):02d}" if m else ""
 
 def _links(url, body, cfg, seen_maps):
@@ -108,7 +110,7 @@ def jsonld(cfg, known=()):
             print(f"{cfg['company']}: removed posting {jid} ({e.code})", file=sys.stderr); return None
         ld = posting(html)
         if not ld:
-            print(f"{cfg['company']}: no JSON-LD JobPosting on {url}", file=sys.stderr); return None
+            raise ValueError(f"no JSON-LD JobPosting on {url}")  # ats.detail_map skips a few, and fails the board when most are like this
         cat = ld.get("occupationalCategory") or ld.get("industry") or ""
         cat = ", ".join(cat) if isinstance(cat, list) else str(cat)
         loc = location(ld) or cfg.get("location_regex") and "; ".join(dict.fromkeys(ats.strip(m) for m in re.findall(cfg["location_regex"], html)))

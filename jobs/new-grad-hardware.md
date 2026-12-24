@@ -1,11 +1,29 @@
 # New grad and entry level: Hardware, chips and embedded
 
-1,100 open, newest first (by the date the scraper first saw them), updated 2026-12-23. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,104 open, newest first (by the date the scraper first saw them), updated 2026-12-24. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8998734002) | Asheville, NC 28806 / 35.581282476 / -82.610950259 | $18/hour | 2026-12-24 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8998986002) | Williamsport, PA 17701 / 41.25302603 / -77.016057177 |  | 2026-12-24 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Direct Support Professional (DSP) / Special Needs Caregiver](https://jobs.bayada.com/en/jobs?gh_jid=8999339002) | Mount Airy, NC 27030 / 36.494306114 / -80.623488171 | $16/hour | 2026-12-24 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Special Needs Caregiver / DSP](https://jobs.bayada.com/en/jobs?gh_jid=8998736002) | Morganton, NC 28655 / 35.734292883 / -81.713946648 | $16/hour | 2026-12-24 | FY2026 H-1B LCAs (1) |
+| CaptiveAire | [Plant Process Engineer](https://www.captiveaire.com/Careers/Opening.asp?id=8998990002&gh_jid=8998990002) | Bedford, PA |  | 2026-12-24 |  |
+| Coffman Engineers, Inc. | [Process Engineer (0-3 Years)](https://jobs.smartrecruiters.com/CoffmanEngineersInc/744000168815209-process-engineer-0-3-years-) | Burlington, WA, us | $75,000 to $90,000 | 2026-12-24 | FY2026 H-1B LCAs (3), no visa sponsorship |
+| Emerson (NI) | [Analog & Embedded Hardware Design Engineer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016119) | Shakopee, MN, United States | $86,000 to $130,000 | 2026-12-24 | no visa sponsorship |
+| Eye Care Partners | [Optical Technician / Optician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8998976002) | Lake Ridge, VA |  | 2026-12-24 |  |
+| Eye Care Partners | [Optical Technician / Optician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8998931002) | New Bern, NC |  | 2026-12-24 |  |
+| Eye Care Partners | [Optical Technician / Optician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8999253002) | Saline, MI |  | 2026-12-24 |  |
+| Opportunity Development Centers Inc | [Direct Support Professional (DSP) -Community Support Mentor-Day Services](https://odcinc.bamboohr.com/careers/602) | Stevens Point, Wisconsin, United States |  | 2026-12-24 |  |
+| SpaceX | [Supplier Development Engineer, PCB (Starlink)](https://boards.greenhouse.io/spacex/jobs/8994285002?gh_jid=8994285002) | Redmond, WA | $115,000 to $165,000 | 2026-12-24 | US citizens/persons only |
+| SpaceX | [Supplier Development Engineer, Photonics (Starlink)](https://boards.greenhouse.io/spacex/jobs/8996077002?gh_jid=8996077002) | Redmond, WA | $115,000 to $165,000 | 2026-12-24 | US citizens/persons only |
+| ISG | [Substation Relay + Control Engineer](https://isginc.pinpointhq.com/en/postings/eb992cc5-7919-40b8-8496-98bbc0f3bdbb) | North Olmsted, Ohio |  | 2026-12-24 |  |
+| ISG | [Substation Relay + Control Engineer](https://isginc.pinpointhq.com/en/postings/d21ddd33-7902-473f-ac25-2ca3df3c96b5) | Bloomington, Minnesota |  | 2026-12-24 |  |
+| ISG | [Substation Relay + Control Engineer](https://isginc.pinpointhq.com/en/postings/12c32c13-b766-4051-b044-6b702cd41014) | Des Moines, Iowa |  | 2026-12-24 |  |
+| ISG | [Substation Relay + Control Engineer](https://isginc.pinpointhq.com/en/postings/ec1d0f02-70b2-48ae-990c-c6db4d7c7f52) | Brookfield, Wisconsin |  | 2026-12-24 |  |
+| ISG | [Substation Relay + Control Engineer](https://isginc.pinpointhq.com/en/postings/20ee9248-858a-4f53-9e0c-732b3213bbe2) | Sioux Falls, South Dakota |  | 2026-12-24 |  |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8996786002) | Allentown, PA 18102 / 40.606417257 / -75.478311068 | $17.50 to $19/hour | 2026-12-23 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Special Needs Caregiver / DSP](https://jobs.bayada.com/en/jobs?gh_jid=8965260002) | Concord, NC 28025 / 35.384593939 / -80.561243123 | $16/hour | 2026-12-23 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Special Needs Caregivers / DSP](https://jobs.bayada.com/en/jobs?gh_jid=8996787002) | Reading, PA 19601 / 40.346454645 / -75.934254592 | $17 to $19/hour | 2026-12-23 | FY2026 H-1B LCAs (1) |
@@ -32,7 +50,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SpaceX | [Mechanical Engineer - Optical, Satellites (Starlink)](https://boards.greenhouse.io/spacex/jobs/8961919002?gh_jid=8961919002) | Redmond, WA | $100,000 to $165,000 | 2026-12-22 | US citizens/persons only |
 | SpaceX | [Process Engineer, Industrial Water Treatment (Starship)](https://boards.greenhouse.io/spacex/jobs/8969486002?gh_jid=8969486002) | Cape Canaveral, FL |  | 2026-12-22 | US citizens/persons only |
 | SpaceX | [Process Engineer, MCM Manufacturing - Satellites (Starlink)](https://boards.greenhouse.io/spacex/jobs/8994891002?gh_jid=8994891002) | Redmond, WA | $115,000 to $165,000 | 2026-12-22 | US citizens/persons only |
-| Black & Veatch | [Associate Electrical Engineer - Data Centers](https://careers.bv.com/job/Irvine-Associate-Electrical-Engineer-Data-Centers-CA-92602/1465734233/) | Irvine, CA, US | $95,186 to $158,965 | 2026-12-22 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Symbotic | [Robotics Controls Engineer](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807) | USA Wilmington, MA - HQ | $93,000 to $136,400 | 2026-12-21 | FY2026 H-1B LCAs (63) |
 | National Vision | [Licensed Optician - Optical Specialist](https://jobs.smartrecruiters.com/NationalVision1/744000168034370-licensed-optician-optical-specialist) | Alcoa, TN, us |  | 2026-12-20 |  |
 | National Vision | [Sales Associate - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000168032274-sales-associate-optical-specialist-part-time) | Pittsburgh, PA, us |  | 2026-12-20 |  |
@@ -40,7 +57,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | National Vision | [Sales Associate - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000168032269-sales-associate-optical-specialist-part-time) | Naples, FL, us |  | 2026-12-20 |  |
 | National Vision | [Sales Associate - Optical Specialist](https://jobs.smartrecruiters.com/NationalVision1/744000168031399-sales-associate-optical-specialist) | Knoxville, TN, us |  | 2026-12-20 |  |
 | National Vision | [Licensed Optician - Optical Specialist](https://jobs.smartrecruiters.com/NationalVision1/744000168031260-licensed-optician-optical-specialist) | Naples, FL, us |  | 2026-12-20 |  |
-| Black & Veatch | [Associate Engineer - Electrical, Black & Veatch Corporation, Irvine, CA](https://careers.bv.com/job/Irvine-Associate-Engineer-Electrical%2C-Black-&-Veatch-Corporation%2C-Irvine%2C-CA-CA-92602/1420875033/) | Irvine, CA, US | $85,613 to $158,965 | 2026-12-19 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | AECOM | [Entry-Level Electrical Engineering](https://jobs.smartrecruiters.com/AECOM2/744000167898869-entry-level-electrical-engineering) | Chelmsford, MA, us |  | 2026-12-19 | no visa sponsorship |
 | Alarm.com | [Device Engineer I](https://job-boards.greenhouse.io/alarmcom/jobs/8967389002) | Tysons, Virginia | $80,000 to $100,000 | 2026-12-19 | FY2026 H-1B LCAs (8) |
 | Aurora | [Systems Test Engineer I](https://jobs.ashbyhq.com/aurora-operations-inc/c21e036b-8e48-4882-8951-92c19122d39f) | Pittsburgh, PA | $98,000 to $146,000 | 2026-12-19 |  |
@@ -70,7 +86,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | New Flyer | [Electrical Diagnostic Enhancement Designer](https://apply.workable.com/j/14C1FC2C32) | Anniston, Alabama, United States | $60,000 to $80,000 | 2026-12-18 |  |
 | BAYADA Home Health Care | [Direct Support Professional / DSP](https://jobs.bayada.com/en/jobs?gh_jid=8988458002) | Exton, PA 19341 / 40.04062934 / -75.641171232 | $20/hour | 2026-12-17 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Special Needs Caregiver / DSP](https://jobs.bayada.com/en/jobs?gh_jid=8988459002) | Coatesville, PA 19320 / 39.986624424 / -75.826094756 | $20/hour | 2026-12-17 | FY2026 H-1B LCAs (1) |
-| Ennoble Care | [Care Coordinator, Embedded (Atlanta, GA)](https://job-boards.greenhouse.io/ennoblecare/jobs/4736857006) | Atlanta, GA | $19/hour | 2026-12-17 |  |
 | Eye Care Partners | [Optical Technician / Optician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8988384002) | Manchester, NJ |  | 2026-12-17 |  |
 | Hunter Douglas | [Automation & Controls Engineer I](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8236558003?gh_jid=8236558003) | Broomfield, Colorado, United States |  | 2026-12-17 | FY2026 H-1B LCAs (7) |
 | Konecranes | [Electrical Assembler - Watertown, WI](https://jobs.smartrecruiters.com/Konecranes/744000167522297-electrical-assembler-watertown-wi) | Watertown, Wisconsin, us |  | 2026-12-17 | FY2026 H-1B LCAs (1) |
@@ -148,9 +163,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BAYADA Home Health Care | [DSP - Direct Support Professional](https://jobs.bayada.com/en/jobs?gh_jid=8985318002) | Monroeville, PA 15146 / 40.43051069 / -79.765676874 | $18 to $19/hour | 2026-12-15 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Hab Tech/DSP](https://jobs.bayada.com/en/jobs?gh_jid=8985825002) | Monroe, NC 28110 / 35.035169294 / -80.567714411 | $16/hour | 2026-12-15 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Special Needs Caregiver (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8985833002) | Fulton, MO 65251 / 38.850529382 / -91.969665225 | $19/hour | 2026-12-15 | FY2026 H-1B LCAs (1) |
-| Eye Care Partners | [Optical Technician / Optician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8985263002) | Raleigh, NC |  | 2026-12-15 |  |
 | Eye Care Partners | [Optical Technician / Optician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8985288002) | Birmingham, AL |  | 2026-12-15 |  |
 | Eye Care Partners | [Optical Technician / Optician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8985271002) | Virginia Beach, VA |  | 2026-12-15 |  |
+| Eye Care Partners | [Optical Technician / Optician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8985263002) | Raleigh, NC |  | 2026-12-15 |  |
 | Eye Care Partners | [Optical Technician / Optician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8985259002) | Lansing, MI |  | 2026-12-15 |  |
 | Keenfinity | [Associate Firmware Engineer](https://jobs.smartrecruiters.com/Keenfinity/744000167041429-associate-firmware-engineer) | Fairport, NY, us | $80,000 to $88,000 | 2026-12-15 | no visa sponsorship |
 | Keenfinity | [Associate Electrical Engineer](https://jobs.smartrecruiters.com/Keenfinity/744000167041379-associate-electrical-engineer) | Fairport, NY, us | $80,000 to $88,000 | 2026-12-15 | no visa sponsorship |
@@ -174,7 +189,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | DABS, Inc. | [Direct Support Professional (DSP)](https://jobs.lever.co/dabsinc/72ccd883-1472-4ad8-af8a-964d40af1f36) | Lake Forest, CA | $17 to $20/hour | 2026-12-12 |  |
 | DABS, Inc. | [Direct Support Professional (DSP)](https://jobs.lever.co/dabsinc/acc9458e-d97e-4651-b73c-56ae6a8388c5) | Anaheim, CA | $17 to $20/hour | 2026-12-12 |  |
 | DABS, Inc. | [Direct Support Professional (DSP) (up to $24/hr)](https://jobs.lever.co/dabsinc/4f357621-cc03-4a79-8205-ab3a13b1a4e2) | Irvine, CA | $17 to $20/hour | 2026-12-12 |  |
-| Kiewit | [Electrical Field Engineer - Power Construction](https://kiewitcareers.kiewit.com/job/Lenexa-Electrical-Field-Engineer-Power-Construction-KS/1457982100/) | Seminole, TX, US |  | 2026-12-12 | FY2026 H-1B LCAs (17) |
+| Kiewit | [Electrical Field Engineer - Power Construction](https://kiewitcareers.kiewit.com/job/Lenexa-Electrical-Field-Engineer-Power-Construction-KS/1457982100/) | Decatur, IL, US |  | 2026-12-12 | FY2026 H-1B LCAs (17) |
 | SpaceX | [Automation & Controls Engineer (Power Generation & Utilities)](https://boards.greenhouse.io/spacex/jobs/8979075002?gh_jid=8979075002) | Starbase, TX |  | 2026-12-12 | US citizens/persons only |
 | Zachry Group | [Electrical Engineer I](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16809) | Houston, TX, United States |  | 2026-12-12 |  |
 | POWERX | [P&C Test Engineer](https://job-boards.greenhouse.io/powerx/jobs/4355355009) | Louisville, Kentucky |  | 2026-12-12 |  |
@@ -221,12 +236,12 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Viasat | [Systems Integration Engineer - Antenna Systems, Early Career](https://careers.viasat.com/careers-home/jobs/8991) | Duluth, Georgia | $77,000 to $144,000 | 2026-12-09 | US citizens/persons only |
 | Sierra Space | [RF Engineer I](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/RF-Engineer-I_R26346-1) | Louisville, CO | $77,403 to $106,450.50 | 2026-12-09 |  |
 | General Matter | [Electrical Engineer - Buildings (New Grad)](https://job-boards.greenhouse.io/generalmatter/jobs/5375921008) | Los Angeles, CA | $96,000 to $107,000 | 2026-12-09 |  |
-| SpaceX | [Electrical Hardware Engineer - Optical, Satellites (Starlink)](https://boards.greenhouse.io/spacex/jobs/8930411002?gh_jid=8930411002) | Redmond, WA | $105,000 to $175,000 | 2026-12-08 | US citizens/persons only |
 | SpaceX | [Electrical Hardware Engineer - Optical, Satellites (Starlink)](https://boards.greenhouse.io/spacex/jobs/8975105002?gh_jid=8975105002) | Palo Alto, CA | $115,000 to $185,000 | 2026-12-08 | US citizens/persons only |
+| SpaceX | [Electrical Hardware Engineer - Optical, Satellites (Starlink)](https://boards.greenhouse.io/spacex/jobs/8930411002?gh_jid=8930411002) | Redmond, WA | $105,000 to $175,000 | 2026-12-08 | US citizens/persons only |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8974112002) | Philadelphia, PA 19115 / 40.090437525 / -75.038427814 | $18/hour | 2026-12-08 | FY2026 H-1B LCAs (1) |
 | Eye Care Partners | [Optical Sales Associate - Paid Training!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8974263002) | Montgomery, AL |  | 2026-12-08 |  |
-| Eye Care Partners | [Optical Sales Associate - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8974229002) | Tucson, AZ |  | 2026-12-08 |  |
 | Eye Care Partners | [Optical Sales Associate - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8974222002) | Tucson, AZ |  | 2026-12-08 |  |
+| Eye Care Partners | [Optical Sales Associate - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8974229002) | Tucson, AZ |  | 2026-12-08 |  |
 | Eye Care Partners | [Optical Technician / Optician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8975017002) | Navarre, FL |  | 2026-12-08 |  |
 | Eye Care Partners | [Optical Technician / Optician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8975023002) | Columbus, OH |  | 2026-12-08 |  |
 | Motiva | [Associate Process Engineer](https://motiva.wd1.myworkdayjobs.com/MotivaCareers/job/Port-Arthur-TX/Associate-Process-Engineer_4396) | Port Arthur, TX |  | 2026-12-08 | no visa sponsorship |
@@ -249,7 +264,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SpaceX | [Automation & Controls Engineer, Starship Launch Pad](https://boards.greenhouse.io/spacex/jobs/8958788002?gh_jid=8958788002) | Cape Canaveral, FL |  | 2026-12-06 | US citizens/persons only |
 | Microchip | [Engineer I-Product (Analog IC)](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/PA---Reading/Engineer-I-Product--Analog-IC-_R4727-26) | PA - Reading |  | 2026-12-06 |  |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8973123002) | Dover, DE 19901 / 39.154775745 / -75.516464902 | $17.50 to $18/hour | 2026-12-05 | FY2026 H-1B LCAs (1) |
-| Cisco | [ASIC Design Verification Engineer I (Full Time) - United States](https://careers.cisco.com/global/en/job/2033734) | San Jose, California, United States of America | $107,800 to $157,400 | 2026-12-05 |  |
 | DH Pace | [Commercial Entry Door Installers (Hollow Metal, Wood, Frames & Hardware)](https://job-boards.greenhouse.io/dhpace/jobs/5503095008) | Jacksonville FL |  | 2026-12-05 |  |
 | Ford | [VEV Test Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75179) | Dearborn, MI, United States | $73,892.16 to $192,850.08 | 2026-12-05 |  |
 | Mission Critical Group | [Electrical Assembler 1](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017249716-electrical-assembler-1) | Bay Saint Louis, Mississippi, us |  | 2026-12-05 |  |
@@ -263,15 +277,15 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Gotion, Inc. | [Electrical Technician (2nd shift)](https://job-boards.greenhouse.io/gotion/jobs/8971164002) | Manteno, Illinois | $30 to $42/hour | 2026-12-04 | FY2026 H-1B LCAs (7) |
 | Gotion, Inc. | [Electrical Technician (3rd shift)](https://job-boards.greenhouse.io/gotion/jobs/8971353002) | Manteno, Illinois | $30 to $42/hour | 2026-12-04 | FY2026 H-1B LCAs (7) |
 | National Vision | [Sales Associate - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000165087279-sales-associate-optical-specialist-part-time) | Arvada, CO, us |  | 2026-12-04 |  |
-| SpaceX | [Design Verification Engineer (Silicon Engineering)](https://boards.greenhouse.io/spacex/jobs/8971654002?gh_jid=8971654002) | Palo Alto, CA | $135,000 to $210,000 | 2026-12-04 | US citizens/persons only |
 | SpaceX | [Design Verification Engineer (Silicon Engineering)](https://boards.greenhouse.io/spacex/jobs/8971638002?gh_jid=8971638002) | Austin, TX |  | 2026-12-04 | US citizens/persons only |
+| SpaceX | [Design Verification Engineer (Silicon Engineering)](https://boards.greenhouse.io/spacex/jobs/8971654002?gh_jid=8971654002) | Palo Alto, CA | $135,000 to $210,000 | 2026-12-04 | US citizens/persons only |
 | SpaceX | [Electrical Engineer (Raptor Avionics)](https://boards.greenhouse.io/spacex/jobs/8971867002?gh_jid=8971867002) | Hawthorne, CA | $105,000 to $170,000 | 2026-12-04 | US citizens/persons only |
 | Cowboy Space Corp. | [Materials and Process Engineer](https://jobs.ashbyhq.com/cowboyspace/68053205-db85-48c7-82c8-bd08fe8ddb69) | Kent, Washington | $116,000 to $148,500 | 2026-12-03 | US citizens/persons only |
 | Analog Devices | [Associate Engineer, Defect Reduction & Yield Enhancement](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-WA-Camas/Engineer--Defect-Reduction---Yield-Enhancement_R264914) | US, WA, Camas | $64,000 to $88,000 | 2026-12-03 | FY2026 H-1B LCAs (233) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8958392002) | Fayetteville, NC 28302 / 35.055478 / -78.877262 | $16/hour | 2026-12-03 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [DSP/Hab Tech](https://jobs.bayada.com/en/jobs?gh_jid=8969782002) | Norristown, PA 19401 / 40.12560837 / -75.335389006 | $18/hour | 2026-12-03 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Special Needs Caregiver (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8969424002) | Morehead City, NC 28557 / 34.732032237 / -76.758202462 | $16/hour | 2026-12-03 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Special Needs Caregiver (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8968952002) | Hendersonville, NC 28792 / 35.35672526 / -82.413190648 | $16 to $20/hour | 2026-12-03 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Special Needs Caregiver (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8969424002) | Morehead City, NC 28557 / 34.732032237 / -76.758202462 | $16/hour | 2026-12-03 | FY2026 H-1B LCAs (1) |
 | Divergent | [Packaging Engineer](https://job-boards.greenhouse.io/divergent/jobs/5493324008) | Torrance, California, United States | $96,350 to $132,480 | 2026-12-03 | US citizens/persons only, clearance |
 | Eye Care Partners | [Optical Sales Associate - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8968825002) | Sierra Vista, AZ |  | 2026-12-03 |  |
 | Eye Care Partners | [Optical Technician / Optician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8969007002) | Cincinnati, OH |  | 2026-12-03 |  |
@@ -323,10 +337,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8964401002) | Wilmington, DE 19805 / 39.743586198 / -75.580892813 | $17.50 to $18/hour | 2026-11-28 | FY2026 H-1B LCAs (1) |
 | Eye Care Partners | [Optical Sales - Paid Training](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8964055002) | Shepherdsville, KY |  | 2026-11-28 |  |
 | Illumina | [Process Engineer 1 - Laser Systems](https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Process-Engineer-1---Laser-Systems_44011-JOB) | US - California - San Diego | $68,400 to $102,600 | 2026-11-27 | FY2026 H-1B LCAs (76), no visa sponsorship |
-| Kiewit | [Substation Engineer - Kiewit Power Engineering](https://kiewitcareers.kiewit.com/job/Lenexa-Substation-Engineer-Kiewit-Power-Engineering-KS/1426389100/) | Lenexa, KS, US |  | 2026-11-27 | FY2026 H-1B LCAs (17) |
 | Kiewit | [Substation Engineer - Kiewit Power Engineering](https://kiewitcareers.kiewit.com/job/Columbus-Substation-Engineer-Kiewit-Power-Engineering-OH-43085/1437886100/) | Columbus, OH, US |  | 2026-11-27 | FY2026 H-1B LCAs (17) |
-| Infineon | [Graduate - Quality Control Engineer](https://jobs.infineon.com/careers/job/563808972068061) | Leominster, MA, US | $66,000 to $90,000 | 2026-11-26 | US citizens/persons only |
 | Black & Veatch | [Associate Engineer-Electrical, Black & Veatch Corporation, Chicago, IL](https://careers.bv.com/job/Chicago-Associate-Engineer-Electrical%2C-Black-&-Veatch-Corporation%2C-Chicago%2C-IL-IL-60290/1460823533/) | Chicago, IL, US | $91,047 to $152,053 | 2026-11-26 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Infineon | [Graduate - Quality Control Engineer](https://jobs.infineon.com/careers/job/563808972068061) | Leominster, MA, US | $66,000 to $90,000 | 2026-11-26 | US citizens/persons only |
 | Dodmg | [Mechanical Engineer: RF Subsystems](https://jobs.lever.co/dodmg/458ef6db-c09e-4628-b89f-8bfb11ce047f) | Calabasas, CA | $87,300 to $109,200 | 2026-11-26 | clearance |
 | GlobalFoundries | [Device Engineer, ULP CMOS (2027 New College Graduate)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Engineer--ULP-CMOS--2026-New-College-Graduate-_JR-2604336) | USA - New York - Malta | $58,400 to $100,800 | 2026-11-26 |  |
 | KLA | [Semiconductor Field Service Engineer](https://kla.wd1.myworkdayjobs.com/Search/job/Manassas-VA/Semiconductor-Field-Service-Engineer_2643525-1) | Manassas, VA | $29.19 to $49.62/hour | 2026-11-26 |  |
@@ -347,7 +360,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Rocket Lab | [RF Design Engineer I](https://job-boards.greenhouse.io/rocketlab/jobs/7992145003) | Long Beach, CA | $88,000 to $121,000 | 2026-11-25 | US citizens/persons only |
 | Seagate | [Development Engineer - Equipment Engineering (Early Career)](https://seagatecareers.com/job/Fremont-Development-Engineer-Equipment-Engineering-%28Early-Career%29-CA-94536/1453645500/) | Fremont USA Research Center | $69,222 to $99,002 | 2026-11-25 |  |
 | Wolfspeed | [Business Process Analyst, Process Engineering](https://cree.wd108.myworkdayjobs.com/EXT/job/Marcy-New-York/Business-Process-Analyst--Process-Engineering_26-1090) | Marcy, New York | $70,000 to $97,000 | 2026-11-25 | FY2026 H-1B LCAs (35) |
-| Baylor Scott & White Health | [Insurance Verification Spec 1](https://jobs.bswhealth.com/us/en/job/26018861) | Dallas, Texas, United States |  | 2026-11-25 | FY2026 H-1B LCAs (13) |
 | Astranis | [PCB Librarian](https://job-boards.greenhouse.io/astranis/jobs/4351487006) | San Francisco | $100,000 to $150,000 | 2026-11-25 | US citizens/persons only |
 | SpaceX | [Test Engineer (Falcon Test)](https://boards.greenhouse.io/spacex/jobs/8951723002?gh_jid=8951723002) | McGregor, TX |  | 2026-11-24 | US citizens/persons only |
 | Applied Materials | [New College Grad Test Engineer I (Bachelors - Gloucester, MA)](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/New-College-Grad-Test-Engineer-I---Bachelors---Gloucester--MA-_R2632406) | Gloucester,MA | $65,500 to $90,000 | 2026-11-24 |  |
@@ -443,7 +455,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | City of New York | [Assistant Electrical Engineer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016898826-assistant-electrical-engineer) | Queens, NY, us |  | 2026-11-17 |  |
 | NOV | [Electrical Assembler](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/45425) | Fort Worth, TX, United States |  | 2026-11-17 |  |
 | CVS Health | [Benefits Verification Specialist- Work from home](https://jobs.cvshealth.com/us/en/job/R1088484) | Work at Home, Georgia, United States (remote) | $17 to $31.30/hour | 2026-11-17 |  |
-| Eye Care Partners | [Optical Technician / Optician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8945061002) | Saline, MI |  | 2026-11-17 |  |
 | GlobalFoundries | [GaN & Compound Semiconductor Device Technology Engineer (2027 New College Graduate)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/GaN---Compound-Semiconductor-Device-Technology-Engineer--2027-New-College-Graduate-_JR-2604443) | USA - New York - Malta | $85,000 to $146,000 | 2026-11-17 |  |
 | GlobalFoundries | [Heterogeneous Integrated Photonics Engineer (2027 New College Graduate)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Heterogeneous-Integrated-Photonics-Engineer--2027-New-College-Graduate-_JR-2604442) | USA - New York - Malta | $85,000 to $146,000 | 2026-11-17 |  |
 | Raymond James | [PCB Client Support Specialist I - RJ Bank](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers/job/Saint-Petersburg-Florida---United-States/PCB-Client-Support-Specialist-I---RJ-Bank_R-0013890) | Saint Petersburg, Florida - United States |  | 2026-11-17 |  |
@@ -476,7 +487,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BAYADA Home Health Care | [Caregiver / DSP](https://jobs.bayada.com/en/jobs?gh_jid=8936169002) | Butler, PA 16001 / 40.878140513 / -79.918558936 | $19/hour | 2026-11-11 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8936928002) | Calabash, NC 28467 / 33.913507446 / -78.568103836 | $16/hour | 2026-11-11 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Direct Support Professional / DSP](https://jobs.bayada.com/en/jobs?gh_jid=8936804002) | Hanover, PA 17331 / 39.794579828 / -76.97871054 | $18.50/hour | 2026-11-11 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Direct Support Professional (DSP) / Special Needs Caregiver](https://jobs.bayada.com/en/jobs?gh_jid=8936195002) | Mount Airy, NC 27030 / 36.494306114 / -80.623488171 | $16/hour | 2026-11-11 | FY2026 H-1B LCAs (1) |
 | Eye Care Partners | [Optical Technician / Optician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8936239002) | Conyers, GA |  | 2026-11-11 |  |
 | Lam Research | [Electrical Engineer 1](https://careers.lamresearch.com/careers/job/1099556271141) | Fremont, CA, US | $84,000 to $136,500 | 2026-11-11 | FY2026 H-1B LCAs (278) |
 | LotusWorks | [Junior Electrical Field Engineer](https://job-boards.eu.greenhouse.io/lotusworks/jobs/5026707101) | New Albany, Ohio, United States |  | 2026-11-11 | FY2026 H-1B LCAs (2) |
@@ -486,7 +496,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Motorola Solutions | [Electronics Quality Technician-I (Evening Shift)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Salt-Lake-City-UT---Factory/Electronics-Quality-Technician-I--Evening-Shift-_R70538-1) | Salt Lake City, UT - Factory | $30 to $32/hour | 2026-11-10 | FY2026 H-1B LCAs (143), US citizens/persons only |
 | KLA | [Optical Engineer](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Optical-Engineer_2643031-1) | Milpitas, CA | $117,800 to $200,300 | 2026-11-10 |  |
 | ANS | [Electrical Engineer (0-3 Years of Experience)](https://jobs.lever.co/ans/5aea1568-64c4-4c44-ab38-478c2d215490) | Overland Park, Kansas |  | 2026-11-10 |  |
-| Eye Care Partners | [Optical Technician / Optician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8935141002) | Fayetteville, NC |  | 2026-11-10 |  |
 | Intel | [IP Design Verification Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/IP-Design-Verification-Engineer_JR0288395) | US, California, Santa Clara (hybrid) | $105,650 to $149,150 | 2026-11-10 | no visa sponsorship |
 | Intel | [NM Silicon Photonics Lithography Process Development Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-New-Mexico-Albuquerque/NM-Silicon-Photonics-Lithography-Process-Development-Engineer_JR0289004) | US, New Mexico, Albuquerque | $99,030 to $188,890 | 2026-11-10 |  |
 | Outset Medical | [Design Verification/Reliability Tester](https://job-boards.greenhouse.io/outsetmedical/jobs/8927866002) | San Jose, California | $31 to $42/hour | 2026-11-10 | FY2026 H-1B LCAs (2) |
@@ -505,8 +514,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Base Power | [Electronics Design Engineer](https://jobs.ashbyhq.com/base-power/617e05a6-a617-4223-9e50-1fc12a12c95d) | Austin, TX |  | 2026-11-07 | FY2026 H-1B LCAs (12) |
 | Daimler Truck North America | [Manufacturing Controls Engineer I](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Detroit-MI-US/Manufacturing-Electrical-Equipment-Engineer_DT-19804) | Detroit, MI US | $74,000 to $94,000 | 2026-11-07 | FY2026 H-1B LCAs (30) |
 | Bank of America | [Merrill Advisor Development Program - Financial Advisor: Silicon Valley Market](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/San-Jose/Merrill-Advisor-Development-Program---Financial-Advisor--Silicon-Valley-Market_26041616-1) | San Jose | $80,000 to $90,000 | 2026-11-07 | FY2026 H-1B LCAs (2) |
-| BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8933127002) | Asheville, NC 28806 / 35.581282476 / -82.610950259 | $18/hour | 2026-11-07 | FY2026 H-1B LCAs (1) |
-| Cisco | [ASIC DFT Engineer I (Full Time) - United States](https://careers.cisco.com/global/en/job/2030926) | San Jose, California, United States of America | $107,800 to $157,400 | 2026-11-07 |  |
 | Infineon | [Graduate - Process Engineer](https://jobs.infineon.com/careers/job/563808972331435) | Leominster, MA, US | $80,000 to $95,000 | 2026-11-07 | US citizens/persons only |
 | Sopra Steria | [FPGA Verification Engineer (Entry Level)](https://jobs.smartrecruiters.com/SopraSteria1/744000160220699-fpga-verification-engineer-entry-level-) | East Hartford, CT, us |  | 2026-11-07 | US citizens/persons only |
 | MSR-FSR | [Analytical Test Technician - Semiconductor](https://apply.workable.com/j/E0A71D5855) | Chandler, Arizona, United States |  | 2026-11-07 |  |
@@ -600,7 +607,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Smithsonian Institution | [Electronics Engineer,(IS-855-12)](https://trustcareers.si.edu/en/postings/2ab4b90f-2086-4169-a680-ba937c037053) | Cambridge, MA |  | 2026-11-05 | FY2026 H-1B LCAs (3) |
 | Micron | [New College Grad - AMHS Equipment Engineer - ID1](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AMHS-Equipment-Engineer---ID1_JR115382) | Boise, ID - ID1 |  | 2026-11-04 |  |
 | AHRC NYC | [DSP Complex Needs - Brooklyn](https://jobs.smartrecruiters.com/AHRCNYC1/744000159624339-dsp-complex-needs-brooklyn) | Brooklyn, New York, us | $22/hour | 2026-11-04 | FY2026 H-1B LCAs (12) |
-| BAYADA Home Health Care | [Special Needs Caregiver / DSP](https://jobs.bayada.com/en/jobs?gh_jid=8930158002) | Morganton, NC 28655 / 35.734292883 / -81.713946648 | $16/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Keysight | [Recent Graduate-Process Engineer – Semiconductor Wafer Fabrication](https://jobs.keysight.com/careers-home/jobs/55351) | Santa Rosa, California | $76,870 to $191,030 | 2026-11-04 | US citizens/persons only |
 | Keysight | [Recent Graduate-Process Engineer – Advanced Semiconductor Packaging](https://jobs.keysight.com/careers-home/jobs/55350) | Santa Rosa, California | $76,870 to $191,030 | 2026-11-04 | US citizens/persons only |
 | Keysight | [Digital Physical Design Engineer](https://jobs.keysight.com/careers-home/jobs/55359) | Colorado Springs, Colorado | $96,150 to $160,250 | 2026-11-04 | no visa sponsorship, US citizens/persons only |
@@ -645,7 +651,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Carlisle | [R&D Process Engineer](https://jobs.smartrecruiters.com/Carlisle/3743990016057435-r-d-process-engineer-) | Senatobia, Mississippi, us (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | DH Pace | [Entry Door Installers (Hollow Metal, Wood, Frame and Hardware)](https://job-boards.greenhouse.io/dhpace/jobs/5448258008) | Port St. Lucie FL |  | 2026-11-04 |  |
 | Neros Technologies | [RF Test Technician](https://www.neros.tech/role?gh_jid=5260366007) | Torrance, California, United States | $92,500 to $129,500 | 2026-11-04 | defense-linked |
-| Relling | [Controls Engineer - New Grad](https://jobs.ashbyhq.com/Relling/44ce58c4-d5a1-436e-8687-870c8f9d778a) | San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
+| Relling | [Controls Engineer, New Grad](https://jobs.ashbyhq.com/Relling/44ce58c4-d5a1-436e-8687-870c8f9d778a) | San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Apex Technology, Inc. | [Early Power Electronics Engineer](https://jobs.ashbyhq.com/apex-technology-inc/45ad8156-0ec3-49a1-af81-22f3833337d0) | Los Angeles |  | 2026-11-04 | FY2026 H-1B LCAs (1), US citizens/persons only |
 | LG Energy Solution Arizona | [Engineer I, Equipment](https://job-boards.greenhouse.io/lgenergyaz/jobs/5441942008) | Queen Creek, Arizona |  | 2026-11-04 | FY2026 H-1B LCAs (13) |
 | Anduril Industries | [Electrical Engineer, Weapon Systems](https://boards.greenhouse.io/andurilindustries/jobs/5253515007?gh_jid=5253515007) | Costa Mesa, California, United States | $132,000 to $175,000 | 2026-11-04 | defense-linked |
@@ -668,13 +674,13 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Eye Care Partners | [Optical Technician - Training Provided](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8805383002) | Conyers, GA |  | 2026-11-04 |  |
 | Observable Space | [Optical Technician](https://jobs.ashbyhq.com/observable-space/5c3952b2-9533-46d7-97c2-a0c4fa1a90b1) | Los Angeles, CA (hybrid) |  | 2026-11-04 |  |
 | Cirrus Logic | [Product Test Engineer - New College Graduate](https://jobs.eu.lever.co/cirrus/12cd627f-7c7c-4737-b1e9-22edc752e35e) | Austin, Texas |  | 2026-11-04 | FY2026 H-1B LCAs (5), no visa sponsorship |
-| Syska Hennessy Group | [Electrical Engineer I](https://job-boards.greenhouse.io/syskahennessy/jobs/8175149) | San Francisco, CA | $76,029 to $109,043 | 2026-11-04 |  |
 | Syska Hennessy Group | [Electrical Engineer I](https://job-boards.greenhouse.io/syskahennessy/jobs/8175266) | Boston, MA | $68,788 to $98,182 | 2026-11-04 |  |
+| Syska Hennessy Group | [Electrical Engineer I](https://job-boards.greenhouse.io/syskahennessy/jobs/8175334) | Hamilton, NJ | $65,168 to $92,733 | 2026-11-04 |  |
+| Syska Hennessy Group | [Electrical Engineer I](https://job-boards.greenhouse.io/syskahennessy/jobs/8175254) | Dallas, TX | $65,168 to $92,751 | 2026-11-04 |  |
+| Syska Hennessy Group | [Electrical Engineer I](https://job-boards.greenhouse.io/syskahennessy/jobs/8175061) | Los Angeles, CA | $68,788 to $98,182 | 2026-11-04 |  |
 | Syska Hennessy Group | [Electrical Engineer I](https://job-boards.greenhouse.io/syskahennessy/jobs/8175597) | Tampa, FL | $57,927 to $82,890 | 2026-11-04 |  |
 | Syska Hennessy Group | [Electrical Engineer I](https://job-boards.greenhouse.io/syskahennessy/jobs/8175562) | Charlotte, NC | $58,950 to $97,733 | 2026-11-04 |  |
-| Syska Hennessy Group | [Electrical Engineer I](https://job-boards.greenhouse.io/syskahennessy/jobs/8175254) | Dallas, TX | $65,168 to $92,751 | 2026-11-04 |  |
-| Syska Hennessy Group | [Electrical Engineer I](https://job-boards.greenhouse.io/syskahennessy/jobs/8175334) | Hamilton, NJ | $65,168 to $92,733 | 2026-11-04 |  |
-| Syska Hennessy Group | [Electrical Engineer I](https://job-boards.greenhouse.io/syskahennessy/jobs/8175061) | Los Angeles, CA | $68,788 to $98,182 | 2026-11-04 |  |
+| Syska Hennessy Group | [Electrical Engineer I](https://job-boards.greenhouse.io/syskahennessy/jobs/8175149) | San Francisco, CA | $76,029 to $109,043 | 2026-11-04 |  |
 | Syska Hennessy Group | [Electrical Engineer I](https://job-boards.greenhouse.io/syskahennessy/jobs/8175337) | Richmond, VA | $65,168 to $92,751 | 2026-11-04 |  |
 | Voyant Photonics | [Electrical Engineer - Analog & Mixed-Signal](https://jobs.ashbyhq.com/voyant-photonics/ae08246e-3f98-4c39-91cf-bbd76e600f6a) | New York Office (HQ) |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | BGE Inc. Campus | [AUSTIN - Electrical Engineer-Power Systems, New Grad](https://job-boards.greenhouse.io/bgeinccampus/jobs/5416970008) | 101 W Louis Henna Blvd, Suite 400, Austin, Texas 78728 |  | 2026-11-04 |  |
@@ -708,7 +714,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Starpath Robotics | [Test Engineer - Space Solar](https://jobs.ashbyhq.com/starpath.space/f521a141-0075-4ba5-ab9f-a5b7748e2280) | Carson, CA |  | 2026-11-04 | US citizens/persons only |
 | Ambrosia Energy | [Electrical Build Technician](https://jobs.ashbyhq.com/Ambrosia-Energy/1c1dc1e5-0fba-429e-baca-7017c3eec9fe) | Austin, TX |  | 2026-11-04 | no visa sponsorship |
 | ASM | [Senior Process Engineer - Early Career (Fall 2026)](https://www.asm.com/open-vacancies/?gh_jid=4857007101) · Fall 2026 | US > Arizona > Phoenix |  | 2026-11-04 |  |
-| Applied Engineering | [Electrical Controls Engineer](https://www.go-applied.com/careers/openings/?gh_jid=4273734009) | Antigo, WI | $33 to $51/hour | 2026-11-04 | no visa sponsorship |
 | Arctiq | [SOC Analyst](https://arctiq.bamboohr.com/careers/246) | Nashville, Tennessee, United States (Remote) |  | 2026-11-04 | no visa sponsorship |
 | CannonDesign | [Electrical - Entry Level](http://www.cannondesign.com/careers/?gh_jid=8562759002) | St. Louis, MO |  | 2026-11-04 |  |
 | Valle del Sol | [Medical Billing/Verification Coordinator](https://ats.rippling.com/valle-del-sol/jobs/83978591-dca5-400a-aea8-3195535ef0ea) | Phoenix, AZ |  | 2026-11-04 | no visa sponsorship |
@@ -751,8 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ISG | [Electrical Engineer](https://isginc.pinpointhq.com/en/postings/83749e61-35a0-417f-9776-10c315cac2ba) | North Olmsted, Ohio |  | 2026-11-04 | US citizens/persons only |
 | John Deere | [Engineer, Electrical Systems](https://careers.deere.com/careers/job/137483239881) | Dubuque, IA, US |  | 2026-11-03 | no visa sponsorship |
 | GlobalFoundries | [Design Verification Engineer (2027 New College Graduate)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Design-Verification-Engineer--2027-New-College-Graduate-_JR-2604120) | USA - Texas - Richardson | $86,000 to $148,000 | 2026-11-03 |  |
-| Lam Research | [2027 PhD College Graduate - Process Engineer 3](https://careers.lamresearch.com/careers/job/1099556944140) | Fremont, CA, US | $104,000 to $192,000 | 2026-11-03 | FY2026 H-1B LCAs (278) |
-| Micron | [New College Grad- Dry Etch Equipment Engineer](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad--Dry-Etch-Equipment-Engineer_JR116865) | Boise, ID - Main Site |  | 2026-11-03 |  |
-| Infineon | [Graduate - Radiation Test Engineer](https://jobs.infineon.com/careers/job/563808972103694) | Leominster, MA, US | $78,000 to $81,000 | 2026-11-03 | US citizens/persons only |
-| Samsung Semiconductor | [CMP Equipment Install Engineer](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/1530-FM-973-Taylor-TX-USA/CMP-Process-Engineer_R121828) | 1530 FM 973 Taylor, TX, USA | $76,000 to $95,000 | 2026-11-02 | FY2026 H-1B LCAs (151) |
-| Capital One | [Full Time Branch Ambassador - Shenandoah](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Baton-Rouge-LA/Full-Time-Branch-Ambassador---Shenandoah_R1003993) | Baton Rouge, LA |  | 2026-11-02 | no visa sponsorship |

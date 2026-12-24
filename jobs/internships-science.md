@@ -1,11 +1,13 @@
 # Internships and co-ops: Science and research
 
-131 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
+132 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| MD Anderson | [Research Intern - Genetics](https://jobs.mdanderson.org/search/jobdetails/research-intern---genetics/cbb3786a-a05a-41a0-b4d8-e0929c2e1dd9) | Houston, Texas, US |  | 2026-12-24 |  |
+| MD Anderson | [Research Intern - Systems Biology](https://jobs.mdanderson.org/search/jobdetails/research-intern---systems-biology/d0ad0a9e-045a-4390-8610-e432440c00ef) | Houston, Texas, US | $28,000 to $37,440 | 2026-12-24 |  |
 | Eurofins | [Biochemistry Intern](https://jobs.smartrecruiters.com/Eurofins/744000168311339-biochemistry-intern) | Lancaster, PA, us |  | 2026-12-22 |  |
 | Warp Sciences | [Scientist, Chemistry Internship](https://jobs.ashbyhq.com/warp-sciences/e4a81c06-d10a-454d-9942-56a86ad4fe74) | South San Francisco |  | 2026-12-22 |  |
 | HPE | [HPE Labs Research Associate Intern](https://careers.hpe.com/us/en/job/1219930/HPE-Labs-Research-Associate-Intern) | Milpitas, California, United States of America | $90,002 to $193,752 | 2026-12-22 |  |
@@ -106,7 +108,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | KLA | [Chemistry R&D Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Totowa-NJ/Chemistry-R-D-Intern_2642152-1) · Summer 2027 | Totowa, NJ | $31.50 to $50/hour | 2026-10-24 |  |
 | Microsoft | [Research Intern - Gray Systems Lab (GSL)](https://apply.careers.microsoft.com/careers/job/1970393557045445) | Redmond, WA, US; Mountain View, CA, US | $6,810 to $14,610/month | 2026-10-23 | FY2026 H-1B LCAs (6,067) |
 | KLA | [Analytical Chemist Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Totowa-NJ/Analytical-Chemist-Intern_2642081-2) | Totowa, NJ | $31.50 to $50/hour | 2026-10-22 |  |
-| Varda | [Pharmaceutical Lab Internship (Crystallization) Summer 2027](https://job-boards.greenhouse.io/vardaspace/jobs/8040897003?gh_jid=8040897003) · Summer 2027 | El Segundo, California, United States |  | 2026-10-22 | US citizens/persons only |
 | Fluor | [Engineering Technician I- Chemical Engineering Internship](https://careers.fluor.com/careers/job/1099556116892) | Houston, US-TX, United States | $43,000 to $66,000 | 2026-10-21 |  |
 | HF Sinclair | [Intern Chemist](https://careers.hfsinclair.com/job/Petrolia-Intern-Chemist-PA-16050/1435063700/) | Petrolia, PA, US |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
 | Marathon Petroleum | [Refining Chemical Engineering Intern/Co-op Summer 2027](https://mpc.wd1.myworkdayjobs.com/MPCCareers/job/Findlay-Ohio/Refining-Chemical-Engineering-Intern-Co-op-Summer-2027_00024022) · Summer 2027 | Findlay, Ohio |  | 2026-10-20 | no visa sponsorship |

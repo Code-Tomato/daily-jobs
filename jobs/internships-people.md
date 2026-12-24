@@ -1,11 +1,13 @@
 # Internships and co-ops: HR, legal and policy
 
-434 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
+430 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Deloitte | [Internal Services - Intern - Legal - Summer 2027](https://apply.deloitte.com/en_US/careers/JobDetail/Internal-Services-Intern-Legal-Summer-2027/379300) · Summer 2027 | New York, New York, United States | $45/hour | 2026-12-24 | FY2026 H-1B LCAs (8), no visa sponsorship |
+| SentinelOne | [Legal Intern](https://www.sentinelone.com/jobs/?gh_jid=8236578003) | United States - Remote | $32 to $33/hour | 2026-12-24 | FY2026 H-1B LCAs (4) |
 | Electronic Arts | [Commercial Legal Intern (JD Level) - Summer 2027](https://jobs.ea.com/en_US/careers/JobDetail/Commercial-Legal-Intern-JD-Level-Summer-2027/216931) · Summer 2027 | Los Angeles - Del Rey, United States of America (hybrid) |  | 2026-12-23 | FY2026 H-1B LCAs (129) |
 | TikTok | [Talent Acquisition Intern (Product and Design) - 2027 Start](https://lifeattiktok.com/search/7721973320694024453) | Los Angeles, California, United States of America |  | 2026-12-23 | FY2026 H-1B LCAs (409) |
 | Airbnb | [Legal Intern, Policy](https://careers.airbnb.com/positions/8501658?gh_jid=8501658) · Summer 2027 | United States |  | 2026-12-22 | welcomes CPT / OPT, FY2026 H-1B LCAs (193), no visa sponsorship |
@@ -27,10 +29,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Extant Aerospace | [Quality and Compliance Summer Intern](https://extantaero.bamboohr.com/careers/204) · Summer | Melbourne, Florida, United States |  | 2026-12-18 |  |
 | InterSystems | [Government Affairs Intern](https://job-boards.greenhouse.io/intersystems/jobs/8237331003) | Boston, MA |  | 2026-12-18 | FY2026 H-1B LCAs (53) |
 | ITS Logistics, LLC | [Talent Acquisition Intern - Liberty (West Center)](https://job-boards.greenhouse.io/itslogisticsllc/jobs/5513844008) | Reno, Nevada, United States |  | 2026-12-18 |  |
-| Kiewit | [Talent Management Intern - Kiewit Talent Development (Summer 2027)](https://kiewitcareers.kiewit.com/job/Omaha-Talent-Management-Intern-Kiewit-Talent-Development-%28Summer-2027%29-NE-68046/1459704400/) · Summer 2027 | Omaha, NE, US |  | 2026-12-18 | FY2026 H-1B LCAs (17) |
 | Planet Labs | [Intern, Human Resources & Tech Enablement](https://job-boards.greenhouse.io/planetlabs/jobs/8460762) · Summer 2027 | San Francisco, CA (hybrid) | $35 to $50/hour | 2026-12-18 | US citizens/persons only |
 | Wellmark, Inc. | [Human Resources Internship](https://jobs.smartrecruiters.com/WellmarkInc/744000167746228-human-resources-internship-) | Des Moines, IA, us (hybrid) |  | 2026-12-18 |  |
-| Goldman Sachs | [2027, Americas, Returnship Program, Dallas, Compliance, Seasonal Intern](https://higher.gs.com/roles/191689) | Dallas, TX, United States |  | 2026-12-17 |  |
 | ACLU of New Jersey | [Summer Legal Intern 2027- ACLU-NJ](https://job-boards.greenhouse.io/aclunj/jobs/5511694008) · Summer | Newark, NJ |  | 2026-12-16 |  |
 | Anchor QEA | [Internship - Legal](https://anchorqea.bamboohr.com/careers/882) · Summer 2027 | Houston, Texas, United States | $23/hour | 2026-12-16 | FY2026 H-1B LCAs (2) |
 | Corcept Therapeutics | [Legal & IP Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290792004) | Redwood City, California, United States | $27 to $33/hour | 2026-12-16 |  |
@@ -38,7 +38,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Garmin | [Legal Intern (L1)](https://careers.garmin.com/careers-home/jobs/24128) · Summer 2027 | Olathe, Kansas |  | 2026-12-16 |  |
 | J.S. Held LLC | [Talent Development Internship (Master's or PHD)](https://jobs.smartrecruiters.com/JSHeldLLC/744000167221309-talent-development-internship-master-s-or-phd-) | New York, NY, us | $25/hour | 2026-12-16 | FY2026 H-1B LCAs (2) |
 | Jack Henry | [Security Compliance & Assurance Intern - Summer 2027](https://careers.jackhenry.com/job/springfield/security-compliance-and-assurance-intern-summer-2027/42859/104644802624) · Summer 2027 | Springfield, Missouri | $25/hour | 2026-12-16 | no visa sponsorship, US citizens/persons only |
-| Kiewit | [Field HR Intern - Kiewit Industrial District (Summer 2027)](https://kiewitcareers.kiewit.com/job/Abilene-Field-HR-Intern-Kiewit-Industrial-District-%28Summer-2027%29-TX-79601/1459001800/) · Summer 2027 | Abilene, TX, US |  | 2026-12-16 | FY2026 H-1B LCAs (17) |
 | Law Offices of Sabrina Li | [Bilingual Legal Intern (Mandarin)](https://apply.workable.com/j/D4E8335717) | Santa Ana, California, United States |  | 2026-12-16 |  |
 | Emerson Collective | [Summer Intern, Chicago CRED: Policy](https://jobs.lever.co/emersoncollective/ec75d511-b085-4539-b61d-5ba65ecac1aa) · Summer | Chicago, IL | $25/hour | 2026-12-16 | FY2026 H-1B LCAs (1) |
 | Emerson Collective | [Summer Intern, Immigration: Federal Policy](https://jobs.lever.co/emersoncollective/9f2336bb-b947-4027-a6a6-a30fe53adf27) · Summer | Washington, D.C. | $25/hour | 2026-12-16 | FY2026 H-1B LCAs (1) |
@@ -126,13 +125,13 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | OpenSesame | [People Team Internship - Summer 2027](https://boards.greenhouse.io/opensesame/jobs/8418231?gh_jid=8418231) · Summer 2027 | Remote | $20/hour | 2026-11-26 |  |
 | Superhuman (Grammarly) | [Commercial Legal Intern (New York)](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/27e71e6d-71a3-439d-8c1a-d918f6fb4917) | Hub - New York | $38/hour | 2026-11-26 |  |
 | Superhuman (Grammarly) | [Product Legal Intern (San Francisco)](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/67f2ea53-e05d-4924-81b7-96c928d29c45) | Hub - San Francisco | $38/hour | 2026-11-26 |  |
+| Kiewit | [Field HR Intern- TIC Power](https://kiewitcareers.kiewit.com/TIC/job/Redfield-Field-HR-Intern-TIC-Power-AR/1453599800/) | Forsyth, GA, US |  | 2026-11-25 | FY2026 H-1B LCAs (17) |
 | JPMorgan Chase | [2027 Market Risk Management Internship - Emerging Talent Summer Experience Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811859) · Summer | New York, NY, United States |  | 2026-11-25 |  |
 | Centene | [Emerging Talent Attraction Solutions Intern (Undergraduate - Summer)](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Emerging-Talent-Attraction-Solutions-Intern--Undergraduate---Summer-_1654898) · Summer | Remote-MO | $20 to $22/hour | 2026-11-25 |  |
 | Americans United for Separation of Church & State | [Legal Document Archivist Intern](https://americansunited.bamboohr.com/careers/95) | Washington, District of Columbia, United States |  | 2026-11-25 |  |
 | Divergent | [Summer 2027 Legal Intern](https://job-boards.greenhouse.io/divergent/jobs/5376576008) · Summer 2027 | Torrance, California, United States | $34.73 to $47.75/hour | 2026-11-25 |  |
 | GoFundMe | [College Athlete Engagement Intern, Summer 2027](https://job-boards.greenhouse.io/gofundme/jobs/8380054) · Summer 2027 | San Diego, CA; San Francisco, CA (hybrid) | $30/hour | 2026-11-25 |  |
 | GoFundMe | [Social & Community Intern, Summer 2027](https://job-boards.greenhouse.io/gofundme/jobs/8380150) · Summer 2027 | San Francisco, CA (hybrid) | $30/hour | 2026-11-25 |  |
-| Kiewit | [Field HR Intern- TIC Power](https://kiewitcareers.kiewit.com/TIC/job/Redfield-Field-HR-Intern-TIC-Power-AR/1453599800/) | Forsyth, GA, US |  | 2026-11-25 | FY2026 H-1B LCAs (17) |
 | National Center on Sexual Exploitation | [Internship: Public Policy (Summer 2027)](https://ncose.bamboohr.com/careers/220) · Summer 2027 | Washington, District of Columbia, United States |  | 2026-11-25 |  |
 | Ppfa | [Litigation Intern](https://jobs.lever.co/ppfa/8878c5a0-efe3-49ec-a4f6-25587d1ca0d9) | New York, NY (hybrid) | $22/hour | 2026-11-25 |  |
 | Formlabs | [Campus Recruiting Intern (Winter/Spring 2027)](https://careers.formlabs.com/job/8413030/apply/?gh_jid=8413030) · Spring 2027 | Somerville, MA |  | 2026-11-24 | FY2026 H-1B LCAs (19) |
@@ -150,7 +149,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Trove Brands | [Legal Intern- Summer 2027](https://job-boards.greenhouse.io/trovebrands/jobs/4515508009) · Summer 2027 | Lehi, UT |  | 2026-11-20 |  |
 | Panasonic North America | [Customs Compliance Intern](https://careers.na.panasonic.com/careers-home/jobs/53760) | Newark, New Jersey | $20 to $28/hour | 2026-11-20 |  |
 | TikTok | [Talent Acquisition Intern (TikTok Shop) - 2027 Start](https://lifeattiktok.com/search/7709668540185856261) | San Jose, California, United States of America |  | 2026-11-20 | FY2026 H-1B LCAs (409) |
-| Heritage Holding | [Talent Acquisition Intern](https://jobs.ashbyhq.com/heritage-holding/1aceb5b1-c468-4777-9f71-4240278c65fa) | Boston, MA |  | 2026-11-19 |  |
 | Western Midstream | [HR Intern](https://careers.westernmidstream.com/job/The-Woodlands-HR-Intern-TX-77380/1451589200/) | The Woodlands, TX, US |  | 2026-11-18 | no visa sponsorship |
 | Minitab | [Legal Intern](https://job-boards.greenhouse.io/minitab/jobs/8200710003) | State College, Pennsylvania, United States |  | 2026-11-18 | FY2026 H-1B LCAs (2), no visa sponsorship |
 | The Quality Group | [Internship (gn) Recruiting](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5040449101) | Elmshorn, Schleswig-Holstein (hybrid) |  | 2026-11-18 |  |
@@ -207,8 +205,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [Public Policy Project Intern (Global Public Policy) - 2027 Start](https://lifeattiktok.com/search/7703825592002431237) | Washington D.C., District of Columbia, United States of America |  | 2026-11-06 | FY2026 H-1B LCAs (409), no visa sponsorship |
 | IMA Financial Group | [Human Resources Intern - Summer 2027](https://imacorp.com/careers/openings/5275345007?gh_jid=5275345007) · Summer 2027 | Denver, CO; Wichita, KS |  | 2026-11-05 |  |
 | IMA Financial Group | [Enterprise Benefits Solutions Intern - Summer 2027](https://imacorp.com/careers/openings/5275235007?gh_jid=5275235007) · Summer 2027 | Denver, CO | $18 to $22/hour | 2026-11-05 |  |
-| IMA Financial Group | [Employee Benefits Intern - Summer 2027](https://imacorp.com/careers/openings/5274449007?gh_jid=5274449007) · Summer 2027 | Pasadena, CA | $18 to $22/hour | 2026-11-05 |  |
 | IMA Financial Group | [Employee Benefits Intern - Summer 2027](https://imacorp.com/careers/openings/5274428007?gh_jid=5274428007) · Summer 2027 | Atlanta, GA |  | 2026-11-05 |  |
+| IMA Financial Group | [Employee Benefits Intern - Summer 2027](https://imacorp.com/careers/openings/5274449007?gh_jid=5274449007) · Summer 2027 | Pasadena, CA | $18 to $22/hour | 2026-11-05 |  |
 | IMA Financial Group | [Employee Benefits Private Equity M&A Intern - Summer 2027](https://imacorp.com/careers/openings/5274498007?gh_jid=5274498007) · Summer 2027 | Denver, CO | $18 to $22/hour | 2026-11-05 |  |
 | IMA Financial Group | [Employee Benefits Intern - Summer 2027](https://imacorp.com/careers/openings/5275283007?gh_jid=5275283007) · Summer 2027 | Overland Park, KS |  | 2026-11-05 |  |
 | IMA Financial Group | [Employee Benefits Intern - Summer 2027](https://imacorp.com/careers/openings/5274464007?gh_jid=5274464007) · Summer 2027 | Harrison, NY (hybrid) | $18 to $22/hour | 2026-11-05 |  |
@@ -398,15 +396,13 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Garmin | [International Trade Compliance Intern](https://careers.garmin.com/careers-home/jobs/19975) | Olathe, Kansas |  | 2026-10-20 |  |
 | SLB | [Learning & Competency Training Intern](https://careers.slb.com/jobdescription.aspx?id=EF18559-en_US%201) | Houston, United States |  | 2026-10-20 |  |
 | SLB | [Student Intern](https://careers.slb.com/jobdescription.aspx?id=EF20777-en_US%201) | Houston, United States |  | 2026-10-20 |  |
-| SLB | [Student Intern](https://careers.slb.com/jobdescription.aspx?id=EF20778-en_US%201) | Houston, United States |  | 2026-10-20 |  |
 | SLB | [HR Intern](https://careers.slb.com/jobdescription.aspx?id=EF20908-en_US%201) | Shreveport, United States |  | 2026-10-20 |  |
 | SLB | [Student Intern](https://careers.slb.com/jobdescription.aspx?id=EF20376-en_US%201) | Houston, United States |  | 2026-10-20 |  |
+| SLB | [Student Intern](https://careers.slb.com/jobdescription.aspx?id=EF20778-en_US%201) | Houston, United States |  | 2026-10-20 |  |
+| SLB | [HR Intern](https://careers.slb.com/jobdescription.aspx?id=EF20393-en_US%201) | Houston, United States |  | 2026-10-20 |  |
 | SLB | [Student Intern](https://careers.slb.com/jobdescription.aspx?id=EF20377-en_US%201) | Houston, United States |  | 2026-10-20 |  |
 | SLB | [HR Intern](https://careers.slb.com/jobdescription.aspx?id=EF20388-en_US%201) | Houston, United States |  | 2026-10-20 |  |
-| SLB | [HR Intern](https://careers.slb.com/jobdescription.aspx?id=EF20393-en_US%201) | Houston, United States |  | 2026-10-20 |  |
 | SLB | [HR Intern](https://careers.slb.com/jobdescription.aspx?id=EF20909-en_US%201) | Houston, United States |  | 2026-10-20 |  |
-| Cisco | [Legal Summer Intern Rising 2L (Intern) - United States](https://careers.cisco.com/global/en/job/2025447) · Summer | Research Triangle Park, North Carolina, United States of America | $44,000 to $185,000 | 2026-10-20 |  |
-| Cisco | [Legal Rising 3L (Intern) - United States](https://careers.cisco.com/global/en/job/2025449) | Research Triangle Park, North Carolina, United States of America | $44,000 to $185,000 | 2026-10-20 |  |
 | Constellation Energy | [2027 Summer Public Policy Intern (Kennett Square, PA)](https://jobs.constellationenergy.com/careers-home/jobs/138711) · Summer 2027 | Kennett Square, Pennsylvania |  | 2026-10-20 |  |
 | Kinder Morgan | [2027 BOLT Intern - Land and Right of Way (OSG)](https://careers.kindermorgan.com/careers-home/jobs/6183) | HOUSTON, Texas |  | 2026-10-20 | FY2026 H-1B LCAs (5) |
 | Coinbase | [Payment Risk Intern](https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447) · Summer 2027 | Hybrid - New York, NY | $40/hour | 2026-10-20 | FY2026 H-1B LCAs (136) |

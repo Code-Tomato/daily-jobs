@@ -1,6 +1,6 @@
 # Internships and co-ops: Product, program and project management
 
-220 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
+217 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -115,11 +115,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/94C2A22520) · Summer 2027 | Williamstown, Massachusetts, United States | $24 to $29/hour | 2026-11-06 |  |
 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/42F079276A) · Summer 2027 | Milford, Massachusetts, United States | $24 to $29/hour | 2026-11-06 |  |
 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/B8B145E530) · Summer 2027 | Orono, Maine, United States | $24 to $29/hour | 2026-11-06 |  |
-| Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/0D83791ECD) · Summer 2027 | Providence, Rhode Island, United States | $24 to $29/hour | 2026-11-06 |  |
 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/EA6D23D182) · Summer 2027 | Portland, Maine, United States | $24 to $29/hour | 2026-11-06 |  |
 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/D7B746CBAC) · Summer 2027 | Manchester, New Hampshire, United States | $24 to $29/hour | 2026-11-06 |  |
 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/C8E7DF01D1) · Summer 2027 | Albany, New York, United States | $24 to $29/hour | 2026-11-06 |  |
-| Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/801BFE4AE8) · Summer 2027 | Hamilton, New York, United States | $24 to $29/hour | 2026-11-06 |  |
 | TikTok | [POI Content Product Manager Intern (TikTok Local Services) - 2027 Start](https://lifeattiktok.com/search/7696000179569854725) | San Jose, California, United States of America |  | 2026-11-06 | FY2026 H-1B LCAs (409) |
 | Wind Energy Transmission Texas | [Summer 2027 Project Management Intern](https://windenergyoftexas.bamboohr.com/careers/147) · Summer 2027 | Austin, Texas, United States |  | 2026-11-05 |  |
 | Franklin Electric | [Summer 2027 Project Management Intern](https://franklin-electric.pinpointhq.com/en/postings/dbd3aa29-6eb7-4f3a-a927-e65ba127499f) · Summer 2027 | Fort Wayne, Indiana |  | 2026-11-05 |  |
@@ -201,7 +199,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Navy Federal Credit Union | [Summer Associate Internship (Project Management)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/32366) · Summer | Vienna, VA, United States |  | 2026-10-20 | FY2026 H-1B LCAs (120) |
 | Navy Federal Credit Union | [Summer Associate Internship (Program Manager/Experience Owner)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/32454) · Summer | Pensacola, FL, United States |  | 2026-10-20 | FY2026 H-1B LCAs (120) |
 | Quanta Services | [Quanta Services Internship(s) - Project Management / Summer 2027](https://careers-quanta.icims.com/jobs/18319/quanta-services-internship%28s%29---project-management-%7c-summer-2027/job) · Summer 2027 | Houston, TX |  | 2026-10-20 |  |
-| Coinbase | [Associate Product Manager Intern](https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322) · Summer 2027 | Hybrid - San Francisco, CA | $55/hour | 2026-10-20 | FY2026 H-1B LCAs (136) |
 | Kinder Morgan | [2027 BOLT Intern – Engineering (Integrity-OSG)](https://careers.kindermorgan.com/careers-home/jobs/6182) | HOUSTON, Texas |  | 2026-10-20 | FY2026 H-1B LCAs (5) |
 | ByteDance | [Product Management Project Intern (Global Payment) - 2027 Start](https://joinbytedance.com/search/7686394581777631541) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
 | TikTok | [Recommendation Product Manager Intern (TikTok-Product-Content Ecosystem)- 2027 Summer](https://lifeattiktok.com/search/7667874197682899205) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |

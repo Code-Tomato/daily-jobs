@@ -1,6 +1,6 @@
 # Internships and co-ops: Education
 
-74 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
+73 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -76,7 +76,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | The Aparecio Foundation, NFP | [Arts & Culture Curriculum Intern/Volunteer](https://jobs.smartrecruiters.com/TheAparecioFoundationNFP/86096847-arts-culture-curriculum-intern-volunteer) | Chicago, IL, us |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Early Education Apprentice](https://ymcaboston.pinpointhq.com/en/postings/6e9b7868-9cb7-47e7-bd61-b5ae3bba400a) | Boston, Massachusetts |  | 2026-11-04 |  |
 | Amgen | [Grad Intern – Amgen Library (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Grad-Intern---Amgen-Library--Summer-2027-_R-259871) · Summer 2027 | United States - Remote | $35.34 to $42.20/hour | 2026-11-03 |  |
-| NASA JPL | [Business Admin (Academic Part Time Intern)](https://www.jpl.jobs/us/en/job/R6200) | Pasadena, California, United States of America | $21 to $22.50/hour | 2026-11-03 |  |
 | Federal Reserve System | [Summer 2027 Intern - Information and Library Science](https://rb.wd5.myworkdayjobs.com/FRS/job/Chicago-IL/Summer-2027-Intern---Information-and-Library-Science_R-0000033639-1) · Summer 2027 | Chicago, IL | $20/hour | 2026-10-20 | no visa sponsorship |
 | NASA JPL | [Academic Part Time Intern](https://www.jpl.jobs/us/en/job/R6089) | Pasadena, California, United States of America | $21 to $22.50/hour | 2026-10-20 |  |
 | Blue Origin | [Summer 2027 Education Programs and Outreach Intern - Undergraduate](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Summer-2027-Education-Programs-and-Outreach-Intern---Undergraduate_R71515) · Summer 2027 | Greater Seattle Area | $28/hour | 2026-10-19 | US citizens/persons only |

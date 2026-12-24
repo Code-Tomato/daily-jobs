@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Mechanical, aerospace and manufacturing
 
-415 open, newest first (by the date the scraper first saw them), updated 2026-12-23.
+408 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -24,7 +24,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Toyota Research Institute | [Robotics Intern, Interactive Robot Policy Learning](https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab) | Cambridge, MA | $40 to $63/hour | 2026-12-17 | FY2026 H-1B LCAs (21) |
 | Siemens Energy | [Manufacturing Technician 1](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Manufacturing-Technician-1/309173) | Alpharetta, Georgia, United States |  | 2026-12-17 | FY2026 H-1B LCAs (88) |
 | Ayar Labs | [Intern, Packaging Reliability Engineering](https://ayarlabs.com/careers/?gnk=job&gni=8a78859fa2397f4601a27f67a7434f7c) | San Jose, CA, United States | $50 to $60/hour | 2026-12-16 | FY2026 H-1B LCAs (18) |
-| Bright Machines | [Robotics Engineering Intern](https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9) | Burlingame, California |  | 2026-12-16 | FY2026 H-1B LCAs (9) |
 | Rocket EMS | [Mechanical Assembler](https://job-boards.greenhouse.io/rocketems/jobs/4551068009) | San Jose, CA | $23 to $28/hour | 2026-12-16 | FY2026 H-1B LCAs (3) |
 | Rocket EMS | [Mechanical Assembler (Second Shift)](https://job-boards.greenhouse.io/rocketems/jobs/4551078009) | San Jose, CA | $23 to $28/hour | 2026-12-16 | FY2026 H-1B LCAs (3) |
 | Rocket EMS | [Mechanical Assembler](https://job-boards.greenhouse.io/rocketems/jobs/4540636009) | Santa Clara, CA | $22 to $24/hour | 2026-12-16 | FY2026 H-1B LCAs (3) |
@@ -192,7 +191,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Entegris | [Mechanical Engineering Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Mechanical-Engineering-Intern_REQ-15834) · Summer 2027 | Billerica, MA | $20 to $30/hour | 2026-11-11 | FY2026 H-1B LCAs (29) |
 | LotusWorks | [Junior Mechanical Field Engineer](https://job-boards.eu.greenhouse.io/lotusworks/jobs/5032630101) | New Albany, Ohio, United States |  | 2026-11-11 | FY2026 H-1B LCAs (2) |
 | LotusWorks | [Junior Welding Inspector](https://job-boards.eu.greenhouse.io/lotusworks/jobs/5029168101) | New Albany, Ohio, United States |  | 2026-11-11 | FY2026 H-1B LCAs (2) |
-| PsiQuantum | [Cryogenic Mechanical Engineer](https://www.psiquantum.com/open-roles?gh_jid=8200573003) | Milpitas, California | $101,300 to $148,700 | 2026-11-11 | FY2026 H-1B LCAs (24) |
 | Formlabs | [Mechanical Engineering Intern (Summer 2027)](https://careers.formlabs.com/job/8199928/apply/?gh_jid=8199928) · Summer 2027 | Somerville, MA |  | 2026-11-11 | FY2026 H-1B LCAs (19) |
 | Formlabs | [Materials Intern (Summer 2027)](https://careers.formlabs.com/job/8212692/apply/?gh_jid=8212692) · Summer 2027 | Somerville, MA |  | 2026-11-11 | FY2026 H-1B LCAs (19) |
 | Formlabs | [PhD Intern - Materials Science (Summer 2027)](https://careers.formlabs.com/job/8212694/apply/?gh_jid=8212694) · Summer 2027 | Somerville, MA |  | 2026-11-11 | FY2026 H-1B LCAs (19) |
@@ -254,7 +252,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Alarm.com | [Quality Engineer](https://job-boards.greenhouse.io/alarmcom/jobs/8870659002) | Tysons, Virginia | $85,000 | 2026-11-04 | FY2026 H-1B LCAs (8) |
 | Beauty Manufacturing Solutions Corp | [Quality Control Technician I (Raw Materials)](https://ats.rippling.com/bmsc-careers/jobs/b7e7cbf9-ba36-41c9-a1e2-dee407bd5b4b) | Coppell, TX |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Studyfetch | [Robotics Intern, Learning Kits & Curriculum](https://ats.rippling.com/studyfetch/jobs/2ba84837-7cb6-4278-bd58-ad554ee0b8f5) | Beverly Hills, CA | $3,500/month | 2026-11-04 | FY2026 H-1B LCAs (2) |
-| Relling | [Mechatronics Engineer - New Grad](https://jobs.ashbyhq.com/Relling/5f0c9337-ea45-45e2-9608-c53530d4d422) | San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
+| Relling | [Mechatronics Engineer, New Grad](https://jobs.ashbyhq.com/Relling/5f0c9337-ea45-45e2-9608-c53530d4d422) | San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Relling | [Mechatronics Engineering Intern](https://jobs.ashbyhq.com/Relling/91369822-84d7-4d24-b2e8-287201f00acd) | San Francisco |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Batchelor & Kimball | [Mechanical Intern](https://bkimechanical.bamboohr.com/careers/506) | Muskogee, Oklahoma, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | INFICON | [Mechanical Engineering Intern](https://jobs.smartrecruiters.com/INFICON2/744000152700779-mechanical-engineering-intern) | East Syracuse, NY, us | $18 to $26/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
@@ -336,14 +334,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Analog Devices | [Integration Engineer](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-OR-Beaverton/Integration-Engineer_R265608) | US, OR, Beaverton | $75,200 to $103,400 | 2026-10-21 | FY2026 H-1B LCAs (233) |
 | Entegris | [Engineer I, Mechanical Engineering](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/San-Luis-Obispo-CA/Engineer-I--Mechanical-Engineering_REQ-15080) | San Luis Obispo, CA | $90,000 to $95,000 | 2026-10-21 | FY2026 H-1B LCAs (29) |
 | Kiewit | [Mechanical Designer - Kiewit Industrial & Water Engineering](https://kiewitcareers.kiewit.com/job/Lenexa-Mechanical-Designer-Kiewit-Industrial-&-Water-Engineering-KS/1412123700/) | Lenexa, KS, US |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Kiewit | [Safety Internship - Mining (Summer 2027)](https://kiewitcareers.kiewit.com/job/Gillette-Safety-Internship-Mining-%28Summer-2027%29-WY/1429411700/) · Summer 2027 | Lone Tree, CO, US | $20 to $24/hour | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Kiewit | [Safety Internship - Infrastructure West (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lenexa-Safety-Internship-Infrastructure-West-%28Summer-2027%29-KS/1429895800/) · Summer 2027 | Portland, OR, US | $20 to $24/hour | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Kiewit | [Equipment/Mechanical Engineer Intern - Kiewit Mining Group 2027](https://kiewitcareers.kiewit.com/job/Gillette-EquipmentMechanical-Engineer-Intern-Kiewit-Mining-Group-2027-WY/1428343700/) | Soda Springs, ID, US | $21 to $25/hour | 2026-10-20 | FY2026 H-1B LCAs (17) |
+| Kiewit | [Safety Internship - Mining (Summer 2027)](https://kiewitcareers.kiewit.com/job/Gillette-Safety-Internship-Mining-%28Summer-2027%29-WY/1429411700/) · Summer 2027 | Dillon, MT, US | $20 to $24/hour | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Kiewit | [Safety Internship - Infrastructure East (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lenexa-Safety-Internship-Infrastructure-East-%28Summer-2027%29-KS/1428344800/) · Summer 2027 | Nashville, TN, US | $20 to $24/hour | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Kiewit | [Mining Engineer - Kiewit Mining Group 2027](https://kiewitcareers.kiewit.com/job/Gillette-Mining-Engineer-Kiewit-Mining-Group-2027-WY/1428289800/) | Soda Springs, ID, US | $86,000 to $95,000 | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Kiewit | [Engineering Intern - Kiewit Mining Group 2027](https://kiewitcareers.kiewit.com/job/Gillette-Engineering-Intern-Kiewit-Mining-Group-2027-WY/1427081600/) | Dillon, MT, US | $21 to $25/hour | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Kiewit | [Structural Design Intern - Kiewit Nuclear Solutions (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lenexa-Structural-Design-Intern-Kiewit-Nuclear-Solutions-%28Summer-2027%29-KS/1425394800/) · Summer 2027 | Oak Ridge, TN, US |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Baylor Scott & White Health | [Nuclear Med Tech PRN](https://jobs.bswhealth.com/us/en/job/25021619) | Plano, Texas, United States |  | 2026-10-20 | FY2026 H-1B LCAs (13) |
 | NVIDIA | [NVIDIA 2027 Internships: Autonomous Vehicles and Robotics](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496) | US, CA, Santa Clara |  | 2026-10-20 | FY2026 H-1B LCAs (2,985) |
 | Trimble | [Warehouse Materials Handler](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Warehouse-Materials-Handler_R57649) | US - OH, Dayton | $17.21 to $21.54/hour | 2026-10-20 | FY2026 H-1B LCAs (56) |
 | Entegris | [Mechanical Engineer Co-Op](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Round-Rock-TX/Mechanical-Engineer-Co-Op_REQ-14675) · Spring 2027 | Round Rock, TX |  | 2026-10-20 | FY2026 H-1B LCAs (29) |
