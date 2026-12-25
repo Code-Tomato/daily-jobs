@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Civil, construction and environmental
 
-185 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
+185 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -19,7 +19,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Sequoia Services | [Construction Laborer / Off Road Truck Driver](https://seqserv.bamboohr.com/careers/344) | Mooresboro, North Carolina, United States |  | 2026-12-19 | FY2026 H-1B LCAs (3) |
 | Shield AI | [Engineer I, Structural Analysis (R5164)](https://jobs.ashbyhq.com/shield/c2302c64-26bc-4646-bd9b-2168995bf2fc) | Seattle, WA, US |  | 2026-12-19 | defense-linked, FY2026 H-1B LCAs (2) |
 | Geo-Technology Associates Inc. | [Geotechnical Engineering Technician Internship](https://apply.workable.com/j/5E32C42A4A) · Summer 2027 | Alliance, Ohio, United States | $18 to $20/hour | 2026-12-18 | FY2026 H-1B LCAs (1) |
-| HF Sinclair | [Intern, Construction - Project Controls](https://careers.hfsinclair.com/job/Tulsa-Intern%2C-Construction-Project-Controls-OK-74107/1459260800/) | El Dorado, KS, US |  | 2026-12-17 | FY2026 H-1B LCAs (6) |
+| HF Sinclair | [Intern, Construction - Project Controls](https://careers.hfsinclair.com/job/Tulsa-Intern%2C-Construction-Project-Controls-OK-74107/1459260800/) | Dallas, TX, US |  | 2026-12-17 | FY2026 H-1B LCAs (6) |
 | Kiewit | [Project Engineer - Kiewit Power Delivery](https://kiewitcareers.kiewit.com/job/Westlake-Project-Engineer-Kiewit-Power-Delivery-TX/1459172500/) | Westlake, TX, US |  | 2026-12-17 | FY2026 H-1B LCAs (17) |
 | Sequoia Services | [Construction Laborer](https://seqserv.bamboohr.com/careers/334) | Vass, North Carolina, United States |  | 2026-12-17 | FY2026 H-1B LCAs (3) |
 | Anchor QEA | [Internship - Environmental Engineering](https://anchorqea.bamboohr.com/careers/881) | Seattle, Washington, United States | $23/hour | 2026-12-16 | FY2026 H-1B LCAs (2) |

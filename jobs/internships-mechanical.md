@@ -1,11 +1,16 @@
 # Internships and co-ops: Mechanical, aerospace and manufacturing
 
-1,025 open, newest first (by the date the scraper first saw them), updated 2026-12-24. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,029 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| SOCOTEC | [Construction Materials Engineering Technician Co-Op/Internship](https://jobs.smartrecruiters.com/Socotec/744000168908340-construction-materials-engineering-technician-co-op-internship) | Schuylerville, NY, us |  | 2026-12-25 | FY2026 H-1B LCAs (3), clearance |
+| SOCOTEC | [Construction Materials Engineering Technician Co-Op/Internship](https://jobs.smartrecruiters.com/Socotec/744000168908445-construction-materials-engineering-technician-co-op-internship) | Harpursville, NY, us |  | 2026-12-25 | FY2026 H-1B LCAs (3), clearance |
+| SOCOTEC | [Construction Materials Engineering Technician Co-Op/Internship](https://jobs.smartrecruiters.com/Socotec/744000168908379-construction-materials-engineering-technician-co-op-internship) | Newtown, CT, us |  | 2026-12-25 | FY2026 H-1B LCAs (3), clearance |
+| SOCOTEC | [Construction Materials Engineering Technician Co-Op/Internship](https://jobs.smartrecruiters.com/Socotec/744000168908260-construction-materials-engineering-technician-co-op-internship) | Hamptonburgh, NY, us |  | 2026-12-25 | FY2026 H-1B LCAs (3), clearance |
+| UPS | [2027 Industrial Engineering Summer Intern - Bayonne NJ](https://www.jobs-ups.com/us/en/job/R26030793) · Summer | Bayonne, New Jersey, United States of America | $16 to $52/hour | 2026-12-25 | no visa sponsorship, US citizens/persons only |
 | Kiewit | [Field Engineer Intern - Kiewit Nuclear Solutions](https://kiewitcareers.kiewit.com/job/Lenexa-Field-Engineer-Intern-Kiewit-Nuclear-Solutions-KS/1427294000/) | Aiken, SC, US |  | 2026-12-24 | FY2026 H-1B LCAs (17), US citizens/persons only, clearance |
 | Astranis | [Avionics Intern (Spring 2027)](https://job-boards.greenhouse.io/astranis/jobs/4706026006) · Spring 2027 | San Francisco | $29/hour | 2026-12-23 | US citizens/persons only |
 | Cobot | [Robotics Integration Engineering Intern](https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa) · Summer 2027 | Santa Clara | $35 to $40/hour | 2026-12-23 |  |
@@ -751,8 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | GM | [2027 Summer Intern - Manufacturing Excellence Industrial Engineering](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Excellence-Industrial-Engineering_JR-202622634) · Summer 2027 | Warren, Michigan, United States of America |  | 2026-10-21 | no visa sponsorship |
 | Lennox | [HVAC Service Apprentice](https://globalcareers-lennox.icims.com/jobs/55700/hvac-service-apprentice/job) | Providence, RI | $35,000 to $45,000 | 2026-10-21 |  |
 | Fluor | [Spring Co-op/Intern HVAC](https://careers.fluor.com/careers/job/1099556431816) · Spring | Greenville, US-SC, United States | $48,000 to $83,000 | 2026-10-21 |  |
-| Fluor | [Engineering Technician I- Nuclear Engineering Internship](https://careers.fluor.com/careers/job/1099556116838) | Houston, US-TX, United States | $43,000 to $66,000 | 2026-10-21 |  |
-| UPS | [2027 Buildings and Systems Engineering Summer Intern](https://www.jobs-ups.com/us/en/job/R26030715) · Summer | ATLANTA, Georgia, United States of America |  | 2026-10-21 |  |
-| UPS | [Summer 2027 Industrial Engineering Co-Op](https://www.jobs-ups.com/us/en/job/R26030116) · Summer 2027 | LOUISVILLE, Kentucky, United States of America |  | 2026-10-21 |  |
-| Joby Aviation | [Mechanical Engineer Intern, Autonomy (Summer 2027)](https://careers-jobyaviation.icims.com/jobs/5494/mechanical-engineer-intern%2c-autonomy-%28summer-2027%29/job) · Summer 2027 | San Carlos, CA | $22 to $31/hour | 2026-10-21 |  |
-| Qorvo | [Customer Quality Engineering Intern](https://careers.qorvo.com/job/Richardson-Customer-Quality-Engineering-Intern-TX-75081/1424374800/) | Richardson, TX, US | $31 to $42/hour | 2026-10-20 | no visa sponsorship |

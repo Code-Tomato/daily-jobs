@@ -1,11 +1,12 @@
 # Internships and co-ops: Data, ML and AI
 
-1,351 open, newest first (by the date the scraper first saw them), updated 2026-12-24. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,347 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of New York | [Data Science Graduate Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624281-data-science-graduate-intern) | New York City, NY, us |  | 2026-12-25 |  |
 | Intuitive Surgical | [AI Research Intern](https://jobs.smartrecruiters.com/Intuitive/744000168821019-ai-research-intern) | Sunnyvale, CA, us |  | 2026-12-24 | FY2026 H-1B LCAs (19) |
 | DFO Referrals | [Data & AI Intern](https://job-boards.greenhouse.io/dforeferrals/jobs/6301296004) · Summer 2027 | New York City, NY | $20/hour | 2026-12-24 | no visa sponsorship |
 | DFO Referrals | [Ocean Data Applications Intern](https://job-boards.greenhouse.io/dforeferrals/jobs/6301907004) · Summer 2027 | New York City, NY | $20/hour | 2026-12-24 | no visa sponsorship |
@@ -16,7 +17,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | OceanX | [Data & AI Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301295004) · Summer 2027 | New York City, NY | $20/hour | 2026-12-24 | no visa sponsorship |
 | OceanX | [Ocean Data Applications Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301906004) · Summer 2027 | New York City, NY | $20/hour | 2026-12-24 | no visa sponsorship |
 | Qube Research & Technologies | [2027 - Internship, Quantitative Research](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) | Houston |  | 2026-12-24 |  |
-| QuEra Computing, Inc. | [Applied AI Engineer-Intern](https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008) | Boston, MA, USA | $40 to $45/hour | 2026-12-24 |  |
 | Realm Labs | [Machine Learning Research Intern (Spring/Summer 2027)](https://jobs.gem.com/realm-labs/am9icG9zdDpf8tte609FMhrhKi1PAioc) · Summer 2027 | Sunnyvale, CA |  | 2026-12-24 | conditional CPT, FY2026 H-1B LCAs (2), able to obtain CPT (Curricular Practical Training) approval |
 | Samsung Research America Internship | [2027 Summer Intern, Agentic Browser Research Engineer](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002) · Summer 2027 | 665 Clyde Avenue, Mountain View, CA, USA | $44 to $63/hour | 2026-12-24 |  |
 | Samsung Research America Internship | [2027 Summer Intern, Security Research Engineer (KNOX)](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002) · Summer 2027 | 665 Clyde Avenue, Mountain View, CA, USA | $44 to $63/hour | 2026-12-24 |  |
@@ -69,7 +69,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Motional | [2027 Research Engineering Intern – PhD – Behaviors](https://motional.com/open-positions/?gh_jid=8238532003#/8238532003) | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United |  | 2026-12-21 |  |
 | Cognizant | [Fusion Internship Program / Frontier Engineer Track (Agentic/AI)](https://careers.cognizant.com/us-en/jobs/48052/fusion-internship-program-frontier-engineer-track-agenticai/) | United States | $50/hour | 2026-12-21 | no visa sponsorship |
 | DUIT | [AI Learning Apprentice](https://dstaffing.bamboohr.com/careers/258) | Baltimore, Maryland, United States |  | 2026-12-21 | clearance |
-| Jack Henry | [HR Business Technology & AI Innovation Intern (Summer 2027)](https://careers.jackhenry.com/job/louisville/hr-business-technology-and-ai-innovation-intern-summer-2027/42859/104823578112) · Summer 2027 | Louisville, Kentucky |  | 2026-12-20 |  |
 | Microsoft | [Research Intern - AI Systems Architecture & Codesign](https://apply.careers.microsoft.com/careers/job/1970393557140508) | Mountain View, CA, US; Redmond, WA, US | $6,810 to $14,610/month | 2026-12-20 | FY2026 H-1B LCAs (6,067) |
 | Microsoft | [Research Intern - Efficient AI](https://apply.careers.microsoft.com/careers/job/1970393557139312) | Redmond, WA, US | $6,810 to $14,610/month | 2026-12-20 | FY2026 H-1B LCAs (6,067) |
 | Microsoft | [Security Research: Internship Opportunities, SPEAR Team](https://apply.careers.microsoft.com/careers/job/1970393557114594) | Redmond, WA, US | $5,690 to $12,250/month | 2026-12-20 | FY2026 H-1B LCAs (6,067) |
@@ -268,7 +267,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ByteDance | [Research Intern (GPU Resource Efficiency) - 2027 Start (PhD)](https://joinbytedance.com/search/7717151149572540725) | Seattle, Washington, United States of America |  | 2026-12-10 | FY2026 H-1B LCAs (660) |
 | Skyworks | [Systems Modeling Summer Internship (May - Aug '27)](https://careers.skyworksinc.com/job/San-Jose-Systems-Modeling-Summer-Internship-%28May-Aug-'27%29-CA-95134/1457345200/) · Summer | San Jose, CA, US | $23 to $49/hour | 2026-12-10 |  |
 | AbbVie | [2027 RDQA AI Tools Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017319561-2027-rdqa-ai-tools-intern) | North Chicago, IL, us |  | 2026-12-09 | FY2026 H-1B LCAs (178) |
-| Activision | [Activision 2027 Summer Internships - Physical Health & Safety Data Analytics](https://careers.activision.com/us/en/job/R028468) · Summer 2027 | Irvine, California, United States of America | $20 to $50/hour | 2026-12-09 |  |
 | KBRA | [2027 Summer Intern - Quantitative Modeling (NY)](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002) · Summer 2027 | New York, New York | $37.50/hour | 2026-12-09 |  |
 | Keysight | [AI and Business Analytics Intern](https://jobs.keysight.com/careers-home/jobs/58523) | Santa Rosa, California | $34.39 to $37.04/hour | 2026-12-09 |  |
 | Lucid Motors | [Intern, AI Strategy and Governance, Summer 2027](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) · Summer 2027 | Newark, CA | $53 to $72/hour | 2026-12-09 |  |
@@ -285,7 +283,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Proofpoint | [AI Program Intern](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Draper-UT/AI-Program-Intern_R15095-1) | Draper, UT |  | 2026-12-09 | FY2026 H-1B LCAs (35) |
 | TikTok | [Platform & Automation - Project Intern (TikTok AI Data Service and Operations) - 2027 Start](https://lifeattiktok.com/search/7716609901754370357) | San Jose, California, United States of America |  | 2026-12-09 | FY2026 H-1B LCAs (409) |
 | TikTok | [Data Science Intern (TikTok Product) - 2027 Start (PhD)](https://lifeattiktok.com/search/7714184011961010437) | San Jose, California, United States of America |  | 2026-12-09 | FY2026 H-1B LCAs (409) |
-| Ericsson | [Summer Intern Researcher](https://jobs.ericsson.com/careers/job/563121777507343) · Summer | Santa Clara, CA, US | $48 to $57/hour | 2026-12-08 | FY2026 H-1B LCAs (74) |
 | Ericsson | [Digital Representation Research Intern](https://jobs.ericsson.com/careers/job/563121777643549) | Santa Clara, CA, US | $57/hour | 2026-12-08 | FY2026 H-1B LCAs (74) |
 | MongoDB | [2027 - AI and People Transformation Intern, NYC](https://www.mongodb.com/careers/job/?gh_jid=8462940) · Fall 2027 | New York City | $52,500 to $68,640 | 2026-12-08 | FY2026 H-1B LCAs (112) |
 | Woven by Toyota | [Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)](https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd) | Palo Alto, CA | $30 to $55/hour | 2026-12-08 |  |
@@ -756,3 +753,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | LLNL | [Data Science Institute Graduate Student Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990015737586-data-science-institute-graduate-student-intern-summer-2027) · Summer 2027 | Livermore, CA, us (hybrid) |  | 2026-11-04 | defense-linked, clearance |
 | QuEra Computing, Inc. | [Internship - Quantum Applications Research](https://job-boards.greenhouse.io/queracomputinginc/jobs/5435901008) | Boston, MA, USA |  | 2026-11-04 |  |
 | QuEra Computing, Inc. | [Internship - Quantum Error Correction Research](https://job-boards.greenhouse.io/queracomputinginc/jobs/5435899008) | Boston, MA, USA |  | 2026-11-04 |  |
+| Expedition Technology | [Summer 2027 Internship in AI/Machine Learning and Computer Vision - Secret Clearance Required](https://jobs.gem.com/expedition-technology/am9icG9zdDob6QdRZVHr2ZC0KpV4uBQr) · Summer 2027 | Herndon, VA | $35/hour | 2026-11-04 | US citizens/persons only, clearance |
+| Pramaana Labs | [Research Intern](https://jobs.ashbyhq.com/pramaana-labs/83f179da-9bc8-4146-b217-817b79e78fa0) | Palo Alto |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
+| Expedition Technology | [Summer 2027 Internship in Digital Signal Processing & Machine Learning - Top Secret/SCI Clearance Required - R](https://jobs.gem.com/expedition-technology/am9icG9zdDoair7xTlrQy-15tKW6v7IO) · Summer 2027 | Herndon, VA | $35/hour | 2026-11-04 | US citizens/persons only, clearance |

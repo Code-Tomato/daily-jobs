@@ -1,11 +1,29 @@
 # New grad and entry level: Skilled trades, service and retail
 
-5,235 open, newest first (by the date the scraper first saw them), updated 2026-12-24. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+5,242 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Aspen Skiing Company | [Jr. Sous Chef - Limelight Aspen](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000168922549-jr-sous-chef-limelight-aspen) | Aspen, CO, us |  | 2026-12-25 | FY2026 H-1B LCAs (1) |
+| Aspen Skiing Company | [AM Back Server - Element 47 - Winter](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000168918640-am-back-server-element-47-winter) | Aspen, CO, us |  | 2026-12-25 | FY2026 H-1B LCAs (1) |
+| Aspen Skiing Company | [Cook - The Little Nell - Winter](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000168919099-cook-the-little-nell-winter) | Aspen, CO, us | $23 to $28/hour | 2026-12-25 | FY2026 H-1B LCAs (1) |
+| Aspen Skiing Company | [Breakfast Cook - The Little Nell - Winter - Housing Available](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000168918899-breakfast-cook-the-little-nell-winter-housing-available-) | Aspen, CO, us | $23 to $28/hour | 2026-12-25 | FY2026 H-1B LCAs (1) |
+| Aspen Skiing Company | [PM Back Server - Element 47 - Winter](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000168918424-pm-back-server-element-47-winter) | Aspen, CO, us |  | 2026-12-25 | FY2026 H-1B LCAs (1) |
+| Baily International of Atlanta | [Warehouse & Delivery Driver](https://bailyatl.bamboohr.com/careers/124) | Duluth, Georgia, United States | $19 to $22/hour | 2026-12-25 |  |
+| Helping Hands Reentry Outreach Centers | [Driver](https://ats.rippling.com/hhrocjobs/jobs/b7315903-805e-4a55-9a95-3f675a817f69) | Portland, OR |  | 2026-12-25 |  |
+| HP Hood | [RRO - Route Relief Operator](https://job-boards.greenhouse.io/hoodhp/jobs/5520080008) | Concord, NH |  | 2026-12-25 | FY2026 H-1B LCAs (4) |
+| Miller Transportation Group | [Diesel Mechanic Technician](https://apply.workable.com/j/BD15B784E5) | Albany, New York, United States |  | 2026-12-25 |  |
+| Muller, Inc. | [Heavy Equipment Operator](https://job-boards.greenhouse.io/mullerinc/jobs/8242897003) | Manassas, Virginia, United States | $30/hour | 2026-12-25 |  |
+| Traba | [Customer On-Site - Wyomissing, PA](https://jobs.ashbyhq.com/traba/4b9a3c08-eb1c-42b4-83d1-051d95e53296) | Wyomissing, PA |  | 2026-12-25 |  |
+| Wilcox + Flegel | [Lube Truck Driver](https://wilcoxflegel.recruitee.com/o/lube-truck-driver-5) | Vancouver, WA, US |  | 2026-12-25 |  |
+| Miller Transportation Group | [Diesel Mechanic Technician](https://apply.workable.com/j/25E3CC6E33) | Lancaster, Pennsylvania, United States | $25/hour | 2026-12-25 |  |
+| Miller Transportation Group | [Diesel Mechanic Technician](https://apply.workable.com/j/456E854692) | Rochester, New York, United States | $28 to $40/hour | 2026-12-25 |  |
+| Miller Transportation Group | [Diesel / Reefer Mechanic Technician - $5,000 Sign-On Bonus](https://apply.workable.com/j/4F4CEAC38E) | Florence, New Jersey, United States |  | 2026-12-25 |  |
+| Distro | [Access Control Door Installer](https://jobs.lever.co/distro/4ea26ca9-7af0-41df-8296-0e9a5c4b8697) | Nashville, Tennessee | $24 to $28/hour | 2026-12-25 |  |
+| HP Hood | [DD Route Driver](https://job-boards.greenhouse.io/hoodhp/jobs/5453803008) | Concord, NH |  | 2026-12-25 | FY2026 H-1B LCAs (4) |
+| HOLT Group | [Shop Service Technician 1 - Texas First Rentals](https://holtgrp.pinpointhq.com/en/postings/10db4758-b217-4127-ae00-23ca0633518a) | San Antonio, Texas |  | 2026-12-25 |  |
 | Elemental Brands | [Material Handler I (Temporary)](https://jobs.smartrecruiters.com/ElementalLEDInc/3743990017617096-material-handler-i-temporary-) | Reno, NV, us | $20.50/hour | 2026-12-24 |  |
 | Scripps Research | [ANIMAL TECHNICIAN I](https://recruiting2.ultipro.com/SCR1003TSRI/JobBoard/98759e7d-7ede-4c0b-ac7b-2c6293c7b522/OpportunityDetail?opportunityId=3f055e0e-6b61-486f-8eda-794f3c1b0a28) | San Diego, CA, USA | $21 to $24/hour | 2026-12-24 |  |
 | WM (Waste Management) | [CDL Truck Driver](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356964) | Oakland, CA, United States | $37.93/hour | 2026-12-24 |  |
@@ -508,7 +526,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SanMar-Internal | [1pm Equipment Operator](https://job-boards.greenhouse.io/sanmaremployeeopenings/jobs/5328622007) | Irving, TX | $18.50/hour | 2026-12-17 |  |
 | SGS | [Operator Trainee, MPR](https://jobs.smartrecruiters.com/SGS/744000167513880-operator-trainee-mpr) | Alvin, TX, us |  | 2026-12-17 |  |
 | Signode | [Assembly Technician](https://jobs.smartrecruiters.com/Signode/3743990017486636-assembly-technician) | Forest, VA, us | $19.50 to $24/hour | 2026-12-17 | no visa sponsorship |
-| Silverado | [Full Time Cook (AM)](https://job-boards.greenhouse.io/silverado/jobs/5328794007) | Belmont, California | $28 to $30/hour | 2026-12-17 |  |
+| Silverado | [Full Time Cook (Multiple Shifts)](https://job-boards.greenhouse.io/silverado/jobs/5328794007) | Belmont, California | $28 to $30/hour | 2026-12-17 |  |
 | Singular Genomics | [Warehouse Operator](https://job-boards.greenhouse.io/singulargenomics/jobs/8013538003) | San Diego - Mesa Rim Location | $20.55 to $26.25/hour | 2026-12-17 |  |
 | Small Potato Trucking | [SW -Regional CDL-A Driver – $1,540–$1,820 Weekly Avg](https://small-potato-trucking.breezy.hr/p/baae16c09ceb-sw-regional-cdl-a-driver-1-540-1-820-weekly-avg) | Pueblo, CO | $80,000 to $94,640 | 2026-12-17 |  |
 | SpaceX | [Food Services Specialist](https://boards.greenhouse.io/spacex/jobs/8967366002?gh_jid=8967366002) | Vandenberg, CA | $22/hour | 2026-12-17 | US citizens/persons only |
@@ -738,21 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | MKS Instruments | [Assembler 2 (Conversion)](https://mksinst.wd1.myworkdayjobs.com/MKSCareersAmericas/job/Andover-MA/Assembler-2--Conversion-_R24464) | Andover, MA |  | 2026-12-14 | US citizens/persons only |
 | Salt City Trucking | [TD- CDL-A Semi-Local Truck Driver –PAID TRAINING + $500 BONUS](https://salt-city-trucking.breezy.hr/p/800adb04b83b-td-cdl-a-semi-local-truck-driver-paid-training-500-bonus) | Charlotte, NC |  | 2026-12-13 |  |
 | Salt City Trucking | [TD: CDL-A Regional Night Driver –Up to $86K/Yr + PAID ORIENTATION / Hazmat Req'd](https://salt-city-trucking.breezy.hr/p/541d8ea23dcd-td-cdl-a-regional-night-driver-up-to-86k-yr-paid-orientation-hazmat-req-d) | Harlem, GA | $80,000 to $86,000 | 2026-12-13 |  |
-| Small Potato Trucking | [TD: Semi Local CDL-A Truck Driver – NC, SC & GA Routes / Ear Up to $89K Annual](https://small-potato-trucking.breezy.hr/p/6187fb48d26e-td-semi-local-cdl-a-truck-driver-nc-sc-ga-routes-ear-up-to-89k-annual) | Gastonia, NC |  | 2026-12-13 |  |
-| Macy's | [Wine Bar Server, San Francisco Union Square - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/REQ_831132) | San Francisco, CA, United States |  | 2026-12-13 |  |
-| WM (Waste Management) | [Heavy Equipment Operator Landfill](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356690) | White Hall, AR, United States | $20 to $23/hour | 2026-12-13 |  |
-| WM (Waste Management) | [Heavy Equipment Operator Landfill](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356893) | Lithia, FL, United States |  | 2026-12-13 |  |
-| University Health (San Antonio) | [Cook](https://careers.universityhealth.com/job/san-antonio/cook/43277/104492966944) | San Antonio, TX |  | 2026-12-13 |  |
-| University Health (San Antonio) | [Cook](https://careers.universityhealth.com/job/san-antonio/cook/43277/104492967056) | San Antonio, TX |  | 2026-12-13 |  |
-| University Health (San Antonio) | [Cook](https://careers.universityhealth.com/job/san-antonio/cook/43277/104492967072) | San Antonio, TX |  | 2026-12-13 |  |
-| University Health (San Antonio) | [Cook](https://careers.universityhealth.com/job/san-antonio/cook/43277/104492967104) | San Antonio, TX |  | 2026-12-13 |  |
-| Olsson | [Design Technician - Site Design](https://job-boards.greenhouse.io/olsson/jobs/5447037008) | North Kansas City, MO; Overland Park, KS |  | 2026-12-13 | FY2026 H-1B LCAs (11) |
-| Marthaler Auto | [Auto-body Technician Entry Level](https://marthaler.bamboohr.com/careers/164) | Owatonna, Minnesota, United States |  | 2026-12-12 |  |
-| WM (Waste Management) | [CDL Truck Driver - Commercial](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356823) | Linden, AL, United States |  | 2026-12-12 |  |
-| AccorHotel | [Host/Cashier, On-call - AM Shifts Only](https://jobs.smartrecruiters.com/AccorHotel/744000166780689-host-cashier-on-call-am-shifts-only) | Honolulu, HI, us | $27.82 to $34.78/hour | 2026-12-12 |  |
-| The Wonderful Company | [Maintenance Technician I, Packaging (Delano, CA)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166755299-maintenance-technician-i-packaging-delano-ca-) | Tulare, CA, us | $23.18 to $25.34/hour | 2026-12-12 |  |
-| The Wonderful Company | [Maintenance Technician I, Packaging (Delano, CA)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166755259-maintenance-technician-i-packaging-delano-ca-) | Bakersfield, CA, us | $23.18 to $25.34/hour | 2026-12-12 |  |
-| The Wonderful Company | [Technician I, Packaging](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166755229-technician-i-packaging) | Delano, CA, us | $23.18 to $25.34/hour | 2026-12-12 |  |
-| TotalEnergies | [Maintenance Tech - Level 1](https://jobs.totalenergies.com/en_US/careers/JobDetail/Maintenance-Tech-Level-1/87677) | CADILLAC, United States / US |  | 2026-12-12 |  |
-| Beehive Industries, LLC | [Post Processing Technician(Thursday-Sunday)](https://ats.rippling.com/beehive-industries/jobs/a3dfef9c-2aae-4c97-b558-602b755fd7a0) | Knoxville, TN |  | 2026-12-12 | US citizens/persons only, clearance |
-| BNSF Railway | [Conductor Trainee-Tulsa, OK](https://jobs.bnsf.com/us/en/job/96165) | Tulsa, OK, United States | $259.65/hour | 2026-12-12 |  |

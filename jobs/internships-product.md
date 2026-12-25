@@ -1,11 +1,13 @@
 # Internships and co-ops: Product, program and project management
 
-217 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
+219 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of New York | [Project Management Graduate Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624211-project-management-graduate-intern) | New York, NY, us |  | 2026-12-25 |  |
+| DTCC | [Product Management Intern [2027 Internship Program]](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214410) · Spring 2028 | Jersey City, NJ, United States (hybrid) |  | 2026-12-25 | no visa sponsorship |
 | Aircapture | [Technical Program Management Intern](https://job-boards.greenhouse.io/aircapture/jobs/4737862006) | Berkeley, CA | $25/hour | 2026-12-22 |  |
 | Match Group | [Technical Program Management Intern](https://jobs.lever.co/matchgroup/107da1ee-5b8a-4a1b-9d75-5ba3d597116c) | Los Angeles, California (hybrid) |  | 2026-12-22 |  |
 | TikTok | [Public Figure Program Manager Project Intern (TikTok - Operations - Emerging Verticals) - 2027 Start](https://lifeattiktok.com/search/7720335628453775669) | Los Angeles, California, United States of America |  | 2026-12-22 | FY2026 H-1B LCAs (409) |

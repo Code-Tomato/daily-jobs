@@ -1,16 +1,17 @@
 # Internships and co-ops: Other engineering
 
-430 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
+431 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| SOCOTEC | [Life Safety – Fire & Life Safety Engineering Intern](https://jobs.smartrecruiters.com/Socotec/744000168909285-life-safety-fire-life-safety-engineering-intern) | Coral Gables, FL, us |  | 2026-12-25 | FY2026 H-1B LCAs (3) |
+| SOCOTEC | [Life Safety – Fire & Life Safety Engineering Intern](https://jobs.smartrecruiters.com/Socotec/744000168909639-life-safety-fire-life-safety-engineering-intern) | Worcester, MA, us |  | 2026-12-25 | FY2026 H-1B LCAs (3) |
 | CLO Virtual Fashion | [R&D, Summer Intern (2027) - US (On-Site)](https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4) · Summer | United States |  | 2026-12-24 |  |
 | AECOM | [Fire Protection Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000168771364-fire-protection-engineering-intern) · Summer 2027 | Arlington, VA, us |  | 2026-12-24 | no visa sponsorship, US citizens/persons only |
 | Honda | [HRC Internship](https://careers.honda.com/us/en/job/10376) | Santa Clarita, California, United States |  | 2026-12-24 |  |
 | Granite State Manufacturing | [Engineering Intern](https://apply.workable.com/j/3E88F2C2F5) | Nashua, New Hampshire, United States |  | 2026-12-24 | US citizens/persons only, clearance |
-| Quantum Space | [Engineering Intern (Spring 2027)](https://job-boards.greenhouse.io/quantumspacellc/jobs/4551277009) · Spring 2027 | Tulsa, OK |  | 2026-12-24 | US citizens/persons only |
 | Siemens | [Strategic Student Program: Simulation Solutions Internship (Summer 2027, GSCS)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/530483) · Summer 2027 | Troy, Michigan, United States of America |  | 2026-12-23 | FY2026 H-1B LCAs (68), no visa sponsorship |
 | Anchor QEA | [Internship - Coastal Engineering](https://anchorqea.bamboohr.com/careers/879) | Irvine, California, United States | $23/hour | 2026-12-23 | FY2026 H-1B LCAs (2) |
 | Honda | [Engineering Co-op/Intern - Fall 2027](https://careers.honda.com/us/en/job/13667) · Fall 2027 | Marysville, Ohio, United States | $27.22 to $35.22/hour | 2026-12-22 | no visa sponsorship |
@@ -316,10 +317,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Wolfspeed | [Metrology Engineering Intern](https://cree.wd108.myworkdayjobs.com/EXT/job/Marcy-New-York/Metrology-Engineering-Intern_26-950) | Marcy, New York | $16.35 to $49.95/hour | 2026-10-21 | FY2026 H-1B LCAs (35) |
 | GM | [2027 Summer Intern - GM OneOps Deploy Engineer](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---GM-OneOps-Deploy-Engineer_JR-202621896) · Summer 2027 | Warren, Michigan, United States of America |  | 2026-10-21 | no visa sponsorship |
 | Hyannis Port Research | [Applications Engineering Intern - Summer 2027](https://job-boards.greenhouse.io/hyannisportresearch/jobs/8016173003) · Summer 2027 | Needham, MA | $40/hour | 2026-10-21 | FY2026 H-1B LCAs (2) |
+| HF Sinclair | [Intern Engineering](https://careers.hfsinclair.com/job/Petrolia-Intern-Engineering-PA-16050/1433813500/) | Petrolia, PA, US |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
 | Hyundai Motor America | [2027 Summer Internship (Non-Engineering)](https://careers-americas.hyundai.com/hmma/job/Montgomery-2027-Summer-Internship-%28Non-Engineering%29-AL-36101/1425016100/) · Summer 2027 | Montgomery, AL, US |  | 2026-10-20 |  |
 | Hyundai Motor America | [2027 Summer Internship (Engineering)](https://careers-americas.hyundai.com/hmma/job/Montgomery-2027-Summer-Internship-%28Engineering%29-AL-36101/1425016400/) · Summer 2027 | Montgomery, AL, US |  | 2026-10-20 |  |
 | HP Inc | [Engineering & Technical Internship Roles - HP Solutions (HPS)](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Engineering---Technical-Internship-Roles---HP-Solutions--HPS-_3167904-1) · Summer 2027 | Spring, Texas, United States of America | $29 to $35/hour | 2026-10-20 | no visa sponsorship |
-| HF Sinclair | [Intern Engineering](https://careers.hfsinclair.com/job/Petrolia-Intern-Engineering-PA-16050/1433813500/) | Petrolia, PA, US |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
 | Inferact | [Inference Engineering, Co-op](https://jobs.ashbyhq.com/inferact/2b6032f9-12a5-4083-b5e6-4bec5376cbaa) | San Francisco |  | 2026-10-20 | FY2026 H-1B LCAs (7) |
 | Flowserve | [Engineering Co-op](https://flowserve.wd1.myworkdayjobs.com/applied/job/Houston-Texas/Engineering-Co-op_R-21092) | Houston, Texas |  | 2026-10-20 |  |
 | Abbott | [2027 R&D Cancer Diagnostics Intern](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---California---La-Jolla/XMLNAME-2027-R-D-Cancer-Diagnostic-Intern_31162891) | United States - California - La Jolla | $16.85 to $33.75/hour | 2026-10-20 | no visa sponsorship |

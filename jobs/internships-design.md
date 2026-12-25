@@ -1,11 +1,15 @@
 # Internships and co-ops: Design and creative
 
-175 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
+179 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| The Wonderful Company | [Wonderful CSR Internship, Graphic Design](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168919388-wonderful-csr-internship-graphic-design) | Los Angeles, CA, us | $19/hour | 2026-12-25 |  |
+| tarte cosmetics | [Summer 2027 Creative - Digital Internship](https://apply.workable.com/j/790B8DF70A) · Summer 2027 | New York, New York, United States | $21/hour | 2026-12-25 |  |
+| tarte cosmetics | [Summer 2027 Creative - Print Internship](https://apply.workable.com/j/31DC7F7564) · Summer 2027 | New York, New York, United States | $21/hour | 2026-12-25 |  |
+| tarte cosmetics | [Summer 2027 Graphic Design Internship to Founder & CEO](https://apply.workable.com/j/2C513D160E) · Summer 2027 | New York, New York, United States | $21/hour | 2026-12-25 |  |
 | Attain Sports | [Summer 2027 Gameday and Promotions Intern - Frederick Keys](https://job-boards.greenhouse.io/attainsports/jobs/5519757008) · Summer 2027 | Frederick, MD |  | 2026-12-24 |  |
 | Attain Sports | [Summer 2027 Photography Intern - Frederick Keys](https://job-boards.greenhouse.io/attainsports/jobs/5519816008) · Summer 2027 | Frederick, MD |  | 2026-12-24 |  |
 | Detroit Lions | [Summer Video Intern](https://job-boards.greenhouse.io/detroitlions/jobs/4765085005) · Summer | Allen Park, MI 48101 |  | 2026-12-24 |  |
@@ -120,8 +124,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Jomboy Media | [Social Graphics Internship- Summer 2027](https://job-boards.greenhouse.io/jomboymedia/jobs/4478071009) · Summer 2027 | New York, New York, United States |  | 2026-11-04 |  |
 | SharkNinja | [Spring 2027: HW UX/UI Design Co-op (January through June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721298006) · Spring 2027 | Needham, MA, United States | $28 to $34/hour | 2026-11-04 |  |
 | Pencor Services | [Spring Creative News Internship](https://pencor.bamboohr.com/careers/1093) · Spring | Lehighton, Pennsylvania, United States |  | 2026-11-04 |  |
-| SharkNinja | [Spring 2027: Industrial Design Co-op (January through June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006) · Spring 2027 | New York, New York, United States | $30 to $36/hour | 2026-11-04 |  |
 | SharkNinja | [Spring 2027: Industrial Design Co-op (January through June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720208006) · Spring 2027 | Needham, MA, United States | $28 to $34/hour | 2026-11-04 |  |
+| SharkNinja | [Spring 2027: Industrial Design Co-op (January through June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006) · Spring 2027 | New York, New York, United States | $30 to $36/hour | 2026-11-04 |  |
 | Nex | [Summer 2027 / UI Motion Artist Intern](https://job-boards.greenhouse.io/nex/jobs/5461373008) · Summer 2027 | San Jose, California | $25 to $35/hour | 2026-11-04 |  |
 | Nominal | [Product Designer - Internship (Summer 2027)](https://jobs.gem.com/nominal/am9icG9zdDoPXJ5iXKNTyqm8k7nUAyu4) · Summer 2027 | New York, NY, Los Angeles, CA, Austin, TX |  | 2026-11-04 | US citizens/persons only |
 | Anduril Industries | [2027 Product Designer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5265097007?gh_jid=5265097007) · Summer 2027 | Costa Mesa, California, United States | $34 to $42/hour | 2026-11-04 | defense-linked, US citizens/persons only |

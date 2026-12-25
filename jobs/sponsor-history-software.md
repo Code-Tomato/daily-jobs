@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: Software engineering
 
-753 open, newest first (by the date the scraper first saw them), updated 2026-12-24. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+752 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Baylor Scott & White Health | [Analytics Developer 1](https://jobs.bswhealth.com/us/en/job/26021534) | Remote, United States | $60,798 to $91,228 | 2026-12-25 | FY2026 H-1B LCAs (13) |
 | Cognitiv | [ML Infrastructure Engineer, Feature Platform (AdTech)](https://job-boards.greenhouse.io/cognitiv/jobs/4567157009) | San Mateo (hybrid) | $185,000 to $215,000 | 2026-12-24 | FY2026 H-1B LCAs (13) |
 | Cognitiv | [Software Engineer, ML Infrastructure (New Grad 2027)](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009) · Summer 2027 | San Mateo (hybrid) | $145,000 to $175,000 | 2026-12-24 | FY2026 H-1B LCAs (13) |
 | Databricks | [AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) · Spring 2027 | New York City, New York; San Francisco, California |  | 2026-12-24 | FY2026 H-1B LCAs (623) |
@@ -16,11 +17,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bimeda | [Quality Assurance Associate](https://bimeda.bamboohr.com/careers/727) | Le Sueur, Minnesota, United States |  | 2026-12-23 | FY2026 H-1B LCAs (1) |
 | Intuitive Surgical | [Computer Vision Software Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000168572679-computer-vision-software-engineering-intern) | Sunnyvale, CA, us |  | 2026-12-23 | FY2026 H-1B LCAs (19) |
 | Shield AI | [Engineer I, Software Test and Automation - New Grad - 6218](https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d) | San Diego, CA, US |  | 2026-12-23 | defense-linked, FY2026 H-1B LCAs (2) |
-| Tapestry | [2027 Intern, Software Engineering (Backend)](https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002) | New York, NY (hybrid) |  | 2026-12-23 | FY2026 H-1B LCAs (17) |
 | January | [Software Engineer](https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f) | New York City |  | 2026-12-22 | FY2026 H-1B LCAs (2) |
 | Base Power | [Software Engineer, Backend](https://jobs.ashbyhq.com/base-power/23bc4e94-d63c-4933-926b-edcb69138410) | Austin, TX |  | 2026-12-22 | FY2026 H-1B LCAs (12) |
 | Element Biosciences | [Software Development Intern](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004) · Summer 2027 | San Diego - Headquarters | $25 to $40/hour | 2026-12-22 | FY2026 H-1B LCAs (6) |
-| Udacity | [Tutor (External Contractor) - Android Developer with Kotlin Fundamentals Nanodegree](https://job-boards.greenhouse.io/udacity/jobs/8995225002) | Remote |  | 2026-12-22 | FY2026 H-1B LCAs (2) |
 | Everlaw | [Software Engineer I](https://job-boards.greenhouse.io/everlaw/jobs/4705236006) | Oakland, California, United States | $140,000 | 2026-12-22 | FY2026 H-1B LCAs (15) |
 | Bimeda | [Quality Assurance Associate](https://bimeda.bamboohr.com/careers/642) | Le Sueur, Minnesota, United States |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
 | AbbVie | [2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate)](https://jobs.smartrecruiters.com/AbbVie/3743990017553036-2027-business-technology-solutions-intern-data-software-engineering-undergraduate-) | North Chicago, IL, us |  | 2026-12-21 | FY2026 H-1B LCAs (178) |
@@ -756,3 +755,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [Backend Software Engineer Graduate (Machine Moderation Platform) - 2027 Start](https://lifeattiktok.com/search/7663036950303050037) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | Texas Instruments | [Web Marketing Intern - Front-end Developer](https://careers.ti.com/en/sites/CX_1/job/25018753) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
 | Google | [Software Engineer, AI/Machine Learning, PhD, Early Career, 2027 Start](https://www.google.com/about/careers/applications/jobs/results/123087196289671878) | Sunnyvale, CA, USA / Atlanta, GA, USA / Kirkland, WA, USA | $147,000 to $210,000 | 2026-10-19 | FY2026 H-1B LCAs (8,870) |
+| Google | [Software Engineer, Infrastructure, PhD, Early Career, 2027 Start](https://www.google.com/about/careers/applications/jobs/results/84680705375642310) | Sunnyvale, CA, USA / Atlanta, GA, USA / Austin, TX, USA | $147,000 to $210,000 | 2026-10-19 | FY2026 H-1B LCAs (8,870) |

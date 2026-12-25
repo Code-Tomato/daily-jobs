@@ -1,11 +1,12 @@
 # Internships and co-ops: Healthcare
 
-3,123 open, newest first (by the date the scraper first saw them), updated 2026-12-24. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,123 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Virtual Peace of Mind | [Clinical Practicum & Internship Student](https://virtualpeace.bamboohr.com/careers/74) | Chesapeake, Virginia, United States (Remote) |  | 2026-12-25 |  |
 | AbbVie | [2027 Commercial Leader Program Intern - Therapeutics (MBA)](https://jobs.smartrecruiters.com/AbbVie/3743990017610436-2027-commercial-leader-program-intern-therapeutics-mba-) | Mettawa, IL, us |  | 2026-12-24 | FY2026 H-1B LCAs (178) |
 | Alliance Animal Health | [DVM Student Externship - Wilkinson Veterinary Clinic](https://jobs.smartrecruiters.com/AllianceAnimalHealth/744000168793519-dvm-student-externship-wilkinson-veterinary-clinic) | Premont, TX, us |  | 2026-12-24 |  |
 | Alliance Animal Health | [DVM Student Externship - Wilkinson Veterinary Clinic](https://jobs.smartrecruiters.com/AllianceAnimalHealth/744000168793469-dvm-student-externship-wilkinson-veterinary-clinic) | Alice, TX, us |  | 2026-12-24 |  |
@@ -84,7 +85,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | UnitedHealth Group | [Medical Student Summer Intern](https://careers.unitedhealthgroup.com/job/eden-prairie/medical-student-summer-intern/34088/104477767280) · Summer | Eden Prairie, Minnesota | $18 to $32/hour | 2026-12-12 |  |
 | University of Pikeville | [WS - Spring Term INTERNSHIP – UPIKE Health & Human Performance – Fitness Assessor - IWS](https://upike.bamboohr.com/careers/644) · Spring | Pikeville, Kentucky, United States |  | 2026-12-12 | FY2026 H-1B LCAs (1) |
 | Veterinary Emergency Group (VEG) | [Veterinary Technician Student Externship - Redmond, WA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6290458004?gh_jid=6290458004) | Redmond, Washington, United States |  | 2026-12-12 |  |
-| Franklin County Public Health | [HSP Intern](https://franklincounty.bamboohr.com/careers/257) | Columbus, Ohio, United States | $15.38/hour | 2026-12-12 |  |
 | Compass Health Center | [Group Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/7544314003) | Brookfield, Wisconsin, United States |  | 2026-12-12 |  |
 | Compass Health Center | [Group Therapist Intern](https://job-boards.greenhouse.io/compasshealthcenter/jobs/5855727003) | Silver Spring, Maryland, United States |  | 2026-12-12 |  |
 | Veterinary Emergency Group (VEG) | [Veterinary Technician Student Externship - Woodbury, MN](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/5721889004?gh_jid=5721889004) | Woodbury, Minnesota, United States |  | 2026-12-11 |  |

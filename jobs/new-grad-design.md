@@ -1,6 +1,6 @@
 # New grad and entry level: Design and creative
 
-184 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
+183 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -152,7 +152,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | EOS | [Tier 2 Audio Visual Field Technician](https://eosits.com/company/careers/?gh_jid=8532192002) | Hayward, California, United States | $32 to $41/hour | 2026-11-04 |  |
 | Cottingham & Butler | [Graphic Designer](https://boards.greenhouse.io/cottinghambutlerinsuranceservicesinc/jobs/5204048008?gh_jid=5204048008) | Dubuque, Iowa, United States |  | 2026-11-04 |  |
 | Christ Fellowship | [Audio Visual Technician](https://job-boards.greenhouse.io/christfellowship/jobs/8446553002) | Palm Beach Gardens, FL |  | 2026-11-04 |  |
-| TEGNA Inc. | [Producer](https://boards.greenhouse.io/tegnainc/jobs/5063009007?gh_jid=5063009007) | WXIA WATL-TV Atlanta |  | 2026-11-04 |  |
 | SWA Group | [Landscape Designer (1-3 Years of Professional Experience)](https://swa-group.breezy.hr/p/f58dabb8e28c-landscape-designer-1-3-years-of-professional-experience) | Houston, TX |  | 2026-11-04 | FY2026 H-1B LCAs (24) |
 | Abramson Labor Group | [Law and Motion Attorney](https://jobs.smartrecruiters.com/AbramsonLaborGroup/3743990009184786-law-and-motion-attorney) | Burbank, CA, us | $110,000 to $180,000 | 2026-11-04 |  |
 | SWA Group | [Entry-level Landscape Designer (1-2 years of experience)](https://swa-group.breezy.hr/p/d33352a30e9d-entry-level-landscape-designer-1-2-years-of-experience) | San Francisco, CA |  | 2026-11-04 | FY2026 H-1B LCAs (24) |

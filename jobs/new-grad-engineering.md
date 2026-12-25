@@ -1,6 +1,6 @@
 # New grad and entry level: Other engineering
 
-447 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
+445 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -38,7 +38,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | VetsEZ | [Junior ICAM Engineer (Remote Opportunity)](https://vetsez.breezy.hr/p/113ee8247ef301-junior-icam-engineer-remote-opportunity) | Charleston, SC (remote) |  | 2026-12-18 | no visa sponsorship, US citizens/persons only, clearance |
 | Evolution | [Junior Engineering Specialist](https://jobs.smartrecruiters.com/Evolution/744000167760069-junior-engineering-specialist) | Atlantic City, NJ, us |  | 2026-12-18 |  |
 | Infineon | [Graduate - Space & Defense Field Application Engineer](https://jobs.infineon.com/careers/job/563808972491923) | El Segundo, CA, US; Dallas, TX, US; Andover, MA, US | $70,560 to $85,680 | 2026-12-18 | US citizens/persons only |
-| Jack Henry | [Release Engineer](https://careers.jackhenry.com/job/monett/release-engineer/42859/104724487456) | Monett, Missouri (remote) | $60,000 to $70,000 | 2026-12-18 |  |
 | MKS2 Technologies | [Junior DataOps Engineer](https://www.mks2.com/job/6298270004?gh_jid=6298270004) | Remote |  | 2026-12-18 | US citizens/persons only |
 | Rocket Lab | [HITL Engineer I: Development and Test](https://job-boards.greenhouse.io/rocketlab/jobs/8237488003) | Long Beach, CA | $82,400 to $113,300 | 2026-12-18 | US citizens/persons only, clearance |
 | Westgate Resorts | [Engineering Tech I](https://jobs.smartrecruiters.com/WestgateResorts/744000167739789-engineering-tech-i) | Lynden, WA, us |  | 2026-12-18 |  |
@@ -144,9 +143,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SimpliSafe | [IS&T Engineer I](https://job-boards.greenhouse.io/simplisafe/jobs/8411385) | Richmond, VA | $59,000 to $78,000 | 2026-11-24 | FY2026 H-1B LCAs (8) |
 | Microchip | [Engineer I - Design](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/NY---Hauppauge/Engineer-I---Design_R4658-26) | NY - Hauppauge | $70,304 to $143,000 | 2026-11-21 |  |
 | Micron | [New College Grad - ENGINEER, TD IE OPS](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---ENGINEER--TD-IE-OPS_JR117346) | Boise, ID - Main Site |  | 2026-11-21 |  |
+| SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945874002?gh_jid=8945874002) | Washington, DC | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8941647002?gh_jid=8941647002) | Palo Alto, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945916002?gh_jid=8945916002) | Hawthorne, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
-| SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945874002?gh_jid=8945874002) | Washington, DC | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | Qualcomm | [Test Support Engineers (QGOV)](https://careers.qualcomm.com/careers/job/446722225089) | San Diego, CA, US | $35.10 to $52.60/hour | 2026-11-20 | FY2026 H-1B LCAs (45), clearance |
 | Symbotic | [Site Engineer](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmer-TX/Site-Engineer_R8544) | USA Wilmer, TX | $69,000 to $101,200 | 2026-11-20 | FY2026 H-1B LCAs (63) |
 | TEGNA Inc. | [Broadcast Engineer](https://boards.greenhouse.io/tegnainc/jobs/5300834007?gh_jid=5300834007) | KENS-TV San Antonio |  | 2026-11-20 |  |
@@ -251,9 +250,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Westgate Resorts | [Engineering Tech II](https://jobs.smartrecruiters.com/WestgateResorts/744000151146729-engineering-tech-ii) | Myrtle Beach, SC, us |  | 2026-11-04 |  |
 | BillionToOne | [Automation Service Engineer I/II, Oncology](https://job-boards.greenhouse.io/billiontoone/jobs/4733813005) | Menlo Park, CA | $179,169 | 2026-11-04 | FY2026 H-1B LCAs (8) |
 | Olsson | [Entry-Level Engineer - Water/Wastewater](https://job-boards.greenhouse.io/olsson/jobs/5420753008) | Springfield, MO |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
-| Syska Hennessy Group | [Engineer I (ICT)](https://job-boards.greenhouse.io/syskahennessy/jobs/8175497) | New York, NY | $72,408 to $102,613 | 2026-11-04 |  |
 | Syska Hennessy Group | [Engineer I (ICT)](https://job-boards.greenhouse.io/syskahennessy/jobs/8175269) | Boston, MA | $68,788 to $97,182 | 2026-11-04 |  |
-| Syska Hennessy Group | [Engineer I (ICT)](https://job-boards.greenhouse.io/syskahennessy/jobs/8175235) | Chicago, IL | $65,168 to $92,751 | 2026-11-04 |  |
+| Syska Hennessy Group | [Engineer I (ICT)](https://job-boards.greenhouse.io/syskahennessy/jobs/8175497) | New York, NY | $72,408 to $102,613 | 2026-11-04 |  |
 | HP Hood | [R&D Technical Documentation Specialist I](https://job-boards.greenhouse.io/hoodhp/jobs/5408675008) | Wilmington, MA | $78,000 to $88,000 | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | Greptile | [Engineering, Infra](https://jobs.ashbyhq.com/greptile/6be58456-a668-4f66-9a08-394dd9eb4842) | San Francisco |  | 2026-11-04 |  |
 | AECOM | [Entry-Level Water/Wastewater Engineer](https://jobs.smartrecruiters.com/AECOM2/744000143834408-entry-level-water-wastewater-engineer) | Rocky Hill, CT, us |  | 2026-11-04 | no visa sponsorship |
@@ -313,8 +311,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Black & Veatch | [SCADA Engineer - Renewables & Grid](https://careers.bv.com/job/Overland-Park-SCADA-Engineer-Renewables-&-Grid-KS-66062/1450455333/) | Houston, TX, US |  | 2026-10-23 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Tempus | [ServiceNow Engineer I](https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/ServiceNow-Engineer-I_JR202600764) | Chicago |  | 2026-10-23 |  |
 | Micron | [New College Grad - ENGINEER, DDEG IP DEVELOPMENT](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/SR-ENGINEER--DDEG-IP-DEVELOPMENT_JR115388) | Boise, ID - Main Site |  | 2026-10-23 |  |
-| GlobalFoundries | [Sr Failure Analysis Engineer (2027 New College Graduate)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Sr-Failure-Analysis-Engineer--2027-New-College-Graduate-_JR-2604786) | USA - New York - Malta | $69,000 to $120,000 | 2026-10-22 |  |
 | Seagate | [HDM Senior Engineer - Early Career](https://seagatecareers.com/job/Shakopee-HDM-Senior-Engineer-Early-Career-MN/1442447200/) | Shakopee, United States | $94,000 to $118,000 | 2026-10-22 |  |
+| GlobalFoundries | [Sr Failure Analysis Engineer (2027 New College Graduate)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Sr-Failure-Analysis-Engineer--2027-New-College-Graduate-_JR-2604786) | USA - New York - Malta | $69,000 to $120,000 | 2026-10-22 |  |
 | Kia America | [Technical Analysis and Investigation Engineer](https://careers-americas.kia.com/kus/job/Irvine-Technical-Analysis-and-Investigation-Engineer-CA-92606/1424210100/) | Irvine, CA, US | $77,105.26 to $110,272 | 2026-10-20 |  |
 | Black & Veatch | [Substation Commissioning Engineer - Central Region](https://careers.bv.com/job/Substation-Commissioning-Engineer-Central-Region-TX/1419475833/) | GA, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Hyundai Motor America | [NVH Engineer I](https://careers-americas.hyundai.com/hatci/job/Irvine-NVH-Engineer-I-CA-92618/1360612000/) | Irvine, CA, US | $78,000 | 2026-10-20 |  |

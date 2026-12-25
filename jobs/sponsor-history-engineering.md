@@ -1,11 +1,13 @@
 # Early careers at employers with H-1B filing history: Other engineering
 
-138 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
+140 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| SOCOTEC | [Life Safety – Fire & Life Safety Engineering Intern](https://jobs.smartrecruiters.com/Socotec/744000168909285-life-safety-fire-life-safety-engineering-intern) | Coral Gables, FL, us |  | 2026-12-25 | FY2026 H-1B LCAs (3) |
+| SOCOTEC | [Life Safety – Fire & Life Safety Engineering Intern](https://jobs.smartrecruiters.com/Socotec/744000168909639-life-safety-fire-life-safety-engineering-intern) | Worcester, MA, us |  | 2026-12-25 | FY2026 H-1B LCAs (3) |
 | Kiewit | [Commissioning Engineer 1](https://kiewitcareers.kiewit.com/job/Houston-Commissioning-Engineer-1-TX-77001/1460847400/) | Houston, TX, US |  | 2026-12-23 | FY2026 H-1B LCAs (17) |
 | Anchor QEA | [Internship - Coastal Engineering](https://anchorqea.bamboohr.com/careers/879) | Irvine, California, United States | $23/hour | 2026-12-23 | FY2026 H-1B LCAs (2) |
 | CoreWeave | [Facilities Command Center Engineer I, Nights](https://coreweave.com/careers/job?4737322006&board=coreweave&gh_jid=4737322006) | Kenilworth, NJ | $91,000 to $121,000 | 2026-12-22 | FY2026 H-1B LCAs (89) |
@@ -111,9 +113,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Wolfspeed | [Diffusion Engineering Intern](https://cree.wd108.myworkdayjobs.com/EXT/job/Marcy-New-York/Diffusion-Engineering-Intern_26-952) | Marcy, New York | $16.35 to $49.95/hour | 2026-10-22 | FY2026 H-1B LCAs (35) |
 | Wolfspeed | [Metrology Engineering Intern](https://cree.wd108.myworkdayjobs.com/EXT/job/Marcy-New-York/Metrology-Engineering-Intern_26-950) | Marcy, New York | $16.35 to $49.95/hour | 2026-10-21 | FY2026 H-1B LCAs (35) |
 | Hyannis Port Research | [Applications Engineering Intern - Summer 2027](https://job-boards.greenhouse.io/hyannisportresearch/jobs/8016173003) · Summer 2027 | Needham, MA | $40/hour | 2026-10-21 | FY2026 H-1B LCAs (2) |
+| HF Sinclair | [Intern Engineering](https://careers.hfsinclair.com/job/Petrolia-Intern-Engineering-PA-16050/1433813500/) | Petrolia, PA, US |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
 | Lam Research | [Field Service Engineer - Early Career Opportunity](https://careers.lamresearch.com/careers/job/1099554765641) | Austin, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (278) |
 | Samsung Semiconductor | [AMHS Engineer](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/1530-FM-973-Taylor-TX-USA/AMHS-Entry-level-Engineer_R120379) | 1530 FM 973 Taylor, TX, USA | $76,000 to $95,000 | 2026-10-20 | FY2026 H-1B LCAs (151) |
-| HF Sinclair | [Intern Engineering](https://careers.hfsinclair.com/job/Petrolia-Intern-Engineering-PA-16050/1433813500/) | Petrolia, PA, US |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
 | Inferact | [Inference Engineering, Co-op](https://jobs.ashbyhq.com/inferact/2b6032f9-12a5-4083-b5e6-4bec5376cbaa) | San Francisco |  | 2026-10-20 | FY2026 H-1B LCAs (7) |
 | Lam Research | [Field Service Engineer - Early Career Opportunity](https://careers.lamresearch.com/careers/job/1099552011686) | Hillsboro, OR, US |  | 2026-10-20 | FY2026 H-1B LCAs (278) |
 | Lam Research | [Field Service Engineer - Early Career Opportunity](https://careers.lamresearch.com/careers/job/1099552783208) | Boise, ID, US |  | 2026-10-20 | FY2026 H-1B LCAs (278) |

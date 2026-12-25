@@ -1,11 +1,12 @@
 # Internships and co-ops: Civil, construction and environmental
 
-635 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
+636 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of New York | [Bureau of Bridges - Civil Engineer Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624076-bureau-of-bridges-civil-engineer-intern) | New York City, NY, us |  | 2026-12-25 |  |
 | Stanley Consultants | [Student Intern 2027 - Construction Services](https://jobs.lever.co/stanleygroup/2c993a2d-cf32-45a2-acdd-c271f488846b) | Chicago, IL |  | 2026-12-24 | FY2026 H-1B LCAs (3) |
 | Trilon Group | [Civil Engineering Intern](https://trilongroup.pinpointhq.com/en/postings/d41a9523-8d8c-42f8-a2d4-779475b17602) | Cape may, New Jersey |  | 2026-12-24 |  |
 | EV Construction | [Construction Management Internship](https://evconstruction.bamboohr.com/careers/25) | Holland, Michigan, United States |  | 2026-12-23 |  |
@@ -52,7 +53,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Trilon Group | [Transportation Engineering Intern](https://trilongroup.pinpointhq.com/en/postings/4336824d-b75f-4a27-bc44-d00eecbb1d63) · Summer 2027 | Atlanta, Georgia | $24 to $26/hour | 2026-12-18 |  |
 | AECOM | [Traffic Engineer Intern](https://jobs.smartrecruiters.com/AECOM2/744000167449799-traffic-engineer-intern) · Summer 2027 | Birmingham, AL, us |  | 2026-12-17 | no visa sponsorship, US citizens/persons only |
 | Esrtreit | [Design & Construction Intern](https://jobs.lever.co/esrtreit/6e1d2595-1b5d-4732-9a3d-191ab4efef31) | New York, New York, United States | $22.50/hour | 2026-12-17 |  |
-| HF Sinclair | [Intern, Construction - Project Controls](https://careers.hfsinclair.com/job/Tulsa-Intern%2C-Construction-Project-Controls-OK-74107/1459260800/) | El Dorado, KS, US |  | 2026-12-17 | FY2026 H-1B LCAs (6) |
+| HF Sinclair | [Intern, Construction - Project Controls](https://careers.hfsinclair.com/job/Tulsa-Intern%2C-Construction-Project-Controls-OK-74107/1459260800/) | Dallas, TX, US |  | 2026-12-17 | FY2026 H-1B LCAs (6) |
 | Anchor QEA | [Internship - Environmental Engineering](https://anchorqea.bamboohr.com/careers/881) | Seattle, Washington, United States | $23/hour | 2026-12-16 | FY2026 H-1B LCAs (2) |
 | Bacon Farmer Workman/Marcum Engineering | [Civil Engineering Intern - Transportation](https://bfweng.bamboohr.com/careers/292) | Cape Girardeau, Missouri, United States |  | 2026-12-16 |  |
 | Bacon Farmer Workman/Marcum Engineering | [Civil Engineering Intern - Transportation](https://bfweng.bamboohr.com/careers/295) | Springfield, Illinois, United States |  | 2026-12-16 |  |

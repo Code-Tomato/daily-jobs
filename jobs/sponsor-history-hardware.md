@@ -1,13 +1,14 @@
 # Early careers at employers with H-1B filing history: Hardware, chips and embedded
 
-363 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
+364 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
-| BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8998734002) | Asheville, NC 28806 / 35.581282476 / -82.610950259 | $18/hour | 2026-12-24 | FY2026 H-1B LCAs (1) |
+| AHRC NYC | [DSP Complex Needs - Brooklyn](https://jobs.smartrecruiters.com/AHRCNYC1/744000168894744-dsp-complex-needs-brooklyn) | Brooklyn, New York, us | $22/hour | 2026-12-25 | FY2026 H-1B LCAs (12) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8998986002) | Williamsport, PA 17701 / 41.25302603 / -77.016057177 |  | 2026-12-24 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8998734002) | Asheville, NC 28806 / 35.581282476 / -82.610950259 | $18/hour | 2026-12-24 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP) / Special Needs Caregiver](https://jobs.bayada.com/en/jobs?gh_jid=8999339002) | Mount Airy, NC 27030 / 36.494306114 / -80.623488171 | $16/hour | 2026-12-24 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Special Needs Caregiver / DSP](https://jobs.bayada.com/en/jobs?gh_jid=8998736002) | Morganton, NC 28655 / 35.734292883 / -81.713946648 | $16/hour | 2026-12-24 | FY2026 H-1B LCAs (1) |
 | Relling | [Electrical Engineering Intern, Control Panels](https://jobs.ashbyhq.com/Relling/26fd080c-3b53-431b-8c53-63b79873a596) | San Francisco |  | 2026-12-24 | FY2026 H-1B LCAs (2) |

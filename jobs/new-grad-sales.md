@@ -1,11 +1,21 @@
 # New grad and entry level: Sales, marketing and communications
 
-3,057 open, newest first (by the date the scraper first saw them), updated 2026-12-24. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,057 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of New York | [Data Support Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624161-data-support-specialist) | New York City, NY, us |  | 2026-12-25 |  |
+| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/6446ab4b-b3df-400e-a4d3-7c74e08b58fc) | Sheridan, Wyoming (remote) |  | 2026-12-25 |  |
+| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/da24acda-9b55-4307-aa0c-fdfea682e9cd) | Lincoln, Nebraska (remote) |  | 2026-12-25 |  |
+| Cranial Technologies | [Regional Sales Manager - Chesapeake Region](https://job-boards.greenhouse.io/cranialtechnologies/jobs/8999732002) | ** Corporate **; Baltimore, Maryland, United States; Washington, Distr |  | 2026-12-25 | no visa sponsorship |
+| Cranial Technologies | [Regional Sales Manager - Chesapeake Region](https://job-boards.greenhouse.io/cranialtechnologies/jobs/8999733002) | ** Corporate **; Pittsburgh, Pennsylvania, United States |  | 2026-12-25 | no visa sponsorship |
+| Geotab | [Technical Support Specialist - Bilingual French](https://job-boards.greenhouse.io/geotab/jobs/5514029008) | Atlanta, Georgia - USA; Detroit, Michigan - USA; Las Vegas, Nevada - U (hybrid) |  | 2026-12-25 |  |
+| Geotab | [Technical Support Specialist - Bilingual Spanish](https://job-boards.greenhouse.io/geotab/jobs/5514011008) | Atlanta, Georgia - USA; Detroit, Michigan - USA; Las Vegas, Nevada - U (hybrid) |  | 2026-12-25 |  |
+| UnitedHealth Group | [Hospice Sales Representative](https://careers.unitedhealthgroup.com/job/ontario/hospice-sales-representative/34088/105012888864) | Ontario, Ohio | $59,040 to $88,560 | 2026-12-25 |  |
+| Carvana | [ADESA Customer Experience Advocate](https://www.carvana.com/careers/apply?gh_jid=8499170) | Tempe, Arizona | $18 to $19/hour | 2026-12-25 | FY2026 H-1B LCAs (28), no visa sponsorship |
+| Carvana | [ADESA Customer Service Representative / Customer Advocate](https://www.carvana.com/careers/apply?gh_jid=8394409) | Tempe, Arizona | $18 to $19/hour | 2026-12-25 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/c21f7d43-3e6e-49bd-ba0e-d07e42d6b1ec) | Goodyear, Arizona (remote) |  | 2026-12-24 |  |
 | Farmers Insurance | [Licensed Direct Sales Representative : Base Pay + Uncapped Incentive (Hybrid - Dallas)](https://jobs.farmersinsurance.com/job/Dallas-Licensed-Direct-Sales-Representative-Base-Pay-%2B-Uncapped-Incentive-%28Hybrid-Dallas%29-TX-75207/1375292857/) | Dallas, TX, US (hybrid) | $27,300 to $75,000 | 2026-12-24 |  |
 | Allegiant | [Customer Service Agent- ATW](https://jobs.lever.co/allegiantair/48a994d9-87ba-4e62-87f2-52eb52a2c011) | Appleton, WI |  | 2026-12-24 | no visa sponsorship |
@@ -43,7 +53,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Fieldguide | [Product Support Representative](https://jobs.ashbyhq.com/fieldguide/3f09ee48-d366-475d-9c23-968f7c6b4700) | Remote (USA) |  | 2026-12-23 | FY2026 H-1B LCAs (1) |
 | Human Interest | [Client Relationship Manager I](https://job-boards.greenhouse.io/humaninterest/jobs/8510224) | United States, Remote | $70,000 to $75,000 | 2026-12-23 |  |
 | LangChain | [Sales Development Representative (APAC Coverage)](https://jobs.ashbyhq.com/langchain/8b83f97a-12fb-42a6-9697-c3ef07646335) | San Francisco, CA |  | 2026-12-23 | FY2026 H-1B LCAs (21) |
-| Nemetschek SE2 | [Sales Development Representative](https://jobs.smartrecruiters.com/NemetschekSE2/744000168566682-sales-development-representative-) | Dallas, Texas, us |  | 2026-12-23 |  |
 | nitra | [Sales Development Representative](https://jobs.lever.co/nitra/f65c3b86-1433-452f-a4c9-d6f04c03a5f7) | Los Angeles, California |  | 2026-12-23 |  |
 | Paired | [TikTok Shop Account Manager (Creator & Affiliate Growth) - (US/Remote)](https://apply.workable.com/j/191F40D4CD) | United States (remote) |  | 2026-12-23 |  |
 | Red Bull | [Sales Trainee](https://jobs.smartrecruiters.com/RedBull/744000168574399-sales-trainee) | Waite Park, MN, us | $25/hour | 2026-12-23 |  |
@@ -85,7 +94,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Solari | [Peer Support Specialist - Remote](https://solari-inc.org/hiring?gh_jid=5326115007) | Denver, Colorado, United States, Remote | $19 to $20.40/hour | 2026-12-22 |  |
 | The Wonderful Company | [Customer Service Representative](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168275639-customer-service-representative) | Paragould, AR, us |  | 2026-12-22 |  |
 | The Wonderful Company | [Customer Service Representative](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168275429-customer-service-representative) | Oklahoma City, OK, us |  | 2026-12-22 |  |
-| True Talent Solutions Partners | [Sales Development Representative](https://jobs.ashbyhq.com/true-talent-solutions-partners/0dd5f492-cc74-4649-9985-d2da25bc4c4e) | San Francisco | $70,000 | 2026-12-22 | no visa sponsorship |
 | Valtech | [Marketing Automation Specialist](https://job-boards.eu.greenhouse.io/valtech/jobs/5079633101) | North Macedonia - Remote |  | 2026-12-22 |  |
 | ZoomInfo Technologies LLC | [Sales Development Representative II](https://www.zoominfo.com/careers?gh_jid=8995601002) | Bethesda, Maryland, United States; Vancouver, Washington, United State |  | 2026-12-22 | FY2026 H-1B LCAs (40) |
 | ZoomInfo Technologies LLC | [Sales Development Representative III](https://www.zoominfo.com/careers?gh_jid=8995643002) | Bethesda, Maryland, United States; Vancouver, Washington, United State |  | 2026-12-22 | FY2026 H-1B LCAs (40) |
@@ -748,11 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | City of New York | [Customer Service Representative](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017477096-customer-service-representative) | Bronx, NY, us |  | 2026-12-16 |  |
 | City of New York | [Customer Service Representative](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017477086-customer-service-representative) | Jamaica, NY, us |  | 2026-12-16 |  |
 | DoorDash | [Sales Development Representative](https://job-boards.greenhouse.io/doordashusa/jobs/8493625) | Atlanta, GA; Austin, TX; Boston, MA; Charleston, SC; Chicago, IL; Colu | $31.30 to $46/hour | 2026-12-16 |  |
-| Seven Starling | [Practice Partnership Manager (Chicago)](https://jobs.lever.co/seven-starling/7dfdbfad-5e6a-40dc-92f8-948fd6c4e4a3) | Chicago, IL | $90,000 | 2026-12-16 |  |
-| Seven Starling | [Practice Partnership Manager (Detroit)](https://jobs.lever.co/seven-starling/16ea51b9-cdc1-4b82-bbd1-2ffabcec83b2) | Detroit, MIchigan | $90,000 | 2026-12-16 |  |
-| Seven Starling | [Practice Partnership Manager (Florida)](https://jobs.lever.co/seven-starling/9b1b35c1-89c1-4e08-a267-06b7a0a9516e) | Florida | $90,000 | 2026-12-16 |  |
-| Seven Starling | [Practice Partnership Manager (Nashville)](https://jobs.lever.co/seven-starling/33cb2cfa-b127-47fd-9d67-06a957841ab7) | Tennessee, TN | $90,000 | 2026-12-16 |  |
-| Seven Starling | [Practice Partnership Manager (New York)](https://jobs.lever.co/seven-starling/3af9107c-9118-4ff2-95de-88fc0f15992a) | New York City, NY | $90,000 | 2026-12-16 |  |
-| Seven Starling | [Practice Partnership Manager (North Carolina)](https://jobs.lever.co/seven-starling/ac26c412-cecd-4f36-8776-8355c71f7e4f) | North Carolina, NC | $90,000 | 2026-12-16 |  |
-| Seven Starling | [Practice Partnership Manager (Virginia)](https://jobs.lever.co/seven-starling/d5bb386f-3a5f-4c80-a615-29f3394bcfdd) | Virginia | $90,000 | 2026-12-16 |  |
-| Stewart Information Services | [Customer Service Representative I (MCS)](https://stewart.wd1.myworkdayjobs.com/External/job/USA-TX---Remote/Customer-Service-Representative-I--MCS-_JR108992) | USA TX - Remote |  | 2026-12-16 |  |

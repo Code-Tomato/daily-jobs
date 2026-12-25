@@ -1,11 +1,16 @@
 # New grad and entry level: Education
 
-365 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
+369 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Cedars-Sinai | [Research Grant Specialist I - Heart Institute - Makkar Team](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22901) | Los Angeles, CA, United States |  | 2026-12-25 |  |
+| Ppgny | [Sexuality Educator](https://jobs.lever.co/ppgny/10e86bcc-f56c-446f-8a28-9d5eea3586c6) | Queens, NY |  | 2026-12-25 |  |
+| Nypl | [ESOL Instructor (Part Time) - Stavros Niarchos Foundation Library](https://nypl.pinpointhq.com/en/postings/0c151460-eb35-42fe-92f1-41b066f69d3d) | New York, New York |  | 2026-12-25 |  |
+| Nypl | [ESOL Instructor (Part Time) - Allerton Library](https://nypl.pinpointhq.com/en/postings/1da36ddb-84ce-4e06-9fd6-63272f50730d) | Bronx, New York |  | 2026-12-25 |  |
+| Nypl | [ESOL Instructor (Part Time) - Harlem Library](https://nypl.pinpointhq.com/en/postings/8af4b0ec-9697-4fad-b3b8-1ad2b8f7fa36) | New York, New York |  | 2026-12-25 |  |
 | Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/5e9c56d5a54c-after-school-educator) | Weehawken, NJ | $21/hour | 2026-12-24 |  |
 | Texas Health Resources | [Admissions Specialist I](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013621&lang=en) | Fort Worth |  | 2026-12-24 | FY2026 H-1B LCAs (6) |
 | Trinity Logistics | [Agent Education & Training Specialist](https://trinitylogistics.com/join-us/job/?gh_jid=8929315002) | Seaford, DE (hybrid) |  | 2026-12-24 |  |
@@ -84,10 +89,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Uncommon Schools | [Middle School Math Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000165327830-middle-school-math-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-12-05 | FY2026 H-1B LCAs (4) |
 | Uncommon Schools | [Middle School ELA Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000165328589-middle-school-ela-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-12-05 | FY2026 H-1B LCAs (4) |
 | CompTech Computer Technologies | [Technical Order (TO) Librarian](https://job-boards.greenhouse.io/comptechcomputertechnologies/jobs/5501940008) | Warner Robins, GA |  | 2026-12-04 | clearance |
-| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223838003) | Shallotte, North Carolina, United States | $14 to $144/hour | 2026-12-04 | FY2026 H-1B LCAs (1) |
-| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223839003) | Leland, North Carolina, United States | $14 to $144/hour | 2026-12-04 | FY2026 H-1B LCAs (1) |
 | Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223834003) | Wilmington, North Carolina, United States | $14 to $144/hour | 2026-12-04 | FY2026 H-1B LCAs (1) |
+| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223839003) | Leland, North Carolina, United States | $14 to $144/hour | 2026-12-04 | FY2026 H-1B LCAs (1) |
 | Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223840003) | Southport, North Carolina, United States | $14 to $144/hour | 2026-12-04 | FY2026 H-1B LCAs (1) |
+| Wonderschool | [Part-Time Substitute Teacher (Up to $144 Daily)](https://job-boards.greenhouse.io/wonderschool/jobs/8223838003) | Shallotte, North Carolina, United States | $14 to $144/hour | 2026-12-04 | FY2026 H-1B LCAs (1) |
 | Mission Bit | [Workshop Instructor](https://apply.workable.com/j/3F50E47925) | San Francisco, California, United States | $30/hour | 2026-12-04 |  |
 | Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/5d2a009732a3-after-school-educator) | Mendham, NJ | $21/hour | 2026-12-03 |  |
 | Magical Beginnings | [Preschool Teacher- PAID WINTER BREAK](https://jobs.lever.co/magicalbeginningslc/77848195-778b-4d55-9630-84ce1421fedc) | Kingston, MA |  | 2026-12-03 |  |
@@ -208,7 +213,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Magical Beginnings | [Schoolwide Childcare Support Teacher](https://jobs.lever.co/magicalbeginningslc/cb293651-6840-4530-8554-3aa26f3aa422) | Wakefield, MA |  | 2026-11-05 |  |
 | Community Roots Academy | [Education Specialist - Mild/Moderate K-8](https://cra.bamboohr.com/careers/28) | Laguna Niguel, California, United States |  | 2026-11-05 |  |
 | Redeemer Presbyterian Church Lincoln Square | [Sunday Morning Teacher](https://ats.rippling.com/redeemer-presbyterian-church-lsq/jobs/8dcbd60c-ce1a-48e0-83d1-655c1c0baaf3) | New York, NY | $30 to $33/hour | 2026-11-05 |  |
-| Magical Beginnings | [Infant Teacher - Paid Winter Break](https://jobs.lever.co/magicalbeginningslc/0426d526-2a2b-44e0-92ea-9da05013748f) | Beverly, MA |  | 2026-11-05 |  |
 | Rocketship Public Schools | [Elementary Teacher](https://jobs.lever.co/rocketship/21858cee-837a-42c5-b1b0-b3c8e7ee7ff7) | Milwaukee, WI | $54,827 to $79,534 | 2026-11-05 |  |
 | Greenwood Christian Academy | [School Bus Driver](https://gcak12.bamboohr.com/careers/197) | Greenwood, Indiana, United States |  | 2026-11-05 |  |
 | College Admissions Made Possible 2.0 | [USC GEAR UP Tutor](https://campcollege2.bamboohr.com/careers/43) | Columbia, South Carolina, United States | $30 to $40/hour | 2026-11-05 |  |

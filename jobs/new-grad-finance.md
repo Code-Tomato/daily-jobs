@@ -1,11 +1,23 @@
 # New grad and entry level: Finance, accounting and banking
 
-2,586 open, newest first (by the date the scraper first saw them), updated 2026-12-24. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+2,596 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Baily International of Atlanta | [Accounting Clerk](https://bailyatl.bamboohr.com/careers/123) | Duluth, Georgia, United States |  | 2026-12-25 |  |
+| Deepgram | [Cafe Experience Manager](https://jobs.ashbyhq.com/Deepgram/d9969b4c-6203-4910-9c2c-d1d8bc428d22) | San Francisco, CA |  | 2026-12-25 |  |
+| Huntington Bank | [Customer Experience Banker-(Saint Johns, MI)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Saint-Johns-MI/Customer-Experience-Banker--Saint-Johns--MI-_R0078857) | Saint Johns, MI |  | 2026-12-25 | no visa sponsorship |
+| PharmaCann | [Production and Auditing Assistant](https://www.pharmacann.com/careers?gh_jid=6298941004) | Lothian, MD | $25/hour | 2026-12-25 |  |
+| Regions Financial | [Relationship Banker I - Airport Gulfport](https://careers.regions.com/us/en/job/R108549) | Gulfport, Mississippi, United States of America | $37,621.05 to $44,536 | 2026-12-25 |  |
+| Regions Financial | [Relationship Banker II - Coconut Grove Branch](https://careers.regions.com/us/en/job/R107062) | Coconut Grove, Florida, United States of America | $48,426.21 to $57,918 | 2026-12-25 |  |
+| Regions Financial | [Relationship Banker II - Five Points Jackson](https://careers.regions.com/us/en/job/R108551) | Jackson, Mississippi, United States of America | $41,508.18 to $49,644 | 2026-12-25 |  |
+| Regions Financial | [Associate Financial Consultant - South Mississippi](https://careers.regions.com/us/en/job/R108550) | Hattiesburg, Mississippi, United States of America |  | 2026-12-25 |  |
+| Regions Financial | [Relationship Banker II - McMinnville North Branch - McMinnville TN](https://careers.regions.com/us/en/job/R108553) | McMinnville, Tennessee, United States of America | $41,508.18 to $49,644 | 2026-12-25 |  |
+| Sysco | [Credit Clerk](https://wd5.myworkdaysite.com/recruiting/sysco/syscocareers/job/Edward-Don--Company---Woodridge---IL/Credit-Clerk_R280151) | Edward Don & Company - Woodridge - IL | $19/hour | 2026-12-25 | no visa sponsorship |
+| Pinnacol Assurance | [Bilingual Claims Representative II](https://job-boards.greenhouse.io/pinnacolassurance/jobs/8449900) | United States | $65,300 to $80,000 | 2026-12-25 |  |
+| Pinnacol Assurance | [Claims Representative II](https://job-boards.greenhouse.io/pinnacolassurance/jobs/8448418) | United States | $65,300 to $80,000 | 2026-12-25 |  |
 | Advertising Specialty Institute | [Financial Analyst](https://job-boards.greenhouse.io/advertisingspecialtyinstitute/jobs/5519705008) | Trevose, PA (hybrid) | $68,000 to $72,000 | 2026-12-24 |  |
 | Connexus Hub | [Junior Financial and Acquisition Analyst (Active Secret Clearance)](https://connexushub.bamboohr.com/careers/256) | Stennis Space Center, Mississippi, United States |  | 2026-12-24 | clearance |
 | Eurofins | [Collections Specialist - Eurofins Environment Testing - Barberton, OH](https://jobs.smartrecruiters.com/Eurofins/744000168800449-collections-specialist-eurofins-environment-testing-barberton-oh) | Barberton, OH, us | $20/hour | 2026-12-24 |  |
@@ -744,15 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Tactile Medical | [Financial Services Representative](https://job-boards.greenhouse.io/tactilemedical/jobs/4511395009) | Minneapolis, Minnesota |  | 2026-12-02 |  |
 | Volga Partners | [Finance & Insurance SME - Financial Advisor, Managers & Investment Analyst / T1](https://apply.workable.com/j/755422D81D) | United States (remote) | $28 to $115/hour | 2026-12-02 | FY2026 H-1B LCAs (1) |
 | Yrefy | [Accountant I](https://yrefy-llc.breezy.hr/p/d76e31ff1ecc-accountant-i) | Phoenix, AZ |  | 2026-12-02 |  |
-| Cottingham & Butler | [Workers Compensation Claims Adjuster (Southeast Experience Required)](https://boards.greenhouse.io/cottinghambutlerinsuranceservicesinc/jobs/4666444008?gh_jid=4666444008) | Remote |  | 2026-12-02 |  |
-| Goldman Sachs | [Asset & Wealth Management, Debt Capital Markets, Analyst - New York](https://higher.gs.com/roles/189792) | New York, NY, United States |  | 2026-12-02 |  |
-| Regions Financial | [Loan Servicing Workforce Specialist](https://careers.regions.com/us/en/job/R107630) | Hattiesburg, Mississippi, United States of America | $36,000 to $43,479 | 2026-12-01 | no visa sponsorship |
-| Qualtrics | [Accountant](https://www.qualtrics.com/careers/us/en/job/8415119) | Provo, Utah, United States |  | 2026-12-01 | FY2026 H-1B LCAs (42) |
-| Qualtrics | [Billing Specialist](https://www.qualtrics.com/careers/us/en/job/8415205) | Provo, Utah, United States |  | 2026-12-01 | FY2026 H-1B LCAs (42) |
-| M&T Bank | [Universal Banker (Newton Star Market branch)](https://mtb.wd5.myworkdayjobs.com/MTB/job/Newtonville-MA/Universal-Banker--Newton-Star-Market-branch-_R92559) | Newtonville, MA | $21.68 to $36.13/hour | 2026-12-01 | FY2026 H-1B LCAs (52) |
-| Regions Financial | [Relationship Banker II - Horn Lake Branch - Horn Lake MS](https://careers.regions.com/us/en/job/R107947) | Horn Lake, Mississippi, United States of America | $43,814.19 to $52,402 | 2026-12-01 |  |
-| Stewart Information Services | [Agency Auditor - Southeast US](https://stewart.wd1.myworkdayjobs.com/External/job/USA-FL---Remote/Agency-Auditor---Southeast-US_JR109043) | USA FL - Remote |  | 2026-12-01 |  |
-| TD Bank | [Relationship Banker I - Saco](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Saco-Maine/Relationship-Banker-I---Saco_R_1523779) | Saco, Maine | $22.50 to $29/hour | 2026-12-01 |  |
-| TD Bank | [Associate Banker II - Livingston (30 Hour)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Livingston-New-Jersey/Associate-Banker-II---Livingston--30-Hour-_R_1525017-1) | Livingston, New Jersey | $23.75 to $31/hour | 2026-12-01 |  |
-| AEG Worldwide | [Accountant - The Bowery Presents](https://job-boards.greenhouse.io/aegworldwide/jobs/8960372002) | New York, NY | $25.06 to $36.73/hour | 2026-12-01 | no visa sponsorship |
-| Allstate | [Licensed Insurance Sales Representative (Remote / Home-Based)](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/USA---NV-Remote/Licensed-Insurance-Sales-Representative--Remote---Home-Based-_R37255) | USA - NV (Remote) | $20/hour | 2026-12-01 | no visa sponsorship |

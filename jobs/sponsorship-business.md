@@ -1,11 +1,13 @@
 # Early careers with possible visa sponsorship: Business, consulting and operations
 
-14 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
+16 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Clera | [Founder Associate Intern](https://jobs.ashbyhq.com/Clera/31c994f1-1661-4147-a742-8b78ee0aeaad) | San Francisco |  | 2026-12-25 | visa sponsorship possible |
+| YQN | [Supply Chain Management Trainee - Savannah GA](https://job-boards.greenhouse.io/yqn/jobs/4568790009) | Pooler, Georgia, United States, Buford, Georgia, United States |  | 2026-12-25 | visa sponsorship possible |
 | Think Zone | [Business Management Trainee / New Grads Welcome](https://job-boards.greenhouse.io/thinkzone/jobs/8233187003) | Irvine, CA | $25 to $30/hour | 2026-12-16 | welcomes CPT / OPT, visa sponsorship possible |
 | Think Zone | [Business Management Trainee / New Grads Welcome](https://job-boards.greenhouse.io/thinkzone/jobs/8231351003) | Seattle, WA | $28 to $35/hour | 2026-12-16 | welcomes CPT / OPT, visa sponsorship possible |
 | Think Zone | [Business Management Trainee / New Grads Welcome](https://job-boards.greenhouse.io/thinkzone/jobs/8231345003) | Santa Clara, CA | $28 to $35/hour | 2026-12-16 | welcomes CPT / OPT, visa sponsorship possible |

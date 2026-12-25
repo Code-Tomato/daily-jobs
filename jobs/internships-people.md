@@ -1,11 +1,17 @@
 # Internships and co-ops: HR, legal and policy
 
-430 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
+434 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Our National Conversation | [Human Resources Intern](https://jobs.smartrecruiters.com/OurNationalConversation/744000168922689-human-resources-intern) | Los Angeles, CA, us (remote) |  | 2026-12-25 |  |
+| Eating Disorders Treatment Center, LLC | [Paid Counseling Internship II + Fellowship / Supervision, Mentorship & Career Advancement](https://eatingdisordersabq.bamboohr.com/careers/30) | Albuquerque, New Mexico, United States |  | 2026-12-25 |  |
+| tarte cosmetics | [Summer 2027 Compliance Internship](https://apply.workable.com/j/6B5A5FD04A) · Summer 2027 | New York, New York, United States | $21/hour | 2026-12-25 |  |
+| tarte cosmetics | [Summer 2027 Packaging Internship](https://apply.workable.com/j/A4C61753FC) · Summer 2027 | New York, New York, United States | $21/hour | 2026-12-25 |  |
+| tarte cosmetics | [Summer 2027 Product Development Internship](https://apply.workable.com/j/5A398C1AC3) · Summer 2027 | New York, New York, United States | $21/hour | 2026-12-25 |  |
+| tarte cosmetics | [Summer 2027 Regulatory Internship](https://apply.workable.com/j/F512EDDF8E) · Summer 2027 | New York, New York, United States | $21/hour | 2026-12-25 |  |
 | Deloitte | [Internal Services - Intern - Legal - Summer 2027](https://apply.deloitte.com/en_US/careers/JobDetail/Internal-Services-Intern-Legal-Summer-2027/379300) · Summer 2027 | New York, New York, United States | $45/hour | 2026-12-24 | FY2026 H-1B LCAs (8), no visa sponsorship |
 | SentinelOne | [Legal Intern](https://www.sentinelone.com/jobs/?gh_jid=8236578003) | United States - Remote | $32 to $33/hour | 2026-12-24 | FY2026 H-1B LCAs (4) |
 | Electronic Arts | [Commercial Legal Intern (JD Level) - Summer 2027](https://jobs.ea.com/en_US/careers/JobDetail/Commercial-Legal-Intern-JD-Level-Summer-2027/216931) · Summer 2027 | Los Angeles - Del Rey, United States of America (hybrid) |  | 2026-12-23 | FY2026 H-1B LCAs (129) |
@@ -37,7 +43,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Corcept Therapeutics | [Regulatory Affairs Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290847004) | Redwood City, California, United States | $27 to $33/hour | 2026-12-16 |  |
 | Garmin | [Legal Intern (L1)](https://careers.garmin.com/careers-home/jobs/24128) · Summer 2027 | Olathe, Kansas |  | 2026-12-16 |  |
 | J.S. Held LLC | [Talent Development Internship (Master's or PHD)](https://jobs.smartrecruiters.com/JSHeldLLC/744000167221309-talent-development-internship-master-s-or-phd-) | New York, NY, us | $25/hour | 2026-12-16 | FY2026 H-1B LCAs (2) |
-| Jack Henry | [Security Compliance & Assurance Intern - Summer 2027](https://careers.jackhenry.com/job/springfield/security-compliance-and-assurance-intern-summer-2027/42859/104644802624) · Summer 2027 | Springfield, Missouri | $25/hour | 2026-12-16 | no visa sponsorship, US citizens/persons only |
 | Law Offices of Sabrina Li | [Bilingual Legal Intern (Mandarin)](https://apply.workable.com/j/D4E8335717) | Santa Ana, California, United States |  | 2026-12-16 |  |
 | Emerson Collective | [Summer Intern, Chicago CRED: Policy](https://jobs.lever.co/emersoncollective/ec75d511-b085-4539-b61d-5ba65ecac1aa) · Summer | Chicago, IL | $25/hour | 2026-12-16 | FY2026 H-1B LCAs (1) |
 | Emerson Collective | [Summer Intern, Immigration: Federal Policy](https://jobs.lever.co/emersoncollective/9f2336bb-b947-4027-a6a6-a30fe53adf27) · Summer | Washington, D.C. | $25/hour | 2026-12-16 | FY2026 H-1B LCAs (1) |
@@ -164,7 +169,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Lenovo | [University Recruiting Programs Intern - Spring and Summer 2027](https://jobs.lenovo.com/en_US/careers/JobDetail/University-Recruiting-Programs-Intern-Spring-and-Summer-2027/84019) · Summer 2027 | United States of America, North Carolina, Morrisville |  | 2026-11-14 |  |
 | SharkNinja | [Spring 2027: Early Talent Access CO-OP (January to June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726471006) · Spring 2027 | Needham, MA, United States | $27 to $33/hour | 2026-11-14 |  |
 | SharkNinja | [Spring 2027: Talent Acceleration Co-op (January to June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726515006) · Spring 2027 | Needham, MA, United States |  | 2026-11-14 |  |
-| tarte cosmetics | [Spring 2027 Product Development Internship](https://apply.workable.com/j/EE4FD02D52) · Spring 2027 | New York, New York, United States | $21/hour | 2026-11-14 |  |
 | TriEdge Investments | [Legal Intern - Winter 2027](https://jobs.ashbyhq.com/triedge-investments/1dc3df72-8d51-4ef6-bc2e-20a7433cc3f5) · Winter 2027 | New York City | $30/hour | 2026-11-14 | FY2026 H-1B LCAs (3) |
 | Center for Strategic and International Studies, Inc. | [Spring Intern, Geopolitics and Foreign Policy Department and Middle East Program](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4503266009) · Spring 2027 | Washington, D.C. | $18.40 to $20.40/hour | 2026-11-13 | FY2026 H-1B LCAs (8) |
 | ERCOT | [Intern - Legal](https://ercot.wd1.myworkdayjobs.com/ercot_careers/job/Austin-TX/Intern---Legal_R2570) | Austin, TX |  | 2026-11-13 |  |

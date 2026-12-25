@@ -1,11 +1,13 @@
 # New grad and entry level: Science and research
 
-783 open, newest first (by the date the scraper first saw them), updated 2026-12-24. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+784 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Cedars-Sinai | [Clinical Research Associate I, Per Diem – Bilingual English/Hindi Preferred](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22344) | Los Angeles, CA, United States (hybrid) |  | 2026-12-25 |  |
+| MD Anderson | [Medical Laboratory Scientist - Microbiology - Tues - Sat - Nights](https://jobs.mdanderson.org/search/jobdetails/medical-laboratory-scientist---microbiology---tues---sat---nights/d876dea5-f332-4a7f-b957-ed59a3eaeacd) | Houston, Texas, US |  | 2026-12-25 |  |
 | Cedars-Sinai | [Clinical Research Coordinator I - Guerin Children's - Pediatric Neurology - Full-Time, On-Site, Days](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23101) | Los Angeles, CA, United States |  | 2026-12-24 |  |
 | Eurofins | [Laboratory Analyst I, Eurofins Environment Testing - Lima, OH](https://jobs.smartrecruiters.com/Eurofins/744000168839699-laboratory-analyst-i-eurofins-environment-testing-lima-oh) | Lima, OH, us | $20 to $22/hour | 2026-12-24 |  |
 | Eurofins | [Lab Tech/ CLS I, II, III](https://jobs.smartrecruiters.com/Eurofins/744000168803539-lab-tech-cls-i-ii-iii) | Lenexa, KS, us |  | 2026-12-24 |  |
@@ -268,7 +270,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Boston Analytical | [Scientist I](https://bostonanalytical.bamboohr.com/careers/174) | Salem, New Hampshire, United States |  | 2026-11-26 |  |
 | Boston Analytical | [Scientist I, Advanced Therapeutics, mRNA](https://bostonanalytical.bamboohr.com/careers/175) | Salem, New Hampshire, United States |  | 2026-11-26 |  |
 | Texas Health Resources | [Registered Nurse / RN - GI Lab - Full Time, Days](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012800&lang=en) | Arlington |  | 2026-11-26 | FY2026 H-1B LCAs (6) |
-| Arizona Liver Health | [Phase 1 Clinical Research Coordinator I](https://azliver.com/careers-all-open-positions/?gh_jid=5494731008) | Chandler, AZ | $25 to $30/hour | 2026-11-26 | no visa sponsorship, clearance |
 | Ascension | [Medical Lab Assistant](https://jobs.ascension.org/us/en/job/36234) | Boonville, IN, US |  | 2026-11-26 |  |
 | City of Hope | [Research Associate I](https://www.cityofhopejobs.org/job/12658/research-associate-i-research-us-ca-duarte/) | Duarte, CA, US |  | 2026-11-26 |  |
 | CommonSpirit Health (St. Luke's Health) | [GI Lab Tech](https://www.commonspirit.careers/job/long-beach/gi-lab-tech/35300/103786918096) | LONG BEACH, CA |  | 2026-11-26 |  |
@@ -755,4 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Scripps Research | [RESEARCH ASSISTANT I - Badran Lab](https://recruiting2.ultipro.com/SCR1003TSRI/JobBoard/98759e7d-7ede-4c0b-ac7b-2c6293c7b522/OpportunityDetail?opportunityId=6911b664-e4b3-4d3c-b82f-ec543a7a1683) | San Diego, CA, USA | $20.67 to $25.06/hour | 2026-10-20 |  |
 | UnitedHealth Group | [Part -Time Clinical Research Coordinator](https://careers.unitedhealthgroup.com/job/mount-kisco/part-time-clinical-research-coordinator/34088/98426067792) | Mount Kisco, New York | $24 to $43/hour | 2026-10-20 |  |
 | Tenet Healthcare | [Registered Nurse (RN) - Interventional Radiology Holding/Cath Lab](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603017452) | West Palm Beach, FL, United States |  | 2026-10-20 |  |
-| Tenet Healthcare | [Biomedical Tech](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603010828) | West Palm Beach, FL, United States |  | 2026-10-20 |  |

@@ -1,11 +1,15 @@
 # Early careers at employers with H-1B filing history: Other
 
-511 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
+513 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| BAYADA Home Health Care | [Direct Support Professional](https://jobs.bayada.com/en/jobs?gh_jid=8999753002) | Millsboro, DE 19966 / 38.610949167 / -75.224152741 | $17.50 to $18/hour | 2026-12-25 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Home Care Professional](https://jobs.bayada.com/en/jobs?gh_jid=8999705002) | Palm Coast, FL 32135 / 29.55264 / -81.233688 | $16 to $18/hour | 2026-12-25 | FY2026 H-1B LCAs (1) |
+| Kravet LLC | [Lee Jofa Textile Design Internship](https://kravet.recruitee.com/o/lee-jofa-textile-design-internship) | New York, NY, US | $17/hour | 2026-12-25 | FY2026 H-1B LCAs (2) |
+| SOCOTEC | [Building Envelope Internship](https://jobs.smartrecruiters.com/Socotec/744000168908136-building-envelope-internship-) | Boston, MA, us |  | 2026-12-25 | FY2026 H-1B LCAs (3) |
 | Clopay | [Consumer Support Representative l - Part -Time](https://clopay.bamboohr.com/careers/588) | Troy, Ohio, United States |  | 2026-12-24 | FY2026 H-1B LCAs (1) |
 | GoodLeap | [Customer Care Advisor](https://jobs.lever.co/goodleap/f53d8d70-dc8f-4610-b431-bcc0b25abf20) | West Roseville, CA |  | 2026-12-24 | FY2026 H-1B LCAs (23) |
 | Kiewit | [Document Control Intern](https://kiewitcareers.kiewit.com/job/Omaha-Document-Control-Intern-NE-68046/1461041800/) | Omaha, NE, US |  | 2026-12-24 | FY2026 H-1B LCAs (17) |
@@ -23,15 +27,15 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Rocket EMS | [Receiving Clerk](https://job-boards.greenhouse.io/rocketems/jobs/4551712009) | San Jose, CA | $22/hour | 2026-12-22 | FY2026 H-1B LCAs (3) |
 | Eliot Community Human Services | [Behavioral Specialist I - ACCS](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5506386008) | Littleton, Massachusetts | $20.50/hour | 2026-12-22 | FY2026 H-1B LCAs (12) |
 | Eliot Community Human Services | [Behavioral Specialist I - ACCS](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5486570008) | Gloucester, Massachusetts | $20.50/hour | 2026-12-22 | FY2026 H-1B LCAs (12) |
-| Eliot Community Human Services | [Behavioral Specialist I - ACCS](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5485205008) | Wakefield, Massachusetts | $20.50/hour | 2026-12-22 | FY2026 H-1B LCAs (12) |
 | Eliot Community Human Services | [Behavioral Specialist I - ACCS](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5485782008) | Saugus, Massachusetts | $20.50/hour | 2026-12-22 | FY2026 H-1B LCAs (12) |
+| Eliot Community Human Services | [Behavioral Specialist I - ACCS](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5485205008) | Wakefield, Massachusetts | $20.50/hour | 2026-12-22 | FY2026 H-1B LCAs (12) |
 | Eliot Community Human Services | [Behavioral Specialist I - ACCS](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5485216008) | Littleton, Massachusetts | $20.50/hour | 2026-12-22 | FY2026 H-1B LCAs (12) |
 | Eliot Community Human Services | [Behavioral Specialist I - ACCS](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5474200008) | Saugus, Massachusetts | $20.50/hour | 2026-12-22 | FY2026 H-1B LCAs (12) |
 | Eliot Community Human Services | [Behavioral Specialist I - ACCS](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5464538008) | Lynn, Massachusetts | $20.50/hour | 2026-12-22 | FY2026 H-1B LCAs (12) |
 | Eliot Community Human Services | [Behavioral Specialist I - ACCS](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5461023008) | Peabody, Massachusetts | $20.50/hour | 2026-12-22 | FY2026 H-1B LCAs (12) |
 | Eliot Community Human Services | [Behavioral Specialist I - ACCS](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5435286008) | Lynn, Massachusetts | $20.50/hour | 2026-12-22 | FY2026 H-1B LCAs (12) |
-| Eliot Community Human Services | [Behavioral Specialist I - ACCS](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5426958008) | Everett, Massachusetts | $20.50/hour | 2026-12-22 | FY2026 H-1B LCAs (12) |
 | Eliot Community Human Services | [Behavioral Specialist I - ACCS](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5426928008) | Wakefield, Massachusetts | $20.50/hour | 2026-12-22 | FY2026 H-1B LCAs (12) |
+| Eliot Community Human Services | [Behavioral Specialist I - ACCS](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5426958008) | Everett, Massachusetts | $20.50/hour | 2026-12-22 | FY2026 H-1B LCAs (12) |
 | Eliot Community Human Services | [Behavioral Specialist I - ACCS](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5381764008) | Lynn, Massachusetts | $20.50/hour | 2026-12-22 | FY2026 H-1B LCAs (12) |
 | Eliot Community Human Services | [Behavioral Specialist I - ACCS](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5376280008) | Lynn, Massachusetts | $20.50/hour | 2026-12-22 | FY2026 H-1B LCAs (12) |
 | Eliot Community Human Services | [Behavioral Specialist I - ACCS](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5288459008) | Hamilton, Massachusetts | $20.50/hour | 2026-12-22 | FY2026 H-1B LCAs (12) |
@@ -181,7 +185,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Republic Services | [Spotter](https://jobs.republicservices.com/us/en/job/R-188965) | Colorado Springs, Colorado, United States of America | $15.16 to $19.52/hour | 2026-11-25 | FY2026 H-1B LCAs (17) |
 | Entegris | [Quality Inspector II](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Danbury-CT/Quality-Inspector-II_REQ-16166) | Danbury, CT | $22 to $26/hour | 2026-11-24 | FY2026 H-1B LCAs (29) |
 | M&T Bank | [Teller Part time (25 hours)](https://mtb.wd5.myworkdayjobs.com/MTB/job/Mahanoy-City-PA/Teller-Part-time--25-hours-_R92375) | Mahanoy City, PA | $18 to $26.21/hour | 2026-11-24 | FY2026 H-1B LCAs (52) |
-| BAYADA Home Health Care | [Direct Care Worker](https://jobs.bayada.com/en/jobs?gh_jid=8958780002) | Bunnell, FL 32110 / 29.456005614 / -81.295492967 | $16 to $18/hour | 2026-11-24 | FY2026 H-1B LCAs (1) |
 | Community Resources for Justice | [Employment Placement Specialist](https://ats.rippling.com/crjcareers/jobs/cfe98cf1-68a7-43eb-b1c7-ad202758469e) | Manchester, NH | $20/hour | 2026-11-24 | FY2026 H-1B LCAs (2) |
 | Elevance Health | [Overnight Resource & Referral Specialist](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/MA-BOSTON-200-STATE-ST/Overnight-Resource---Referral-Specialist_JR213583) | MA-BOSTON, 200 STATE ST | $24.27 to $41.60/hour | 2026-11-24 | FY2026 H-1B LCAs (233) |
 | Elevance Health | [Outreach Specialist (US)](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/FL-SARASOTA-2824-UNIVERSITY-PKWY/Outreach-Specialist--US-_JR206247) | FL-SARASOTA, 2824 UNIVERSITY PKWY, |  | 2026-11-24 | FY2026 H-1B LCAs (233) |
@@ -258,7 +261,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Baylor Scott & White Health | [Police Dispatcher](https://jobs.bswhealth.com/us/en/job/26003694) | Dallas, Texas, United States |  | 2026-11-11 | FY2026 H-1B LCAs (13) |
 | Baylor Scott & White Health | [Police Detective Dallas](https://jobs.bswhealth.com/us/en/job/25019758) | Dallas, Texas, United States |  | 2026-11-11 | FY2026 H-1B LCAs (13) |
 | Siemens Energy | [Working Student - Product Integrity & TQM](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Working-Student-Product-Integrity-TQM/307211) | Richland, Mississippi, United States |  | 2026-11-11 | FY2026 H-1B LCAs (88) |
-| BAYADA Home Health Care | [Direct Support Professional](https://jobs.bayada.com/en/jobs?gh_jid=8934965002) | Millsboro, DE 19966 / 38.610949167 / -75.224152741 | $17.50 to $18/hour | 2026-11-10 | FY2026 H-1B LCAs (1) |
 | Rambus | [Intern](https://careers-rambus.icims.com/jobs/23132/intern/job) · Summer 2027 | San Jose, CA | $25.80 to $47.80/hour | 2026-11-10 | FY2026 H-1B LCAs (15) |
 | Sharp HealthCare | [STC – Cancer Care Navigator – LVN -Part Time – Day Shift](https://sharp.wd1.myworkdayjobs.com/External/job/STCMC-Tri-City-MedicalCenter-Main-Campus---4002-Vista-Way/STC---Cancer-Care-Navigator---LVN--Part-Time---Day-Shift_JR210814) | STCMC Tri-City Medical Center Main Campus - 4002 Vista Way | $25 to $32.74/hour | 2026-11-10 | FY2026 H-1B LCAs (1) |
 | Celerion | [Study Participant Call Center Representative - Spanish Bilingual](https://jobs.lever.co/celerion/3d76728f-76bd-4c3e-8f89-513d67d1ddc4) | Tempe, AZ |  | 2026-11-10 | FY2026 H-1B LCAs (4) |
@@ -374,8 +376,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Industrial Electric Manufacturing | [Field Service Representative](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4363881009) | Salt Lake City, Utah, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Covista | [Student Support Liaison](https://jobs.smartrecruiters.com/Covista/744000142652419-student-support-liaison) | Pearland, Texas, us | $23 to $25/hour | 2026-11-04 | FY2026 H-1B LCAs (8) |
 | Aimpoint Digital | [SkillBridge Decision Science Intern 2026 - Active Duty US Military Only](https://aimpoint-digital.breezy.hr/p/763b82f1f40a-skillbridge-decision-science-intern-2026-active-duty-us-military-only) | Atlanta, GA |  | 2026-11-04 | FY2026 H-1B LCAs (5) |
-| BAYADA Home Health Care | [Direct Care Worker, Private Duty](https://jobs.bayada.com/en/jobs?gh_jid=8658402002) | King Of Prussia, PA 19406 / 40.093760586 / -75.382200595 | $16 to $18/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Direct Care Worker, Private Duty](https://jobs.bayada.com/en/jobs?gh_jid=8658401002) | Ardmore, PA 19003 / 40.002712784 / -75.29589217 | $16 to $18/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Direct Care Worker, Private Duty](https://jobs.bayada.com/en/jobs?gh_jid=8658402002) | King Of Prussia, PA 19406 / 40.093760586 / -75.382200595 | $16 to $18/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Industrial Electric Manufacturing | [Field Service Representative - FRE](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4309932009) | Fremont, California, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Create Music Group | [A&R Discovery Intern](https://ats.rippling.com/createmusicgroup/jobs/93350021-a388-43ff-839d-3395bc1b4eff) · Fall 2026 | Los Angeles, CA (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | Industrial Electric Manufacturing | [Field Service Representative - IAD](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4291047009) | Ashburn, Virginia, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
@@ -431,16 +433,18 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bank of America | [Fraud Servicing ATM/Zelle Class- 2nd Shift](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Fort-Worth/Fraud-Servicing-ATM-Zelle-Class--2nd-Shift_26039465) | Fort Worth |  | 2026-10-27 | FY2026 H-1B LCAs (2) |
 | Elevance Health | [CarelonRx Intern - Summer 2027](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/FL-LAKE-MARY-3200-LAKE-EMMA-RD-STE-1000/CarelonRx-Intern---Summer-2027_JR211120-1) · Summer 2027 | FL-LAKE MARY, 3200 LAKE EMMA RD, STE 1000 |  | 2026-10-27 | FY2026 H-1B LCAs (233) |
 | Natera | [Shipping Specialist - Pleasanton, CA (Day Shift)](https://job-boards.greenhouse.io/natera/jobs/6230422004) | Pleasanton, CA | $17.09 to $21.37/hour | 2026-10-27 | FY2026 H-1B LCAs (71) |
-| Samsara | [(New Grad) Account Development Representative II - Atlanta](https://www.samsara.com/company/careers/roles/8325360?gh_jid=8325360) | Atlanta, Georgia, United States (hybrid) | $54,621 to $73,440 | 2026-10-27 | FY2026 H-1B LCAs (66) |
 | Samsara | [(New Grad) Account Development Representative II - Atlanta](https://www.samsara.com/company/careers/roles/8325055?gh_jid=8325055) | Atlanta, Georgia, United States (hybrid) | $54,621 to $73,440 | 2026-10-27 | FY2026 H-1B LCAs (66) |
-| Samsara | [(New Grad) Account Development Representative II - Phoenix](https://www.samsara.com/company/careers/roles/8325054?gh_jid=8325054) | Phoenix, Arizona, United States (hybrid) | $54,621 to $73,400 | 2026-10-27 | FY2026 H-1B LCAs (66) |
+| Samsara | [(New Grad) Account Development Representative II - Atlanta](https://www.samsara.com/company/careers/roles/8325360?gh_jid=8325360) | Atlanta, Georgia, United States (hybrid) | $54,621 to $73,440 | 2026-10-27 | FY2026 H-1B LCAs (66) |
 | Samsara | [(New Grad) Account Development Representative II - Phoenix](https://www.samsara.com/company/careers/roles/8325356?gh_jid=8325356) | Phoenix, Arizona, United States (hybrid) | $54,621 to $73,400 | 2026-10-27 | FY2026 H-1B LCAs (66) |
+| Samsara | [(New Grad) Account Development Representative II - Phoenix](https://www.samsara.com/company/careers/roles/8325054?gh_jid=8325054) | Phoenix, Arizona, United States (hybrid) | $54,621 to $73,400 | 2026-10-27 | FY2026 H-1B LCAs (66) |
 | Chevron | [Field Specialist](https://careers.chevron.com/job/carlsbad/field-specialist/38138/102254955280) | Carlsbad, New Mexico |  | 2026-10-22 | FY2026 H-1B LCAs (12) |
 | Accenture | [Field Services Support Practitioner 6496751](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/TX---Houston/Field-Services-Support-Practitioner-6496751_14746210) | TX - Houston | $25 to $30/hour | 2026-10-22 | FY2026 H-1B LCAs (1,991) |
 | Accenture | [Field Services Support Practitioner 6496709](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/San-Diego-12680-High-Bluff-Dr-Corp/Field-Services-Support-Practitioner-6496709_14746171-1) | San Diego, 12680 High Bluff Dr, Corp | $25 to $30/hour | 2026-10-22 | FY2026 H-1B LCAs (1,991) |
 | Sharp HealthCare | [Chaplain - Sharp Grossmont - Variable Shifts - Per Diem](https://sharp.wd1.myworkdayjobs.com/External/job/La-Mesa-CA/Chaplain---Sharp-Grossmont---Variable-Shifts---Per-Diem_JR210903) | La Mesa, CA | $41.82 to $60.44/hour | 2026-10-22 | FY2026 H-1B LCAs (1) |
 | Baylor Scott & White Health | [Access Services IV Spec 1](https://jobs.bswhealth.com/us/en/job/26018728) | Duncanville, Texas, United States |  | 2026-10-21 | FY2026 H-1B LCAs (13) |
 | Core Laboratories | [Inspector Trainee](https://corelab.wd12.myworkdayjobs.com/CLB/job/Corpus-Christi-Texas/Inspector-Trainee_R1501) | Corpus Christi, Texas |  | 2026-10-21 | FY2026 H-1B LCAs (3) |
+| HF Sinclair | [Intern Environmental](https://careers.hfsinclair.com/job/Petrolia-Intern-Environmental-PA-16050/1434958700/) | Petrolia, PA, US |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
+| HF Sinclair | [Intern Safety](https://careers.hfsinclair.com/job/Petrolia-Intern-Safety-PA-16050/1433815300/) | Petrolia, PA, US |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
 | Baylor Scott & White Health | [PA Intensivist Medicine PRN](https://jobs.bswhealth.com/us/en/job/26016043) | College Station, Texas, United States |  | 2026-10-20 | FY2026 H-1B LCAs (13) |
 | Expand Energy | [Roughneck](https://jobs.expandenergy.com/job/Morgantown-Roughneck-WV-26508/1259388800/) | Morgantown, WV, US |  | 2026-10-20 | FY2026 H-1B LCAs (1) |
 | Baylor Scott & White Health | [Access Services Representative - PRN Evenings - 1p to 11p](https://jobs.bswhealth.com/us/en/job/26009476) | Mckinney, Texas, United States |  | 2026-10-20 | FY2026 H-1B LCAs (13) |
@@ -455,10 +459,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Kiewit | [Safety Specialist 1 - Kiewit Offshore Services](https://kiewitcareers.kiewit.com/job/Ingleside-Safety-Specialist-1-Kiewit-Offshore-Services-TX/1436229700/) | Ingleside, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Kiewit | [Quality Specialist - Kiewit Industrial](https://kiewitcareers.kiewit.com/job/Lubbock-Quality-Specialist-Kiewit-Industrial-TX-79401/1394498500/) | Saint Joseph, MO, US | $88,000 to $90,000 | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Kiewit | [Safety Specialist 1 - Kiewit Energy](https://kiewitcareers.kiewit.com/job/The-Woodlands-Safety-Specialist-1-Kiewit-Energy-TX-77380/1425307600/) | Memphis, TN, US |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| HF Sinclair | [Intern Environmental](https://careers.hfsinclair.com/job/Petrolia-Intern-Environmental-PA-16050/1434958700/) | Petrolia, PA, US |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
 | Kiewit | [Quality Specialist - South Central](https://kiewitcareers.kiewit.com/job/Westlake-Quality-Specialist-South-Central-TX/1377898800/) | New Orleans, LA, US |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Texas A&M AgriLife Research | [Facilities Specialist I](https://tamus.wd1.myworkdayjobs.com/AgriLife_Research_External/job/Dallas-TX/Facilities-Specialist-I_R-095972-2) | Dallas, TX |  | 2026-10-20 | FY2026 H-1B LCAs (39) |
-| HF Sinclair | [Intern Safety](https://careers.hfsinclair.com/job/Petrolia-Intern-Safety-PA-16050/1433815300/) | Petrolia, PA, US |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
 | NVIDIA | [NVIDIA 2027 Internships: Computer Architecture](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Computer-Architecture_JR2023489) | US, CA, Santa Clara |  | 2026-10-20 | FY2026 H-1B LCAs (2,985) |
 | Guidehouse | [Consumer Transaction Monitoring Investigator](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---TX-San-Antonio/Consumer-Transaction-Monitoring-Investigator_44492) | US - TX, San Antonio |  | 2026-10-20 | FY2026 H-1B LCAs (24) |
 | Entegris | [Technical Training Co-Op](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Chaska-MN/Technical-Training-Co-Op_REQ-14459) · Spring 2027 | Chaska, MN | $20 to $30/hour | 2026-10-20 | FY2026 H-1B LCAs (29) |

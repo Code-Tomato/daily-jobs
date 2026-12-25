@@ -1,11 +1,14 @@
 # Internships and co-ops: Finance, accounting and banking
 
-696 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
+698 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of New York | [Tax Audit Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624276-tax-audit-intern) | New York, NY, us |  | 2026-12-25 |  |
+| City of New York | [Tax Audit Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624191-tax-audit-intern) | New York, NY, us |  | 2026-12-25 |  |
+| tarte cosmetics | [Summer 2027 Accounting Internship](https://apply.workable.com/j/FEE0E64EE9) · Summer 2027 | New York, New York, United States | $21/hour | 2026-12-25 |  |
 | Crusoe | [FP&A Intern, Summer 2027](https://jobs.ashbyhq.com/Crusoe/ace18f53-5eb1-4701-8d94-08d0bdd6bc80) · Summer 2027 | San Francisco, CA - US | $36/hour | 2026-12-24 |  |
 | Deloitte | [Tax - Tax Intern - JD - Summer 2027](https://apply.deloitte.com/en_US/careers/JobDetail/Tax-Tax-Intern-JD-Summer-2027/364866) · Summer 2027 | Atlanta, Georgia, United States; Boston, Massachusetts, United States; | $25 to $49/hour | 2026-12-24 | FY2026 H-1B LCAs (8) |
 | Dataiku | [Finance Intern, Tax, Treasury and Accounts Payable](https://job-boards.greenhouse.io/dataiku/jobs/6304228004) · Summer 2027 | United States, New York |  | 2026-12-23 | FY2026 H-1B LCAs (2) |
@@ -148,9 +151,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Coller Capital | [Investment Team, Private Equity MBA Summer Internship 2027 New York](https://collercapital-1660725598.teamtailor.com/jobs/8547332-investment-team-private-equity-mba-summer-internship-2027-new-york) · Summer | New York, United States |  | 2026-12-07 | FY2026 H-1B LCAs (1) |
 | Sierra Space | [2027 Summer Internship - Finance](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO-Taylor---CO_CL1/XMLNAME-2027-Summer-Internship---Program-Finance_R26610) · Summer 2027 | Louisville, CO (Taylor) - CO_CL1 | $27 to $38.50/hour | 2026-12-06 | US citizens/persons only |
 | Starfish Space Inc. | [Finance Intern](https://jobs.ashbyhq.com/starfish-space-inc/d717d2d4-a0a4-4e11-922d-e81bfe7eaf19) · Summer 2027 | Tukwila, Washington |  | 2026-12-05 | US citizens/persons only |
-| EquipmentShare | [Intern: Accounting](https://www.equipmentshare.com/careers/openings/?gh_jid=8446716) | Columbia, MO (Headquarters) |  | 2026-12-05 |  |
 | EquipmentShare | [Intern: Accounting](https://www.equipmentshare.com/careers/openings/?gh_jid=8446892) | Columbia, MO (Headquarters) |  | 2026-12-05 |  |
 | EquipmentShare | [Intern: Accounting](https://www.equipmentshare.com/careers/openings/?gh_jid=8446717) | Columbia, MO (Headquarters) |  | 2026-12-05 |  |
+| EquipmentShare | [Intern: Accounting](https://www.equipmentshare.com/careers/openings/?gh_jid=8446716) | Columbia, MO (Headquarters) |  | 2026-12-05 |  |
 | GP Fund Solutions | [Accounting Internship - Spring 2027](https://gpfs.breezy.hr/p/37619fb82e47-accounting-internship-spring-2027) · Spring 2027 | Latham, NY |  | 2026-12-05 | FY2026 H-1B LCAs (1) |
 | Jencap | [2027 Summer Insurance Internship - Houston, TX](https://job-boards.greenhouse.io/jencapinc/jobs/5317348007) · Summer 2027 | Houston, TX |  | 2026-12-05 |  |
 | Jencap | [2027 Summer Insurance Internship - Worcester, MA](https://job-boards.greenhouse.io/jencapinc/jobs/5317349007) · Summer 2027 | Worcester, MA |  | 2026-12-05 |  |
@@ -183,7 +186,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Tactile Medical | [Accounting Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4528752009) · Summer 2027 | Minneapolis, Minnesota (hybrid) | $24/hour | 2026-12-03 | no visa sponsorship |
 | Boston Scientific | [Finance & Accounting Emerging Leaders Program and Summer 2028 Finance Intern](https://bostonscientific.eightfold.ai/careers/job/563602813868922) · Summer 2028 | Maple Grove, MN, US; Marlboro, MA, US (hybrid) | $43,368 to $58,552 | 2026-12-02 | no visa sponsorship |
 | Protiviti | [Chicago Internal Audit and Financial Advisory Intern - 2027](https://roberthalf.wd1.myworkdayjobs.com/ProtivitiNA/job/CHICAGO/Chicago-Internal-Audit-and-Financial-Advisory-Intern---2027_JR-258795) | CHICAGO | $28 to $38/hour | 2026-12-02 | FY2026 H-1B LCAs (3), no visa sponsorship |
-| Ericsson | [Finance Transformation Intern](https://jobs.ericsson.com/careers/job/563121777041717) | Plano, TX, US |  | 2026-12-02 | FY2026 H-1B LCAs (74), no visa sponsorship |
 | GP Fund Solutions | [Accounting Intern - Summer 2027](https://gpfs.breezy.hr/p/3fe228eff47d-accounting-intern-summer-2027) · Summer 2027 | Latham, NY |  | 2026-12-02 | FY2026 H-1B LCAs (1) |
 | iHeartMedia | [Finance Intern](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Finance-Intern_Req39813-3) | New York, NY (55th St) |  | 2026-12-02 |  |
 | Machinify | [Finance and Accounting Internship - Summer of 2027](https://job-boards.greenhouse.io/machinifyinc/jobs/4526198009) · Summer | US | $22/hour | 2026-12-02 | FY2026 H-1B LCAs (31) |

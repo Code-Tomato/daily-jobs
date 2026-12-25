@@ -1,11 +1,18 @@
 # Early careers at employers with H-1B filing history: Skilled trades, service and retail
 
-747 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
+754 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Aspen Skiing Company | [Jr. Sous Chef - Limelight Aspen](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000168922549-jr-sous-chef-limelight-aspen) | Aspen, CO, us |  | 2026-12-25 | FY2026 H-1B LCAs (1) |
+| Aspen Skiing Company | [AM Back Server - Element 47 - Winter](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000168918640-am-back-server-element-47-winter) | Aspen, CO, us |  | 2026-12-25 | FY2026 H-1B LCAs (1) |
+| Aspen Skiing Company | [Cook - The Little Nell - Winter](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000168919099-cook-the-little-nell-winter) | Aspen, CO, us | $23 to $28/hour | 2026-12-25 | FY2026 H-1B LCAs (1) |
+| Aspen Skiing Company | [Breakfast Cook - The Little Nell - Winter - Housing Available](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000168918899-breakfast-cook-the-little-nell-winter-housing-available-) | Aspen, CO, us | $23 to $28/hour | 2026-12-25 | FY2026 H-1B LCAs (1) |
+| Aspen Skiing Company | [PM Back Server - Element 47 - Winter](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000168918424-pm-back-server-element-47-winter) | Aspen, CO, us |  | 2026-12-25 | FY2026 H-1B LCAs (1) |
+| HP Hood | [RRO - Route Relief Operator](https://job-boards.greenhouse.io/hoodhp/jobs/5520080008) | Concord, NH |  | 2026-12-25 | FY2026 H-1B LCAs (4) |
+| HP Hood | [DD Route Driver](https://job-boards.greenhouse.io/hoodhp/jobs/5453803008) | Concord, NH |  | 2026-12-25 | FY2026 H-1B LCAs (4) |
 | Aspen Skiing Company | [Jr. Sous Chef - Limelight Aspen](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000168799719-jr-sous-chef-limelight-aspen) | Aspen, CO, us |  | 2026-12-24 | FY2026 H-1B LCAs (1) |
 | Aspen Skiing Company | [Cook - Limelight Snowmass - Winter](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000168799469-cook-limelight-snowmass-winter) | Snowmass Village, CO, us | $21 to $25/hour | 2026-12-24 | FY2026 H-1B LCAs (1) |
 | Avery Dennison | [Machine Operator - $500 Sign-On Bonus](https://jobs.smartrecruiters.com/AveryDennison/744000168799269-machine-operator-500-sign-on-bonus) | Dallas, TX, us | $20 to $21/hour | 2026-12-24 | FY2026 H-1B LCAs (16) |
@@ -749,7 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Siemens Energy | [GT Fitter Welder (Fri-Sun 5:30PM-6AM)](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/GT-Fitter-Welder-Fri-Sun-5-30PM-6AM/302760) | Charlotte, North Carolina, United States |  | 2026-10-20 | FY2026 H-1B LCAs (88) |
 | Siemens Energy | [Welder Fitter (Friday-Sunday 5:30pm-6:00am)](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Welder-Fitter-Friday-Sunday-5-30pm-6-00am/301972) | Charlotte, North Carolina, United States |  | 2026-10-20 | FY2026 H-1B LCAs (88) |
 | Texas Instruments | [2027 Entry Level Equipment Technician (Sherman)](https://careers.ti.com/en/sites/CX_1/job/25018642) | Sherman, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
-| Texas Instruments | [2027 Entry Level Equipment Technician (Dallas/Richardson, TX)](https://careers.ti.com/en/sites/CX_1/job/25017480) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
-| Texas Instruments | [DoW SkillBridge / Equipment Technician Intern (Dallas/Richardson, TX)](https://careers.ti.com/en/sites/CX_1/job/25017476) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
-| Texas Instruments | [DoW SkillBridge / Equipment Technician Intern (Lehi, UT)](https://careers.ti.com/en/sites/CX_1/job/25017478) | Lehi, UT, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |
-| Texas Instruments | [DoW SkillBridge / Equipment Technician Intern (South Portland, ME)](https://careers.ti.com/en/sites/CX_1/job/25017479) | South Portland, ME, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |

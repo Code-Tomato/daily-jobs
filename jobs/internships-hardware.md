@@ -1,11 +1,12 @@
 # Internships and co-ops: Hardware, chips and embedded
 
-897 open, newest first (by the date the scraper first saw them), updated 2026-12-24. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+895 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Ongaro & Sons | [Solar Roof Helper/Electrical Install Apprentice](https://ongaroandsons.bamboohr.com/careers/120) | Petaluma, California, United States |  | 2026-12-25 |  |
 | Lenovo | [Hardware Development Intern - Summer 2027](https://jobs.lenovo.com/en_US/careers/JobDetail/Hardware-Development-Intern-Summer-2027/84998) · Summer 2027 | United States of America, North Carolina, Morrisville |  | 2026-12-24 |  |
 | Lenovo | [Server Hardware Development Intern](https://jobs.lenovo.com/en_US/careers/JobDetail/Server-Hardware-Development-Intern/84992) | United States of America, North Carolina, Morrisville |  | 2026-12-24 |  |
 | Detroit Lions | [Equipment Intern](https://job-boards.greenhouse.io/detroitlions/jobs/4765447005) | Allen Park, MI 48101 |  | 2026-12-24 |  |
@@ -133,7 +134,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | MIT Lincoln Laboratory | [Electronics for Contested Space IT Co-Op (Spring 2027) - Group 09-94](https://careers.ll.mit.edu/job/Lexington-Electronics-for-Contested-Space-IT-Co-Op-%28Spring-2027%29-Group-09-94-MA-02420/1316028700/) · Spring 2027 | Lexington, MA, US | $25 to $32/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | WindBorne Systems | [Electrical Engineering Intern (Sourcing/Manufacturing)](https://jobs.ashbyhq.com/windborne-systems/c75120d7-ff69-4492-9666-58365d6d083a) | Redwood City, CA | $30 to $37/hour | 2026-12-15 | FY2026 H-1B LCAs (4) |
 | BorgWarner | [Manufacturing Process Engineering Intern (Year-Round)](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/Manufacturing-Process-Engineering-Intern--Year-Round-_R2026-4913) | Kokomo Technical Center - Indiana - USA | $17 to $28.65/hour | 2026-12-15 | FY2026 H-1B LCAs (3), no visa sponsorship |
-| Ericsson | [Verification Intern](https://jobs.ericsson.com/careers/job/563121777774047) | Austin, TX, US |  | 2026-12-15 | FY2026 H-1B LCAs (74), no visa sponsorship |
 | Keysight | [R&D Hardware Engineering Internship](https://jobs.keysight.com/careers-home/jobs/61623) | Santa Clara, California | $35.96 to $58.88/hour | 2026-12-15 | no visa sponsorship |
 | Nokia | [Photonic Test Coop](https://jobs.nokia.com/en/sites/CX_1/job/42685) | United States |  | 2026-12-15 |  |
 | Seagate | [Equipment Support Group (ESG) Engineer Intern - Summer 2027](https://seagatecareers.com/job/Bloomington-Equipment-Support-Group-%28ESG%29-Engineer-Intern-Summer-2027-MN/1458519900/) · Summer 2027 | Normandale, United States | $27 to $29/hour | 2026-12-15 |  |
@@ -219,7 +219,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Trimble | [Electrical Engineering Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Electrical-Engineering-Intern_R58162) | US - OH, Dayton | $21.39 to $26.73/hour | 2026-12-01 | FY2026 H-1B LCAs (56) |
 | Ephemeris Net | [2027 Summer Electrical Engineering Internship](https://ats.rippling.com/ephemeris-net/jobs/84be7409-013d-4e4a-be1b-f76c781158f4) · Summer 2027 | Oakland, CA | $72,400 | 2026-12-01 |  |
 | Ephemeris Net | [2027 Summer Optical Engineering Internship](https://ats.rippling.com/ephemeris-net/jobs/9ec33054-2f9a-4093-adc2-d27a37ea6e96) · Summer 2027 | Oakland, CA | $72,400 | 2026-12-01 |  |
-| Impulse Space | [Avionics Test Engineering Intern (Summer 2027)](https://impulsespace.pinpointhq.com/en/postings/5d2a522e-a476-4245-b22a-23064642000e) · Summer 2027 | Redondo Beach, California |  | 2026-12-01 | US citizens/persons only |
 | CRW Engineering Group | [Electrical Engineering Intern](https://crwengineeringgroup.bamboohr.com/careers/98) · Summer 2027 | Anchorage, Alaska, United States |  | 2026-11-30 |  |
 | Wisler Plumbing, Heating, Cooling & Electric | [Electrical Install Apprentice](https://wislerplumbingandair.recruitee.com/o/electrical-install-apprentice) | Rocky Mount, VA, US |  | 2026-11-30 |  |
 | BETA Technologies Summer 2027 Internships | [Electrical, Battery & Propulsion Systems Internships - Summer 2027](https://job-boards.greenhouse.io/summer2027/jobs/4399919009) · Summer 2027 | South Burlington, Vermont, United States | $22 to $32/hour | 2026-11-30 |  |
@@ -443,7 +442,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Cirrus Logic | [2027 Internship - Formal Verification Engineer](https://jobs.eu.lever.co/cirrus/533c9938-3d35-48a6-b08b-1dd1675d2bdf) · Fall 2026 | Austin, Texas |  | 2026-11-04 | FY2026 H-1B LCAs (5), no visa sponsorship |
 | Peak Energy | [Electrical Design Engineer Intern (Spring 2027)](https://job-boards.greenhouse.io/peakenergy/jobs/5272533007) · Spring 2027 | Burlingame, California | $30 to $35/hour | 2026-11-04 |  |
 | AbbVie | [2027 Packaging Co-Op (July - Dec)](https://jobs.smartrecruiters.com/AbbVie/3743990016413614-2027-packaging-co-op-july-dec-) | North Chicago, IL, us |  | 2026-11-04 | FY2026 H-1B LCAs (178) |
-| Southwest Research Institute | [STUDENT ENGINEER - FPGA Technology - Warner Robins, GA](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=16-01573) · Summer 2027 | Warner Robins, Georgia |  | 2026-11-04 | FY2026 H-1B LCAs (12), US citizens/persons only |
 | Two Six Technologies | [Summer Research Intern](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6228304004) · Summer | Arlington, Virginia | $25 to $40/hour | 2026-11-04 | US citizens/persons only |
 | andrenam.com | [Electrical Engineer Intern (Summer 2027)](https://jobs.gem.com/andrenam/am9icG9zdDqmutcKKsfoiMtK4C0u5f6p) · Summer 2027 | Torrance | $30 to $40/hour | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | andrenam.com | [Firmware Engineer Intern (Summer 2027)](https://jobs.gem.com/andrenam/am9icG9zdDpaFXkPg2qlfclr_a6bwEXO) · Summer 2027 | Torrance | $30 to $40/hour | 2026-11-04 | no visa sponsorship, US citizens/persons only |
@@ -500,9 +498,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Hermeus | [Avionics Electrical Engineering Intern - Summer 2027](https://jobs.lever.co/hermeus/b7babdb5-64ee-49ad-a193-918d6a31c462) · Summer 2027 | Atlanta, GA |  | 2026-11-04 | defense-linked, US citizens/persons only |
 | Loenbro | [Electrical Apprentice](https://job-boards.greenhouse.io/loenbro/jobs/4397930009) | New Mexico |  | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | Syska Hennessy Group | [Electrical Engineering Summer Intern](https://job-boards.greenhouse.io/syskahennessy/jobs/8178057) · Summer | Tampa, FL | $22 to $28/hour | 2026-11-04 |  |
-| Syska Hennessy Group | [Electrical Engineer Summer Intern](https://job-boards.greenhouse.io/syskahennessy/jobs/8177291) · Summer | San Francisco, CA | $25 to $27/hour | 2026-11-04 |  |
 | Syska Hennessy Group | [Electrical Engineer Summer Intern](https://job-boards.greenhouse.io/syskahennessy/jobs/8177537) · Summer | Boston, MA | $24 to $28/hour | 2026-11-04 |  |
 | Syska Hennessy Group | [Electrical Engineer Summer Intern](https://job-boards.greenhouse.io/syskahennessy/jobs/8177987) · Summer | Charlotte, NC | $22 to $26/hour | 2026-11-04 |  |
+| Syska Hennessy Group | [Electrical Engineer Summer Intern](https://job-boards.greenhouse.io/syskahennessy/jobs/8177291) · Summer | San Francisco, CA | $25 to $27/hour | 2026-11-04 |  |
 | Fab2 | [Electrical Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/aec19ef8-2257-4295-abc2-87afd05224ae) · Summer | San Francisco Office | $108,000 | 2026-11-04 |  |
 | Fab2 | [Electrical Engineering Intern, High Frequency Power Electronics - Summer](https://jobs.ashbyhq.com/Fab2/b3628272-a336-4dd6-968d-041bc4de5bc5) · Summer | San Francisco Office | $108,000 | 2026-11-04 |  |
 | Fab2 | [Process Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/c8c9b760-8c9f-4481-8566-27282f8c0a07) · Summer | Austin | $108,000 to $126,000 | 2026-11-04 |  |
@@ -583,12 +581,12 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | HPE | [Electrical Hardware Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Electrical-Hardware-Engineering-Intern_1213409) | Chippewa Falls, Wisconsin, United States of America | $35 to $41/hour | 2026-10-23 |  |
 | HPE | [ASIC Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Durham-North-Carolina-United-States-of-America/ASIC-Engineering-Intern_1214234) | Durham, North Carolina, United States of America | $40 to $46/hour | 2026-10-23 |  |
 | Intel | [Intel Foundry/PCC Semiconductor Manufacturing Student Technician – ICE Program](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Intel-Foundry-PCC-Semiconductor-Manufacturing-Student-Technician---ICE-Program_JR0288600) | US, Oregon, Hillsboro | $52,000 to $200,000 | 2026-10-23 | no visa sponsorship |
+| Seagate | [Device Physics Summer Intern (PhD)](https://seagatecareers.com/job/Bloomington-Device-Physics-Summer-Intern-%28PhD%29-MN/1442391800/) · Fall 2027 | Normandale, United States | $42 to $45/hour | 2026-10-22 |  |
 | BorgWarner | [Advanced Inverter Electrical Engineering Intern](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/Advanced-Inverter-Electrical-Engineering-Intern_R2026-4197) | Kokomo Technical Center - Indiana - USA | $16 to $27/hour | 2026-10-22 | FY2026 H-1B LCAs (3), no visa sponsorship |
 | Applied Materials | [Summer 2027 Process Engineer Intern- Master's (Santa Clara, CA)](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Process-Engineer-Intern--Master-s--Santa-Clara--CA-_R2629701) · Summer 2027 | Santa Clara,CA |  | 2026-10-22 |  |
 | GlobalFoundries | [Systems/Process Engineering, Tapeout Operations Intern (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Systems-Process-Engineering--Tapeout-Operations-Summer-2027-_JR-2604924) · Summer 2027 | USA - Vermont - Essex Junction | $20 to $40/hour | 2026-10-22 |  |
 | Micron | [Intern – AMHS Equipment Engineer ID1](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---AMHS-Equipment-Engineer-ID1_JR115126) | Boise, ID - Main Site |  | 2026-10-22 |  |
 | Keysight | [R&D RF/Microwave Engineer Intern](https://jobs.keysight.com/careers-home/jobs/54644) · Summer 2027 | Calabasas, California | $38.31 to $41.25/hour | 2026-10-22 | no visa sponsorship |
-| Seagate | [Device Physics Summer Intern (PhD)](https://seagatecareers.com/job/Bloomington-Device-Physics-Summer-Intern-%28PhD%29-MN/1442391800/) · Fall 2027 | Normandale, United States | $42 to $45/hour | 2026-10-22 |  |
 | Walmart Global Tech | [Summer 2027 Intern: Field Supply Chain - Process Engineer](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Change-Building-AR-Bentonville-Home-Office/Summer-2027-Intern--Field-Supply-Chain---Process-Engineer_R-2617825) · Summer 2027 | (USA) Change Building AR Bentonville Home Office | $21 to $44/hour | 2026-10-21 | no visa sponsorship |
 | Rockwell Automation | [Intern, Hardware Development Engineer (May - Aug 2027)](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Intern--Hardware-Development-Engineer--May---Aug-2027-_R26-6892-1) | Mayfield Heights, Ohio, United States | $20 to $32/hour | 2026-10-21 | FY2026 H-1B LCAs (86), no visa sponsorship |
 | Wolfspeed | [2027 Engineering Intern - Etch](https://cree.wd108.myworkdayjobs.com/EXT/job/Marcy-New-York/XMLNAME-2027-Engineering-Intern---Etch_26-945) | Marcy, New York | $16.35 to $49.95/hour | 2026-10-21 | FY2026 H-1B LCAs (35) |
@@ -756,3 +754,5 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Keysight | [RF IC Designer Intern](https://jobs.keysight.com/careers-home/jobs/54210) | Santa Rosa, California | $52.89 to $56.96/hour | 2026-10-20 | no visa sponsorship |
 | Rivian | [Engineering Intern - Mechanical Power Electronics (Spring 2027 Co-Op)](https://careers.rivian.com/careers-home/jobs/33808) · Spring 2027 | Normal, Illinois | $25 to $40/hour | 2026-10-20 | no visa sponsorship |
 | Rivian | [Engineering Intern - Design Verification, Neural Engine (Spring 2027 Co-op)](https://careers.rivian.com/careers-home/jobs/33833) · Spring 2027 | Palo Alto, California | $45 to $51/hour | 2026-10-20 |  |
+| Rivian | [Engineering Intern - Audio Hardware and DSP (Spring 2027 Co-op)](https://careers.rivian.com/careers-home/jobs/33874) · Spring 2027 | Palo Alto, California | $45 to $51/hour | 2026-10-20 | no visa sponsorship |
+| Rivian | [Engineering Intern - ASIC DFT (Spring 2027 Co-Op)](https://careers.rivian.com/careers-home/jobs/33810) · Spring 2027 | Palo Alto, California | $45 to $51/hour | 2026-10-20 |  |

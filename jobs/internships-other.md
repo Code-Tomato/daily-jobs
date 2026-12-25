@@ -1,11 +1,19 @@
 # Internships and co-ops: Other
 
-1,461 open, newest first (by the date the scraper first saw them), updated 2026-12-24. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,468 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of New York | [PEA Graduate Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624286-pea-graduate-intern) | New York City, NY, us |  | 2026-12-25 |  |
+| City of New York | [Desktop Support Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624246-desktop-support-intern) | New York, NY, us |  | 2026-12-25 |  |
+| City of New York | [PTS Public Facing Apps Graduate Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624201-pts-public-facing-apps-graduate-intern) | New York City, NY, us |  | 2026-12-25 |  |
+| City of New York | [Taxpayer Advocate Graduate Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624151-taxpayer-advocate-graduate-intern) | New York, NY, us |  | 2026-12-25 |  |
+| City of New York | [FDC Graduate Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624236-fdc-graduate-intern) | New York City, NY, us |  | 2026-12-25 |  |
+| Kravet LLC | [Lee Jofa Textile Design Internship](https://kravet.recruitee.com/o/lee-jofa-textile-design-internship) | New York, NY, US | $17/hour | 2026-12-25 | FY2026 H-1B LCAs (2) |
+| SOCOTEC | [Building Envelope Internship](https://jobs.smartrecruiters.com/Socotec/744000168908136-building-envelope-internship-) | Boston, MA, us |  | 2026-12-25 | FY2026 H-1B LCAs (3) |
+| tarte cosmetics | [Summer 2027 Ecommerce Internship](https://apply.workable.com/j/B416E1F12A) · Summer 2027 | New York, New York, United States | $21/hour | 2026-12-25 |  |
 | Alliance Animal Health | [DVM Student Externship - PPUC of Aiken](https://jobs.smartrecruiters.com/AllianceAnimalHealth/744000168790779-dvm-student-externship-ppuc-of-aiken) | Aiken, SC, us |  | 2026-12-24 |  |
 | Alliance Animal Health | [DVM Student Externship - Mitchell Village Animal Hospital](https://jobs.smartrecruiters.com/AllianceAnimalHealth/744000168774879-dvm-student-externship-mitchell-village-animal-hospital) | Morehead City, NC, us |  | 2026-12-24 |  |
 | Attain Sports | [Summer 2027 Broadcast Intern - Frederick Keys](https://job-boards.greenhouse.io/attainsports/jobs/5519802008) · Summer 2027 | Frederick, MD |  | 2026-12-24 |  |
@@ -243,8 +251,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Attain Sports | [Sponsorship Activations Intern, Chesapeake Baysox](https://job-boards.greenhouse.io/attainsports/jobs/5505090008) | Bowie, MD |  | 2026-12-09 |  |
 | BGE, Inc | [WEST PALM BEACH, Land/Site Development, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5505713008) | 4440 PGA Blvd, Ste 104, Palm Beach Gardens, Florida 33410 |  | 2026-12-09 |  |
 | BGE Inc. Campus | [WEST PALM BEACH, Land/Site Development, Internship](https://job-boards.greenhouse.io/bgeinccampus/jobs/5505712008) | 4440 PGA Blvd, Ste 104, Palm Beach Gardens, Florida 33410 |  | 2026-12-09 |  |
-| BRPH | [Interior Design Intern](https://job-boards.greenhouse.io/brph/jobs/4540440009) | Orlando, Florida, United States |  | 2026-12-09 |  |
 | BRPH | [Interior Design Intern](https://job-boards.greenhouse.io/brph/jobs/4540467009) | Atlanta, Georgia, United States |  | 2026-12-09 |  |
+| BRPH | [Interior Design Intern](https://job-boards.greenhouse.io/brph/jobs/4540440009) | Orlando, Florida, United States |  | 2026-12-09 |  |
 | Create Music Group | [Studio Intern](https://ats.rippling.com/createmusicgroup/jobs/bb67a03f-7f12-44d1-8d46-e699afd74516) | Los Angeles, CA |  | 2026-12-09 | FY2026 H-1B LCAs (4) |
 | Electronic Imaging Materials, Inc. | [Work Instruction Intern](https://eiminc.bamboohr.com/careers/133) | Keene, New Hampshire, United States |  | 2026-12-09 |  |
 | JF Restaurants | [Externship (Culinary Institute of America Students)](https://job-boards.greenhouse.io/jfrestaurants/jobs/5503973008) | Southold, NY; New York, NY; Boston, MA; Orlando, FL |  | 2026-12-09 |  |
@@ -546,7 +554,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | University Health (San Antonio) | [Social Work Intern](https://careers.universityhealth.com/job/san-antonio/social-work-intern/43277/88583758064) | San Antonio, TX |  | 2026-11-15 |  |
 | The Prison Law Office | [Summer Law Student Intern](https://theprisonlawoffice.bamboohr.com/careers/37) · Summer | Berkeley, California, United States | $35/hour | 2026-11-14 |  |
 | Access Services | [Peer Support/Teen Talk Line Internship: Spring-Summer 2027](https://apply.workable.com/j/C7C89CEF54) · Summer 2027 | Plymouth Meeting, Pennsylvania, United States |  | 2026-11-14 |  |
-| Access Services | [Street Medicine Internship (Spring 2027)](https://apply.workable.com/j/5A669676A6) · Spring 2027 | Plymouth Meeting, Pennsylvania, United States |  | 2026-11-14 |  |
 | Egis Group | [Intern, Water / Wastewater](https://jobs.smartrecruiters.com/EgisGroup/744000161490969-intern-water-wastewater) | Dallas, TX, us |  | 2026-11-14 |  |
 | FieldPulse | [Product Intern](https://ats.rippling.com/fieldpulse/jobs/c62a858b-8eea-47e8-b481-07b9363d509f) | Dallas, TX |  | 2026-11-14 |  |
 | IMA Financial Group | [Commercial Lines Intern - Summer 2027](https://imacorp.com/careers/openings/5275126007?gh_jid=5275126007) · Summer 2027 | Dallas, TX |  | 2026-11-14 |  |
@@ -749,10 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | PacRim Marketing Group, Inc. | [Internship](https://pacrimmarketing.bamboohr.com/careers/9) · Spring 2026 | Honolulu, Hawaii, United States |  | 2026-11-05 |  |
 | Smileland Dental | [Internship](https://smileland-dental.breezy.hr/p/9aed0792cae6-internship) | Bakersfield, CA |  | 2026-11-05 |  |
 | Spotsylvania Animal Hospital | [Spotsylvania Animal Hospital - DVM/VMD Student Extern](https://job-boards.greenhouse.io/spotsylvaniaanimalhospital/jobs/5020566008) | Spotsylvania, Virginia, United States |  | 2026-11-05 |  |
-| Animal Care Center - Princeton | [Animal Care Center Princeton - DVM/VMD Extern](https://job-boards.greenhouse.io/animalcarecenterprinceton/jobs/4988842008) | Princeton, West Virginia, United States |  | 2026-11-05 |  |
-| Community Animal Hospital | [Community Animal Hospital - DVM/VMD Extern](https://job-boards.greenhouse.io/communityanimalhospital/jobs/4993583008) | Easton, Maryland, United States |  | 2026-11-05 |  |
-| Woodlake Animal Hospital | [Woodlake Animal Hospital - DVM/VMD Extern](https://job-boards.greenhouse.io/woodlakeanimalhospital/jobs/4997261008) | Midlothian, Virginia, United States |  | 2026-11-05 |  |
-| Crested Butte FBF Resources, LLC | [Externship-Culinary](https://fm.bamboohr.com/careers/50) | Crested Butte, Colorado, United States |  | 2026-11-05 |  |
-| Community for New Direction | [CND Intern](https://cndcolumbus.bamboohr.com/careers/120) | Columbus, Ohio, United States |  | 2026-11-05 | FY2026 H-1B LCAs (1) |
-| ESS | [E&S Intern](https://essustainability.bamboohr.com/careers/51) | Remote |  | 2026-11-05 |  |
-| 4th Second | [Youth Empowerment Intern](https://4thsecond.bamboohr.com/careers/33) | Vallejo, California, United States |  | 2026-11-05 |  |

@@ -1,6 +1,6 @@
 # International students and practical training
 
-Includes conditional routes for students. Read each condition and confirm timing, degree and future sponsorship. H-1B history is a name match to past filings. Updated 2026-12-24: **170** open, **3** first seen in the last 7 days.
+Includes conditional routes for students. Read each condition and confirm timing, degree and future sponsorship. H-1B history is a name match to past filings. Updated 2026-12-25: **170** open, **3** first seen in the last 7 days.
 
 | Field | Open | New this week |
 |---|---:|---:|

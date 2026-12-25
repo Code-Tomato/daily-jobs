@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: Mechanical, aerospace and manufacturing
 
-408 open, newest first (by the date the scraper first saw them), updated 2026-12-24.
+409 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Shield AI | [Engineer I, Flight Test - New Grad - 6219](https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6) | San Diego, CA, US |  | 2026-12-25 | defense-linked, FY2026 H-1B LCAs (2) |
 | Kiewit | [Mining Engineer - Kiewit Mining Group 2027](https://kiewitcareers.kiewit.com/job/Gillette-Mining-Engineer-Kiewit-Mining-Group-2027-WY/1460751200/) | Soda Springs, ID, US | $86,000 to $95,000 | 2026-12-23 | FY2026 H-1B LCAs (17) |
 | Kiewit | [Proposal Intern - Infrastructure Business Development (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lone-Tree-Proposal-Intern-Infrastructure-Business-Development-%28Summer-2027%29-CO-80112/1460825100/) · Summer 2027 | Lone Tree, CO, US | $19 to $23/hour | 2026-12-23 | FY2026 H-1B LCAs (17) |
 | Monolithic Power Systems | [CAD Admin Intern](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose-CA/CAD-Admin-Intern_R-2223) | San Jose, CA |  | 2026-12-23 | FY2026 H-1B LCAs (24) |
@@ -311,8 +312,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Toyota Research Institute | [Robotics Intern, Human-Machine Interaction Research](https://jobs.lever.co/tri/16336213-1880-482f-87d0-b15fa4141047) | Los Altos, CA | $45 to $70/hour | 2026-10-30 | FY2026 H-1B LCAs (21) |
 | Toyota Research Institute | [Robotics Intern, Human-Machine Interaction Research](https://jobs.lever.co/tri/dcc68e06-e6a6-4cb5-b0a9-282ab9c16dc8) | Los Altos, CA | $45 to $70/hour | 2026-10-30 | FY2026 H-1B LCAs (21) |
 | FormFactor | [Manufacturing Technician 1](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Manufacturing-Technician-1_JR101264) | Livermore, CA | $19.30 to $25.36/hour | 2026-10-29 | FY2026 H-1B LCAs (16) |
-| Formlabs | [3D Print Optimization Engineer - June 2027 New Grads](https://careers.formlabs.com/job/8331442/apply/?gh_jid=8331442) | Somerville, MA | $85,000 to $132,000 | 2026-10-29 | FY2026 H-1B LCAs (19) |
 | Formlabs | [3D Print Optimization Engineer - June 2027 New Grads](https://careers.formlabs.com/job/8331440/apply/?gh_jid=8331440) | Boston, MA | $85,000 to $132,000 | 2026-10-29 | FY2026 H-1B LCAs (19) |
+| Formlabs | [3D Print Optimization Engineer - June 2027 New Grads](https://careers.formlabs.com/job/8331442/apply/?gh_jid=8331442) | Somerville, MA | $85,000 to $132,000 | 2026-10-29 | FY2026 H-1B LCAs (19) |
 | Texas Instruments | [Wide Bandgap Process Integration Engineer NCG](https://careers.ti.com/en/sites/CX_1/job/25019457) | Dallas, TX, United States |  | 2026-10-29 | FY2026 H-1B LCAs (165) |
 | FormFactor | [Manufacturing Operator 1 (Temporary)](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Manufacturing-Operator-1--Temporary-_JR101259-1) | Livermore, CA | $17.05 to $22.37/hour | 2026-10-28 | FY2026 H-1B LCAs (16) |
 | FormFactor | [Manufacturing Technician 1](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Manufacturing-Technician-1_JR101148-1) | Livermore, CA | $19.30 to $25.36/hour | 2026-10-27 | FY2026 H-1B LCAs (16) |
