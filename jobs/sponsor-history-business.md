@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Business, consulting and operations
 
-1,521 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,517 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -122,8 +122,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Shield AI | [2027 Summer Intern - Supplier Development Engineer - 6463](https://jobs.ashbyhq.com/shield/463966b6-fd51-47ef-b9b1-cb53c47cc275) · Summer 2027 | Dallas, TX, US |  | 2026-12-19 | defense-linked, FY2026 H-1B LCAs (2) |
 | Snowflake | [Associate Account Engineer](https://jobs.ashbyhq.com/snowflake/2b0155a2-5491-4451-b2fa-5a4354d87e68) | US-CA-Menlo Park |  | 2026-12-19 | FY2026 H-1B LCAs (513) |
 | University of Pikeville | [WS - Spring Term INTERNSHIP – Artists Collaborative Theatre - Arts Administration and Development Assistant - ](https://upike.bamboohr.com/careers/652) · Spring | Pikeville, Kentucky, United States |  | 2026-12-19 | FY2026 H-1B LCAs (1) |
-| TikTok | [Business Analyst - Intern (GBS) - 2027 Start](https://lifeattiktok.com/search/7720498522928187701) | San Jose, California, United States of America |  | 2026-12-19 | FY2026 H-1B LCAs (409) |
 | TikTok | [Business Analyst - Intern (GBS) - 2027 Start](https://lifeattiktok.com/search/7720497777400137989) | San Jose, California, United States of America |  | 2026-12-19 | FY2026 H-1B LCAs (409) |
+| TikTok | [Business Analyst - Intern (GBS) - 2027 Start](https://lifeattiktok.com/search/7720498522928187701) | San Jose, California, United States of America |  | 2026-12-19 | FY2026 H-1B LCAs (409) |
 | ABC Legal Services | [B2B Marketing Coordinator](https://www.abclegal.com/job-openings/job?id=8237389003&gh_jid=8237389003) | Oklahoma City, Oklahoma | $50,000 to $55,000 | 2026-12-18 | FY2026 H-1B LCAs (2) |
 | Applied Intuition | [People Program Specialist](https://jobs.ashbyhq.com/applied/d07fc782-4685-45c7-bed0-68f06a490cc1) | Sunnyvale |  | 2026-12-18 | FY2026 H-1B LCAs (131) |
 | Baylor Scott & White Health | [Referral Coordinator](https://jobs.bswhealth.com/us/en/job/26022963) | Dallas, Texas, United States |  | 2026-12-18 | FY2026 H-1B LCAs (13) |
@@ -174,7 +174,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | StubHub | [GCS Executive Customer Care Specialist 1](https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5079772101) | Atlanta, Georgia, United States | $22/hour | 2026-12-17 | FY2026 H-1B LCAs (39) |
 | Hasbro | [Analyst, Data Governance - Process & Supply Chain](https://job-boards.greenhouse.io/hasbro/jobs/4528603009) | Boston, Massachusetts, United States (hybrid) | $36.80 to $55.20/hour | 2026-12-17 | FY2026 H-1B LCAs (4) |
 | Aledade PBC | [Outreach Specialist, CACP](https://jobs.lever.co/aledade/2caf4832-2a2f-402c-94df-3d0c0f0a9890) | Remote, United States |  | 2026-12-17 | FY2026 H-1B LCAs (2) |
-| Christus Health | [Field Service Technician I - IM Regional Operations](https://careers.christushealth.org/opportunity/field-service-technician-i-im-regional-operations-321451) | San Antonio, TX, US |  | 2026-12-17 | FY2026 H-1B LCAs (40) |
 | TikTok | [Brand Campaign Manager Graduate (TikTok Shop - Operations, Beauty, Food & Beverage) - 2027 Start (MS)](https://lifeattiktok.com/search/7720040770436843781) | Seattle, Washington, United States of America |  | 2026-12-17 | FY2026 H-1B LCAs (409) |
 | Symbotic | [New Grad- Project Coordinator](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/New-Grad--Project-Coordinator_R8277) | USA Remote & Travel | $82,000 to $95,000 | 2026-12-16 | FY2026 H-1B LCAs (63) |
 | Anchor QEA | [Internship - Environmental Planning & Management](https://anchorqea.bamboohr.com/careers/878) | Corpus Christi, Texas, United States | $23/hour | 2026-12-16 | FY2026 H-1B LCAs (2) |
@@ -245,7 +244,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | United Talent Agency | [Analyst, Talent Strategy](https://jobs.ashbyhq.com/united-talent-agency/611b6163-022d-4f08-a540-3e32922a4c0c) | Los Angeles Office | $75,000 | 2026-12-12 | FY2026 H-1B LCAs (6) |
 | Christus Health | [Associate Relations Specialist I - Business Partners](https://careers.christushealth.org/opportunity/associate-relations-specialist-i-business-partners-412810) | Santa Fe, NM, US |  | 2026-12-12 | FY2026 H-1B LCAs (40) |
 | Christus Health | [Associate Relations Specialist I - Business Partners](https://careers.christushealth.org/opportunity/associate-relations-specialist-i-business-partners-412810-1) | Irving, TX, US |  | 2026-12-12 | FY2026 H-1B LCAs (40) |
-| Christus Health | [Unit Secretary - Acute MedSurgical B](https://careers.christushealth.org/opportunity/unit-secretary-acute-medsurgical-b-401641) | Alexandria, LA, US |  | 2026-12-12 | FY2026 H-1B LCAs (40) |
 | Covista | [Student Learning Specialist](https://jobs.smartrecruiters.com/Covista/744000166749869-student-learning-specialist) | Stockbridge, GA, us | $70,199.33 to $80,000 | 2026-12-12 | FY2026 H-1B LCAs (8) |
 | David Zwirner | [Project Coordinator, Design](https://job-boards.greenhouse.io/davidzwirnergallery/jobs/5324976007) | New York, NY | $55,000 to $68,000 | 2026-12-12 | FY2026 H-1B LCAs (1) |
 | DigitalOcean | [Associate Cloud Support Engineer](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351046) | Austin (remote) | $29 to $37/hour | 2026-12-12 | FY2026 H-1B LCAs (38) |
@@ -305,9 +303,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | T1 Energy | [Inventory Clerk, G1](https://jobs.ashbyhq.com/t1energy/73ac5045-8a56-42c3-9315-0edff1d3df37) | Dallas, TX |  | 2026-12-10 | FY2026 H-1B LCAs (1) |
 | Clear Channel Outdoor | [Sales Assistant](https://clearchanneloutdoor.wd5.myworkdayjobs.com/CCO/job/Los-Angeles-CA-Torrance/Sales-Assistant_Req24255) | Los Angeles, CA (Torrance) | $22 to $24.50/hour | 2026-12-10 | FY2026 H-1B LCAs (1) |
 | Prescient Healthcare Group | [Associate Consultant (Commercial)](https://prescienthg.bamboohr.com/careers/86) | Jersey City, New Jersey, United States | $85,000 to $95,000 | 2026-12-10 | FY2026 H-1B LCAs (4) |
+| TikTok | [Category Management Project Intern (TikTok Shop - US Operation) - 2027 Start](https://lifeattiktok.com/search/7716787737174362373) | Los Angeles, California, United States of America |  | 2026-12-10 | FY2026 H-1B LCAs (409) |
 | TikTok | [Category Management Project Intern (TikTok Shop - US Operation) - 2027 Start](https://lifeattiktok.com/search/7716788437147207989) | New York, New York, United States of America |  | 2026-12-10 | FY2026 H-1B LCAs (409) |
 | TikTok | [Jewelry Category Management Project Intern (TikTok Shop - US Operation) - 2027 Start](https://lifeattiktok.com/search/7706770087852640565) | Seattle, Washington, United States of America |  | 2026-12-10 | FY2026 H-1B LCAs (409) |
-| TikTok | [Category Management Project Intern (TikTok Shop - US Operation) - 2027 Start](https://lifeattiktok.com/search/7716787737174362373) | Los Angeles, California, United States of America |  | 2026-12-10 | FY2026 H-1B LCAs (409) |
 | TikTok | [Category Management Project Intern (TikTok Shop - US Operation) - 2027 Start](https://lifeattiktok.com/search/7716786258775591173) | Seattle, Washington, United States of America |  | 2026-12-10 | FY2026 H-1B LCAs (409) |
 | Avery Dennison | [Facilities Associate, 1st shift, 7am to 3:30pm](https://jobs.smartrecruiters.com/AveryDennison/744000166009075-facilities-associate-1st-shift-7am-to-3-30pm) | Liverpool, NY, us | $20/hour | 2026-12-09 | FY2026 H-1B LCAs (16) |
 | Baylor Scott & White Health | [Strategic Planning Analyst](https://jobs.bswhealth.com/us/en/job/26022071) | Dallas, Texas, United States |  | 2026-12-09 | FY2026 H-1B LCAs (13) |
@@ -688,7 +686,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Republic Services | [Associate Account Manager](https://jobs.republicservices.com/us/en/job/R-188227) | Springfield, Illinois, United States of America | $20.35 to $28/hour | 2026-11-10 | FY2026 H-1B LCAs (17) |
 | Symbotic | [Intern- Buyer](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Buyer_R8448) · Summer 2027 | USA Wilmington, MA - HQ | $29 to $37.95/hour | 2026-11-10 | FY2026 H-1B LCAs (63) |
 | Veeva Systems | [Travel Coordinator - Program/Event](https://jobs.lever.co/veeva/398125a9-51ab-43ca-a7ef-f9886f94a93a) | New Jersey - Lyndhurst | $22 to $28/hour | 2026-11-10 | FY2026 H-1B LCAs (62) |
-| TikTok | [TTS-US Merchandising Strategy Operation Project Intern (TikTok Shop - US Operation) - 2026 Start](https://lifeattiktok.com/search/7705996661021329717) | Seattle, Washington, United States of America |  | 2026-11-10 | FY2026 H-1B LCAs (409) |
 | Dick's Sporting Goods | [Assistant Inventory Planner - Water Sports and Snow Sports](https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Assistant-Inventory-Planner---Water-Sports-and-Snow-Sports_202642002) | Customer Support Center |  | 2026-11-09 | FY2026 H-1B LCAs (15) |
 | Tarleton State University | [Business Administrator I - College of Agriculture and Natural Resources](https://tamus.wd1.myworkdayjobs.com/TARLETON_External/job/Stephenville-TX/Business-Administrator-I---College-of-Agriculture-and-Natural-Resources_R-098534-1) | Stephenville, TX | $49,000 to $53,900 | 2026-11-09 | FY2026 H-1B LCAs (6) |
 | Tiverton Advisors | [Summer Analyst](https://jobs.smartrecruiters.com/TivertonAdvisors/744000152184355-summer-analyst) · Summer | Raleigh, NC, us |  | 2026-11-09 | FY2026 H-1B LCAs (1) |
@@ -703,10 +700,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Symbotic | [Shift Manager](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Manchester-PA/Shift-Manager_R8442-1) | USA Manchester, PA | $69,000 to $101,200 | 2026-11-07 | FY2026 H-1B LCAs (63) |
 | North Park University | [Graduate Assistant : Women's Volleyball Coach](https://apply.workable.com/j/729007054C) | Chicago, Illinois, United States |  | 2026-11-07 | FY2026 H-1B LCAs (1) |
 | Monadnock Construction | [Internship Program - Summer 2027](https://apply.workable.com/j/615DBACD22) · Summer 2027 | Brooklyn, New York, United States | $25/hour | 2026-11-07 | FY2026 H-1B LCAs (2) |
-| Siemens Energy | [Buyer](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Buyer/306649) | Painted Post, New York, United States | $75,000 to $80,000 | 2026-11-07 | FY2026 H-1B LCAs (88) |
-| TikTok | [Data Operations Intern (SoundOn) - 2027 Start - Intern (TikTok PGC) - 2027 Start](https://lifeattiktok.com/search/7704912455690504453) | Los Angeles, California, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
-| TikTok | [Travel Creator Operations Intern (TikTok Local Services) - 2027 Start](https://lifeattiktok.com/search/7678597116231158069) | Los Angeles, California, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
 | TikTok | [Dine-In Creator Operations Intern (TikTok Local Services) - 2027 Start](https://lifeattiktok.com/search/7704961831681132805) | Los Angeles, California, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
+| TikTok | [Data Operations - Intern (TikTok PGC) - 2027 Start](https://lifeattiktok.com/search/7704912455690504453) | Los Angeles, California, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
+| TikTok | [Travel Creator Operations Intern (TikTok Local Services) - 2027 Start](https://lifeattiktok.com/search/7678597116231158069) | Los Angeles, California, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
 | LPL Financial | [Associate Analyst, Stock Records](https://lplfinancial.wd1.myworkdayjobs.com/External/job/Tempe/Associate-Analyst--Stock-Records_R-054354-1) | Tempe | $20.85 to $34.71/hour | 2026-11-06 | FY2026 H-1B LCAs (103) |
 | Datalab USA | [IT Systems Analyst I](https://jobs.lever.co/datalabusa/f056fa9a-bdc0-4371-8f19-4cd08e294ad8) | Westminster, CO |  | 2026-11-06 | FY2026 H-1B LCAs (4) |
 | Dick's Sporting Goods | [Assistant Merchant - Vertical Brands](https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Assistant-Merchant---Vertical-Brands_202642072) | Customer Support Center |  | 2026-11-06 | FY2026 H-1B LCAs (15) |
@@ -756,3 +752,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | University of Pikeville | [WS - Spring Term INTERNSHIP - Pike Co Tourism Welcome Center – Tourism Assistant - FWS](https://upike.bamboohr.com/careers/567) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | University of Pikeville | [WS - Spring Term INTERNSHIP - Appalachian Center For The Arts Stage Management Intern - FWS](https://upike.bamboohr.com/careers/568) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | University of Pikeville | [WS - Spring Term INTERNSHIP - Appalachian Center For The Arts Tech/Design Assistant - FWS](https://upike.bamboohr.com/careers/569) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
+| University of Pikeville | [WS - Spring Term INTERNSHIP – Athletics - Athletic Administration - FWS](https://upike.bamboohr.com/careers/570) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
+| University of Pikeville | [WS - Spring Term INTERNSHIP - IT Help Desk Assistant](https://upike.bamboohr.com/careers/571) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
+| University of Pikeville | [WS - Spring Term INTERNSHIP - FaithLife Appalachia - Marketing Assistant - FWS](https://upike.bamboohr.com/careers/573) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
+| University of Pikeville | [WS - Spring Term INTERNSHIP - Appalachian Pregnancy Care Center (APCC) Administrative Operations Assistant - F](https://upike.bamboohr.com/careers/575) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |

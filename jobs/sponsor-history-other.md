@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Other
 
-513 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
+512 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -66,7 +66,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Baylor Scott & White Health | [Contact Center Specialist – Cardiovascular (North Dallas/DFW Metroplex (Texas)](https://jobs.bswhealth.com/us/en/job/26022306) | Remote, United States |  | 2026-12-18 | FY2026 H-1B LCAs (13) |
 | Kiewit | [Receptionist- Southeast District](https://kiewitcareers.kiewit.com/job/Orlando-Receptionist-Southeast-District-FL-32801/1459613500/) | Orlando, FL, US |  | 2026-12-18 | FY2026 H-1B LCAs (17) |
 | Kiewit | [Sustainability Intern - DHO Environmental (Spring 2027)](https://kiewitcareers.kiewit.com/job/Omaha-Sustainability-Intern-DHO-Environmental-%28Spring-2027%29-NE-68046/1459736300/) · Spring 2027 | Omaha, NE, US |  | 2026-12-18 | FY2026 H-1B LCAs (17) |
-| Texas Health Resources | [Scheduling Specialist](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012846&lang=en) | Plano |  | 2026-12-18 | FY2026 H-1B LCAs (6) |
 | Baylor Scott & White Health | [Contact Center Specialist 1 - Cardiology PRN (Denton)](https://jobs.bswhealth.com/us/en/job/26021897) | Denton, Texas, United States |  | 2026-12-18 | FY2026 H-1B LCAs (13) |
 | Siemens Energy | [OnePM support Intern - Summer 2027](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/OnePM-support-Intern-Summer-2027/309609) · Summer 2027 | Orlando, Florida, United States |  | 2026-12-18 | FY2026 H-1B LCAs (88) |
 | Baylor Scott & White Health | [Access Services Rep I - PRN](https://jobs.bswhealth.com/us/en/job/26022547) | Frisco, Texas, United States |  | 2026-12-17 | FY2026 H-1B LCAs (13) |
@@ -435,8 +434,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Natera | [Shipping Specialist - Pleasanton, CA (Day Shift)](https://job-boards.greenhouse.io/natera/jobs/6230422004) | Pleasanton, CA | $17.09 to $21.37/hour | 2026-10-27 | FY2026 H-1B LCAs (71) |
 | Samsara | [(New Grad) Account Development Representative II - Atlanta](https://www.samsara.com/company/careers/roles/8325055?gh_jid=8325055) | Atlanta, Georgia, United States (hybrid) | $54,621 to $73,440 | 2026-10-27 | FY2026 H-1B LCAs (66) |
 | Samsara | [(New Grad) Account Development Representative II - Atlanta](https://www.samsara.com/company/careers/roles/8325360?gh_jid=8325360) | Atlanta, Georgia, United States (hybrid) | $54,621 to $73,440 | 2026-10-27 | FY2026 H-1B LCAs (66) |
-| Samsara | [(New Grad) Account Development Representative II - Phoenix](https://www.samsara.com/company/careers/roles/8325356?gh_jid=8325356) | Phoenix, Arizona, United States (hybrid) | $54,621 to $73,400 | 2026-10-27 | FY2026 H-1B LCAs (66) |
 | Samsara | [(New Grad) Account Development Representative II - Phoenix](https://www.samsara.com/company/careers/roles/8325054?gh_jid=8325054) | Phoenix, Arizona, United States (hybrid) | $54,621 to $73,400 | 2026-10-27 | FY2026 H-1B LCAs (66) |
+| Samsara | [(New Grad) Account Development Representative II - Phoenix](https://www.samsara.com/company/careers/roles/8325356?gh_jid=8325356) | Phoenix, Arizona, United States (hybrid) | $54,621 to $73,400 | 2026-10-27 | FY2026 H-1B LCAs (66) |
 | Chevron | [Field Specialist](https://careers.chevron.com/job/carlsbad/field-specialist/38138/102254955280) | Carlsbad, New Mexico |  | 2026-10-22 | FY2026 H-1B LCAs (12) |
 | Accenture | [Field Services Support Practitioner 6496751](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/TX---Houston/Field-Services-Support-Practitioner-6496751_14746210) | TX - Houston | $25 to $30/hour | 2026-10-22 | FY2026 H-1B LCAs (1,991) |
 | Accenture | [Field Services Support Practitioner 6496709](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/San-Diego-12680-High-Bluff-Dr-Corp/Field-Services-Support-Practitioner-6496709_14746171-1) | San Diego, 12680 High Bluff Dr, Corp | $25 to $30/hour | 2026-10-22 | FY2026 H-1B LCAs (1,991) |

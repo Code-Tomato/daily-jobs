@@ -1,6 +1,6 @@
 # Internships and co-ops: Science and research
 
-132 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
+131 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -63,7 +63,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Analog Devices | [Biomedical Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Biomedical-Engineering-Intern_R267570) · Summer 2027 | US, MA, Wilmington | $22 to $41/hour | 2026-11-20 | FY2026 H-1B LCAs (233) |
 | Nike | [NIKE Inc. Nike Sports Research Lab, Innovation, Researcher Graduate Internship](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/NIKE-Inc-Nike-Sports-Research-Lab--Innovation--Researcher-Graduate-Internship_R-97644) | Beaverton, Oregon |  | 2026-11-20 |  |
 | EFI Foundation | [Research Intern or Research Fellow, Spring 2027](https://efifoundation.bamboohr.com/careers/43) · Spring 2027 | Washington, District of Columbia, United States (hybrid) | $20 to $27/hour | 2026-11-19 |  |
-| Cresilon, Inc. | [Summer Biotechnology Internship 2027](https://apply.workable.com/j/744A9866BA) · Summer | Brooklyn, New York, United States | $30/hour | 2026-11-18 |  |
 | Amgen | [Grad Intern – Lead Discovery Lab (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Grad-Intern---Lead-Discovery-Lab--Summer-2027-_R-261941) · Summer 2027 | US - California - South San Francisco | $35.34 to $41.20/hour | 2026-11-18 |  |
 | Intuitive Surgical | [Clinical Research Intern](https://jobs.smartrecruiters.com/Intuitive/744000161532709-clinical-research-intern) | Sunnyvale, CA, us |  | 2026-11-14 | FY2026 H-1B LCAs (19) |
 | National Laboratory of the Rockies (NREL) | [Undergraduate/Graduate Internship – Biochemistry/Molecular Biology/Fermentation](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergraduate-Graduate-Internship---Biochemistry-Molecular-Biology-Fermentation_R14619) | Golden, CO | $39,600 to $63,400 | 2026-11-14 |  |

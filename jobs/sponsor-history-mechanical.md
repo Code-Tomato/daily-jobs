@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Mechanical, aerospace and manufacturing
 
-409 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
+407 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -23,7 +23,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Hunter Douglas | [Industrial Engineer](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8236552003?gh_jid=8236552003) | Broomfield, CO, United States |  | 2026-12-17 | FY2026 H-1B LCAs (7) |
 | Texas Instruments | [Magnetics Systems Engineering Intern](https://careers.ti.com/en/sites/CX_1/job/25020908) | Dallas, TX, United States |  | 2026-12-17 | FY2026 H-1B LCAs (165) |
 | Toyota Research Institute | [Robotics Intern, Interactive Robot Policy Learning](https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab) | Cambridge, MA | $40 to $63/hour | 2026-12-17 | FY2026 H-1B LCAs (21) |
-| Siemens Energy | [Manufacturing Technician 1](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Manufacturing-Technician-1/309173) | Alpharetta, Georgia, United States |  | 2026-12-17 | FY2026 H-1B LCAs (88) |
 | Ayar Labs | [Intern, Packaging Reliability Engineering](https://ayarlabs.com/careers/?gnk=job&gni=8a78859fa2397f4601a27f67a7434f7c) | San Jose, CA, United States | $50 to $60/hour | 2026-12-16 | FY2026 H-1B LCAs (18) |
 | Rocket EMS | [Mechanical Assembler](https://job-boards.greenhouse.io/rocketems/jobs/4551068009) | San Jose, CA | $23 to $28/hour | 2026-12-16 | FY2026 H-1B LCAs (3) |
 | Rocket EMS | [Mechanical Assembler (Second Shift)](https://job-boards.greenhouse.io/rocketems/jobs/4551078009) | San Jose, CA | $23 to $28/hour | 2026-12-16 | FY2026 H-1B LCAs (3) |
@@ -319,7 +318,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | FormFactor | [Manufacturing Technician 1](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Manufacturing-Technician-1_JR101148-1) | Livermore, CA | $19.30 to $25.36/hour | 2026-10-27 | FY2026 H-1B LCAs (16) |
 | FormFactor | [Manufacturing Technician 1](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Manufacturing-Technician-1_JR101150-1) | Livermore, CA | $19.30 to $25.36/hour | 2026-10-27 | FY2026 H-1B LCAs (16) |
 | FormFactor | [Manufacturing Technician 1](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Manufacturing-Technician-1_JR101147-1) | Livermore, CA | $19.30 to $25.36/hour | 2026-10-27 | FY2026 H-1B LCAs (16) |
-| Lila Sciences | [Co-Op, Automated Systems Engineer](https://job-boards.greenhouse.io/lilasciences/jobs/4462594009) | Cambridge, MA USA |  | 2026-10-27 | FY2026 H-1B LCAs (46) |
 | Lila Sciences | [Co-op, Mechatronics Engineer](https://job-boards.greenhouse.io/lilasciences/jobs/4465068009) | Cambridge, MA USA |  | 2026-10-27 | FY2026 H-1B LCAs (46) |
 | Toyota Research Institute | [Robotics Intern, Post-Training and Continual Learning](https://jobs.lever.co/tri/f6541d1f-b72f-456f-829f-bf118ac10c43) | Los Altos, CA | $45 to $70/hour | 2026-10-27 | FY2026 H-1B LCAs (21) |
 | Toyota Research Institute | [Robotics Intern, Trustworthy Learning under Uncertainty](https://jobs.lever.co/tri/6f60ff79-c902-466a-912c-7ab849ce6424) · Summer 2027 | Los Altos, CA | $45 to $70/hour | 2026-10-27 | FY2026 H-1B LCAs (21) |
@@ -408,9 +406,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ByteDance | [Research Intern (Inference Infrastructure) - 2027 Start (PhD)](https://joinbytedance.com/search/7679888555519527221) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
 | ByteDance | [Research Intern (Inference Infrastructure) - 2027 Start (PhD)](https://joinbytedance.com/search/7679892629673773365) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
 | ByteDance | [Network Acquisition Specialist Graduate (Data Center Development) - 2027 Start](https://joinbytedance.com/search/7667258325072300341) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
-| ByteDance | [Network Acquisition Specialist Graduate (Data Center Development) - 2027 Start](https://joinbytedance.com/search/7667258493428271365) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
 | ByteDance | [Production Engineer Intern (AML-Production Engineer) - 2027 Summer](https://joinbytedance.com/search/7670009669494704437) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
 | ByteDance | [Data Center Site Acquisition Specialist Graduate (Data Center Development) - 2027 Start](https://joinbytedance.com/search/7667259987255560453) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
+| ByteDance | [Network Acquisition Specialist Graduate (Data Center Development) - 2027 Start](https://joinbytedance.com/search/7667258493428271365) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
 | ByteDance | [Infrastructure Delivery Engineer Graduate (Server Delivery) - 2027 Start](https://joinbytedance.com/search/7669854602477684997) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
 | ByteDance | [Data Center Site Acquisition Specialist Graduate (Data Center Development) - 2027 Start](https://joinbytedance.com/search/7667265475348924725) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
 | Texas Instruments | [Systems Engineering Intern - MS/PhD](https://careers.ti.com/en/sites/CX_1/job/25017542) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165) |

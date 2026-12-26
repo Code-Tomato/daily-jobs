@@ -1,11 +1,13 @@
 # New grad and entry level: Business, consulting and operations
 
-10,532 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+10,504 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| MD Anderson | [Public Safety Officer - Security - Northwest](https://jobs.mdanderson.org/search/jobdetails/public-safety-officer---security---northwest/8011b0ea-ab26-49b1-9f87-b7b9da843785) | Northwest Houston, Texas, US | $23.08/hour | 2026-12-26 |  |
+| BKF | [HR Coordinator](https://apply.workable.com/j/F03E9F9EFD) | Portland, Oregon, United States | $24 to $34/hour | 2026-12-26 |  |
 | Sonic Automotive | [Parts Manager - Audi of Nashville](https://jobs.smartrecruiters.com/SonicAutomotive/744000168964259-parts-manager-audi-of-nashville) | Brentwood, TN, us | $110,000 to $130,000 | 2026-12-25 |  |
 | Texas Children's Hospital | [Orthopedic OR - Service Coordinator](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429597) | Houston, TX, United States |  | 2026-12-25 | FY2026 H-1B LCAs (15) |
 | Texas Children's Hospital | [Front Office Specialist I - TCP Float Pool](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429851) | Houston, TX, United States |  | 2026-12-25 | FY2026 H-1B LCAs (15) |
@@ -196,9 +198,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Capital One | [Relationship Manager](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Chicago-IL/Relationship-Manager_R1008153-1) | Chicago, IL (hybrid) |  | 2026-12-23 | no visa sponsorship |
 | Carvana | [Asset Protection & Safety Associate I - 1st Shift](https://www.carvana.com/careers/apply?gh_jid=8510059) | Las Vegas, NV | $17 to $18/hour | 2026-12-23 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | Catalyst Mobility | [Part-Time Clean Transportation & Sustainability Associate](https://jobs.lever.co/CatalystMobility/a9b54c3b-5a88-4cef-ae39-66d3dc3217d1) | Midwest, US | $26 to $31/hour | 2026-12-23 |  |
-| Children's Health (Dallas) | [Utilization Management Assistant](https://jobsearch.childrens.com/us/en/job/34430) | Dallas, TX, US |  | 2026-12-23 |  |
-| Children's Health (Dallas) | [Ambulatory Services Representative](https://jobsearch.childrens.com/us/en/job/34093) | Dallas, TX, US |  | 2026-12-23 |  |
 | Children's Health (Dallas) | [Ambulatory Services Representative](https://jobsearch.childrens.com/us/en/job/34337) | Plano, TX, US |  | 2026-12-23 |  |
+| Children's Health (Dallas) | [Ambulatory Services Representative](https://jobsearch.childrens.com/us/en/job/34093) | Dallas, TX, US |  | 2026-12-23 |  |
 | Citizens | [Citizens Teller](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/51085) | RI, United States | $20.67 to $25.48/hour | 2026-12-23 |  |
 | Citizens | [Citizens Teller - Part Time](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/51086) | MA, United States | $20.67 to $25.48/hour | 2026-12-23 |  |
 | Citizens | [Citizens Teller](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/51087) | MA, United States | $20.67 to $25.48/hour | 2026-12-23 |  |
@@ -366,7 +367,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AccorHotel | [Sales Coordinator](https://jobs.smartrecruiters.com/AccorHotel/744000168325779-sales-coordinator) | Seattle, WA, us | $29.51/hour | 2026-12-22 |  |
 | AGE Solutions | [Security Management Specialist](https://job-boards.greenhouse.io/agecareers/jobs/5516971008) | Chambersburg, PA |  | 2026-12-22 | clearance |
 | AIR Communities | [Apartment Leasing Sales Consultant - Addison at South Tryon](https://jobs.smartrecruiters.com/AIRCommunities/744000168326009-apartment-leasing-sales-consultant-addison-at-south-tryon) | Charlotte, NC, us |  | 2026-12-22 |  |
-| AIR Communities | [Apartment Leasing Sales Consultant - Orlando](https://jobs.smartrecruiters.com/AIRCommunities/744000168282159-apartment-leasing-sales-consultant-orlando) | Orlando, FL, us |  | 2026-12-22 |  |
 | AIR Communities | [Apartment Leasing Sales Consultant - Monterey Grove](https://jobs.smartrecruiters.com/AIRCommunities/744000168279349-apartment-leasing-sales-consultant-monterey-grove) | San Jose, CA, us | $21/hour | 2026-12-22 |  |
 | Anduril Industries | [Growth Operations Analyst](https://boards.greenhouse.io/andurilindustries/jobs/5333947007?gh_jid=5333947007) | Costa Mesa, California, United States | $90,000 to $110,000 | 2026-12-22 | defense-linked |
 | Auberge Collection | [Front Desk Agent](https://jobs.smartrecruiters.com/AubergeCollection/744000168315729-front-desk-agent) | Aspen, CO, us |  | 2026-12-22 |  |
@@ -567,8 +567,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Verizon | [Retail Sales Associate](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/3000-Pine-Lake-RD-Lincoln-Nebraska/Retail-Sales-Associate_R-1100651-1) | 3000 Pine Lake RD, Lincoln, Nebraska | $16 to $21/hour | 2026-12-21 |  |
 | Prosper AI | [Account Executive, Provider Groups](https://jobs.ashbyhq.com/prosper-ai/6e0e427f-e64a-473e-be00-4df906da198a) | New York City |  | 2026-12-21 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000168046709-restaurant-manager) | Dallas, TX, us |  | 2026-12-21 |  |
-| Toast | [Territory Account Executive , SMB - Wilmington / Rehoboth, DE](https://careers.toasttab.com/jobs?gh_jid=8505662) | Rehoboth, DE (hybrid) | $128,000 to $205,000 | 2026-12-21 |  |
 | Toast | [Territory Account Executive , SMB - Wilmington / Rehoboth, DE](https://careers.toasttab.com/jobs?gh_jid=8505663) | Wilmington, DE (hybrid) | $128,000 to $205,000 | 2026-12-21 |  |
+| Toast | [Territory Account Executive , SMB - Wilmington / Rehoboth, DE](https://careers.toasttab.com/jobs?gh_jid=8505662) | Rehoboth, DE (hybrid) | $128,000 to $205,000 | 2026-12-21 |  |
 | Verizon | [Retail Sales Associate](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/86-Thornton-Dr-Dickson-Tennessee/Retail-Sales-Associate_R-1105128-1) | 86 Thornton Dr, Dickson, Tennessee | $16 to $21/hour | 2026-12-21 |  |
 | Avenue360 | [Resident Care Assistant](https://ats.rippling.com/avenue360/jobs/5007f85c-bbc5-4993-bb2a-9888d644230a) | Houston, TX |  | 2026-12-21 |  |
 | Creative Safety Supply | [Warehouse Associate](https://creativesafetysupply.bamboohr.com/careers/122) | Beaverton, Oregon, United States | $22/hour | 2026-12-21 |  |

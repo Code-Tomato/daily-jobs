@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: HR, legal and policy
 
-121 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
+120 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -118,12 +118,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ByteDance | [Talent Acquisition Specialist Graduate (Data) - 2027 Start](https://joinbytedance.com/search/7668507242945825077) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
 | ByteDance | [Talent Acquisition Specialist Graduate (Data) - 2027 Start](https://joinbytedance.com/search/7668508118561868037) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
 | ByteDance | [Intelligent Sensing Intern - Low-power Agent Sensing and Computing Systems - Global Frontier Tech Recruitment ](https://joinbytedance.com/search/7629161683395889413) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
-| TikTok | [HR Business Partner Project Intern (TikTok Shop) - 2027 Start](https://lifeattiktok.com/search/7678753749129529653) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Talent Acquisition Intern (TikTok Shop) - 2027 Start](https://lifeattiktok.com/search/7667808988104476981) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Talent Acquisition Graduate (TikTok Shop) - 2027 Start](https://lifeattiktok.com/search/7667181366027749685) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [(General Hire) Talent Acquisition Partner Graduate (Corporate Functions) - 2027 Start](https://lifeattiktok.com/search/7681783480062576949) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Talent Acquisition Intern (Global Functions) - 2027 Summer](https://lifeattiktok.com/search/7677822866848303365) · Summer 2027 | New York, New York, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [(General Hire) HR Business Partner Graduate (Corporate Functions) - 2027 Start](https://lifeattiktok.com/search/7681791958717303093) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Talent Acquisition Intern (Global Functions) - 2027 Summer](https://lifeattiktok.com/search/7677822866848303365) · Summer 2027 | New York, New York, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Talent Acquisition Intern (Global Functions) - 2027 Summer](https://lifeattiktok.com/search/7677826508891130165) · Summer 2027 | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Immigration Specialist - AMS Work Visa, San Jose](https://lifeattiktok.com/search/7676259907218000133) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Benefits Partner Graduate (Performance and Incentives) - 2027 Start](https://lifeattiktok.com/search/7668660364829460789) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [HR Business Partner Project Intern (TikTok Shop) - 2027 Start](https://lifeattiktok.com/search/7678753749129529653) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |

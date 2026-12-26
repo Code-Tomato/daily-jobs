@@ -1,11 +1,13 @@
 # New grad and entry level: Skilled trades, service and retail
 
-5,242 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+5,231 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Siemens | [Inventory Team Member](https://jobs.siemens.com/en_US/externaljobs/JobDetail/533976) | Southaven, Mississippi, United States of America | $18/hour | 2026-12-26 | FY2026 H-1B LCAs (68) |
+| Siemens | [Forklift Warehouse Operator](https://jobs.siemens.com/en_US/externaljobs/JobDetail/533975) | Southaven, Mississippi, United States of America | $18/hour | 2026-12-26 | FY2026 H-1B LCAs (68), no visa sponsorship |
 | Aspen Skiing Company | [Jr. Sous Chef - Limelight Aspen](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000168922549-jr-sous-chef-limelight-aspen) | Aspen, CO, us |  | 2026-12-25 | FY2026 H-1B LCAs (1) |
 | Aspen Skiing Company | [AM Back Server - Element 47 - Winter](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000168918640-am-back-server-element-47-winter) | Aspen, CO, us |  | 2026-12-25 | FY2026 H-1B LCAs (1) |
 | Aspen Skiing Company | [Cook - The Little Nell - Winter](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000168919099-cook-the-little-nell-winter) | Aspen, CO, us | $23 to $28/hour | 2026-12-25 | FY2026 H-1B LCAs (1) |
@@ -131,8 +133,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Triumvirate Environmental | [Environmental Technician](https://job-boards.greenhouse.io/triumvirateenvironmental/jobs/4737776006) | Memphis, TN |  | 2026-12-23 | no visa sponsorship |
 | UT Southwestern | [Histology Technician](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=989107&lang=en) | Texas-Dallas-6201 Harry Hines Blvd |  | 2026-12-23 |  |
 | UT Southwestern | [Neurodiagnostic Technician I](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=996103&lang=en) | Texas-Dallas-6201 Harry Hines Blvd |  | 2026-12-23 |  |
-| UTRGV | [TRANSIT DRIVER](https://careers.utrgv.edu/postings/53476) | Edinburg, Texas |  | 2026-12-23 |  |
 | UTRGV | [GENERAL TRANSPORTATION MECHANIC I](https://careers.utrgv.edu/postings/53484) | Edinburg, Texas |  | 2026-12-23 |  |
+| UTRGV | [TRANSIT DRIVER](https://careers.utrgv.edu/postings/53476) | Edinburg, Texas |  | 2026-12-23 |  |
 | WM (Waste Management) | [CDL Truck Driver-Residential Rearload](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355697) | Tampa, FL, United States | $22.14/hour | 2026-12-23 |  |
 | WM (Waste Management) | [CDL Truck Driver-Commercial Swing](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356981) | Homer, GA, United States |  | 2026-12-23 |  |
 | WM (Waste Management) | [CDL Truck Driver - Roll Off](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357394) | West Seneca, NY, United States | $28.50/hour | 2026-12-23 |  |
@@ -148,7 +150,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | DAEOC | [Substitute Cook (New Madrid)](https://daeoc.bamboohr.com/careers/440) | New Madrid, Missouri, United States |  | 2026-12-23 |  |
 | Spry Methods | [Call Center Operator - Swing Shift](https://jobs.lever.co/sprymethods/1aff9cf6-02aa-45cf-84ec-7afdd46e31d7) | Nashville, TN |  | 2026-12-23 | clearance |
 | Trimax Mowers | [Assembly Technician](https://trimaxmowers.bamboohr.com/careers/144) | Fayetteville, Georgia, United States |  | 2026-12-23 |  |
-| Innovetive Petcare | [Kennel Technician](https://innovetivepetcare.pinpointhq.com/en/postings/44af6f09-4cf0-4681-b427-cc321fa1bbc3) | Dallas, TX |  | 2026-12-23 |  |
 | Catapult Sports | [Product Support Technician](https://job-boards.greenhouse.io/catapultsports/jobs/8485755) | Wilmington, MA | $34,125 to $68,250 | 2026-12-22 |  |
 | Enviri Corporation | [CDL B Driver](https://jobs.smartrecruiters.com/EnviriCorporation/744000168370185-cdl-b-driver) | Fredericksburg, VA, us | $26 to $27.50/hour | 2026-12-22 |  |
 | Google | [Data Center Technician I](https://www.google.com/about/careers/applications/jobs/results/108727308948251334) | Hutto, TX, USA / Pflugerville, TX, USA | $73,500 to $100,000 | 2026-12-22 | FY2026 H-1B LCAs (8,870) |
@@ -367,7 +368,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bertelsmann | [Material Handler II- A Shift](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000167891886-material-handler-ii-a-shift-) | Las Vegas, Nevada (NV), us |  | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | BNSF Railway | [Conductor Trainee - New Westminster, BC](https://jobs.bnsf.com/us/en/job/96463) | New Westminster, BC, United States | $259.65/hour | 2026-12-19 |  |
 | Cactus | [Cactus Wellhead - Saw Operator - Day Shift](https://recruiting2.ultipro.com/CAC1001CACC/JobBoard/a107cbd1-c097-4da7-a6f4-2a4ab021b86e/OpportunityDetail?opportunityId=d36ab665-90e6-4cf9-8554-03718fdc4131) | Bossier City, LA, USA |  | 2026-12-19 |  |
-| Christus Health | [Exercise Fitness Technician - Wellness Center](https://careers.christushealth.org/opportunity/exercise-fitness-technician-wellness-center-405505) | Kingsville, TX, US |  | 2026-12-19 | FY2026 H-1B LCAs (40) |
 | CIM Group, LP | [Maintenance Tech (Residential)](https://jobs.lever.co/cimgroup/bde8e296-f05e-419e-9174-84b2d1a51213) | Oakland, CA | $24.04 to $28.85/hour | 2026-12-19 | FY2026 H-1B LCAs (3) |
 | Cornerstone Building Brands | [Loader 2nd Shift](https://jobs.smartrecruiters.com/CornerstoneBuildingBrandsCareers/3743990017541806-loader-2nd-shift) | Mount Pleasant, IA, us | $18.06 to $19/hour | 2026-12-19 |  |
 | Curaleaf | [Production Technician](https://job-boards.greenhouse.io/curaleaf/jobs/8992875002) | Simsbury, CT | $18 to $18.50/hour | 2026-12-19 |  |
@@ -392,7 +392,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Surgery Partners | [Certified Surgical Tech FT $1,000 Sign On Bonus- West Chester ASC](https://job-boards.greenhouse.io/surgerypartners/jobs/4560797009) | West Chester, Pennsylvania, United States |  | 2026-12-19 |  |
 | Surgery Partners | [Certified Surgical Tech PRN](https://job-boards.greenhouse.io/surgerypartners/jobs/4560801009) | West Chester, Pennsylvania, United States |  | 2026-12-19 |  |
 | Surgery Partners | [Certified Surgical Tech PRN- West Chester ASC](https://job-boards.greenhouse.io/surgerypartners/jobs/4560807009) | West Chester, Pennsylvania, United States |  | 2026-12-19 |  |
-| UTRGV | [TRANSIT DRIVER](https://careers.utrgv.edu/postings/53438) | Edinburg, Texas |  | 2026-12-19 |  |
 | Walmart | [Fire Alarm Technician](https://jobs.smartrecruiters.com/Walmart30/744000167961658-fire-alarm-technician-) | Winder, GA, us |  | 2026-12-19 |  |
 | Walmart | [Fire Alarm Technician with $5,000 Sign-On Bonus](https://jobs.smartrecruiters.com/Walmart30/744000167961278-fire-alarm-technician-with-5-000-sign-on-bonus) | Longview, TX, us |  | 2026-12-19 |  |
 | WM (Waste Management) | [Heavy Equipment Operator](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357159) | Humble, TX, United States | $22 to $24/hour | 2026-12-19 |  |
@@ -408,7 +407,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Salt City Trucking | [TD- Local CDL-A Night Driver – HAZMAT Req'd + 1 Year Driving Experience](https://salt-city-trucking.breezy.hr/p/ce5ed7358f23-td-local-cdl-a-night-driver-hazmat-req-d-1-year-driving-experience) | Thomson, GA |  | 2026-12-18 |  |
 | Small Potato Trucking | [TD: Experienced Local CDL-A Driver– Night Shift + HAZMAT Needed](https://small-potato-trucking.breezy.hr/p/3671a9933ae1-td-experienced-local-cdl-a-driver-night-shift-hazmat-needed) | Thomson, GA |  | 2026-12-18 |  |
 | Sonic Automotive | [Lube Technician - Philpott Toyota](https://jobs.smartrecruiters.com/SonicAutomotive/744000167801679-lube-technician-philpott-toyota) | Nederland, TX, us | $18/hour | 2026-12-18 |  |
-| Texas Health Resources | [PBX Operator - TH Connect - Days, FullTime](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013271&lang=en) | Arlington |  | 2026-12-18 | FY2026 H-1B LCAs (6) |
 | ACT Power Services | [Field Service Technician - Montgomery, AL](https://actpowerservices.bamboohr.com/careers/130) | Montgomery, Alabama, United States (Remote) |  | 2026-12-18 |  |
 | Advanced Technology Services | [Maintenance Technician](https://job-boards.greenhouse.io/advancedtechnologyservices/jobs/4727964006) | United States- Fargo, North Dakota |  | 2026-12-18 |  |
 | Avery Dennison | [$500 Sign On Bonus! Lamination Machine Operator, S-TUE 7:45PM-8AM, Wed 7:45PM- 2AM](https://jobs.smartrecruiters.com/AveryDennison/744000167751109--500-sign-on-bonus-lamination-machine-operator-s-tue-7-45pm-8am-wed-7-45pm-2am) | Bensalem Township, PA, us |  | 2026-12-18 | FY2026 H-1B LCAs (16) |
@@ -756,3 +754,5 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | MKS Instruments | [Assembler 2 (Conversion)](https://mksinst.wd1.myworkdayjobs.com/MKSCareersAmericas/job/Andover-MA/Assembler-2--Conversion-_R24464) | Andover, MA |  | 2026-12-14 | US citizens/persons only |
 | Salt City Trucking | [TD- CDL-A Semi-Local Truck Driver –PAID TRAINING + $500 BONUS](https://salt-city-trucking.breezy.hr/p/800adb04b83b-td-cdl-a-semi-local-truck-driver-paid-training-500-bonus) | Charlotte, NC |  | 2026-12-13 |  |
 | Salt City Trucking | [TD: CDL-A Regional Night Driver –Up to $86K/Yr + PAID ORIENTATION / Hazmat Req'd](https://salt-city-trucking.breezy.hr/p/541d8ea23dcd-td-cdl-a-regional-night-driver-up-to-86k-yr-paid-orientation-hazmat-req-d) | Harlem, GA | $80,000 to $86,000 | 2026-12-13 |  |
+| Small Potato Trucking | [TD: Semi Local CDL-A Truck Driver – NC, SC & GA Routes / Ear Up to $89K Annual](https://small-potato-trucking.breezy.hr/p/6187fb48d26e-td-semi-local-cdl-a-truck-driver-nc-sc-ga-routes-ear-up-to-89k-annual) | Gastonia, NC |  | 2026-12-13 |  |
+| Macy's | [Wine Bar Server, San Francisco Union Square - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/REQ_831132) | San Francisco, CA, United States |  | 2026-12-13 |  |

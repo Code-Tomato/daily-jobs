@@ -1,6 +1,6 @@
 # New grad and entry level: Other engineering
 
-445 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
+443 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -32,7 +32,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Siemens | [Application Engineer - Protection and Automation Proposals (Early Career)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/533587) | Wendell, North Carolina, United States of America (hybrid) |  | 2026-12-19 | FY2026 H-1B LCAs (68), no visa sponsorship |
 | Turner Mining Group | [Mine Engineer Trainee](https://turner-mining-group.breezy.hr/p/7cbf073ece98-mine-engineer-trainee) | Rockford, IL |  | 2026-12-19 |  |
 | FS-Elliott | [Engineering Development Program (EDP)](https://fs-elliott.pinpointhq.com/en/postings/2752dd71-4902-4ee8-a024-42405ce4ffee) | Export, PA |  | 2026-12-19 |  |
-| Siemens Energy | [Field Service Engineer - Early Career Engineering Training Program](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Field-Service-Engineer-Early-Career-Engineering-Training-Program/309836) | Orlando, Florida, United States; Illinois, United States; Pennsylvania | $72,000 to $79,000 | 2026-12-19 | FY2026 H-1B LCAs (88) |
 | Boston Scientific | [Inventory/Material Control Clerk I](https://bostonscientific.eightfold.ai/careers/job/563602814162805) | Johns Creek, GA, US | $30,992 to $52,728 | 2026-12-18 | no visa sponsorship |
 | Ultima Genomics | [Field Service Engineer I, Development Program](https://job-boards.greenhouse.io/ultimagenomics/jobs/6299874004) | Fremont, California, United States | $37/hour | 2026-12-18 | FY2026 H-1B LCAs (5) |
 | VetsEZ | [Junior ICAM Engineer (Remote Opportunity)](https://vetsez.breezy.hr/p/113ee8247ef301-junior-icam-engineer-remote-opportunity) | Charleston, SC (remote) |  | 2026-12-18 | no visa sponsorship, US citizens/persons only, clearance |
@@ -140,7 +139,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | KLA | [Customer Engagement Applications Engineer - Laserscan](https://kla.wd1.myworkdayjobs.com/Search/job/Hillsboro-OR/Customer-Engagement-Applications-Engineer---Laserscan_2643306-1) | Hillsboro, OR | $83,100 to $141,300 | 2026-11-24 |  |
 | Microchip | [Engineer I-Process](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/MA---Lawrence/Engineer-I-Process_R4995-26) | MA - Lawrence | $70,304 to $143,000 | 2026-11-24 | US citizens/persons only |
 | Microchip | [Engineer I- Applications](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/TX---Austin---Park-Centre/Engineer-I--Applications_R4993-26) | TX - Austin - Park Centre |  | 2026-11-24 |  |
-| SimpliSafe | [IS&T Engineer I](https://job-boards.greenhouse.io/simplisafe/jobs/8411385) | Richmond, VA | $59,000 to $78,000 | 2026-11-24 | FY2026 H-1B LCAs (8) |
 | Microchip | [Engineer I - Design](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/NY---Hauppauge/Engineer-I---Design_R4658-26) | NY - Hauppauge | $70,304 to $143,000 | 2026-11-21 |  |
 | Micron | [New College Grad - ENGINEER, TD IE OPS](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---ENGINEER--TD-IE-OPS_JR117346) | Boise, ID - Main Site |  | 2026-11-21 |  |
 | SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945874002?gh_jid=8945874002) | Washington, DC | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |

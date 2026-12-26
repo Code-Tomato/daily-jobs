@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Other engineering
 
-140 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
+138 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -14,7 +14,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | US Conec, Ltd. | [Engineering Intern - Summer 2027](https://job-boards.greenhouse.io/usconec/jobs/4561943009) · Summer 2027 | Fort Worth, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
 | Microsoft | [Technical Support Engineering](https://apply.careers.microsoft.com/careers/job/1970393557138282) | Charlotte, NC, US; Irving, TX, US; Fargo, ND, US | $70,500 to $153,200 | 2026-12-20 | FY2026 H-1B LCAs (6,067) |
 | McWane, Inc. | [Kennedy Valve- Engineering Intern](https://jobs.smartrecruiters.com/McWaneInc/3743990017540716-kennedy-valve-engineering-intern-) | Elmira, NY, us |  | 2026-12-19 | FY2026 H-1B LCAs (2) |
-| Siemens Energy | [Field Service Engineer - Early Career Engineering Training Program](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Field-Service-Engineer-Early-Career-Engineering-Training-Program/309836) | Orlando, Florida, United States; Illinois, United States; Pennsylvania | $72,000 to $79,000 | 2026-12-19 | FY2026 H-1B LCAs (88) |
 | Ultima Genomics | [Field Service Engineer I, Development Program](https://job-boards.greenhouse.io/ultimagenomics/jobs/6299874004) | Fremont, California, United States | $37/hour | 2026-12-18 | FY2026 H-1B LCAs (5) |
 | Synopsys | [Summer 2027 R&D Engineering Internship](https://synopsys.avature.net/careers/JobDetail/R-D-Engineering-Intern-20028/20028) · Summer 2027 | Sunnyvale |  | 2026-12-18 | FY2026 H-1B LCAs (200) |
 | Anchor QEA | [Internship - Coastal Engineering](https://anchorqea.bamboohr.com/careers/884) | Corpus Christi, Texas, United States | $23/hour | 2026-12-16 | FY2026 H-1B LCAs (2) |
@@ -40,7 +39,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Everlaw | [Manager, Engineering](https://job-boards.greenhouse.io/everlaw/jobs/4732024006) | Oakland, California, United States | $218,000 to $276,000 | 2026-11-25 | FY2026 H-1B LCAs (15) |
 | Analog Devices | [Robot Learning Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Robot-Learning-Engineer-Intern_R269543) | US, CA, San Jose, Rio Robles | $25 to $46/hour | 2026-11-24 | FY2026 H-1B LCAs (233) |
 | Broadcom | [PIC Characterization Engineer](https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-CA-San-Jose-Innovation-Drive/PIC-Characterization-Engineer_R027904) | USA-CA San Jose Innovation Drive | $121,900 to $195,000 | 2026-11-24 | FY2026 H-1B LCAs (94) |
-| SimpliSafe | [IS&T Engineer I](https://job-boards.greenhouse.io/simplisafe/jobs/8411385) | Richmond, VA | $59,000 to $78,000 | 2026-11-24 | FY2026 H-1B LCAs (8) |
 | Symbotic | [Site Engineer](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmer-TX/Site-Engineer_R8544) | USA Wilmer, TX | $69,000 to $101,200 | 2026-11-20 | FY2026 H-1B LCAs (63) |
 | Analog Devices | [Process Sustaining Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Alpha/Process-Sustaining-Engineering-Intern_R269554-1) | US, MA, Chelmsford, Alpha | $22 to $41/hour | 2026-11-20 | FY2026 H-1B LCAs (233) |
 | Axogen | [Intern, New Product Development (R&D)](https://www.axogeninc.com/about-axogen/careers/?gh_jid=8853157002) · Spring 2027 | Tampa, Florida, United States | $18 to $20/hour | 2026-11-19 | FY2026 H-1B LCAs (1) |

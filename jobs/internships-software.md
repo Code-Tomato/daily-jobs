@@ -1,11 +1,12 @@
 # Internships and co-ops: Software engineering
 
-1,360 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,359 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| HPE | [Technology Solutions Intern](https://careers.hpe.com/us/en/job/1214137/Technology-Solutions-Intern) | Sunnyvale, California, United States of America | $35 to $41/hour | 2026-12-26 |  |
 | Ericsson | [AI and Automation Engineer Intern](https://jobs.ericsson.com/careers/job/563121777071319) | Plano, TX, US |  | 2026-12-25 | FY2026 H-1B LCAs (74), no visa sponsorship |
 | Commonwealth Fusion Systems | [Intern - Fusion Technology Commercialization - Summer 2027](https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a) · Summer 2027 | Milpitas, CA |  | 2026-12-24 |  |
 | Wavestone | [Internship Summer 2027 – Graduate Level (Technology & Transformation)](https://jobs.smartrecruiters.com/Wavestone1/744000168802079-internship-summer-2027-graduate-level-technology-transformation-) · Summer 2027 | Pittsburgh, PA, us (hybrid) |  | 2026-12-24 | no visa sponsorship |
@@ -48,7 +49,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Virtu | [Internship – Site Reliability Engineer](https://job-boards.greenhouse.io/virtu/jobs/6440066002) | New York |  | 2026-12-19 |  |
 | BGE, Inc | [NORTH AUSTIN - Transportation, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5514085008) | 101 W Louis Henna Blvd, Suite 400, Austin, Texas 78728 |  | 2026-12-18 |  |
 | BGE Inc. Campus | [NORTH AUSTIN - Transportation, Internship](https://job-boards.greenhouse.io/bgeinccampus/jobs/5514086008) | 101 W Louis Henna Blvd, Suite 400, Austin, Texas 78728 |  | 2026-12-18 |  |
-| Boston Scientific | [Software Test Engineer Intern](https://bostonscientific.eightfold.ai/careers/job/563602813568250) · Winter 2027 | Waltham, MA, US (hybrid) | $44,616 to $75,816 | 2026-12-18 | no visa sponsorship |
 | Extant Aerospace | [Cybersecurity Summer Intern](https://extantaero.bamboohr.com/careers/209) · Summer | Melbourne, Florida, United States |  | 2026-12-18 |  |
 | Intuitive Surgical | [Software Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000167742699-software-engineering-intern) | Sunnyvale, CA, us |  | 2026-12-18 | FY2026 H-1B LCAs (19) |
 | Monolithic Power Systems | [iOS / iPadOS Engineering Intern](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190) | San Jose - California | $30 to $45/hour | 2026-12-18 | FY2026 H-1B LCAs (24) |
@@ -568,7 +568,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Illumio | [Engineering Intern, SRE](https://jobs.ashbyhq.com/illumio/2bcba5c3-c6e7-407c-92b2-73027594789e) · Winter 2026 | Sunnyvale, California - HQ |  | 2026-11-10 | conditional CPT / OPT, FY2026 H-1B LCAs (42), including eligible F-1 students who obtain appropriate CPT or OPT authorization, may be considered, no visa sponsorship |
 | Keysight | [RF/uW/Wireless Solution Engineer, Intern](https://jobs.keysight.com/careers-home/jobs/55294) | Austin, Texas |  | 2026-11-10 | US citizens/persons only |
 | Keysight | [Embedded Software Engineer Intern](https://jobs.keysight.com/careers-home/jobs/55093) | Cambridge, Massachusetts | $33.60 to $44.31/hour | 2026-11-10 |  |
-| Lila Sciences | [Co-op, Software, Applied AI Platform Engineer](https://job-boards.greenhouse.io/lilasciences/jobs/4472540009) | San Francisco, CA USA |  | 2026-11-10 | FY2026 H-1B LCAs (46) |
 | Pivotal | [Internship, Software Engineering (Summer 2027)](https://jobs.lever.co/pivotal/3a80913d-886a-4d22-bf5e-9a011b157ec4) · Summer 2027 | Palo Alto, CA |  | 2026-11-10 | US citizens/persons only |
 | Venus Aerospace | [Summer 2027 Internship](https://jobs.lever.co/venusaero/c479ba65-7d2d-4544-bf3c-1573e6036e71) · Summer 2027 | Houston, TX |  | 2026-11-10 | US citizens/persons only |
 | New York Life | [2027 New York Life Direct Summer Internship Program - IBM i Developer](https://careers.newyorklife.com/careers/job/45406361) · Summer 2027 | Tampa, Florida, United States | $25/hour | 2026-11-10 | excludes CPT / OPT, no visa sponsorship |
@@ -756,3 +755,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Abundant | [Member of Technical Staff, Research (Intern)](https://jobs.ashbyhq.com/abundant/1ebf7fda-c322-404d-acc3-2757bbd79996) | San Francisco | $10,000/month | 2026-11-04 |  |
 | Domino | [Forward Deployed Engineer, Intern - Campus Recruiting 2027](https://job-boards.greenhouse.io/dominodatalab/jobs/7992534) · Spring 2028 | New York City, New York | $50 to $55/hour | 2026-11-04 |  |
 | Domino | [Software Engineer, Intern - Campus Recruiting 2027](https://job-boards.greenhouse.io/dominodatalab/jobs/7992560) · Spring 2028 | New York City, New York | $50 to $55/hour | 2026-11-04 |  |
+| Syska Hennessy Group | [Software Developer (Innovation) Summer Intern](https://job-boards.greenhouse.io/syskahennessy/jobs/8177938) · Summer | New York, NY | $25 to $28/hour | 2026-11-04 |  |

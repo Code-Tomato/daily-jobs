@@ -1,14 +1,14 @@
 # Early careers at employers with H-1B filing history: Hardware, chips and embedded
 
-364 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
+361 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
 | AHRC NYC | [DSP Complex Needs - Brooklyn](https://jobs.smartrecruiters.com/AHRCNYC1/744000168894744-dsp-complex-needs-brooklyn) | Brooklyn, New York, us | $22/hour | 2026-12-25 | FY2026 H-1B LCAs (12) |
-| BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8998986002) | Williamsport, PA 17701 / 41.25302603 / -77.016057177 |  | 2026-12-24 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8998734002) | Asheville, NC 28806 / 35.581282476 / -82.610950259 | $18/hour | 2026-12-24 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8998986002) | Williamsport, PA 17701 / 41.25302603 / -77.016057177 |  | 2026-12-24 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP) / Special Needs Caregiver](https://jobs.bayada.com/en/jobs?gh_jid=8999339002) | Mount Airy, NC 27030 / 36.494306114 / -80.623488171 | $16/hour | 2026-12-24 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Special Needs Caregiver / DSP](https://jobs.bayada.com/en/jobs?gh_jid=8998736002) | Morganton, NC 28655 / 35.734292883 / -81.713946648 | $16/hour | 2026-12-24 | FY2026 H-1B LCAs (1) |
 | Relling | [Electrical Engineering Intern, Control Panels](https://jobs.ashbyhq.com/Relling/26fd080c-3b53-431b-8c53-63b79873a596) | San Francisco |  | 2026-12-24 | FY2026 H-1B LCAs (2) |
@@ -145,7 +145,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BAYADA Home Health Care | [Direct Support Professional - DSP](https://jobs.bayada.com/en/jobs?gh_jid=8948198002) | Canonsburg, PA 15317 / 40.269759023 / -80.15689207 | $18/hour | 2026-11-18 | FY2026 H-1B LCAs (1) |
 | Microsoft | [Research Intern - Firmware Security](https://apply.careers.microsoft.com/careers/job/1970393557075140) | Redmond, WA, US |  | 2026-11-18 | FY2026 H-1B LCAs (6,067) |
 | Entegris | [Process Engineering Co-Op](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Rockrimmon-Colorado-Springs-CO/Process-Engineering-Co-Op_REQ-14485) · Spring 2027 | Rockrimmon, Colorado Springs, CO | $20 to $30/hour | 2026-11-17 | FY2026 H-1B LCAs (29) |
-| Lam Research | [2027 Process Engineering Intern - PhD (6 months)](https://careers.lamresearch.com/careers/job/1099555980496) | Fremont, CA, US | $35.75 to $57.50/hour | 2026-11-17 | FY2026 H-1B LCAs (278) |
 | Lightmatter | [Optical Packaging Integration Internship – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5478834008?gh_jid=5478834008) · Summer 2027 | Mountain View, CA | $53 to $57/hour | 2026-11-17 | FY2026 H-1B LCAs (27) |
 | Lunar Energy | [Power Electronics Test Intern](https://job-boards.greenhouse.io/lunarenergy/jobs/6220078004) | Mountain View, CA | $30 to $40/hour | 2026-11-17 | FY2026 H-1B LCAs (11) |
 | Black & Veatch | [Associate Process Engineer - LNG](https://careers.bv.com/job/Overland-Park-Associate-Process-Engineer-LNG-KS-66062/1446445833/) | Houston, TX, US |  | 2026-11-16 | FY2026 H-1B LCAs (113) |
@@ -161,7 +160,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Entegris | [CMP Pad R&D Summer Intern - Summer 2027](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Hillsboro-OR/CMP-Pad-R-D-Summer-Intern---Summer-2027_REQ-15865) · Summer 2027 | Hillsboro, OR | $20 to $30/hour | 2026-11-13 | FY2026 H-1B LCAs (29) |
 | Entegris | [Equipment Engineering Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Rockrimmon-Colorado-Springs-CO/Equipment-Engineering-Intern_REQ-15882) · Summer 2027 | Rockrimmon, Colorado Springs, CO | $20 to $30/hour | 2026-11-12 | FY2026 H-1B LCAs (29) |
 | BAYADA Home Health Care | [Caregiver / Special Needs (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8938578002) | Marion, NC 28752 / 35.682089214 / -82.018000106 |  | 2026-11-12 | FY2026 H-1B LCAs (1) |
-| Lam Research | [Electrical Engineer 1](https://careers.lamresearch.com/careers/job/1099556973543) | Tualatin, OR, US |  | 2026-11-12 | FY2026 H-1B LCAs (278) |
 | Lightmatter | [Package Layout Automation Internship - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473740008?gh_jid=5473740008) · Summer 2027 | Mountain View, CA | $43 to $47/hour | 2026-11-12 | FY2026 H-1B LCAs (27) |
 | Rubrik | [Hardware Development Engineer](https://www.rubrik.com/company/careers/departments/job.8351041?gh_jid=8351041) | Palo Alto, CA | $143,000 to $214,400 | 2026-11-12 | FY2026 H-1B LCAs (111) |
 | BAYADA Home Health Care | [Caregiver / DSP](https://jobs.bayada.com/en/jobs?gh_jid=8936169002) | Butler, PA 16001 / 40.878140513 / -79.918558936 | $19/hour | 2026-11-11 | FY2026 H-1B LCAs (1) |
@@ -191,7 +189,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Danaher | [Firmware Engineer Co-op](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Indianapolis-Indiana-United-States/Firmware-Engineer-Co-op_R1321509) | Indianapolis, Indiana, United States |  | 2026-11-07 | FY2026 H-1B LCAs (1) |
 | Analog Devices | [Equipment Engineering Co-Op GFU (May-Dec)](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-OR-Beaverton/Equipment-Engineering-Co-Op-GFU--May-Dec-_R268545) | US, OR, Beaverton | $22 to $41/hour | 2026-11-06 | FY2026 H-1B LCAs (233) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8931803002) | Wilmington, NC 28401 / 34.228886611 / -77.938820083 | $16/hour | 2026-11-06 | FY2026 H-1B LCAs (1) |
-| Lam Research | [Summer 2027 - Process Engineering Intern - MS/PhD](https://careers.lamresearch.com/careers/job/1099556860224) · Summer 2027 | Tualatin, OR, US |  | 2026-11-06 | FY2026 H-1B LCAs (278) |
 | Metalenz | [Optical Metrology Intern Summer 2027](https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4) · Summer 2027 | Boston, MA | $5,500 to $8,500/month | 2026-11-06 | FY2026 H-1B LCAs (1) |
 | Ultima Genomics | [Firmware Engineer I](https://job-boards.greenhouse.io/ultimagenomics/jobs/6250742004) | Fremont, California, United States | $95,000 | 2026-11-06 | FY2026 H-1B LCAs (5) |
 | Simbe Robotics | [Hardware / Mechanical Engineering Intern — Spring & Summer 2027](https://jobs.lever.co/SimbeRobotics/715377a7-1dc0-41b9-8146-ac2d2d752ca3) · Summer 2027 | San Francisco Bay Area |  | 2026-11-05 | FY2026 H-1B LCAs (2) |

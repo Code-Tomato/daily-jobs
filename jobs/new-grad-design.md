@@ -1,6 +1,6 @@
 # New grad and entry level: Design and creative
 
-183 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
+183 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -72,8 +72,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Thinkingbox | [Junior Designer - Thinkingbox](https://jobs.lever.co/thinkingbox/2b99aa8b-428c-4b84-bc63-516882e0e27c) | New York City |  | 2026-11-24 |  |
 | VSC Fire & Security | [Integrated Systems Designer l](https://job-boards.greenhouse.io/vscfiresecurityinc/jobs/5486824008) | Baltimore, Maryland, United States | $28 to $38/hour | 2026-11-21 |  |
 | Rapt Studio | [Designer (Interior Design/Architecture)](https://jobs.lever.co/RaptStudio/e638743f-f0a9-4731-8a88-565bce4e82d7) | Los Angeles, CA | $50,000 to $80,000 | 2026-11-20 |  |
-| ICF | [Instructional Designer - Onsite Required](https://careers.icf.com/us/en/job/R2603835) | Vienna, Virginia, United States of America | $61,232 to $104,094 | 2026-11-20 | no visa sponsorship |
 | ICF | [Junior Instructional Designer - Onsite Required](https://careers.icf.com/us/en/job/R2603833) | Vienna, Virginia, United States of America | $61,232 to $104,094 | 2026-11-20 | no visa sponsorship |
+| ICF | [Instructional Designer - Onsite Required](https://careers.icf.com/us/en/job/R2603835) | Vienna, Virginia, United States of America | $61,232 to $104,094 | 2026-11-20 | no visa sponsorship |
 | Rapt Studio | [Designer (Interior Design/Architecture)](https://jobs.lever.co/RaptStudio/70203c3e-859e-419c-8016-b936e3a2121a) | San Francisco, CA | $50,000 to $80,000 | 2026-11-20 |  |
 | KLA | [Product UX/UI Designer](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Product-UX-UI-Designer_2642334-1) | Ann Arbor, MI | $105,900 to $180,000 | 2026-11-20 |  |
 | CentralReach | [Instructional Designer I](https://job-boards.greenhouse.io/centralreach/jobs/4511461009) | Fort Lauderdale, Florida, United States, Holmdel, New Jersey, United S | $65,000 to $80,000 | 2026-11-19 |  |

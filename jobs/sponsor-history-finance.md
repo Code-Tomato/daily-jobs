@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Finance, accounting and banking
 
-443 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
+442 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -26,7 +26,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Sony Pictures Entertainment | [Project Coordinator, Finance Transformation](https://www.sonypicturesjobs.com/job/culver-city/project-coordinator-finance-transformation/22978/104749758912) | Culver City, California |  | 2026-12-18 | FY2026 H-1B LCAs (12) |
 | Silvercrest Asset Management Group | [Buy Side Equity Research Analyst - Technology Sector](https://ats.rippling.com/silvercrest-asset-management-group/jobs/33fe546e-0239-4557-a76f-d48eb415aa30) | Milwaukee, WI |  | 2026-12-18 | FY2026 H-1B LCAs (2) |
 | Hunter Douglas | [EPM Financial System Administrator](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8052358003?gh_jid=8052358003) | New York, NY, United States |  | 2026-12-18 | FY2026 H-1B LCAs (7) |
-| Siemens Energy | [Finance/Accounting Intern - Summer 2027](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Finance-Accounting-Intern-Summer-2027/309613) · Summer 2027 | Orlando, Florida, United States |  | 2026-12-18 | FY2026 H-1B LCAs (88) |
 | Crown Innovations, Inc. | [Payroll Specialist I](https://jobs.smartrecruiters.com/CrownInnovationsInc/744000167528279-payroll-specialist-i) | Arlington, VA, us |  | 2026-12-17 | FY2026 H-1B LCAs (2) |
 | Duetti | [Accounts Payable & Accounting Associate](https://jobs.lever.co/duetti/248fea12-2eee-40e5-a0db-51af48cae9e6) | New York, NY (hybrid) |  | 2026-12-17 | FY2026 H-1B LCAs (2) |
 | Patriot Growth Insurance Services, LLC | [Direct Bill Accountant](https://job-boards.greenhouse.io/patriotgrowthinsuranceservicesllc/jobs/4555175009) | Remote | $55,000 to $65,000 | 2026-12-17 | FY2026 H-1B LCAs (1) |

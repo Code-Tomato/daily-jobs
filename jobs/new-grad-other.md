@@ -1,11 +1,14 @@
 # New grad and entry level: Other
 
-6,850 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+6,846 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Prosperity Bank | [Teller (Part Time) - Weimar](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=606257&lang=en_US) | Weimar, Weimar, TX, US |  | 2026-12-26 |  |
+| Prosperity Bank | [Floater (Full Time) - Corpus Christi, Northwest](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=606253&lang=en_US) | Corpus Christi, TX, US |  | 2026-12-26 |  |
+| Cortica - Neurodevelopmental | [Entry Level Behavioral Specialist (Paid Training)](https://job-boards.greenhouse.io/allcareers/jobs/8999954002) | Glendale, CA | $20.87 to $28/hour | 2026-12-26 |  |
 | Prosperity Bank | [Teller (Part Time) - Lubbock, 82nd St.](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=606262&lang=en_US) | 82ND ST-LUBBOCK, Lubbock, TX, US |  | 2026-12-25 |  |
 | Prosperity Bank | [Teller (Full Time) - Huntsville](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=606259&lang=en_US) | Huntsville, Huntsville, TX, US |  | 2026-12-25 |  |
 | City of New York | [Collections Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624366-collections-specialist) | New York City, NY, us |  | 2026-12-25 |  |
@@ -178,7 +181,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BGE Inc. Campus | [SAN ANTONIO - Public Works, New Grad](https://job-boards.greenhouse.io/bgeinccampus/jobs/5514954008) | 7330 San Pedro Ave., Suite 301, San Antonio, Texas 78216 |  | 2026-12-19 |  |
 | Carvana | [Registration Specialist](https://www.carvana.com/careers/apply?gh_jid=8500891) | Oak Creek, WI | $16/hour | 2026-12-19 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | Circle Logistics | [Track and Trace Specialist](https://jobs.smartrecruiters.com/CircleLogistics1/3743990017536299-track-and-trace-specialist) | Chicago Heights, IL, us | $18 to $22/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
-| Cortica - Neurodevelopmental | [Entry Level Behavioral Specialist (Paid Training)](https://job-boards.greenhouse.io/allcareers/jobs/8992908002) | Glendale, CA | $20.87 to $28/hour | 2026-12-19 |  |
 | Dungarvin | [Tech Support- Students Encouraged to apply](https://jobs.smartrecruiters.com/Dungarvin/744000167962729-tech-support-students-encouraged-to-apply) | Mendota Heights, MN, us |  | 2026-12-19 |  |
 | Dungarvin | [Response Center Advocate](https://jobs.smartrecruiters.com/Dungarvin/744000167961263-response-center-advocate) | Mendota Heights, MN, us |  | 2026-12-19 |  |
 | Eataly North America | [Restaurant Host- Eataly Short Hills](https://jobs.smartrecruiters.com/Eataly/744000167964029-restaurant-host-eataly-short-hills) | Millburn, NJ, us | $18/hour | 2026-12-19 |  |
@@ -252,7 +254,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Surge Staffing | [Staffing Specialist](https://surge.breezy.hr/p/558c35b43d4e-staffing-specialist) | Norwalk, OH |  | 2026-12-18 |  |
 | Surge Staffing | [Staffing Specialist](https://surge.breezy.hr/p/7ffcc88e5332-staffing-specialist) | Chattanooga, TN |  | 2026-12-18 |  |
 | Surge Staffing | [Staffing Specialist](https://surge.breezy.hr/p/7efb083a45a2-staffing-specialist) | Scottsboro, AL |  | 2026-12-18 |  |
-| Texas Health Resources | [Scheduling Specialist](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012846&lang=en) | Plano |  | 2026-12-18 | FY2026 H-1B LCAs (6) |
 | UnitedHealth Group | [Telephonic Care Navigator](https://careers.unitedhealthgroup.com/job/atlanta/telephonic-care-navigator/34088/104739427024) | Atlanta, Georgia (remote) | $20 to $36/hour | 2026-12-18 |  |
 | UnitedHealth Group | [Telephonic Care Navigator](https://careers.unitedhealthgroup.com/job/aurora/telephonic-care-navigator/34088/104734806112) | Aurora, Colorado (remote) | $20 to $36/hour | 2026-12-18 |  |
 | UnitedHealth Group | [Telephonic Care Navigator](https://careers.unitedhealthgroup.com/job/starkville/telephonic-care-navigator/34088/104739427216) | Starkville, Mississippi (remote) | $20 to $36/hour | 2026-12-18 |  |
@@ -262,7 +263,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Baylor Scott & White Health | [Contact Center Specialist 1 - Cardiology PRN (Denton)](https://jobs.bswhealth.com/us/en/job/26021897) | Denton, Texas, United States |  | 2026-12-18 | FY2026 H-1B LCAs (13) |
 | Surge Staffing | [Staffing Specialist](https://surge.breezy.hr/p/67a9f9b8fa60-staffing-specialist) | Statesboro, GA |  | 2026-12-18 |  |
 | RiverMead | [Life Enrichment Specialist](https://rivermead.breezy.hr/p/747ded48c9b6-life-enrichment-specialist) | Peterborough, NH |  | 2026-12-18 |  |
-| KPMG | [Specialist, State and Local](https://www.kpmguscareers.com/jobdetail/?jobId=140651) | Orlando, FL |  | 2026-12-18 | no visa sponsorship |
 | UnitedHealth Group | [Hospice STNA - Cleveland, OH - Full Time](https://careers.unitedhealthgroup.com/job/cleveland/hospice-stna-cleveland-oh-full-time/34088/104684921824) | Cleveland, Ohio | $18 to $24/hour | 2026-12-17 |  |
 | Prosperity Bank | [Teller I (Full Time) - Athens](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=605915&lang=en_US) | ATHENS, Athens, TX, US |  | 2026-12-17 |  |
 | Prosperity Bank | [Teller I (Full Time) - Tulsa, Harvard](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=605918&lang=en_US) | Tulsa, OK, US |  | 2026-12-17 |  |
@@ -343,7 +343,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | City of New York | [CHECK CONTROL AND INVENTORY CLERK](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017448091-check-control-and-inventory-clerk) | New York, NY, us |  | 2026-12-15 |  |
 | City of New York | [MEDICAID ELIGIBILITY SPECIALIST](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017447951-medicaid-eligibility-specialist) | Brooklyn, NY, us |  | 2026-12-15 |  |
 | ACI Learning | [Career Mentor](https://job-boards.greenhouse.io/acilearning/jobs/4551579009) | Dallas, TX (hybrid) | $55,000 to $65,000 | 2026-12-15 |  |
-| Boston Scientific | [EH&S - P1](https://bostonscientific.eightfold.ai/careers/job/563602814131260) | US | $45,500 to $86,500 | 2026-12-15 |  |
 | Carewell | [Care Concierge, US Remote](https://apply.workable.com/j/86CD0965CE) | Tennessee, United States (remote) | $18 to $24/hour | 2026-12-15 | no visa sponsorship |
 | CommonSpirit Health (St. Luke's Health) | [Emergency Dept Tech](https://www.commonspirit.careers/job/bakersfield/emergency-dept-tech/35300/103695291216) | BAKERSFIELD, CA |  | 2026-12-15 |  |
 | CTE Solutions | [Weekend Warriors - CNC (Mill, Swiss & Lathe) Openings](https://culvertool.bamboohr.com/careers/149) | Plymouth, Indiana, United States |  | 2026-12-15 |  |
@@ -756,3 +755,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Salud Family Health | [Contact Center Agent - Call Center](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164385661-contact-center-agent-call-center) | Fort Lupton, CO, us | $19.50 to $22.50/hour | 2026-12-01 |  |
 | Sharp HealthCare | [Surgical Tech - Surgery - Sharp Grossmont Hospital - 10 Hour Variable Shift - Full Time - Eligible for New Hir](https://sharp.wd1.myworkdayjobs.com/External/job/La-Mesa-CA/Surgical-Tech---Surgery---Sharp-Grossmont-Hospital---10-Hour-Variable-Shift---Full-Time----Eligible-for-New-Hire-Incentive_JR212179-1) | La Mesa, CA | $33.79 to $47.29/hour | 2026-12-01 | FY2026 H-1B LCAs (1) |
 | Surge Staffing | [Bilingual On-site Staffing Specialist 3rd Shift](https://surge.breezy.hr/p/56bf4f724ac6-bilingual-on-site-staffing-specialist-3rd-shift) | Milford, OH |  | 2026-12-01 |  |
+| Surge Staffing | [Bilingual On-site Staffing Specialist 3rd Shift](https://surge.breezy.hr/p/84f6a41bd2ea-bilingual-on-site-staffing-specialist-3rd-shift) | Wilder, KY |  | 2026-12-01 |  |

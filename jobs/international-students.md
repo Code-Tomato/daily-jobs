@@ -1,6 +1,6 @@
 # International students and practical training
 
-Includes conditional routes for students. Read each condition and confirm timing, degree and future sponsorship. H-1B history is a name match to past filings. Updated 2026-12-25: **170** open, **3** first seen in the last 7 days.
+Includes conditional routes for students. Read each condition and confirm timing, degree and future sponsorship. H-1B history is a name match to past filings. Updated 2026-12-26: **170** open, **2** first seen in the last 7 days.
 
 | Field | Open | New this week |
 |---|---:|---:|
@@ -18,7 +18,7 @@ Includes conditional routes for students. Read each condition and confirm timing
 | [HR, legal and policy](international-students-people.md) | 7 | 1 |
 | [Education](international-students-education.md) | 2 | 0 |
 | [Skilled trades, service and retail](international-students-trades.md) | 2 | 0 |
-| [Other engineering](international-students-engineering.md) | 6 | 1 |
+| [Other engineering](international-students-engineering.md) | 6 | 0 |
 | [Other](international-students-other.md) | 5 | 0 |
 
 Back to the [README](../README.md).

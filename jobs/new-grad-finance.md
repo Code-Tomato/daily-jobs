@@ -1,11 +1,12 @@
 # New grad and entry level: Finance, accounting and banking
 
-2,596 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+2,592 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Prosperity Bank | [Treasury Support Manager (Full Time) - San Antonio, Castle Hills](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=606274&lang=en_US) | Castle Hills, San Antonio, TX, US |  | 2026-12-26 |  |
 | Baily International of Atlanta | [Accounting Clerk](https://bailyatl.bamboohr.com/careers/123) | Duluth, Georgia, United States |  | 2026-12-25 |  |
 | Deepgram | [Cafe Experience Manager](https://jobs.ashbyhq.com/Deepgram/d9969b4c-6203-4910-9c2c-d1d8bc428d22) | San Francisco, CA |  | 2026-12-25 |  |
 | Huntington Bank | [Customer Experience Banker-(Saint Johns, MI)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Saint-Johns-MI/Customer-Experience-Banker--Saint-Johns--MI-_R0078857) | Saint Johns, MI |  | 2026-12-25 | no visa sponsorship |
@@ -755,4 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Regions Financial | [Relationship Banker II - State Bridge Branch](https://careers.regions.com/us/en/job/R106633) | Johns Creek, Georgia, United States of America | $48,426.21 to $57,918 | 2026-12-02 |  |
 | Tactile Medical | [Financial Services Representative](https://job-boards.greenhouse.io/tactilemedical/jobs/4511395009) | Minneapolis, Minnesota |  | 2026-12-02 |  |
 | Volga Partners | [Finance & Insurance SME - Financial Advisor, Managers & Investment Analyst / T1](https://apply.workable.com/j/755422D81D) | United States (remote) | $28 to $115/hour | 2026-12-02 | FY2026 H-1B LCAs (1) |
-| Yrefy | [Accountant I](https://yrefy-llc.breezy.hr/p/d76e31ff1ecc-accountant-i) | Phoenix, AZ |  | 2026-12-02 |  |

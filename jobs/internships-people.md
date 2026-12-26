@@ -1,6 +1,6 @@
 # Internships and co-ops: HR, legal and policy
 
-434 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
+434 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -421,22 +421,22 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Lennox | [SAP/Kronos HR Intern](https://globalcareers-lennox.icims.com/jobs/54560/sap-kronos-hr-intern/job) | Richardson, TX | $22.50 to $25/hour | 2026-10-20 |  |
 | Oil States International | [Legal Intern](https://recruiting2.ultipro.com/OIL1000OIL/JobBoard/db65c907-0c03-4705-9894-b6385fdde36e/OpportunityDetail?opportunityId=d127924e-942d-4963-8652-58df5890dd2d) | Houston, TX, USA |  | 2026-10-20 |  |
 | Oncor | [Military SkillBridge Internship / Human Resources Information Systems (HRIS) Specialist Intern (Woodall Rodger](https://recruiting2.ultipro.com/ONC1003OEDC/JobBoard/de43ded3-2d19-4562-a2bc-bc2c9b595f44/OpportunityDetail?opportunityId=1ae45f31-5f25-4473-b854-e763bea38eea) | Dallas, TX, USA |  | 2026-10-20 |  |
-| ByteDance | [Student Researcher - (Seed Model - Multimodal Interaction & World Model) – 2026 Start (PhD)](https://joinbytedance.com/search/7670323135220959493) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660), no visa sponsorship |
+| ByteDance | [Student Researcher - (Seed Model - Vision) - 2027 Start (PhD)](https://joinbytedance.com/search/7623543230203939077) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660), no visa sponsorship |
 | ByteDance | [Student Researcher - (Seed Model - LLM) - 2026 Start (PhD)](https://joinbytedance.com/search/7670318960697952517) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660), no visa sponsorship |
 | ByteDance | [Student Researcher - (Seed Model - LLM - Post Training, Agent & Reinforcement Learning) – 2026 Start (PhD)](https://joinbytedance.com/search/7670325736893565189) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660), no visa sponsorship |
-| ByteDance | [Student Researcher - (Seed Model - Vision) - 2027 Start (PhD)](https://joinbytedance.com/search/7623543230203939077) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660), no visa sponsorship |
 | ByteDance | [Student Researcher - (Seed Model - Multimodal Interaction & World Model) – 2027 Start (PhD)](https://joinbytedance.com/search/7623547506849679621) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660), no visa sponsorship |
 | ByteDance | [Student Researcher - (Seed Model - LLM) - 2027 Start (PhD)](https://joinbytedance.com/search/7623539152655632693) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660), no visa sponsorship |
 | ByteDance | [Student Researcher - (Seed Model - Speech) – 2027 Start (PhD)](https://joinbytedance.com/search/7623550540616108293) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660), no visa sponsorship |
-| ByteDance | [Student Researcher - (Seed Model - LLM) - 2027 Start](https://joinbytedance.com/search/7623541709721307445) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660), no visa sponsorship |
 | ByteDance | [Student Researcher - (Seed Model - Multimodal Interaction & World Model - Seed) - 2027 Start](https://joinbytedance.com/search/7623548747208739077) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660), no visa sponsorship |
+| ByteDance | [Student Researcher - (Seed Model - LLM) - 2027 Start](https://joinbytedance.com/search/7623541709721307445) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660), no visa sponsorship |
 | ByteDance | [Student Researcher - (Seed Model - Speech) – 2027 Start](https://joinbytedance.com/search/7623551375612627253) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660), no visa sponsorship |
 | ByteDance | [Student Researcher - (Seed Model - Vision) - 2027 Start](https://joinbytedance.com/search/7623544831999346997) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660), no visa sponsorship |
 | ByteDance | [Intelligent Sensing Intern - Low-power Agent Sensing and Computing Systems - Global Frontier Tech Recruitment ](https://joinbytedance.com/search/7629210458173556997) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
 | ByteDance | [Intelligent Sensing Intern - Low-power Agent Sensing and Computing Systems - Global Frontier Tech Recruitment ](https://joinbytedance.com/search/7629161683395889413) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
-| TikTok | [HR Business Partner Project Intern (TikTok Shop) - 2027 Start](https://lifeattiktok.com/search/7678753749129529653) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| ByteDance | [Student Researcher - (Seed Model - Multimodal Interaction & World Model) – 2026 Start (PhD)](https://joinbytedance.com/search/7670323135220959493) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660), no visa sponsorship |
 | TikTok | [Talent Acquisition Intern (TikTok Shop) - 2027 Start](https://lifeattiktok.com/search/7667808988104476981) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [AMS Public Policy Project Intern (Global Public Policy) - 2027 Start](https://lifeattiktok.com/search/7685739270262573365) | Washington D.C., District of Columbia, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409), no visa sponsorship |
 | TikTok | [Talent Acquisition Intern (Global Functions) - 2027 Summer](https://lifeattiktok.com/search/7677822866848303365) · Summer 2027 | New York, New York, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Talent Acquisition Intern (Global Functions) - 2027 Summer](https://lifeattiktok.com/search/7677826508891130165) · Summer 2027 | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [HR Business Partner Project Intern (TikTok Shop) - 2027 Start](https://lifeattiktok.com/search/7678753749129529653) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | Texas Instruments | [Human Resources Intern](https://careers.ti.com/en/sites/CX_1/job/25017555) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165), no visa sponsorship |

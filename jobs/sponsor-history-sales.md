@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Sales, marketing and communications
 
-434 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
+434 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -225,7 +225,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Millennium Health | [Account Manager- 1824](https://apply.workable.com/j/0C2BCF96AF) | Charleston, South Carolina, United States |  | 2026-11-07 | FY2026 H-1B LCAs (1) |
 | Millennium Health | [Account Manager- 1795](https://apply.workable.com/j/5303991755) | Houston, Texas, United States |  | 2026-11-07 | FY2026 H-1B LCAs (1) |
 | ODK Media | [Community / SEO Intern (Unpaid)](https://apply.workable.com/j/69427BE919) | Irvine, California, United States |  | 2026-11-07 | FY2026 H-1B LCAs (2) |
-| TikTok | [Music Partnerships Intern (SoundOn) - 2027 Start - Intern (TikTok PGC) - 2027 Start](https://lifeattiktok.com/search/7704742226007787781) | Los Angeles, California, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
+| TikTok | [Music Partnerships - Intern (TikTok PGC) - 2027 Start](https://lifeattiktok.com/search/7704742226007787781) | Los Angeles, California, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
 | TikTok | [Travel Partnerships Intern (TikTok Local Services) - 2027 Start](https://lifeattiktok.com/search/7678596145308748085) | Seattle, Washington, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
 | CaseGuard | [Client Information Technology Support Specialist](https://job-boards.greenhouse.io/caseguard/jobs/5474593008) | Arlington, VA | $65,000 to $75,000 | 2026-11-06 | FY2026 H-1B LCAs (11) |
 | CrowdStrike | [Sales Tech Internship- Summer 2027](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Sales-Tech-Internship--Summer-2027_R30806) · Summer 2027 | USA - Arlington, VA | $28 to $32/hour | 2026-11-06 | FY2026 H-1B LCAs (99) |
@@ -424,15 +424,15 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ByteDance | [Language Specialist Project Intern (PMO-Language Center) - 2027 Start](https://joinbytedance.com/search/7613201424654010677) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
 | TikTok | [Global Content Ecosystem Policy Operation Intern (TikTok-Product-Content Ecosystem) - 2027 Summer](https://lifeattiktok.com/search/7681711760353364277) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Brand Partnerships - Intern (GBS) - 2027 Start](https://lifeattiktok.com/search/7684623688945961221) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Scale Creator Growth Manager Graduate (TikTok Shop - Creator) - 2027 Start (MBA)](https://lifeattiktok.com/search/7669566594984954165) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Client Solutions Intern (GBS-NA) - 2027 Summer](https://lifeattiktok.com/search/7677467052537776437) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Brand Partnerships - Intern (GBS) - 2027 Start](https://lifeattiktok.com/search/7684622182248548661) | New York, New York, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Client Solutions Intern (GBS-NA) - 2027 Summer](https://lifeattiktok.com/search/7677467375487486213) · Summer 2027 | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Agency Partner Manager Graduate (Scaled Growth) - 2027 Start](https://lifeattiktok.com/search/7678572257770866949) | New York, New York, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Agency Partner Manager Graduate (Scaled Growth) - 2027 Start](https://lifeattiktok.com/search/7678574999838951685) | New York, New York, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Client Solutions Intern (GBS-NA) - 2027 Summer](https://lifeattiktok.com/search/7677467375487486213) · Summer 2027 | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Agency Partner Manager Graduate (Scaled Growth) - 2027 Start](https://lifeattiktok.com/search/7678576317964486965) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Client Solutions Intern (GBS-NA) - 2027 Summer](https://lifeattiktok.com/search/7677467375486765317) · Summer 2027 | New York, New York, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Agency Partner Manager Graduate (Scaled Growth) - 2027 Start](https://lifeattiktok.com/search/7678576302406404357) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Scale Creator Growth Manager Graduate (TikTok Shop - Creator) - 2027 Start (MBA)](https://lifeattiktok.com/search/7669566594984954165) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [User & Promotion Growth Product Project Intern (TikTok Shop - US Operation) - 2026 Start](https://lifeattiktok.com/search/7691170805791328517) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Client Solutions Manager Intern (GBS-LATAM) - 2027 Summer](https://lifeattiktok.com/search/7684612598114240821) · Summer 2027 | Miami, Florida, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Product Designer (Content Ecosystem & Integrity) - TikTok UX (San Jose)](https://lifeattiktok.com/search/7551554567801047304) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |

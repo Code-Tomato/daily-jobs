@@ -1,11 +1,12 @@
 # New grad and entry level: Software engineering
 
-1,634 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,631 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| True Talent Solutions Partners | [Founding Forward Deployed Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/c41538f4-348b-479a-9d8d-30226f7e3c91) | San Francisco | $175,000 to $255,000 | 2026-12-26 | no visa sponsorship, US citizens/persons only |
 | True Talent Solutions Partners | [Founding Forward Deployed Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/da7027b9-8e15-4bef-9016-99a190a097f5) | San Francisco | $150,000 | 2026-12-25 | no visa sponsorship |
 | Prosperity Bank | [Jr Letter of Credit Specialist (Full Time) - OKC, 23rd St](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=606234&lang=en_US) | 23RD-OKC, Oklahoma City, OK, US |  | 2026-12-24 |  |
 | Albertsons | [Produce QA Inspector](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/806472) | Methuen, MA, United States |  | 2026-12-24 |  |
@@ -50,14 +51,12 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Orca Bio | [Specialist, Quality Assurance, Swing Shift](https://jobs.lever.co/orcabiosystems/45c7890c-f2cf-4362-bfa1-27979b46e2cf) | Princeton, NJ |  | 2026-12-22 |  |
 | T-Rex Solutions | [Junior Java Developer](https://www.trexsolutionsllc.com/current-opportunities-at-trex/?gh_jid=8996229002) | 100% Remote | $65,000 to $87,000 | 2026-12-22 | US citizens/persons only, clearance |
 | Teradyne | [Software Engineer, New College Graduate, (Teradyne, Agoura Hills, CA)](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Software-Engineer%2C-New-College-Graduate%2C-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1460436900/) | Agoura Hills, CA, US | $79,500 to $127,100 | 2026-12-22 | FY2026 H-1B LCAs (54), no visa sponsorship |
-| True Talent Solutions Partners | [Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/b6094c97-a03f-499a-86e4-32ea95b7d890) | New York | $193,000 to $258,000 | 2026-12-22 | visa sponsorship possible |
 | True Talent Solutions Partners | [Forward Deployed Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/0f941fe6-be54-4688-bca1-da965955bbd2) | New York | $170,000 to $220,000 | 2026-12-22 | no visa sponsorship |
 | Verista, Inc. | [Automation Engineer](https://job-boards.greenhouse.io/veristainc/jobs/5513044008) | Fishers, IN | $90,000 to $120,000 | 2026-12-22 |  |
 | WM (Waste Management) | [CDL Truck Driver -Commercial Front End Loader PTO, Home Daily, Day 1 Benefits](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356991) | Vero Beach, FL, United States |  | 2026-12-22 |  |
 | Everlaw | [Software Engineer I](https://job-boards.greenhouse.io/everlaw/jobs/4705236006) | Oakland, California, United States | $140,000 | 2026-12-22 | FY2026 H-1B LCAs (15) |
 | Bimeda | [Quality Assurance Associate](https://bimeda.bamboohr.com/careers/642) | Le Sueur, Minnesota, United States |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
 | ION Group | [Software Developer, 2027 Leadership Development Program, Uniondale](https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98) · Winter 2026 | Uniondale, New York |  | 2026-12-21 |  |
-| True Talent Solutions Partners | [Product Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/a8db1618-7133-4e55-985e-5547397f94f8) | San Francisco | $185,000 to $485,000 | 2026-12-21 | no visa sponsorship |
 | Cognizant | [Full Stack Software Developer](https://careers.cognizant.com/us-en/jobs/00071257501/full-stack-software-developer/) | New Jersey, New Jersey, United States |  | 2026-12-21 |  |
 | Zero Homes | [Android Engineer](https://jobs.ashbyhq.com/zerohomes/3d98e999-a446-4872-ab22-95d830f4a4e7) | Denver (Hybrid) |  | 2026-12-21 |  |
 | Zero Homes | [iOS Engineer](https://jobs.ashbyhq.com/zerohomes/0ec74d62-7896-40ae-9156-8e6c1adf7065) | Denver (Hybrid) |  | 2026-12-21 |  |
@@ -421,7 +420,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Nominal | [Mission Dev Engineer, U.S. Government - New Grad (Summer 2027)](https://jobs.gem.com/nominal/am9icG9zdDoFP5uU7jgZ2aBuEwXN2-Vd) · Summer 2027 | Washington, D.C., New York, NY, Los Angeles, CA |  | 2026-11-26 | US citizens/persons only, clearance |
 | Parallel Web Systems | [Early Career Software Engineer, Product Engineering](https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c) | San Francisco |  | 2026-11-26 | FY2026 H-1B LCAs (10) |
 | Planet Technologies | [IT Service Desk Support](https://jobs.lever.co/planettechnologies/f2af3973-4da8-4238-9ebc-fe4cb9ef7a78) | Germantown, MD | $50,000 to $65,000 | 2026-11-26 | US citizens/persons only |
-| SimpliSafe | [QA Analyst](https://job-boards.greenhouse.io/simplisafe/jobs/8415724) | Richmond, VA (hybrid) | $17.16 to $22.88/hour | 2026-11-26 | FY2026 H-1B LCAs (8) |
 | Sonos | [Junior Software Development Engineer, Web](https://sonos.wd1.myworkdayjobs.com/Sonos/job/Boston-MA/Junior-Software-Development-Engineer--Web_R2912) | Boston, MA | $93,000 to $115,900 | 2026-11-26 | no visa sponsorship |
 | Thrivent | [Associate Engineer - QA, Thrivent Asset Management](https://thrivent.wd5.myworkdayjobs.com/External/job/MN---Minneapolis/Associate-Engineer---QA--Thrivent-Asset-Management_REQ-48353) | MN - Minneapolis (hybrid) | $72,031 to $97,455 | 2026-11-26 |  |
 | Nationwide | [Engineer, Software Engineer](https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Iowa---Des-Moines-1100-Locust-Street/Engineer--Software-Engineer_101372-1) | Iowa - Des Moines, 1100 Locust Street (hybrid) | $60,900 to $113,300 | 2026-11-25 |  |
@@ -745,7 +743,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Elutions | [Junior Systems Administrator](https://elutions.bamboohr.com/careers/171) | Tampa, Florida, United States |  | 2026-11-05 |  |
 | intenseye | [Forward Deployed Engineer](https://jobs.lever.co/intenseye/1f675582-34cc-469d-9e08-0ff733d3064b) | New York, New York |  | 2026-11-05 |  |
 | We Solve Problems | [Junior IT Support Technician (Hybrid)](https://we-solve-problems.breezy.hr/p/015ea4c4a663-junior-it-support-technician-hybrid) | Beverly Hills, CA (hybrid) |  | 2026-11-05 |  |
-| Drivetrain | [Frontend Engineer](https://jobs.lever.co/drivetrain/5ebd7e09-3f2b-4c53-a0be-0649bdd84842) | United States (remote) |  | 2026-11-05 |  |
 | Praetorian | [Offensive Security Engineer](https://www.praetorian.com/careers/?gh_jid=6324471003#job-opening) | Remote within the United States |  | 2026-11-05 |  |
 | Gorin Systems | [React Native Developer - REMOTE](https://careers.gorinsystems.com/o/reactjs-nodejs-developer-flutter-a-plus-remote-2) | Jacksonville, FL, US (Remote) |  | 2026-11-05 |  |
 | Bubba Gump Shrimp Co. | [Software Engineer(New Grad)](https://ats.rippling.com/dunder-mifflin2b318e3b-60f0-4d80-98c0-8f70fa8cccf6/jobs/ada89434-1ce6-4cbd-a30c-853960826188) | San Francisco, CA |  | 2026-11-05 |  |
@@ -756,3 +753,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Praetorian | [Software Engineer](https://www.praetorian.com/careers/?gh_jid=5386005003#job-opening) | Remote within the United States |  | 2026-11-05 |  |
 | IT Excel | [QA/BA Jr. Tester Analyst (Training & Placement)](https://jobs.smartrecruiters.com/ITExcel2/743999843994231-qa-ba-jr-tester-analyst-training-placement-) | Reston, VA, us |  | 2026-11-05 |  |
 | Nityo Infotech | [IT Support Specialist](https://jobs.smartrecruiters.com/NityoInfotech1/743999801238396-it-support-specialist) | Florence, KY, us |  | 2026-11-05 | FY2026 H-1B LCAs (2) |
+| Preventia | [Software Developer](https://preventia-group-llc.breezy.hr/p/04d0e2dda07a-software-developer) | Indianapolis, IN |  | 2026-11-05 |  |
+| Omni Data, LLC | [Network Engineer](https://omnidata.bamboohr.com/careers/7) | West Haven, Connecticut, United States |  | 2026-11-05 |  |
+| Dev | [Junior Software Engineer, Backend](https://jobs.smartrecruiters.com/Dev2/743999785188550-junior-software-engineer-backend) | Fabryczna 20A, us |  | 2026-11-05 |  |

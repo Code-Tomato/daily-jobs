@@ -1,6 +1,6 @@
 # Internships and co-ops: Mechanical, aerospace and manufacturing
 
-1,029 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,027 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -717,7 +717,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Lennox | [HVAC Service Apprentice](https://globalcareers-lennox.icims.com/jobs/56033/hvac-service-apprentice/job) | Little Rock, AR | $29,000 to $39,000 | 2026-10-27 |  |
 | Lennox | [HVAC Service Apprentice](https://globalcareers-lennox.icims.com/jobs/56080/hvac-service-apprentice/job) | Grand Rapids, MI | $33,000 to $41,000 | 2026-10-27 |  |
 | Lennox | [HVAC Service Apprentice](https://globalcareers-lennox.icims.com/jobs/56081/hvac-service-apprentice/job) | Orland Park, IL | $35,000 to $45,000 | 2026-10-27 |  |
-| Lila Sciences | [Co-Op, Automated Systems Engineer](https://job-boards.greenhouse.io/lilasciences/jobs/4462594009) | Cambridge, MA USA |  | 2026-10-27 | FY2026 H-1B LCAs (46) |
 | Lila Sciences | [Co-op, Mechatronics Engineer](https://job-boards.greenhouse.io/lilasciences/jobs/4465068009) | Cambridge, MA USA |  | 2026-10-27 | FY2026 H-1B LCAs (46) |
 | Motorola Solutions | [Presales Systems Engineer - Summer 2027 Internship](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Brentwood-TN/Presales-Systems-Engineer---Summer-2027_R70006) · Summer 2027 | Brentwood, TN |  | 2026-10-27 | FY2026 H-1B LCAs (143), no visa sponsorship |
 | Motorola Solutions | [Presales Systems Engineer - Summer 2027 Internship](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Presales-Systems-Engineer---Summer-2027-Internship_R69875) · Summer 2027 | Allen, TX (TX139) |  | 2026-10-27 | FY2026 H-1B LCAs (143), no visa sponsorship |
@@ -756,3 +755,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | GM | [2027 Summer Intern - Manufacturing Excellence Industrial Engineering](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Excellence-Industrial-Engineering_JR-202622634) · Summer 2027 | Warren, Michigan, United States of America |  | 2026-10-21 | no visa sponsorship |
 | Lennox | [HVAC Service Apprentice](https://globalcareers-lennox.icims.com/jobs/55700/hvac-service-apprentice/job) | Providence, RI | $35,000 to $45,000 | 2026-10-21 |  |
 | Fluor | [Spring Co-op/Intern HVAC](https://careers.fluor.com/careers/job/1099556431816) · Spring | Greenville, US-SC, United States | $48,000 to $83,000 | 2026-10-21 |  |
+| Fluor | [Engineering Technician I- Nuclear Engineering Internship](https://careers.fluor.com/careers/job/1099556116838) | Houston, US-TX, United States | $43,000 to $66,000 | 2026-10-21 |  |

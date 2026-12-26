@@ -1,6 +1,6 @@
 # Internships and co-ops: Other engineering
 
-431 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
+429 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -57,8 +57,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Seagate | [Engineering Intern - Technical Storage Product Analysis (Summer 2027)](https://seagatecareers.com/job/Shakopee-Engineering-Intern-Technical-Storage-Product-Analysis-%28Summer-2027%29-MN/1458316600/) · Summer 2027 | Shakopee, United States, Longmont, United States | $20 to $35/hour | 2026-12-14 |  |
 | AECOM | [Rail Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000166735427-rail-engineering-intern) · Summer 2027 | Chicago, IL, us |  | 2026-12-12 | no visa sponsorship |
 | AECOM | [Engineering Intern II](https://jobs.smartrecruiters.com/AECOM2/744000166707619-engineering-intern-ii) | Honolulu, HI, us |  | 2026-12-12 | no visa sponsorship |
-| Boston Scientific | [Electrophysiology R&D Engineering Intern](https://bostonscientific.eightfold.ai/careers/job/563602813686577) · Fall 2027 | Arden Hills, MN, US |  | 2026-12-12 | no visa sponsorship |
-| Boston Scientific | [Electrophysiology R&D Engineering Intern](https://bostonscientific.eightfold.ai/careers/job/563602813639456) · Fall 2027 | Arden Hills, MN, US |  | 2026-12-12 | no visa sponsorship |
 | Genius Sports | [Summer Engineering Internship 2027](https://boards.greenhouse.io/geniussports/jobs/7988854003?gh_jid=7988854003) · Summer 2027 | New York, New York, United States | $62/hour | 2026-12-12 |  |
 | Monolithic Power Systems | [Field Applications Engineer Intern](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose-CA/Field-Applications-Engineer-Intern_R-2192) | San Jose, CA | $40 to $45/hour | 2026-12-12 | FY2026 H-1B LCAs (24) |
 | Vital Lyfe | [Membrane Science Internship - Summer 2027](https://jobs.ashbyhq.com/vital-lyfe/04fa8f15-e129-4cf0-8c2a-af9c773d51d2) · Summer 2027 | Los Angeles - Greater Area |  | 2026-12-12 |  |

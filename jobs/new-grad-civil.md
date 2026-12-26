@@ -1,6 +1,6 @@
 # New grad and entry level: Civil, construction and environmental
 
-805 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+804 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -16,7 +16,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Olsson | [Transportation Engineer - Roadway](https://job-boards.greenhouse.io/olsson/jobs/5519391008) | Springfield, MO |  | 2026-12-24 | FY2026 H-1B LCAs (11) |
 | Water Resources Group | [Construction Warehouse Associate](https://wrgroup.bamboohr.com/careers/121) | Golden, Colorado, United States | $25 to $30/hour | 2026-12-24 |  |
 | AECOM | [Entry-Level Civil Engineer](https://jobs.smartrecruiters.com/AECOM2/744000168534427-entry-level-civil-engineer) | Houston, TX, us |  | 2026-12-23 |  |
-| DNV | [Junior Surveyor](https://ecyq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8307) | Seattle, WA, United States | $85,000 to $100,000 | 2026-12-23 | no visa sponsorship |
 | Kiewit | [Field Engineer 1 - Northern California District 1](https://kiewitcareers.kiewit.com/job/El-Portal-Field-Engineer-1-Northern-California-District-1-CA-95318/1460808300/) | Fairfield, CA, US | $87,000 to $96,000 | 2026-12-23 | FY2026 H-1B LCAs (17) |
 | KPFF Consulting Engineers | [Entry-Level Civil Engineer](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017591456-entry-level-civil-engineer) | New York, NY, us (hybrid) | $80,000 | 2026-12-23 | no visa sponsorship |
 | Langan Engineering & Environmental Services | [Entry-Level Civil Engineer](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4558356009) | St. Petersburg, Florida, United States; Tampa, Florida, United States |  | 2026-12-23 |  |
@@ -756,3 +755,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Kiewit | [Surveyor - Kiewit Offshore Services (KOS)](https://kiewitcareers.kiewit.com/job/Ingleside-Surveyor-Kiewit-Offshore-Services-%28KOS%29-TX/1429828400/) | Ingleside, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Black & Veatch | [Associate Structural Engineer - Power Generation](https://careers.bv.com/job/Chicago-Associate-Structural-Engineer-Power-Generation-IL-60290/1446438933/) | Arlington, VA, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Black & Veatch | [Civil Engineer - Water](https://careers.bv.com/job/Richmond-Civil-Engineer-Water-VA-23173/1395100533/) | Richmond, VA, US | $82,770 to $138,230 | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Black & Veatch | [Graduate Engineer, Civil - Water (Southeast Region)](https://careers.bv.com/job/Atlanta-Graduate-Engineer%2C-Civil-Water-%28Southeast-Region%29-GA-30301/1436393833/) | Nashville, TN, US | $74,000 to $95,910.15 | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |

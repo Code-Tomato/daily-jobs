@@ -1,11 +1,13 @@
 # New grad and entry level: HR, legal and policy
 
-634 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
+631 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/20d4ba73-42e9-4cdd-bb89-77d08da21113) | Lansing, Michigan (remote) |  | 2026-12-26 |  |
+| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/692eb29d-cd13-44e2-8b02-3981da1de58b) | Brattleboro, Vermont (remote) |  | 2026-12-26 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/58e96d4d-b3b3-4a29-81fb-2488ddebea83) | Casper, Wyoming (remote) |  | 2026-12-25 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/f3022788-fd05-417b-8109-14c9cb4f8ea0) | Billings, Montana (remote) |  | 2026-12-25 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/7d962dde-09d8-4dfa-a648-339ceaf7af46) | Peoria, Arizona (remote) |  | 2026-12-24 |  |
@@ -133,15 +135,12 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | FIRY | [Trust and Integrity Agent](https://FIRY.com/careers-list?gh_jid=8157114) | Las Vegas, Nevada, United States | $23/hour | 2026-12-18 |  |
 | Skillz Inc | [Trust and Integrity Agent](https://job-boards.greenhouse.io/skillzinc/jobs/7455973) | Las Vegas, Nevada, United States | $23/hour | 2026-12-18 |  |
 | UTRGV | [OUTREACH REPRESENTATIVE](https://careers.utrgv.edu/postings/53424) | Rio Grande Valley, Texas |  | 2026-12-17 |  |
-| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/94ce4fa4-e296-42ac-b0f3-6f76ba9974b9) | Huron, South Dakota (remote) |  | 2026-12-17 |  |
-| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/a7237e30-3a54-4117-8632-2c794094fc5a) | Owensboro, Kentucky (remote) |  | 2026-12-17 |  |
 | McWane, Inc. | [MPI HR Generalist](https://jobs.smartrecruiters.com/McWaneInc/3743990017488186-mpi-hr-generalist) | Birmingham, AL, us |  | 2026-12-17 | FY2026 H-1B LCAs (2) |
 | Morgan & Morgan, P.A. | [General Liability Pre Suit Attorney](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6296296004) | New York | $100,000 to $125,000 | 2026-12-17 |  |
 | SpaceX | [Technical Recruiter](https://boards.greenhouse.io/spacex/jobs/8989035002?gh_jid=8989035002) | Pecan Island, LA |  | 2026-12-17 | US citizens/persons only |
 | Titan Security Group | [Receptionist](https://job-boards.greenhouse.io/tsg/jobs/4556550009) | Southfield, MI | $21/hour | 2026-12-17 |  |
 | Unifin, Inc | [Compliance Correspondence Specialist](https://unifin-inc.breezy.hr/p/ab2bd1e5dc11-compliance-correspondence-specialist) | Niles, IL |  | 2026-12-17 |  |
 | WM (Waste Management) | [CDL Truck Driver - Roll Off - Benefits day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356397) | Winston Salem, NC, United States | $25/hour | 2026-12-17 |  |
-| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/c8f94772-1874-4f0d-83ea-42637d4e6408) | Chesapeake, Virginia (remote) |  | 2026-12-16 |  |
 | Equus | [Bilingual (Spanish) Talent Engagement Specialist/Intake/Reception](https://jobs.smartrecruiters.com/Equus/744000167271299-bilingual-spanish-talent-engagement-specialist-intake-reception) | Chicago, IL, us | $18 to $24/hour | 2026-12-16 |  |
 | Law Offices of Sabrina Li | [Immigration Law Clerk (Mandarin & English)](https://apply.workable.com/j/F8A9C3A1E5) | San Jose, California, United States |  | 2026-12-16 |  |
 | Mechanical Licensing Collective | [Talent Specialist](https://job-boards.greenhouse.io/mechanicallicensingcollective/jobs/8235007003) | Nashville, Tennessee, United States |  | 2026-12-16 |  |
@@ -194,7 +193,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | WM (Waste Management) | [Heavy Equipment Technician I Day 1 Benefits](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356928) | Naples, FL, United States | $28 to $32/hour | 2026-12-10 |  |
 | Southwest Research Institute | [STUDENT SPECIALIST - Recruitment](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=70-00125) | San Antonio, Texas |  | 2026-12-10 | FY2026 H-1B LCAs (12) |
 | SpaceX | [Recruiter, Go-To-Market (Starlink)](https://boards.greenhouse.io/spacex/jobs/8976783002?gh_jid=8976783002) | Hawthorne, CA | $85,000 to $135,000 | 2026-12-09 | US citizens/persons only |
-| University Health (San Antonio) | [Human Resources Employment Specialist](https://careers.universityhealth.com/job/san-antonio/human-resources-employment-specialist/43277/57923705488) | San Antonio, TX |  | 2026-12-09 |  |
 | WM (Waste Management) | [CDL Truck Driver Residential Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356786) | Dewey, AZ, United States |  | 2026-12-09 |  |
 | WM (Waste Management) | [CDL Truck Driver - Home Daily, Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356921) | Canton, OH, United States |  | 2026-12-08 |  |
 | WM (Waste Management) | [CDL Truck Driver - Home Daily, Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356923) | Chardon, OH, United States |  | 2026-12-08 |  |
@@ -626,7 +624,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [Talent Acquisition Graduate (TikTok Shop) - 2027 Start](https://lifeattiktok.com/search/7667181366027749685) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [(General Hire) Talent Acquisition Partner Graduate (Corporate Functions) - 2027 Start](https://lifeattiktok.com/search/7681783480062576949) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [(General Hire) HR Business Partner Graduate (Corporate Functions) - 2027 Start](https://lifeattiktok.com/search/7681791958717303093) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Immigration Specialist - AMS Work Visa, San Jose](https://lifeattiktok.com/search/7676259907218000133) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Benefits Partner Graduate (Performance and Incentives) - 2027 Start](https://lifeattiktok.com/search/7668660364829460789) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | Micron | [University Recruiter (Contract Role)](https://micron.wd1.myworkdayjobs.com/External/job/Syracuse-NY---Downtown-Office/University-Recruiter--Contract-Role-_JR114652) | Syracuse, NY - Downtown Office | $71,000 to $121,000 | 2026-10-19 |  |
 | Micron | [University Recruiter (Contract Role)](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/University-Recruiter--Contract-Role-_JR114651) | Boise, ID - Main Site |  | 2026-10-19 |  |

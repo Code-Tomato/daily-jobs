@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Civil, construction and environmental
 
-185 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
+185 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 

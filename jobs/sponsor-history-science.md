@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Science and research
 
-327 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
+324 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -52,7 +52,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Celerion | [Research Screening Specialist - Lincoln, Nebraska](https://jobs.lever.co/celerion/c21baa3b-9db2-4cee-af15-410072ce9586) | Lincoln, NE |  | 2026-12-15 | FY2026 H-1B LCAs (4) |
 | HP Hood | [Research & Development 2027 Summer Internship (Scientist Team)](https://job-boards.greenhouse.io/hoodhp/jobs/5506584008) · Summer 2027 | Wilmington, MA | $27/hour | 2026-12-15 | FY2026 H-1B LCAs (4) |
 | Texas Biomedical Research Institute | [Biocontainment Veterinary Research Technician I](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733538) | San Antonio, TX |  | 2026-12-15 | FY2026 H-1B LCAs (10) |
-| UT Health San Antonio | [Hospital - Clinical Lab Assistant (Entry Level)](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8663) | San Antonio, TX, United States |  | 2026-12-14 | FY2026 H-1B LCAs (1) |
 | Actian Corporation | [Ontologist [gn] / Actian Ontology Lab USA](https://jobs.lever.co/actian/827764f2-f1e6-43b3-b4f6-af792887fa50) | US-Remote |  | 2026-12-14 | FY2026 H-1B LCAs (4) |
 | Nabla Bio | [Scientist (Entry Level) - Antibody Engineering](https://jobs.gem.com/nabla-bio/am9icG9zdDpXeFMfJi4w9Cn4bk7oNuEu) | Boston, MA |  | 2026-12-13 | FY2026 H-1B LCAs (1) |
 | Nabla Bio | [Scientist (Entry Level) - Protein Production](https://jobs.gem.com/nabla-bio/am9icG9zdDql1AIkfYBO-vpvzxLSHFuG) | Boston, MA |  | 2026-12-13 | FY2026 H-1B LCAs (1) |
@@ -127,7 +126,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Flagship Pioneering, Inc. | [Research Associate I/II, Cryo-EM](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8950924002?gh_jid=8950924002) | Cambridge, MA USA | $65,000 to $93,500 | 2026-11-20 | FY2026 H-1B LCAs (4) |
 | Flagship Pioneering, Inc. | [Scientist I, Molecular Cloning](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8950303002?gh_jid=8950303002) | Cambridge, MA USA | $100,000 to $126,500 | 2026-11-20 | FY2026 H-1B LCAs (4) |
 | Republic Services | [Quality Control Lab Tech - Polymer Center](https://jobs.republicservices.com/us/en/job/R-188581) | Las Vegas, Nevada, United States of America |  | 2026-11-20 | FY2026 H-1B LCAs (17) |
-| Texas Health Resources | [Endoscopic Retrograde Cholangiopancreatography (ERCP) Technician (Full Time-Days), GI Lab](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26011899&lang=en) | Dallas |  | 2026-11-20 | FY2026 H-1B LCAs (6) |
 | Baylor Scott & White Health | [Med Lab Scientist 1-Microbiology](https://jobs.bswhealth.com/us/en/job/26020895) | Temple, Texas, United States |  | 2026-11-19 | FY2026 H-1B LCAs (13) |
 | BillionToOne | [Clinical Laboratory Scientist, Prenatal](https://job-boards.greenhouse.io/billiontoone/jobs/4755919005) | Union City, CA | $200,536 | 2026-11-19 | FY2026 H-1B LCAs (8) |
 | Millennium Health | [Clinical Laboratory Scientist](https://apply.workable.com/j/2898260D53) | San Diego, California, United States | $108,000 | 2026-11-19 | FY2026 H-1B LCAs (1) |
@@ -163,7 +161,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Asimov | [Associate Scientist, Cell Line Development](https://jobs.ashbyhq.com/asimov/866b13d9-0ace-47a0-a4b0-fa57cf3b9a48) | Boston, MA |  | 2026-11-07 | FY2026 H-1B LCAs (6) |
 | Northwestern Memorial Healthcare | [Clinical Lab Assistant II-Full-time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000160307349-clinical-lab-assistant-ii-full-time-days) | Geneva, IL, us |  | 2026-11-07 | FY2026 H-1B LCAs (69) |
 | Olsson | [Associate Wetland Scientist - Energy Market](https://job-boards.greenhouse.io/olsson/jobs/5475614008) | Lincoln, NE; North Kansas City, MO; Olathe, KS; Omaha, NE; Overland Pa |  | 2026-11-07 | FY2026 H-1B LCAs (11) |
-| Texas Health Resources | [Registered Nurse, RN (PRN)- GI Lab](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26011885&lang=en) | Dallas |  | 2026-11-07 | FY2026 H-1B LCAs (6) |
 | Analog Devices | [Wet Lab Sensor Research Co-Op](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Wet-Lab-Sensor-Research-Co-Op_R268534-1) | US, MA, Boston | $22 to $41/hour | 2026-11-06 | FY2026 H-1B LCAs (233) |
 | Innovative Hematology, Inc. | [Clinical Research Coordinator](https://apply.workable.com/j/75B0A42181) | Indianapolis, Indiana, United States |  | 2026-11-06 | FY2026 H-1B LCAs (2) |
 | BillionToOne | [Research Associate](https://jobs.ashbyhq.com/billiontoone/05cd4ed9-d606-4bf2-9911-e1031a6a5358) | Menlo Park | $76,155 to $87,034 | 2026-11-05 | FY2026 H-1B LCAs (8) |

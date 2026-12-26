@@ -1,11 +1,13 @@
 # New grad and entry level: Sales, marketing and communications
 
-3,057 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,051 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/7bdacfc1-6ac3-4240-9210-0f702ceb6516) | Farmington Hills, Michigan (remote) |  | 2026-12-26 |  |
+| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/ec46e57f-bc22-469e-b062-35e44f734b50) | North Bennington, Vermont (remote) |  | 2026-12-26 |  |
 | City of New York | [Data Support Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624161-data-support-specialist) | New York City, NY, us |  | 2026-12-25 |  |
 | AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/6446ab4b-b3df-400e-a4d3-7c74e08b58fc) | Sheridan, Wyoming (remote) |  | 2026-12-25 |  |
 | AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/da24acda-9b55-4307-aa0c-fdfea682e9cd) | Lincoln, Nebraska (remote) |  | 2026-12-25 |  |
@@ -689,7 +691,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/8c43e2e8-8c3c-4af1-8cbc-4d80aaa08fe3) | Moscow, Idaho (remote) |  | 2026-12-18 |  |
 | AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/ca870ffe-f51b-4e27-a864-a8818885373a) | Gresham, Oregon (remote) |  | 2026-12-18 |  |
 | Blueprint Technologies | [Customer Support Agent - (Portuguese Speaking) (Bench Team)](https://job-boards.greenhouse.io/bpcs/jobs/8498159) | Bellevue, WA (hybrid) | $23 to $25.50/hour | 2026-12-18 |  |
-| Boston Scientific | [Cardiac Diagnostics Sales Representative - St. Louis, MO](https://bostonscientific.eightfold.ai/careers/job/563602814158124) | St. Louis, MO, US | $70,000 | 2026-12-18 |  |
 | Clopay | [Customer Support Representative l](https://clopay.bamboohr.com/careers/578) | Troy, Ohio, United States |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
 | Continental | [Field Sales Trainee - Passenger & Light Truck Tire](https://jobs.smartrecruiters.com/Continental/744000167753209-field-sales-trainee-passenger-light-truck-tire) | Fort Mill, SC, us |  | 2026-12-18 | no visa sponsorship |
 | Datavant | [CPC- Processor Customer Support- 9160](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5508632008) | Remote - Wisconsin | $15 to $18.32/hour | 2026-12-18 | no visa sponsorship |
@@ -724,8 +725,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Ivanti | [Federal Commercial Account Manager](https://job-boards.greenhouse.io/a3c41b8b71eff8c4/jobs/8237641003) | United States |  | 2026-12-17 |  |
 | Ivanti | [Federal Commercial Account Manager (Inside Sales)](https://job-boards.greenhouse.io/a3c41b8b71eff8c4/jobs/8237588003) | United States |  | 2026-12-17 |  |
 | ABC Legal Services | [Jr. Account Manager-Internal Opening Only](https://www.abclegal.com/job-openings/job?id=8237400003&gh_jid=8237400003) | Remote |  | 2026-12-17 | FY2026 H-1B LCAs (2) |
-| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/474960ba-7eeb-4f1b-8a71-7af72610dec5) | Vermillion, South Dakota (remote) |  | 2026-12-17 |  |
-| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/5fa38749-e15e-4b4a-974f-d4c52f7d42a3) | Elizabethtown, Kentucky (remote) |  | 2026-12-17 |  |
 | Clicklease | [Sales Development Representative](https://ats.rippling.com/clicklease/jobs/ebc6b955-a756-4525-bf5e-cd89f1ea50f4) | Draper, UT | $44,625 | 2026-12-17 |  |
 | Create Music Group | [Finishing Editor (Temp Contract)](https://ats.rippling.com/flighthouse/jobs/3512ec04-8c47-4ee7-b1a6-0711cb5511a5) | Los Angeles, CA | $20 to $34/hour | 2026-12-17 | FY2026 H-1B LCAs (4) |
 | Curve Dental | [Customer Support Technician](https://ats.rippling.com/curve-dental/jobs/76c6e30b-07ab-4ba8-a398-37a6b43bd11a) | Provo, UT |  | 2026-12-17 |  |
@@ -756,3 +755,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | City of New York | [Customer Service Representative](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017477096-customer-service-representative) | Bronx, NY, us |  | 2026-12-16 |  |
 | City of New York | [Customer Service Representative](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017477086-customer-service-representative) | Jamaica, NY, us |  | 2026-12-16 |  |
 | DoorDash | [Sales Development Representative](https://job-boards.greenhouse.io/doordashusa/jobs/8493625) | Atlanta, GA; Austin, TX; Boston, MA; Charleston, SC; Chicago, IL; Colu | $31.30 to $46/hour | 2026-12-16 |  |
+| Seven Starling | [Practice Partnership Manager (Chicago)](https://jobs.lever.co/seven-starling/7dfdbfad-5e6a-40dc-92f8-948fd6c4e4a3) | Chicago, IL | $90,000 | 2026-12-16 |  |

@@ -1,6 +1,6 @@
 # New grad and entry level: Hardware, chips and embedded
 
-1,105 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,101 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -9,8 +9,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AHRC NYC | [DSP Complex Needs - Brooklyn](https://jobs.smartrecruiters.com/AHRCNYC1/744000168894744-dsp-complex-needs-brooklyn) | Brooklyn, New York, us | $22/hour | 2026-12-25 | FY2026 H-1B LCAs (12) |
 | Ennoble Care | [Care Coordinator, Embedded (Takoma Park, MD)](https://job-boards.greenhouse.io/ennoblecare/jobs/4738634006) | Montgomery County, MD |  | 2026-12-25 |  |
 | Voyager Technologies, Inc. | [Cable Harness Engineer I](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4552748009) | Pittsburgh, PA (hybrid) |  | 2026-12-25 | US citizens/persons only |
-| BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8998986002) | Williamsport, PA 17701 / 41.25302603 / -77.016057177 |  | 2026-12-24 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8998734002) | Asheville, NC 28806 / 35.581282476 / -82.610950259 | $18/hour | 2026-12-24 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8998986002) | Williamsport, PA 17701 / 41.25302603 / -77.016057177 |  | 2026-12-24 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP) / Special Needs Caregiver](https://jobs.bayada.com/en/jobs?gh_jid=8999339002) | Mount Airy, NC 27030 / 36.494306114 / -80.623488171 | $16/hour | 2026-12-24 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Special Needs Caregiver / DSP](https://jobs.bayada.com/en/jobs?gh_jid=8998736002) | Morganton, NC 28655 / 35.734292883 / -81.713946648 | $16/hour | 2026-12-24 | FY2026 H-1B LCAs (1) |
 | CaptiveAire | [Plant Process Engineer](https://www.captiveaire.com/Careers/Opening.asp?id=8998990002&gh_jid=8998990002) | Bedford, PA |  | 2026-12-24 |  |
@@ -69,7 +69,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Mill | [Hardware Lab Technician (Temporary) - 2nd Shift](https://job-boards.greenhouse.io/mill/jobs/4765896005) | San Bruno, California | $44 to $50/hour | 2026-12-19 |  |
 | Mill | [Hardware Lab Technician (Temporary) - 3rd Shift](https://job-boards.greenhouse.io/mill/jobs/4765897005) | San Bruno, California | $44 to $50/hour | 2026-12-19 |  |
 | National Vision | [Sales Associate - Optical Specialist - Part Time](https://jobs.smartrecruiters.com/NationalVision1/744000167964589-sales-associate-optical-specialist-part-time) | Mesa, AZ, us |  | 2026-12-19 |  |
-| Qualcomm | [Digital Hardware Engineer](https://careers.qualcomm.com/careers/job/446722815968) | San Diego, CA, US | $109,400 to $164,200 | 2026-12-19 | FY2026 H-1B LCAs (45), no visa sponsorship |
 | Qualcomm | [#Digital Hardware Engineer](https://careers.qualcomm.com/careers/job/446721161154) | San Diego, CA, US; Boulder, CO, US | $109,400 to $164,200 | 2026-12-19 | FY2026 H-1B LCAs (45), no visa sponsorship |
 | Rocket Lab | [Test Engineer I](https://job-boards.greenhouse.io/rocketlab/jobs/8238645003) | Middle River, MD |  | 2026-12-19 | US citizens/persons only |
 | ShorePoint | [Junior SOC Analyst (Q Clearance)](https://shorepointinc.bamboohr.com/careers/1045) | Las Vegas, Nevada, United States |  | 2026-12-19 | clearance |
@@ -483,7 +482,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | GlobalFoundries | [Silicon Photonics Technology Development & Integration Engineer (2027 New College Graduate)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Silicon-Photonics-Technology-Development---Integration-Engineer--2027-New-College-Graduate-_JR-2604303) | USA - New York - Malta | $58,400 to $100,800 | 2026-11-12 |  |
 | Interlune | [Electrical Engineer - IRL](https://interlune.breezy.hr/p/c4934784fdaa-electrical-engineer-irl) | Houston, TX | $90,000 to $120,000 | 2026-11-12 | US citizens/persons only |
 | KLA | [Technical Project Manager - Electronics Rack & PDU Engineering (E)](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Technical-Project-Manager---Electronics-Rack---PDU-Engineering--E-_2643528) | Ann Arbor, MI | $105,900 to $180,000 | 2026-11-12 |  |
-| Lam Research | [Electrical Engineer 1](https://careers.lamresearch.com/careers/job/1099556973543) | Tualatin, OR, US |  | 2026-11-12 | FY2026 H-1B LCAs (278) |
 | Rubrik | [Hardware Development Engineer](https://www.rubrik.com/company/careers/departments/job.8351041?gh_jid=8351041) | Palo Alto, CA | $143,000 to $214,400 | 2026-11-12 | FY2026 H-1B LCAs (111) |
 | BAYADA Home Health Care | [Caregiver / DSP](https://jobs.bayada.com/en/jobs?gh_jid=8936169002) | Butler, PA 16001 / 40.878140513 / -79.918558936 | $19/hour | 2026-11-11 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8936928002) | Calabash, NC 28467 / 33.913507446 / -78.568103836 | $16/hour | 2026-11-11 | FY2026 H-1B LCAs (1) |
@@ -620,7 +618,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Moxxi Digital | [Junior Optimization Specialist](https://job-boards.greenhouse.io/moxxidigital/jobs/5468587008) | New York, New York | $60,000 to $65,000 | 2026-11-04 |  |
 | BluestoneLogic | [Systems Engineer / Test Engineer (Junior–Mid)](https://bluestonelogic.recruitee.com/o/systems-engineer-test-engineer-juniormid) | Fort Meade, MD, US; Washington, DC, US; Washington, DC, US (Remote) |  | 2026-11-04 | clearance |
 | Loram | [Electrical Engineer I](https://jobs.smartrecruiters.com/Loram1/3743990016504227-electrical-engineer-i) | Hamel, MN, us |  | 2026-11-04 | no visa sponsorship |
-| Voyager Technologies, Inc. | [Electrical Hardware Engineer I](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4455215009) | Pittsburgh, PA (hybrid) |  | 2026-11-04 | US citizens/persons only |
 | Eye Care Partners | [Optical Technician / Optician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8921918002) | Charlotte, NC |  | 2026-11-04 |  |
 | Eye Care Partners | [Optician / Optical Sales Associate](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8920680002) | Tyler, TX |  | 2026-11-04 |  |
 | Neuronetics, Inc. / Greenbrook Mental Wellness Centers | [Verification of Insurance Benefits Specialist](https://ats.rippling.com/careers-neuronetics/jobs/5a714179-56a9-4119-accc-875558684f83) | Delray Beach, FL | $20 to $22/hour | 2026-11-04 | no visa sponsorship |
@@ -755,4 +752,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | The Weather Channel | [Yield Analyst](https://jobs.smartrecruiters.com/TheWeatherChannel/79424215-yield-analyst) | New York, NY, us |  | 2026-11-04 |  |
 | ISG | [Graduate Engineer - Electrical](https://isginc.pinpointhq.com/en/postings/054e0398-fd6c-4078-88ce-9f267dcf813b) | Green Bay, Wisconsin |  | 2026-11-04 |  |
 | ISG | [Electrical Engineer](https://isginc.pinpointhq.com/en/postings/83749e61-35a0-417f-9776-10c315cac2ba) | North Olmsted, Ohio |  | 2026-11-04 | US citizens/persons only |
+| Lam Research | [2027 PhD College Graduate - Process Engineer 3](https://careers.lamresearch.com/careers/job/1099556944140) | Fremont, CA, US | $104,000 to $192,000 | 2026-11-03 | FY2026 H-1B LCAs (278) |
 | John Deere | [Engineer, Electrical Systems](https://careers.deere.com/careers/job/137483239881) | Dubuque, IA, US |  | 2026-11-03 | no visa sponsorship |
+| GlobalFoundries | [Design Verification Engineer (2027 New College Graduate)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Design-Verification-Engineer--2027-New-College-Graduate-_JR-2604120) | USA - Texas - Richardson | $86,000 to $148,000 | 2026-11-03 |  |
+| Micron | [New College Grad- Dry Etch Equipment Engineer](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad--Dry-Etch-Equipment-Engineer_JR116865) | Boise, ID - Main Site |  | 2026-11-03 |  |

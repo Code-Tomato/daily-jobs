@@ -1,6 +1,6 @@
 # New grad and entry level: Product, program and project management
 
-259 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
+259 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -247,12 +247,12 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Siemens Energy | [Jr Commercial Project Manager](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Jr-Commercial-Project-Manager/305027) | Orlando, Florida, United States |  | 2026-10-20 | FY2026 H-1B LCAs (88) |
 | TikTok | [GEO Content Product Manager Graduate (TikTok Local Services) - 2027 Start](https://lifeattiktok.com/search/7667573235673073925) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Content Governance Strategy Program Manager Graduate (TikTok Shop - Governance & Experience) - 2027 Start](https://lifeattiktok.com/search/7689566686433331461) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Product Manager, Video Moderation, Platform Responsibility](https://lifeattiktok.com/search/7688558723866151221) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Listing Governance Program Manager Graduate (TikTok Shop - Governance & Experience) - 2027 Start](https://lifeattiktok.com/search/7693569931690182965) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [POI Content Product Manager Graduate (TikTok Local Services) - 2027 Start](https://lifeattiktok.com/search/7667573398700165429) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Listing Governance Program Manager Graduate (TikTok Shop - Governance & Experience) - 2027 Start](https://lifeattiktok.com/search/7693569931690182965) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Product Manager, Video Moderation, Platform Responsibility](https://lifeattiktok.com/search/7688558723866151221) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Project Manager Graduate (Linehaul Management) - 2027 Start - 2027 Start](https://lifeattiktok.com/search/7689252942457194805) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Product Manager Graduate (Signal and Identity Product) - 2027 Start](https://lifeattiktok.com/search/7673330687380490501) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Product Manager Graduate (Ads Interface Platform) - 2027 Start](https://lifeattiktok.com/search/7673194618236078341) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Product Manager Graduate (Signal and Identity Product) - 2027 Start](https://lifeattiktok.com/search/7673330687380490501) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [FBT Seller Growth Central Strategy Project Manager Graduate (FBT Seller Growth) - 2027 Start](https://lifeattiktok.com/search/7671401479379339573) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Product Manager Graduate (Sales and Operations Management Platform) - 2027 Start](https://lifeattiktok.com/search/7673331530758228229) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Product Manager - Graduate (Global Monetization Product and Technology) - 2027 Start](https://lifeattiktok.com/search/7675439423287314693) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |

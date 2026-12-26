@@ -1,6 +1,6 @@
 # Internships and co-ops: Product, program and project management
 
-219 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
+217 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -205,22 +205,20 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ByteDance | [Product Management Project Intern (Global Payment) - 2027 Start](https://joinbytedance.com/search/7686394581777631541) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (660) |
 | TikTok | [Recommendation Product Manager Intern (TikTok-Product-Content Ecosystem)- 2027 Summer](https://lifeattiktok.com/search/7667874197682899205) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Strategy Product Manager Project Intern (TikTok-Platform Responsibility) - 2026 Start](https://lifeattiktok.com/search/7649673091993454853) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Product Manager Intern (PGC) - 2027 Summer](https://lifeattiktok.com/search/7673365416605010229) · Summer 2027 | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Product Operations Intern (TikTok Shop Apps and API) - 2027 Summer (MBA)](https://lifeattiktok.com/search/7669927344569764101) · Summer 2027 | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Product Manager Intern (Content and Service Ads) - 2027 Summer (MBA)](https://lifeattiktok.com/search/7676283436713593093) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Product Manager Intern (PGC) - 2027 Summer](https://lifeattiktok.com/search/7673365923163638069) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Product Operations Intern (TikTok Shop Apps and API) - 2027 Summer (MBA)](https://lifeattiktok.com/search/7668820702623467781) · Summer 2027 | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Product Manager Intern (Ads Interface and Platform) - 2027 Summer](https://lifeattiktok.com/search/7672562486917286149) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Product Operations Intern (PGC) - 2027 Summer](https://lifeattiktok.com/search/7673354724523526453) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Creative Product Manager Intern (International Advertising - Creative and Brand Innovation) - 2027 Summer - In](https://lifeattiktok.com/search/7693732178706974981) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Product Operations Intern (PGC) - 2027 Summer](https://lifeattiktok.com/search/7673361736079329541) · Summer 2027 | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Product Operations Intern (TikTok Shop Apps and API) - 2027 Summer](https://lifeattiktok.com/search/7669705525866383621) · Summer 2027 | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Product Manager Intern (Scaled Growth) - 2027 Summer](https://lifeattiktok.com/search/7673559305519794437) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Product Operations Intern (TikTok Shop Apps and API) - 2027 Summer (MBA)](https://lifeattiktok.com/search/7668820702623467781) · Summer 2027 | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Product Manager Intern (Content and Service Ads) - 2027 Summer (MBA)](https://lifeattiktok.com/search/7676283436713593093) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Product Manager Intern (Ads Interface and Platform) - 2027 Summer](https://lifeattiktok.com/search/7672562486917286149) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Creative Product Manager Intern (International Advertising - Creative and Brand Innovation) - 2027 Summer - In](https://lifeattiktok.com/search/7693732178706974981) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Product Operations Intern (PGC) - 2027 Summer](https://lifeattiktok.com/search/7673354724523526453) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Product Operations Intern (PGC) - 2027 Summer](https://lifeattiktok.com/search/7673361736079329541) · Summer 2027 | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Creative Product Operations Intern (International Advertising - Creative and Brand Innovation) - 2027 Summer -](https://lifeattiktok.com/search/7693727532178229509) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Strategy Product Manager Intern (TikTok-Platform Responsibility) - 2027 Summer](https://lifeattiktok.com/search/7670420287191517493) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Product Manager Intern (Scaled Growth) - 2027 Summer](https://lifeattiktok.com/search/7673559305519794437) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Product Manager Intern (Ads Interface and Platform) - 2027 Summer](https://lifeattiktok.com/search/7672569081632229685) · Summer 2027 | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Product Manager Intern (Content and Services) - 2027 Summer](https://lifeattiktok.com/search/7673337777708550405) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Product Manager Intern (Signal and Identity Product) - 2027 Summer](https://lifeattiktok.com/search/7672554809555192117) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
-| TikTok | [Product Manager Intern (Ads Interface and Platform) - 2027 Summer](https://lifeattiktok.com/search/7672569081632229685) · Summer 2027 | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Project Manager Intern (Linehaul Management) - 2027 Summer](https://lifeattiktok.com/search/7677806275910617349) · Summer 2027 | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Product Manager Intern (Commerce Ads) - 2027 Summer](https://lifeattiktok.com/search/7672557943224961333) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | Blue Origin | [Summer 2027 Terawave Product Management Internship - MBA](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Kent-WA/Summer-2027-Terawave-Product-Management-Internship---MBA_R74200) · Summer 2027 | Kent, WA | $50/hour | 2026-10-19 | US citizens/persons only |

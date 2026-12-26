@@ -1,11 +1,12 @@
 # Internships and co-ops: Hardware, chips and embedded
 
-895 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+893 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Astera Labs Early Career - North America 2027 | [Product Applications Engineer Intern (Custom Silicon)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005) | San Jose, CA |  | 2026-12-26 |  |
 | Ongaro & Sons | [Solar Roof Helper/Electrical Install Apprentice](https://ongaroandsons.bamboohr.com/careers/120) | Petaluma, California, United States |  | 2026-12-25 |  |
 | Lenovo | [Hardware Development Intern - Summer 2027](https://jobs.lenovo.com/en_US/careers/JobDetail/Hardware-Development-Intern-Summer-2027/84998) · Summer 2027 | United States of America, North Carolina, Morrisville |  | 2026-12-24 |  |
 | Lenovo | [Server Hardware Development Intern](https://jobs.lenovo.com/en_US/careers/JobDetail/Server-Hardware-Development-Intern/84992) | United States of America, North Carolina, Morrisville |  | 2026-12-24 |  |
@@ -308,7 +309,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Forterra | [2027 Intern - Electrical Engineer](https://ats.rippling.com/forterra/jobs/bb7de11c-a4ea-4a91-ab98-8b4a36a37311) | Clarksburg, MD | $30 to $40/hour | 2026-11-17 |  |
 | GlobalFoundries | [Quantum & Cryogenic Semiconductor Technology PhD Intern (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Quantum---Cryogenic-Semiconductor-Technology-PhD-Intern--Summer-2027-_JR-2604436) · Summer 2027 | USA - New York - Malta | $20 to $40/hour | 2026-11-17 |  |
 | KLA | [Firmware Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Firmware-Intern_2642154-1) | Milpitas, CA | $32 to $43/hour | 2026-11-17 |  |
-| Lam Research | [2027 Process Engineering Intern - PhD (6 months)](https://careers.lamresearch.com/careers/job/1099555980496) | Fremont, CA, US | $35.75 to $57.50/hour | 2026-11-17 | FY2026 H-1B LCAs (278) |
 | Lightmatter | [Optical Packaging Integration Internship – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5478834008?gh_jid=5478834008) · Summer 2027 | Mountain View, CA | $53 to $57/hour | 2026-11-17 | FY2026 H-1B LCAs (27) |
 | Lunar Energy | [Power Electronics Test Intern](https://job-boards.greenhouse.io/lunarenergy/jobs/6220078004) | Mountain View, CA | $30 to $40/hour | 2026-11-17 | FY2026 H-1B LCAs (11) |
 | Samsung Semiconductor | [Technical Product Management Intern ( D2C Shopping Experiences (Mobile & Consumer Electronics)](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Technical-Product-Management-Intern---D2C-Shopping-Experiences--Mobile---Consumer-Electronics-_R122020) | 645 Clyde Avenue, Mountain View, CA, USA |  | 2026-11-17 | FY2026 H-1B LCAs (151), no visa sponsorship |
@@ -359,7 +359,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Pivotal | [Internship, Flight Test Engineer (Summer 2027)](https://jobs.lever.co/pivotal/67927cb0-cf1a-4775-93be-61db3efe684b) · Summer 2027 | Palo Alto, CA |  | 2026-11-10 | US citizens/persons only |
 | Tri-M Group | [Lehigh Valley Electrical Apprentice](https://trimgroup.bamboohr.com/careers/510) | Lehigh Valley, Pennsylvania, United States |  | 2026-11-10 |  |
 | Viavi Solutions | [Digital Hardware Engineering Intern](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Lenexa-KS-USA/Digital-Hardware-Engineering-Intern_260005289-1) | Lenexa, KS, USA |  | 2026-11-10 |  |
-| Worley | [Electrical Apprentice (Rotational Schedule) - Prudhoe Bay, AK](https://jobs.worley.com/careers/job/1133916792024) | Prudhoe Bay, AK, US (remote) |  | 2026-11-09 |  |
 | Applied Materials | [2027 Spring Process Engineer Co-op - Doctorate (Gloucester, MA)](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Spring-Process-Engineer-Co-op---Doctorate--Gloucester--MA-_R2633258) · Spring 2027 | Gloucester,MA | $47 to $50/hour | 2026-11-08 | conditional CPT, work authorization (including approved CPT) |
 | Ayar Labs | [Intern, Photonic Device Design](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1b17fd72122cb) | San Jose, CA, United States | $50 to $60/hour | 2026-11-07 | FY2026 H-1B LCAs (18) |
 | Ayar Labs | [Intern, Photonics Design - Advanced Filter Design](https://ayarlabs.com/careers/?gnk=job&gni=8a7887a8a18473d601a1b174c1a41e2a) | San Jose, CA, United States | $50 to $60/hour | 2026-11-07 | FY2026 H-1B LCAs (18) |
@@ -377,7 +376,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ASM | [Intern, Electrical Engineering](https://www.asm.com/open-vacancies/?gh_jid=5029220101) | US > Arizona > Phoenix |  | 2026-11-06 |  |
 | ASM | [Intern, Field Process Engineering](https://www.asm.com/open-vacancies/?gh_jid=5029217101) | US > Arizona > Phoenix |  | 2026-11-06 |  |
 | ASM | [Intern, Process Engineering](https://www.asm.com/open-vacancies/?gh_jid=5029209101) | US > Arizona > Phoenix |  | 2026-11-06 |  |
-| Lam Research | [Summer 2027 - Process Engineering Intern - MS/PhD](https://careers.lamresearch.com/careers/job/1099556860224) · Summer 2027 | Tualatin, OR, US |  | 2026-11-06 | FY2026 H-1B LCAs (278) |
 | Metalenz | [Optical Metrology Intern Summer 2027](https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4) · Summer 2027 | Boston, MA | $5,500 to $8,500/month | 2026-11-06 | FY2026 H-1B LCAs (1) |
 | Two Six Technologies | [Summer Research Intern](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6239627004) · Summer | Dayton, Ohio | $25 to $40/hour | 2026-11-06 | US citizens/persons only |
 | Zoox | [Hardware Engineer Intern, Manufacturing Operations [Summer 2027]](https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded) · Summer 2027 | Foster City, CA |  | 2026-11-06 |  |
@@ -756,3 +754,5 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Rivian | [Engineering Intern - Design Verification, Neural Engine (Spring 2027 Co-op)](https://careers.rivian.com/careers-home/jobs/33833) · Spring 2027 | Palo Alto, California | $45 to $51/hour | 2026-10-20 |  |
 | Rivian | [Engineering Intern - Audio Hardware and DSP (Spring 2027 Co-op)](https://careers.rivian.com/careers-home/jobs/33874) · Spring 2027 | Palo Alto, California | $45 to $51/hour | 2026-10-20 | no visa sponsorship |
 | Rivian | [Engineering Intern - ASIC DFT (Spring 2027 Co-Op)](https://careers.rivian.com/careers-home/jobs/33810) · Spring 2027 | Palo Alto, California | $45 to $51/hour | 2026-10-20 |  |
+| Constellation Energy | [2027 Summer Technical Electrical Internship - Lusby, MD (ASSOCIATE'S DEGREE ONLY)](https://jobs.constellationenergy.com/careers-home/jobs/138594) · Summer 2027 | Lusby, Maryland |  | 2026-10-20 |  |
+| GE Aerospace | [Systems Engineering Co-op - Electrical Engineering & Computer Engineering/Science (Avionics) - US - Fall 2027](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Grand-Rapids/Systems-Engineering-Co-op---Electrical-Engineering---Computer-Engineering-Science--Avionics----US---Fall-2027_R5030141-1) · Fall 2027 | Grand Rapids | $20/hour | 2026-10-20 | US citizens/persons only |

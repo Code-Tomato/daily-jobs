@@ -1,11 +1,14 @@
 # Internships and co-ops: Sales, marketing and communications
 
-987 open, newest first (by the date the scraper first saw them), updated 2026-12-25. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+990 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Ascension Publishing Group | [Digital Content Intern, App Team](https://apply.workable.com/j/CC94788D29) | United States |  | 2026-12-26 |  |
+| Ascension Publishing Group | [Digital Content Intern, Media Team](https://apply.workable.com/j/7B9DECAEAD) | United States |  | 2026-12-26 |  |
+| Ascension Publishing Group | [Social Media Intern, Communications](https://apply.workable.com/j/8612AB4F87) | United States |  | 2026-12-26 |  |
 | STCU | [Community Engagement Intern](https://jobs.smartrecruiters.com/STCU1/744000168922199-community-engagement-intern) | Liberty Lake, WA, us |  | 2026-12-25 |  |
 | tarte cosmetics | [Summer 2027 Brand Marketing Internship](https://apply.workable.com/j/59215C2B9F) · Summer 2027 | New York, New York, United States | $21/hour | 2026-12-25 |  |
 | tarte cosmetics | [Summer 2027 Content - Photo Internship](https://apply.workable.com/j/8F70BF62C5) · Summer 2027 | New York, New York, United States | $21/hour | 2026-12-25 |  |
@@ -41,7 +44,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | The Bulwark | [Growth & Creative Marketing Intern](https://thebulwark.pinpointhq.com/en/postings/2fc588e1-9dc2-4c1f-bd76-db2da7292913) | Washington, Washington DC |  | 2026-12-24 |  |
 | TikTok | [Brand Incubation Project Intern (TikTok Shop - US Operation) - 2027 Start](https://lifeattiktok.com/search/7721974829284985093) | Seattle, Washington, United States of America |  | 2026-12-24 | FY2026 H-1B LCAs (409) |
 | Nowadays | [Winter Marketing & Growth Co-op](https://jobs.ashbyhq.com/nowadays/68aa59ac-4182-44fe-bdb3-69399ede9590) · Winter | San Francisco |  | 2026-12-23 |  |
-| Ascension Publishing Group | [Social Media Intern, Communications](https://apply.workable.com/j/85589B63B7) | United States |  | 2026-12-23 |  |
+| Ascension Publishing Group | [Marketing Intern, App & Alto](https://apply.workable.com/j/85589B63B7) | United States |  | 2026-12-23 |  |
 | Ascension Publishing Group | [YouTube Editor Intern, Media Team](https://apply.workable.com/j/327B49090F) | United States |  | 2026-12-23 |  |
 | MongoDB | [2027 - Sales Intern, US](https://www.mongodb.com/careers/job/?gh_jid=8446166) · Winter 2027 | Austin; New York City | $56,160 | 2026-12-23 | FY2026 H-1B LCAs (112), no visa sponsorship |
 | POOLHOUSE | [Intern, Video Editor](https://apply.workable.com/j/85FA1076A0) | Richmond, Virginia, United States | $13.75 to $18.40/hour | 2026-12-23 |  |
@@ -155,6 +158,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | MIT Lincoln Laboratory | [Laser Communications Intern (Summer 2027) - Group 66](https://careers.ll.mit.edu/job/Lexington-Laser-Communications-Intern-%28Summer-2027%29-Group-66-MA-02420/1425055300/) · Summer 2027 | Lexington, MA, US | $25 to $43.50/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | MIT Lincoln Laboratory | [Tactical Satellite Communications Co-Op, Spring 2027 (Group 06-64)](https://careers.ll.mit.edu/job/Lexington-Tactical-Satellite-Communications-Co-Op%2C-Spring-2027-%28Group-06-64%29-MA-02420/1452675600/) · Spring 2027 | Lexington, MA, US | $25.50 to $43.50/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | TikTok | [Integrated Marketing & Operation Project Intern (TikTok Shop - US Operation) - 2027 Start](https://lifeattiktok.com/search/7717895661870516533) | Seattle, Washington, United States of America |  | 2026-12-16 | FY2026 H-1B LCAs (409) |
+| TTUHSC | [Editorial Dept Intern - Pulse Magazine](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5284&PageType=JobDetails&jobid=914017) | Lubbock, TX | $100,000 | 2026-12-15 |  |
 | Front Row Group | [Internship - Digital Marketing - Lo-Fi Content + Production - DMS](https://frontrowgroup.teamtailor.com/jobs/8887903-internship-digital-marketing-lo-fi-content-production-dms) · Spring 2027 | San Diego, United States |  | 2026-12-15 | FY2026 H-1B LCAs (1) |
 | Jenni Kayne | [Winter/Spring Social Media Intern - Oak Essentials](https://job-boards.greenhouse.io/jennikayne/jobs/6292880004) · Winter | Los Angeles, CA |  | 2026-12-15 |  |
 | Red Bull | [2027 Internship, Summer - Youth Programs Marketing](https://jobs.smartrecruiters.com/RedBull/744000167091081-2027-internship-summer-youth-programs-marketing) · Summer | Harrison, NJ, us |  | 2026-12-15 |  |
@@ -168,7 +172,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Loram | [Technical Communications Intern](https://jobs.smartrecruiters.com/Loram1/3743990017421255-technical-communications-intern) | Hamel, MN, us |  | 2026-12-15 |  |
 | NYISO Internship Program | [Intern - External Communications](https://job-boards.greenhouse.io/nyisointernships/jobs/5325990007) | Rensselaer, New York, United States | $22 to $33/hour | 2026-12-15 |  |
 | RNGD | [Marketing Internship (Paid) - Summer 2027](https://rngd.bamboohr.com/careers/582) · Summer 2027 | Metairie, Louisiana, United States |  | 2026-12-15 |  |
-| TTUHSC | [Editorial Dept Intern - Pulse Magazine](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5284&PageType=JobDetails&jobid=914017) | Lubbock, TX | $100,000 | 2026-12-15 |  |
 | UnitedHealth Group | [Enterprise Partnerships Intern - PBDP - Eden Prairie, MN](https://careers.unitedhealthgroup.com/job/eden-prairie/enterprise-partnerships-intern-pbdp-eden-prairie-mn/34088/104604567200) | Eden Prairie, Minnesota | $18 to $32/hour | 2026-12-15 | no visa sponsorship |
 | Create Music Group | [Social Media & Fan Engagement Intern](https://ats.rippling.com/createmusicgroup/jobs/4f004f27-09b7-4c84-af3a-bea0ea7ed1cd) · Fall 2026 | Remote (United States) |  | 2026-12-15 | FY2026 H-1B LCAs (4) |
 | Eight Sleep | [Design Intern (New York)](https://jobs.ashbyhq.com/eightsleep/7a4e9c54-8d46-4577-922a-8f7398b711aa) | New York City |  | 2026-12-14 | FY2026 H-1B LCAs (3) |
@@ -480,7 +483,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | LV Collective | [Sales & Marketing Intern / Rambler Northgate](https://apply.workable.com/j/1EB624B559) | College Station, Texas, United States |  | 2026-11-07 |  |
 | Kids in the Game | [Marketing Internship](https://apply.workable.com/j/62D7ED479D) · Fall 2026 | New York, New York, United States |  | 2026-11-07 |  |
 | ODK Media | [Community / SEO Intern (Unpaid)](https://apply.workable.com/j/69427BE919) | Irvine, California, United States |  | 2026-11-07 | FY2026 H-1B LCAs (2) |
-| TikTok | [Music Partnerships Intern (SoundOn) - 2027 Start - Intern (TikTok PGC) - 2027 Start](https://lifeattiktok.com/search/7704742226007787781) | Los Angeles, California, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
+| TikTok | [Music Partnerships - Intern (TikTok PGC) - 2027 Start](https://lifeattiktok.com/search/7704742226007787781) | Los Angeles, California, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
 | TikTok | [Travel Partnerships Intern (TikTok Local Services) - 2027 Start](https://lifeattiktok.com/search/7678596145308748085) | Seattle, Washington, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
 | Match Group | [Product Marketing Intern](https://jobs.lever.co/matchgroup/c44982cb-4339-48ba-a097-e42fd793e724) | Los Angeles, California (hybrid) |  | 2026-11-06 |  |
 | Match Group | [Social Marketing Intern](https://jobs.lever.co/matchgroup/d4f57475-3ea3-4560-924b-5a5507d4f002) | Los Angeles, California (hybrid) |  | 2026-11-06 |  |
@@ -753,6 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Rise8 | [SkillBridge Intern - Growth](https://job-boards.greenhouse.io/rise8/jobs/4723566007) | Remote |  | 2026-11-04 | US citizens/persons only |
 | ALKU - Apply Today | [Sales Internship Program](https://job-boards.greenhouse.io/alkujobs/jobs/6674219) | Amherst, MA |  | 2026-11-04 | no visa sponsorship |
 | ALKU - Apply Today | [Sales Internship Program](https://job-boards.greenhouse.io/alkujobs/jobs/6674246) | Charlotte, NC |  | 2026-11-04 | no visa sponsorship |
-| ALKU - Apply Today | [Sales Internship Program](https://job-boards.greenhouse.io/alkujobs/jobs/6674268) | Franklin, TN |  | 2026-11-04 | no visa sponsorship |
-| ALKU - Apply Today | [Sales Internship Program](https://job-boards.greenhouse.io/alkujobs/jobs/6674288) | Herndon, VA |  | 2026-11-04 | no visa sponsorship |
-| ALKU - Apply Today | [Sales Internship Program](https://job-boards.greenhouse.io/alkujobs/jobs/6674332) | Durham, NH |  | 2026-11-04 | no visa sponsorship |

@@ -1,6 +1,6 @@
 # Internships and co-ops: Design and creative
 
-179 open, newest first (by the date the scraper first saw them), updated 2026-12-25.
+178 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -22,7 +22,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bosch | [Video Production Intern - Summer 2027 - Diablo Tools](https://jobs.smartrecruiters.com/BoschGroup/744000167960469-video-production-intern-summer-2027-diablo-tools) · Summer 2027 | Atlanta, GA, us |  | 2026-12-19 |  |
 | Forward | [UI Engineer Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) | Santa Clara | $40/hour | 2026-12-19 |  |
 | M Booth | [Summer 2027 Intern, Creative](https://job-boards.greenhouse.io/mbooth/jobs/8987757002) · Summer 2027 | New York, NY | $20/hour | 2026-12-19 |  |
-| BOS Innovations | [Graphic Design Intern (Part-time)](https://apply.workable.com/j/34D999B8B3) | Lexington, Kentucky, United States |  | 2026-12-19 |  |
 | Siemens | [Strategic Student Program: User Experience Intern (LCS, Summer 2027)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/527306) · Summer 2027 | Mason, Ohio, United States of America | $18 to $50/hour | 2026-12-18 | FY2026 H-1B LCAs (68), no visa sponsorship |
 | Wpromote | [Experiential Design Intern](https://jobs.lever.co/wpromote/2d73718e-cd82-46f7-b2c0-a295880542b7) | New York City, New York | $20 to $25/hour | 2026-12-18 |  |
 | Netflix | [Video Algorithms & Media Systems Intern, Spring/Summer 2027](https://explore.jobs.netflix.net/careers/job/790320138886) · Summer 2027 | Los Gatos, California, United States of America | $40 to $110/hour | 2026-12-18 |  |
