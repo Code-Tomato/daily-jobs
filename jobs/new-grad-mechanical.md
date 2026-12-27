@@ -1,17 +1,20 @@
 # New grad and entry level: Mechanical, aerospace and manufacturing
 
-1,663 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,666 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| National Vision | [Entry Level Manufacturing Associate - Night Shift - Sun-Tues](https://jobs.smartrecruiters.com/NationalVision1/744000169035589-entry-level-manufacturing-associate-night-shift-sun-tues) | Lawrenceville, GA, us |  | 2026-12-27 |  |
+| National Vision | [Entry Level Manufacturing Associate - Night Shift - Wed-Fri](https://jobs.smartrecruiters.com/NationalVision1/744000169035549-entry-level-manufacturing-associate-night-shift-wed-fri) | Lawrenceville, GA, us |  | 2026-12-27 |  |
+| Varda | [Mission Operations and Autonomy Engineer, Spacecraft Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8243572003?gh_jid=8243572003) | El Segundo, California, United States | $109,148 to $152,749 | 2026-12-27 | US citizens/persons only |
+| Varda | [Systems Flight Safety Engineer, Spacecraft Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8243566003?gh_jid=8243566003) | El Segundo, California, United States | $105,000 to $152,749 | 2026-12-27 | US citizens/persons only |
+| Moore Home Services | [Entry Level - HVAC Sales Design Technician](https://job-boards.greenhouse.io/moorehomeservices/jobs/5493623008) | Santa Rosa, CA | $120,000 to $300,000 | 2026-12-27 |  |
 | Autoliv Group | [Launch Quality Technician](https://careerunitedstates.autoliv.com/jobs/8701210-launch-quality-technician) | Ogden, United States |  | 2026-12-26 |  |
 | Hobaica Services | [Comfort Advisor](https://job-boards.greenhouse.io/hobaica/jobs/5520165008) | Phoenix, AZ | $25/hour | 2026-12-25 |  |
 | Hobaica Services | [HVAC Install Trainee](https://job-boards.greenhouse.io/hobaica/jobs/5520161008) | Phoenix, AZ | $50,000 to $80,000 | 2026-12-25 |  |
 | Shield AI | [Engineer I, Flight Test - New Grad - 6219](https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6) | San Diego, CA, US |  | 2026-12-25 | defense-linked, FY2026 H-1B LCAs (2) |
-| Varda | [Space Mission Operations and Autonomy Engineer, Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8242979003?gh_jid=8242979003) | El Segundo, California, United States | $109,148 to $152,749 | 2026-12-25 | US citizens/persons only |
-| Varda | [Space Systems Flight Safety Engineer, Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8242981003?gh_jid=8242981003) | El Segundo, California, United States | $105,000 to $152,749 | 2026-12-25 | US citizens/persons only |
 | Voyager Technologies, Inc. | [Systems Engineer](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4549152009) | Littleton, CO | $105,000 to $135,000 | 2026-12-25 | US citizens/persons only |
 | Carvana | [Entry-Level Automotive Detailer / Lot Attendant](https://www.carvana.com/careers/apply?gh_jid=8510185) | Sacramento, CA | $19/hour | 2026-12-25 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | Carvana | [Entry-Level Automotive Parts Associate 2nd Shift](https://www.carvana.com/careers/apply?gh_jid=8499678) | Tracy, CA | $19/hour | 2026-12-25 | FY2026 H-1B LCAs (28), no visa sponsorship |
@@ -753,6 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633445) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
 | Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633448) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
 | Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633449) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
-| Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633451) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
-| Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633453) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
-| Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633459) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |

@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Other
 
-512 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
+512 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -330,8 +330,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Center for Strategic and International Studies, Inc. | [Spring Intern, Japan Chair](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4464393009) · Spring | Washington, D.C. | $18.40 to $20.40/hour | 2026-11-04 | FY2026 H-1B LCAs (8) |
 | Red Wing Shoe Company | [St. James Hotel - Event Captain Full-time](https://jobs.smartrecruiters.com/RedWingShoeCompany/744000158136027-st-james-hotel-event-captain-full-time-) | Red Wing, MN, us |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | AbbVie | [2027 PDS&T Cell Line Development Co-Op (June - Dec)](https://jobs.smartrecruiters.com/AbbVie/3743990016416086-2027-pds-t-cell-line-development-co-op-june-dec-) | Worcester, MA, us |  | 2026-11-04 | FY2026 H-1B LCAs (178) |
-| BAYADA Home Health Care | [Speech Language Pathologist](https://jobs.bayada.com/en/jobs?gh_jid=8917764002) | Sewell, NJ 08080 / 39.750528484 / -75.097555943 | $60 to $68/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Speech Language Pathologist](https://jobs.bayada.com/en/jobs?gh_jid=8917708002) | Cherry Hill, NJ 08002 / 39.931296106 / -75.019934276 | $60 to $68/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Speech Language Pathologist](https://jobs.bayada.com/en/jobs?gh_jid=8917764002) | Sewell, NJ 08080 / 39.750528484 / -75.097555943 | $60 to $68/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Industrial Electric Manufacturing | [Field Service Representative - ATL](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4460119009) | Atlanta, Georgia, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Industrial Electric Manufacturing | [Field Service Representative - ATL](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4459757009) | Atlanta, Georgia, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Community Support Professional / Direct Support Professional](https://jobs.bayada.com/en/jobs?gh_jid=8899955002) | Upper Darby, PA 19082 / 39.958100973 / -75.267334197 | $18/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
@@ -434,8 +434,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Natera | [Shipping Specialist - Pleasanton, CA (Day Shift)](https://job-boards.greenhouse.io/natera/jobs/6230422004) | Pleasanton, CA | $17.09 to $21.37/hour | 2026-10-27 | FY2026 H-1B LCAs (71) |
 | Samsara | [(New Grad) Account Development Representative II - Atlanta](https://www.samsara.com/company/careers/roles/8325055?gh_jid=8325055) | Atlanta, Georgia, United States (hybrid) | $54,621 to $73,440 | 2026-10-27 | FY2026 H-1B LCAs (66) |
 | Samsara | [(New Grad) Account Development Representative II - Atlanta](https://www.samsara.com/company/careers/roles/8325360?gh_jid=8325360) | Atlanta, Georgia, United States (hybrid) | $54,621 to $73,440 | 2026-10-27 | FY2026 H-1B LCAs (66) |
-| Samsara | [(New Grad) Account Development Representative II - Phoenix](https://www.samsara.com/company/careers/roles/8325054?gh_jid=8325054) | Phoenix, Arizona, United States (hybrid) | $54,621 to $73,400 | 2026-10-27 | FY2026 H-1B LCAs (66) |
 | Samsara | [(New Grad) Account Development Representative II - Phoenix](https://www.samsara.com/company/careers/roles/8325356?gh_jid=8325356) | Phoenix, Arizona, United States (hybrid) | $54,621 to $73,400 | 2026-10-27 | FY2026 H-1B LCAs (66) |
+| Samsara | [(New Grad) Account Development Representative II - Phoenix](https://www.samsara.com/company/careers/roles/8325054?gh_jid=8325054) | Phoenix, Arizona, United States (hybrid) | $54,621 to $73,400 | 2026-10-27 | FY2026 H-1B LCAs (66) |
 | Chevron | [Field Specialist](https://careers.chevron.com/job/carlsbad/field-specialist/38138/102254955280) | Carlsbad, New Mexico |  | 2026-10-22 | FY2026 H-1B LCAs (12) |
 | Accenture | [Field Services Support Practitioner 6496751](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/TX---Houston/Field-Services-Support-Practitioner-6496751_14746210) | TX - Houston | $25 to $30/hour | 2026-10-22 | FY2026 H-1B LCAs (1,991) |
 | Accenture | [Field Services Support Practitioner 6496709](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/San-Diego-12680-High-Bluff-Dr-Corp/Field-Services-Support-Practitioner-6496709_14746171-1) | San Diego, 12680 High Bluff Dr, Corp | $25 to $30/hour | 2026-10-22 | FY2026 H-1B LCAs (1,991) |

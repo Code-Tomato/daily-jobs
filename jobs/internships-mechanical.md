@@ -1,6 +1,6 @@
 # Internships and co-ops: Mechanical, aerospace and manufacturing
 
-1,027 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,025 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -100,7 +100,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Castelion Corporation | [Mechanical Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/castelioncorporation/jobs/4468205009) · Summer 2027 | Allen, TX |  | 2026-12-16 | defense-linked, US citizens/persons only |
 | Resurgent Industries | [Mechanical Engineer (Entry-Level / Intern)](https://jobs.ashbyhq.com/resurgent-industries/d3abeaad-7864-4f76-bc39-fc5a6f5fe63b) | Austin (remote) |  | 2026-12-16 | defense-linked |
 | Shield AI | [Summer 2027 - Advanced Manufacturing Engineering Intern](https://jobs.ashbyhq.com/shield/043c739e-ff80-4faa-b2be-5d1e96768dfa) · Summer 2027 | Dallas, TX, US |  | 2026-12-16 | defense-linked, FY2026 H-1B LCAs (2) |
-| Astera Labs Early Career - North America 2027 | [Mechanical Solutions Architect Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4746898005) | Seattle, WA | $35 to $55/hour | 2026-12-16 |  |
 | Johns Hopkins Applied Physics Laboratory | [2027 Internship – Engineer – Advanced Warfare Systems Engineering & Integration](https://careers.jhuapl.edu/careers-home/jobs/60490) | Laurel, Maryland | $22.60 to $47.95/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | Johns Hopkins Applied Physics Laboratory | [2027 Internship - Guidance, Navigation, and Control Systems Engineer](https://careers.jhuapl.edu/careers-home/jobs/59880) | Laurel, Maryland | $22.60 to $47.95/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | DLR Group | [Mechanical Engineering Intern / Summer 2027](https://job-boards.greenhouse.io/dlrgroup/jobs/5441863008) · Summer 2027 | Dallas, Texas, United States; Houston, Texas, United States |  | 2026-12-16 | FY2026 H-1B LCAs (12), no visa sponsorship |
@@ -591,7 +590,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | VPT Inc | [Mechanical Engineer Intern](https://vptpower.bamboohr.com/careers/163) · Summer 2027 | Blacksburg, Virginia, United States | $18 to $30/hour | 2026-11-04 | US citizens/persons only |
 | CRABI Robotics | [Field GNC Intern/Co op (Winter 2026 - 27)](https://jobs.gem.com/crabi-robotics-com/am9icG9zdDrNNj2VVy20luN5bRqW_d3D) · Winter 2026 | 1 Cabot Rd, Medford |  | 2026-11-04 | FY2026 H-1B LCAs (1), US citizens/persons only |
 | CesiumAstro | [Summer 2027 - Systems Engineering Internship](https://jobs.lever.co/CesiumAstro/ecb287e0-376b-49fd-baef-fe08c0c0234c) · Summer 2027 | El Segundo, CA |  | 2026-11-04 | FY2026 H-1B LCAs (2), US citizens/persons only |
-| Xcimer Energy | [Summer 2027 Internship - Controls Systems Engineering](https://jobs.lever.co/xcimer/4b031cd4-5f45-4d53-9332-dd23bc349480) · Summer 2027 | Denver, CO |  | 2026-11-04 | US citizens/persons only |
 | SharkNinja | [Mechanical Engineering Co-op Spring Opportunities (Jan-Jun 2027)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713783006) · Spring | Needham, MA, United States |  | 2026-11-04 |  |
 | SharkNinja | [Mechanical Engineering Intern Summer Opportunities (May-Aug 2027)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713812006) · Summer | Needham, MA, United States |  | 2026-11-04 |  |
 | SharkNinja | [Product Design Engineering Co-op Spring Opportunities (Jan-Jun 2027)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713800006) · Spring | Needham, MA, United States |  | 2026-11-04 |  |
@@ -756,3 +754,5 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Lennox | [HVAC Service Apprentice](https://globalcareers-lennox.icims.com/jobs/55700/hvac-service-apprentice/job) | Providence, RI | $35,000 to $45,000 | 2026-10-21 |  |
 | Fluor | [Spring Co-op/Intern HVAC](https://careers.fluor.com/careers/job/1099556431816) · Spring | Greenville, US-SC, United States | $48,000 to $83,000 | 2026-10-21 |  |
 | Fluor | [Engineering Technician I- Nuclear Engineering Internship](https://careers.fluor.com/careers/job/1099556116838) | Houston, US-TX, United States | $43,000 to $66,000 | 2026-10-21 |  |
+| UPS | [2027 Buildings and Systems Engineering Summer Intern](https://www.jobs-ups.com/us/en/job/R26030715) · Summer | ATLANTA, Georgia, United States of America |  | 2026-10-21 |  |
+| UPS | [Summer 2027 Industrial Engineering Co-Op](https://www.jobs-ups.com/us/en/job/R26030116) · Summer 2027 | LOUISVILLE, Kentucky, United States of America |  | 2026-10-21 |  |

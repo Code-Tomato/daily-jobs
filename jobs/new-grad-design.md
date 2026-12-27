@@ -1,11 +1,12 @@
 # New grad and entry level: Design and creative
 
-183 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
+183 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Vesta Home | [Junior Interior Designer](https://apply.workable.com/j/385050E2C0) | San Francisco, California, United States | $70,000 | 2026-12-27 |  |
 | iGaming Idol | [Junior Conference Producer](https://igamingidol.bamboohr.com/careers/108) | Remote |  | 2026-12-23 |  |
 | LPA, Inc. | [Entry Level Architecture Designer](https://jobs.ashbyhq.com/lpadesignstudios/2f62f49d-ee73-4762-9035-8187f11e39a0) | San Jose, CA |  | 2026-12-23 |  |
 | LPA, Inc. | [Entry Level Architecture Designer](https://jobs.ashbyhq.com/lpadesignstudios/082f71b3-0533-4538-8d49-baa3b2b42514) | San Diego, CA |  | 2026-12-23 |  |
@@ -175,7 +176,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Garmin | [Product Designer 1](https://careers.garmin.com/careers-home/jobs/19863) | Olathe, Kansas |  | 2026-10-28 |  |
 | TikTok | [User Researcher](https://lifeattiktok.com/search/7699070278786058549) | San Jose, California, United States of America |  | 2026-10-24 | FY2026 H-1B LCAs (409) |
 | RSM US | [UX Design Manager](https://rsm.wd1.myworkdayjobs.com/RSMCareers/job/Chicago/UX-Design-Manager_JR122014) | Chicago | $126,500 to $223,900 | 2026-10-22 | FY2026 H-1B LCAs (61), no visa sponsorship |
-| Electronic Arts | [Experience Designer - Madden Core](https://jobs.ea.com/en_US/careers/JobDetail/Experience-Designer-I/216492) | Orlando, United States of America |  | 2026-10-22 | FY2026 H-1B LCAs (129) |
 | Paramount | [Digital Producer, WJZ](https://careers.paramount.com/job/Baltimore-Digital-Producer%2C-WJZ-MD-21211/1386247100/) | Baltimore, MD, US | $35/hour | 2026-10-20 |  |
 | Cook Children's | [Registered Polysomnographic Tech (RPSGT)](https://cookchildrens.wd1.myworkdayjobs.com/Cook_Childrens_Careers/job/Fort-Worth-TX/Polysomnographic-Tech--RPSGT-_JR-119823) | Fort Worth, TX |  | 2026-10-20 |  |
 | Cook Children's | [Registered Polysomnographic Tech (RPSGT)](https://cookchildrens.wd1.myworkdayjobs.com/Cook_Childrens_Careers/job/Fort-Worth-TX/Polysomnographic-Tech--RPSGT-_JR-112297) | Fort Worth, TX |  | 2026-10-20 |  |

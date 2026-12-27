@@ -1,11 +1,15 @@
 # Internships and co-ops: Sales, marketing and communications
 
-990 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+994 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| CLEAR - Corporate | [Brand Protection & Security Intelligence Intern](https://job-boards.greenhouse.io/clear/jobs/8506274) | New York, New York, United States |  | 2026-12-27 |  |
+| CLEAR - Corporate | [Channel Partnerships MBA Intern](https://job-boards.greenhouse.io/clear/jobs/8507032) · Spring 2027 | New York, New York, United States |  | 2026-12-27 |  |
+| CLEAR - Corporate | [Content & Creative Intern](https://job-boards.greenhouse.io/clear/jobs/8506272) · Spring 2027 | New York, New York, United States |  | 2026-12-27 |  |
+| CLEAR - Corporate | [Revenue Enablement Intern](https://job-boards.greenhouse.io/clear/jobs/8506270) · Spring 2027 | New York, New York, United States |  | 2026-12-27 |  |
 | Ascension Publishing Group | [Digital Content Intern, App Team](https://apply.workable.com/j/CC94788D29) | United States |  | 2026-12-26 |  |
 | Ascension Publishing Group | [Digital Content Intern, Media Team](https://apply.workable.com/j/7B9DECAEAD) | United States |  | 2026-12-26 |  |
 | Ascension Publishing Group | [Social Media Intern, Communications](https://apply.workable.com/j/8612AB4F87) | United States |  | 2026-12-26 |  |
@@ -752,7 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ALKU | [Sales Internship Program](https://boards.greenhouse.io/alku/jobs/6674287?gh_jid=6674287) | Herndon, VA |  | 2026-11-04 | no visa sponsorship |
 | ALKU | [Sales Internship Program](https://boards.greenhouse.io/alku/jobs/6674267?gh_jid=6674267) | Franklin, TN |  | 2026-11-04 | no visa sponsorship |
 | MBJ Network | [Video Editor - Intern](https://jobs.smartrecruiters.com/MBJNetwork/744000063662017-video-editor-intern) | Lombard, IL, us |  | 2026-11-04 |  |
-| Maddox Industrial Transformer | [Sales Internship (6 Months)](https://job-boards.greenhouse.io/maddoxindustrialtransformer/jobs/4731268007) | Greer, SC | $17 to $19/hour | 2026-11-04 |  |
-| Rise8 | [SkillBridge Intern - Growth](https://job-boards.greenhouse.io/rise8/jobs/4723566007) | Remote |  | 2026-11-04 | US citizens/persons only |
-| ALKU - Apply Today | [Sales Internship Program](https://job-boards.greenhouse.io/alkujobs/jobs/6674219) | Amherst, MA |  | 2026-11-04 | no visa sponsorship |
-| ALKU - Apply Today | [Sales Internship Program](https://job-boards.greenhouse.io/alkujobs/jobs/6674246) | Charlotte, NC |  | 2026-11-04 | no visa sponsorship |

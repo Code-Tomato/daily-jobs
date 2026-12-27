@@ -1,11 +1,14 @@
 # New grad and entry level: Sales, marketing and communications
 
-3,051 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,052 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/03cb0ce4-b15f-4fb5-9008-21d6b140993d) | Huron, South Dakota (remote) |  | 2026-12-27 |  |
+| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/dee8ffa6-2a37-41ba-8ce8-3fc6085b142d) | Owensboro, Kentucky (remote) |  | 2026-12-27 |  |
+| True Talent Solutions Partners | [Sales Development Representative](https://jobs.ashbyhq.com/true-talent-solutions-partners/9430b79b-ea94-4b5c-a2d3-b77ce95345e5) | San Francisco | $100,000 | 2026-12-27 |  |
 | AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/7bdacfc1-6ac3-4240-9210-0f702ceb6516) | Farmington Hills, Michigan (remote) |  | 2026-12-26 |  |
 | AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/ec46e57f-bc22-469e-b062-35e44f734b50) | North Bennington, Vermont (remote) |  | 2026-12-26 |  |
 | City of New York | [Data Support Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624161-data-support-specialist) | New York City, NY, us |  | 2026-12-25 |  |
@@ -679,7 +682,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Walters Gilbreath, PLLC | [Litigation Support Specialist/Paralegal](https://walters-gilbreath-pllc.breezy.hr/p/d9d7a0febb70-litigation-support-specialist-paralegal) | Dallas, TX |  | 2026-12-19 |  |
 | Windfall | [Sales Development Representative - Commercial Team](https://jobs.lever.co/windfalldata/f6581f84-6a1e-4f65-9d60-a932dd59f54e) | San Francisco |  | 2026-12-19 |  |
 | Zachry Group | [Expeditor II](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16938) | Roxboro, NC, United States |  | 2026-12-19 |  |
-| NetApp | [Inside Sales Representative](https://netapp.eightfold.ai/careers/job/46188814) | RTP, North Carolina, USA Office (NOCAROLINA) |  | 2026-12-19 | FY2026 H-1B LCAs (164) |
+| NetApp | [Inside Sales Representative](https://netapp.eightfold.ai/careers/job/46188814) | RTP, North Carolina, USA Office (NOCAROLINA) | $80,000 to $95,000 | 2026-12-19 | FY2026 H-1B LCAs (164) |
 | Ora | [Inside Sales Representative](https://job-boards.greenhouse.io/ora/jobs/4070967006) | Remote - US |  | 2026-12-19 |  |
 | AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/2984026d-cbbc-48e6-91cf-a63db9e359a6) | Glasgow, Delaware (remote) |  | 2026-12-18 |  |
 | AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/3ee1bf84-152b-42c5-ae54-558ed4d4b01b) | Alamogordo, New Mexico (remote) |  | 2026-12-18 |  |
@@ -688,8 +691,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | GREEN Charter Schools | [Anticipated Student Support Specialist](https://scgreencharter.bamboohr.com/careers/608) | Spartanburg, South Carolina, United States |  | 2026-12-18 |  |
 | GREEN Charter Schools | [Anticipated Student Support Specialist](https://scgreencharter.bamboohr.com/careers/609) | Greenville, South Carolina, United States |  | 2026-12-18 |  |
 | HoYoverse | [Brand Marketing Specialist - Genshin Impact (Entry-level)](https://jobs.ashbyhq.com/hoyoverse/d4ff4114-aeab-4ce0-859a-ed98cf58ad0a) | Los Angeles | $72,500 to $75,000 | 2026-12-18 |  |
-| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/8c43e2e8-8c3c-4af1-8cbc-4d80aaa08fe3) | Moscow, Idaho (remote) |  | 2026-12-18 |  |
-| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/ca870ffe-f51b-4e27-a864-a8818885373a) | Gresham, Oregon (remote) |  | 2026-12-18 |  |
 | Blueprint Technologies | [Customer Support Agent - (Portuguese Speaking) (Bench Team)](https://job-boards.greenhouse.io/bpcs/jobs/8498159) | Bellevue, WA (hybrid) | $23 to $25.50/hour | 2026-12-18 |  |
 | Clopay | [Customer Support Representative l](https://clopay.bamboohr.com/careers/578) | Troy, Ohio, United States |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
 | Continental | [Field Sales Trainee - Passenger & Light Truck Tire](https://jobs.smartrecruiters.com/Continental/744000167753209-field-sales-trainee-passenger-light-truck-tire) | Fort Mill, SC, us |  | 2026-12-18 | no visa sponsorship |
@@ -755,4 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | City of New York | [Customer Service Representative](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017477096-customer-service-representative) | Bronx, NY, us |  | 2026-12-16 |  |
 | City of New York | [Customer Service Representative](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017477086-customer-service-representative) | Jamaica, NY, us |  | 2026-12-16 |  |
 | DoorDash | [Sales Development Representative](https://job-boards.greenhouse.io/doordashusa/jobs/8493625) | Atlanta, GA; Austin, TX; Boston, MA; Charleston, SC; Chicago, IL; Colu | $31.30 to $46/hour | 2026-12-16 |  |
-| Seven Starling | [Practice Partnership Manager (Chicago)](https://jobs.lever.co/seven-starling/7dfdbfad-5e6a-40dc-92f8-948fd6c4e4a3) | Chicago, IL | $90,000 | 2026-12-16 |  |

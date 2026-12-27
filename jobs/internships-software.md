@@ -1,6 +1,6 @@
 # Internships and co-ops: Software engineering
 
-1,359 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,356 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -31,7 +31,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Daycos | [Software Engineer Intern](https://daycos.bamboohr.com/careers/32) | Norfolk, Nebraska, United States |  | 2026-12-21 |  |
 | DUIT | [IT Security Subject Matter Expert SkillBridge Internship](https://dstaffing.bamboohr.com/careers/224) | Baltimore, Maryland, United States |  | 2026-12-21 |  |
 | HOLT Group | [Service Intern - College](https://holtgrp.pinpointhq.com/en/postings/51391266-b1fd-4e1a-bada-9daf8c7e9e1a) | Longview, Texas |  | 2026-12-21 |  |
-| Clera | [Product Engineer Intern, Mobile](https://jobs.ashbyhq.com/Clera/75aac028-a5c2-4947-bf89-65da8818b96f) | United States | $4,000 to $8,000/month | 2026-12-20 | no visa sponsorship |
 | Evolv Technologies Inc. | [Front-End Software Engineering Intern (Summer 27')](https://apply.workable.com/j/164E81E772) · Summer 2027 | Waltham, Massachusetts, United States | $20 to $27/hour | 2026-12-20 |  |
 | Uber | [Software Engineering Intern (PhD)](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Uber/job/306243) | San Francisco, CA, United States | $72/hour | 2026-12-19 |  |
 | Ambiq | [MCU Software Security Summer Intern](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009) · Summer | Austin, Texas, United States |  | 2026-12-19 | no visa sponsorship |
@@ -587,7 +586,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Notion | [Software Engineering Intern, iOS (Summer 2027)](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947) · Summer 2027 | New York, New York | $57 to $61/hour | 2026-11-07 |  |
 | Varda | [Site Reliability Internship - Summer 2027](https://job-boards.greenhouse.io/vardaspace/jobs/8198267003?gh_jid=8198267003) · Summer 2027 | El Segundo, California, United States |  | 2026-11-07 | US citizens/persons only |
 | Microsoft | [Research Intern - Research in Software Engineering, ML Systems, Agents](https://apply.careers.microsoft.com/careers/job/1970393557054069) | Redmond, WA, US | $6,810 to $14,610/month | 2026-11-07 | FY2026 H-1B LCAs (6,067) |
-| Electronic Arts | [Business & Technology Efficiency Intern](https://jobs.ea.com/en_US/careers/JobDetail/Business-Technology-Efficiency-Intern/216186) | Austin, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (129) |
 | TikTok | [Agentic AI Decision Platform Software Engineer - Intern (TikTok BRIC) - 2027 Start (PhD)](https://lifeattiktok.com/search/7705012688944810245) | San Jose, California, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
 | Etched | [Infrastructure Engineering & Projects Intern](https://jobs.ashbyhq.com/Etched/1a92048c-60e0-445b-a84e-8f008f1cf47b) | San Jose |  | 2026-11-06 |  |
 | Match Group | [Android Engineer Intern](https://jobs.lever.co/matchgroup/f0e29495-4dd2-4bc5-9ceb-31d36f0b5a9d) | Los Angeles, California (hybrid) |  | 2026-11-06 |  |
@@ -756,3 +754,5 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Domino | [Forward Deployed Engineer, Intern - Campus Recruiting 2027](https://job-boards.greenhouse.io/dominodatalab/jobs/7992534) · Spring 2028 | New York City, New York | $50 to $55/hour | 2026-11-04 |  |
 | Domino | [Software Engineer, Intern - Campus Recruiting 2027](https://job-boards.greenhouse.io/dominodatalab/jobs/7992560) · Spring 2028 | New York City, New York | $50 to $55/hour | 2026-11-04 |  |
 | Syska Hennessy Group | [Software Developer (Innovation) Summer Intern](https://job-boards.greenhouse.io/syskahennessy/jobs/8177938) · Summer | New York, NY | $25 to $28/hour | 2026-11-04 |  |
+| Fab2 | [Automation Software Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/602d73a8-d190-4fc1-97e9-99b7f5fa7475) · Summer | Austin | $114,000 to $131,000 | 2026-11-04 |  |
+| Fab2 | [Embedded Software Engineering Intern - Summer](https://jobs.ashbyhq.com/Fab2/15020e6e-be1c-4455-95a3-aa798474cec4) · Summer | San Francisco Office | $114,000 to $131,000 | 2026-11-04 |  |

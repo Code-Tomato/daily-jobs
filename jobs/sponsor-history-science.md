@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Science and research
 
-324 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
+324 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 

@@ -1,6 +1,6 @@
 # Internships and co-ops: Civil, construction and environmental
 
-636 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
+635 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -8,7 +8,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 |---|---|---|---|---|---|
 | City of New York | [Bureau of Bridges - Civil Engineer Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624076-bureau-of-bridges-civil-engineer-intern) | New York City, NY, us |  | 2026-12-25 |  |
 | Stanley Consultants | [Student Intern 2027 - Construction Services](https://jobs.lever.co/stanleygroup/2c993a2d-cf32-45a2-acdd-c271f488846b) | Chicago, IL |  | 2026-12-24 | FY2026 H-1B LCAs (3) |
-| Trilon Group | [Civil Engineering Intern](https://trilongroup.pinpointhq.com/en/postings/d41a9523-8d8c-42f8-a2d4-779475b17602) | Cape may, New Jersey |  | 2026-12-24 |  |
 | EV Construction | [Construction Management Internship](https://evconstruction.bamboohr.com/careers/25) | Holland, Michigan, United States |  | 2026-12-23 |  |
 | BGE, Inc | [HOUSTON - Structural Engineering - Transportation, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5517373008) | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 |  | 2026-12-22 |  |
 | BGE, Inc | [KATY - Structural Engineering - Transportation, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5517440008) | 23501 Cinco Ranch Blvd., Suite A-250, Katy, Texas 77494 |  | 2026-12-22 |  |

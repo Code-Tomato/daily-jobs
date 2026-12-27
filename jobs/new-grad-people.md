@@ -1,11 +1,15 @@
 # New grad and entry level: HR, legal and policy
 
-631 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
+632 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/54db2c5e-b788-4275-814e-b3a2b300af63) | Dodge City, Kansas (remote) |  | 2026-12-27 |  |
+| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/e4034569-241b-4f0b-acbb-cdd334668275) | Brookings, South Dakota (remote) |  | 2026-12-27 |  |
+| Law Offices of Sabrina Li | [Immigration Law Clerk](https://apply.workable.com/j/097B1A4553) | Dallas, Texas, United States |  | 2026-12-27 |  |
+| Law Offices of Sabrina Li | [Immigration Law Clerk (Mandarin & English)](https://apply.workable.com/j/3DE1746EF5) | San Jose, California, United States |  | 2026-12-27 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/20d4ba73-42e9-4cdd-bb89-77d08da21113) | Lansing, Michigan (remote) |  | 2026-12-26 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/692eb29d-cd13-44e2-8b02-3981da1de58b) | Brattleboro, Vermont (remote) |  | 2026-12-26 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/58e96d4d-b3b3-4a29-81fb-2488ddebea83) | Casper, Wyoming (remote) |  | 2026-12-25 |  |
@@ -121,8 +125,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Extant Aerospace | [Management Development Program Candidate](https://extantaero.bamboohr.com/careers/92) | Melbourne, Florida, United States |  | 2026-12-19 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/b52448aa-9afa-4eca-ba86-439bb9ed8a33) | Farmington, New Mexico (remote) |  | 2026-12-18 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/e6885bac-ba18-49c9-a109-b2b15966cbb4) | Dover, Delaware (remote) |  | 2026-12-18 |  |
-| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/5bda7c71-b3b8-43ab-8595-6fd6f6edd305) | Post Falls, Idaho (remote) |  | 2026-12-18 |  |
-| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/d65ab1a8-862d-4070-af75-e1c1a39bc176) | Bixby, Oklahoma (remote) |  | 2026-12-18 |  |
 | Honda | [Environmental Compliance & Sustainability Specialist](https://careers.honda.com/us/en/job/13477) | Marysville, Ohio, United States |  | 2026-12-18 |  |
 | Surge Staffing | [Talent Advisor](https://surge.breezy.hr/p/cd9169fdc8d7-talent-advisor) | West Lafayette, IN |  | 2026-12-18 |  |
 | WM (Waste Management) | [Heavy Equipment Operator Benefits Day 1, Stable Hours, 401K Match](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2354076) | Oklahoma City, OK, United States | $23/hour | 2026-12-18 |  |
@@ -142,7 +144,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Unifin, Inc | [Compliance Correspondence Specialist](https://unifin-inc.breezy.hr/p/ab2bd1e5dc11-compliance-correspondence-specialist) | Niles, IL |  | 2026-12-17 |  |
 | WM (Waste Management) | [CDL Truck Driver - Roll Off - Benefits day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356397) | Winston Salem, NC, United States | $25/hour | 2026-12-17 |  |
 | Equus | [Bilingual (Spanish) Talent Engagement Specialist/Intake/Reception](https://jobs.smartrecruiters.com/Equus/744000167271299-bilingual-spanish-talent-engagement-specialist-intake-reception) | Chicago, IL, us | $18 to $24/hour | 2026-12-16 |  |
-| Law Offices of Sabrina Li | [Immigration Law Clerk (Mandarin & English)](https://apply.workable.com/j/F8A9C3A1E5) | San Jose, California, United States |  | 2026-12-16 |  |
 | Mechanical Licensing Collective | [Talent Specialist](https://job-boards.greenhouse.io/mechanicallicensingcollective/jobs/8235007003) | Nashville, Tennessee, United States |  | 2026-12-16 |  |
 | WM (Waste Management) | [CDL Driver - Roll off - Benefits day ONE!](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357001) | Ladson, SC, United States | $24/hour | 2026-12-16 |  |
 | WM (Waste Management) | [Heavy Equipment Operator Benefits Day 1, Stable Hours, 401K Match](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357023) | Temple, TX, United States | $22/hour | 2026-12-16 |  |
@@ -584,8 +585,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | WM (Waste Management) | [CDL Driver $2500 Sign on Bonus - Benefits Day One](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355407) | Greencastle, PA, United States |  | 2026-10-30 |  |
 | Republic Services | [Compliance and Reporting Specialist (California Remote)](https://jobs.republicservices.com/us/en/job/R-187378) | Anaheim, California, United States of America (remote) | $20.35 to $28/hour | 2026-10-29 | FY2026 H-1B LCAs (17) |
 | SpaceX | [Technical Recruiter, IT](https://boards.greenhouse.io/spacex/jobs/8922622002?gh_jid=8922622002) | Bastrop, TX |  | 2026-10-29 | US citizens/persons only |
-| SpaceX | [Talent Sourcer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8907678002?gh_jid=8907678002) | Bastrop, TX |  | 2026-10-23 | US citizens/persons only |
 | SpaceX | [Talent Sourcer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8907749002?gh_jid=8907749002) | Redmond, WA | $95,000 to $140,000 | 2026-10-23 | US citizens/persons only |
+| SpaceX | [Talent Sourcer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8907678002?gh_jid=8907678002) | Bastrop, TX |  | 2026-10-23 | US citizens/persons only |
 | Applied Medical | [Compliance Documentation Engineer I/II](https://careers.appliedmedical.com/careers-home/jobs/15312) | Rancho Santa Margarita, California | $7 to $9/hour | 2026-10-22 |  |
 | Datadog | [Manager, Business Recruiting - GTM](https://careers.datadoghq.com/detail/8306557/?gh_jid=8306557) | Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, | $143,000 to $190,000 | 2026-10-22 | FY2026 H-1B LCAs (75) |
 | Hyundai Motor America | [Corporate Counsel](https://careers-americas.hyundai.com/hatci/job/superior-township-Corporate-Counsel-MI-48198/1441877300/) | superior township, MI, US |  | 2026-10-21 |  |
@@ -627,8 +628,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [Benefits Partner Graduate (Performance and Incentives) - 2027 Start](https://lifeattiktok.com/search/7668660364829460789) | Los Angeles, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | Micron | [University Recruiter (Contract Role)](https://micron.wd1.myworkdayjobs.com/External/job/Syracuse-NY---Downtown-Office/University-Recruiter--Contract-Role-_JR114652) | Syracuse, NY - Downtown Office | $71,000 to $121,000 | 2026-10-19 |  |
 | Micron | [University Recruiter (Contract Role)](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/University-Recruiter--Contract-Role-_JR114651) | Boise, ID - Main Site |  | 2026-10-19 |  |
-| SpaceX | [Technical Recruiter, SG&A](https://boards.greenhouse.io/spacex/jobs/8880126002?gh_jid=8880126002) | Hawthorne, CA | $85,000 to $135,000 | 2026-10-19 | US citizens/persons only |
 | SpaceX | [Technical Recruiter, SG&A](https://boards.greenhouse.io/spacex/jobs/8883358002?gh_jid=8883358002) | Bastrop, TX |  | 2026-10-19 | US citizens/persons only |
+| SpaceX | [Technical Recruiter, SG&A](https://boards.greenhouse.io/spacex/jobs/8880126002?gh_jid=8880126002) | Hawthorne, CA | $85,000 to $135,000 | 2026-10-19 | US citizens/persons only |
 | SpaceX | [Recruiting Specialist](https://boards.greenhouse.io/spacex/jobs/8796069002?gh_jid=8796069002) | Starbase, TX |  | 2026-10-19 | US citizens/persons only |
 | SpaceX | [HR Generalist](https://boards.greenhouse.io/spacex/jobs/8788674002?gh_jid=8788674002) | Redmond, WA (hybrid) | $80,500 to $95,000 | 2026-10-19 | US citizens/persons only |
 | Texas Instruments | [Human Resources Development Program](https://careers.ti.com/en/sites/CX_1/job/25017704) | United States |  | 2026-10-19 | FY2026 H-1B LCAs (165), no visa sponsorship |

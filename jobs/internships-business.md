@@ -1,11 +1,14 @@
 # Internships and co-ops: Business, consulting and operations
 
-2,091 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+2,094 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| CLEAR - Corporate | [Marketing Project Coordinator Intern](https://job-boards.greenhouse.io/clear/jobs/8506276) · Spring 2027 | New York, New York, United States |  | 2026-12-27 |  |
+| CLEAR - Corporate | [Revenue Operations Intern](https://job-boards.greenhouse.io/clear/jobs/8507392) · Spring 2027 | New York, New York, United States |  | 2026-12-27 |  |
+| CLEAR - Corporate | [Strategic Operations Intern](https://job-boards.greenhouse.io/clear/jobs/8506278) · Spring 2027 | New York, New York, United States |  | 2026-12-27 |  |
 | Clera | [Founder Associate Intern](https://jobs.ashbyhq.com/Clera/31c994f1-1661-4147-a742-8b78ee0aeaad) | San Francisco |  | 2026-12-25 | visa sponsorship possible |
 | Picket Fence Foundation | [Intern Application - Cultivators Work Skills Internship (Paid, $15/hour)](https://picketfence.bamboohr.com/careers/28) | Chillicothe, Illinois, United States | $15/hour | 2026-12-25 |  |
 | The Wonderful Company | [Wonderful CSR Internship, Strategy](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168919069-wonderful-csr-internship-strategy) | Los Angeles, CA, us | $19/hour | 2026-12-25 |  |
@@ -753,6 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Micron | [Intern - Corporate Development](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Corporate-Development_JR115817) · Fall 2027 | Boise, ID - Main Site | $46.51 to $55.82/hour | 2026-11-07 |  |
 | Toebe Construction | [2027 Equipment and Logistics Internship](https://toebeconstruction.bamboohr.com/careers/46) | Wixom, Michigan, United States |  | 2026-11-07 |  |
 | City and County of San Francisco | [San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5380 Planning Intern (Leve](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016714676-san-francisco-municipal-transportation-agency-student-intern-program-summer-2027-5380-planning-intern-level-1-) · Summer 2027 | San Francisco, CA, us | $37.95/hour | 2026-11-07 | FY2026 H-1B LCAs (7) |
-| City and County of San Francisco | [San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Planning Intern (Leve](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016714356-san-francisco-municipal-transportation-agency-student-intern-program-summer-2027-5381-planning-intern-level-2-) · Summer 2027 | San Francisco, CA, us | $40.77/hour | 2026-11-07 | FY2026 H-1B LCAs (7) |
-| Zoox | [Process Improvement Intern [Summer 2027]](https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852) · Summer 2027 | Foster City, CA |  | 2026-11-07 |  |
-| Zoox | [Safety Reporting Intern [Summer 2027]](https://jobs.lever.co/zoox/614f35d6-a415-4f44-be38-cb38877df1db) · Summer 2027 | Foster City, CA |  | 2026-11-07 |  |

@@ -1,11 +1,17 @@
 # New grad and entry level: Science and research
 
-778 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+784 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Adams Clinical | [Clinical Research Coordinator](https://job-boards.greenhouse.io/adamsclinical/jobs/4567778009) | Boston, MA | $27 to $37/hour | 2026-12-27 |  |
+| Adams Clinical | [Clinical Research Coordinator](https://job-boards.greenhouse.io/adamsclinical/jobs/4567794009) | Watertown, MA | $27 to $37/hour | 2026-12-27 |  |
+| Rady Children's Health San Diego | [Catheterization Lab Radiology Technician - Catheterization](https://jobs.rchsd.org/job/san-diego/catheterization-lab-radiology-technician-catheterization/1717/105090730512) | San Diego, CA | $56.17 to $88/hour | 2026-12-27 |  |
+| Rady Children's Health San Diego | [Medical Lab Assistant II - Lab - Administration (Casual)](https://jobs.rchsd.org/job/san-diego/medical-lab-assistant-ii-lab-administration-casual/1717/105090733424) | San Diego, CA | $27.31 to $41.56/hour | 2026-12-27 |  |
+| Rady Children's Health San Diego | [Medical Lab Assistant II - Lab - Administration](https://jobs.rchsd.org/job/san-diego/medical-lab-assistant-ii-lab-administration/1717/105090731872) | San Diego, CA | $27.31 to $41.56/hour | 2026-12-27 |  |
+| Rady Children's Health San Diego | [Medical Lab Assistant II - Lab - Administration](https://jobs.rchsd.org/job/san-diego/medical-lab-assistant-ii-lab-administration/1717/105090732608) | San Diego, CA | $27.31 to $41.56/hour | 2026-12-27 |  |
 | Cedars-Sinai | [Clinical Research Associate I, Per Diem – Bilingual English/Hindi Preferred](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22344) | Los Angeles, CA, United States (hybrid) |  | 2026-12-25 |  |
 | MD Anderson | [Medical Laboratory Scientist - Microbiology - Tues - Sat - Nights](https://jobs.mdanderson.org/search/jobdetails/medical-laboratory-scientist---microbiology---tues---sat---nights/d876dea5-f332-4a7f-b957-ed59a3eaeacd) | Houston, Texas, US |  | 2026-12-25 |  |
 | Cedars-Sinai | [Clinical Research Coordinator I - Guerin Children's - Pediatric Neurology - Full-Time, On-Site, Days](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23101) | Los Angeles, CA, United States |  | 2026-12-24 |  |
@@ -750,9 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Scripps Research | [RESEARCH ASSISTANT I - Badran Lab](https://recruiting2.ultipro.com/SCR1003TSRI/JobBoard/98759e7d-7ede-4c0b-ac7b-2c6293c7b522/OpportunityDetail?opportunityId=6911b664-e4b3-4d3c-b82f-ec543a7a1683) | San Diego, CA, USA | $20.67 to $25.06/hour | 2026-10-20 |  |
 | UnitedHealth Group | [Part -Time Clinical Research Coordinator](https://careers.unitedhealthgroup.com/job/mount-kisco/part-time-clinical-research-coordinator/34088/98426067792) | Mount Kisco, New York | $24 to $43/hour | 2026-10-20 |  |
 | Tenet Healthcare | [Registered Nurse (RN) - Interventional Radiology Holding/Cath Lab](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603017452) | West Palm Beach, FL, United States |  | 2026-10-20 |  |
-| Tenet Healthcare | [Biomedical Tech](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603010828) | West Palm Beach, FL, United States |  | 2026-10-20 |  |
-| UTRGV | [Graduate Research Assistant / Marine Ecosystems Institute](https://careers.utrgv.edu/postings/51847) | Rio Grande Valley, Texas |  | 2026-10-20 |  |
-| Tenet Healthcare | [Cath Lab Tech](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2503016693) | Tucson, AZ, United States |  | 2026-10-20 |  |
-| Texas Tech University | [TTU Research Aide](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=917879) | Lubbock, Texas, US | $17.69 to $28.32/hour | 2026-10-20 | FY2026 H-1B LCAs (87) |
-| Christus Health | [Registered Nurse - A3-Cath Lab/Cardiac Rehab/ECHO & EP](https://careers.christushealth.org/opportunity/registered-nurse-a3-cath-lab-cardiac-rehab-echo-ep-366708) | Corpus Christi, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (40) |
-| Cedars-Sinai | [Heart Institute- Research Grant Specialist I S. Cheng Lab](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18541) | Los Angeles, CA, United States |  | 2026-10-20 |  |

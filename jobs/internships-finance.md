@@ -1,6 +1,6 @@
 # Internships and co-ops: Finance, accounting and banking
 
-693 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
+692 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -344,7 +344,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | RBC | [2028 Capital Markets, Global Investment Banking Summer Analyst - San Francisco M&A](https://jobs.rbc.com/ca/en/job/R-0000192008) · Summer | San Francisco, California, United States of America | $110,000 | 2026-11-05 |  |
 | University of Pikeville | [WS - Spring Term - INTERNSHIP – Faith Tax –Income Tax Preparer/Accounting - IWS](https://upike.bamboohr.com/careers/600) · Spring | Pikeville, Kentucky, United States |  | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | University of Pikeville | [WS - Spring Term - INTERNSHIP – Robinette’s Gun & Archery –Accounting Assistant – IWS](https://upike.bamboohr.com/careers/601) · Spring | Pikeville, Kentucky, United States |  | 2026-11-05 | FY2026 H-1B LCAs (1) |
-| Charles River Associates - Private | [Accounting & Tax Co-Op (January - June 2027)](https://job-boards.greenhouse.io/mbarecruitingcra/jobs/8346549) | Boston, MA | $20 to $25/hour | 2026-11-05 |  |
 | Strada Education Foundation | [Strada Education Foundation Internship: Impact Investments Intern](https://jobs.lever.co/stradaeducation/7e9da32d-2d70-4363-932a-bcbaef8c54f3) | Washington, DC | $22.75 to $25/hour | 2026-11-05 |  |
 | TMS Financial | [Tax Intern - Spring 2027](https://tmsfinancial.bamboohr.com/careers/108) · Spring 2027 | Duluth, Minnesota, United States |  | 2026-11-05 |  |
 | Neighbor | [FP&A Intern (Summer 2027)](https://jobs.lever.co/neighbor/7ed377a8-69c3-4882-8b91-10ff6c891c50) · Summer 2027 | Lehi, UT |  | 2026-11-05 |  |

@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: Hardware, chips and embedded
 
-361 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
+361 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Marketech International Corporation USA | [Warehouse Associate – Semiconductor Projects](https://job-boards.greenhouse.io/marketechinternationalcorporationusa/jobs/4569071009) | Surprise, AZ |  | 2026-12-27 | FY2026 H-1B LCAs (26) |
 | AHRC NYC | [DSP Complex Needs - Brooklyn](https://jobs.smartrecruiters.com/AHRCNYC1/744000168894744-dsp-complex-needs-brooklyn) | Brooklyn, New York, us | $22/hour | 2026-12-25 | FY2026 H-1B LCAs (12) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8998734002) | Asheville, NC 28806 / 35.581282476 / -82.610950259 | $18/hour | 2026-12-24 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8998986002) | Williamsport, PA 17701 / 41.25302603 / -77.016057177 |  | 2026-12-24 | FY2026 H-1B LCAs (1) |
@@ -20,8 +21,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Texas Tech University | [Post-Graduate Athletic Intern, Equipment](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=931097) | Lubbock, Texas, US | $15.80/hour | 2026-12-23 | FY2026 H-1B LCAs (87) |
 | Kiewit | [Structural Engineer Intern - Kiewit Power Engineering (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lenexa-Structural-Engineer-Intern-Kiewit-Power-Engineering-%28Summer-2027%29-KS/1423048600/) · Summer 2027 | Lenexa, KS, US |  | 2026-12-22 | FY2026 H-1B LCAs (17) |
 | Avery Dennison | [Test Engineer I](https://jobs.smartrecruiters.com/AveryDennison/744000168306736-test-engineer-i) | Little Rock, AR, us |  | 2026-12-22 | FY2026 H-1B LCAs (16) |
-| BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8996115002) | Bedford, PA 15522 / 39.99754413 / -78.524634104 | $19/hour | 2026-12-22 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8982101002) | Rolla, MO 65401 / 37.940431147 / -91.761949179 | $19/hour | 2026-12-22 | FY2026 H-1B LCAs (1) |
+| BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8996115002) | Bedford, PA 15522 / 39.99754413 / -78.524634104 | $19/hour | 2026-12-22 | FY2026 H-1B LCAs (1) |
 | Baylor Scott & White Health | [Insurance Verification Specialist 1](https://jobs.bswhealth.com/us/en/job/26022774) | Irving, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
 | Symbotic | [Robotics Controls Engineer](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807) | USA Wilmington, MA - HQ | $93,000 to $136,400 | 2026-12-21 | FY2026 H-1B LCAs (63) |
 | Alarm.com | [Device Engineer I](https://job-boards.greenhouse.io/alarmcom/jobs/8967389002) | Tysons, Virginia | $80,000 to $100,000 | 2026-12-19 | FY2026 H-1B LCAs (8) |
@@ -68,7 +69,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BAYADA Home Health Care | [Home Health Visits SOC/Admissions Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8982848002) | Canton, MA 02021 / 42.163450397 / -71.131008431 | $58 to $65/hour | 2026-12-12 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Part-time Special Needs Caregiver (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8982777002) | Blue Springs, MO 64013 / 39.012714 / -94.269583009 | $19/hour | 2026-12-12 | FY2026 H-1B LCAs (1) |
 | Kiewit | [Electrical Field Engineer - Power Construction](https://kiewitcareers.kiewit.com/job/Lenexa-Electrical-Field-Engineer-Power-Construction-KS/1457982100/) | Decatur, IL, US |  | 2026-12-12 | FY2026 H-1B LCAs (17) |
-| Synopsys | [Summer 2027: GPU-Accelerated Design Analysis & Verification Intern](https://synopsys.avature.net/careers/JobDetail/GPU-Accelerated-Design-Analysis-Verification-Intern-20084/20084) · Summer 2027 | Sunnyvale |  | 2026-12-12 | FY2026 H-1B LCAs (200) |
 | BAYADA Home Health Care | [Direct Support Professional / DSP](https://jobs.bayada.com/en/jobs?gh_jid=8980951002) | Winston Salem, NC 27101 / 36.103093209 / -80.227060071 | $16/hour | 2026-12-11 | FY2026 H-1B LCAs (1) |
 | FormFactor | [Semiconductor Engineering Intern](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Farmers-Branch-TX/Semiconductor-Engineering-Intern_JR101609) | Farmers Branch, TX |  | 2026-12-11 | FY2026 H-1B LCAs (16) |
 | Tranter | [Thermal/Fluids Test Engineer Internship/Co-Op](https://tranter.bamboohr.com/careers/275) | Houston, Texas, United States |  | 2026-12-11 | FY2026 H-1B LCAs (1) |

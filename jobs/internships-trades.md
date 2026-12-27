@@ -1,11 +1,12 @@
 # Internships and co-ops: Skilled trades, service and retail
 
-620 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
+620 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Garage Door Doctor | [Garage Door Install Apprentice, Houston TX](https://jobs.ashbyhq.com/garage-door-doctor/7357f90c-644d-4c89-a35a-9da8802b8387) | Houston, TX | $20/hour | 2026-12-27 |  |
 | Ericsson | [Networks CNS Intern](https://jobs.ericsson.com/careers/job/563121777071349) · Summer 2027 | Plano, TX, US |  | 2026-12-24 | FY2026 H-1B LCAs (74), no visa sponsorship |
 | Ericsson | [Networks NPI Intern](https://jobs.ericsson.com/careers/job/563121777071328) | Plano, TX, US |  | 2026-12-24 | FY2026 H-1B LCAs (74) |
 | CSN Collision | [Auto Body Apprentice](https://apply.workable.com/j/31A53D0E30) | American Fork, Utah, United States |  | 2026-12-24 |  |
@@ -25,7 +26,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Loenbro | [Apprentice Electrician](https://job-boards.greenhouse.io/loenbro/jobs/4561855009) | Afton, TX |  | 2026-12-22 | FY2026 H-1B LCAs (4) |
 | Twelve NYC | [Production Intern, Retail Kitting](https://twelvenyc.bamboohr.com/careers/211) · Spring 2027 | Brooklyn, New York, United States | $22/hour | 2026-12-22 |  |
 | WM (Waste Management) | [Residential Driver Apprentice](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356349) | Naples, FL, United States | $20/hour | 2026-12-22 |  |
-| Bell Brothers | [Plumbing Apprentice](https://job-boards.greenhouse.io/bellbros/jobs/5512060008) | Sacramento, CA | $17 to $24/hour | 2026-12-22 |  |
 | Renesas | [Intern- Equipment Maintenance Technician](https://jobs.smartrecruiters.com/RenesasElectronics/744000166012869-intern-equipment-maintenance-technician) | Palm Bay, Florida, us |  | 2026-12-22 | US citizens/persons only |
 | Renesas | [Intern- Equipment Maintenance Technician](https://jobs.smartrecruiters.com/RenesasElectronics/744000166008844-intern-equipment-maintenance-technician) | Palm Bay, Florida, us |  | 2026-12-22 | US citizens/persons only |
 | Rossmonster | [Sub Assembly Apprentice](https://rossmonster.bamboohr.com/careers/54) | LONGMONT, Colorado, United States | $24 to $27/hour | 2026-12-21 |  |

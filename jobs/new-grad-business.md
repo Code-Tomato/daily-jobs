@@ -1,11 +1,23 @@
 # New grad and entry level: Business, consulting and operations
 
-10,504 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+10,508 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| SGS | [Project Specialist](https://jobs.smartrecruiters.com/SGS/744000169032429-project-specialist) | Deer Park, TX, us |  | 2026-12-27 |  |
+| Raising Cane's | [Restaurant Zone Manager- Midlothian, Virginia](https://jobs.smartrecruiters.com/RaisingCanes/744000169007259-restaurant-zone-manager-midlothian-virginia-) | Midlothian, VA, us |  | 2026-12-27 |  |
+| Raising Cane's | [Restaurant Zone Manager- Tidewater Virginia](https://jobs.smartrecruiters.com/RaisingCanes/744000169007109-restaurant-zone-manager-tidewater-virginia) | Virginia Beach, VA, us |  | 2026-12-27 |  |
+| Ramboll | [Consultant, Air Quality](https://jobs.smartrecruiters.com/Ramboll3/744000169005269-consultant-air-quality) | Seattle, Washington, us (hybrid) | $60,000 to $85,000 | 2026-12-27 |  |
+| Ramboll | [Consultant, Air Quality](https://jobs.smartrecruiters.com/Ramboll3/744000169005259-consultant-air-quality) | Salt Lake City, Utah, us (hybrid) | $60,000 to $85,000 | 2026-12-27 |  |
+| Ramboll | [Consultant, Air Quality](https://jobs.smartrecruiters.com/Ramboll3/744000169005219-consultant-air-quality) | Denver, Colorado, us (hybrid) | $60,000 to $85,000 | 2026-12-27 |  |
+| talentpluto | [Growth Associate](https://apply.workable.com/j/55884FF166) | New York, New York, United States | $80,000 to $140,000 | 2026-12-27 |  |
+| JPMorgan Chase | [Business Relationship Manager I - Officer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819775) | New York, NY, United States |  | 2026-12-27 |  |
+| JPMorgan Chase | [Business Relationship Manager I - Officer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819880) | Wellington, FL, United States |  | 2026-12-27 |  |
+| Law Offices of Sabrina Li | [Immigration Legal Assistant (Mandarin Bilingual)](https://apply.workable.com/j/54DB13D756) | Dallas, Texas, United States | $25 to $35/hour | 2026-12-27 |  |
+| JPMorgan Chase | [Transactions Specialist I - Receivable Operations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819634) | Chicago, IL, United States |  | 2026-12-27 | clearance |
+| JPMorgan Chase | [Business Relationship Manager I - Officer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819712) | Encino, CA, United States |  | 2026-12-27 |  |
 | MD Anderson | [Public Safety Officer - Security - Northwest](https://jobs.mdanderson.org/search/jobdetails/public-safety-officer---security---northwest/8011b0ea-ab26-49b1-9f87-b7b9da843785) | Northwest Houston, Texas, US | $23.08/hour | 2026-12-26 |  |
 | BKF | [HR Coordinator](https://apply.workable.com/j/F03E9F9EFD) | Portland, Oregon, United States | $24 to $34/hour | 2026-12-26 |  |
 | Sonic Automotive | [Parts Manager - Audi of Nashville](https://jobs.smartrecruiters.com/SonicAutomotive/744000168964259-parts-manager-audi-of-nashville) | Brentwood, TN, us | $110,000 to $130,000 | 2026-12-25 |  |
@@ -353,8 +365,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Serino Coyne | [Assistant Account Executive](https://job-boards.greenhouse.io/serinocoyne/jobs/4964008007) | New York | $47,500 to $50,000 | 2026-12-23 |  |
 | Eliot Community Human Services | [Case Manager - Social Services](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/4813660008) | Lynn, Massachusetts | $47,362.60 | 2026-12-23 | FY2026 H-1B LCAs (12) |
 | NRG Energy | [Growth GTM Integrated Planning Analyst](https://careers.nrgenergy.com/nrg/job/Houston-Growth-GTM-Integrated-Planning-Analyst-TX-77010/1460651100/) | Houston, TX, US |  | 2026-12-23 | FY2026 H-1B LCAs (33) |
-| AIR Communities | [Apartment Leasing Sales Consultant - 2one5](https://jobs.smartrecruiters.com/AIRCommunities/744000168328045-apartment-leasing-sales-consultant-2one5-) | Las Vegas, NV, us |  | 2026-12-22 |  |
-| AIR Communities | [Apartment Leasing Sales Consultant - Avanti](https://jobs.smartrecruiters.com/AIRCommunities/744000168327949-apartment-leasing-sales-consultant-avanti-) | Las Vegas, NV, us |  | 2026-12-22 |  |
 | Ayr Energy, Inc. | [Executive, Customer Technician](https://ats.rippling.com/ayr-careers/jobs/494d7d76-6418-47e6-b170-830268cf7f92) | Hybrid (United States) |  | 2026-12-22 |  |
 | Baylor Scott & White Health | [OR Scheduling Coordinator I](https://jobs.bswhealth.com/us/en/job/26023019) | SHERMAN, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
 | Clinica Romero | [Community HealtWorker (CHW) / Logistics Coordinator](https://clinicaromero.bamboohr.com/careers/1409) | Los Angeles , California, United States |  | 2026-12-22 |  |
@@ -567,8 +577,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Verizon | [Retail Sales Associate](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/3000-Pine-Lake-RD-Lincoln-Nebraska/Retail-Sales-Associate_R-1100651-1) | 3000 Pine Lake RD, Lincoln, Nebraska | $16 to $21/hour | 2026-12-21 |  |
 | Prosper AI | [Account Executive, Provider Groups](https://jobs.ashbyhq.com/prosper-ai/6e0e427f-e64a-473e-be00-4df906da198a) | New York City |  | 2026-12-21 |  |
 | Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000168046709-restaurant-manager) | Dallas, TX, us |  | 2026-12-21 |  |
-| Toast | [Territory Account Executive , SMB - Wilmington / Rehoboth, DE](https://careers.toasttab.com/jobs?gh_jid=8505663) | Wilmington, DE (hybrid) | $128,000 to $205,000 | 2026-12-21 |  |
 | Toast | [Territory Account Executive , SMB - Wilmington / Rehoboth, DE](https://careers.toasttab.com/jobs?gh_jid=8505662) | Rehoboth, DE (hybrid) | $128,000 to $205,000 | 2026-12-21 |  |
+| Toast | [Territory Account Executive , SMB - Wilmington / Rehoboth, DE](https://careers.toasttab.com/jobs?gh_jid=8505663) | Wilmington, DE (hybrid) | $128,000 to $205,000 | 2026-12-21 |  |
 | Verizon | [Retail Sales Associate](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/86-Thornton-Dr-Dickson-Tennessee/Retail-Sales-Associate_R-1105128-1) | 86 Thornton Dr, Dickson, Tennessee | $16 to $21/hour | 2026-12-21 |  |
 | Avenue360 | [Resident Care Assistant](https://ats.rippling.com/avenue360/jobs/5007f85c-bbc5-4993-bb2a-9888d644230a) | Houston, TX |  | 2026-12-21 |  |
 | Creative Safety Supply | [Warehouse Associate](https://creativesafetysupply.bamboohr.com/careers/122) | Beaverton, Oregon, United States | $22/hour | 2026-12-21 |  |
@@ -634,7 +644,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Texas Children's Hospital | [Front Office Specialist I - TCP Cinco Ranch](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429279) | Katy, TX, United States |  | 2026-12-20 | FY2026 H-1B LCAs (15) |
 | Texas Children's Hospital | [Histology Assistant](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429644) | Houston, TX, United States |  | 2026-12-20 | FY2026 H-1B LCAs (15) |
 | UT Health San Antonio | [Benefits Coordinator-Associate](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8751) | San Antonio, TX, United States |  | 2026-12-20 | FY2026 H-1B LCAs (1) |
-| Clera | [Business Development Representative](https://jobs.ashbyhq.com/Clera/a4b5d936-0d62-447b-8280-2d912bb7f861) | San Francisco | $70,000 to $115,000 | 2026-12-20 |  |
 | Theracare INC | [MDS Coordinator](https://jobs.smartrecruiters.com/TheracareINC/744000168000299-mds-coordinator) | Hope, IN, us |  | 2026-12-20 |  |
 | JCC Greater Boston | [2027 Outdoor Pool Manager](https://apply.workable.com/j/3603EECD31) | Newton Centre, Massachusetts, United States | $22 to $27/hour | 2026-12-20 |  |
 | Emily's Hope | [Events and Community Outreach Coordinator](https://emilyshope.bamboohr.com/careers/30) | Sioux Falls, South Dakota, United States |  | 2026-12-19 |  |
@@ -721,7 +730,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Lexington Medical, Inc. | [Talent Acquisition Associate](https://job-boards.greenhouse.io/lexingtonmedical/jobs/5515675008) | Bedford, MA | $65,000 to $85,000 | 2026-12-19 |  |
 | Liftoff | [Performance Strategist (Ad Operations Executive)](https://liftoff.io/job/8500399?gh_jid=8500399) | United States (Remote) |  | 2026-12-19 |  |
 | Loenbro | [Onboarding Coordinator](https://job-boards.greenhouse.io/loenbro/jobs/4559533009) | Leander, TX |  | 2026-12-19 | FY2026 H-1B LCAs (4) |
-| LyondellBasell | [Technician, Operations 4, HTC](https://careers.lyondellbasell.com/job/Channelview-Technician%2C-Operations-4%2C-HTC-TX-77530/1460065600/) | Channelview, TX, US |  | 2026-12-19 |  |
 | Marksman Security LLC | [Retail Security Officer – Berkeley, CA](https://job-boards.greenhouse.io/marksman/jobs/4558218009) | Berkeley, CA | $24.50/hour | 2026-12-19 |  |
 | Marksman Security LLC | [Retail Security Officer – Boulder, CO](https://job-boards.greenhouse.io/marksman/jobs/4558292009) | Boulder, CO | $18.25/hour | 2026-12-19 |  |
 | Marksman Security LLC | [Retail Security Officer – Brea, CA](https://job-boards.greenhouse.io/marksman/jobs/4558222009) | Brea, CA | $22/hour | 2026-12-19 |  |
@@ -748,11 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Marksman Security LLC | [Retail Security Officer – Murray, UT](https://job-boards.greenhouse.io/marksman/jobs/4558306009) | Murray, UT | $20/hour | 2026-12-19 |  |
 | Marksman Security LLC | [Retail Security Officer – Newport Beach, CA](https://job-boards.greenhouse.io/marksman/jobs/4558247009) | Newport Beach, CA | $22.25/hour | 2026-12-19 |  |
 | Marksman Security LLC | [Retail Security Officer – Northridge, CA](https://job-boards.greenhouse.io/marksman/jobs/4558248009) | Northridge, CA | $22/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Palm Desert, CA](https://job-boards.greenhouse.io/marksman/jobs/4558250009) | Palm Desert, CA | $21.50/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Palo Alto, CA](https://job-boards.greenhouse.io/marksman/jobs/4558252009) | Palo Alto, CA | $25.75/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Pasadena, CA](https://job-boards.greenhouse.io/marksman/jobs/4558256009) | Pasadena, CA | $22.25/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Pleasanton, CA](https://job-boards.greenhouse.io/marksman/jobs/4558257009) | Pleasanton, CA | $22.50/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Rancho Cucamonga, CA](https://job-boards.greenhouse.io/marksman/jobs/4558258009) | Rancho Cucamonga, CA | $21.50/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Roseville, CA](https://job-boards.greenhouse.io/marksman/jobs/4558259009) | Roseville, CA | $21.50/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Sacramento, CA](https://job-boards.greenhouse.io/marksman/jobs/4558262009) | Sacramento, CA | $21.50/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – San Diego, CA](https://job-boards.greenhouse.io/marksman/jobs/4558336009) | San Diego, CA | $22.50/hour | 2026-12-19 |  |

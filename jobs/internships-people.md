@@ -1,11 +1,13 @@
 # Internships and co-ops: HR, legal and policy
 
-434 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
+434 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Law Offices of Sabrina Li | [Bilingual Legal Intern (Mandarin)](https://apply.workable.com/j/08045A6FD9) | Santa Ana, California, United States |  | 2026-12-27 |  |
+| Law Offices of Sabrina Li | [Legal Intern](https://apply.workable.com/j/329EB67D5F) | Dallas, Texas, United States |  | 2026-12-27 |  |
 | Our National Conversation | [Human Resources Intern](https://jobs.smartrecruiters.com/OurNationalConversation/744000168922689-human-resources-intern) | Los Angeles, CA, us (remote) |  | 2026-12-25 |  |
 | Eating Disorders Treatment Center, LLC | [Paid Counseling Internship II + Fellowship / Supervision, Mentorship & Career Advancement](https://eatingdisordersabq.bamboohr.com/careers/30) | Albuquerque, New Mexico, United States |  | 2026-12-25 |  |
 | tarte cosmetics | [Summer 2027 Compliance Internship](https://apply.workable.com/j/6B5A5FD04A) · Summer 2027 | New York, New York, United States | $21/hour | 2026-12-25 |  |
@@ -43,7 +45,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Corcept Therapeutics | [Regulatory Affairs Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290847004) | Redwood City, California, United States | $27 to $33/hour | 2026-12-16 |  |
 | Garmin | [Legal Intern (L1)](https://careers.garmin.com/careers-home/jobs/24128) · Summer 2027 | Olathe, Kansas |  | 2026-12-16 |  |
 | J.S. Held LLC | [Talent Development Internship (Master's or PHD)](https://jobs.smartrecruiters.com/JSHeldLLC/744000167221309-talent-development-internship-master-s-or-phd-) | New York, NY, us | $25/hour | 2026-12-16 | FY2026 H-1B LCAs (2) |
-| Law Offices of Sabrina Li | [Bilingual Legal Intern (Mandarin)](https://apply.workable.com/j/D4E8335717) | Santa Ana, California, United States |  | 2026-12-16 |  |
 | Emerson Collective | [Summer Intern, Chicago CRED: Policy](https://jobs.lever.co/emersoncollective/ec75d511-b085-4539-b61d-5ba65ecac1aa) · Summer | Chicago, IL | $25/hour | 2026-12-16 | FY2026 H-1B LCAs (1) |
 | Emerson Collective | [Summer Intern, Immigration: Federal Policy](https://jobs.lever.co/emersoncollective/9f2336bb-b947-4027-a6a6-a30fe53adf27) · Summer | Washington, D.C. | $25/hour | 2026-12-16 | FY2026 H-1B LCAs (1) |
 | Emerson Collective | [Summer Intern, Policy & Government Affairs: Climate and Energy](https://jobs.lever.co/emersoncollective/8d604cbf-9a73-42b8-ad5c-d5558809d260) · Summer | Washington, D.C. | $25/hour | 2026-12-16 | FY2026 H-1B LCAs (1) |
@@ -231,7 +232,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Grace Reliant Health Services LLC-1 | [Internship General Application](https://grhsmo1.bamboohr.com/careers/112) | Cape Girardeau, Missouri, United States |  | 2026-11-05 |  |
 | RTW Investments | [Policy Intern](https://job-boards.greenhouse.io/rtwinvestments/jobs/5164335008) | New York | $35 to $45/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | California Appellate Project | [Paralegal Intern](https://capsf.bamboohr.com/careers/36) | San Francisco, California, United States |  | 2026-11-05 |  |
-| Charles River Associates - Private | [Human Capital Co-op/Talent Acquisition (January - June 2027)](https://job-boards.greenhouse.io/mbarecruitingcra/jobs/263373) | Boston, MA | $20 to $25/hour | 2026-11-05 |  |
 | Tymus Beverly PLLC | [Family Law Intern](https://tymusbeverlypllc.bamboohr.com/careers/29) | Raleigh, North Carolina, United States |  | 2026-11-05 |  |
 | Rocket Internet | [Intern in Recruiting and HR Development (m/f/d)](https://jobs.smartrecruiters.com/RocketInternet/744000013403240-intern-in-recruiting-and-hr-development-m-f-d-) | San Francisco, CA, us |  | 2026-11-05 |  |
 | RCS Grading | [Summer Internship](https://rcsgrading.bamboohr.com/careers/47) · Summer | Greer, South Carolina, United States |  | 2026-11-05 |  |

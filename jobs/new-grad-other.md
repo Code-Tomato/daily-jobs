@@ -1,11 +1,14 @@
 # New grad and entry level: Other
 
-6,846 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+6,848 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Rady Children's Health San Diego | [Surgery Scheduler - Operating Room](https://jobs.rchsd.org/job/san-diego/surgery-scheduler-operating-room/1717/105090731696) | San Diego, CA | $23 to $53.83/hour | 2026-12-27 |  |
+| Westgate Resorts | [Inventory Control Specialist](https://jobs.smartrecruiters.com/WestgateResorts/744000169008039-inventory-control-specialist) | Park City, UT, us |  | 2026-12-27 |  |
+| JPMorgan Chase | [Transactions Specialist I](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812474) | Westerville, OH, United States |  | 2026-12-27 |  |
 | Prosperity Bank | [Teller (Part Time) - Weimar](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=606257&lang=en_US) | Weimar, Weimar, TX, US |  | 2026-12-26 |  |
 | Prosperity Bank | [Floater (Full Time) - Corpus Christi, Northwest](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=009d7dae-06f5-4976-bb97-c97601e32efe&ccId=19000101_000001&jobId=606253&lang=en_US) | Corpus Christi, TX, US |  | 2026-12-26 |  |
 | Cortica - Neurodevelopmental | [Entry Level Behavioral Specialist (Paid Training)](https://job-boards.greenhouse.io/allcareers/jobs/8999954002) | Glendale, CA | $20.87 to $28/hour | 2026-12-26 |  |
@@ -753,6 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Redstone Residential | [Leasing Specialist - Full - Time](https://job-boards.greenhouse.io/redstoneresidential/jobs/4527173009) | Pullman, Washington | $18/hour | 2026-12-01 |  |
 | Redstone Residential | [Leasing Specialist - Full - Time](https://job-boards.greenhouse.io/redstoneresidential/jobs/4527046009) | Salt Lake City, Utah | $16 to $18/hour | 2026-12-01 |  |
 | Salud Family Health | [Contact Center Agent - Call Center](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164385661-contact-center-agent-call-center) | Fort Lupton, CO, us | $19.50 to $22.50/hour | 2026-12-01 |  |
-| Sharp HealthCare | [Surgical Tech - Surgery - Sharp Grossmont Hospital - 10 Hour Variable Shift - Full Time - Eligible for New Hir](https://sharp.wd1.myworkdayjobs.com/External/job/La-Mesa-CA/Surgical-Tech---Surgery---Sharp-Grossmont-Hospital---10-Hour-Variable-Shift---Full-Time----Eligible-for-New-Hire-Incentive_JR212179-1) | La Mesa, CA | $33.79 to $47.29/hour | 2026-12-01 | FY2026 H-1B LCAs (1) |
-| Surge Staffing | [Bilingual On-site Staffing Specialist 3rd Shift](https://surge.breezy.hr/p/56bf4f724ac6-bilingual-on-site-staffing-specialist-3rd-shift) | Milford, OH |  | 2026-12-01 |  |
-| Surge Staffing | [Bilingual On-site Staffing Specialist 3rd Shift](https://surge.breezy.hr/p/84f6a41bd2ea-bilingual-on-site-staffing-specialist-3rd-shift) | Wilder, KY |  | 2026-12-01 |  |

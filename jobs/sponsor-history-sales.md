@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Sales, marketing and communications
 
-434 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
+434 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -26,7 +26,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | INFUSE | [Proofreader (Remote, Contract)](https://job-boards.greenhouse.io/infuse/jobs/4765805005) | Georgia (remote) |  | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | NerdWallet | [Mid-Market Sales Manager (NY)](https://jobs.ashbyhq.com/nerdwallet/6b9a1180-38d8-47b2-a2e2-4ff7763b6e4e) | New York, NY |  | 2026-12-19 | FY2026 H-1B LCAs (5) |
 | Rubrik | [Sales Development Representative Internship, Summer 2027](https://www.rubrik.com/company/careers/departments/job.8398407?gh_jid=8398407) · Summer 2027 | Austin, TX | $30 to $32/hour | 2026-12-19 | FY2026 H-1B LCAs (111) |
-| NetApp | [Inside Sales Representative](https://netapp.eightfold.ai/careers/job/46188814) | RTP, North Carolina, USA Office (NOCAROLINA) |  | 2026-12-19 | FY2026 H-1B LCAs (164) |
+| NetApp | [Inside Sales Representative](https://netapp.eightfold.ai/careers/job/46188814) | RTP, North Carolina, USA Office (NOCAROLINA) | $80,000 to $95,000 | 2026-12-19 | FY2026 H-1B LCAs (164) |
 | Multiplier | [UOL Communications and Design Intern](https://multiplier-careers.pinpointhq.com/en/postings/46cbc92d-3d69-4880-bdc1-8dabcaf457a6) | San Francisco, California (Remote) |  | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | Arcesium LLC | [Corporate Marketing Intern](https://job-boards.greenhouse.io/arcesiumllc/jobs/5326014007) · Summer 2027 | New York |  | 2026-12-18 | FY2026 H-1B LCAs (3) |
 | Clopay | [Customer Support Representative l](https://clopay.bamboohr.com/careers/578) | Troy, Ohio, United States |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
@@ -210,8 +210,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Entrata | [Customer Service Representative (Homebody - Rent Reporting)](https://jobs.lever.co/entrata/0b76b68a-a15b-4846-b6c3-9697ccffb52e) | Logan, UT (hybrid) |  | 2026-11-11 | FY2026 H-1B LCAs (5) |
 | Intuitive Surgical | [Marketing Events Intern](https://jobs.smartrecruiters.com/Intuitive/744000160748558-marketing-events-intern) | Sunnyvale, CA, us |  | 2026-11-10 | FY2026 H-1B LCAs (19) |
 | DealerOn | [Customer Specialist I](https://ats.rippling.com/dealeron/jobs/051a9887-b6b9-41c7-aa66-d1137c612722) | Remote (United States) | $43,888 to $51,900 | 2026-11-10 | FY2026 H-1B LCAs (1) |
-| Tenable | [Sales Development Representative - LATAM](https://job-boards.greenhouse.io/tenableinc/jobs/5477334008) | US - Headquarters - Maryland - Columbia |  | 2026-11-10 | FY2026 H-1B LCAs (3) |
 | Tenable | [Sales Development Representative - LATAM](https://job-boards.greenhouse.io/tenableinc/jobs/5477336008) | US - Headquarters - Maryland - Columbia |  | 2026-11-10 | FY2026 H-1B LCAs (3) |
+| Tenable | [Sales Development Representative - LATAM](https://job-boards.greenhouse.io/tenableinc/jobs/5477334008) | US - Headquarters - Maryland - Columbia |  | 2026-11-10 | FY2026 H-1B LCAs (3) |
 | Dialpad | [Sales Development Representative](https://job-boards.greenhouse.io/dialpad/jobs/8931999002) | Tempe, US |  | 2026-11-07 | FY2026 H-1B LCAs (3) |
 | Epic Games | [Player Marketing Intern (MBA)](https://epicgames.com/careers/jobs/6218206004?gh_jid=6218206004) | Cary,North Carolina,United States |  | 2026-11-07 | FY2026 H-1B LCAs (17) |
 | Siemens | [Train Service Technician (Entry-Level) Orlando FL Mobility Customer Services](https://jobs.siemens.com/en_US/externaljobs/JobDetail/528218) | Orlando, Florida, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (68) |

@@ -1,6 +1,6 @@
 # New grad and entry level: Data, ML and AI
 
-1,560 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,558 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -26,14 +26,12 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Smithsonian Institution | [Data Scientist, IS-1560-12](https://trustcareers.si.edu/en/postings/84ea59bb-92d2-4ff6-a2e2-b0af82269c9e) | Front Royal, VA |  | 2026-12-23 | FY2026 H-1B LCAs (3) |
 | CapTech Consulting | [Data Engineering Associate Consultant (Graduating Dec 2026 - Summer 2027)](https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097-data-engineering-associate-consultant-graduating-dec-2026-summer-2027-) · Summer 2026 | Richmond, VA, us | $84,000 to $88,000 | 2026-12-22 | no visa sponsorship |
 | SMX | [Data Analyst (5918)](https://www.smxtech.com/careers/?gh_jid=8238737003) | United States | $122,000 to $160,000 | 2026-12-22 | no visa sponsorship |
-| SpaceX | [Power Systems Specialist – Modeling & Studies](https://boards.greenhouse.io/spacex/jobs/8994666002?gh_jid=8994666002) | Southaven, MS |  | 2026-12-22 | US citizens/persons only |
 | SpaceX | [Power Systems Specialist – Modeling & Studies](https://boards.greenhouse.io/spacex/jobs/8994662002?gh_jid=8994662002) | Memphis, TN |  | 2026-12-22 | US citizens/persons only |
-| True Talent Solutions Partners | [AI Deployment Strategist](https://jobs.ashbyhq.com/true-talent-solutions-partners/888adc93-2171-4936-8481-3dd90af64624) | San Francisco | $120,000 to $150,000 | 2026-12-22 | visa sponsorship possible |
+| SpaceX | [Power Systems Specialist – Modeling & Studies](https://boards.greenhouse.io/spacex/jobs/8994666002?gh_jid=8994666002) | Southaven, MS |  | 2026-12-22 | US citizens/persons only |
 | TubeScience | [Digital Ad Quality Analyst (AI-Assisted QC) / Philippines based, Remote](https://job-boards.greenhouse.io/tubescience52/jobs/5333708007) | International Remote |  | 2026-12-22 |  |
 | Southwest Research Institute | [ENGINEER - RESEARCH ENGINEER - Thermal Engineer](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=18-01659) | San Antonio, Texas |  | 2026-12-22 | FY2026 H-1B LCAs (12), US citizens/persons only |
 | ION Group | [Product Management Quantitative Analyst, 2027 Leadership Development Program, Uniondale](https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6) · Winter 2026 | Uniondale, New York |  | 2026-12-21 |  |
 | Weekday AI | [Junior Machine Learning Engineer](https://apply.workable.com/j/D276E439B7) | United States | $60 to $120/hour | 2026-12-21 |  |
-| True Talent Solutions Partners | [Machine Learning Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/c4bf7b11-dd7a-411d-9fc6-d4f80170736b) | Seattle | $120,000 to $220,000 | 2026-12-21 | visa sponsorship possible |
 | Norm | [AI-Enabled Paralegal](https://jobs.ashbyhq.com/norm/ed61b593-b9fe-4d53-ac9f-45a605b6887d) | New York City | $100,000 to $120,000 | 2026-12-21 |  |
 | Cognizant | [Entry-Level Engineer – Python, Data Analytics & Generative AI Life Sciences Commercial](https://careers.cognizant.com/us-en/jobs/47523/entry-level-engineer-python-data-analytics-generative-ai-life-sciences-commercial/) | United States | $65,000 | 2026-12-21 | no visa sponsorship |
 | Baylor College of Medicine | [Bioinformatics Analyst I](https://jobs.bcm.edu/job/Houston-Bioinformatics-Analyst-I-TX-77001/1460247400/) | Houston, TX | $57,320 to $67,435 | 2026-12-21 | FY2026 H-1B LCAs (130) |
@@ -756,3 +754,5 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Arootah | [Quantitative Researcher - Portfolio Management](https://jobs.lever.co/arootah/b754b2ba-52fd-4791-a6c4-54a926c25713) | Boston, MA |  | 2026-11-05 |  |
 | Cgsfederal | [HR Data Analytics & Reporting Specialist (HRDARS) – Junior](https://jobs.lever.co/cgsfederal/4bab3e18-7cf6-4d4f-aa11-56db4e83e7ed) | Washington, DC |  | 2026-11-05 |  |
 | Cgsfederal | [Analytics/Dashboarding Analyst (ADA) – Junior](https://jobs.lever.co/cgsfederal/3c087454-4d74-4a3a-afe6-e2b18ca0fbfb) | Washington, DC |  | 2026-11-05 |  |
+| mindsquare AG | [Trainee IT Consultant KI / AI (m/w/d)](https://job-boards.eu.greenhouse.io/mindsquareag/jobs/4784978101) | Remote |  | 2026-11-05 |  |
+| All Options | [Quantitative Trader](https://alloptions.bamboohr.com/careers/70) | Austin, Texas, United States |  | 2026-11-05 | no visa sponsorship |

@@ -1,6 +1,6 @@
 # Internships and co-ops: Hardware, chips and embedded
 
-893 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+890 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -150,7 +150,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Nokia | [Optical Sensing Hardware Dev Co-Op](https://jobs.nokia.com/en/sites/CX_1/job/42217) | United States |  | 2026-12-12 |  |
 | PassiveLogic | [Embedded System Engineer Intern (Wireless Product)](https://passivelogic.teamtailor.com/jobs/8871193-embedded-system-engineer-intern-wireless-product) | Holladay, United States |  | 2026-12-12 |  |
 | The American Housing Corporation | [Test Engineering Intern (Spring / Summer / Fall 2027)](https://jobs.ashbyhq.com/american-housing/4e5a2fba-898e-4484-bb48-51cc960044b1) · Fall 2027 | Austin |  | 2026-12-12 |  |
-| Synopsys | [Summer 2027: GPU-Accelerated Design Analysis & Verification Intern](https://synopsys.avature.net/careers/JobDetail/GPU-Accelerated-Design-Analysis-Verification-Intern-20084/20084) · Summer 2027 | Sunnyvale |  | 2026-12-12 | FY2026 H-1B LCAs (200) |
 | Southwest Research Institute | [GRADUATE STUDENT-R&D - RF/Antenna Internship](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=16-01581) | San Antonio, Texas |  | 2026-12-12 | FY2026 H-1B LCAs (12), US citizens/persons only |
 | Skyworks | [RF Design Summer/Fall Co-Op](https://careers.skyworksinc.com/job/Andover-RF-Design-SummerFall-Co-Op-MA-01810/1457999700/) · Summer | Andover, MA, US | $23 to $49/hour | 2026-12-12 |  |
 | SLAC National Accelerator Laboratory | [Intern - Cryogenic Electronics](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/CX_1001/job/201974) | Menlo Park, CA, United States |  | 2026-12-11 |  |
@@ -756,3 +755,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Rivian | [Engineering Intern - ASIC DFT (Spring 2027 Co-Op)](https://careers.rivian.com/careers-home/jobs/33810) · Spring 2027 | Palo Alto, California | $45 to $51/hour | 2026-10-20 |  |
 | Constellation Energy | [2027 Summer Technical Electrical Internship - Lusby, MD (ASSOCIATE'S DEGREE ONLY)](https://jobs.constellationenergy.com/careers-home/jobs/138594) · Summer 2027 | Lusby, Maryland |  | 2026-10-20 |  |
 | GE Aerospace | [Systems Engineering Co-op - Electrical Engineering & Computer Engineering/Science (Avionics) - US - Fall 2027](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Grand-Rapids/Systems-Engineering-Co-op---Electrical-Engineering---Computer-Engineering-Science--Avionics----US---Fall-2027_R5030141-1) · Fall 2027 | Grand Rapids | $20/hour | 2026-10-20 | US citizens/persons only |
+| GE Aerospace | [Systems Engineering Co-op - Electrical Engineering & Computer Engineering/Science (Avionics) - US - Spring 202](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Grand-Rapids/Systems-Engineering-Co-op---Electrical-Engineering---Computer-Engineering-Science--Avionics----US---Spring-2027_R5030096-2) · Spring 2027 | Grand Rapids | $20/hour | 2026-10-20 | US citizens/persons only |

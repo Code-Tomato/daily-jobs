@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Software engineering
 
-750 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
+749 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -275,7 +275,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Microsoft | [Research Intern - Research in Software Engineering, ML Systems, Agents](https://apply.careers.microsoft.com/careers/job/1970393557054069) | Redmond, WA, US | $6,810 to $14,610/month | 2026-11-07 | FY2026 H-1B LCAs (6,067) |
 | Trexquant Investment | [C++ Software Engineer (USA)](https://apply.workable.com/j/AADE688F5F) | New York, New York, United States | $175,000 to $200,000 | 2026-11-07 | FY2026 H-1B LCAs (35) |
 | Two95 International Inc. | [Junior QA Analyst /Tester - Candidates only from California USA](https://apply.workable.com/j/AD6EC017D6) | California, United States | $32/hour | 2026-11-07 | FY2026 H-1B LCAs (4) |
-| Electronic Arts | [Business & Technology Efficiency Intern](https://jobs.ea.com/en_US/careers/JobDetail/Business-Technology-Efficiency-Intern/216186) | Austin, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (129) |
 | TikTok | [Agentic AI Decision Platform Software Engineer - Intern (TikTok BRIC) - 2027 Start (PhD)](https://lifeattiktok.com/search/7705012688944810245) | San Jose, California, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
 | Texas Instruments | [Product Engineer / Audio AC](https://careers.ti.com/en/sites/CX_1/job/25011192) | Dallas, TX, United States |  | 2026-11-06 | FY2026 H-1B LCAs (165) |
 | Qu Pos, Inc. | [DevOps Engineer 1](https://ats.rippling.com/qu-careers/jobs/73bf0c96-e3e8-42ca-820c-01f2360ed78d) | Remote (United States) |  | 2026-11-06 | FY2026 H-1B LCAs (1) |

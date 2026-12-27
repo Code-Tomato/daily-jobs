@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Data, ML and AI
 
-805 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+802 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -22,7 +22,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Smithsonian Institution | [Data Scientist, IS-1560-12](https://trustcareers.si.edu/en/postings/84ea59bb-92d2-4ff6-a2e2-b0af82269c9e) | Front Royal, VA |  | 2026-12-23 | FY2026 H-1B LCAs (3) |
 | Airbnb | [Data Science Intern, Guest & Host (PhD)](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) | San Francisco, CA |  | 2026-12-22 | FY2026 H-1B LCAs (193) |
 | Echo Neurotechnologies | [ML Intern](https://job-boards.greenhouse.io/echo/jobs/4552580009) | San Francisco, CA | $35 to $50/hour | 2026-12-22 | FY2026 H-1B LCAs (2) |
-| Synopsys | [Summer 2027: AI for Power and Ground Design Intern](https://synopsys.avature.net/careers/JobDetail/AI-for-Power-and-Ground-Design-Intern-20154/20154) · Summer 2027 | Sunnyvale |  | 2026-12-22 | FY2026 H-1B LCAs (200) |
 | Synopsys | [Computational Mechanics & Meshing Summer 2027 Internship](https://synopsys.avature.net/careers/JobDetail/Computational-Mechanics-Meshing-19909/19909) · Summer 2027 | Sunnyvale | $33 to $41/hour | 2026-12-22 | FY2026 H-1B LCAs (200) |
 | Baylor College of Medicine | [Bioinformatics Analyst I](https://jobs.bcm.edu/job/Houston-Bioinformatics-Analyst-I-TX-77001/1460247400/) | Houston, TX | $57,320 to $67,435 | 2026-12-21 | FY2026 H-1B LCAs (130) |
 | Microsoft | [Research Intern - AI Systems Architecture & Codesign](https://apply.careers.microsoft.com/careers/job/1970393557140508) | Mountain View, CA, US; Redmond, WA, US | $6,810 to $14,610/month | 2026-12-20 | FY2026 H-1B LCAs (6,067) |
@@ -73,7 +72,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Toyota Research Institute | [Human-Centered AI Research Intern, Human Computer Interaction](https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e) | Los Altos, CA | $45 to $70/hour | 2026-12-11 | FY2026 H-1B LCAs (21) |
 | Proofpoint | [AI Intern — Education](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Draper-UT/AI-Intern---Education_R15115) | Draper, UT |  | 2026-12-11 | FY2026 H-1B LCAs (35) |
 | Roblox | [[2027] Data Scientist - PhD Early Career - Economy](https://careers.roblox.com/jobs/8379556?gh_jid=8379556) | San Mateo, CA, United States | $189,580 to $225,810 | 2026-12-11 | FY2026 H-1B LCAs (215) |
-| Synopsys | [Summer 2027: Hardware-Assisted Verification & Agentic AI Intern](https://synopsys.avature.net/careers/JobDetail/Summer-2027-Hardware-Assisted-Verification-Agentic-AI-Intern-20029/20029) · Summer 2027 | Sunnyvale |  | 2026-12-11 | FY2026 H-1B LCAs (200) |
 | TikTok | [Machine Learning Engineer - Project Intern (Global Monetization Product and Technology) - 2027 Start](https://lifeattiktok.com/search/7716921021072296245) | San Jose, California, United States of America |  | 2026-12-11 | FY2026 H-1B LCAs (409) |
 | TikTok | [Machine Learning Engineer Intern (TikTok Eng - Privacy and Security) - 2027 Start (PhD)](https://lifeattiktok.com/search/7717553051272661253) | San Jose, California, United States of America |  | 2026-12-11 | FY2026 H-1B LCAs (409) |
 | TikTok | [Machine Learning Engineer - Intern (TikTok Privacy and Security) - 2027 Start](https://lifeattiktok.com/search/7717552744619428101) | San Jose, California, United States of America |  | 2026-12-11 | FY2026 H-1B LCAs (409) |
@@ -101,7 +99,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | MongoDB | [2027 - AI and People Transformation Intern, NYC](https://www.mongodb.com/careers/job/?gh_jid=8462940) · Fall 2027 | New York City | $52,500 to $68,640 | 2026-12-08 | FY2026 H-1B LCAs (112) |
 | Intuitive Surgical | [Computer Vision Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000165830379-computer-vision-engineering-intern) | Sunnyvale, CA, us |  | 2026-12-08 | FY2026 H-1B LCAs (19) |
 | Trimble | [AI Implementation Consultant](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---Remote-CO/AI-Implementation-Consultant_R58571) | US - Remote, CO | $55,000 to $75,600 | 2026-12-08 | FY2026 H-1B LCAs (56) |
-| Synopsys | [Summer 2027: R&D Intern - AI-Driven FPGA](https://synopsys.avature.net/careers/JobDetail/Summer-2027-R-D-Intern-AI-Driven-FPGA-20005/20005) · Summer 2027 | Sunnyvale |  | 2026-12-08 | FY2026 H-1B LCAs (200) |
 | Alinia Ai | [Applied AI Research Intern](https://jobs.gem.com/alinia-ai/am9icG9zdDrncD08rCJoVL3bQUn0vYPi) | Spain, United States |  | 2026-12-07 | FY2026 H-1B LCAs (1) |
 | Seven Research | [Machine Learning Engineer - Summer Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) · Summer | New York | $200,000 to $300,000 | 2026-12-05 | FY2026 H-1B LCAs (2) |
 | Flatiron Health | [Associate Research Scientist, Statistical Programming (Contractor)](https://flatiron.com/careers/open-positions/job?gh_jid=8429475) | Durham office | $52 to $85/hour | 2026-12-05 | FY2026 H-1B LCAs (17) |
@@ -756,3 +753,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [Machine Learning Engineer Graduate (E-Commerce Recommendation Video) - 2027 Start](https://lifeattiktok.com/search/7686999927260105013) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [LLM Post-training Engineer Intern (Research & Product) - 2027 Summer](https://lifeattiktok.com/search/7670285031018432773) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Machine Learning Scientist Graduate (TikTok Trust and Safety) - 2027 Start (PhD)](https://lifeattiktok.com/search/7665985896410368261) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Machine Learning Engineer Graduate (E-Commerce Recommendation Video) - 2027 Start](https://lifeattiktok.com/search/7678145401619237173) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Machine Learning Engineer Intern (Monetization Technology - Ads Core Global) - 2027 Summer](https://lifeattiktok.com/search/7687630614472149301) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Machine Learning MLOps Engineer Graduate (MLOps) - 2027 Start](https://lifeattiktok.com/search/7668700671828707589) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |

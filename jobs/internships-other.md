@@ -1,11 +1,13 @@
 # Internships and co-ops: Other
 
-1,465 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,467 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| CLEAR - Corporate | [Product Intern, C1](https://job-boards.greenhouse.io/clear/jobs/8507034) | New York, New York, United States |  | 2026-12-27 |  |
+| CLEAR - Corporate | [Product Intern, Travel](https://job-boards.greenhouse.io/clear/jobs/8507148) | New York, New York, United States |  | 2026-12-27 |  |
 | City of New York | [PEA Graduate Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624286-pea-graduate-intern) | New York City, NY, us |  | 2026-12-25 |  |
 | City of New York | [Desktop Support Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624246-desktop-support-intern) | New York, NY, us |  | 2026-12-25 |  |
 | City of New York | [PTS Public Facing Apps Graduate Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624201-pts-public-facing-apps-graduate-intern) | New York City, NY, us |  | 2026-12-25 |  |
@@ -754,5 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | NAI Northern California | [NAI NorCal - Commercial Real Estate - DoD Skillbridge Internship](https://jobs.lever.co/nainnorcal/c798af0d-d2ba-47b6-b94b-835fefdec40a) | San Jose, California |  | 2026-11-05 | defense-linked |
 | PacRim Marketing Group, Inc. | [Internship](https://pacrimmarketing.bamboohr.com/careers/9) · Spring 2026 | Honolulu, Hawaii, United States |  | 2026-11-05 |  |
 | Smileland Dental | [Internship](https://smileland-dental.breezy.hr/p/9aed0792cae6-internship) | Bakersfield, CA |  | 2026-11-05 |  |
-| Spotsylvania Animal Hospital | [Spotsylvania Animal Hospital - DVM/VMD Student Extern](https://job-boards.greenhouse.io/spotsylvaniaanimalhospital/jobs/5020566008) | Spotsylvania, Virginia, United States |  | 2026-11-05 |  |
-| Animal Care Center - Princeton | [Animal Care Center Princeton - DVM/VMD Extern](https://job-boards.greenhouse.io/animalcarecenterprinceton/jobs/4988842008) | Princeton, West Virginia, United States |  | 2026-11-05 |  |

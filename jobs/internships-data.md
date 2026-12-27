@@ -1,11 +1,12 @@
 # Internships and co-ops: Data, ML and AI
 
-1,344 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,341 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| CLEAR - Corporate | [Conversational AI & Member Experience Intern](https://job-boards.greenhouse.io/clear/jobs/8507036) · Spring 2027 | New York, New York, United States |  | 2026-12-27 |  |
 | ConnectPrep | [Data Analyst Internship](https://apply.workable.com/j/620BFD5091) | Washington, District of Columbia, United States |  | 2026-12-26 | US citizens/persons only |
 | Evolv Technologies Inc. | [Applied Scientist Intern, CV & Sensor Fusion (Summer 27)](https://apply.workable.com/j/D87892FB3B) · Summer 2027 | Waltham, Massachusetts, United States | $20 to $27/hour | 2026-12-26 |  |
 | City of New York | [Data Science Graduate Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624281-data-science-graduate-intern) | New York City, NY, us |  | 2026-12-25 |  |
@@ -65,7 +66,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Siemens | [Strategic Student Program: Turbulence Modeling Research Internship (Summer 2027, SIM STS FL&T)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/533065) · Summer 2027 |  |  | 2026-12-22 | FY2026 H-1B LCAs (68), no visa sponsorship |
 | T-Mobile | [Summer 2027 Product Manager, AI Consumer Services Internship](https://careers.t-mobile.com/summer-2027-product-manager-ai-consumer-services-internship/job/1CD3FFBD68BBC6E7C2B18949C2FC8565) · Summer 2027 | Bellevue, WA, US | $27 to $50/hour | 2026-12-22 |  |
 | The Wonderful Company | [Wonderful CSR Internship, Health and Wellness Data and Analytics](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968-wonderful-csr-internship-health-and-wellness-data-and-analytics) | Los Angeles, CA, us | $19/hour | 2026-12-22 |  |
-| Synopsys | [Summer 2027: AI for Power and Ground Design Intern](https://synopsys.avature.net/careers/JobDetail/AI-for-Power-and-Ground-Design-Intern-20154/20154) · Summer 2027 | Sunnyvale |  | 2026-12-22 | FY2026 H-1B LCAs (200) |
 | Synopsys | [Computational Mechanics & Meshing Summer 2027 Internship](https://synopsys.avature.net/careers/JobDetail/Computational-Mechanics-Meshing-19909/19909) · Summer 2027 | Sunnyvale | $33 to $41/hour | 2026-12-22 | FY2026 H-1B LCAs (200) |
 | Entergy | [Summer 2027, Student Intern (Data Scientist/Engineering)](https://jobs.entergy.com/job/New-Orleans-Summer-2027%2C-Student-Intern-%28Data-ScientistEngineering%29-Loui/1460543600/) · Summer 2027 | New Orleans, Louisiana, United States |  | 2026-12-22 | no visa sponsorship |
 | Motional | [2027 Research Engineering Intern – PhD – Behaviors](https://motional.com/open-positions/?gh_jid=8238532003#/8238532003) | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United |  | 2026-12-21 |  |
@@ -242,7 +242,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Proofpoint | [AI Intern — Education](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Draper-UT/AI-Intern---Education_R15115) | Draper, UT |  | 2026-12-11 | FY2026 H-1B LCAs (35) |
 | Rivian | [UIUC Research Park Intern - Data Analytics Intern](https://careers.rivian.com/careers-home/jobs/41266) · Spring 2027 | Champaign, Illinois | $25 to $40/hour | 2026-12-11 | no visa sponsorship |
 | Waymo | [2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation](https://careers.withwaymo.com/jobs?gh_jid=8471060) · Summer 2027 | Mountain View, CA, USA | $70 to $85/hour | 2026-12-11 |  |
-| Synopsys | [Summer 2027: Hardware-Assisted Verification & Agentic AI Intern](https://synopsys.avature.net/careers/JobDetail/Summer-2027-Hardware-Assisted-Verification-Agentic-AI-Intern-20029/20029) · Summer 2027 | Sunnyvale |  | 2026-12-11 | FY2026 H-1B LCAs (200) |
 | TikTok | [Machine Learning Engineer - Project Intern (Global Monetization Product and Technology) - 2027 Start](https://lifeattiktok.com/search/7716921021072296245) | San Jose, California, United States of America |  | 2026-12-11 | FY2026 H-1B LCAs (409) |
 | TikTok | [Machine Learning Engineer Intern (TikTok Eng - Privacy and Security) - 2027 Start (PhD)](https://lifeattiktok.com/search/7717553051272661253) | San Jose, California, United States of America |  | 2026-12-11 | FY2026 H-1B LCAs (409) |
 | TikTok | [Machine Learning Engineer - Intern (TikTok Privacy and Security) - 2027 Start](https://lifeattiktok.com/search/7717552744619428101) | San Jose, California, United States of America |  | 2026-12-11 | FY2026 H-1B LCAs (409) |
@@ -296,7 +295,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | JPMorgan Chase | [2027 Quantitative Research – Markets – Summer Internship - Analyst – United States](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774038) · Summer | New York, NY, United States |  | 2026-12-08 |  |
 | National Laboratory of the Rockies (NREL) | [Graduate Year Round Intern – Data Center Dynamic Modeling and Bulk Power System Impact Assessment](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Year-Round-Intern---Data-Center-Dynamic-Modeling-and-Bulk-Power-System-Impact-Assessment_R14678) | Golden, CO | $51,200 to $81,900 | 2026-12-08 |  |
 | XPENG | [Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL](https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002) | Santa Clara, CA |  | 2026-12-08 |  |
-| Synopsys | [Summer 2027: R&D Intern - AI-Driven FPGA](https://synopsys.avature.net/careers/JobDetail/Summer-2027-R-D-Intern-AI-Driven-FPGA-20005/20005) · Summer 2027 | Sunnyvale |  | 2026-12-08 | FY2026 H-1B LCAs (200) |
 | SAP | [SAP iXp Intern - Strategic AI Initiatives](https://jobs.sap.com/en/jobs/744000163268054/sap-ixp-intern-strategic-ai-initiatives/) | New York – Hudson Yards, New York, US |  | 2026-12-08 |  |
 | Mubit | [Research Intern](https://jobs.ashbyhq.com/mubit/49b1c4d0-0a92-48a8-9208-1b2fbfeb76e5) | San Francisco (hybrid) |  | 2026-12-07 |  |
 | Saronic | [Enterprise Technology Intern - AI and Automation (Summer 2027)](https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1) · Summer 2027 | Austin, TX |  | 2026-12-07 | defense-linked, US citizens/persons only |
@@ -756,3 +754,5 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Pramaana Labs | [Research Intern](https://jobs.ashbyhq.com/pramaana-labs/83f179da-9bc8-4146-b217-817b79e78fa0) | Palo Alto |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Expedition Technology | [Summer 2027 Internship in Digital Signal Processing & Machine Learning - Top Secret/SCI Clearance Required - R](https://jobs.gem.com/expedition-technology/am9icG9zdDoair7xTlrQy-15tKW6v7IO) · Summer 2027 | Herndon, VA | $35/hour | 2026-11-04 | US citizens/persons only, clearance |
 | SharkNinja | [Applied AI, Analytics & Data Science Intern Summer Opportunities (May-Aug 2027)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713808006) · Summer | Miami, Florida, United States; Needham, MA, United States |  | 2026-11-04 |  |
+| Center for Strategic and International Studies, Inc. | [Research Intern - Strategic Technologies Program (Winter 2026)](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4401761009) · Winter 2026 | Washington, D.C. | $18.40 to $20.40/hour | 2026-11-04 | FY2026 H-1B LCAs (8) |
+| LLNL | [Data Science Institute Undergraduate Student Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990015289136-data-science-institute-undergraduate-student-intern-summer-2027) · Summer 2027 | Livermore, CA, us (hybrid) | $23.26 to $31.62/hour | 2026-11-04 | defense-linked, clearance |

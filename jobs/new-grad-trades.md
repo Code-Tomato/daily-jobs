@@ -1,11 +1,16 @@
 # New grad and entry level: Skilled trades, service and retail
 
-5,231 open, newest first (by the date the scraper first saw them), updated 2026-12-26. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+5,231 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Better Homes and Gardens Real Estate Advantage Realty | [Real Estate Data Entry Operator](https://jobs.smartrecruiters.com/BetterHomesAndGardensRealEstateAdvantageRealty/744000169011419-real-estate-data-entry-operator) | Columbus, TX, us | $27.85 to $29.95/hour | 2026-12-27 |  |
+| Monarch Communities | [Server- Part Time](https://jobs.smartrecruiters.com/MonarchCommunities/744000169042729-server-part-time) | Watchung, NJ, us | $17/hour | 2026-12-27 |  |
+| Lookout Tavern | [Line Cook - Lookout Tavern North Phoenix - Paid Weekly](https://apply.workable.com/j/6970699245) | Phoenix, Arizona, United States | $17 to $21/hour | 2026-12-27 |  |
+| Rady Children's Health San Diego | [Orthopedic Technician 8 hours](https://jobs.rchsd.org/job/irvine/orthopedic-technician-8-hours/1717/105104008592) | Irvine, CA |  | 2026-12-27 |  |
+| Rady Children's Health San Diego | [EVS Attendant (Per Diem) - Environmental Services](https://jobs.rchsd.org/job/san-diego/evs-attendant-per-diem-environmental-services/1717/105090731504) | San Diego, CA | $23 to $32.81/hour | 2026-12-27 |  |
 | Siemens | [Inventory Team Member](https://jobs.siemens.com/en_US/externaljobs/JobDetail/533976) | Southaven, Mississippi, United States of America | $18/hour | 2026-12-26 | FY2026 H-1B LCAs (68) |
 | Siemens | [Forklift Warehouse Operator](https://jobs.siemens.com/en_US/externaljobs/JobDetail/533975) | Southaven, Mississippi, United States of America | $18/hour | 2026-12-26 | FY2026 H-1B LCAs (68), no visa sponsorship |
 | Aspen Skiing Company | [Jr. Sous Chef - Limelight Aspen](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000168922549-jr-sous-chef-limelight-aspen) | Aspen, CO, us |  | 2026-12-25 | FY2026 H-1B LCAs (1) |
@@ -160,7 +165,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | WM (Waste Management) | [CDL Truck Driver - Residential](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2354127) | West Boylston, MA, United States | $26.50/hour | 2026-12-22 |  |
 | 4th Day Trucking | [TD: CDL-A Night Shift Driver – Frequent Home Time / HAZMAT Req'd](https://4th-day-trucking.breezy.hr/p/c24422e66fc3-td-cdl-a-night-shift-driver-frequent-home-time-hazmat-req-d) | Gastonia, NC |  | 2026-12-22 |  |
 | AECOM | [Environmental Technician I](https://jobs.smartrecruiters.com/AECOM2/744000168243599-environmental-technician-i) | Niceville, FL, us |  | 2026-12-22 | no visa sponsorship |
-| AIR Communities | [Service Manager - Vista Apartment Homes](https://jobs.smartrecruiters.com/AIRCommunities/744000168325229-service-manager-vista-apartment-homes) | Philadelphia, PA, us | $70,000 to $75,000 | 2026-12-22 |  |
 | American Iron and Metal | [Heavy Equipment Operator](https://jobs.smartrecruiters.com/AmericanIronandMetal/744000168292569-heavy-equipment-operator) | Phoenix, AZ, us |  | 2026-12-22 |  |
 | AVE by Korman Communities | [Porter - *$500 SIGN-ON BONUS!*](https://job-boards.greenhouse.io/avebykormancommunities/jobs/4766212005) | Paradise Valley, Arizona |  | 2026-12-22 |  |
 | Avery Dennison | [Label Machine Operator - Night Shift, Wed:10:30pm-7am, Thurs-Sat 8pm-7-30am](https://jobs.smartrecruiters.com/AveryDennison/744000168289079-label-machine-operator-night-shift-wed-10-30pm-7am-thurs-sat-8pm-7-30am) | Charlotte, NC, us |  | 2026-12-22 | FY2026 H-1B LCAs (16) |
@@ -701,7 +705,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Cortland | [Front Door Waste Technician-Cortland Nona](https://job-boards.greenhouse.io/cortland/jobs/4549359009) | Orlando, FL |  | 2026-12-15 |  |
 | Delek US | [Terminal Operator - Tyler, TX](https://jobs.delekus.com/job/Tyler-Terminal-Operator-Tyler%2C-TX-TX-75703/1458495900/) | Tyler, TX, US |  | 2026-12-15 |  |
 | Due' Cucina | [Hot Line Cook](https://ats.rippling.com/duecucina/jobs/5083cb35-7a8c-4ebe-96b8-7e6660ba10f1) | Dallas, TX | $16 to $22.30/hour | 2026-12-15 |  |
-| Enterprise Products | [Technician, I & E Trainee (Midland, TX) - Sign on bonus](https://epco.taleo.net/careersection/it/jobdetail.ftl?job=000HCW&lang=en) | USA-Texas-Midland |  | 2026-12-15 |  |
 | Great Windows Services | [Field Installation Technician](https://jobs.hunterdouglas.com/division/greatwindowsservices/job/8235051003?gh_jid=8235051003) | Sanford, FL, United States | $65,000 | 2026-12-15 |  |
 | Great Windows Services | [Field Technician](https://jobs.hunterdouglas.com/division/greatwindowsservices/job/8234931003?gh_jid=8234931003) | Pompano Beach, FL, United States | $65,000 | 2026-12-15 |  |
 | Harvard University | [Animal Technician I](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017428944-animal-technician-i) | Cambridge, MA, us |  | 2026-12-15 | FY2026 H-1B LCAs (153), no visa sponsorship |
@@ -721,8 +724,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SGS | [Field Technician I](https://jobs.smartrecruiters.com/SGS/744000167018480-field-technician-i) | Sophia, WV, us |  | 2026-12-15 |  |
 | Silverado | [Full Time Cook](https://job-boards.greenhouse.io/silverado/jobs/5326421007) | Southlake, Texas | $20/hour | 2026-12-15 |  |
 | Soho House & Co. | [Busser - Dumbo](https://job-boards.eu.greenhouse.io/sohohouseco/jobs/5078639101) | Dumbo House, 55 Water St, Brooklyn, NY 11201 | $12/hour | 2026-12-15 |  |
-| Soho House & Co. | [Public Area Attendant - Soho Beach House Miami](https://job-boards.eu.greenhouse.io/sohohouseco/jobs/5078566101) | Soho Beach House Miami, 4385 Collins Ave, Miami Beach, FL 33140 |  | 2026-12-15 |  |
 | Soho House & Co. | [Public Area Attendant - Soho Beach House Miami](https://job-boards.eu.greenhouse.io/sohohouseco/jobs/5071777101) | Soho Beach House Miami, 4385 Collins Ave, Miami Beach, FL 33140 |  | 2026-12-15 |  |
+| Soho House & Co. | [Public Area Attendant - Soho Beach House Miami](https://job-boards.eu.greenhouse.io/sohohouseco/jobs/5078566101) | Soho Beach House Miami, 4385 Collins Ave, Miami Beach, FL 33140 |  | 2026-12-15 |  |
 | Spectrum Retirement Communities, LLC | [Housekeeper](https://jobs.smartrecruiters.com/SpectrumRetirementCommunities/3743990017436076-housekeeper) | Crestwood, MO, us |  | 2026-12-15 | FY2026 H-1B LCAs (1) |
 | Speedy Glass | [Flat Glass Technician Trainee](https://ats.rippling.com/speedyglass/jobs/6eeb0d79-c8c2-4f22-a0c7-ffc6f8054718) | Anchorage, AK |  | 2026-12-15 |  |
 | The Panaro Group | [EDM Operator](https://jobs.smartrecruiters.com/ThePanaroGroup/744000167027759-edm-operator) | Sussex, WI, us |  | 2026-12-15 |  |
@@ -753,6 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | MKS Instruments | [Assembler 2 (Conversion)](https://mksinst.wd1.myworkdayjobs.com/MKSCareersAmericas/job/Andover-MA/Assembler-2--Conversion-_R24465) | Andover, MA |  | 2026-12-14 | US citizens/persons only |
 | MKS Instruments | [Assembler 2 (Conversion)](https://mksinst.wd1.myworkdayjobs.com/MKSCareersAmericas/job/Andover-MA/Assembler-2--Conversion-_R24464) | Andover, MA |  | 2026-12-14 | US citizens/persons only |
 | Salt City Trucking | [TD- CDL-A Semi-Local Truck Driver –PAID TRAINING + $500 BONUS](https://salt-city-trucking.breezy.hr/p/800adb04b83b-td-cdl-a-semi-local-truck-driver-paid-training-500-bonus) | Charlotte, NC |  | 2026-12-13 |  |
-| Salt City Trucking | [TD: CDL-A Regional Night Driver –Up to $86K/Yr + PAID ORIENTATION / Hazmat Req'd](https://salt-city-trucking.breezy.hr/p/541d8ea23dcd-td-cdl-a-regional-night-driver-up-to-86k-yr-paid-orientation-hazmat-req-d) | Harlem, GA | $80,000 to $86,000 | 2026-12-13 |  |
-| Small Potato Trucking | [TD: Semi Local CDL-A Truck Driver – NC, SC & GA Routes / Ear Up to $89K Annual](https://small-potato-trucking.breezy.hr/p/6187fb48d26e-td-semi-local-cdl-a-truck-driver-nc-sc-ga-routes-ear-up-to-89k-annual) | Gastonia, NC |  | 2026-12-13 |  |
-| Macy's | [Wine Bar Server, San Francisco Union Square - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/REQ_831132) | San Francisco, CA, United States |  | 2026-12-13 |  |

@@ -1,11 +1,12 @@
 # New grad and entry level: Other engineering
 
-443 open, newest first (by the date the scraper first saw them), updated 2026-12-26.
+442 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| talentpluto | [Founding Engineer](https://apply.workable.com/j/CF062426B6) | San Francisco, California, United States | $150,000 to $250,000 | 2026-12-27 |  |
 | Egis Group | [Entry Level Highway Engineer](https://jobs.smartrecruiters.com/EgisGroup/744000168771793-entry-level-highway-engineer) | East Hartford, CT, us | $39 to $42/hour | 2026-12-24 | no visa sponsorship |
 | ICF | [Substation Protection & Controls Drafter - REMOTE](https://careers.icf.com/us/en/job/R2604195) | Reston, Virginia, United States of America (remote) | $67,355 to $114,503 | 2026-12-24 | no visa sponsorship |
 | ISG | [Substation Physical Engineer](https://isginc.pinpointhq.com/en/postings/ee33e72b-c487-4dba-92e9-947a4b5ae909) | North Olmsted, Ohio |  | 2026-12-24 |  |
@@ -24,7 +25,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | C5MI Insight | [Junior RTLS Engineer](https://job-boards.greenhouse.io/c5miinsightllc/jobs/4557301009) | Remote - United States | $96,584 to $115,000 | 2026-12-22 | US citizens/persons only |
 | Hyundai Motor America | [OBD Certification Engineer I](https://careers-americas.hyundai.com/hatci/job/superior-township-OBD-Certification-Engineer-I-MI-48198/1460551700/) | superior township, MI, US |  | 2026-12-22 |  |
 | Trilon Group | [Drainage Engineer EI](https://trilongroup.pinpointhq.com/en/postings/947655a1-ff53-4f22-a193-604ce916acec) | Orlando, Florida |  | 2026-12-22 |  |
-| Clera | [Founding Engineer](https://jobs.ashbyhq.com/Clera/5dba3ef8-9b49-43b2-9d04-ad86812cf076) | San Francisco | $150,000 to $250,000 | 2026-12-20 | no visa sponsorship |
 | Microsoft | [Technical Support Engineering](https://apply.careers.microsoft.com/careers/job/1970393557138282) | Charlotte, NC, US; Irving, TX, US; Fargo, ND, US | $70,500 to $153,200 | 2026-12-20 | FY2026 H-1B LCAs (6,067) |
 | Bosch | [Engineering Specialist I-II (depending on exp) C shift, Sunday- Tuesday, every other Saturday 6pm-6am](https://jobs.smartrecruiters.com/BoschGroup/744000167941950-engineering-specialist-i-ii-depending-on-exp-c-shift-sunday-tuesday-every-other-saturday-6pm-6am) | Roseville, CA, us | $26.50 to $32/hour | 2026-12-19 |  |
 | Esri | [DevSecOps Engineer I](https://www.esri.com/careers/5316256007?gh_jid=5316256007) | Redlands, CA | $79,040 to $133,016 | 2026-12-19 |  |
@@ -85,7 +85,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Microchip | [Engineer I - Corporate Applications](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Engineer-I---Corporate-Applications_R4509-26) | AZ - Chandler |  | 2026-12-06 |  |
 | Microchip | [Engineer I- Reliability](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Engineer-I--Reliability_R4708-26) | AZ - Chandler |  | 2026-12-06 |  |
 | Eyebot | [Junior Vision Engineer](https://jobs.ashbyhq.com/eyebot/77547a64-219f-4ed1-8aad-461021514cdc) | Boston | $90,000 to $120,000 | 2026-12-05 |  |
-| talentpluto | [Founding Engineer](https://apply.workable.com/j/BE654D1E68) | San Francisco, California, United States | $150,000 to $250,000 | 2026-12-05 |  |
 | Pinwheel | [Engineer, Integrations](https://job-boards.greenhouse.io/pinwheelapi/jobs/8223512003) | New York, NY (hybrid) | $90,000 to $100,000 | 2026-12-04 | no visa sponsorship |
 | Zachry Group | [Quality Project Specialist I](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16674) | Houston, TX, United States |  | 2026-12-04 |  |
 | Zachry Group | [Engineer I Process](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16695) | Houston, TX, United States |  | 2026-12-04 |  |
@@ -141,9 +140,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Microchip | [Engineer I- Applications](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/TX---Austin---Park-Centre/Engineer-I--Applications_R4993-26) | TX - Austin - Park Centre |  | 2026-11-24 |  |
 | Microchip | [Engineer I - Design](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/NY---Hauppauge/Engineer-I---Design_R4658-26) | NY - Hauppauge | $70,304 to $143,000 | 2026-11-21 |  |
 | Micron | [New College Grad - ENGINEER, TD IE OPS](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---ENGINEER--TD-IE-OPS_JR117346) | Boise, ID - Main Site |  | 2026-11-21 |  |
+| SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945916002?gh_jid=8945916002) | Hawthorne, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945874002?gh_jid=8945874002) | Washington, DC | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8941647002?gh_jid=8941647002) | Palo Alto, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
-| SpaceX | [Superintelligence (SI) Engineer, Special Programs - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8945916002?gh_jid=8945916002) | Hawthorne, CA | $135,000 to $235,000 | 2026-11-21 | US citizens/persons only, clearance |
 | Qualcomm | [Test Support Engineers (QGOV)](https://careers.qualcomm.com/careers/job/446722225089) | San Diego, CA, US | $35.10 to $52.60/hour | 2026-11-20 | FY2026 H-1B LCAs (45), clearance |
 | Symbotic | [Site Engineer](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmer-TX/Site-Engineer_R8544) | USA Wilmer, TX | $69,000 to $101,200 | 2026-11-20 | FY2026 H-1B LCAs (63) |
 | TEGNA Inc. | [Broadcast Engineer](https://boards.greenhouse.io/tegnainc/jobs/5300834007?gh_jid=5300834007) | KENS-TV San Antonio |  | 2026-11-20 |  |
