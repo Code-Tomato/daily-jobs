@@ -1,6 +1,6 @@
 # Internships and co-ops: Product, program and project management
 
-217 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
+216 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -111,7 +111,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | DocuSign | [Product Manager Intern](https://careers.docusign.com/careers-home/jobs/30625) | San Francisco, California |  | 2026-11-07 | no visa sponsorship |
 | TikTok | [GEO Content Product Manager Intern (TikTok Local Services) - 2027 Start](https://lifeattiktok.com/search/7696000178264361269) | San Jose, California, United States of America |  | 2026-11-07 | FY2026 H-1B LCAs (409) |
 | EC Electric | [Assistant Project Manager Internship](https://apply.workable.com/j/46CB37C0AD) | Hermiston, Oregon, United States | $25/hour | 2026-11-06 |  |
-| AlphaX | [Apprenticeship Program Manager - New Jersey](https://apply.workable.com/j/0009616164) | United States |  | 2026-11-06 |  |
 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/86B54BB911) · Summer 2027 | Waterville, Maine, United States | $24 to $29/hour | 2026-11-06 |  |
 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/6B34A9A4E5) · Summer 2027 | Utica, New York, United States | $24 to $29/hour | 2026-11-06 |  |
 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/94C2A22520) · Summer 2027 | Williamstown, Massachusetts, United States | $24 to $29/hour | 2026-11-06 |  |

@@ -1,11 +1,12 @@
 # New grad and entry level: Hardware, chips and embedded
 
-1,103 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,104 open, newest first (by the date the scraper first saw them), updated 2026-12-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Formosa Plastics USA | [Process Engineer I](https://jobs.dayforcehcm.com/en-US/fpcusa/CANDIDATEPORTAL/jobs/10953) | 201 Formosa Dr, Point Comfort, TX 77978, USA |  | 2026-12-28 |  |
 | National Vision | [Sales Associate - Optical Specialist - Part Time - Bilingual Spanish](https://jobs.smartrecruiters.com/NationalVision1/744000169035210-sales-associate-optical-specialist-part-time-bilingual-spanish) | Estero, FL, us |  | 2026-12-27 |  |
 | Marketech International Corporation USA | [Warehouse Associate – Semiconductor Projects](https://job-boards.greenhouse.io/marketechinternationalcorporationusa/jobs/4569071009) | Surprise, AZ |  | 2026-12-27 | FY2026 H-1B LCAs (26) |
 | AHRC NYC | [DSP Complex Needs - Brooklyn](https://jobs.smartrecruiters.com/AHRCNYC1/744000168894744-dsp-complex-needs-brooklyn) | Brooklyn, New York, us | $22/hour | 2026-12-25 | FY2026 H-1B LCAs (12) |
@@ -240,8 +241,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Viasat | [Systems Integration Engineer - Antenna Systems, Early Career](https://careers.viasat.com/careers-home/jobs/8991) | Duluth, Georgia | $77,000 to $144,000 | 2026-12-09 | US citizens/persons only |
 | Sierra Space | [RF Engineer I](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/RF-Engineer-I_R26346-1) | Louisville, CO | $77,403 to $106,450.50 | 2026-12-09 |  |
 | General Matter | [Electrical Engineer - Buildings (New Grad)](https://job-boards.greenhouse.io/generalmatter/jobs/5375921008) | Los Angeles, CA | $96,000 to $107,000 | 2026-12-09 |  |
-| SpaceX | [Electrical Hardware Engineer - Optical, Satellites (Starlink)](https://boards.greenhouse.io/spacex/jobs/8975105002?gh_jid=8975105002) | Palo Alto, CA | $115,000 to $185,000 | 2026-12-08 | US citizens/persons only |
 | SpaceX | [Electrical Hardware Engineer - Optical, Satellites (Starlink)](https://boards.greenhouse.io/spacex/jobs/8930411002?gh_jid=8930411002) | Redmond, WA | $105,000 to $175,000 | 2026-12-08 | US citizens/persons only |
+| SpaceX | [Electrical Hardware Engineer - Optical, Satellites (Starlink)](https://boards.greenhouse.io/spacex/jobs/8975105002?gh_jid=8975105002) | Palo Alto, CA | $115,000 to $185,000 | 2026-12-08 | US citizens/persons only |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8974112002) | Philadelphia, PA 19115 / 40.090437525 / -75.038427814 | $18/hour | 2026-12-08 | FY2026 H-1B LCAs (1) |
 | Eye Care Partners | [Optical Sales Associate - Paid Training!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8974263002) | Montgomery, AL |  | 2026-12-08 |  |
 | Eye Care Partners | [Optical Sales Associate - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8974222002) | Tucson, AZ |  | 2026-12-08 |  |
@@ -755,4 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ISG | [Graduate Engineer - Electrical](https://isginc.pinpointhq.com/en/postings/054e0398-fd6c-4078-88ce-9f267dcf813b) | Green Bay, Wisconsin |  | 2026-11-04 |  |
 | ISG | [Electrical Engineer](https://isginc.pinpointhq.com/en/postings/83749e61-35a0-417f-9776-10c315cac2ba) | North Olmsted, Ohio |  | 2026-11-04 | US citizens/persons only |
 | Lam Research | [2027 PhD College Graduate - Process Engineer 3](https://careers.lamresearch.com/careers/job/1099556944140) | Fremont, CA, US | $104,000 to $192,000 | 2026-11-03 | FY2026 H-1B LCAs (278) |
-| John Deere | [Engineer, Electrical Systems](https://careers.deere.com/careers/job/137483239881) | Dubuque, IA, US |  | 2026-11-03 | no visa sponsorship |

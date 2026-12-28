@@ -1,6 +1,6 @@
 # Internships and co-ops: Hardware, chips and embedded
 
-890 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+890 open, newest first (by the date the scraper first saw them), updated 2026-12-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 

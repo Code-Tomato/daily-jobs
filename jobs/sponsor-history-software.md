@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Software engineering
 
-749 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
+750 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -200,6 +200,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Medtronic | [Software Engineer I - CRM](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Minneapolis-Minnesota-United-States-of-America/Software-Engineer-I---CRM_R82448) | Minneapolis, Minnesota, United States of America | $74,400 to $111,600 | 2026-11-21 | FY2026 H-1B LCAs (229) |
 | ServiceNow | [Security Software Engineer Intern](https://jobs.smartrecruiters.com/ServiceNow/744000162827365-security-software-engineer-intern) | Kirkland, Washington, us | $58.96/hour | 2026-11-21 | FY2026 H-1B LCAs (656) |
 | Texas Tech University | [Business Intelligence Developer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=916871) | Lubbock, Texas, US | $21.39 to $34.23/hour | 2026-11-21 | FY2026 H-1B LCAs (87) |
+| Republic Services | [Inbound Waste Audit Specialist](https://jobs.republicservices.com/us/en/job/R-188828) | Beacon, New York, United States of America | $19.40 to $26.67/hour | 2026-11-20 | FY2026 H-1B LCAs (17) |
 | CrowdStrike | [Product Engineering Intern - Falcon Guardian](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Product-Engineering-Intern---Falcon-Guardian_R30622) · Spring 2027 | USA - Sunnyvale, CA | $38 to $45/hour | 2026-11-20 | FY2026 H-1B LCAs (99) |
 | Symbotic | [Intern- Software Engineer, Front-End](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1) | USA Austin, TX | $32 to $44/hour | 2026-11-20 | FY2026 H-1B LCAs (63) |
 | Cadence | [Software Engineering Intern - Circuit Simulation infrastructure](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254-1) | SAN JOSE | $31.63 to $58.75/hour | 2026-11-20 | FY2026 H-1B LCAs (2) |

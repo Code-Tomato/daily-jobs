@@ -1,11 +1,13 @@
 # Early careers at employers with H-1B filing history: Other
 
-512 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
+511 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Republic Services | [Spotter](https://jobs.republicservices.com/us/en/job/R-190529) | El Mirage, California, United States of America | $16.90 to $22.17/hour | 2026-12-28 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Transfer Station Spotter](https://jobs.republicservices.com/us/en/job/R-189565) | Sarasota, Florida, United States of America |  | 2026-12-28 | FY2026 H-1B LCAs (17) |
 | BAYADA Home Health Care | [Direct Support Professional](https://jobs.bayada.com/en/jobs?gh_jid=8999753002) | Millsboro, DE 19966 / 38.610949167 / -75.224152741 | $17.50 to $18/hour | 2026-12-25 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Home Care Professional](https://jobs.bayada.com/en/jobs?gh_jid=8999705002) | Palm Coast, FL 32135 / 29.55264 / -81.233688 | $16 to $18/hour | 2026-12-25 | FY2026 H-1B LCAs (1) |
 | Kravet LLC | [Lee Jofa Textile Design Internship](https://kravet.recruitee.com/o/lee-jofa-textile-design-internship) | New York, NY, US | $17/hour | 2026-12-25 | FY2026 H-1B LCAs (2) |
@@ -152,7 +154,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Elevance Health | [Outreach Care Specialist, CareBridge](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/TN-NASHVILLE-501-GREAT-CIRCLE-RD/Outreach-Care-Specialist--CareBridge_JR213525) | TN-NASHVILLE, 501 GREAT CIRCLE RD |  | 2026-12-02 | FY2026 H-1B LCAs (233) |
 | First National Bank of America | [BSA Fraud Investigator](https://job-boards.greenhouse.io/firstnationalbankofamerica/jobs/5497538008) | East Lansing, Michigan |  | 2026-12-02 | FY2026 H-1B LCAs (1) |
 | Kiewit | [Quality Intern Summer 2027](https://kiewitcareers.kiewit.com/job/Dallas-Quality-Intern-Summer-2027-TX-75201/1454779900/) · Summer 2027 | Lenexa, KS, US | $15 to $23/hour | 2026-12-02 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Clerk for Truck Shop Fleet](https://jobs.republicservices.com/us/en/job/R-188973) | Kenedy, Texas, United States of America |  | 2026-12-02 | FY2026 H-1B LCAs (17) |
 | Toyota Research Institute | [Seedling Foundry Intern, Human-Scale Mobility](https://jobs.lever.co/tri/ffaf099f-9456-44bb-aa0a-bbacc003e704) | Los Altos, CA | $45 to $70/hour | 2026-12-02 | FY2026 H-1B LCAs (21) |
 | Baylor Scott & White Health | [Access Services Rep 1](https://jobs.bswhealth.com/us/en/job/26021648) | Mckinney, Texas, United States |  | 2026-12-01 | FY2026 H-1B LCAs (13) |
 | Microsoft | [Product Design: Internship Opportunities for University Students](https://apply.careers.microsoft.com/careers/job/1970393557004807) · Summer 2027 | Redmond, WA, US | $5,690 to $12,250/month | 2026-12-01 | FY2026 H-1B LCAs (6,067) |
@@ -181,7 +182,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Medtronic | [Shipping and Receiving Clerk II- 3rd Shift](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Memphis-Tennessee-United-States-of-America/Shipping-and-Receiving-Clerk-II--3rd-Shift_R82789-2) | Memphis, Tennessee, United States of America | $42,000 to $63,000 | 2026-11-25 | FY2026 H-1B LCAs (229) |
 | Medtronic | [Surgical Onsite Specialist (West Idaho)](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Boise-Idaho-United-States-of-America/Surgical-Onsite-Specialist--West-Idaho-_R82116-2) | Boise, Idaho, United States of America (remote) | $70,000 | 2026-11-25 | FY2026 H-1B LCAs (229) |
 | Northwestern Memorial Healthcare | [CT Scan Tech In-house Registry Rotating](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000163531790-ct-scan-tech-in-house-registry-rotating) | Sandwich, IL, us |  | 2026-11-25 | FY2026 H-1B LCAs (69) |
-| Republic Services | [Spotter](https://jobs.republicservices.com/us/en/job/R-188965) | Colorado Springs, Colorado, United States of America | $15.16 to $19.52/hour | 2026-11-25 | FY2026 H-1B LCAs (17) |
 | Entegris | [Quality Inspector II](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Danbury-CT/Quality-Inspector-II_REQ-16166) | Danbury, CT | $22 to $26/hour | 2026-11-24 | FY2026 H-1B LCAs (29) |
 | M&T Bank | [Teller Part time (25 hours)](https://mtb.wd5.myworkdayjobs.com/MTB/job/Mahanoy-City-PA/Teller-Part-time--25-hours-_R92375) | Mahanoy City, PA | $18 to $26.21/hour | 2026-11-24 | FY2026 H-1B LCAs (52) |
 | Community Resources for Justice | [Employment Placement Specialist](https://ats.rippling.com/crjcareers/jobs/cfe98cf1-68a7-43eb-b1c7-ad202758469e) | Manchester, NH | $20/hour | 2026-11-24 | FY2026 H-1B LCAs (2) |
@@ -256,7 +256,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Entegris | [Continuous Improvement Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Continuous-Improvement-Intern_REQ-15861) · Summer 2027 | Billerica, MA | $20 to $30/hour | 2026-11-11 | FY2026 H-1B LCAs (29) |
 | Entegris | [Continuous Improvement Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Bedford-MA/Continuous-Improvement-Intern_REQ-15862) · Summer 2027 | Bedford, MA | $20 to $30/hour | 2026-11-11 | FY2026 H-1B LCAs (29) |
 | InterSystems | [Technical Services Co-op](https://job-boards.greenhouse.io/intersystems/jobs/8200550003) | Boston, MA | $30/hour | 2026-11-11 | FY2026 H-1B LCAs (53) |
-| Republic Services | [Heavy Equip PM Tech North Skull Valley, UT!](https://jobs.republicservices.com/us/en/job/R-188307) | North Skull Valley, Utah, United States of America |  | 2026-11-11 | FY2026 H-1B LCAs (17) |
 | Baylor Scott & White Health | [Police Dispatcher](https://jobs.bswhealth.com/us/en/job/26003694) | Dallas, Texas, United States |  | 2026-11-11 | FY2026 H-1B LCAs (13) |
 | Baylor Scott & White Health | [Police Detective Dallas](https://jobs.bswhealth.com/us/en/job/25019758) | Dallas, Texas, United States |  | 2026-11-11 | FY2026 H-1B LCAs (13) |
 | Siemens Energy | [Working Student - Product Integrity & TQM](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Working-Student-Product-Integrity-TQM/307211) | Richland, Mississippi, United States |  | 2026-11-11 | FY2026 H-1B LCAs (88) |
@@ -432,10 +431,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bank of America | [Fraud Servicing ATM/Zelle Class- 2nd Shift](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Fort-Worth/Fraud-Servicing-ATM-Zelle-Class--2nd-Shift_26039465) | Fort Worth |  | 2026-10-27 | FY2026 H-1B LCAs (2) |
 | Elevance Health | [CarelonRx Intern - Summer 2027](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/FL-LAKE-MARY-3200-LAKE-EMMA-RD-STE-1000/CarelonRx-Intern---Summer-2027_JR211120-1) · Summer 2027 | FL-LAKE MARY, 3200 LAKE EMMA RD, STE 1000 |  | 2026-10-27 | FY2026 H-1B LCAs (233) |
 | Natera | [Shipping Specialist - Pleasanton, CA (Day Shift)](https://job-boards.greenhouse.io/natera/jobs/6230422004) | Pleasanton, CA | $17.09 to $21.37/hour | 2026-10-27 | FY2026 H-1B LCAs (71) |
-| Samsara | [(New Grad) Account Development Representative II - Atlanta](https://www.samsara.com/company/careers/roles/8325055?gh_jid=8325055) | Atlanta, Georgia, United States (hybrid) | $54,621 to $73,440 | 2026-10-27 | FY2026 H-1B LCAs (66) |
 | Samsara | [(New Grad) Account Development Representative II - Atlanta](https://www.samsara.com/company/careers/roles/8325360?gh_jid=8325360) | Atlanta, Georgia, United States (hybrid) | $54,621 to $73,440 | 2026-10-27 | FY2026 H-1B LCAs (66) |
-| Samsara | [(New Grad) Account Development Representative II - Phoenix](https://www.samsara.com/company/careers/roles/8325356?gh_jid=8325356) | Phoenix, Arizona, United States (hybrid) | $54,621 to $73,400 | 2026-10-27 | FY2026 H-1B LCAs (66) |
+| Samsara | [(New Grad) Account Development Representative II - Atlanta](https://www.samsara.com/company/careers/roles/8325055?gh_jid=8325055) | Atlanta, Georgia, United States (hybrid) | $54,621 to $73,440 | 2026-10-27 | FY2026 H-1B LCAs (66) |
 | Samsara | [(New Grad) Account Development Representative II - Phoenix](https://www.samsara.com/company/careers/roles/8325054?gh_jid=8325054) | Phoenix, Arizona, United States (hybrid) | $54,621 to $73,400 | 2026-10-27 | FY2026 H-1B LCAs (66) |
+| Samsara | [(New Grad) Account Development Representative II - Phoenix](https://www.samsara.com/company/careers/roles/8325356?gh_jid=8325356) | Phoenix, Arizona, United States (hybrid) | $54,621 to $73,400 | 2026-10-27 | FY2026 H-1B LCAs (66) |
 | Chevron | [Field Specialist](https://careers.chevron.com/job/carlsbad/field-specialist/38138/102254955280) | Carlsbad, New Mexico |  | 2026-10-22 | FY2026 H-1B LCAs (12) |
 | Accenture | [Field Services Support Practitioner 6496751](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/TX---Houston/Field-Services-Support-Practitioner-6496751_14746210) | TX - Houston | $25 to $30/hour | 2026-10-22 | FY2026 H-1B LCAs (1,991) |
 | Accenture | [Field Services Support Practitioner 6496709](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/San-Diego-12680-High-Bluff-Dr-Corp/Field-Services-Support-Practitioner-6496709_14746171-1) | San Diego, 12680 High Bluff Dr, Corp | $25 to $30/hour | 2026-10-22 | FY2026 H-1B LCAs (1,991) |

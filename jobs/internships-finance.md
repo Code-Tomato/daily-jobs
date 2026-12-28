@@ -1,6 +1,6 @@
 # Internships and co-ops: Finance, accounting and banking
 
-692 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
+691 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -605,7 +605,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Principal Financial Group | [Intern - Investment Solutions (Summer 2027)](https://careers.principal.com/careers-home/jobs/53110) · Summer 2027 | Des Moines, Iowa | $29/hour | 2026-10-20 |  |
 | Constellation Energy | [Drexel Accounting Analyst Co-op (Spring/Summer 2027) - Philadelphia](https://jobs.constellationenergy.com/careers-home/jobs/140026) · Summer 2027 | Kennett Square, Pennsylvania |  | 2026-10-20 |  |
 | Hilltop Holdings | [IT Audit Intern](https://ejlu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/HilltopHoldingsAllJobs/job/32250) | Dallas, TX, United States |  | 2026-10-20 | no visa sponsorship |
-| Humana | [Summer 2027 MBA Internship – Insurance Services](https://careers.humana.com/us/en/job/R-433591) · Summer 2027 | Louisville, Kentucky, United States of America | $37,440 to $96,800 | 2026-10-20 | no visa sponsorship |
 | SIG | [ETF Sales + Capital Markets Co-op](https://careers.sig.com/careers-home/jobs/11668) | Bala Cynwyd (Greater Philadelphia), Pennsylvania |  | 2026-10-20 | no visa sponsorship |
 | SIG | [Trading Operations Co-op with Drexel University](https://careers.sig.com/careers-home/jobs/11666) | Bala Cynwyd (Greater Philadelphia), Pennsylvania |  | 2026-10-20 |  |
 | First American | [Commercial Title Underwriting Graduate Intern (Summer 2027)](https://careers.firstam.com/us/en/job/R059172) · Summer 2027 | Clayton, Missouri, United States of America | $30 to $34/hour | 2026-10-20 |  |

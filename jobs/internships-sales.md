@@ -1,11 +1,14 @@
 # Internships and co-ops: Sales, marketing and communications
 
-994 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+994 open, newest first (by the date the scraper first saw them), updated 2026-12-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Our National Conversation | [Writer Intern](https://jobs.smartrecruiters.com/OurNationalConversation/744000169068429-writer-intern) | Santa Monica, CA, us (remote) |  | 2026-12-28 |  |
+| Our National Conversation | [Editorial Intern](https://jobs.smartrecruiters.com/OurNationalConversation/744000169068359-editorial-intern) | Los Angeles, CA, us (remote) |  | 2026-12-28 |  |
+| SAP | [SAP Customer Success iXp Intern – SAP Experience Center Showcase Support](https://jobs.sap.com/en/jobs/744000168815949/sap-customer-success-ixp-intern-sap-experience-center-showcase-support/) | Chicago, Illinois, US |  | 2026-12-28 |  |
 | CLEAR - Corporate | [Brand Protection & Security Intelligence Intern](https://job-boards.greenhouse.io/clear/jobs/8506274) | New York, New York, United States |  | 2026-12-27 |  |
 | CLEAR - Corporate | [Channel Partnerships MBA Intern](https://job-boards.greenhouse.io/clear/jobs/8507032) · Spring 2027 | New York, New York, United States |  | 2026-12-27 |  |
 | CLEAR - Corporate | [Content & Creative Intern](https://job-boards.greenhouse.io/clear/jobs/8506272) · Spring 2027 | New York, New York, United States |  | 2026-12-27 |  |
@@ -235,9 +238,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SAP | [SAP Customer Success iXp Intern – SAP Innovation Experience Customer Engagement Support NYC](https://jobs.sap.com/en/jobs/744000165850659/sap-customer-success-ixp-intern-sap-innovation-experience-customer-engagement-support-nyc/) | New York, New York, US |  | 2026-12-08 |  |
 | SAP IT Business Systeme | [SAP Customer Success iXp Intern – SAP Innovation Experience Customer Engagement Support NYC](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165850659-sap-customer-success-ixp-intern-sap-innovation-experience-customer-engagement-support-nyc) | New York, New York, us |  | 2026-12-08 |  |
 | SAP | [SAP iXp Intern - Sales Performance Management - Information Security Specialist](https://jobs.sap.com/en/jobs/744000164916069/sap-ixp-intern-sales-performance-management-information-security-specialist/) | New York, New York, US |  | 2026-12-08 |  |
-| SAP | [SAP iXp Intern - Customer Advisory](https://jobs.sap.com/en/jobs/744000164372580/sap-ixp-intern-customer-advisory/) | New York, New York, US |  | 2026-12-08 |  |
 | SAP | [SAP iXp Intern - NA Campaign Advisory & Execution](https://jobs.sap.com/en/jobs/744000163541279/sap-ixp-intern-na-campaign-advisory-execution/) | Alpharetta, Georgia, US |  | 2026-12-08 |  |
-| SAP | [SAP iXp Intern - Premium Engagements CS&D Northeast and Canada](https://jobs.sap.com/en/jobs/744000163554839/sap-ixp-intern-premium-engagements-csd-northeast-and-canada/) | Newtown Square, Pennsylvania, US |  | 2026-12-08 |  |
 | Onsharp | [Marketing Intern](https://onsharp.bamboohr.com/careers/80) | Fargo, North Dakota, United States |  | 2026-12-08 |  |
 | Deepki | [Platform Adoption Specialist Internship - New York - January 2027](https://careers.deepki.com/jobs/8824366-platform-adoption-specialist-internship-new-york-january-2027) | New York, United States |  | 2026-12-07 |  |
 | Panterra Global Ltd | [Intern - East or West Coast (Remote)](https://panterra.bamboohr.com/careers/77) | San Francisco, California, United States (Remote) | $20/hour | 2026-12-07 |  |
@@ -755,4 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ProSidian Consulting, LLC | [Communications Intern / Communications [COC0071268]](https://jobs.smartrecruiters.com/prosidianconsulting/744000077421635-communications-intern-communications-coc0071268-) | Charlotte, NC, us |  | 2026-11-04 |  |
 | ALKU | [Sales Internship Program](https://boards.greenhouse.io/alku/jobs/6674287?gh_jid=6674287) | Herndon, VA |  | 2026-11-04 | no visa sponsorship |
 | ALKU | [Sales Internship Program](https://boards.greenhouse.io/alku/jobs/6674267?gh_jid=6674267) | Franklin, TN |  | 2026-11-04 | no visa sponsorship |
-| MBJ Network | [Video Editor - Intern](https://jobs.smartrecruiters.com/MBJNetwork/744000063662017-video-editor-intern) | Lombard, IL, us |  | 2026-11-04 |  |

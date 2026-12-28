@@ -1,6 +1,6 @@
 # Internships and co-ops: Skilled trades, service and retail
 
-620 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
+593 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -196,16 +196,12 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Entergy | [Apprentice 1st Year - Journeyman Lineman (Transmission)](https://jobs.entergy.com/job/Little-Rock-Apprentice-1st-Year-Journeyman-Lineman-%28Transmission%29-Arka/1453211100/) | Little Rock, Arkansas, United States |  | 2026-11-24 | no visa sponsorship |
 | Black & Veatch | [Engineering Technician Intern](https://careers.bv.com/job/Overland-Park-Engineering-Technician-Intern-KS-66062/1458571333/) | Overland Park, KS, US |  | 2026-11-21 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | AEP | [Lineman Intern](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Chickasha-OK/Lineman-Intern_R21101) | Chickasha, OK |  | 2026-11-21 |  |
-| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-188843) | Savannah, Georgia, United States of America |  | 2026-11-21 | FY2026 H-1B LCAs (17) |
 | Acds | [CNC Fabricators - Intern and Apprenticeship](https://jobs.lever.co/acds/773de45d-ff76-49bc-821a-34009327a68f) | Bentonville, AR | $15/hour | 2026-11-21 |  |
 | Loenbro | [Apprentice Electrician](https://job-boards.greenhouse.io/loenbro/jobs/4517681009) | Huntsville, AL |  | 2026-11-21 | FY2026 H-1B LCAs (4) |
 | Rockwell Automation | [Co-op, Process Standardization & Delivery Automation (LCS)](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Co-op--Process-Standardization---Delivery-Automation--LCS-_R26-5072-1) | Mayfield Heights, Ohio, United States |  | 2026-11-21 | FY2026 H-1B LCAs (86), no visa sponsorship |
 | The San Francisco Standard | [Food Reporter Intern](https://the-san-francisco-standard.breezy.hr/p/90936cf8bc07-food-reporter-intern) | San Francisco, CA |  | 2026-11-21 |  |
 | Xcel Energy | [Control Room Operator B - Apprentice](https://xcelenergy.wd1.myworkdayjobs.com/External/job/Hobbs-NM-88241/Control-Room-Operator-B---Apprentice_JR116660-1) | Hobbs, NM, 88241 | $31.33/hour | 2026-11-21 | clearance |
 | Service Corporation International | [Funeral Director Apprentice](https://sci.wd5.myworkdayjobs.com/SCI/job/NC---Cary/Funeral-Director-Apprentice_Req169276) | NC - Cary |  | 2026-11-21 |  |
-| Republic Services | [Diesel Technician Apprentice-paid Training](https://jobs.republicservices.com/us/en/job/R-188740) | Indianapolis, Indiana, United States of America |  | 2026-11-20 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-188743) | Fort Wayne, Indiana, United States of America |  | 2026-11-20 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-181194) | N Charleston, South Carolina, United States of America |  | 2026-11-20 | FY2026 H-1B LCAs (17) |
 | Xcel Energy | [Journeyman Lineman/Advanced Step (5th step or higher) Apprentice Lineman - Mankato, MN](https://xcelenergy.wd1.myworkdayjobs.com/External/job/Mankato-MN-56001/Journeyman-Lineman-Advanced-Step--5th-step-or-higher--Apprentice-Lineman---Mankato--MN_JR117675-1) | Mankato, MN, 56001 | $49.82 to $62.27/hour | 2026-11-20 |  |
 | ENSCO, Inc. | [SkillBridge Plumber Intern](https://job-boards.greenhouse.io/ensco/jobs/5486959008) | Pueblo, Colorado, United States |  | 2026-11-20 | US citizens/persons only, clearance |
 | Entegris | [Maintenance Technician Apprentice](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Chaska-MN/Maintenance-Technician-Apprentice_REQ-13941) | Chaska, MN | $28 to $32/hour | 2026-11-20 | FY2026 H-1B LCAs (29) |
@@ -240,8 +236,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | PNE | [Apprentice Electrician](https://pneco.bamboohr.com/careers/395) | Vancouver, Washington, United States |  | 2026-11-11 |  |
 | University of Chicago | [Apprentice Electrician](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Apprentice-Electrician_JR35615) | Chicago, IL | $30.45/hour | 2026-11-11 | FY2026 H-1B LCAs (15) |
 | Palmetto Propane | [Propane Service Technician Apprentice - Moncks Corner](https://palmettopropane.bamboohr.com/careers/243) | Moncks Corner, South Carolina, United States |  | 2026-11-10 |  |
-| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-188180) | Englewood, Colorado, United States of America | $15.30 to $24.95/hour | 2026-11-10 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Diesel Technician Apprentice-paid Training](https://jobs.republicservices.com/us/en/job/R-188182) | Springfield, Illinois, United States of America | $16 to $21.30/hour | 2026-11-10 | FY2026 H-1B LCAs (17) |
 | A Plus Garage Doors - Utah | [Garage Door - Install Apprentice](https://job-boards.greenhouse.io/aputah/jobs/4487395009) | West Valley City, UT | $18 to $20/hour | 2026-11-10 |  |
 | Guild Garage Group | [Garage Door - Install Apprentice](https://job-boards.greenhouse.io/guildgaragegroup/jobs/4487396009) | A Plus Garage Doors - West Valley City, UT | $18 to $20/hour | 2026-11-10 |  |
 | Octant Bio | [Octant Apprentice](https://www.octant.bio/jobs?gh_jid=6251988004) | Emeryville, California, United States | $100,000 | 2026-11-10 |  |
@@ -497,22 +491,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Fluor | [SPR - Journeyman Electrician - Apprentice License](https://careers.fluor.com/careers/job/1099553563749) | Ft Worth, US-TX, United States |  | 2026-10-21 |  |
 | Fluor | [Apprentice Electrician (TS/SCI with Polygraph Clearance Required)](https://careers.fluor.com/careers/job/1099552525319) | Aurora, US-CO, United States | $25 to $30/hour | 2026-10-21 | US citizens/persons only, clearance |
 | Black & Veatch | [Laborer Apprentice 1 (Solar)](https://careers.bv.com/OCI/job/Livingston-Laborer-Apprentice-1-%28Solar%29-TX-77351/1446250733/) | Livingston, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
-| Republic Services | [Heavy Equipment Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-185932) | Odessa, Texas, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-185926) | Galena, Kansas, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-185903) | Osage Beach, Missouri, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-185911) | Grand Junction, Colorado, United States of America | $15.30 to $21.30/hour | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Heavy Equipment Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-185936) | Douglas, Wyoming, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-185915) | Brunswick, Georgia, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-186214) | W Columbia, South Carolina, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-186039) | Beaufort, South Carolina, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-185912) | Mauston, Wisconsin, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Heavy Equipment Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-186215) | Eastover, South Carolina, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Diesel Technician Apprentice](https://jobs.republicservices.com/us/en/job/R-185927) | Pleasant Grove, Utah, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Heavy Equipment Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-186216) | Bishopville, South Carolina, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-185920) | Pinconning, Michigan, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-185924) | Allentown, Pennsylvania, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-185922) | Auburn, Massachusetts, United States of America | $16 to $25.45/hour | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-185925) | Fall River, Massachusetts, United States of America | $16 to $23.45/hour | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Kimberly-Clark | [Maintenance Technical Intern](https://kimberlyclark.wd1.myworkdayjobs.com/GLOBAL/job/Corinth-MS-USA/Maintenance-Technical-Intern_886058-2) | Corinth, MS, USA | $25/hour | 2026-10-20 |  |
 | Primoris | [All Level Lineman, Apprentice, & Foreman - Michael Roberson](https://prim.wd108.myworkdayjobs.com/Primoris/job/Texas/All-Level-Lineman--Apprentice----Foreman---Michael-Roberson_JR100853-1) | Texas |  | 2026-10-20 |  |
 | Primoris | [UG Apprentice 1-8](https://prim.wd108.myworkdayjobs.com/Primoris/job/Florida/UG-Apprentice-1-8_JR101871) | Florida |  | 2026-10-20 |  |
@@ -577,11 +555,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Disney | [Retail Store Design Intern, Spring 2027](https://disney.wd5.myworkdayjobs.com/disneycareer/job/Kissimmee-FL-USA/Retail-Store-Design-Intern--Spring-2027_10160408-2) · Spring 2027 | Kissimmee, FL, USA | $23/hour | 2026-10-20 |  |
 | Boston Scientific | [Cardiac Monitoring Technician - Apprenticeship](https://bostonscientific.eightfold.ai/careers/job/563602813819117) | Houston, TX, US |  | 2026-10-20 | no visa sponsorship |
 | Waymo | [2027 Summer Intern, MS/PhD, Semantics](https://careers.withwaymo.com/jobs?gh_jid=8244128) · Summer 2027 | Mountain View, California, USA | $70 to $85/hour | 2026-10-20 |  |
-| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-186208) | Bishopville, South Carolina, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Diesel Technician Apprentice](https://jobs.republicservices.com/us/en/job/R-186235) | Ft Lauderdale, Florida, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-185914) | Dexter, Missouri, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-185913) | Palm Bay, Florida, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-185918) | York Haven, Pennsylvania, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | Bosch | [Technical Functions/Maintenance Intern / Co-op - Spring 2027](https://jobs.smartrecruiters.com/BoschGroup/744000153189200-technical-functions-maintenance-intern-co-op-spring-2027) · Spring 2027 | Florence, KY, us |  | 2026-10-20 | no visa sponsorship |
 | Astranis | [Assembly, Integration, and Test Intern (Summer 2027)](https://job-boards.greenhouse.io/astranis/jobs/4704761006) · Summer 2027 | San Francisco | $29/hour | 2026-10-20 | US citizens/persons only |
 | Astranis | [Assembly, Integration, and Test Intern (Winter 2027)](https://job-boards.greenhouse.io/astranis/jobs/4704759006) · Winter 2027 | San Francisco | $29/hour | 2026-10-20 | US citizens/persons only |

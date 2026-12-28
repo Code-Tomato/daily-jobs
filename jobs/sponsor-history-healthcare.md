@@ -1,11 +1,13 @@
 # Early careers at employers with H-1B filing history: Healthcare
 
-3,098 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,100 open, newest first (by the date the scraper first saw them), updated 2026-12-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Texas Health Resources | [Registered Nurse (RN) – PCCU Surgical Telemetry PRN III Nights](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013121&lang=en) | Dallas |  | 2026-12-28 | FY2026 H-1B LCAs (6) |
+| Texas Health Resources | [Registered Nurse, RN II - CVICU - PRN](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012670&lang=en) | Arlington |  | 2026-12-28 | FY2026 H-1B LCAs (6) |
 | Texas Children's Hospital | [Patient Care Assistant- West Campus Emergency Center](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429861) | Katy, TX, United States |  | 2026-12-27 | FY2026 H-1B LCAs (15) |
 | Texas Children's Hospital | [Patient Care Assistant- West Campus Emergency Center](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429860) | Katy, TX, United States |  | 2026-12-27 | FY2026 H-1B LCAs (15) |
 | Baylor Scott & White Health | [Patient Services Specialist 1 - Urgent Care (PRN) / Southlake](https://jobs.bswhealth.com/us/en/job/26022256) | Southlake, Texas, United States |  | 2026-12-27 | FY2026 H-1B LCAs (13) |
@@ -754,5 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BAYADA Home Health Care | [Home Health Physical Therapist Assistant](https://jobs.bayada.com/en/jobs?gh_jid=8982884002) | Falmouth, MA 02540 / 41.563507263 / -70.619632997 | $45 to $52/hour | 2026-12-12 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Home Health Physical Therapist Assistant](https://jobs.bayada.com/en/jobs?gh_jid=8982881002) | South Yarmouth, MA 02664 / 41.668008826 / -70.198443077 | $45 to $52/hour | 2026-12-12 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Home Health Registered Nurse - Float RN Case Manager](https://jobs.bayada.com/en/jobs?gh_jid=8983203002) | Wilmington, MA 01887 / 42.557759298 / -71.172713717 | $60 to $70/hour | 2026-12-12 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Home Health Speech Language Pathologist](https://jobs.bayada.com/en/jobs?gh_jid=8982804002) | Boston, MA 02110 / 42.357552209 / -71.052151382 | $65 to $75/hour | 2026-12-12 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Home Health Speech Language Pathologist](https://jobs.bayada.com/en/jobs?gh_jid=8982980002) | Exeter, RI 02822 / 41.56216603 / -71.582652481 |  | 2026-12-12 | FY2026 H-1B LCAs (1) |

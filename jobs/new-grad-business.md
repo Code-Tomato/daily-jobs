@@ -1,11 +1,92 @@
 # New grad and entry level: Business, consulting and operations
 
-10,508 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+10,419 open, newest first (by the date the scraper first saw them), updated 2026-12-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Ascension | [Case Management Assistant](https://jobs.ascension.org/us/en/job/46794) | Austin, TX, US |  | 2026-12-28 |  |
+| Galileo Learning | [Seasonal Warehouse Associate](https://jobs.smartrecruiters.com/GalileoLearning/744000169072479-seasonal-warehouse-associate-) | Hayward, CA, us | $18/hour | 2026-12-28 |  |
+| Clera | [Business Development Representative](https://jobs.ashbyhq.com/Clera/b205b83c-481c-4eec-ae7e-35b90effcfb8) | San Francisco | $70,000 to $115,000 | 2026-12-28 |  |
+| Equinox | [Front Desk Associate, Anthem Row](https://jobs.smartrecruiters.com/Equinox/744000169047729-front-desk-associate-anthem-row) | Washington, DC, us | $17.95/hour | 2026-12-28 | FY2026 H-1B LCAs (1) |
+| Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000169046804-restaurant-zone-manager) | Bixby, OK, us |  | 2026-12-28 |  |
+| Raising Cane's | [Hourly Restaurant Manager (Shift Manager)](https://jobs.smartrecruiters.com/RaisingCanes/744000169045529-hourly-restaurant-manager-shift-manager-) | Harvey, LA, us |  | 2026-12-28 |  |
+| Ascension | [Activities Assistant](https://jobs.ascension.org/us/en/job/44361) | Wichita, KS, US |  | 2026-12-28 |  |
+| Ascension | [Office Operations Assistant Internal Medicine](https://jobs.ascension.org/us/en/job/39273) | Pensacola, FL, US |  | 2026-12-28 |  |
+| Ascension | [Office Operations Assistant Maternal Fetal Medicine](https://jobs.ascension.org/us/en/job/46488) | Pensacola, FL, US |  | 2026-12-28 |  |
+| Ascension | [Office Operations Assistant](https://jobs.ascension.org/us/en/job/43055) | Fishers, IN, US |  | 2026-12-28 |  |
+| Ascension | [Security Officer](https://jobs.ascension.org/us/en/job/45073) | Racine, WI, US |  | 2026-12-28 |  |
+| Humana | [UM Compliance Coordinator](https://careers.humana.com/us/en/job/R-439445) | Remote, Nationwide, United States of America | $43,000 to $56,200 | 2026-12-28 |  |
+| Ascension | [Office Operations Assistant](https://jobs.ascension.org/us/en/job/37741) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [Imaging Services Assistant CT](https://jobs.ascension.org/us/en/job/44256) | Tulsa, OK, US |  | 2026-12-28 |  |
+| Ascension | [Office Operations Assistant OBGYN](https://jobs.ascension.org/us/en/job/42245) | Pensacola, FL, US |  | 2026-12-28 |  |
+| Ascension | [Office Operations Assistant](https://jobs.ascension.org/us/en/job/45206) | Panama City Beach, FL, US |  | 2026-12-28 |  |
+| Ascension | [Office Operations Assistant](https://jobs.ascension.org/us/en/job/46041) | Carmel, IN, US |  | 2026-12-28 |  |
+| Ascension | [Office Operations Assistant](https://jobs.ascension.org/us/en/job/46040) | Carmel, IN, US |  | 2026-12-28 |  |
+| Ascension | [Imaging Services Assistant](https://jobs.ascension.org/us/en/job/41566) | Middleburg, FL, US |  | 2026-12-28 |  |
+| Ascension | [Security Officer](https://jobs.ascension.org/us/en/job/44788) | Franklin, WI, US |  | 2026-12-28 |  |
+| Ascension | [Assistant Surgical Services OR](https://jobs.ascension.org/us/en/job/26687) | Baltimore, MD, US |  | 2026-12-28 |  |
+| Humana | [Receptionist](https://careers.humana.com/us/en/job/R-440942) | Yulee, Florida, United States of America | $38,000 to $45,800 | 2026-12-28 |  |
+| Ascension | [Case Management Assistant](https://jobs.ascension.org/us/en/job/45633) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [Case Management Assistant](https://jobs.ascension.org/us/en/job/45636) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [Armed Security Officer](https://jobs.ascension.org/us/en/job/45667) | Cedar Park, TX, US |  | 2026-12-28 |  |
+| Ascension | [Program Coordinator Cardiac Post Transplant](https://jobs.ascension.org/us/en/job/45192) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Office Operations Assistant Urgent Care](https://jobs.ascension.org/us/en/job/45903) | Jacksonville, FL, US |  | 2026-12-28 |  |
+| Ascension | [Office Operations Assistant Primary Care](https://jobs.ascension.org/us/en/job/45945) | Racine, WI, US |  | 2026-12-28 |  |
+| Ascension | [Security Officer](https://jobs.ascension.org/us/en/job/12786) | Milwaukee, WI, US |  | 2026-12-28 |  |
+| Ascension | [Performance Improvement Coordinator](https://jobs.ascension.org/us/en/job/44508) | Baltimore, MD, US |  | 2026-12-28 |  |
+| Humana | [Bilingual Compliance UM Coordinator 3](https://careers.humana.com/us/en/job/R-434586) | Remote, Nationwide, United States of America | $43,000 to $56,200 | 2026-12-28 |  |
+| Humana | [Utilization Management Administration Coordinator - SNF (Evergreen)](https://careers.humana.com/us/en/job/R-441306) | Remote, Nationwide, United States of America | $40,000 to $52,300 | 2026-12-28 |  |
+| Taivo | [Account Executive](https://ats.rippling.com/mergeco/jobs/7d34229e-1791-4dee-b762-c6f76e72c108) | Remote |  | 2026-12-28 |  |
+| Ascension | [Security Officer](https://jobs.ascension.org/us/en/job/45008) | Indianapolis, IN, US |  | 2026-12-28 |  |
+| Ascension | [Resident Admissions and Marketing Coordinator Long Term Care](https://jobs.ascension.org/us/en/job/30582) | Washington, DC, US |  | 2026-12-28 |  |
+| Ascension | [Unit Assistant Med Surg Ortho](https://jobs.ascension.org/us/en/job/44351) | Baltimore, MD, US | $20.14 to $27.25/hour | 2026-12-28 |  |
+| Ascension | [Security Officer](https://jobs.ascension.org/us/en/job/42344) | Manhattan, KS, US |  | 2026-12-28 |  |
+| Ascension | [Office Operations Assistant Primary Care](https://jobs.ascension.org/us/en/job/28831) | Gulf Breeze, FL, US |  | 2026-12-28 |  |
+| Ascension | [Office Operations Assistant Primary Care](https://jobs.ascension.org/us/en/job/44532) | Gulf Breeze, FL, US |  | 2026-12-28 |  |
+| Ascension | [Security Officer](https://jobs.ascension.org/us/en/job/44900) | Hoffman Estates, IL, US |  | 2026-12-28 |  |
+| Ascension | [Security Officer](https://jobs.ascension.org/us/en/job/44908) | Hoffman Estates, IL, US |  | 2026-12-28 |  |
+| Ascension | [Security Officer](https://jobs.ascension.org/us/en/job/44899) | Hoffman Estates, IL, US |  | 2026-12-28 |  |
+| Ascension | [Security Officer](https://jobs.ascension.org/us/en/job/44902) | Hoffman Estates, IL, US |  | 2026-12-28 |  |
+| Ascension | [Security Officer](https://jobs.ascension.org/us/en/job/44898) | Hoffman Estates, IL, US |  | 2026-12-28 |  |
+| Ascension | [Security Officer](https://jobs.ascension.org/us/en/job/44901) | Hoffman Estates, IL, US |  | 2026-12-28 |  |
+| Ascension | [Office Operations Assistant](https://jobs.ascension.org/us/en/job/44742) | Brookfield, WI, US |  | 2026-12-28 |  |
+| Ascension | [Supply Chain Coordinator](https://jobs.ascension.org/us/en/job/22603) | Baltimore, MD, US |  | 2026-12-28 |  |
+| Humana | [Authorization Management Specialist](https://careers.humana.com/us/en/job/R-439696) | Omaha, Nebraska, United States of America | $36,000 to $47,100 | 2026-12-28 |  |
+| Humana | [Receptionist](https://careers.humana.com/us/en/job/R-440741) | Port Orange, Florida, United States of America | $39,000 to $49,400 | 2026-12-28 |  |
+| Ascension | [Office Operations Assistant Ortho Trauma](https://jobs.ascension.org/us/en/job/14954) | Panama City, FL, US |  | 2026-12-28 |  |
+| Humana | [Receptionist](https://careers.humana.com/us/en/job/R-440719) | West Palm Beach, Florida, United States of America | $38,000 to $45,800 | 2026-12-28 |  |
+| Republic Services | [Associate Account Executive (Houston Area)](https://jobs.republicservices.com/us/en/job/R-190182) | Houston, Texas, United States of America |  | 2026-12-28 | FY2026 H-1B LCAs (17) |
+| Ascension | [Office Operations Assistant](https://jobs.ascension.org/us/en/job/42162) | Fernandina Beach, FL, US |  | 2026-12-28 |  |
+| Humana | [Receptionist](https://careers.humana.com/us/en/job/R-440007) | Wellington, Florida, United States of America | $38,000 to $45,800 | 2026-12-28 |  |
+| Ascension | [Precertification Coordinator](https://jobs.ascension.org/us/en/job/M12012623) | Tulsa, OK, US |  | 2026-12-28 |  |
+| Ascension | [Armed Security Officer](https://jobs.ascension.org/us/en/job/38263) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Office Operations Assistant Primary Care](https://jobs.ascension.org/us/en/job/42659) | Appleton, WI, US |  | 2026-12-28 |  |
+| Humana | [Receptionist](https://careers.humana.com/us/en/job/R-439970) | The Villages, Florida, United States of America | $38,000 to $45,800 | 2026-12-28 |  |
+| Humana | [Receptionist](https://careers.humana.com/us/en/job/R-440134) | Jacksonville, Florida, United States of America | $38,000 to $45,800 | 2026-12-28 |  |
+| Humana | [Receptionist](https://careers.humana.com/us/en/job/R-435058) | Kissimmee, Florida, United States of America | $38,000 to $45,800 | 2026-12-28 |  |
+| Republic Services | [Environmental Solutions Territory Executive I](https://jobs.republicservices.com/us/en/job/R-190153) | St Gabriel, Louisiana, United States of America |  | 2026-12-28 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Environmental Solutions Territory Executive I](https://jobs.republicservices.com/us/en/job/R-190209) | Jenison, Michigan, United States of America |  | 2026-12-28 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Environmental Solutions Territory Executive I](https://jobs.republicservices.com/us/en/job/R-190207) | Elyria, Ohio, United States of America | $63,900 to $87,900 | 2026-12-28 | FY2026 H-1B LCAs (17) |
+| Ascension | [Imaging Services Assistant](https://jobs.ascension.org/us/en/job/41537) | Saint Johns, FL, US |  | 2026-12-28 |  |
+| Humana | [Inbound Contacts Representative](https://careers.humana.com/us/en/job/R-439518) | Remote, Kansas, United States of America | $38,000 to $45,800 | 2026-12-28 | US citizens/persons only |
+| Humana | [Provider Engagement Professional](https://careers.humana.com/us/en/job/R-439813) | Remote, Nationwide, United States of America | $48,900 to $66,200 | 2026-12-28 |  |
+| Republic Services | [ES Account Executive I](https://jobs.republicservices.com/us/en/job/R-185036) | San Jose, California, United States of America | $72,600 to $99,900 | 2026-12-28 | FY2026 H-1B LCAs (17) |
+| Ascension | [Armed Security Officer](https://jobs.ascension.org/us/en/job/42193) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [Office Operations Assistant Cardiology](https://jobs.ascension.org/us/en/job/39280) | Pensacola, FL, US |  | 2026-12-28 |  |
+| Ascension | [Security Officer](https://jobs.ascension.org/us/en/job/42051) | Hoffman Estates, IL, US |  | 2026-12-28 |  |
+| Humana | [Receptionist](https://careers.humana.com/us/en/job/R-435385) | Orange City, Florida, United States of America | $38,000 to $45,800 | 2026-12-28 |  |
+| Republic Services | [Associate Account Manager (Midwest)](https://jobs.republicservices.com/us/en/job/R-190125) | Chicago, Illinois, United States of America | $23.05 to $31.67/hour | 2026-12-28 | FY2026 H-1B LCAs (17) |
+| Ascension | [Armed Security Officer](https://jobs.ascension.org/us/en/job/39848) | Luling, TX, US |  | 2026-12-28 |  |
+| Ascension | [Medication Assistant Certified Long Term Care](https://jobs.ascension.org/us/en/job/34167) | Avilla, IN, US |  | 2026-12-28 |  |
+| Ascension | [Vaccine Administrator](https://jobs.ascension.org/us/en/job/34915) | Pflugerville, TX, US |  | 2026-12-28 |  |
+| Ascension | [Office Operations Assistant Cardiology](https://jobs.ascension.org/us/en/job/39141) | Jacksonville, FL, US |  | 2026-12-28 |  |
+| Ascension | [Surgical Services Assistant](https://jobs.ascension.org/us/en/job/37716) | Racine, WI, US |  | 2026-12-28 |  |
+| Ascension | [Medication Assistant Certified Long Term Care](https://jobs.ascension.org/us/en/job/38550) | Avilla, IN, US |  | 2026-12-28 |  |
+| Ascension | [Security Officer](https://jobs.ascension.org/us/en/job/37770) | Hoffman Estates, IL, US |  | 2026-12-28 |  |
+| Ascension | [Office Operations Assistant General Surgery](https://jobs.ascension.org/us/en/job/38457) | Oshkosh, WI, US |  | 2026-12-28 |  |
+| Ascension | [Security Officer Armed](https://jobs.ascension.org/us/en/job/1322005) | Waco, TX, US |  | 2026-12-28 |  |
 | SGS | [Project Specialist](https://jobs.smartrecruiters.com/SGS/744000169032429-project-specialist) | Deer Park, TX, us |  | 2026-12-27 |  |
 | Raising Cane's | [Restaurant Zone Manager- Midlothian, Virginia](https://jobs.smartrecruiters.com/RaisingCanes/744000169007259-restaurant-zone-manager-midlothian-virginia-) | Midlothian, VA, us |  | 2026-12-27 |  |
 | Raising Cane's | [Restaurant Zone Manager- Tidewater Virginia](https://jobs.smartrecruiters.com/RaisingCanes/744000169007109-restaurant-zone-manager-tidewater-virginia) | Virginia Beach, VA, us |  | 2026-12-27 |  |
@@ -104,7 +185,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Crestwood Behavioral Health | [Office Assistant / Receptionist](https://job-boards.greenhouse.io/crestwoodcareers/jobs/8242579003) | Fallbrook, California, United States | $23.60 to $24.56/hour | 2026-12-24 |  |
 | Curaleaf | [Material Planner](https://job-boards.greenhouse.io/curaleaf/jobs/8992789002) | Hammonton, NJ | $73,000 to $81,000 | 2026-12-24 |  |
 | DH Pace | [Project Administrator-Entry level](https://job-boards.greenhouse.io/dhpace/jobs/5519628008) | Springfield MO |  | 2026-12-24 |  |
-| Distro | [Service Operations Distribution Specialist](https://jobs.lever.co/distro/2c72c6ca-e23c-4a62-9c9e-da06a36650ac) | Renton, Washington |  | 2026-12-24 |  |
 | EōS Fitness | [Personal Training Manager - NEW Gym Opening!](https://job-boards.greenhouse.io/eosfitness/jobs/4567652009) | Fort Worth Katy Rd Golden Triangle Blvd |  | 2026-12-24 |  |
 | Eating Recovery Center | [Program Coordinator Mid-Shift Full Time](https://job-boards.greenhouse.io/erc8585757pathlight53t353/jobs/4567126009) | CO-Den Willow | $21.47 to $28/hour | 2026-12-24 | FY2026 H-1B LCAs (4) |
 | Egis Group | [Engineer Associate, Water / Wastewater (EIT)](https://jobs.smartrecruiters.com/EgisGroup/744000168795339-engineer-associate-water-wastewater-eit-) | San Antonio, TX, us |  | 2026-12-24 |  |
@@ -288,7 +368,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | JPMorgan Chase | [Business Relationship Manager I - Officer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819278) | Federal Way, WA, United States |  | 2026-12-23 |  |
 | Jubilee Housing | [Bilingual Spanish English Resident Services Coordinator](https://ats.rippling.com/jubilee-housing/jobs/e389a516-3ca5-425c-91f2-bb191603856a) | Washington, DC |  | 2026-12-23 |  |
 | Kimball Equipment Company | [Heavy Equipment Warehouse Associate](https://job-boards.greenhouse.io/kimballequipmentcompany/jobs/6304489004) | Spanish Fork, Utah, United States |  | 2026-12-23 |  |
-| Loma Linda University Health | [Quality Analyst](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18683) | Loma Linda, CA, United States |  | 2026-12-23 |  |
 | Macy's | [Assistant Textile Designer-Home](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/95975) | New York, NY, United States |  | 2026-12-23 |  |
 | Marksman Security LLC | [Security Officer - FLEX](https://job-boards.greenhouse.io/marksman/jobs/4566481009) | Plano, Texas |  | 2026-12-23 |  |
 | Mercor | [Data Partnerships Associate](https://jobs.ashbyhq.com/mercor/63c60be0-6b52-4037-910f-dae8d21aa41d) | San Francisco |  | 2026-12-23 |  |
@@ -365,6 +444,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Serino Coyne | [Assistant Account Executive](https://job-boards.greenhouse.io/serinocoyne/jobs/4964008007) | New York | $47,500 to $50,000 | 2026-12-23 |  |
 | Eliot Community Human Services | [Case Manager - Social Services](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/4813660008) | Lynn, Massachusetts | $47,362.60 | 2026-12-23 | FY2026 H-1B LCAs (12) |
 | NRG Energy | [Growth GTM Integrated Planning Analyst](https://careers.nrgenergy.com/nrg/job/Houston-Growth-GTM-Integrated-Planning-Analyst-TX-77010/1460651100/) | Houston, TX, US |  | 2026-12-23 | FY2026 H-1B LCAs (33) |
+| Truist | [Wholesale Payments Virtual Payments Consultant](https://careers.truist.com/us/en/job/R0123069) | Charlotte, North Carolina, USA (remote) |  | 2026-12-22 | no visa sponsorship |
 | Ayr Energy, Inc. | [Executive, Customer Technician](https://ats.rippling.com/ayr-careers/jobs/494d7d76-6418-47e6-b170-830268cf7f92) | Hybrid (United States) |  | 2026-12-22 |  |
 | Baylor Scott & White Health | [OR Scheduling Coordinator I](https://jobs.bswhealth.com/us/en/job/26023019) | SHERMAN, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
 | Clinica Romero | [Community HealtWorker (CHW) / Logistics Coordinator](https://clinicaromero.bamboohr.com/careers/1409) | Los Angeles , California, United States |  | 2026-12-22 |  |
@@ -520,9 +600,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Theracare INC | [MDS Coordinator (Assistant)](https://jobs.smartrecruiters.com/TheracareINC/744000168279850-mds-coordinator-assistant-) | Warsaw, IN, us |  | 2026-12-22 |  |
 | Tightknit | [Founding Account Executive](https://ats.rippling.com/tightknit/jobs/b30a7256-d1f3-4b72-8597-f3aad20a80e1) | New York, NY | $250/hour | 2026-12-22 |  |
 | Trackman A/S | [Sales Operations Coordinator – Diamond Sports](https://careers.trackman.com/o/sales-operations-coordinator-diamond-sports) | Stamford, CT, CT, US |  | 2026-12-22 |  |
-| True Talent Solutions Partners | [Scientific Implementation Associate](https://jobs.ashbyhq.com/true-talent-solutions-partners/573e9bb9-4fdf-4c7b-9de6-5e8c6ba5d0a6) | New York | $65,000 to $85,000 | 2026-12-22 | no visa sponsorship |
 | Truist | [Care Center Servicing Specialist (Bilingual Spanish Preferred)](https://careers.truist.com/us/en/job/R0122925) | Orlando, Florida, USA |  | 2026-12-22 | no visa sponsorship |
-| Truist | [Wholesale Payments Virtual Payments Consultant](https://careers.truist.com/us/en/job/R0123069) | Charlotte, North Carolina, USA (remote) |  | 2026-12-22 | no visa sponsorship |
 | Truist | [Wholesale Payments Virtual Payments Consultant](https://careers.truist.com/us/en/job/R0123067) | Charlotte, North Carolina, USA (remote) |  | 2026-12-22 | no visa sponsorship |
 | TTUHSC | [Epic Analyst Trainee](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5283&PageType=JobDetails&jobid=930786) | Lubbock, Texas, US | $100,000 | 2026-12-22 |  |
 | Tyson & Mendes LLP | [Associate Attorney](https://job-boards.greenhouse.io/tysonmendesllp/jobs/5517579008) | New York, NY | $100,000 to $160,000 | 2026-12-22 |  |
@@ -678,81 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Carvana | [Asset Protection & Safety Associate I - 1st Shift](https://www.carvana.com/careers/apply?gh_jid=8502428) | Chesterfield, VA | $18/hour | 2026-12-19 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | Carvana | [Asset Protection & Safety Associate I - 2nd Shift](https://www.carvana.com/careers/apply?gh_jid=8502241) | Elyria, OH | $18/hour | 2026-12-19 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | Carvana | [Asset Protection & Safety Associate I - 3rd Shift](https://www.carvana.com/careers/apply?gh_jid=8501636) | Plainfield, IN | $18/hour | 2026-12-19 | FY2026 H-1B LCAs (28), no visa sponsorship |
-| Charter Communications | [Account Executive, Spectrum Community Solutions](https://jobs.spectrum.com/job/albany/account-executive-spectrum-community-solutions/4673/104791713232) | Albany, New York | $52,500 to $94,800 | 2026-12-19 | no visa sponsorship |
-| Charter Communications | [Advertising Account Executive](https://jobs.spectrum.com/job/bangor/advertising-account-executive/4673/104791721200) | Bangor, Maine | $27,500 to $68,750 | 2026-12-19 | no visa sponsorship |
-| Charter Communications | [Advertising Account Executive](https://jobs.spectrum.com/job/lima/advertising-account-executive/4673/101925672496) | Lima, Ohio | $27,500 to $54,701 | 2026-12-19 | no visa sponsorship |
-| Charter Communications | [Advertising Account Executive](https://jobs.spectrum.com/job/minneapolis-st-paul-bloomington/advertising-account-executive/4673/104791721280) | St. Paul, Minnesota | $27,500 to $41,250 | 2026-12-19 | no visa sponsorship |
-| Charter Communications | [Account Executive, Spectrum Community Solutions](https://jobs.spectrum.com/job/wichita/account-executive-spectrum-community-solutions/4673/104791714864) | Wichita, Kansas |  | 2026-12-19 | no visa sponsorship |
-| Citizens | [Citizens Teller - Part Time](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/51020) | Queens, NY, United States | $21 to $29.86/hour | 2026-12-19 |  |
-| Citizens | [Citizens Teller](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/51030) | MA, United States | $20.67 to $25.48/hour | 2026-12-19 |  |
-| Citizens | [Citizens Teller - Part Time](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/51035) | OH, United States | $20.67 to $25.48/hour | 2026-12-19 |  |
-| Citizens | [Citizens Teller](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/51043) | Philadelphia, PA, United States | $21/hour | 2026-12-19 |  |
-| Citizens | [Citizens Teller](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/51044) | Newark, NJ, United States | $21 to $25.96/hour | 2026-12-19 |  |
-| Citizens | [Citizens Teller](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/51047) | PA, United States | $21/hour | 2026-12-19 |  |
-| Citizens | [Citizens Teller](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/51049) | MA, United States | $21 to $28.55/hour | 2026-12-19 |  |
-| City of Athens | [Account Administrator 1 - Accounts Payable](https://ciathensohus.bamboohr.com/careers/143) | Athens, Ohio, United States | $24.05 to $32.46/hour | 2026-12-19 |  |
-| CLEAR - Corporate | [Program Analyst, PreCheck](https://job-boards.greenhouse.io/clear/jobs/8498468) | New York, New York, United States |  | 2026-12-19 |  |
-| Comstock | [Full-Time Security Officer Mon-Fri 8am-4pm](https://job-boards.greenhouse.io/comstock/jobs/4559803009) | McLean, Virginia | $18 to $20/hour | 2026-12-19 |  |
-| Comstock | [Full Time Security Officer (Wed–Sat, 9:30am–6:30pm)](https://job-boards.greenhouse.io/comstock/jobs/4559800009) | Fairfax, VA | $18 to $19/hour | 2026-12-19 |  |
-| Comstock | [Part Time Security Officer Sat-Sun 4pm-12am](https://job-boards.greenhouse.io/comstock/jobs/4551017009) | Tysons Virginia | $18 to $19/hour | 2026-12-19 |  |
-| Crossroads Inc | [Administrative Assistant](https://crossroadsinc.bamboohr.com/careers/1075) | Phoenix, Arizona, United States |  | 2026-12-19 | clearance |
-| Crunchtime | [Atlanta Hiring Event: Business Development Representative](https://www.crunchtime.com/open-positions?gh_jid=6301712004) | Atlanta, Georgia, United States | $45,000 to $73,000 | 2026-12-19 |  |
-| DEPT® | [Associate, Visual Design - Creative - US Remote](https://job-boards.greenhouse.io/dept/jobs/8500798) | NY, US, CA, US, IL, US - Remote | $53,000 to $128,000 | 2026-12-19 |  |
-| DiGeronimo Companies | [Yard and Store Operations Associate (Indy Equipment and Supply)](https://independence-excavating.breezy.hr/p/67725beb2718-yard-and-store-operations-associate-indy-equipment-and-supply) | North Royalton, OH |  | 2026-12-19 |  |
-| Dungarvin | [Supportive Housing Case Manager](https://jobs.smartrecruiters.com/Dungarvin/744000167941819-supportive-housing-case-manager) | Kelso, WA, us |  | 2026-12-19 |  |
-| Equinox | [Complex Spa Manager, Lower Manhattan](https://jobs.smartrecruiters.com/Equinox/744000167966052-complex-spa-manager-lower-manhattan) | New York, NY, us |  | 2026-12-19 | FY2026 H-1B LCAs (1) |
-| Eurofins | [Asbestos Analyst (M-F 3pm-11:30pm) Eurofins Built Environment Testing - Tustin, CA](https://jobs.smartrecruiters.com/Eurofins/744000167960839-asbestos-analyst-m-f-3pm-11-30pm-eurofins-built-environment-testing-tustin-ca) | Tustin, CA, us | $23 to $27/hour | 2026-12-19 |  |
-| Eurofins | [Sample Coordinator - Data Entry Specialist](https://jobs.smartrecruiters.com/Eurofins/744000167933802-sample-coordinator-data-entry-specialist) | Madison, WI, us |  | 2026-12-19 |  |
-| Expedia Group | [Associate Account Manager](https://expedia.wd108.myworkdayjobs.com/search/job/USA---Illinois---Chicago/Associate-Account-Manager_R-112008) | USA - Illinois - Chicago | $67,000 to $107,000 | 2026-12-19 |  |
-| Fanatics Collectibles | [Collector Fulfillment Associate](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4560872009) | Allen, TX, United States |  | 2026-12-19 |  |
-| Fernstone | [Founding Growth & Operations Analyst](https://jobs.ashbyhq.com/fernstone/1ed69830-8609-4111-9479-0dd0a20db99a) | New York City |  | 2026-12-19 |  |
-| First American | [Associate Account Manager](https://careers.firstam.com/us/en/job/R059972) | Home, California, United States of America | $26.88 to $35.82/hour | 2026-12-19 |  |
-| Ford | [Production Control Coordinator](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76019) | Ypsilanti, MI, United States | $72,480 to $141,360 | 2026-12-19 | no visa sponsorship |
-| Four Hands | [Warehouse Associate, Night Shift](https://job-boards.greenhouse.io/fourhands/jobs/4507052009) | Del Valle, TX |  | 2026-12-19 |  |
-| Halliburton | [Operator Assistant Trainee - Wireline & Perforating](https://careers.halliburton.com/job/new-iberia/operator-assistant-trainee-wireline-and-perforating/543/104780528944) | New Iberia, LA |  | 2026-12-19 |  |
-| Hedge Specialty | [Business Development Representative (BDR/SDR), December 2026 to January 2027 Graduates](https://jobs.ashbyhq.com/hedge/d0203d39-b40b-42c5-b4de-c5502aabdb60) | San Francisco - In Office | $15,000 to $220,000 | 2026-12-19 |  |
-| Hedge Specialty | [Business Development Representative (BDR/SDR), May to June 2027 Graduates](https://jobs.ashbyhq.com/hedge/30bda74f-8e2e-44e1-a7e3-57f3bc2bfce3) | San Francisco - In Office | $15,000 to $220,000 | 2026-12-19 |  |
-| Henry Ford Health | [Administrative Assistant - Van Elslander Cancer Center](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017544946-administrative-assistant-van-elslander-cancer-center) | Grosse Pointe Woods, MI, us |  | 2026-12-19 |  |
-| Industrial Electric Manufacturing | [Metal Fabricator, Nights / 2nd Shift](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4559400009) | Fremont, California, United States | $24 to $26/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
-| Industrial Electric Manufacturing | [Powder Coat Painter / Powder Coater - Nights / 2nd Shift](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4559477009) | Fremont, California, United States | $24 to $26/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
-| Ingram Content Group | [Operations Coordinator - 1st Shift Receiving](https://jobs.smartrecruiters.com/IngramContentGroup1/744000167956489-operations-coordinator-1st-shift-receiving) | Jackson, TN, us |  | 2026-12-19 |  |
-| INX International Ink Co. | [Associate Analyst – Enterprise Intelligence](https://jobs.smartrecruiters.com/INXInternationalInkCo/744000167972490-associate-analyst-enterprise-intelligence-) | Schaumburg, IL, us (hybrid) | $33 to $41/hour | 2026-12-19 |  |
-| IVX Health | [FT Front Desk Coordinator](https://job-boards.greenhouse.io/ivxhealth/jobs/4552184009) | Cincinnati, Ohio, United States |  | 2026-12-19 |  |
-| IXL Learning | [Schools Purchasing Coordinator, Teachers Pay Teachers](https://www.ixl.com/company/jobs?gh_jid=8993784002) | Raleigh, NC |  | 2026-12-19 | FY2026 H-1B LCAs (27) |
-| JPMorgan Chase | [Cash Management Solutions Officer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816355) | Tempe, AZ, United States |  | 2026-12-19 |  |
-| JPMorgan Chase | [Business Relationship Manager I - Officer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817279) | Greenbrae, CA, United States |  | 2026-12-19 |  |
-| JPMorgan Chase | [Business Relationship Manager I - Officer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818450) | Plymouth, MI, United States |  | 2026-12-19 |  |
-| Kaufman Borgeest & Ryan | [Junior Litigation Associate - Woodland Hills, CA (hybrid office/remote)](https://kbr.breezy.hr/p/05b270f6edc4-junior-litigation-associate-woodland-hills-ca-hybrid-office-remote) | Woodland Hills, CA (hybrid) | $105,000 | 2026-12-19 |  |
-| Keyfactor, Inc. | [Associate PKI Operations Engineer](https://job-boards.greenhouse.io/keyfactorinc/jobs/6294567004) | Cleveland, OH (Hybrid) |  | 2026-12-19 |  |
-| Keyfactor, Inc. | [PKI Operations Engineer](https://job-boards.greenhouse.io/keyfactorinc/jobs/6294549004) | Cleveland, OH (Hybrid) |  | 2026-12-19 |  |
-| Kin Insurance | [Social Media & Community Coordinator](https://jobs.ashbyhq.com/kin/2174eaa1-705b-4def-bd52-5194cf864daa) | Remote |  | 2026-12-19 |  |
-| KMG Prestige | [Centralized Community Manager - HYBRID - Mt. Pleasant or Lansing, MI - Full Time - $22 to $24 per hour](https://kmg-prestige.breezy.hr/p/ecfed4b67deb-centralized-community-manager-hybrid-mt-pleasant-or-lansing-mi-full-time-22-to-24-per-hour) | Mount Pleasant, MI (hybrid) |  | 2026-12-19 |  |
-| Lexington Medical, Inc. | [Talent Acquisition Associate](https://job-boards.greenhouse.io/lexingtonmedical/jobs/5515675008) | Bedford, MA | $65,000 to $85,000 | 2026-12-19 |  |
-| Liftoff | [Performance Strategist (Ad Operations Executive)](https://liftoff.io/job/8500399?gh_jid=8500399) | United States (Remote) |  | 2026-12-19 |  |
-| Loenbro | [Onboarding Coordinator](https://job-boards.greenhouse.io/loenbro/jobs/4559533009) | Leander, TX |  | 2026-12-19 | FY2026 H-1B LCAs (4) |
-| Marksman Security LLC | [Retail Security Officer – Berkeley, CA](https://job-boards.greenhouse.io/marksman/jobs/4558218009) | Berkeley, CA | $24.50/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Boulder, CO](https://job-boards.greenhouse.io/marksman/jobs/4558292009) | Boulder, CO | $18.25/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Brea, CA](https://job-boards.greenhouse.io/marksman/jobs/4558222009) | Brea, CA | $22/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Broomfield, CO](https://job-boards.greenhouse.io/marksman/jobs/4558293009) | Broomfield, CO | $21/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Burlingame, CA](https://job-boards.greenhouse.io/marksman/jobs/4558223009) | Burlingame, CA | $21.50/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Canoga Park, CA](https://job-boards.greenhouse.io/marksman/jobs/4558224009) | Canoga Park, CA | $22/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Carlsbad, CA](https://job-boards.greenhouse.io/marksman/jobs/4558225009) | Carlsbad, CA | $22/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Cerritos, CA](https://job-boards.greenhouse.io/marksman/jobs/4558226009) | Cerritos, CA | $22.25/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Chula Vista, CA](https://job-boards.greenhouse.io/marksman/jobs/4558227009) | Chula Vista, CA | $23.25/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Corte Madera, CA](https://job-boards.greenhouse.io/marksman/jobs/4558228009) | Corte Madera, CA | $22/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Costa Mesa, CA](https://job-boards.greenhouse.io/marksman/jobs/4558229009) | Costa Mesa, CA | $22.75/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Emeryville, CA](https://job-boards.greenhouse.io/marksman/jobs/4558231009) | Emeryville, CA | $22/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Escondido, CA](https://job-boards.greenhouse.io/marksman/jobs/4558232009) | Escondido, CA | $22/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Farmington, UT](https://job-boards.greenhouse.io/marksman/jobs/4558304009) | Farmington, UT | $17.25/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Fresno, CA](https://job-boards.greenhouse.io/marksman/jobs/4558233009) | Fresno, CA | $21.50/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Glendale, CA](https://job-boards.greenhouse.io/marksman/jobs/4558234009) | Glendale, CA | $22/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Irvine, CA](https://job-boards.greenhouse.io/marksman/jobs/4558235009) | Irvine, CA | $22/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Littleton, CO](https://job-boards.greenhouse.io/marksman/jobs/4558299009) | Littleton, CO | $19/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Lone Tree, CO](https://job-boards.greenhouse.io/marksman/jobs/4558300009) | Lone Tree, CO | $18.75/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Los Angeles, CA](https://job-boards.greenhouse.io/marksman/jobs/4558236009) | Los Angeles, CA | $22.75/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Los Gatos, CA](https://job-boards.greenhouse.io/marksman/jobs/4558238009) | Los Gatos, CA | $25.75/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Manhattan Beach, CA](https://job-boards.greenhouse.io/marksman/jobs/4558242009) | Manhattan Beach, CA | $22.25/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Mission Viejo, CA](https://job-boards.greenhouse.io/marksman/jobs/4558244009) | Mission Viejo, CA | $22/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Murray, UT](https://job-boards.greenhouse.io/marksman/jobs/4558306009) | Murray, UT | $20/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Newport Beach, CA](https://job-boards.greenhouse.io/marksman/jobs/4558247009) | Newport Beach, CA | $22.25/hour | 2026-12-19 |  |
-| Marksman Security LLC | [Retail Security Officer – Northridge, CA](https://job-boards.greenhouse.io/marksman/jobs/4558248009) | Northridge, CA | $22/hour | 2026-12-19 |  |

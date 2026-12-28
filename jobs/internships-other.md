@@ -1,11 +1,13 @@
 # Internships and co-ops: Other
 
-1,467 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,469 open, newest first (by the date the scraper first saw them), updated 2026-12-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Humana | [CenterWell Student Extern - Unpaid (Internal Medicine Clerkship)](https://careers.humana.com/us/en/job/R-438735) | Remote, Missouri, United States of America |  | 2026-12-28 |  |
+| Humana | [CenterWell Student Extern - Unpaid (Internal Medicine Clerkship)](https://careers.humana.com/us/en/job/R-438738) | Remote, Kansas, United States of America |  | 2026-12-28 |  |
 | CLEAR - Corporate | [Product Intern, C1](https://job-boards.greenhouse.io/clear/jobs/8507034) | New York, New York, United States |  | 2026-12-27 |  |
 | CLEAR - Corporate | [Product Intern, Travel](https://job-boards.greenhouse.io/clear/jobs/8507148) | New York, New York, United States |  | 2026-12-27 |  |
 | City of New York | [PEA Graduate Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624286-pea-graduate-intern) | New York City, NY, us |  | 2026-12-25 |  |
@@ -754,5 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | PATH Inc. | [Student Field Placement (Practicum/Internship)](https://pathcrisis.bamboohr.com/careers/67) | Bloomington, Illinois, United States |  | 2026-11-05 |  |
 | Chinburg | [General Internship Application](https://chinburg.bamboohr.com/careers/48) | Newmarket, New Hampshire, United States |  | 2026-11-05 |  |
 | NAI Northern California | [NAI NorCal - Commercial Real Estate - DoD Skillbridge Internship](https://jobs.lever.co/nainnorcal/c798af0d-d2ba-47b6-b94b-835fefdec40a) | San Jose, California |  | 2026-11-05 | defense-linked |
-| PacRim Marketing Group, Inc. | [Internship](https://pacrimmarketing.bamboohr.com/careers/9) · Spring 2026 | Honolulu, Hawaii, United States |  | 2026-11-05 |  |
-| Smileland Dental | [Internship](https://smileland-dental.breezy.hr/p/9aed0792cae6-internship) | Bakersfield, CA |  | 2026-11-05 |  |

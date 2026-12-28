@@ -1,11 +1,12 @@
 # Internships and co-ops: HR, legal and policy
 
-434 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
+435 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Humana | [Human Resources (HR) Internship - Summer 2027](https://careers.humana.com/us/en/job/R-441320) · Summer 2027 | Louisville, Kentucky, United States of America |  | 2026-12-28 | no visa sponsorship |
 | Law Offices of Sabrina Li | [Bilingual Legal Intern (Mandarin)](https://apply.workable.com/j/08045A6FD9) | Santa Ana, California, United States |  | 2026-12-27 |  |
 | Law Offices of Sabrina Li | [Legal Intern](https://apply.workable.com/j/329EB67D5F) | Dallas, Texas, United States |  | 2026-12-27 |  |
 | Our National Conversation | [Human Resources Intern](https://jobs.smartrecruiters.com/OurNationalConversation/744000168922689-human-resources-intern) | Los Angeles, CA, us (remote) |  | 2026-12-25 |  |

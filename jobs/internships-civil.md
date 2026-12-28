@@ -1,13 +1,12 @@
 # Internships and co-ops: Civil, construction and environmental
 
-635 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
+632 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
 | City of New York | [Bureau of Bridges - Civil Engineer Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624076-bureau-of-bridges-civil-engineer-intern) | New York City, NY, us |  | 2026-12-25 |  |
-| Stanley Consultants | [Student Intern 2027 - Construction Services](https://jobs.lever.co/stanleygroup/2c993a2d-cf32-45a2-acdd-c271f488846b) | Chicago, IL |  | 2026-12-24 | FY2026 H-1B LCAs (3) |
 | EV Construction | [Construction Management Internship](https://evconstruction.bamboohr.com/careers/25) | Holland, Michigan, United States |  | 2026-12-23 |  |
 | BGE, Inc | [HOUSTON - Structural Engineering - Transportation, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5517373008) | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 |  | 2026-12-22 |  |
 | BGE, Inc | [KATY - Structural Engineering - Transportation, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5517440008) | 23501 Cinco Ranch Blvd., Suite A-250, Katy, Texas 77494 |  | 2026-12-22 |  |
@@ -96,7 +95,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Langan Engineering & Environmental Services | [Intern/Co-op – Site/Civil Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532610009) · Summer 2027 | Columbus, Ohio, United States |  | 2026-12-09 |  |
 | Monteith Construction | [Construction Operations Intern](https://ats.rippling.com/monteith/jobs/0b92bcd1-c429-4a91-b43e-17cd74251b5c) · Summer 2027 | Winston Salem, NC |  | 2026-12-09 |  |
 | BioMed Realty | [Internship - Construction Accounting, San Diego (Summer 2027)](https://job-boards.greenhouse.io/biomedrealty/jobs/4734087006) · Summer 2027 | San Diego, CA | $21 to $30/hour | 2026-12-08 |  |
-| Stanley Consultants | [Student Intern 2027 - Civil, Water Resources](https://jobs.lever.co/stanleygroup/9f5e063c-70b8-4ab6-9fc6-601925a2a505) | Minneapolis, MN |  | 2026-12-08 | FY2026 H-1B LCAs (3), no visa sponsorship |
 | Paradigm Design | [Architectural Intern](https://paradigmae.bamboohr.com/careers/2) · Summer 2027 | Grand Rapids, Michigan, United States |  | 2026-12-08 |  |
 | Trilon Group | [Civil Engineering Intern](https://trilongroup.pinpointhq.com/en/postings/baa62d6e-c3f0-4dc2-a427-d9ec7db0b8ae) | Camden, New Jersey |  | 2026-12-08 |  |
 | Matrix Technologies | [Construction Management Co-op](https://matrix-technologies-inc.breezy.hr/p/0d1d27c6024b-construction-management-co-op) | Atlanta, GA |  | 2026-12-07 |  |
@@ -567,7 +565,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Trilon Group | [Civil Engineering Intern](https://trilongroup.pinpointhq.com/en/postings/658f630f-80fd-4250-b64f-88d7e482da6e) | Neptune, New Jersey |  | 2026-11-04 |  |
 | Marsh McLennan | [2027 Summer Internship Program: Construction/Surety Specialty Practice](https://mmc.wd1.myworkdayjobs.com/MMC/job/Spokane---Riverpoint/XMLNAME-2027-Summer-Internship-Program--Construction-Surety-Specialty-Practice_R_371086) · Summer 2027 | Spokane - Riverpoint | $18.85/hour | 2026-11-02 |  |
 | Marsh McLennan | [2027 Summer Internship Program: Construction/Surety Specialty Practice](https://mmc.wd1.myworkdayjobs.com/MMC/job/Boise---Broadway/XMLNAME-2027-Summer-Internship-Program--Construction-Surety-Specialty-Practice_R_371085) · Summer 2027 | Boise - Broadway | $18.85/hour | 2026-11-02 |  |
-| Commonwealth Fusion Systems | [Intern - Structural Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/faa295da-2f67-41af-88aa-516f118e38e3) · Summer 2027 | Devens, MA |  | 2026-11-02 |  |
 | Walmart Global Tech | [(USA) 2007 Summer Corporate Intern: Construction Project Management Intern](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Always-AR-Bentonville-Home-Office/XMLNAME--USA--2007-Summer-Corporate-Intern---Construction-Project-Management-Intern_R-2690396) · Summer 2007 | (USA) Always AR Bentonville Home Office | $21 to $40/hour | 2026-10-30 |  |
 | Walmart Global Tech | [(USA) 2027 Summer Corporate Intern: Construction Project Management Intern](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Always-AR-Bentonville-Home-Office/XMLNAME--USA--2027-Summer-Corporate-Intern---Construction-Project-Management-Intern_R-2690400) · Summer 2027 | (USA) Always AR Bentonville Home Office | $21 to $40/hour | 2026-10-30 |  |
 | Black & Veatch | [Construction Intern - Field](https://careers.bv.com/job/Field-Assignment-Construction-Intern-Field-KS/1434033033/) · Summer 2027 | Field Assignment, KS, US |  | 2026-10-29 | FY2026 H-1B LCAs (113), no visa sponsorship |

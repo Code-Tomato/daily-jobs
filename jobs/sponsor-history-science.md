@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Science and research
 
-324 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
+323 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -125,7 +125,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Core Laboratories | [Laboratory Technician I](https://corelab.wd12.myworkdayjobs.com/CLB/job/Corpus-Christi-Texas/Laboratory-Technician-I_R874) | Corpus Christi, Texas |  | 2026-11-20 | FY2026 H-1B LCAs (3) |
 | Flagship Pioneering, Inc. | [Research Associate I/II, Cryo-EM](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8950924002?gh_jid=8950924002) | Cambridge, MA USA | $65,000 to $93,500 | 2026-11-20 | FY2026 H-1B LCAs (4) |
 | Flagship Pioneering, Inc. | [Scientist I, Molecular Cloning](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8950303002?gh_jid=8950303002) | Cambridge, MA USA | $100,000 to $126,500 | 2026-11-20 | FY2026 H-1B LCAs (4) |
-| Republic Services | [Quality Control Lab Tech - Polymer Center](https://jobs.republicservices.com/us/en/job/R-188581) | Las Vegas, Nevada, United States of America |  | 2026-11-20 | FY2026 H-1B LCAs (17) |
 | Baylor Scott & White Health | [Med Lab Scientist 1-Microbiology](https://jobs.bswhealth.com/us/en/job/26020895) | Temple, Texas, United States |  | 2026-11-19 | FY2026 H-1B LCAs (13) |
 | BillionToOne | [Clinical Laboratory Scientist, Prenatal](https://job-boards.greenhouse.io/billiontoone/jobs/4755919005) | Union City, CA | $200,536 | 2026-11-19 | FY2026 H-1B LCAs (8) |
 | Millennium Health | [Clinical Laboratory Scientist](https://apply.workable.com/j/2898260D53) | San Diego, California, United States | $108,000 | 2026-11-19 | FY2026 H-1B LCAs (1) |

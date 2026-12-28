@@ -1,11 +1,372 @@
 # New grad and entry level: Healthcare
 
-11,989 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+11,776 open, newest first (by the date the scraper first saw them), updated 2026-12-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Ascension | [Medical Records Assistant](https://jobs.ascension.org/us/en/job/43799) | Jacksonville, FL, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech](https://jobs.ascension.org/us/en/job/45967) | Appleton, WI, US |  | 2026-12-28 |  |
+| Harris Health | [RN Fellowship - Spring 2027 - All Locations](https://jobs.harrishealth.org/rn-fellowship-spring-2027-all-locations/job/DA38DCE296FEDB995184C56C2219F05F) · Spring 2027 | Houston, TX, US |  | 2026-12-28 |  |
+| Houston Methodist | [Biomed Clinical Engineer](https://houstonmethodist.wd12.myworkdayjobs.com/GTI/job/HM-Texas-Medical-Center---West-Pavillion/Biomed-Clinical-Engineer_JR-19832-2) | HM Texas Medical Center - West Pavillion |  | 2026-12-28 |  |
+| Houston Methodist | [Graduate Nurse](https://houstonmethodist.wd12.myworkdayjobs.com/GTI/job/HM-Texas-Medical-Center---Dunn-Tower/Graduate-Nurse_JR-18076) | HM Texas Medical Center - Dunn Tower |  | 2026-12-28 |  |
+| Texas Health Resources | [Registered Nurse (RN) – PCCU Surgical Telemetry PRN III Nights](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013121&lang=en) | Dallas |  | 2026-12-28 | FY2026 H-1B LCAs (6) |
+| Texas Health Resources | [Registered Nurse, RN II - CVICU - PRN](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012670&lang=en) | Arlington |  | 2026-12-28 | FY2026 H-1B LCAs (6) |
+| Ascension | [New Grad Registered Nurse Residency Pulmonary](https://jobs.ascension.org/us/en/job/46417) · Winter 2027 | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [New Grad Registered Nurse Residency Neurology](https://jobs.ascension.org/us/en/job/46418) · Winter 2027 | Austin, TX, US |  | 2026-12-28 |  |
+| Monarch Communities | [Caregiver $21 (Full-Time)](https://jobs.smartrecruiters.com/MonarchCommunities/744000169047069-caregiver-21-full-time-) | Phoenixville, PA, us | $21/hour | 2026-12-28 |  |
+| Ascension | [Patient Care Technician CVTU/CVICU](https://jobs.ascension.org/us/en/job/17220) | Indianapolis, IN, US |  | 2026-12-28 |  |
+| Ascension | [Pharmacy Technician Advocate](https://jobs.ascension.org/us/en/job/45513) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Rural Health](https://jobs.ascension.org/us/en/job/44383) | Lockhart, TX, US |  | 2026-12-28 |  |
+| Ascension | [Patient Access Representative](https://jobs.ascension.org/us/en/job/45384) | Burnet, TX, US |  | 2026-12-28 |  |
+| Ascension | [Technician Pharmacy Advocate Advanced](https://jobs.ascension.org/us/en/job/M12012673) | Broken Arrow, OK, US |  | 2026-12-28 |  |
+| Ascension | [Certified Pharmacy Technician](https://jobs.ascension.org/us/en/job/M12012672) | Owasso, OK, US |  | 2026-12-28 |  |
+| Ascension | [Licensed Practical Nurse](https://jobs.ascension.org/us/en/job/46098) | Bartlesville, OK, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Internal Medicine](https://jobs.ascension.org/us/en/job/46487) | Pensacola, FL, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant Ortho Trauma](https://jobs.ascension.org/us/en/job/45837) | Panama City, FL, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician Progressive Care](https://jobs.ascension.org/us/en/job/1320609) | Murfreesboro, TN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech PCU](https://jobs.ascension.org/us/en/job/46616) | Middleburg, FL, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech PCU](https://jobs.ascension.org/us/en/job/46605) | Middleburg, FL, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech Rehab](https://jobs.ascension.org/us/en/job/38088) | Jacksonville, FL, US |  | 2026-12-28 |  |
+| Ascension | [New Grad Registered Nurse Bariatrics](https://jobs.ascension.org/us/en/job/46292) | Jacksonville, FL, US |  | 2026-12-28 |  |
+| Ascension | [Certified Nursing Assistant Medical Surgical](https://jobs.ascension.org/us/en/job/44917) | Hoffman Estates, IL, US |  | 2026-12-28 |  |
+| Ascension | [Certified Nursing Assistant Medical Surgical](https://jobs.ascension.org/us/en/job/44918) | Hoffman Estates, IL, US |  | 2026-12-28 |  |
+| Ascension | [Certified Nursing Assistant Neurology](https://jobs.ascension.org/us/en/job/1312291) | Hoffman Estates, IL, US |  | 2026-12-28 |  |
+| Ascension | [Certified Nursing Assistant Pediatric Unit](https://jobs.ascension.org/us/en/job/42066) | Hoffman Estates, IL, US |  | 2026-12-28 |  |
+| Children's Health (Dallas) | [RN - General Pediatrics (Plano) - Nights](https://jobsearch.childrens.com/us/en/job/34325) | Plano, TX, US |  | 2026-12-28 |  |
+| Humana | [Care Coordinator](https://careers.humana.com/us/en/job/R-436116) | Waukegan, Illinois, United States of America (remote) | $53,700 to $72,600 | 2026-12-28 |  |
+| Ascension | [Patient Access Representative](https://jobs.ascension.org/us/en/job/40539) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [Medical Front Office Assistant](https://jobs.ascension.org/us/en/job/24929) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [Patient Transporter](https://jobs.ascension.org/us/en/job/44707) | Waco, TX, US |  | 2026-12-28 |  |
+| Ascension | [Surgical Scheduler](https://jobs.ascension.org/us/en/job/42978) | Pensacola, FL, US |  | 2026-12-28 |  |
+| Ascension | [Patient Service Representative Primary Care](https://jobs.ascension.org/us/en/job/43983) | Brentwood, TN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Service Representative Primary Care](https://jobs.ascension.org/us/en/job/44415) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Pharmacy Technician](https://jobs.ascension.org/us/en/job/44647) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Service Representative Primary Care](https://jobs.ascension.org/us/en/job/44565) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Advanced Pharmacy Technician](https://jobs.ascension.org/us/en/job/44630) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Service Representative Outreach](https://jobs.ascension.org/us/en/job/44585) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Service Representative Neurology](https://jobs.ascension.org/us/en/job/44602) | Murfreesboro, TN, US |  | 2026-12-28 |  |
+| Ascension | [Surgical Scheduler](https://jobs.ascension.org/us/en/job/46015) | Carmel, IN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant](https://jobs.ascension.org/us/en/job/46017) | Anderson, IN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Nursing Assistant Medical Surgical](https://jobs.ascension.org/us/en/job/1317464) | Elk Grove Village, IL, US |  | 2026-12-28 |  |
+| Ascension | [Sterile Processing Tech](https://jobs.ascension.org/us/en/job/39108) | Elk Grove Village, IL, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/46174) | Chicago, IL, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech Float](https://jobs.ascension.org/us/en/job/45058) | Racine, WI, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant](https://jobs.ascension.org/us/en/job/45887) | Milwaukee, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech Med Surg Ortho](https://jobs.ascension.org/us/en/job/46038) | Baltimore, MD, US | $19.68 to $24.32/hour | 2026-12-28 |  |
+| Humana | [Home Health Aide PRN](https://careers.humana.com/us/en/job/R-441033) | Eastland, Texas, United States of America | $37,440 to $43,800 | 2026-12-28 |  |
+| Humana | [Home Health Baylor Registered Nurse](https://careers.humana.com/us/en/job/R-441176) | Fort Smith, Arkansas, United States of America | $69,500 to $95,600 | 2026-12-28 |  |
+| Humana | [Home Health Patient Services Coordinator-LPN](https://careers.humana.com/us/en/job/R-441353) | Flowood, Mississippi, United States of America | $44,000 to $59,600 | 2026-12-28 |  |
+| Memorial Hermann | [PRN Physical Therapist, Acute Care - Cypress](https://jobs.memorialhermann.org/us/en/job/100190624) | Cypress, Texas, United States of America |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant OBGyn](https://jobs.ascension.org/us/en/job/1316158) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [Medical Front Office Assistant](https://jobs.ascension.org/us/en/job/37489) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [Medical Front Office Assistant](https://jobs.ascension.org/us/en/job/37746) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [New Grad Registered Nurse Residency Neurology](https://jobs.ascension.org/us/en/job/45719) · Winter 2027 | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [New Grad Registered Nurse Residency Orthopedics](https://jobs.ascension.org/us/en/job/45715) · Winter 2027 | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [Registered Nurse Med Surg](https://jobs.ascension.org/us/en/job/45253) | Round Rock, TX, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician ICU](https://jobs.ascension.org/us/en/job/43768) | Round Rock, TX, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/37135) | Kyle, TX, US |  | 2026-12-28 |  |
+| Ascension | [Licensed Practical Nurse Med Surg](https://jobs.ascension.org/us/en/job/43877) | Waco, TX, US |  | 2026-12-28 |  |
+| Ascension | [New Grad Registered Nurse Residency Oncology](https://jobs.ascension.org/us/en/job/44722) · Winter 2027 | Waco, TX, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant General Surgery](https://jobs.ascension.org/us/en/job/43281) | Tulsa, OK, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant OBGYN](https://jobs.ascension.org/us/en/job/44248) | Tulsa, OK, US |  | 2026-12-28 |  |
+| Ascension | [LPN Primary Care Clinic](https://jobs.ascension.org/us/en/job/43279) | Tulsa, OK, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Primary Care](https://jobs.ascension.org/us/en/job/41861) | Owasso, OK, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Primary Care](https://jobs.ascension.org/us/en/job/41324) | Skiatook, OK, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant](https://jobs.ascension.org/us/en/job/40615) | Bartlesville, OK, US |  | 2026-12-28 |  |
+| Ascension | [Assistant Medical](https://jobs.ascension.org/us/en/job/44754) | Wichita, KS, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech Stepdown](https://jobs.ascension.org/us/en/job/42646) | Panama City, FL, US |  | 2026-12-28 |  |
+| Ascension | [Certified Sterile Processing Tech](https://jobs.ascension.org/us/en/job/44959) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Short Term Option](https://jobs.ascension.org/us/en/job/45862) | NASHVILLE, TN, US | $32/hour | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant](https://jobs.ascension.org/us/en/job/45781) | Evansville, IN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Transporter](https://jobs.ascension.org/us/en/job/24056) | Evansville, IN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Transport Dispatcher](https://jobs.ascension.org/us/en/job/44359) | Indianapolis, IN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Primary Care](https://jobs.ascension.org/us/en/job/45904) | Middleburg, FL, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Cardiology](https://jobs.ascension.org/us/en/job/45658) | Jacksonville, FL, US |  | 2026-12-28 |  |
+| Ascension | [Patient Scheduler Coordinator Cardiology](https://jobs.ascension.org/us/en/job/45902) | Jacksonville, FL, US |  | 2026-12-28 |  |
+| Ascension | [Certified Sterile Processing Tech](https://jobs.ascension.org/us/en/job/1316567) | Elk Grove Village, IL, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/37724) | Racine, WI, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant Primary Care](https://jobs.ascension.org/us/en/job/45948) | Racine, WI, US |  | 2026-12-28 |  |
+| Ascension | [Clinic LPN LVN Primary Care](https://jobs.ascension.org/us/en/job/45944) | Racine, WI, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant Heart and Vascular](https://jobs.ascension.org/us/en/job/45583) | Wauwatosa, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/30193) | Milwaukee, WI, US |  | 2026-12-28 |  |
+| Ascension | [Registered Nurse Charge GI](https://jobs.ascension.org/us/en/job/44841) | Glendale, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech PCU](https://jobs.ascension.org/us/en/job/44353) | Baltimore, MD, US | $19.68 to $24.32/hour | 2026-12-28 |  |
+| Ascension | [Patient Attendant ED](https://jobs.ascension.org/us/en/job/39191) | Baltimore, MD, US | $19.56 to $22.95/hour | 2026-12-28 |  |
+| Ascension | [Patient Care Tech Med Surg Obs](https://jobs.ascension.org/us/en/job/44349) | Baltimore, MD, US | $19.68 to $24.32/hour | 2026-12-28 |  |
+| Humana | [Medical Assistant](https://careers.humana.com/us/en/job/R-439905) | Brownsville, Texas, United States of America | $43,000 to $56,200 | 2026-12-28 |  |
+| Humana | [Home Health Office Coordinator](https://careers.humana.com/us/en/job/R-440873) | Beckley, West Virginia, United States of America | $36,000 to $47,100 | 2026-12-28 |  |
+| Humana | [Home Health PTA](https://careers.humana.com/us/en/job/R-440234) | Doral, Florida, United States of America | $64,000 to $87,500 | 2026-12-28 |  |
+| Memorial Hermann | [Nutrition and Dietetics Technician Registered (NDTR)](https://jobs.memorialhermann.org/us/en/job/100190792) | Houston, Texas, United States of America |  | 2026-12-28 |  |
+| Ascension | [Pharmacy Technician](https://jobs.ascension.org/us/en/job/45587) | Murfreesboro, TN, US |  | 2026-12-28 |  |
+| Ascension | [Home Health Aide](https://jobs.ascension.org/us/en/job/44356) | Chattanooga, TN, US |  | 2026-12-28 |  |
+| Ascension | [LPN Clinic](https://jobs.ascension.org/us/en/job/45433) | Indianapolis, IN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech Labor and Delivery](https://jobs.ascension.org/us/en/job/45332) | Carmel, IN, US |  | 2026-12-28 |  |
+| Ascension | [Surgical Scheduler](https://jobs.ascension.org/us/en/job/45610) | Elk Grove Village, IL, US |  | 2026-12-28 |  |
+| Ascension | [LPN LVN](https://jobs.ascension.org/us/en/job/45065) | Racine, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician Surgical Stepdown](https://jobs.ascension.org/us/en/job/43497) | Brookfield, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/44739) | Brookfield, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/44816) | Milwaukee, WI, US |  | 2026-12-28 |  |
+| Ascension | [Licensed Practical Nurse Long Term Care](https://jobs.ascension.org/us/en/job/43407) | Milwaukee, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician MedSurg](https://jobs.ascension.org/us/en/job/44811) | Milwaukee, WI, US |  | 2026-12-28 |  |
+| Ascension | [LPN MedSurg Oncology](https://jobs.ascension.org/us/en/job/44804) | Milwaukee, WI, US |  | 2026-12-28 |  |
+| Ascension | [Licensed Practical Nurse Long Term Care](https://jobs.ascension.org/us/en/job/34185) | Milwaukee, WI, US |  | 2026-12-28 |  |
+| Ascension | [Cardiology Medical Coder Certified](https://jobs.ascension.org/us/en/job/45224) | Glendale, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech ICU](https://jobs.ascension.org/us/en/job/44641) | Mequon, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech ICU](https://jobs.ascension.org/us/en/job/44656) | Mequon, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/38008) | Oshkosh, WI, US |  | 2026-12-28 |  |
+| Humana | [Bilingual Call Center Specialist](https://careers.humana.com/us/en/job/R-439084) | Jacksonville, Florida, United States of America | $53,700 to $72,600 | 2026-12-28 |  |
+| Ascension | [Licensed Practical Nurse General Surgery Clinic](https://jobs.ascension.org/us/en/job/34411) | Tulsa, OK, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant](https://jobs.ascension.org/us/en/job/45204) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Float](https://jobs.ascension.org/us/en/job/44627) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Cardiac Post Transplant](https://jobs.ascension.org/us/en/job/45197) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Neurosurgery treach](https://jobs.ascension.org/us/en/job/44594) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Float](https://jobs.ascension.org/us/en/job/44564) | McMinnville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Pharmacy Technician](https://jobs.ascension.org/us/en/job/44988) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/44964) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Behavioral Health Assistant](https://jobs.ascension.org/us/en/job/1320392) | Broadview, IL, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant Primary Care](https://jobs.ascension.org/us/en/job/44327) | Racine, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/44665) | Brookfield, WI, US |  | 2026-12-28 |  |
+| Ascension | [LPN Long Term Care](https://jobs.ascension.org/us/en/job/44664) | Brookfield, WI, US |  | 2026-12-28 |  |
+| Ascension | [Surgical Scheduler Surgery General](https://jobs.ascension.org/us/en/job/44992) | Baltimore, MD, US |  | 2026-12-28 |  |
+| Ascension | [Registered Nurse Med Surg](https://jobs.ascension.org/us/en/job/15999) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [Licensed Vocational Nurse Urgent Care Westlake](https://jobs.ascension.org/us/en/job/44649) | West Lake Hills, TX, US |  | 2026-12-28 |  |
+| Ascension | [Licensed Vocational Nurse Urgent Care Westlake](https://jobs.ascension.org/us/en/job/44651) | West Lake Hills, TX, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Orthopedics](https://jobs.ascension.org/us/en/job/43355) | Georgetown, TX, US |  | 2026-12-28 |  |
+| Ascension | [Registered Nurse Clinic Rural Health Center Smithville](https://jobs.ascension.org/us/en/job/45101) | Smithville, TX, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant Cardiology](https://jobs.ascension.org/us/en/job/44100) | Pensacola, FL, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician Cardiac](https://jobs.ascension.org/us/en/job/44973) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician Cardiac](https://jobs.ascension.org/us/en/job/44975) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech Multispecialty Med Surg Observation](https://jobs.ascension.org/us/en/job/45014) | Indianapolis, IN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Nursing Assistant Homecare](https://jobs.ascension.org/us/en/job/41444) | Indianapolis, IN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech Multispecialty Med Surg Observation](https://jobs.ascension.org/us/en/job/45013) | Indianapolis, IN, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant Primary Care](https://jobs.ascension.org/us/en/job/42701) | Jacksonville, FL, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant Urgent Care](https://jobs.ascension.org/us/en/job/43798) | Jacksonville, FL, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/37894) | Brookfield, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/44745) | Brookfield, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/44682) | Brookfield, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient and Visitor Liaison](https://jobs.ascension.org/us/en/job/42110) | Milwaukee, WI, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant](https://jobs.ascension.org/us/en/job/44598) | Milwaukee, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician MedSurg](https://jobs.ascension.org/us/en/job/44818) | Milwaukee, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech](https://jobs.ascension.org/us/en/job/44573) | Appleton, WI, US |  | 2026-12-28 |  |
+| Ascension | [Nursing Assistant Certified Long Term Care](https://jobs.ascension.org/us/en/job/42822) | Flint, MI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Service Representative](https://jobs.ascension.org/us/en/job/44989) | Columbia, MD, US |  | 2026-12-28 |  |
+| Ascension | [Patient Service Representative](https://jobs.ascension.org/us/en/job/44994) | Baltimore, MD, US |  | 2026-12-28 |  |
+| Ascension | [Health Information Management Assistant](https://jobs.ascension.org/us/en/job/44993) | Baltimore, MD, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant OBGYN](https://jobs.ascension.org/us/en/job/44995) | Baltimore, MD, US |  | 2026-12-28 |  |
+| Humana | [Home Health Aide PRN](https://careers.humana.com/us/en/job/R-440924) | Old Saybrook, Connecticut, United States of America | $41,300 to $48,200 | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Neurology](https://jobs.ascension.org/us/en/job/41270) | Cedar Park, TX, US |  | 2026-12-28 |  |
+| Ascension | [Registered Nurse AMG Providence Cardiovascular Clinic](https://jobs.ascension.org/us/en/job/41267) | Waco, TX, US |  | 2026-12-28 |  |
+| Ascension | [Patient Access Representative Rehab](https://jobs.ascension.org/us/en/job/41746) | Waco, TX, US |  | 2026-12-28 |  |
+| Ascension | [Licensed Practical Nurse Neurology Clinic](https://jobs.ascension.org/us/en/job/43276) | Tulsa, OK, US |  | 2026-12-28 |  |
+| Ascension | [Patient Service Representative Clinic](https://jobs.ascension.org/us/en/job/19674) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech ICU Stepdown](https://jobs.ascension.org/us/en/job/41105) | Evansville, IN, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant Family Medicine](https://jobs.ascension.org/us/en/job/43789) | Schaumburg, IL, US |  | 2026-12-28 |  |
+| Humana | [Home Health Registered Nurse](https://careers.humana.com/us/en/job/R-438745) | Natchitoches, Louisiana, United States of America | $77,200 to $106,200 | 2026-12-28 |  |
+| Humana | [Home Health Social Worker PRN](https://careers.humana.com/us/en/job/R-440275) | Lubbock, Texas, United States of America | $53,000 to $73,000 | 2026-12-28 |  |
+| Humana | [Medical Assistant 2](https://careers.humana.com/us/en/job/R-440232) | The Villages, Florida, United States of America | $43,000 to $56,200 | 2026-12-28 |  |
+| Humana | [Registered Nurse Home Health](https://careers.humana.com/us/en/job/R-440596) | Saint Paul, Minnesota, United States of America | $49 to $69/hour | 2026-12-28 |  |
+| Humana | [Patient Service Coordinator](https://careers.humana.com/us/en/job/R-440047) | Las Vegas, Nevada, United States of America | $40,000 to $52,300 | 2026-12-28 |  |
+| Humana | [Home Health Patient Services Coordinator-LPN](https://careers.humana.com/us/en/job/R-439686) | Rocky Mount, North Carolina, United States of America | $48,900 to $66,200 | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Certified Women's Health](https://jobs.ascension.org/us/en/job/40522) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/42693) | Round Rock, TX, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/43764) | Round Rock, TX, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/43760) | Round Rock, TX, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/43765) | Round Rock, TX, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/43774) | Round Rock, TX, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Cardiology](https://jobs.ascension.org/us/en/job/M12012641) | Tulsa, OK, US |  | 2026-12-28 |  |
+| Ascension | [Rehab Tech](https://jobs.ascension.org/us/en/job/41351) | Wichita, KS, US |  | 2026-12-28 |  |
+| Ascension | [Patient Service Representative Clinic](https://jobs.ascension.org/us/en/job/21195) | Brentwood, TN, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant Primary Care](https://jobs.ascension.org/us/en/job/42699) | Fleming Island, FL, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Primary Care](https://jobs.ascension.org/us/en/job/40859) | Jacksonville, FL, US |  | 2026-12-28 |  |
+| Ascension | [Certified Nursing Assistant Medical Surgical](https://jobs.ascension.org/us/en/job/21483) | Hoffman Estates, IL, US |  | 2026-12-28 |  |
+| Ascension | [Certified Nursing Assistant Neurology](https://jobs.ascension.org/us/en/job/21453) | Hoffman Estates, IL, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant Primary Care](https://jobs.ascension.org/us/en/job/42700) | Saint Augustine, FL, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/43369) | Franklin, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech Med Surg](https://jobs.ascension.org/us/en/job/33265) | Baltimore, MD, US |  | 2026-12-28 |  |
+| Humana | [Utilization Management Behavioral Health Prof (Sunday - Thursday)](https://careers.humana.com/us/en/job/R-439677) | Remote, Louisiana, United States of America | $65,000 to $88,600 | 2026-12-28 |  |
+| Humana | [Utilization Management Behavioral Health Prof (Monday - Friday)](https://careers.humana.com/us/en/job/R-439673) | Remote, Louisiana, United States of America | $65,000 to $88,600 | 2026-12-28 |  |
+| Humana | [Utilization Management Behavioral Health Prof (Tuesday - Saturday)](https://careers.humana.com/us/en/job/R-439676) | Remote, Louisiana, United States of America | $65,000 to $88,600 | 2026-12-28 |  |
+| Humana | [LPN](https://careers.humana.com/us/en/job/R-439522) | The Villages, Florida, United States of America | $48,900 to $66,200 | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Neurology](https://jobs.ascension.org/us/en/job/42403) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [Home Delivery Pharmacy Technician](https://jobs.ascension.org/us/en/job/1312142) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [New Grad Registered Nurse Residency Med Surg](https://jobs.ascension.org/us/en/job/42708) · Winter 2027 | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [Advanced Pharmacy Technician Retail](https://jobs.ascension.org/us/en/job/42698) | Round Rock, TX, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Primary Care](https://jobs.ascension.org/us/en/job/42404) | Georgetown, TX, US |  | 2026-12-28 |  |
+| Ascension | [Licensed Vocational Nurse Express Care](https://jobs.ascension.org/us/en/job/41261) | Temple, TX, US |  | 2026-12-28 |  |
+| Ascension | [Registered Nurse](https://jobs.ascension.org/us/en/job/42341) | Wichita, KS, US |  | 2026-12-28 |  |
+| Ascension | [Mental Health Safety Attendant](https://jobs.ascension.org/us/en/job/40476) | Wichita, KS, US |  | 2026-12-28 |  |
+| Ascension | [Registered Nurse](https://jobs.ascension.org/us/en/job/40483) | Wichita, KS, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medication Aide](https://jobs.ascension.org/us/en/job/42823) | Manhattan, KS, US | $17.71 to $23.61/hour | 2026-12-28 |  |
+| Ascension | [Patient Care Tech Med Surg Bariatric Surgery](https://jobs.ascension.org/us/en/job/1324289) | Pensacola, FL, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Outreach](https://jobs.ascension.org/us/en/job/38096) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Service Representative Clinic](https://jobs.ascension.org/us/en/job/39804) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Neurosurgery Outreach](https://jobs.ascension.org/us/en/job/38097) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician Trauma Neuro ICU](https://jobs.ascension.org/us/en/job/42130) | Indianapolis, IN, US |  | 2026-12-28 |  |
+| Humana | [Primary Care Physician PRN](https://careers.humana.com/us/en/job/R-433675) | DeSoto, Texas, United States of America | $310,000 to $368,500 | 2026-12-28 |  |
+| Humana | [Care Coordinator](https://careers.humana.com/us/en/job/R-440114) | Effingham, Illinois, United States of America (remote) | $53,700 to $72,600 | 2026-12-28 |  |
+| Humana | [Care Coordinator](https://careers.humana.com/us/en/job/R-440411) | Springfield, Illinois, United States of America (remote) | $53,700 to $72,600 | 2026-12-28 |  |
+| Humana | [Medical Assistant](https://careers.humana.com/us/en/job/R-439893) | Clermont, Florida, United States of America | $44,900 to $60,200 | 2026-12-28 |  |
+| Humana | [Home Health Medical Social Worker-Per Diem](https://careers.humana.com/us/en/job/R-440494) | Chapmanville, West Virginia, United States of America | $47,700 to $65,700 | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/42851) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [New Grad Registered Nurse Residency Med Surg](https://jobs.ascension.org/us/en/job/42257) · Winter 2027 | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [LPN OB/GYN Clinic](https://jobs.ascension.org/us/en/job/28718) | Tulsa, OK, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant Cardiology](https://jobs.ascension.org/us/en/job/25105) | Wichita, KS, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant Ortho Podiatry](https://jobs.ascension.org/us/en/job/42163) | Pensacola, FL, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech](https://jobs.ascension.org/us/en/job/30438) | Evansville, IN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Heart Care](https://jobs.ascension.org/us/en/job/41630) | Indianapolis, IN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Heart Care](https://jobs.ascension.org/us/en/job/41461) | Indianapolis, IN, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant Certified Primary Care](https://jobs.ascension.org/us/en/job/41612) | Winchester, IN, US |  | 2026-12-28 |  |
+| Humana | [Cardiovascular Sonographer](https://careers.humana.com/us/en/job/R-440136) | Houston, Texas, United States of America | $77,800 to $106,000 | 2026-12-28 |  |
+| Humana | [Medical Assistant](https://careers.humana.com/us/en/job/R-439919) | Corpus Christi, Texas, United States of America | $43,000 to $56,200 | 2026-12-28 |  |
+| Humana | [Home Health Aide-Per Diem](https://careers.humana.com/us/en/job/R-440130) | Amarillo, Texas, United States of America | $37,440 to $43,800 | 2026-12-28 |  |
+| Humana | [Registered Nurse, RN Skilled Visits](https://careers.humana.com/us/en/job/R-438687) | Des Plaines, Illinois, United States of America | $54 to $75/hour | 2026-12-28 |  |
+| Humana | [Home Health Registered Nurse](https://careers.humana.com/us/en/job/R-438688) | Buffalo Grove, Illinois, United States of America | $54 to $75/hour | 2026-12-28 |  |
+| Humana | [Home health OT - PPV](https://careers.humana.com/us/en/job/R-440317) | Doral, Florida, United States of America | $85,400 to $117,500 | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Family Practice](https://jobs.ascension.org/us/en/job/21487) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant Certified](https://jobs.ascension.org/us/en/job/38871) | Evansville, IN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician Trauma Neuro Stepdown](https://jobs.ascension.org/us/en/job/42158) | Indianapolis, IN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Attendant Emergency Department](https://jobs.ascension.org/us/en/job/1324036) | Saint Johns, FL, US |  | 2026-12-28 |  |
+| Ascension | [Surgical Tech](https://jobs.ascension.org/us/en/job/41127) | Chicago, IL, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech Float](https://jobs.ascension.org/us/en/job/41123) | Racine, WI, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Gastroenterology Surgery](https://jobs.ascension.org/us/en/job/41309) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [Registered Nurse Assistant Manager](https://jobs.ascension.org/us/en/job/40763) | Tulsa, OK, US |  | 2026-12-28 |  |
+| Ascension | [Licensed Practical Nurse Primary Care](https://jobs.ascension.org/us/en/job/41858) | Bartlesville, OK, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Cardiology](https://jobs.ascension.org/us/en/job/41593) | Pace, FL, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician ICU Stepdown](https://jobs.ascension.org/us/en/job/41093) | Evansville, IN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech Cardiac Telemetry](https://jobs.ascension.org/us/en/job/41111) | Evansville, IN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech Cardiac Telemetry](https://jobs.ascension.org/us/en/job/41102) | Evansville, IN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech Multispecialty Surgical](https://jobs.ascension.org/us/en/job/42146) | Indianapolis, IN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Urgent Care](https://jobs.ascension.org/us/en/job/41628) | Anderson, IN, US |  | 2026-12-28 |  |
+| Ascension | [Assistant Manager Registered Nurse Nursing](https://jobs.ascension.org/us/en/job/41121) | Racine, WI, US |  | 2026-12-28 |  |
+| Ascension | [Office Operations Assistant Radiology](https://jobs.ascension.org/us/en/job/40994) | Appleton, WI, US |  | 2026-12-28 |  |
+| Humana | [Home Health Patient Services Coordinator-LPN](https://careers.humana.com/us/en/job/R-439451) | The Villages, Florida, United States of America | $48,900 to $66,200 | 2026-12-28 |  |
+| Humana | [Home Health Patient Services Coordinator-LPN](https://careers.humana.com/us/en/job/R-439939) | Jacksonville, Florida, United States of America | $48,900 to $66,200 | 2026-12-28 |  |
+| Ascension | [Registered Nurse Clinic Women's Health OBGYN](https://jobs.ascension.org/us/en/job/39970) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [Medical Office Receptionist Neurology](https://jobs.ascension.org/us/en/job/1325247) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [CRCST Certified Sterile Processing Tech](https://jobs.ascension.org/us/en/job/40686) | Jenks, OK, US |  | 2026-12-28 |  |
+| Ascension | [Licensed Practical Nurse](https://jobs.ascension.org/us/en/job/35140) | Tulsa, OK, US |  | 2026-12-28 |  |
+| Ascension | [Physician Performance Improvement Coordinator](https://jobs.ascension.org/us/en/job/36698) | Tulsa, OK, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant](https://jobs.ascension.org/us/en/job/29777) | Owasso, OK, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant](https://jobs.ascension.org/us/en/job/40475) | Andover, KS, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant](https://jobs.ascension.org/us/en/job/40514) | Andover, KS, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician Cardiac](https://jobs.ascension.org/us/en/job/25423) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [LPN Patient Navigator](https://jobs.ascension.org/us/en/job/38417) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [LPN Patient Navigator](https://jobs.ascension.org/us/en/job/38416) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Pharmacy Advocate Technician](https://jobs.ascension.org/us/en/job/41076) | Evansville, IN, US |  | 2026-12-28 |  |
+| Ascension | [Licensed Practical Nurse Long Term Care](https://jobs.ascension.org/us/en/job/36399) | Signal Mountain, TN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Pediatrics](https://jobs.ascension.org/us/en/job/40751) | Fishers, IN, US |  | 2026-12-28 |  |
+| Ascension | [Assistant Behavioral Health](https://jobs.ascension.org/us/en/job/41134) | Broadview, IL, US |  | 2026-12-28 |  |
+| Ascension | [Assistant Behavioral Health](https://jobs.ascension.org/us/en/job/41133) | Melrose Park, IL, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/39986) | Mequon, WI, US |  | 2026-12-28 |  |
+| Humana | [Dr. Call Mail Operations Pharmacy Technician](https://careers.humana.com/us/en/job/R-439943) | Remote, Ohio, United States of America | $40,000 to $52,300 | 2026-12-28 |  |
+| Humana | [Home Health Patient Services Coordinator-LPN](https://careers.humana.com/us/en/job/R-439367) | Elizabethtown, Kentucky, United States of America | $48,900 to $66,200 | 2026-12-28 |  |
+| Humana | [Home Health Aide](https://careers.humana.com/us/en/job/R-439559) | Monroe, North Carolina, United States of America | $37,440 to $43,800 | 2026-12-28 |  |
+| Ascension | [Registered Nurse Pediatric ICU Travel](https://jobs.ascension.org/us/en/job/36013) | Austin, TX, US | $2,411/week | 2026-12-28 |  |
+| Ascension | [Licensed Practical Nurse Wound Care Clinic](https://jobs.ascension.org/us/en/job/40787) | Tulsa, OK, US |  | 2026-12-28 |  |
+| Ascension | [Licensed Practical Nurse Med Surg](https://jobs.ascension.org/us/en/job/35619) | Wichita, KS, US |  | 2026-12-28 |  |
+| Ascension | [Respiratory Therapy Tech](https://jobs.ascension.org/us/en/job/24871) | Wichita, KS, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant](https://jobs.ascension.org/us/en/job/40516) | Wichita, KS, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Float](https://jobs.ascension.org/us/en/job/39818) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Personalized Primary Care](https://jobs.ascension.org/us/en/job/39915) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Float](https://jobs.ascension.org/us/en/job/38099) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant](https://jobs.ascension.org/us/en/job/22059) | Milwaukee, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/21442) | Milwaukee, WI, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Surgery General](https://jobs.ascension.org/us/en/job/40030) | Columbia, MD, US |  | 2026-12-28 |  |
+| Humana | [Home Health Patient Services Coordinator-LPN](https://careers.humana.com/us/en/job/R-439341) | Louisville, Kentucky, United States of America | $48,900 to $66,200 | 2026-12-28 |  |
+| Humana | [Home Health Aide-Per Diem](https://careers.humana.com/us/en/job/R-439761) | Lexington, Kentucky, United States of America | $37,440 to $43,800 | 2026-12-28 |  |
+| Humana | [LPN](https://careers.humana.com/us/en/job/R-438614) | The Villages, Florida, United States of America | $48,900 to $66,200 | 2026-12-28 |  |
+| Humana | [LPN](https://careers.humana.com/us/en/job/R-438615) | The Villages, Florida, United States of America | $48,900 to $66,200 | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Cardio Cardiac Surgery](https://jobs.ascension.org/us/en/job/37758) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [Registered Nurse Clinic Primary Care](https://jobs.ascension.org/us/en/job/37772) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [Licensed Vocational Nurse ED](https://jobs.ascension.org/us/en/job/37415) | Waco, TX, US |  | 2026-12-28 |  |
+| Ascension | [Registered Nurse Pediatric ICU](https://jobs.ascension.org/us/en/job/39578) | Pensacola, FL, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Certified Organ Transplant](https://jobs.ascension.org/us/en/job/39336) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Sterile Processing Tech](https://jobs.ascension.org/us/en/job/40149) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Sterile Processing Tech](https://jobs.ascension.org/us/en/job/40146) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician CVTU/CVICU](https://jobs.ascension.org/us/en/job/38688) | Indianapolis, IN, US |  | 2026-12-28 |  |
+| Ascension | [New Grad Registered Nurse Bariatrics](https://jobs.ascension.org/us/en/job/39220) | Jacksonville, FL, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant Dermatology](https://jobs.ascension.org/us/en/job/39686) | Menasha, WI, US |  | 2026-12-28 |  |
+| Humana | [Home Health Registered Nurse](https://careers.humana.com/us/en/job/R-439397) | Monticello, Arkansas, United States of America | $69,500 to $95,600 | 2026-12-28 |  |
+| Humana | [Certified Nurse Assistant-Home Health](https://careers.humana.com/us/en/job/R-439647) | Cumming, Georgia, United States of America | $37,440 to $43,800 | 2026-12-28 |  |
+| Humana | [Medical Assistant](https://careers.humana.com/us/en/job/R-437701) | The Villages, Florida, United States of America | $43,000 to $56,200 | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant](https://jobs.ascension.org/us/en/job/18966) | McMinnville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant](https://jobs.ascension.org/us/en/job/34049) | Evansville, IN, US |  | 2026-12-28 |  |
+| Ascension | [Surgical Scheduler Neurosurgery/Pulmonology](https://jobs.ascension.org/us/en/job/39147) | Middleburg, FL, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Urgent Care](https://jobs.ascension.org/us/en/job/39126) | Jacksonville, FL, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Primary Care](https://jobs.ascension.org/us/en/job/38870) | Kokomo, IN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech Ortho](https://jobs.ascension.org/us/en/job/37713) | Racine, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/38005) | Milwaukee, WI, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant](https://jobs.ascension.org/us/en/job/37469) | Mequon, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/39443) | Appleton, WI, US |  | 2026-12-28 |  |
+| Humana | [Home Health Registered Nurse PRN](https://careers.humana.com/us/en/job/R-438744) | Alexandria, Louisiana, United States of America | $77,200 to $106,200 | 2026-12-28 |  |
+| Humana | [Home Health Social Worker](https://careers.humana.com/us/en/job/R-439167) | Birmingham, Alabama, United States of America | $64,000 to $87,500 | 2026-12-28 |  |
+| Humana | [Patient Services Coordinator-LPN](https://careers.humana.com/us/en/job/R-439275) | Prattville, Alabama, United States of America | $48,900 to $66,200 | 2026-12-28 |  |
+| Humana | [LPN](https://careers.humana.com/us/en/job/R-434835) | The Villages, Florida, United States of America | $48,900 to $66,200 | 2026-12-28 |  |
+| Ascension | [Medical Assistant Primary Care](https://jobs.ascension.org/us/en/job/38441) | Grafton, WI, US |  | 2026-12-28 |  |
+| Ascension | [Licensed Practical Nurse Med Surg](https://jobs.ascension.org/us/en/job/2026-444932) | Boonville, IN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech Multispecialty Surgical](https://jobs.ascension.org/us/en/job/39451) | Indianapolis, IN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Dermatology](https://jobs.ascension.org/us/en/job/38170) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [Registered Nurse Labor and Delivery](https://jobs.ascension.org/us/en/job/37427) | Round Rock, TX, US |  | 2026-12-28 |  |
+| Ascension | [Registered Nurse ED](https://jobs.ascension.org/us/en/job/M1022334) | Derby, KS, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Primary Care](https://jobs.ascension.org/us/en/job/38181) | Brentwood, TN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech Float](https://jobs.ascension.org/us/en/job/31260) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Pharmacy Technician](https://jobs.ascension.org/us/en/job/38445) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Pharmacy Technician](https://jobs.ascension.org/us/en/job/38367) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/39010) | Murfreesboro, TN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Nursing Assistant](https://jobs.ascension.org/us/en/job/37570) | Chattanooga, TN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Nursing Assistant](https://jobs.ascension.org/us/en/job/37374) | Chattanooga, TN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician- Medical ICU](https://jobs.ascension.org/us/en/job/38702) | Indianapolis, IN, US |  | 2026-12-28 |  |
+| Ascension | [Licensed Practical Nurse Long Term Care](https://jobs.ascension.org/us/en/job/1323558) | Brookfield, WI, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant Primary Care](https://jobs.ascension.org/us/en/job/38459) | Oshkosh, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/34378) | Oshkosh, WI, US |  | 2026-12-28 |  |
+| Humana | [Home Health Patient Services Coordinator-LPN](https://careers.humana.com/us/en/job/R-439294) | Lakeland, Florida, United States of America | $48,900 to $66,200 | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Family Practice](https://jobs.ascension.org/us/en/job/37076) | CEDAR PARK, TX, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Pediatrics](https://jobs.ascension.org/us/en/job/18717) | North Vernon, IN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician- Cardiothoracic Stepdown](https://jobs.ascension.org/us/en/job/38304) | Indianapolis, IN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Urgent Care](https://jobs.ascension.org/us/en/job/1315983) | Jacksonville, FL, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Pediatrics](https://jobs.ascension.org/us/en/job/38344) | Anderson, IN, US |  | 2026-12-28 |  |
+| Ascension | [Healthcare Facility Carpenter](https://jobs.ascension.org/us/en/job/1306083) | Chicago, IL, US |  | 2026-12-28 |  |
+| Ascension | [Nursing Assistant Certified Long Term Care](https://jobs.ascension.org/us/en/job/33912) | Flint, MI, US |  | 2026-12-28 |  |
+| Humana | [Home Health Aide-Per Diem](https://careers.humana.com/us/en/job/R-438935) | Columbus, Mississippi, United States of America | $33,700 to $39,400 | 2026-12-28 |  |
+| Humana | [Home Health Aide-Per Diem](https://careers.humana.com/us/en/job/R-438937) | Amory, Mississippi, United States of America | $33,700 to $39,400 | 2026-12-28 |  |
+| Humana | [Patient Services Coordinator-LPN, Home Health](https://careers.humana.com/us/en/job/R-438555) | Indianapolis, Indiana, United States of America | $48,900 to $66,200 | 2026-12-28 |  |
+| Humana | [Functional Screener / Personal Care Assessor](https://careers.humana.com/us/en/job/R-437652) | Milwaukee, Wisconsin, United States of America (remote) | $53,700 to $72,600 | 2026-12-28 |  |
+| Ascension | [Registered Nurse Pediatric Gastroenterology](https://jobs.ascension.org/us/en/job/37930) | Austin, TX, US |  | 2026-12-28 |  |
+| Ascension | [PACE Pharmacy Technician](https://jobs.ascension.org/us/en/job/33214) | Indianapolis, IN, US |  | 2026-12-28 |  |
+| Ascension | [Inpatient Pharmacy Technician](https://jobs.ascension.org/us/en/job/1324489) | Indianapolis, IN, US |  | 2026-12-28 |  |
+| Ascension | [Registered Nurse OR Charge](https://jobs.ascension.org/us/en/job/38089) | Jacksonville, FL, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech ED](https://jobs.ascension.org/us/en/job/35075) | Milwaukee, WI, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant](https://jobs.ascension.org/us/en/job/36987) | Milwaukee, WI, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant OBGYN](https://jobs.ascension.org/us/en/job/36988) | Mequon, WI, US |  | 2026-12-28 |  |
+| Ascension | [Registered Nurse Med Surg](https://jobs.ascension.org/us/en/job/37433) | Round Rock, TX, US |  | 2026-12-28 |  |
+| Ascension | [Registered Nurse Med Surg](https://jobs.ascension.org/us/en/job/37429) | Round Rock, TX, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech Spine](https://jobs.ascension.org/us/en/job/1322531) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Pharmacy Technician](https://jobs.ascension.org/us/en/job/35511) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Urologist](https://jobs.ascension.org/us/en/job/26358) | Evansville, IN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant](https://jobs.ascension.org/us/en/job/37173) | Carmel, IN, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Endocrinology](https://jobs.ascension.org/us/en/job/1321826) | Jacksonville, FL, US |  | 2026-12-28 |  |
+| Ascension | [Certified Nursing Assistant Day Surgery](https://jobs.ascension.org/us/en/job/29869) | Elk Grove Village, IL, US |  | 2026-12-28 |  |
+| Ascension | [Licensed Practical Nurse Skilled Nursing](https://jobs.ascension.org/us/en/job/36273) | Racine, WI, US |  | 2026-12-28 |  |
+| Ascension | [Licensed Practical Nurse Long Term Care](https://jobs.ascension.org/us/en/job/34343) | Milwaukee, WI, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant Pediatrics](https://jobs.ascension.org/us/en/job/36990) | Neenah, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech](https://jobs.ascension.org/us/en/job/37407) | Appleton, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech](https://jobs.ascension.org/us/en/job/37409) | Appleton, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech](https://jobs.ascension.org/us/en/job/37410) | Appleton, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/37404) | Appleton, WI, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant Oncology](https://jobs.ascension.org/us/en/job/37398) | Appleton, WI, US |  | 2026-12-28 |  |
+| Ascension | [Medical Assistant Primary Care](https://jobs.ascension.org/us/en/job/36984) | Appleton, WI, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Tech](https://jobs.ascension.org/us/en/job/37408) | Appleton, WI, US |  | 2026-12-28 |  |
+| Humana | [Home Health Medical Social Worker-Per Diem](https://careers.humana.com/us/en/job/R-438836) | Ft. Mitchell, Kentucky, United States of America | $64,000 to $87,500 | 2026-12-28 |  |
+| Humana | [Home Health Patient Services Coordinator- LPN](https://careers.humana.com/us/en/job/R-438680) | Roanoke, Virginia, United States of America | $48,900 to $66,200 | 2026-12-28 |  |
+| Humana | [Medical Assistant](https://careers.humana.com/us/en/job/R-438509) | Raleigh, North Carolina, United States of America | $43,000 to $56,200 | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant OBGyn](https://jobs.ascension.org/us/en/job/1320218) | Round Rock, TX, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Cardio Consult](https://jobs.ascension.org/us/en/job/18188) | Broken Arrow, OK, US |  | 2026-12-28 |  |
+| Ascension | [Certified Medical Assistant Float](https://jobs.ascension.org/us/en/job/1311683) | Nashville, TN, US |  | 2026-12-28 |  |
+| Ascension | [Patient Care Technician Orthopedics](https://jobs.ascension.org/us/en/job/24072) | Newburgh, IN, US |  | 2026-12-28 |  |
+| Ascension | [Graduate Licensed Practical Nurse Long Term Care](https://jobs.ascension.org/us/en/job/36384) | Milwaukee, WI, US |  | 2026-12-28 |  |
+| Ascension | [Graduate Licensed Practical Nurse Long Term Care](https://jobs.ascension.org/us/en/job/36383) | Milwaukee, WI, US |  | 2026-12-28 |  |
 | National Vision | [Remote Optometrist](https://jobs.smartrecruiters.com/NationalVision1/744000169036859-remote-optometrist) | Indianapolis, IN, us (remote) |  | 2026-12-27 |  |
 | Texas Children's Hospital | [Patient Care Assistant- West Campus Emergency Center](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429861) | Katy, TX, United States |  | 2026-12-27 | FY2026 H-1B LCAs (15) |
 | Texas Children's Hospital | [Patient Care Assistant- West Campus Emergency Center](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429860) | Katy, TX, United States |  | 2026-12-27 | FY2026 H-1B LCAs (15) |
@@ -395,364 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Rady Children's Health San Diego | [Nutrition Supply Technician (Part- Time)](https://jobs.rchsd.org/job/orange/nutrition-supply-technician-part-time/1717/104966134672) | Orange, CA | $23 to $36.28/hour | 2026-12-23 |  |
 | Rady Children's Health San Diego | [Occupational Therapist II](https://jobs.rchsd.org/job/orange/occupational-therapist-ii/1717/104966135024) | Orange, CA | $45.72 to $75.43/hour | 2026-12-23 |  |
 | Rady Children's Health San Diego | [Pharmacy Technician-FT (Variable)](https://jobs.rchsd.org/job/orange/pharmacy-technician-ft-variable/1717/104966134240) | Orange, CA | $25.46 to $42.01/hour | 2026-12-23 |  |
-| Rady Children's Health San Diego | [Pharmacy Technician (Per Diem Variable)](https://jobs.rchsd.org/job/orange/pharmacy-technician-per-diem-variable/1717/104966132704) | Orange, CA | $26.50/hour | 2026-12-23 |  |
-| Rady Children's Health San Diego | [Physical Therapist II 8 Hr](https://jobs.rchsd.org/job/orange/physical-therapist-ii-8-hr/1717/104966133424) | Orange, CA | $47.99 to $79.20/hour | 2026-12-23 |  |
-| Rady Children's Health San Diego | [Radiology RN III, Diagnostic](https://jobs.rchsd.org/job/orange/radiology-rn-iii-diagnostic/1717/104966133600) | Orange, CA | $58.34 to $96.29/hour | 2026-12-23 |  |
-| Rady Children's Health San Diego | [Registered Nurse (RN) Breaker - CVICU (Per Diem - Days - 8hrs)](https://jobs.rchsd.org/job/orange/registered-nurse-rn-breaker-cvicu-per-diem-days-8hrs/1717/104966133328) | Orange, CA | $73.44 to $77.52/hour | 2026-12-23 |  |
-| Rady Children's Health San Diego | [Registered Nurse (RN) - Cardiovascular ICU (Per Diem - Nights)](https://jobs.rchsd.org/job/orange/registered-nurse-rn-cardiovascular-icu-per-diem-nights/1717/104966132672) | Orange, CA | $73.44 to $77.52/hour | 2026-12-23 |  |
-| Shriners Children's | [Medical Technologist](https://shrinerschildrens.wd12.myworkdayjobs.com/Shriners/job/Galveston-TX/Medical-Technologist_JR103105) | Galveston, TX |  | 2026-12-23 |  |
-| Shriners Children's | [Medical Technologist](https://shrinerschildrens.wd12.myworkdayjobs.com/Shriners/job/Galveston-TX/Medical-Technologist_JR103106) | Galveston, TX |  | 2026-12-23 |  |
-| UnitedHealth Group | [Patient Access Representative](https://careers.unitedhealthgroup.com/job/oneonta/patient-access-representative/34088/102891550064) | Oneonta, New York | $16 to $29/hour | 2026-12-23 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Credentialed Veterinary Technician - Grand Prairie, TX](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6300697004?gh_jid=6300697004) | Grand Prairie, Texas, United States |  | 2026-12-23 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Credentialed Veterinary Technician - San Antonio, TX](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6303146004?gh_jid=6303146004) | San Antonio, Texas, United States |  | 2026-12-23 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Veterinary Nurse - Grand Prairie, TX](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6304800004?gh_jid=6304800004) | Grand Prairie, Texas, United States |  | 2026-12-23 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Veterinary Nursing Trainer - Katy, TX](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6303735004?gh_jid=6303735004) | Katy, Texas, United States |  | 2026-12-23 |  |
-| AdvisaCare | [Home Health Intake Coordinator](https://apply.workable.com/j/DB7D3E940B) | Portage, United States |  | 2026-12-23 |  |
-| BAYADA Home Health Care | [Home Health Physical Therapist Assistant](https://jobs.bayada.com/en/jobs?gh_jid=8997737002) | Milford, MA 01757 / 42.150496117 / -71.524782005 | $46 to $52/hour | 2026-12-23 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Home Health Visits Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8997727002) | Plymouth, MA 02360 / 41.901425467 / -70.627272897 | $57 to $62/hour | 2026-12-23 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [LPN - Nurse Residency](https://jobs.bayada.com/en/jobs?gh_jid=8997971002) | Providence, RI 02901 / 41.825054 / -71.414793 |  | 2026-12-23 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Nurse Residency - RN](https://jobs.bayada.com/en/jobs?gh_jid=8997968002) | Warwick, RI 02886 / 41.703717341 / -71.457569955 |  | 2026-12-23 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Physical Therapy Assistant, PTA - Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8997906002) | Columbia, SC 29201 / 33.993468573 / -81.030870466 |  | 2026-12-23 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8997680002) | Woodbury, NJ 08096 / 39.831855783 / -75.133832498 | $50 to $57/hour | 2026-12-23 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8997698002) | Swedesboro, NJ 08085 / 39.744168962 / -75.332649494 | $50 to $57/hour | 2026-12-23 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Registered Nurse](https://jobs.bayada.com/en/jobs?gh_jid=8997341002) | Whiting, NJ 08759 / 39.980183976 / -74.327047549 | $57 to $62/hour | 2026-12-23 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Registered Nurse, Home Health](https://jobs.bayada.com/en/jobs?gh_jid=8997832002) | York, PA 17404 / 39.985161286 / -76.761667484 | $55 to $65/hour | 2026-12-23 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Registered Nurse - Home Health Visits RN](https://jobs.bayada.com/en/jobs?gh_jid=8997717002) | Brockton, MA 02301 / 42.08214246 / -71.033807838 | $60 to $65/hour | 2026-12-23 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [School-Based Behavioral Technician Trainee, Behavioral Health](https://jobs.bayada.com/en/jobs?gh_jid=8998091002) | Waikoloa, HI 96738 / 19.929157254 / -155.80477644 | $30 to $35/hour | 2026-12-23 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Weekend Home Health Physical Therapist](https://jobs.bayada.com/en/jobs?gh_jid=8997744002) | Worcester, MA 01601 / 42.26281 / -71.802465 | $64 to $72/hour | 2026-12-23 | FY2026 H-1B LCAs (1) |
-| Baylor Scott & White Health | [Anesthesiologist Asst Austin](https://jobs.bswhealth.com/us/en/job/26022933) | Austin, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN ECMO ICU](https://jobs.bswhealth.com/us/en/job/26023149) | Dallas, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Patient Services Specialist I - Transplant (Temple)](https://jobs.bswhealth.com/us/en/job/26023248) | Temple, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN ECMO ICU](https://jobs.bswhealth.com/us/en/job/26023150) | Dallas, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Patient Services Specialist I – Travel Float Team (Greater Austin Region)](https://jobs.bswhealth.com/us/en/job/26023244) | Round Rock, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Monitor Tech](https://jobs.bswhealth.com/us/en/job/26023132) | Dallas, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Patient Care Tech Nights](https://jobs.bswhealth.com/us/en/job/26022879) | Fort Worth, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN ECMO ICU](https://jobs.bswhealth.com/us/en/job/26023145) | Dallas, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN ED FT Evening](https://jobs.bswhealth.com/us/en/job/26022142) | Irving, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN ECMO ICU](https://jobs.bswhealth.com/us/en/job/26023146) | Dallas, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Certified Medical Assistant](https://jobs.bswhealth.com/us/en/job/26022968) | Rockwall, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN Labor & Delivery (L&D) – Full-Time Nights / Baylor Scott & White Health](https://jobs.bswhealth.com/us/en/job/26021495) | Waxahachie, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Certified Medical Assistant](https://jobs.bswhealth.com/us/en/job/26022548) | Mesquite, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Patient Transporter 1 - PRN Dallas](https://jobs.bswhealth.com/us/en/job/26022777) | Dallas, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN ECMO ICU](https://jobs.bswhealth.com/us/en/job/26023147) | Dallas, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN IMC FT Nights](https://jobs.bswhealth.com/us/en/job/26023247) | Fort Worth, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN ECMO ICU](https://jobs.bswhealth.com/us/en/job/26023144) | Dallas, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN ECMO ICU](https://jobs.bswhealth.com/us/en/job/26023151) | Dallas, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN ECMO ICU](https://jobs.bswhealth.com/us/en/job/26023143) | Dallas, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN ECMO ICU](https://jobs.bswhealth.com/us/en/job/26023148) | Dallas, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Brightline | [Clinic Operations Coordinator - White Plains](https://jobs.ashbyhq.com/hellobrightline/c57c64e7-baf7-442f-a5e0-66d703f9c724) | White Plains, NY | $25 to $29/hour | 2026-12-23 |  |
-| Cabrillo Hospice | [Hospice Nurse Practitioner](https://job-boards.greenhouse.io/cabrillohospice/jobs/5518632008) | Inland Empire, CA | $150 to $200/hour | 2026-12-23 |  |
-| Cedars-Sinai | [Patient Access Rep II - Patient Access Contact Center - Pediatrics - Full-Time, Days](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22588) | Los Angeles, CA, United States |  | 2026-12-23 |  |
-| Christus Health | [Registered Nurse - Emergency Care Center](https://careers.christushealth.org/opportunity/registered-nurse-emergency-care-center-413776) | Texarkana, TX, US |  | 2026-12-23 | FY2026 H-1B LCAs (40) |
-| Christus Health | [Registered Nurse - ICU General](https://careers.christushealth.org/opportunity/registered-nurse-icu-general-410169) | Longview, TX, US |  | 2026-12-23 | FY2026 H-1B LCAs (40) |
-| Christus Health | [Registered Nurse - ICU MedSurgical A - Seasonal](https://careers.christushealth.org/opportunity/registered-nurse-icu-medsurgical-a-seasonal-411758) | Longview, TX, US |  | 2026-12-23 | FY2026 H-1B LCAs (40) |
-| Christus Health | [Registered Nurse - ICU Neurology](https://careers.christushealth.org/opportunity/registered-nurse-icu-neurology-405724) | Tyler, TX, US |  | 2026-12-23 | FY2026 H-1B LCAs (40) |
-| Christus Health | [Registered Nurse - IMC Cardiac](https://careers.christushealth.org/opportunity/registered-nurse-imc-cardiac-396935) | Lake Charles, LA, US |  | 2026-12-23 | FY2026 H-1B LCAs (40) |
-| Christus Health | [RN, Registered Nurse - Emergency Department ($10,000 Sign On Bonus for 1+years ER experience)](https://careers.christushealth.org/opportunity/rn-registered-nurse-emergency-department-10-000-sign-on-bonus-for-1-years-er-experience-383627) | Longview, TX, US |  | 2026-12-23 | FY2026 H-1B LCAs (40) |
-| Compass Health Center | [Adolescent Primary Clinical Therapist](https://job-boards.greenhouse.io/compasshealthcenter/jobs/8242039003) | Oak Brook, Illinois, United States | $55,000 to $90,000 | 2026-12-23 |  |
-| Compass Health Center | [Young Child Primary Clinical Therapist](https://job-boards.greenhouse.io/compasshealthcenter/jobs/8242037003) | Oak Brook, Illinois, United States | $55,000 to $90,000 | 2026-12-23 |  |
-| ConvenientMD | [EMT-B - Urgent Care](https://job-boards.greenhouse.io/convenientmd/jobs/5518928008) | Exeter, New Hampshire, United States |  | 2026-12-23 |  |
-| ConvenientMD | [EMT-B - Urgent Care](https://job-boards.greenhouse.io/convenientmd/jobs/5518923008) | Nashua, New Hampshire, United States |  | 2026-12-23 |  |
-| ConvenientMD | [EMT-B - Urgent Care](https://job-boards.greenhouse.io/convenientmd/jobs/5518402008) | Keene, New Hampshire, United States |  | 2026-12-23 |  |
-| Cosmetic Physician Partners | [Medical Assistant](https://ats.rippling.com/cpp-careers/jobs/563733e8-9586-4eb6-a4f4-1890fd77b244) | Dallas, TX |  | 2026-12-23 |  |
-| Datavant | [Health Information Specialist I-Entry Level-9131](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5506773008) | Georgia, North Carolina | $15/hour | 2026-12-23 | no visa sponsorship |
-| Datavant | [Health Information Specialist I-Entry Level-9159](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5508629008) | Oklahoma, North Dakota, North Carolina, Wisconsin | $15/hour | 2026-12-23 | no visa sponsorship |
-| Dental365 | [Dental Assistant](https://job-boards.greenhouse.io/dental365/jobs/8241596003) | Woburn, Massachusetts, United States | $25 to $31/hour | 2026-12-23 |  |
-| Dozee | [Field Clinical Coordinator](https://jobs.lever.co/dozee/93705df8-c444-491b-8bbd-f6928b6443bf) | New Jersey |  | 2026-12-23 |  |
-| Dozee | [Field Clinical Coordinator](https://jobs.lever.co/dozee/a1bd6069-f337-43ee-ad23-766633753a07) | Ohio |  | 2026-12-23 |  |
-| Eating Recovery Center | [Behavioral Health Program Coordinator Nights FT](https://job-boards.greenhouse.io/erc8585757pathlight53t353/jobs/4566629009) | CO-Den Willow | $21.47 to $28/hour | 2026-12-23 | FY2026 H-1B LCAs (4) |
-| evolvedMD | [Mental Health Therapist](https://www.evolvedmd.com/careers?gh_jid=4766385005) | Oshkosh, WI 54902 | $65,000 to $91,400 | 2026-12-23 |  |
-| evolvedMD | [Mental Health Therapist](https://www.evolvedmd.com/careers?gh_jid=4766387005) | Milwaukee, WI 53211 | $65,000 to $91,400 | 2026-12-23 |  |
-| Eye Care Partners | [Medical Assistant, Ophthalmology - Willing to Train!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8997064002) | Toledo, OH |  | 2026-12-23 |  |
-| Family Resource Home Care | [Caregiver Manager](https://family-resource-home-care.breezy.hr/p/620cc92040c8-caregiver-manager) | Airway Heights, WA | $22 to $25.96/hour | 2026-12-23 |  |
-| Gallagher Home Health, Hospice, and Home Care | [Home Health Physical Therapist](https://gallagher.bamboohr.com/careers/219) | Monroeville, Pennsylvania, United States |  | 2026-12-23 |  |
-| GRAIL | [Medical Billing Coordinator II #5013](https://jobs.lever.co/grailbio/32582aa5-fe5e-48ed-994b-b3cdbfa8beae) | Durham, NC (hybrid) | $20.67 to $25.48/hour | 2026-12-23 |  |
-| Great Falls Hospital | [New Grad Residency - PACU RN](https://job-boards.greenhouse.io/greatfallshospital/jobs/4565988009) | Great Falls, Montana, United States |  | 2026-12-23 |  |
-| Harris Health | [Nurse Clinician II Night Shift - 4E Trauma/Surgical ICU](https://jobs.harrishealth.org/nurse-clinician-ii-night-shift-4e-trauma-surgical-icu/job/32598DD310829D2207AD9169D11711CF) | Houston, TX, US |  | 2026-12-23 |  |
-| Harris Health | [Nutrition Advocate](https://jobs.harrishealth.org/nutrition-advocate/job/D1864CBB08B92E1F3306461581F9D28D) | Houston, TX, US |  | 2026-12-23 |  |
-| Henry Ford Health | [Emergency Room Technical Assistant - Clinical Decision Unit](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017595356-emergency-room-technical-assistant-clinical-decision-unit) | Wyandotte, MI, us |  | 2026-12-23 |  |
-| Henry Ford Health | [Nurse Assistant 6E Cardiovascular Unit](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017590646-nurse-assistant-6e-cardiovascular-unit-) | Warren, MI, us |  | 2026-12-23 |  |
-| Henry Ford Health | [Nurse Assistant - 6E Cardiovascular Unit](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017590586-nurse-assistant-6e-cardiovascular-unit) | Warren, MI, us |  | 2026-12-23 |  |
-| Henry Ford Health | [Registered Nurse - Coor- Quality Improvement](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017586497-registered-nurse-coor-quality-improvement-) | Detroit, MI, us |  | 2026-12-23 |  |
-| Henry Ford Health | [Nurse Assistant - 5th Floor Med/Surg](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017585176-nurse-assistant-5th-floor-med-surg) | Wyandotte, MI, us |  | 2026-12-23 |  |
-| Henry Ford Health | [Advanced Pharmacy Technician - Cancer Pavilion](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017584306-advanced-pharmacy-technician-cancer-pavilion) | Detroit, MI, us |  | 2026-12-23 |  |
-| Henry Ford Health | [Patient Registration Representative](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017582836-patient-registration-representative-) | Detroit, MI, us |  | 2026-12-23 |  |
-| Henry Ford Health | [Patient Registration Representative](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017582699-patient-registration-representative) | Detroit, MI, us |  | 2026-12-23 |  |
-| Henry Ford Health | [Nurse Assistant - Med Surg](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017581886-nurse-assistant-med-surg) | Novi, MI, us |  | 2026-12-23 |  |
-| Indian Tree Animal Hospital | [Veterinary Receptionist](https://boards.greenhouse.io/indiantree/jobs/8996879002?gh_jid=8996879002) | Arvada, CO | $21 to $23/hour | 2026-12-23 |  |
-| Integrated Dermatology | [Medical Assistant](https://jobs.smartrecruiters.com/IntegratedDermatology/744000168547254-medical-assistant) | Waterbury, CT, us |  | 2026-12-23 |  |
-| James River Home Health & Hospice | [Hospice RN](https://jamesriverhhh.bamboohr.com/careers/1205) | Harrisonburg, Virginia, United States | $72,000 to $82,000 | 2026-12-23 |  |
-| Jobgether | [Cardiology Medical Coder Certified](https://jobs.lever.co/jobgether/170744c9-6c6e-44a2-be00-5dbcc4687326) | US |  | 2026-12-23 |  |
-| Kittitas Valley Healthcare | [Patient Service Representative - Family Medicine Cle Elum - Per Diem](https://jobs.smartrecruiters.com/KittitasValleyHealthcare/744000168584629-patient-service-representative-family-medicine-cle-elum-per-diem) | Cle Elum, WA, us | $19.62 to $29.74/hour | 2026-12-23 |  |
-| Lakefield Veterinary Group | [Veterinary Assistant](https://job-boards.greenhouse.io/lakefieldveterinarygroup/jobs/4566090009) | Pendleton Veterinary Clinic - Pendleton, Oregon |  | 2026-12-23 |  |
-| Luminis Health | [Medical Assistant](https://boards.greenhouse.io/luminishealth/jobs/5505534008?gh_jid=5505534008) | Annapolis, MD | $20 to $26/hour | 2026-12-23 |  |
-| Luminis Health | [Medical Assistant](https://boards.greenhouse.io/luminishealth/jobs/5505439008?gh_jid=5505439008) | Lanham, MD | $20 to $26/hour | 2026-12-23 |  |
-| Mindful Health Solutions | [Psychiatrist - Sacramento](https://ats.rippling.com/mindfulhealthsolutions/jobs/27e6e5e8-e2f6-4abe-870f-b6b9e2a147f0) | Sacramento, CA | $375,000 to $450,000 | 2026-12-23 |  |
-| Monarch Communities | [Part Time Caregiver](https://jobs.smartrecruiters.com/MonarchCommunities/744000168636719-part-time-caregiver) | Haddonfield, NJ, us | $21/hour | 2026-12-23 |  |
-| Monarch Communities | [Care Manager (CNA/CHHA) PT/ Per Diem all shifts](https://jobs.smartrecruiters.com/MonarchCommunities/744000168595430-care-manager-cna-chha-pt-per-diem-all-shifts) | Livingston, NJ, us | $20 to $22/hour | 2026-12-23 |  |
-| Monarch Communities | [Care Manager (CNA: part-time) 630am-230pm](https://jobs.smartrecruiters.com/MonarchCommunities/744000168590089-care-manager-cna-part-time-630am-230pm) | Litchfield, CT, us | $20 to $22/hour | 2026-12-23 |  |
-| Monarch Communities | [Care Manager (CNA/CHHA) - Part Time](https://jobs.smartrecruiters.com/MonarchCommunities/744000168563387-care-manager-cna-chha-part-time) | Jackson Township, NJ, us | $21 to $23/hour | 2026-12-23 |  |
-| Monarch Communities | [Caregiver (CNA/CHHA)](https://jobs.smartrecruiters.com/MonarchCommunities/744000168561541-caregiver-cna-chha-) | Jackson Township, NJ, us | $21/hour | 2026-12-23 |  |
-| Northwestern Memorial Healthcare | [Health Unit Coordinator Emergency Department Part-time Evenings](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000168612489-health-unit-coordinator-emergency-department-part-time-evenings) | Winfield, IL, us |  | 2026-12-23 | FY2026 H-1B LCAs (69) |
-| Northwestern Memorial Healthcare | [Client Office Phlebotomist-Part-time Days DD](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000168601880-client-office-phlebotomist-part-time-days-dd) | St. Clair Shores, MI, us |  | 2026-12-23 | FY2026 H-1B LCAs (69) |
-| Northwestern Memorial Healthcare | [Client Office Phlebotomist-Part-time, Days KA](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000168601349-client-office-phlebotomist-part-time-days-ka) | St. Louis, MO, us |  | 2026-12-23 | FY2026 H-1B LCAs (69) |
-| Northwestern Memorial Healthcare | [Client Office Phlebotomist-Part-time Days KA](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000168599034-client-office-phlebotomist-part-time-days-ka) | O'Fallon, MO, us |  | 2026-12-23 | FY2026 H-1B LCAs (69) |
-| Northwestern Memorial Healthcare | [CT Technologist-Imaging Full Time Evenings](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000168561439-ct-technologist-imaging-full-time-evenings) | Grayslake, IL, us |  | 2026-12-23 | FY2026 H-1B LCAs (69) |
-| On Demand / New Day Recovery LLC | [Medical Assistant](https://ondemandrm.bamboohr.com/careers/730) | NILES, Ohio, United States |  | 2026-12-23 |  |
-| One Medical | [Float Medical Assistant](http://www.onemedical.com/careers/all-departments/8509399?gh_jid=8509399) | Marietta, GA | $20/hour | 2026-12-23 |  |
-| One Medical | [Phlebotomist Trainee/Medical Receptionist](http://www.onemedical.com/careers/all-departments/8510004?gh_jid=8510004) | Miami, FL | $18/hour | 2026-12-23 |  |
-| Parkland Health | [Psychiatric Technician](https://wd12.myworkdaysite.com/recruiting/parklandhospital/Parkland_Careers/job/Main-Hospital-Bldg---1st-Flr/Psychiatric-Technician_991754) | Main Hospital Bldg - 1st Flr |  | 2026-12-23 |  |
-| Phoenix Home Care and Hospice | [Direct Support Professional](https://apply.workable.com/j/17ED7B9C1E) | Willard, Missouri, United States | $17/hour | 2026-12-23 |  |
-| Phoenix Home Care and Hospice | [Direct Support Professional](https://apply.workable.com/j/061BF98AF6) | Blue Springs, Missouri, United States | $17/hour | 2026-12-23 |  |
-| Phoenix Home Care and Hospice | [Direct Support Professional](https://apply.workable.com/j/6AED5724F9) | Grain Valley, Missouri, United States | $17/hour | 2026-12-23 |  |
-| Phoenix Home Care and Hospice | [Direct Support Professional](https://apply.workable.com/j/90A85F0031) | Kansas City, Missouri, United States | $17/hour | 2026-12-23 |  |
-| Porch Light Health | [Psychiatric Nurse Practitioner or Physician Assistant](https://frontrangeclinic.bamboohr.com/careers/390) | Colorado Springs, Colorado, United States | $120,000 to $160,000 | 2026-12-23 |  |
-| PsyPhyCare | [LISW or Psychologist (Cleveland, OH) – Youth Residential Program](https://psyphycare-7d99d547f19b.breezy.hr/p/59f61e2e44fa-lisw-or-psychologist-cleveland-oh-youth-residential-program) | Cleveland, OH |  | 2026-12-23 |  |
-| PsyPhyCare | [LPN or Licensed Practical Nurse PRN Days (Cleveland, OH) – Youth Residential Program](https://psyphycare-7d99d547f19b.breezy.hr/p/420e3b9e88cb-lpn-or-licensed-practical-nurse-prn-days-cleveland-oh-youth-residential-program) | Cleveland, OH |  | 2026-12-23 |  |
-| Pure Infusion | [RN Infusion Nurse - Sherman Oaks/Beverly Hills](https://ats.rippling.com/pure-infusion/jobs/68d04bc9-3f15-454b-bc4e-82d3345e1036) | Los Angeles, CA |  | 2026-12-23 |  |
-| Roshal Health | [Cardiac & Vascular Sonographer - Oklahoma City, OK](https://jobs.lever.co/roshalimaging/35447900-7057-4c8a-8710-aad18e7c244f) | Oklahoma City, OK |  | 2026-12-23 |  |
-| Shriners Children's | [Patient Registrar](https://shrinerschildrens.wd12.myworkdayjobs.com/Shriners/job/Charleston-SC/Patient-Registrar_JR103127) | Charleston, SC |  | 2026-12-23 |  |
-| Southern Oregon Veterinary Specialty Center | [Entry-Level Veterinary Assistant](https://sovsc.bamboohr.com/careers/78) | Central Point, Oregon, United States |  | 2026-12-23 |  |
-| Specialty1 Partners | [Patient Care Coordinator](https://job-boards.greenhouse.io/specialty1/jobs/4737904006) | Fort Myers, Florida, United States |  | 2026-12-23 |  |
-| Texas Health Resources | [Patient Care Tech (PCT) Emergency Department (Full-time/Nights)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013410&lang=en) | Plano |  | 2026-12-23 | FY2026 H-1B LCAs (6) |
-| Texas Health Resources | [CT Technologist PRN NIghts](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013870&lang=en) | Arlington |  | 2026-12-23 | FY2026 H-1B LCAs (6) |
-| Texas Health Resources | [RN Registered Nurse Interventional Radiology Full time](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26006126&lang=en) | Fort Worth |  | 2026-12-23 | FY2026 H-1B LCAs (6) |
-| Theracare INC | [Medical Records Designee/Nurse Scheduler](https://jobs.smartrecruiters.com/TheracareINC/744000168594169-medical-records-designee-nurse-scheduler) | Columbia City, IN, us |  | 2026-12-23 |  |
-| United Vein & Vascular Centers | [Clinical Technologist/ Medical Assistant](https://job-boards.greenhouse.io/unitedveincenters/jobs/5518334008) | Alpharetta, Georgia, United States |  | 2026-12-23 |  |
-| UnitedHealth Group | [Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/albuquerque/patient-care-coordinator/34088/104943857840) | Albuquerque, New Mexico | $18 to $32/hour | 2026-12-23 |  |
-| UnitedHealth Group | [Medical Assistant (SEIU), Allergy - Kenmore - Atrius Health](https://careers.unitedhealthgroup.com/job/boston/medical-assistant-seiu-allergy-kenmore-atrius-health/34088/100102547072) | Boston, Massachusetts | $20.22 to $31.43/hour | 2026-12-23 |  |
-| UnitedHealth Group | [Patient Check-In Representative (SEIU)- Kenmore- Atrius Health](https://careers.unitedhealthgroup.com/job/boston/patient-check-in-representative-seiu-kenmore-atrius-health/34088/100429541280) | Boston, Massachusetts | $18.91 to $29.88/hour | 2026-12-23 |  |
-| UnitedHealth Group | [Patient Service Representative](https://careers.unitedhealthgroup.com/job/boston/patient-service-representative/34088/104947022720) | Boston, Massachusetts (remote) | $16 to $29/hour | 2026-12-23 |  |
-| UnitedHealth Group | [Patient Access Representative](https://careers.unitedhealthgroup.com/job/chandler/patient-access-representative/34088/104934565408) | Chandler, Arizona | $16 to $29/hour | 2026-12-23 |  |
-| UnitedHealth Group | [Occupational Therapist OT OTR PRN](https://careers.unitedhealthgroup.com/job/corsicana/occupational-therapist-ot-otr-prn/34088/104930837456) | Corsicana, Texas | $75,998 to $113,997 | 2026-12-23 |  |
-| UnitedHealth Group | [Licensed Practical Nurse](https://careers.unitedhealthgroup.com/job/covington/licensed-practical-nurse/34088/104943859136) | Covington, Louisiana | $49,151 to $73,726 | 2026-12-23 |  |
-| UnitedHealth Group | [Licensed Practical Nurse LPN Home Health](https://careers.unitedhealthgroup.com/job/crestview-hills/licensed-practical-nurse-lpn-home-health/34088/104939826096) | Crestview Hills, Kentucky | $22.39 to $40.30/hour | 2026-12-23 |  |
-| UnitedHealth Group | [RN Clinical Manager Home Health](https://careers.unitedhealthgroup.com/job/crestview-hills/rn-clinical-manager-home-health/34088/104939825664) | Crestview Hills, Kentucky | $83,000 to $95,000 | 2026-12-23 |  |
-| UnitedHealth Group | [Hospice Nurse Practitioner Per Diem](https://careers.unitedhealthgroup.com/job/harlingen/hospice-nurse-practitioner-per-diem/34088/103134197392) | Harlingen, Texas | $43.58 to $65.37/hour | 2026-12-23 |  |
-| UnitedHealth Group | [Full Time Infusion Registered Nurse](https://careers.unitedhealthgroup.com/job/houston/full-time-infusion-registered-nurse/34088/104947022256) | Houston, Texas | $29 to $52/hour | 2026-12-23 |  |
-| UnitedHealth Group | [Medical Assistant I/II/III Dermatology - Kelsey-Seybold Clinic: The Vintage](https://careers.unitedhealthgroup.com/job/houston/medical-assistant-i-ii-iii-dermatology-kelsey-seybold-clinic-the-vintage/34088/102860578368) | Houston, Texas | $16 to $32/hour | 2026-12-23 |  |
-| UnitedHealth Group | [Medical Assistant I/II/III - Kelsey-Seybold Clinic: Memorial Villages](https://careers.unitedhealthgroup.com/job/houston/medical-assistant-i-ii-iii-kelsey-seybold-clinic-memorial-villages/34088/104930837600) | Houston, Texas | $16 to $25/hour | 2026-12-23 |  |
-| UnitedHealth Group | [Medical Assistant I/II/III - Kelsey-Seybold Clinic - Memorial Villages](https://careers.unitedhealthgroup.com/job/houston/medical-assistant-i-ii-iii-kelsey-seybold-clinic-memorial-villages/34088/104930837616) | Houston, Texas | $16 to $32/hour | 2026-12-23 |  |
-| UnitedHealth Group | [Per Diem Ambulatory Service Representative II - Kelsey-Seybold Clinic: Memorial Villages](https://careers.unitedhealthgroup.com/job/houston/per-diem-ambulatory-service-representative-ii-kelsey-seybold-clinic-memorial-villages/34088/104930837152) | Houston, Texas | $18 to $32/hour | 2026-12-23 |  |
-| UnitedHealth Group | [Associate Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/indianapolis/associate-patient-care-coordinator/34088/103708682016) | Indianapolis, Indiana | $16 to $29/hour | 2026-12-23 |  |
-| UnitedHealth Group | [Home Health Aide](https://careers.unitedhealthgroup.com/job/katy/home-health-aide/34088/95910629776) | Katy, Texas | $14 to $24.65/hour | 2026-12-23 |  |
-| UnitedHealth Group | [Licensed Social Worker MSW Part Time](https://careers.unitedhealthgroup.com/job/middlesboro/licensed-social-worker-msw-part-time/34088/104613928848) | Middlesboro, Kentucky | $56,440 to $77,605 | 2026-12-23 |  |
-| UnitedHealth Group | [Associate Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/mount-airy/associate-patient-care-coordinator/34088/104939825984) | Mount Airy, Maryland | $16 to $29/hour | 2026-12-23 |  |
-| UnitedHealth Group | [Associate Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/mount-kisco/associate-patient-care-coordinator/34088/104939826384) | Mount Kisco, New York | $16 to $29/hour | 2026-12-23 |  |
-| UnitedHealth Group | [Hospice RN Case Manager](https://careers.unitedhealthgroup.com/job/nashville/hospice-rn-case-manager/34088/103402592848) | Nashville, Tennessee | $75,624 to $96,096 | 2026-12-23 |  |
-| UnitedHealth Group | [Medical Assistant/LPN Primary Care](https://careers.unitedhealthgroup.com/job/peru/medical-assistant-lpn-primary-care/34088/104930837712) | Peru, Indiana | $16 to $29/hour | 2026-12-23 |  |
-| UnitedHealth Group | [Occupational Therapist OT OTR PRN, South of Dallas](https://careers.unitedhealthgroup.com/job/richardson/occupational-therapist-ot-otr-prn-south-of-dallas/34088/104926843872) | Richardson, Texas | $84,442 to $126,664 | 2026-12-23 |  |
-| UnitedHealth Group | [Part Time Infusion Registered Nurse](https://careers.unitedhealthgroup.com/job/san-antonio/part-time-infusion-registered-nurse/34088/104947022384) | San Antonio, Texas | $29 to $52/hour | 2026-12-23 |  |
-| UnitedHealth Group | [OB Homecare Field-based RN - Part time](https://careers.unitedhealthgroup.com/job/spokane/ob-homecare-field-based-rn-part-time/34088/104930838000) | Spokane, Washington | $29 to $52/hour | 2026-12-23 |  |
-| UnitedHealth Group | [Associate Clinical Care Coordinator](https://careers.unitedhealthgroup.com/job/sumter/associate-clinical-care-coordinator/34088/104939825584) | Sumter, South Carolina | $16 to $29/hour | 2026-12-23 |  |
-| UnitedHealth Group | [Physical Therapist, PT PRN](https://careers.unitedhealthgroup.com/job/waxahachie/physical-therapist-pt-prn/34088/104926843792) | Waxahachie, Texas | $91,165 to $136,747 | 2026-12-23 |  |
-| UnitedHealth Group | [Medical Assistant - PMR, Crystal Run Healthcare](https://careers.unitedhealthgroup.com/job/west-nyack/medical-assistant-pmr-crystal-run-healthcare/34088/104939826320) | West Nyack, New York | $16 to $29/hour | 2026-12-23 |  |
-| Urgent Care for Children | [PRN Medical Assistant (MA)](https://job-boards.greenhouse.io/urgentcareforchildren/jobs/5518386008) | Huntsville, Alabama |  | 2026-12-23 |  |
-| UT Southwestern | [Ophthalmic Tech Trainee](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=995262&lang=en) | Texas-Dallas-5303 Harry Hines Blvd |  | 2026-12-23 |  |
-| UT Southwestern | [RN, MSICU (Cardiac & Medical) Part-Time (Nights)](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=993057&lang=en) | Texas-Dallas-6201 Harry Hines Blvd |  | 2026-12-23 |  |
-| UTMB Health | [Correctional Clinical Associate (CCA) - Bridgeport Unit](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2607198&lang=en) | United States-Texas-Bridgeport |  | 2026-12-23 | clearance |
-| Veterinary Emergency Group (VEG) | [Emergency Credentialed Veterinary Technician - Brookfield, WI](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6304523004?gh_jid=6304523004) | Brookfield, Wisconsin, United States |  | 2026-12-23 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Veterinarian - Brentwood, MO (UP TO $20K SIGN ON BONUS!)](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6304526004?gh_jid=6304526004) | Brentwood, Missouri, United States |  | 2026-12-23 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Veterinarian - Colorado Springs, CO](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6304126004?gh_jid=6304126004) | Colorado Springs, Colorado, United States |  | 2026-12-23 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Veterinarian - Pembroke Pines, FL](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6304611004?gh_jid=6304611004) | Pembroke Pines, Florida, United States |  | 2026-12-23 |  |
-| Veterinary Emergency Group (VEG) | [Veterinary Nursing Trainer - Boston, MA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6296007004?gh_jid=6296007004) | Boston, Massachusetts, United States | $36 to $70/hour | 2026-12-23 |  |
-| Veterinary Practice Partners | [Veterinary Assistant](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8997126002?gh_jid=8997126002) | Tenafly, NJ | $20 to $25/hour | 2026-12-23 |  |
-| Veterinary Practice Partners | [Veterinary Assistant](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8996091002?gh_jid=8996091002) | Ashburn, VA | $18 to $23/hour | 2026-12-23 |  |
-| Veterinary Practice Partners | [Veterinary Assistant](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8997322002?gh_jid=8997322002) | Idaho Falls, ID | $15 to $17/hour | 2026-12-23 |  |
-| Veterinary Practice Partners | [Veterinary Assistant](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8997419002?gh_jid=8997419002) | McKinney, TX | $17 to $22/hour | 2026-12-23 |  |
-| Veterinary Practice Partners | [Veterinary Assistant](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8997000002?gh_jid=8997000002) | Falls Church, VA | $20 to $25/hour | 2026-12-23 |  |
-| Veterinary Practice Partners | [Veterinary Assistant](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8997402002?gh_jid=8997402002) | Needham Heights, MA | $23 to $25/hour | 2026-12-23 |  |
-| Veterinary Practice Partners | [Veterinary Receptionist](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8996878002?gh_jid=8996878002) | Arvada, CO | $21 to $23/hour | 2026-12-23 |  |
-| Veterinary Practice Partners | [Veterinary Receptionist](https://boards.greenhouse.io/veterinarypracticepartners/jobs/8997007002?gh_jid=8997007002) | Kinston, NC | $13 to $15/hour | 2026-12-23 |  |
-| VitalCaring Group | [RN, Registered Nurse Hospice - PRN](https://job-boards.greenhouse.io/vitalcaringgroup/jobs/4546864009) | Shenandoah, Texas, United States |  | 2026-12-23 |  |
-| Intuitive Health | [Patient Access Advocate PT Varied shifts](https://jobs.smartrecruiters.com/IntuitiveHealth1/3743990017567927-patient-access-advocate-pt-varied-shifts) | Frisco, TX, us |  | 2026-12-23 |  |
-| Pacific Health Group | [Associate Therapist/ECM Consultant - Full Time](https://apply.workable.com/j/EB5B6193D0) | San Diego, California, United States (hybrid) | $30 to $35/hour | 2026-12-23 |  |
-| Serenity Mental Health Centers | [Front Desk Receptionist](https://apply.workable.com/j/BACF41D9FA) | Houston, Texas, United States |  | 2026-12-23 |  |
-| Serenity Mental Health Centers | [Front Desk Receptionist](https://apply.workable.com/j/DC7A43ED84) | Fort Worth, Texas, United States |  | 2026-12-23 |  |
-| University Health (San Antonio) | [Health Information Specialist](https://careers.universityhealth.com/job/san-antonio/health-information-specialist/43277/104904260608) | San Antonio, TX |  | 2026-12-23 |  |
-| University Health (San Antonio) | [Health Information Specialist](https://careers.universityhealth.com/job/selma/health-information-specialist/43277/104895227776) | Selma, TX |  | 2026-12-23 |  |
-| Eliot Community Human Services | [Engagement Counselor - Homeless Services](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5515549008) | Springfield, Massachusetts | $48,000 to $55,000 | 2026-12-23 | FY2026 H-1B LCAs (12) |
-| Christus Health | [RN, Registered Nurse - Emergency Department ($10,000 Sign On Bonus for 1+years ER experience)](https://careers.christushealth.org/opportunity/rn-registered-nurse-emergency-department-10-000-sign-on-bonus-for-1-years-er-experience-383626) | Longview, TX, US |  | 2026-12-23 | FY2026 H-1B LCAs (40) |
-| Baylor Scott & White Health | [Patient Care Tech PCT](https://jobs.bswhealth.com/us/en/job/26022535) | Dallas, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [ED Support Tech FT Evenings](https://jobs.bswhealth.com/us/en/job/26022411) | Irving, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Testing GN JSQ Map](https://jobs.bswhealth.com/us/en/job/26022198) | Dallas, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
-| Optimal Care | [Home Health Intake Coordinator](https://job-boards.greenhouse.io/optimalcare/jobs/5503940008) | Bingham Farms, MI | $21 to $25/hour | 2026-12-23 |  |
-| One Medical | [Float Trainee Phlebotomist/Front Desk](http://www.onemedical.com/careers/all-departments/8442862?gh_jid=8442862) | Washington, DC | $21.50 to $24.25/hour | 2026-12-23 |  |
-| Veterinary Emergency Group (VEG) | [Emergency Veterinarian - Brookfield, WI](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6268461004?gh_jid=6268461004) | Brookfield, Wisconsin, United States |  | 2026-12-23 |  |
-| Seven Starling | [Fully Licensed Mental Health Therapist - Women's Health - Telehealth](https://jobs.lever.co/seven-starling/c362d0de-22b4-4fc5-aa7a-7544379438c1) | Remote |  | 2026-12-23 |  |
-| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5459709008) | Columbia, TN | $16 to $18.32/hour | 2026-12-23 | no visa sponsorship |
-| Eliot Community Human Services | [Relief Counselor - Brain Injury Services](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5468214008) | Stoughton, Massachusetts | $20/hour | 2026-12-23 | FY2026 H-1B LCAs (12) |
-| Christus Health | [RN, Registered Nurse - Acute Telemetry](https://careers.christushealth.org/opportunity/rn-registered-nurse-acute-telemetry-377978) | San Antonio, TX, US |  | 2026-12-23 | FY2026 H-1B LCAs (40) |
-| Amae Health | [Virtual Mental Health Therapist (Evenings)](https://job-boards.greenhouse.io/amaehealth/jobs/4403760009) | Remote, California | $48 to $68/hour | 2026-12-23 |  |
-| Eliot Community Human Services | [Residential Counselor II - Social Services](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5139673008) | New Bedford, Massachusetts | $21/hour | 2026-12-23 | FY2026 H-1B LCAs (12) |
-| Eliot Community Human Services | [Residential Counselor - Social Services](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5124873008) | New Bedford, Massachusetts | $20/hour | 2026-12-23 | FY2026 H-1B LCAs (12) |
-| Eliot Community Human Services | [Residential Counselor - Social Services](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5124868008) | Lynn, Massachusetts | $20/hour | 2026-12-23 | FY2026 H-1B LCAs (12) |
-| Gallagher Home Health, Hospice, and Home Care | [Home Health Physical Therapist](https://gallagher.bamboohr.com/careers/128) | Bridgeville, Pennsylvania, United States |  | 2026-12-23 |  |
-| Eliot Community Human Services | [Residential Counselor II - Social Services](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/4949118008) | Dedham, Massachusetts | $21/hour | 2026-12-23 | FY2026 H-1B LCAs (12) |
-| Eliot Community Human Services | [Residential Counselor - Social Services](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/4929677008) | Dedham, Massachusetts | $20/hour | 2026-12-23 | FY2026 H-1B LCAs (12) |
-| Eliot Community Human Services | [Residential Counselor - Social Services](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/4790369008) | Middleborough, Massachusetts | $20/hour | 2026-12-23 | FY2026 H-1B LCAs (12) |
-| Compass Health Center | [Adult Group Therapist](https://job-boards.greenhouse.io/compasshealthcenter/jobs/4354678003) | Northbrook, Illinois, United States | $47,000 to $65,000 | 2026-12-23 |  |
-| Innovetive Petcare | [Veterinary Assistant (Experienced)](https://innovetivepetcare.pinpointhq.com/en/postings/74484e02-1762-4aa7-ac8b-b8148512be5a) | Huntington, New York | $19/hour | 2026-12-23 |  |
-| Baylor Scott & White Health | [Patient Services Specialist I – Nephrology & Pulmonology (Marble Falls)](https://jobs.bswhealth.com/us/en/job/26023239) | Marble Falls, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Hospice RN](https://jobs.bswhealth.com/us/en/job/26023189) | Waco, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Christus Health | [Registered Nurse - Emergency Care Center](https://careers.christushealth.org/opportunity/registered-nurse-emergency-care-center-413994) | San Marcos, TX, US |  | 2026-12-22 | FY2026 H-1B LCAs (40) |
-| Christus Health | [Registered Nurse - ICU Neonatal](https://careers.christushealth.org/opportunity/registered-nurse-icu-neonatal-414632) | San Antonio, TX, US |  | 2026-12-22 | FY2026 H-1B LCAs (40) |
-| Christus Health | [Registered Nurse - ICU Neonatal](https://careers.christushealth.org/opportunity/registered-nurse-icu-neonatal-414633) | San Antonio, TX, US |  | 2026-12-22 | FY2026 H-1B LCAs (40) |
-| Christus Health | [Registered Nurse - ICU Neonatal](https://careers.christushealth.org/opportunity/registered-nurse-icu-neonatal-414634) | San Antonio, TX, US |  | 2026-12-22 | FY2026 H-1B LCAs (40) |
-| Christus Health | [Registered Nurse - Labor and Delivery](https://careers.christushealth.org/opportunity/registered-nurse-labor-and-delivery-414706) | San Antonio, TX, US |  | 2026-12-22 | FY2026 H-1B LCAs (40) |
-| Christus Health | [Registered Nurse - Labor and Delivery](https://careers.christushealth.org/opportunity/registered-nurse-labor-and-delivery-414707) | San Antonio, TX, US |  | 2026-12-22 | FY2026 H-1B LCAs (40) |
-| Christus Health | [Registered Nurse - Labor and Delivery](https://careers.christushealth.org/opportunity/registered-nurse-labor-and-delivery-414708) | San Antonio, TX, US |  | 2026-12-22 | FY2026 H-1B LCAs (40) |
-| Clinica Romero | [Community Connector and Patient Advocate](https://clinicaromero.bamboohr.com/careers/1407) | Los Angeles , California, United States |  | 2026-12-22 |  |
-| Clinica Romero | [Community Health Worker / Promotor (a)](https://clinicaromero.bamboohr.com/careers/1408) | Los Angeles , California, United States |  | 2026-12-22 |  |
-| Covista | [Doctor of Nursing Practice Faculty](https://jobs.smartrecruiters.com/Covista/744000168404136-doctor-of-nursing-practice-faculty) | Remote, REMOTE, us |  | 2026-12-22 | FY2026 H-1B LCAs (8) |
-| Harris Health | [Sup Nurse Clinician-PT/Evening](https://jobs.harrishealth.org/sup-nurse-clinician-pt-evening/job/520376FE60DC1169E9168C7AE0798567) | Houston, TX, US |  | 2026-12-22 |  |
-| Harris Health | [Sup Nurse Clinician-PT/Day Shift](https://jobs.harrishealth.org/sup-nurse-clinician-pt-day-shift/job/62496DDF0C52092A924F586A06E52FFC) | Houston, TX, US |  | 2026-12-22 |  |
-| Harris Health | [Nurse Clinician II Night Shift - 5E Cardiac IMU](https://jobs.harrishealth.org/nurse-clinician-ii-night-shift-5e-cardiac-imu/job/64D390958F59C503CAD45448B71C77B5) | Houston, TX, US |  | 2026-12-22 |  |
-| Harris Health | [Sup Nurse Clinician-PT/Night Shift](https://jobs.harrishealth.org/sup-nurse-clinician-pt-night-shift/job/CAAF77A9DAFA677590386BCBFF3BEC44) | Houston, TX, US |  | 2026-12-22 |  |
-| Harris Health | [Sup Nurse Clinician-PT/Evening](https://jobs.harrishealth.org/sup-nurse-clinician-pt-evening/job/D2081B974F6A07B5E1FD86DC1F22D5B8) | Houston, TX, US |  | 2026-12-22 |  |
-| Harris Health | [Sup Nurse Clinician-PT/Day Shift](https://jobs.harrishealth.org/sup-nurse-clinician-pt-day-shift/job/EF5E4F51B38BDFE9027A6A0514AA28DB) | Houston, TX, US |  | 2026-12-22 |  |
-| Henry Ford Health | [Nurse Practitioner - Physician Assistant / Cardiothoracic Surgery](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017580346-nurse-practitioner-physician-assistant-cardiothoracic-surgery) | Southfield, MI, us |  | 2026-12-22 |  |
-| Northwestern Memorial Healthcare | [Patient Escort - Patient Escort Department, Part-time, Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000168452429-patient-escort-patient-escort-department-part-time-days) | Chicago, IL, us | $21.95/hour | 2026-12-22 | FY2026 H-1B LCAs (69) |
-| Northwestern Memorial Healthcare | [Medical Imaging Assistant - Casual PRN Variable shifts](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000168360150-medical-imaging-assistant-casual-prn-variable-shifts) | Huntley, IL, us |  | 2026-12-22 | FY2026 H-1B LCAs (69) |
-| Senior Lifestyle | [Manager Nurse - Assisted Living](https://jobs.smartrecruiters.com/SeniorLifestyle1/744000168329719-manager-nurse-assisted-living) | Northbrook, IL, us |  | 2026-12-22 |  |
-| Senior Lifestyle | [LPN - PRN Position](https://jobs.smartrecruiters.com/SeniorLifestyle1/744000168329589-lpn-prn-position-) | Northbrook, IL, us | $36 to $37/hour | 2026-12-22 |  |
-| Senior Lifestyle | [Care Associate/CNA - Assisted Living (AL) All shifts/Part time](https://jobs.smartrecruiters.com/SeniorLifestyle1/744000168329509-care-associate-cna-assisted-living-al-all-shifts-part-time-) | Northbrook, IL, us | $20 to $22/hour | 2026-12-22 |  |
-| Senior Lifestyle | [Care Associate/CNA - Assisted Living (AL) Full Time All Shifts](https://jobs.smartrecruiters.com/SeniorLifestyle1/744000168329449-care-associate-cna-assisted-living-al-full-time-all-shifts-) | Northbrook, IL, us | $20 to $22/hour | 2026-12-22 |  |
-| Amity Foundation | [AOD Counselor II/III - FSP (Swing Shift)](https://jobs.lever.co/amityfdn/6f1d8f78-ad48-444b-a56d-2b9adb8ebf09) | 300 Prison Road, Represa, CA 95671 |  | 2026-12-22 |  |
-| AppliedVR | [Patient Support Associate](https://www.appliedvr.io/careers/5517880008?gh_jid=5517880008) | Remote | $24 to $26/hour | 2026-12-22 |  |
-| BAYADA Home Health Care | [Certified Nurse Aide - Home Health CNA](https://jobs.bayada.com/en/jobs?gh_jid=8995419002) | Fort Collins, CO 80521 / 40.58062052 / -105.1038038 | $25 to $30/hour | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Certified Nursing Assistant](https://jobs.bayada.com/en/jobs?gh_jid=8995833002) | Parrish, FL 34219 / 27.548176854 / -82.41777474 | $17 to $19/hour | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Certified Nursing Assistant (CNA) - Home Care](https://jobs.bayada.com/en/jobs?gh_jid=8995341002) | Dover, DE 19901 / 39.154775745 / -75.516464902 | $18 to $20/hour | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Certified Nursing assistant(CNA) - PRN/Weekends](https://jobs.bayada.com/en/jobs?gh_jid=8995205002) | Richmond, VA 23230 / 37.581399871 / -77.486000603 | $16 to $18/hour | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Certified Nursing Assistant-Hospice Visits](https://jobs.bayada.com/en/jobs?gh_jid=8995266002) | Doylestown, PA 18902 / 40.348657131 / -75.103888617 |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [CNA/Certified CNA for Home Care](https://jobs.bayada.com/en/jobs?gh_jid=8983644002) | Gastonia, NC 28053 / 35.26375 / -81.185888 | $19/hour | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [CNA's Needed](https://jobs.bayada.com/en/jobs?gh_jid=8995858002) | Lakewood Ranch, FL 34202 / 27.410143496 / -82.40802042 | $17 to $19/hour | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [HHA- Home Health Aide](https://jobs.bayada.com/en/jobs?gh_jid=8995510002) | Liberty, NC 27298 / 35.883463134 / -79.571179684 | $16.50/hour | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Home Health Aide](https://jobs.bayada.com/en/jobs?gh_jid=8995843002) | Bradenton, FL 34205 / 27.480226348 / -82.581871083 | $17 to $19/hour | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Home Health Physical Therapist Assistant](https://jobs.bayada.com/en/jobs?gh_jid=8996191002) | Brockton, MA 02301 / 42.08214246 / -71.033807838 | $42 to $50/hour | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Home Health Physical Therapist Assistant](https://jobs.bayada.com/en/jobs?gh_jid=8996203002) | Hingham, MA 02018 / 42.1851 / -70.8929 | $42 to $50/hour | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Occupational Therapist- Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8995775002) | Allentown, PA 18101 / 40.601954329 / -75.47148775 |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Occupational Therapist (OT)- Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8995163002) | Bloomsburg, PA 17815 / 41.011485311 / -76.438290313 |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [PCA's /Certified CNA for Home Care](https://jobs.bayada.com/en/jobs?gh_jid=8983605002) | Forest City, NC 28043 / 35.315695308 / -81.868777417 | $19/hour | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Personal Care Aide - In-Home HHA/CNA](https://jobs.bayada.com/en/jobs?gh_jid=8995852002) | Tampa, FL 33607 / 27.963504491 / -82.503893549 | $17 to $19/hour | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Physical Therapist-Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8995147002) | Bloomsburg, PA 17815 / 41.011485311 / -76.438290313 |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Physical Therapist-Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8995146002) | Sunbury, PA 17801 / 40.855773021 / -76.772379137 |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Registered Nurse, Home Health RN](https://jobs.bayada.com/en/jobs?gh_jid=8995789002) | Green Valley, AZ 85614 / 31.874132367 / -110.9852883 |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Registered Nurse-Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8995105002) | Scranton, PA 18503 / 41.40946939 / -75.663573657 |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Registered Nurse-Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8995101002) | Wilkes Barre, PA 18703 / 41.240959907 / -75.89065685 |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Registered Nurse-Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8995109002) | Hazleton, PA 18202 / 40.966885224 / -76.008218316 |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Registered Nurse-Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8995108002) | Northumberland, PA 17857 / 40.904180123 / -76.791154253 |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [Registered Nurse, Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8996009002) | Indianapolis, IN 46241 / 39.737932308 / -86.253015658 | $65 to $70/hour | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [RN-Home Health Visits](https://jobs.bayada.com/en/jobs?gh_jid=8995106002) | Pittston, PA 18640 / 41.318164464 / -75.784943861 |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [SNY, HHA, HOME HEALTH AIDE, Pediatrics](https://jobs.bayada.com/en/jobs?gh_jid=8995434002) | Lewisburg, PA 17837 / 40.962735978 / -76.899789925 |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| Baylor Scott & White Health | [Patient Care Tech HUC PRN](https://jobs.bswhealth.com/us/en/job/26023156) | Grapevine, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Certified Medical Assistant](https://jobs.bswhealth.com/us/en/job/26022352) | Temple, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Certified Medical Assistant](https://jobs.bswhealth.com/us/en/job/26023012) | Temple, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN Post Surgical](https://jobs.bswhealth.com/us/en/job/26023072) | Dallas, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN MICU](https://jobs.bswhealth.com/us/en/job/26023077) | Dallas, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN ED](https://jobs.bswhealth.com/us/en/job/26023054) | Dallas, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN Registered Nurse – Med Surg Telemetry/Neuro – Days – Waxahachie](https://jobs.bswhealth.com/us/en/job/26023092) | Waxahachie, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN Med Surg Tele Nights](https://jobs.bswhealth.com/us/en/job/26023028) | Rowlett, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Patient Services Specialist I – Remote Telephonic Triage Support / 4x10 Day Shift, Every Other Weekend / Templ](https://jobs.bswhealth.com/us/en/job/26023100) | Temple, Texas, United States (remote) |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN Emergency Dept Night](https://jobs.bswhealth.com/us/en/job/26023155) | Lakeway, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN Med Surg Tele](https://jobs.bswhealth.com/us/en/job/26023030) | Rowlett, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN ED Days](https://jobs.bswhealth.com/us/en/job/26023141) | Grapevine, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Certified Medical Assistant Cedar Park](https://jobs.bswhealth.com/us/en/job/26021297) | Cedar Park, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Certified Medical Assistant](https://jobs.bswhealth.com/us/en/job/26022783) | Belton, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Certified Medical Assistant](https://jobs.bswhealth.com/us/en/job/26023080) | Temple, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Sterile Processing Tech 2 PRN](https://jobs.bswhealth.com/us/en/job/26023128) | Grapevine, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Patient Services Specialist 1 - Primary Care (Lakeway)](https://jobs.bswhealth.com/us/en/job/26023112) | Lakeway, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Clinical Services Clerk (PRN) – Imaging Front Desk](https://jobs.bswhealth.com/us/en/job/26022884) | Mckinney, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Certified Medical Assistant](https://jobs.bswhealth.com/us/en/job/26022973) | Killeen, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Patient Services Specialist 1 - Brenham](https://jobs.bswhealth.com/us/en/job/26022958) | Brenham, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Sterile Processing Tech Days](https://jobs.bswhealth.com/us/en/job/26002564) | Frisco, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
-| Cedars-Sinai | [Revenue Cycle Specialist I - Commercial Collections](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/14008) | Los Angeles, CA, United States |  | 2026-12-22 |  |
-| Cedars-Sinai | [Revenue Cycle Specialist I](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22691) | Los Angeles, CA, United States |  | 2026-12-22 |  |
-| Children's Health (Dallas) | [Anesthesia Tech (Cardiology)](https://jobsearch.childrens.com/us/en/job/34251) | Dallas, TX, US |  | 2026-12-22 |  |
-| Christus Health | [Registered Nurse - IMC MedSurgical A](https://careers.christushealth.org/opportunity/registered-nurse-imc-medsurgical-a-403019) | Tyler, TX, US |  | 2026-12-22 | FY2026 H-1B LCAs (40) |
-| Christus Health | [Registered Nurse - IMC MedSurgical A](https://careers.christushealth.org/opportunity/registered-nurse-imc-medsurgical-a-403019-1) | Tyler, TX, US |  | 2026-12-22 | FY2026 H-1B LCAs (40) |
-| Christus Health | [Registered Nurse - Labor and Delivery](https://careers.christushealth.org/opportunity/registered-nurse-labor-and-delivery-410085) | Tyler, TX, US |  | 2026-12-22 | FY2026 H-1B LCAs (40) |
-| Cielo | [Business Development Representative (Nursing / Healthcare)](https://jobs.smartrecruiters.com/Cielo2/744000168234598-business-development-representative-nursing-healthcare-) | Wauwatosa, WI, us |  | 2026-12-22 |  |
-| City and County of San Francisco | [Nurse Practitioner (2328) All Specialties - Citywide - H00175](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017571256-nurse-practitioner-2328-all-specialties-citywide-h00175) | San Francisco, CA, us |  | 2026-12-22 | FY2026 H-1B LCAs (7), clearance |
-| City of Hope | [Per Diem Nurse - Outpatient Genitourinary (GU) Surgical Oncology Clinic](https://www.cityofhopejobs.org/job/12875/per-diem-nurse-outpatient-genitourinary-gu-surgical-oncology-clinic-ambulatory-services-us-ca-duarte/) | Duarte, CA, US |  | 2026-12-22 |  |
-| Crestwood Behavioral Health | [Recovery Coach / Entry-Level Mental Health Aide](https://job-boards.greenhouse.io/crestwoodcareers/jobs/8241059003) | Santa Rosa, California, United States | $23.15 to $24.33/hour | 2026-12-22 |  |
-| Datavant | [Health Information Specialist 1](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5507098008) | Mountain Home, AR |  | 2026-12-22 | no visa sponsorship |
-| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5466338008) | EXAMPLES: Remote - United States / Remote - Washington / Tacoma, WA /  |  | 2026-12-22 | no visa sponsorship |
-| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5510737008) | Columbus, IN |  | 2026-12-22 | no visa sponsorship |
-| Datavant | [Health Information Specialist I-Onsite](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5502246008) | Illinois | $15 to $18.32/hour | 2026-12-22 | no visa sponsorship |
-| Diversified Treatment Alternative Centers | [Board Certified Behavior Analyst - LBS - Paragon Behavioral Health](https://dtac.bamboohr.com/careers/154) | Lancaster, Pennsylvania, United States | $55 to $63/hour | 2026-12-22 | clearance |
-| Dungarvin | [Caregiver Float - $1500 Sign-on Bonus](https://jobs.smartrecruiters.com/Dungarvin/744000168324360-caregiver-float-1500-sign-on-bonus) | Flora, IN, us |  | 2026-12-22 |  |
-| Edwards Health Care Services, Inc. | [Diabetes Care Advisor - Concierge/Non-clinical - Onsite/Hybrid](https://gemcorehealth.recruitee.com/o/diabetes-care-advisor-conciergenon-clinical-onsitehybrid-16) | Livonia, MI, US (hybrid) |  | 2026-12-22 |  |
-| Edwards Health Care Services, Inc. | [Diabetes Care Advisor - Concierge/Non-Clinical - Onsite/Hybrid](https://gemcorehealth.recruitee.com/o/diabetes-care-advisor-conciergenon-clinical-onsitehybrid-15) | Tampa, FL, US (hybrid) |  | 2026-12-22 |  |
-| evolvedMD | [Mental Health Therapist](https://www.evolvedmd.com/careers?gh_jid=4766382005) | Sugar Land, Texas, United States | $65,000 to $95,400 | 2026-12-22 |  |
-| evolvedMD | [Mental Health Therapist](https://www.evolvedmd.com/careers?gh_jid=4766374005) | Houston, TX | $65,000 to $95,400 | 2026-12-22 |  |
-| evolvedMD | [Mental Health Therapist](https://www.evolvedmd.com/careers?gh_jid=4766371005) | Houston, TX | $65,000 to $91,400 | 2026-12-22 |  |
-| evolvedMD | [Pediatric Mental Health Therapist](https://www.evolvedmd.com/careers?gh_jid=4766404005) | Dallas, TX 75230 | $67,500 to $91,900 | 2026-12-22 |  |
-| Eye Care Partners | [Medical Receptionist - Willing to Train!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8995588002) | Owensboro, KY |  | 2026-12-22 |  |
-| Glaukos | [Clinical Data Manager](https://ekpl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/2559) | United States |  | 2026-12-22 | FY2026 H-1B LCAs (6) |
-| Harris Health | [Registered Nurse (NC II) - F/T Night Shift- Emergency Center (Ben Taub Hospital)](https://jobs.harrishealth.org/registered-nurse-nc-ii-f-t-night-shift-emergency-center-ben-taub-hospital/job/14FCE61117EE6B1DB2DFE6C112FF6406) | Houston, TX, US |  | 2026-12-22 |  |
-| Harris Health | [Registered Nurse II ACS - Day Shift - Ben Taub](https://jobs.harrishealth.org/registered-nurse-ii-acs-day-shift-ben-taub/job/322B90B7082D687A9B14C33AAC61076F) | Houston, TX, US |  | 2026-12-22 |  |
-| Harris Health | [Registered Nurse II- LBJ Hospital- 4A IMU/Med Surg/Tele- Full-time](https://jobs.harrishealth.org/registered-nurse-ii-lbj-hospital-4a-imu-med-surg-tele-full-time/job/6CD11DA8D39437A16FA87BBFAD7C58F8) | Houston, TX, US |  | 2026-12-22 |  |
-| Henry Ford Health | [Medical Assistant](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017569926-medical-assistant) | Sterling Heights, MI, us |  | 2026-12-22 |  |
-| Henry Ford Health | [Nurse Assistant- Hybrid Pediatrics/OBGYN](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564913-nurse-assistant-hybrid-pediatrics-obgyn) | Clinton Township, MI, us (hybrid) |  | 2026-12-22 |  |
-| Henry Ford Health | [Nurse Assistant- Hybrid Pediatrics/OBGYN](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565046-nurse-assistant-hybrid-pediatrics-obgyn) | Clinton Township, MI, us (hybrid) |  | 2026-12-22 |  |
-| Henry Ford Health | [Nurse Assistant- Neuro Stroke](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017562776-nurse-assistant-neuro-stroke) | Clinton Township, MI, us |  | 2026-12-22 |  |
-| Henry Ford Health | [Patient Registration Representative - Emergency Department](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017557844-patient-registration-representative-emergency-department) | Detroit, MI, us |  | 2026-12-22 |  |
-| Henry Ford Health | [Phlebotomist](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017557926-phlebotomist) | Livonia, MI, us |  | 2026-12-22 |  |
-| James River Home Health & Hospice | [Hospice RN](https://jamesriverhhh.bamboohr.com/careers/1204) | Chesterfield, Virginia, United States | $95,000 to $105,000 | 2026-12-22 |  |
-| LifeStance Health | [PMHNP Nurse Practitioner](https://jobs.lever.co/lifestance/6667475f-1551-41c6-b96e-99682ec70a5e) | Crystal Lake, IL |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| Loma Linda University Health | [Clinical Nurse B-Inpatient. NICU. FT NOC](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18691) | Loma Linda, CA, United States |  | 2026-12-22 |  |
-| Loma Linda University Health | [Clinical Nurse B-Inpatient. NICU FT NOC](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18696) | Loma Linda, CA, United States |  | 2026-12-22 |  |
-| Loma Linda University Health | [Clinical Nurse B-Infusion Cntr. Children's Hospital](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18695) | Loma Linda, CA, United States |  | 2026-12-22 |  |
-| Loma Linda University Health | [Clinical Nurse-AngioSpecialty*](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18662) | Loma Linda, CA, United States |  | 2026-12-22 |  |
-| Loma Linda University Health | [LVN-Adult ED](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18634) | Loma Linda, CA, United States |  | 2026-12-22 |  |
-| Loma Linda University Health | [Clinical Nurse B-Inpatient. NICU FT NOC](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18689) | Loma Linda, CA, United States |  | 2026-12-22 |  |
-| Mission Healthcare | [RN Case Manager / RNCM (Home Health)](https://job-boards.greenhouse.io/missionhealthcare/jobs/4561996009) | Salem, OR |  | 2026-12-22 |  |
-| Molina Healthcare | [Pharmacy CSR Rep, Remote](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040393) | United States (remote) |  | 2026-12-22 | FY2026 H-1B LCAs (43) |
-| Monarch Communities | [Care Manager (CNA) 1-Full-Time and 1-Part-Time 2nd shift (2:30p-10:30p)](https://jobs.smartrecruiters.com/MonarchCommunities/744000168309875-care-manager-cna-1-full-time-and-1-part-time-2nd-shift-2-30p-10-30p-) | Litchfield, CT, us | $22 to $23/hour | 2026-12-22 |  |
-| Monarch Communities | [Care Manager (CNA) Per-Diem - 1st & 2nd shifts](https://jobs.smartrecruiters.com/MonarchCommunities/744000168308894-care-manager-cna-per-diem-1st-2nd-shifts) | Litchfield, CT, us |  | 2026-12-22 |  |
-| Monarch Communities | [Care Manager (CNA) Part-Time Days - 6:30-2:30p](https://jobs.smartrecruiters.com/MonarchCommunities/744000168308362-care-manager-cna-part-time-days-6-30-2-30p) | Litchfield, CT, us |  | 2026-12-22 |  |
-| Monarch Communities | [Caregiver (HHA/CNA)- Part Time & Per Diem](https://jobs.smartrecruiters.com/MonarchCommunities/744000168302059-caregiver-hha-cna-part-time-per-diem) | Watchung, NJ, us | $20 to $21/hour | 2026-12-22 |  |
-| Monarch Communities | [CNA (Care Manager) Weekend Warriors](https://jobs.smartrecruiters.com/MonarchCommunities/744000168221179-cna-care-manager-weekend-warriors) | Tuckahoe, NY, us | $20.50/hour | 2026-12-22 |  |
-| Munson Healthcare | [Medical Assistant - Occupational Health](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017572006-medical-assistant-occupational-health) | Cadillac, Michigan, us |  | 2026-12-22 |  |
-| Munson Healthcare | [Medical Assistant - Urology](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017571524-medical-assistant-urology) | Manistee, Michigan, us |  | 2026-12-22 |  |
-| Northwestern Memorial Healthcare | [Physician Assistant or Acute Care Nurse Practitioner - Interventional Radiology, Full-time, Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000168309029-physician-assistant-or-acute-care-nurse-practitioner-interventional-radiology-full-time-days) | Lake Forest, IL, us |  | 2026-12-22 | FY2026 H-1B LCAs (69) |
-| Northwestern Memorial Healthcare | [Physician Assistant or Acute Care Nurse Practitioner-Inpatient Ventricular Assist Device Full Time](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000168308879-physician-assistant-or-acute-care-nurse-practitioner-inpatient-ventricular-assist-device-full-time) | Chicago, IL, us |  | 2026-12-22 | FY2026 H-1B LCAs (69) |
-| Northwestern Memorial Healthcare | [Phlebotomist-Part-time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000168292739-phlebotomist-part-time-days) | Geneva, IL, us |  | 2026-12-22 | FY2026 H-1B LCAs (69) |
-| Partners in Home Care | [Social Worker - HCBS (Big Sky Waiver)](https://partnersinhome.bamboohr.com/careers/602) | Missoula, Montana, United States |  | 2026-12-22 |  |
-| Roshal Health | [Cardiac Sonographer - Alaska](https://jobs.lever.co/roshalimaging/d32b1c1d-a50d-402d-b62b-49392cb3b48f) | Anchorage, Alaska | $50 to $55/hour | 2026-12-22 |  |
-| Roshal Health | [Cardiac Sonographer - PRN - Denver, CO](https://jobs.lever.co/roshalimaging/dc37a8e5-dc01-4230-98bd-2c5c72b870ba) | Denver, CO | $50 to $55/hour | 2026-12-22 |  |
-| Roshal Health | [Cardiac Sonographer - PRN - Minnesota](https://jobs.lever.co/roshalimaging/43da2b8e-b08e-44b1-a576-c28f5c4d978e) | Minneapolis, MN | $50 to $55/hour | 2026-12-22 |  |
-| Roshal Health | [Cardiac Sonographer - PRN - Newport News, VA](https://jobs.lever.co/roshalimaging/d2748fd4-5a55-472a-ba74-a247141545d9) | Newport News, VA | $50 to $55/hour | 2026-12-22 |  |
-| Roshal Health | [Cardiac Sonographer - PRN - Northeast](https://jobs.lever.co/roshalimaging/6447819e-e145-4733-9962-1a156003fb86) | Providence, RI | $50 to $55/hour | 2026-12-22 |  |
-| Roshal Health | [CT Technologist - PRN - Oklahoma City, OK](https://jobs.lever.co/roshalimaging/1a5f0be8-eef7-4b92-9921-7fa16aeb50f1) | Oklahoma City, OK |  | 2026-12-22 |  |
-| Seen Health | [Nutrition Services Associate](https://www.seenhealth.org/careers?gh_jid=5517451008) | Los Angeles | $18 to $25/hour | 2026-12-22 |  |
-| Silverado | [Part-time Social Worker, MSW](https://job-boards.greenhouse.io/silverado/jobs/5334034007) | The Woodlands, Texas | $38 to $43/hour | 2026-12-22 |  |
-| Small Door Veterinary | [Licensed Veterinary Technician - NY - Columbus Circle - New Practice Opening](https://jobs.ashbyhq.com/small-door-veterinary/bf4d8365-b90b-4289-81e0-35cf1af75d0c) | Columbus Circle |  | 2026-12-22 |  |
-| Small Door Veterinary | [Licensed Veterinary Technician - New York Float](https://jobs.ashbyhq.com/small-door-veterinary/2ab5fa33-f941-48d6-aa29-91cd3ee6f54c) | New York Float |  | 2026-12-22 |  |
-| Small Door Veterinary | [Veterinarian - NY - Float](https://jobs.ashbyhq.com/small-door-veterinary/b07a131f-8ac9-451b-90e5-b82800e4a570) | New York Float | $130,000 to $152,000 | 2026-12-22 |  |
-| Stanford Medicine Children's Health | [Medical Assistant II](https://jobs.smartrecruiters.com/StanfordMedicineChildrensHealth/3743990017568516-medical-assistant-ii) | MOUNTAIN VIEW, CA, us | $27.57 to $33.08/hour | 2026-12-22 |  |
-| Surgery Partners | [PreOp and Recovery RN - PRN- Wilmington Surgcare](https://job-boards.greenhouse.io/surgerypartners/jobs/4562564009) | Wilmington, North Carolina, United States |  | 2026-12-22 |  |
-| Surgery Partners | [PRN Preop / PACU Registered Nurse - Part Time](https://job-boards.greenhouse.io/surgerypartners/jobs/4562578009) | Durham, North Carolina, United States |  | 2026-12-22 |  |
-| Swish Dental | [Dental Assistant](https://ats.rippling.com/swish-dental-test/jobs/db3a9244-03e8-4903-b8d5-5487caf0e070) | Austin, TX |  | 2026-12-22 |  |
-| Texas Health Resources | [Tele Monitor Tech, FT, Nights, Emergency](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26011368&lang=en) | Denton |  | 2026-12-22 | FY2026 H-1B LCAs (6) |
-| Texas Health Resources | [Patient Care Tech (PCT) PACU (Full Time/Days)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013207&lang=en) | Dallas |  | 2026-12-22 | FY2026 H-1B LCAs (6) |
-| Texas Health Resources | [Registered Nurse RN Fulltime Day Shift Surgery PreOp PostOp](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013584&lang=en) | Fort Worth |  | 2026-12-22 | FY2026 H-1B LCAs (6) |
-| Texas Health Resources | [Cardiac Electrophysiology PA - Dallas, TX](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013792&lang=en) | Dallas |  | 2026-12-22 | FY2026 H-1B LCAs (6) |
-| Texas Health Resources | [Cardiac Electrophysiology Acute NP - Dallas, TX](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013793&lang=en) | Dallas |  | 2026-12-22 | FY2026 H-1B LCAs (6) |
-| The Emily Program | [Behavioral Health Specialist (BHS)](https://job-boards.greenhouse.io/the858emily123program/jobs/5512694008) | 2230 Como Ave. St. Paul, MN 55108 | $21 to $25/hour | 2026-12-22 |  |
-| TTUHSC | [Registered Dental Assistant I](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5283&PageType=JobDetails&jobid=931027) | Abilene, Texas, US | $100,000 | 2026-12-22 |  |
-| United Vein & Vascular Centers | [Clinical Technologist / Medical Assistant](https://job-boards.greenhouse.io/unitedveincenters/jobs/5517498008) | Arlington Heights, Illinois, United States | $23 to $25/hour | 2026-12-22 |  |
-| UnitedHealth Group | [Pharmacy Technician](https://careers.unitedhealthgroup.com/job/alexandria/pharmacy-technician/34088/104898434304) | Alexandria, Louisiana | $16 to $29/hour | 2026-12-22 |  |
-| UnitedHealth Group | [Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/auburn/patient-care-coordinator/34088/104893469504) | Auburn, Massachusetts | $18 to $32/hour | 2026-12-22 |  |
-| UnitedHealth Group | [Medical Assistant - Pediatrics](https://careers.unitedhealthgroup.com/job/banning/medical-assistant-pediatrics/34088/104906142784) | Banning, California | $16 to $29/hour | 2026-12-22 |  |
-| UnitedHealth Group | [Patient Access Representative](https://careers.unitedhealthgroup.com/job/cobleskill/patient-access-representative/34088/104898435008) | Cobleskill, New York | $16 to $29/hour | 2026-12-22 |  |
-| UnitedHealth Group | [Associate Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/corvallis/associate-patient-care-coordinator/34088/104898435328) | Corvallis, Oregon | $16 to $29/hour | 2026-12-22 |  |
-| UnitedHealth Group | [Patient Accounts Credit and Collection Representative](https://careers.unitedhealthgroup.com/job/corvallis/patient-accounts-credit-and-collection-representative/34088/101325058480) | Corvallis, Oregon (remote) | $18 to $32/hour | 2026-12-22 |  |
-| UnitedHealth Group | [Medical Coder - Ancillary](https://careers.unitedhealthgroup.com/job/eden-prairie/medical-coder-ancillary/34088/104893469456) | Eden Prairie, Minnesota | $20 to $36/hour | 2026-12-22 |  |
-| UnitedHealth Group | [Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/evergreen/patient-care-coordinator/34088/104906141968) | Evergreen, Colorado | $18 to $32/hour | 2026-12-22 |  |
-| UnitedHealth Group | [Surgery Registration Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/gilbert/surgery-registration-patient-care-coordinator/34088/104885930720) | Gilbert, Arizona | $16 to $29/hour | 2026-12-22 |  |
-| UnitedHealth Group | [Associate Patient Care Coordinator](https://careers.unitedhealthgroup.com/job/greensburg/associate-patient-care-coordinator/34088/104898434752) | Greensburg, Pennsylvania | $16 to $29/hour | 2026-12-22 |  |
-| UnitedHealth Group | [Medical Asst I/II/III Internal Medicine - Kelsey-Seybold Clinic: The Vintage](https://careers.unitedhealthgroup.com/job/houston/medical-asst-i-ii-iii-internal-medicine-kelsey-seybold-clinic-the-vintage/34088/104902745680) | Houston, Texas | $16 to $32/hour | 2026-12-22 |  |
-| UnitedHealth Group | [LPN Licensed Practical Nurse Home Health Part Time](https://careers.unitedhealthgroup.com/job/jefferson-city/lpn-licensed-practical-nurse-home-health-part-time/34088/103081285888) | Jefferson City, Tennessee | $22.39 to $40.30/hour | 2026-12-22 |  |
-| UnitedHealth Group | [LPN Licensed Practical Nurse Home Health PRN](https://careers.unitedhealthgroup.com/job/jefferson-city/lpn-licensed-practical-nurse-home-health-prn/34088/103077727760) | Jefferson City, Tennessee | $22.39 to $40.30/hour | 2026-12-22 |  |

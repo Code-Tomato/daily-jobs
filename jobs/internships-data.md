@@ -1,11 +1,12 @@
 # Internships and co-ops: Data, ML and AI
 
-1,341 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,338 open, newest first (by the date the scraper first saw them), updated 2026-12-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| SAP | [SAP iXp- Analytics Engineering iXp Intern](https://jobs.sap.com/en/jobs/744000168797789/sap-ixp-analytics-engineering-ixp-intern/) | Houston, Texas, US |  | 2026-12-28 |  |
 | CLEAR - Corporate | [Conversational AI & Member Experience Intern](https://job-boards.greenhouse.io/clear/jobs/8507036) · Spring 2027 | New York, New York, United States |  | 2026-12-27 |  |
 | ConnectPrep | [Data Analyst Internship](https://apply.workable.com/j/620BFD5091) | Washington, District of Columbia, United States |  | 2026-12-26 | US citizens/persons only |
 | Evolv Technologies Inc. | [Applied Scientist Intern, CV & Sensor Fusion (Summer 27)](https://apply.workable.com/j/D87892FB3B) · Summer 2027 | Waltham, Massachusetts, United States | $20 to $27/hour | 2026-12-26 |  |
@@ -284,7 +285,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [Platform & Automation - Project Intern (TikTok AI Data Service and Operations) - 2027 Start](https://lifeattiktok.com/search/7716609901754370357) | San Jose, California, United States of America |  | 2026-12-09 | FY2026 H-1B LCAs (409) |
 | TikTok | [Data Science Intern (TikTok Product) - 2027 Start (PhD)](https://lifeattiktok.com/search/7714184011961010437) | San Jose, California, United States of America |  | 2026-12-09 | FY2026 H-1B LCAs (409) |
 | Ericsson | [Digital Representation Research Intern](https://jobs.ericsson.com/careers/job/563121777643549) | Santa Clara, CA, US | $57/hour | 2026-12-08 | FY2026 H-1B LCAs (74) |
-| MongoDB | [2027 - AI and People Transformation Intern, NYC](https://www.mongodb.com/careers/job/?gh_jid=8462940) · Fall 2027 | New York City | $52,500 to $68,640 | 2026-12-08 | FY2026 H-1B LCAs (112) |
 | Woven by Toyota | [Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)](https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd) | Palo Alto, CA | $30 to $55/hour | 2026-12-08 |  |
 | BioMed Realty | [Internship - Business Transformation, San Diego (Summer 2027)](https://job-boards.greenhouse.io/biomedrealty/jobs/4734128006) · Summer 2027 | San Diego, CA | $21 to $30/hour | 2026-12-08 |  |
 | BioMed Realty | [Internship - Human Resources, HR Systems & Analytics, San Diego (Summer 2027)](https://job-boards.greenhouse.io/biomedrealty/jobs/4734174006) · Summer 2027 | San Diego, CA | $21 to $30/hour | 2026-12-08 |  |
@@ -295,7 +295,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | JPMorgan Chase | [2027 Quantitative Research – Markets – Summer Internship - Analyst – United States](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774038) · Summer | New York, NY, United States |  | 2026-12-08 |  |
 | National Laboratory of the Rockies (NREL) | [Graduate Year Round Intern – Data Center Dynamic Modeling and Bulk Power System Impact Assessment](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Year-Round-Intern---Data-Center-Dynamic-Modeling-and-Bulk-Power-System-Impact-Assessment_R14678) | Golden, CO | $51,200 to $81,900 | 2026-12-08 |  |
 | XPENG | [Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL](https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002) | Santa Clara, CA |  | 2026-12-08 |  |
-| SAP | [SAP iXp Intern - Strategic AI Initiatives](https://jobs.sap.com/en/jobs/744000163268054/sap-ixp-intern-strategic-ai-initiatives/) | New York – Hudson Yards, New York, US |  | 2026-12-08 |  |
 | Mubit | [Research Intern](https://jobs.ashbyhq.com/mubit/49b1c4d0-0a92-48a8-9208-1b2fbfeb76e5) | San Francisco (hybrid) |  | 2026-12-07 |  |
 | Saronic | [Enterprise Technology Intern - AI and Automation (Summer 2027)](https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1) · Summer 2027 | Austin, TX |  | 2026-12-07 | defense-linked, US citizens/persons only |
 | Alinia Ai | [Applied AI Research Intern](https://jobs.gem.com/alinia-ai/am9icG9zdDrncD08rCJoVL3bQUn0vYPi) | Spain, United States |  | 2026-12-07 | FY2026 H-1B LCAs (1) |
@@ -756,3 +755,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SharkNinja | [Applied AI, Analytics & Data Science Intern Summer Opportunities (May-Aug 2027)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713808006) · Summer | Miami, Florida, United States; Needham, MA, United States |  | 2026-11-04 |  |
 | Center for Strategic and International Studies, Inc. | [Research Intern - Strategic Technologies Program (Winter 2026)](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4401761009) · Winter 2026 | Washington, D.C. | $18.40 to $20.40/hour | 2026-11-04 | FY2026 H-1B LCAs (8) |
 | LLNL | [Data Science Institute Undergraduate Student Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990015289136-data-science-institute-undergraduate-student-intern-summer-2027) · Summer 2027 | Livermore, CA, us (hybrid) | $23.26 to $31.62/hour | 2026-11-04 | defense-linked, clearance |
+| apexanalytix | [Data Engineering Intern (Summer 2027)](https://ats.rippling.com/apexanalytix-careers/jobs/52353bce-cb36-423f-ae0a-f2057ef3b5d9) · Summer 2027 | Greensboro, NC |  | 2026-11-04 |  |

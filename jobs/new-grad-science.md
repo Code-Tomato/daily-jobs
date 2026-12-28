@@ -1,11 +1,13 @@
 # New grad and entry level: Science and research
 
-784 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+775 open, newest first (by the date the scraper first saw them), updated 2026-12-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| MD Anderson | [Cytogenetic Scientist - Sun - Thurs - Mid-Shift](https://jobs.mdanderson.org/search/jobdetails/cytogenetic-scientist---sun---thurs---mid-shift/90a69626-dbc2-49c4-b93b-aa6ca98d8ed1) | Houston, Texas, US |  | 2026-12-28 |  |
+| Ascension | [Medical Lab Assistant/ Phlebotomist Oncology](https://jobs.ascension.org/us/en/job/44724) | Newburgh, IN, US |  | 2026-12-28 |  |
 | Adams Clinical | [Clinical Research Coordinator](https://job-boards.greenhouse.io/adamsclinical/jobs/4567778009) | Boston, MA | $27 to $37/hour | 2026-12-27 |  |
 | Adams Clinical | [Clinical Research Coordinator](https://job-boards.greenhouse.io/adamsclinical/jobs/4567794009) | Watertown, MA | $27 to $37/hour | 2026-12-27 |  |
 | Rady Children's Health San Diego | [Catheterization Lab Radiology Technician - Catheterization](https://jobs.rchsd.org/job/san-diego/catheterization-lab-radiology-technician-catheterization/1717/105090730512) | San Diego, CA | $56.17 to $88/hour | 2026-12-27 |  |
@@ -97,7 +99,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AECOM | [Entry Level Air Quality Scientist](https://jobs.smartrecruiters.com/AECOM2/744000167246689-entry-level-air-quality-scientist) | Austin, TX, us |  | 2026-12-16 | US citizens/persons only |
 | Baylor Scott & White Health | [Lab Tech 2](https://jobs.bswhealth.com/us/en/job/26022297) | Bee Cave, Texas, United States |  | 2026-12-16 | FY2026 H-1B LCAs (13) |
 | Christus Health | [Medical Laboratory Technician I - Lab AdminGeneral](https://careers.christushealth.org/opportunity/medical-laboratory-technician-i-lab-admingeneral-408077) | Longview, TX, US |  | 2026-12-16 | FY2026 H-1B LCAs (40) |
-| City of Hope | [Clinical Laboratory Scientist I - Hematology](https://www.cityofhopejobs.org/job/12840/clinical-laboratory-scientist-i-hematology-pathology-clinical-laboratory-us-ca-duarte/) | Duarte, CA, US |  | 2026-12-16 |  |
 | CommonSpirit Health (St. Luke's Health) | [Laboratory Assistant](https://www.commonspirit.careers/job/long-beach/laboratory-assistant/35300/100732875408) | LONG BEACH, CA |  | 2026-12-16 |  |
 | Core Laboratories | [Laboratory Technician I](https://corelab.wd12.myworkdayjobs.com/CLB/job/Deer-Park-Texas/Laboratory-Technician-I_R1672) | Deer Park, Texas |  | 2026-12-16 | FY2026 H-1B LCAs (3) |
 | Dispatch Bio | [Research Associate/Associate Scientist, in vivo Pharmacology](https://boards.greenhouse.io/dispatchbio/jobs/5327726007?gh_jid=5327726007) | Philadelphia, Pennsylvania, United States |  | 2026-12-16 |  |
@@ -187,7 +188,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AECOM | [Entry Level Geologist](https://jobs.smartrecruiters.com/AECOM2/744000166059369-entry-level-geologist) | Novi, MI, us |  | 2026-12-09 | US citizens/persons only |
 | Baylor Scott & White Health | [Lab Tech II](https://jobs.bswhealth.com/us/en/job/26022191) | Grapevine, Texas, United States |  | 2026-12-09 | FY2026 H-1B LCAs (13) |
 | Cedars-Sinai | [Research Lab Assistant II - Guerin Children's - Pediatric Genetics - Full-Time, On-Site, Days](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22109) | Los Angeles, CA, United States |  | 2026-12-09 |  |
-| Cedars-Sinai | [Research Lab Assistant II - Levy Lab - Digital Pathology](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22379) | Los Angeles, CA, United States |  | 2026-12-09 |  |
 | City of Hope | [Open Rank Physicist (Master's degree or PhD) - New Grads Welcome](https://www.cityofhopejobs.org/job/12771/open-rank-physicist-masters-degree-or-phd-new-grads-welcome-allied-health-us-ca-torrance/) | Torrance, CA, US | $237,577 to $380,140 | 2026-12-09 |  |
 | Eurofins | [Laboratory Technician I - Summa Canister Support Services, Eurofins Environment Testing Air Toxics, Folsom, CA](https://jobs.smartrecruiters.com/Eurofins/744000166063698-laboratory-technician-i-summa-canister-support-services-eurofins-environment-testing-air-toxics-folsom-ca) | Folsom, CA, us | $19 to $20/hour | 2026-12-09 |  |
 | Eurofins | [Entry Level Associate Scientist - Biochemistry](https://jobs.smartrecruiters.com/Eurofins/744000166028152-entry-level-associate-scientist-biochemistry) | Lancaster, PA, us |  | 2026-12-09 |  |
@@ -205,12 +205,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Eurofins | [AP Specialist](https://jobs.smartrecruiters.com/Eurofins/744000165834490-ap-specialist) | St. Louis, MO, us |  | 2026-12-08 |  |
 | Extremity Care | [Laboratory Technician](https://extremitycare.bamboohr.com/careers/585) | San Antonio, Texas, United States |  | 2026-12-08 |  |
 | Manifold Bio | [Scientist, Assay Development (Oligonucleotide Conjugates)](https://job-boards.greenhouse.io/manifoldbio/jobs/5318995007) | Boston | $118,000 to $138,000 | 2026-12-08 |  |
-| Memorial Hermann | [Laboratory Assistant, 7on7off, (3:00a-1:30p)](https://jobs.memorialhermann.org/us/en/job/100190213) | Houston, Texas, United States of America |  | 2026-12-08 |  |
 | Resource Environmental Solutions LLC | [Ecologist (Stream and Wetland Scientist)](https://job-boards.greenhouse.io/res/jobs/5497822008) | Athens, Georgia, United States |  | 2026-12-08 |  |
 | UT Southwestern | [Clinical Research Coordinator I, Neurology Movement Disorders](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=991648&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-12-08 |  |
 | Natera | [Research Associate 1](https://job-boards.greenhouse.io/natera/jobs/6260844004) | San Carlos, CA | $65,000 to $80,000 | 2026-12-08 | FY2026 H-1B LCAs (71) |
 | Natera | [Research Associate 1](https://job-boards.greenhouse.io/natera/jobs/6146756004) | Austin, TX |  | 2026-12-08 | FY2026 H-1B LCAs (71) |
-| Memorial Hermann | [Spring 2027 Fellowship Program-Special Procedures Tech for Cath Lab](https://jobs.memorialhermann.org/us/en/job/100190158) · Spring 2027 | Katy, Texas, United States of America |  | 2026-12-07 |  |
 | Contraline Inc. | [Office & Lab Coordinator](https://ats.rippling.com/contraline-careers/jobs/9f4b4ff1-5a5f-459a-b34a-b3fb83a946ff) | Charlottesville, VA |  | 2026-12-07 |  |
 | CommonSpirit Health (St. Luke's Health) | [RN Cath Lab](https://www.commonspirit.careers/job/houston/rn-cath-lab/35300/104172593488) | HOUSTON, TX |  | 2026-12-05 |  |
 | Eurofins | [Clinical Laboratory Scientist I](https://jobs.smartrecruiters.com/Eurofins/744000165327066-clinical-laboratory-scientist-i) | Marietta, GA, us | $28 to $33/hour | 2026-12-05 |  |
@@ -273,7 +271,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Boston Analytical | [Scientist I](https://bostonanalytical.bamboohr.com/careers/174) | Salem, New Hampshire, United States |  | 2026-11-26 |  |
 | Boston Analytical | [Scientist I, Advanced Therapeutics, mRNA](https://bostonanalytical.bamboohr.com/careers/175) | Salem, New Hampshire, United States |  | 2026-11-26 |  |
 | Texas Health Resources | [Registered Nurse / RN - GI Lab - Full Time, Days](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012800&lang=en) | Arlington |  | 2026-11-26 | FY2026 H-1B LCAs (6) |
-| Ascension | [Medical Lab Assistant](https://jobs.ascension.org/us/en/job/36234) | Boonville, IN, US |  | 2026-11-26 |  |
 | City of Hope | [Research Associate I](https://www.cityofhopejobs.org/job/12658/research-associate-i-research-us-ca-duarte/) | Duarte, CA, US |  | 2026-11-26 |  |
 | CommonSpirit Health (St. Luke's Health) | [GI Lab Tech](https://www.commonspirit.careers/job/long-beach/gi-lab-tech/35300/103786918096) | LONG BEACH, CA |  | 2026-11-26 |  |
 | Guidehouse | [Oncology Clinical Research Coordinator](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---MD-Bethesda/Oncology-Clinical-Research-Coordinator_46994) | US - MD, Bethesda | $65,000 to $108,000 | 2026-11-26 | FY2026 H-1B LCAs (24) |
@@ -281,7 +278,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | UTRGV | [CLINICAL RESEARCH REGULATORY COORDINATOR](https://careers.utrgv.edu/postings/53237) | McAllen, Texas |  | 2026-11-26 |  |
 | AECOM | [Graduate Geologist](https://jobs.smartrecruiters.com/AECOM2/744000163545079-graduate-geologist) | Arlington, VA, us |  | 2026-11-25 | US citizens/persons only |
 | Air Liquide | [Chemist I](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Dallas-TX---13546-N-Central-Exp---Chemical-Center---Laboratory--analysis---DCC-Balazs/Chemist-I_R10104763) | Dallas, TX - 13546 N Central Exp - Chemical Center - Laboratory & anal | $70,000 to $75,000 | 2026-11-25 |  |
-| Ascension | [Registered Nurse Catheterization Lab Travel](https://jobs.ascension.org/us/en/job/35681) | WACO, TX, US | $3,571/week | 2026-11-25 |  |
+| Ascension | [Registered Nurse Catheterization Lab Travel](https://jobs.ascension.org/us/en/job/35681) | WACO, TX, US | $3,007/week | 2026-11-25 |  |
 | Ascension | [Registered Nurse Catheterization Lab Travel](https://jobs.ascension.org/us/en/job/35671) | BARTLESVILLE, OK, US | $2,858/week | 2026-11-25 |  |
 | City of Hope | [Histotechnologist - Immunohistochemistry](https://www.cityofhopejobs.org/job/12645/histotechnologist-immunohistochemistry-pathology-clinical-laboratory-us-ca-duarte/) | Duarte, CA, US | $38.16 to $57.25/hour | 2026-11-25 |  |
 | Eurofins | [Full-Time Laboratory Technician I](https://jobs.smartrecruiters.com/Eurofins/744000163529309-full-time-laboratory-technician-i) | DeSoto, TX, us | $18 to $19/hour | 2026-11-25 |  |
@@ -320,7 +317,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | IQVIA | [Associate Scientist, Lab Operations](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Valencia-CA-United-States-of-America/Associate-Scientist--Lab-Operations_R1574289) | Valencia, CA, United States of America | $42,700 to $89,000 | 2026-11-20 |  |
 | IQVIA | [Associate Scientist, Lab Operations](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Valencia-CA-United-States-of-America/Associate-Scientist--Lab-Operations_R1569765) | Valencia, CA, United States of America | $42,700 to $89,000 | 2026-11-20 |  |
 | University of Texas at Austin | [Graduate Program Administrator, Dept of Biomedical Engineering](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/UT-MAIN-CAMPUS/Graduate-Program-Administrator--Dept-of-Biomedical-Engineering_R_00049979) | UT MAIN CAMPUS |  | 2026-11-20 |  |
-| Republic Services | [Quality Control Lab Tech - Polymer Center](https://jobs.republicservices.com/us/en/job/R-188581) | Las Vegas, Nevada, United States of America |  | 2026-11-20 | FY2026 H-1B LCAs (17) |
 | Shriners Children's | [Clinical Research Coordinator](https://shrinerschildrens.wd12.myworkdayjobs.com/Shriners/job/Galveston-TX/Clinical-Research-Coordinator_JR102731) | Galveston, TX |  | 2026-11-20 |  |
 | CommonSpirit Health (St. Luke's Health) | [Clinical Lab Scientist](https://www.commonspirit.careers/job/northridge/clinical-lab-scientist/35300/103514666464) | NORTHRIDGE, CA |  | 2026-11-19 |  |
 | BillionToOne | [Clinical Laboratory Scientist, Prenatal](https://job-boards.greenhouse.io/billiontoone/jobs/4755919005) | Union City, CA | $200,536 | 2026-11-19 | FY2026 H-1B LCAs (8) |
@@ -338,7 +334,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Texas Health Resources | [Endoscopic Retrograde Cholangiopancreatography Technician (ERCP) - Endo/GI Lab (PRN/Rotating)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=25010443&lang=en) | Plano |  | 2026-11-18 | FY2026 H-1B LCAs (6) |
 | Cedars-Sinai | [Clinical Research Data Specialist I - Heart Institute - Chugh Team](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21973) | Los Angeles, CA, United States |  | 2026-11-18 |  |
 | Air Liquide | [Laboratory Technician I](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Taylor-TX/Laboratory-Technician-I_R10105264) | Taylor, TX | $22 to $23/hour | 2026-11-18 |  |
-| Ascension | [Assistant Phlebotomist Medical Laboratory](https://jobs.ascension.org/us/en/job/30040) | Tulsa, OK, US |  | 2026-11-18 |  |
 | Ascension | [Registered Nurse Catheterization Lab Traveler](https://jobs.ascension.org/us/en/job/32587) | Racine, WI, US | $2,888/week | 2026-11-18 |  |
 | Eurofins | [QC Analytical Chemist](https://jobs.smartrecruiters.com/Eurofins/744000162153789-qc-analytical-chemist) | Albany, NY, us |  | 2026-11-18 |  |
 | Eurofins | [QC Analytical Chemist - 3rd Shift](https://jobs.smartrecruiters.com/Eurofins/744000162153439-qc-analytical-chemist-3rd-shift) | Albany, NY, us |  | 2026-11-18 |  |
@@ -381,7 +376,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Tenet Healthcare | [Registered Nurse (RN) - Cath Lab](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603013910) | West Palm Beach, FL, United States |  | 2026-11-12 |  |
 | Raymond James | [Research Associate - Washington Policy (Virginia)](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers/job/VA---Arlington---1550-Crystal-Dr-Ste-505/Research-Associate_R-0013797) | VA - Arlington - 1550 Crystal Dr Ste 505 | $80,000 to $90,000 | 2026-11-11 |  |
 | Alamar Biosciences | [Associate Scientist I, Technology Access Program (contract)](https://job-boards.greenhouse.io/alamarbiosciences/jobs/6254155004) | Fremont, California | $45 to $55/hour | 2026-11-11 | FY2026 H-1B LCAs (9) |
-| Ascension | [Registered Nurse Catheterization Lab Travel](https://jobs.ascension.org/us/en/job/15533) | PENSACOLA, FL, US | $2,233/week | 2026-11-11 |  |
+| Ascension | [Registered Nurse Catheterization Lab Travel](https://jobs.ascension.org/us/en/job/15533) | PENSACOLA, FL, US | $2,679/week | 2026-11-11 |  |
 | Baylor Scott & White Health | [Lab Tech 2](https://jobs.bswhealth.com/us/en/job/26020374) | Austin, Texas, United States |  | 2026-11-11 | FY2026 H-1B LCAs (13) |
 | CommonSpirit Health (St. Luke's Health) | [Cath Lab Resource RN](https://www.commonspirit.careers/job/lexington/cath-lab-resource-rn/35300/103129500672) | LEXINGTON, KY |  | 2026-11-11 |  |
 | CommonSpirit Health (St. Luke's Health) | [Laboratory Assistant Technical](https://www.commonspirit.careers/job/northridge/laboratory-assistant-technical/35300/101718140128) | NORTHRIDGE, CA |  | 2026-11-11 |  |
@@ -720,9 +715,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Cedars-Sinai | [Clinical Research Data Specialist I - Heart Institute - Ouyang Lab](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20899) | Los Angeles, CA, United States |  | 2026-10-20 |  |
 | SLB | [Chemist](https://careers.slb.com/jobdescription.aspx?id=WDR00136381) | Cresson, United States |  | 2026-10-20 |  |
 | UT Southwestern | [Clinical Research Coordinator I, Lab Trivedi](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=976648&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-10-20 |  |
-| Cedars-Sinai | [Clinical Lab Scientist I, Cytogenetics - FT - Day](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20761) | Beverly Hills, CA, United States |  | 2026-10-20 |  |
 | Tenet Healthcare | [Medical Lab Tech (MLT)](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603019111) | Brownsville, TX, United States |  | 2026-10-20 |  |
-| Ascension | [Medical Lab Phlebotomist Assistant Clinic](https://jobs.ascension.org/us/en/job/2026-465178) | Neenah, WI, US |  | 2026-10-20 |  |
 | NXP | [Entry Level NVM Reliability Lab Engineer](https://nxp.wd3.myworkdayjobs.com/careers/job/Austin-Oakhill-Office/Entry-Level-NVM-Reliability-Lab-Engineer_R-10066302) | Austin (Oakhill, Office) |  | 2026-10-20 |  |
 | CommonSpirit Health (St. Luke's Health) | [Cath Lab RN](https://www.commonspirit.careers/job/houston/cath-lab-rn/35300/101056185824) | HOUSTON, TX |  | 2026-10-20 |  |
 | CommonSpirit Health (St. Luke's Health) | [Cath Lab Technologist II](https://www.commonspirit.careers/job/houston/cath-lab-technologist-ii/35300/101056185760) | HOUSTON, TX |  | 2026-10-20 |  |
@@ -740,7 +733,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SLB | [Chemist](https://careers.slb.com/jobdescription.aspx?id=WDR00136434) | Odessa, United States |  | 2026-10-20 | no visa sponsorship |
 | City of Hope | [Clinical Laboratory Scientist - Histocompatibility Laboratory](https://www.cityofhopejobs.org/job/11935/mud-search-technologist-hla-pathology-clinical-laboratory-us-ca-irwindale/) | Irwindale, CA, US |  | 2026-10-20 |  |
 | UC Irvine | [Hospital Assistant I- Outreach/Referral Lab- PT Evening Shift](https://jobs.uci.edu/careers-home/jobs/150179) | Orange, California |  | 2026-10-20 |  |
-| Cedars-Sinai | [Clinical Lab Scientist I, Core Laboratory - FT - Evening](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20035) | Los Angeles, CA, United States |  | 2026-10-20 |  |
 | Rice University | [Research Technician I](https://emdz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/6153) | Houston, TX, United States | $18 to $21.19/hour | 2026-10-20 |  |
 | UT Southwestern | [Clinical Research Coordinator I](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=958478&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-10-20 |  |
 | Cedars-Sinai | [Research Associate II – Spatial Biology (Core)](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18667) | Los Angeles, CA, United States |  | 2026-10-20 |  |
@@ -756,3 +748,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Scripps Research | [RESEARCH ASSISTANT I - Badran Lab](https://recruiting2.ultipro.com/SCR1003TSRI/JobBoard/98759e7d-7ede-4c0b-ac7b-2c6293c7b522/OpportunityDetail?opportunityId=6911b664-e4b3-4d3c-b82f-ec543a7a1683) | San Diego, CA, USA | $20.67 to $25.06/hour | 2026-10-20 |  |
 | UnitedHealth Group | [Part -Time Clinical Research Coordinator](https://careers.unitedhealthgroup.com/job/mount-kisco/part-time-clinical-research-coordinator/34088/98426067792) | Mount Kisco, New York | $24 to $43/hour | 2026-10-20 |  |
 | Tenet Healthcare | [Registered Nurse (RN) - Interventional Radiology Holding/Cath Lab](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603017452) | West Palm Beach, FL, United States |  | 2026-10-20 |  |
+| Tenet Healthcare | [Biomedical Tech](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603010828) | West Palm Beach, FL, United States |  | 2026-10-20 |  |
+| UTRGV | [Graduate Research Assistant / Marine Ecosystems Institute](https://careers.utrgv.edu/postings/51847) | Rio Grande Valley, Texas |  | 2026-10-20 |  |
+| Tenet Healthcare | [Cath Lab Tech](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2503016693) | Tucson, AZ, United States |  | 2026-10-20 |  |
+| Texas Tech University | [TTU Research Aide](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=917879) | Lubbock, Texas, US | $17.69 to $28.32/hour | 2026-10-20 | FY2026 H-1B LCAs (87) |
+| Christus Health | [Registered Nurse - A3-Cath Lab/Cardiac Rehab/ECHO & EP](https://careers.christushealth.org/opportunity/registered-nurse-a3-cath-lab-cardiac-rehab-echo-ep-366708) | Corpus Christi, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (40) |
+| Cedars-Sinai | [Heart Institute- Research Grant Specialist I S. Cheng Lab](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18541) | Los Angeles, CA, United States |  | 2026-10-20 |  |
+| UTRGV | [Graduate Research Assistant for Rehabilitation Services & Counseling 2026-2027](https://careers.utrgv.edu/postings/51688) | Rio Grande Valley, Texas |  | 2026-10-20 |  |
+| UTRGV | [Graduate Research Assistant Physical Therapy 2026-2027](https://careers.utrgv.edu/postings/51693) | Rio Grande Valley, Texas |  | 2026-10-20 |  |

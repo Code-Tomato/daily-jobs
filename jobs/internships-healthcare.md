@@ -1,11 +1,29 @@
 # Internships and co-ops: Healthcare
 
-3,117 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,096 open, newest first (by the date the scraper first saw them), updated 2026-12-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Ascension | [Nurse Intern Oncology](https://jobs.ascension.org/us/en/job/40494) | Wichita, KS, US |  | 2026-12-28 |  |
+| Ascension | [Nurse Intern Oncology](https://jobs.ascension.org/us/en/job/40495) | Wichita, KS, US |  | 2026-12-28 |  |
+| Ascension | [Nurse Intern Medical ICU](https://jobs.ascension.org/us/en/job/44551) | Wichita, KS, US |  | 2026-12-28 |  |
+| Ascension | [Nursing Intern](https://jobs.ascension.org/us/en/job/44808) · Fall 2027 | Mequon, WI, US |  | 2026-12-28 |  |
+| Ascension | [Student Nurse Intern Float](https://jobs.ascension.org/us/en/job/35486) | Baltimore, MD, US |  | 2026-12-28 |  |
+| Ascension | [Nurse Intern Medical ICU](https://jobs.ascension.org/us/en/job/40461) | Wichita, KS, US |  | 2026-12-28 |  |
+| Ascension | [Nurse Intern Observation Telemetry](https://jobs.ascension.org/us/en/job/40499) | Wichita, KS, US |  | 2026-12-28 |  |
+| Ascension | [Nurse Intern Ortho Neuro](https://jobs.ascension.org/us/en/job/40496) | Wichita, KS, US |  | 2026-12-28 |  |
+| Ascension | [Nurse Intern Observation Telemetry](https://jobs.ascension.org/us/en/job/40498) | Wichita, KS, US |  | 2026-12-28 |  |
+| Ascension | [Imaging Intern](https://jobs.ascension.org/us/en/job/41062) | Evansville, IN, US |  | 2026-12-28 |  |
+| Ascension | [Intern Respiratory Therapy](https://jobs.ascension.org/us/en/job/40901) | Milwaukee, WI, US |  | 2026-12-28 |  |
+| Humana | [Pharmacy Go-To-Market Intern - Summer 2027](https://careers.humana.com/us/en/job/R-435722) · Summer 2027 | Louisville, Kentucky, United States of America | $37,440 to $96,800 | 2026-12-28 | no visa sponsorship |
+| Ascension | [CT Technologist Intern](https://jobs.ascension.org/us/en/job/38739) | Murfreesboro, TN, US |  | 2026-12-28 |  |
+| Ascension | [Student RN Intern Medical Surgical](https://jobs.ascension.org/us/en/job/21472) | Hoffman Estates, IL, US |  | 2026-12-28 |  |
+| Ascension | [Student Registered Nurse Intern](https://jobs.ascension.org/us/en/job/17246) | Hoffman Estates, IL, US |  | 2026-12-28 |  |
+| Ascension | [Student Registered Nurse Intern](https://jobs.ascension.org/us/en/job/21458) | Hoffman Estates, IL, US |  | 2026-12-28 |  |
+| Ascension | [Student Registered Nurse Intern](https://jobs.ascension.org/us/en/job/21455) | Hoffman Estates, IL, US |  | 2026-12-28 |  |
+| Ascension | [Student Nurse Intern](https://jobs.ascension.org/us/en/job/30237) | Jacksonville, FL, US |  | 2026-12-28 |  |
 | HealthCorps | [Teens Make Health Happen Marketing & Communications Internship](https://apply.workable.com/j/3B8465D361) | Egg Harbor Township, New Jersey, United States |  | 2026-12-26 |  |
 | Virtual Peace of Mind | [Clinical Practicum & Internship Student](https://virtualpeace.bamboohr.com/careers/74) | Chesapeake, Virginia, United States (Remote) |  | 2026-12-25 |  |
 | AbbVie | [2027 Commercial Leader Program Intern - Therapeutics (MBA)](https://jobs.smartrecruiters.com/AbbVie/3743990017610436-2027-commercial-leader-program-intern-therapeutics-mba-) | Mettawa, IL, us |  | 2026-12-24 | FY2026 H-1B LCAs (178) |
@@ -147,9 +165,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Meadowbrook Veterinary Clinic | [Veterinary Technician Student Externship/Preceptorship Program - Meadowbrook Veterinary Clinic - South](https://boards.greenhouse.io/meadowbrookvc/jobs/8580381002?gh_jid=8580381002) | Peoria, IL |  | 2026-11-30 |  |
 | Meadowbrook Veterinary Clinic | [DVM Student Externship/Preceptorship Program — Meadowbrook Veterinary Clinic](https://boards.greenhouse.io/meadowbrookvc/jobs/7641483002?gh_jid=7641483002) | Peoria, IL | $250/week | 2026-11-30 |  |
 | Archer Veterinary Clinic | [DVM Student Externship/Preceptorship Program — Archer Veterinary Clinic (Sees Exotics)](https://boards.greenhouse.io/archer/jobs/4213164002?gh_jid=4213164002) | Lemont, IL | $250/week | 2026-11-30 |  |
-| Ascension | [Nursing Intern](https://jobs.ascension.org/us/en/job/18579) | Oshkosh, WI, US |  | 2026-11-28 |  |
 | Amgen | [Grad Intern - Global Medical Affairs Thoracic Oncology (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Grad-Intern---Global-Medical-Affairs-Thoracic-Oncology--Summer-2027-_R-261965) · Summer 2027 | United States - Remote | $35.34 to $41.20/hour | 2026-11-26 |  |
-| Ascension | [Respiratory Therapy Intern](https://jobs.ascension.org/us/en/job/36227) | Evansville, IN, US |  | 2026-11-26 |  |
 | Ascension | [Respiratory Therapy Intern](https://jobs.ascension.org/us/en/job/36228) | Evansville, IN, US |  | 2026-11-26 |  |
 | Ascension | [Respiratory Therapy Intern](https://jobs.ascension.org/us/en/job/36229) | Evansville, IN, US |  | 2026-11-26 |  |
 | Centene | [Pharmacy Undergraduate Summer Intern](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Pharmacy-Undergraduate-Summer-Intern_1667799) · Summer | Remote-MO | $18 to $26/hour | 2026-11-26 | no visa sponsorship |
@@ -168,20 +184,15 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1115126) | 102 E US HIGHWAY 20, Middlebury, Indiana,United States | $20.50 to $24.25/hour | 2026-11-26 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1115098) | 13821 LEO RD., Leo Cedarville, Indiana,United States | $20.50 to $24.25/hour | 2026-11-26 |  |
 | Munson Healthcare | [Medical Assistant Apprenticeship - Frankfort Medical Group](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017093906-medical-assistant-apprenticeship-frankfort-medical-group) | Frankfort, Michigan, us | $17.01 to $17.26/hour | 2026-11-26 |  |
+| Ascension | [Student Registered Nurse Intern](https://jobs.ascension.org/us/en/job/35049) | Hoffman Estates, IL, US |  | 2026-11-25 |  |
 | Centene | [Clinical Extern](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Long-Island-City---25-01-Jackson-Ave-10936/Clinical-Extern_1640816) | Long Island City - 25-01 Jackson Ave (10936) |  | 2026-11-25 |  |
 | Amgen | [Undergrad Intern – Global Patient Safety (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---Global-Patient-Safety--Summer-2027-_R-260144) · Summer 2027 | United States - Remote | $28.87/hour | 2026-11-25 |  |
 | Ascension | [Student Registered Nurse Intern](https://jobs.ascension.org/us/en/job/21020) | Hoffman Estates, IL, US |  | 2026-11-25 |  |
-| Ascension | [Student Registered Nurse Intern](https://jobs.ascension.org/us/en/job/17245) | Hoffman Estates, IL, US |  | 2026-11-25 |  |
-| Ascension | [Student Registered Nurse Intern](https://jobs.ascension.org/us/en/job/17247) | Hoffman Estates, IL, US |  | 2026-11-25 |  |
 | Ascension | [Student RN Intern Medical Surgical](https://jobs.ascension.org/us/en/job/21475) | Hoffman Estates, IL, US |  | 2026-11-25 |  |
 | Ascension | [Student RN Intern Medical Surgical](https://jobs.ascension.org/us/en/job/21482) | Hoffman Estates, IL, US |  | 2026-11-25 |  |
-| Ascension | [Nursing Intern](https://jobs.ascension.org/us/en/job/35049) | Hoffman Estates, IL, US |  | 2026-11-25 |  |
-| Ascension | [Student Registered Nurse Intern](https://jobs.ascension.org/us/en/job/17257) | Hoffman Estates, IL, US |  | 2026-11-25 |  |
-| Ascension | [Student Registered Nurse Intern](https://jobs.ascension.org/us/en/job/21011) | Hoffman Estates, IL, US |  | 2026-11-25 |  |
-| Ascension | [Student Registered Nurse Intern](https://jobs.ascension.org/us/en/job/21021) | Hoffman Estates, IL, US |  | 2026-11-25 |  |
 | Ascension | [Student RN Intern Medical Surgical](https://jobs.ascension.org/us/en/job/18227) | Hoffman Estates, IL, US |  | 2026-11-25 |  |
-| Ascension | [Student Registered Nurse Intern](https://jobs.ascension.org/us/en/job/21037) | Elk Grove Village, IL, US |  | 2026-11-25 |  |
-| Ascension | [Student Registered Nurse Intern](https://jobs.ascension.org/us/en/job/21041) | Elk Grove Village, IL, US |  | 2026-11-25 |  |
+| Ascension | [Student Registered Nurse Intern](https://jobs.ascension.org/us/en/job/21021) | Hoffman Estates, IL, US |  | 2026-11-25 |  |
+| Ascension | [Student Registered Nurse Intern](https://jobs.ascension.org/us/en/job/17257) | Hoffman Estates, IL, US |  | 2026-11-25 |  |
 | Centene | [Health Plan Operations Undergraduate Summer Intern](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-IA/Health-Plan-Operations-Undergraduate-Summer-Intern_1667809) · Summer | Remote-IA | $18 to $26/hour | 2026-11-25 | no visa sponsorship |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1113869) | 609 NORTH ST JOSEPH AVE, Evansville, Indiana,United States | $20.50 to $24.25/hour | 2026-11-25 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1113884) | 905 W. MAIN ST., Boonville, Indiana,United States | $20.50 to $24.25/hour | 2026-11-25 |  |
@@ -230,7 +241,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CommonSpirit Health (St. Luke's Health) | [Patient Care Tech Apprenticeship](https://www.commonspirit.careers/job/lakewood/patient-care-tech-apprenticeship/35300/103216058304) | Lakewood, CO |  | 2026-11-24 |  |
 | Amgen | [Grad Intern - Global Medical Program Management (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Grad-Intern---Global-Medical-Program-Management--Summer-2027-_R-261947) · Summer 2027 | United States - Remote | $35.34 to $41.20/hour | 2026-11-24 |  |
 | Central Health (Travis County) | [Community Health Worker Apprentice](https://careers-centralhealth.icims.com/jobs/11482/community-health-worker-apprentice/job) | Austin, TX |  | 2026-11-24 |  |
-| City of Hope | [Pharmacy Intern](https://www.cityofhopejobs.org/job/12628/pharmacy-intern-pharmacy-us-ca-duarte/) | Duarte, CA, US |  | 2026-11-24 |  |
 | CommonSpirit Health (St. Luke's Health) | [Patient Care Tech Apprenticeship](https://www.commonspirit.careers/job/lakewood/patient-care-tech-apprenticeship/35300/103216058336) | Lakewood, CO |  | 2026-11-24 |  |
 | CommonSpirit Health (St. Luke's Health) | [Patient Care Tech Apprenticeship](https://www.commonspirit.careers/job/lakewood/patient-care-tech-apprenticeship/35300/103216058368) | Lakewood, CO |  | 2026-11-24 |  |
 | CommonSpirit Health (St. Luke's Health) | [Patient Care Tech Apprenticeship](https://www.commonspirit.careers/job/lakewood/patient-care-tech-apprenticeship/35300/103216058416) | Lakewood, CO |  | 2026-11-24 |  |
@@ -279,7 +289,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CVS Health | [Pharmacy Intern - Grad](https://jobs.cvshealth.com/us/en/job/R0996467) | 131 3RD ST., Marietta, Ohio,United States | $23.75 to $42/hour | 2026-11-24 |  |
 | CVS Health | [Pharmacy Intern - Grad](https://jobs.cvshealth.com/us/en/job/R0997114) | 2400 VELP AVENUE, Green Bay, Wisconsin,United States | $24.25 to $42/hour | 2026-11-24 |  |
 | CVS Health | [Pharmacy Intern - Grad](https://jobs.cvshealth.com/us/en/job/R0997113) | 1561 W. MASON ST., Green Bay, Wisconsin,United States | $24.25 to $42/hour | 2026-11-24 |  |
-| Ascension | [Intern Imaging](https://jobs.ascension.org/us/en/job/33155) | Indianapolis, IN, US |  | 2026-11-21 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1111001) | 5401 LEBANON, Frisco, Texas,United States | $20 to $23.75/hour | 2026-11-21 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1028217) | 6150 N BROADWAY, Chicago, Illinois,United States | $18.50 to $20.25/hour | 2026-11-21 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105222) | 18290 COLLINS AVE., Sunny Isles Beach, Florida,United States | $20.50 to $24.25/hour | 2026-11-21 |  |
@@ -311,14 +320,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1058298) | 9031 SW 107TH AVE, Miami, Florida,United States | $20.50 to $24.25/hour | 2026-11-21 |  |
 | Cook Children's | [Nurse Extern](https://cookchildrens.wd1.myworkdayjobs.com/Cook_Childrens_Careers/job/Fort-Worth-TX/Nurse-Extern_JR-120275) | Fort Worth, TX |  | 2026-11-20 |  |
 | Amgen | [Grad Intern - Global Patient Safety (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/INTERN-Global-Patient-Safety--Summer-2027-_R-260517) · Summer 2027 | United States - Remote | $35.34 to $41.20/hour | 2026-11-20 |  |
-| Ascension | [Student Nurse Intern MedSurg](https://jobs.ascension.org/us/en/job/32516) | Wichita, KS, US |  | 2026-11-20 |  |
-| Ascension | [Nursing Intern](https://jobs.ascension.org/us/en/job/32770) | Panama City, FL, US |  | 2026-11-20 |  |
-| Ascension | [Nursing Intern](https://jobs.ascension.org/us/en/job/32766) | Panama City, FL, US |  | 2026-11-20 |  |
-| Ascension | [Student Nurse Intern](https://jobs.ascension.org/us/en/job/33587) | Jacksonville, FL, US |  | 2026-11-20 |  |
-| Ascension | [CV Imaging Intern](https://jobs.ascension.org/us/en/job/31951) | Appleton, WI, US |  | 2026-11-20 |  |
-| Ascension | [Imaging Intern](https://jobs.ascension.org/us/en/job/31947) | Appleton, WI, US |  | 2026-11-20 |  |
 | Ascension | [CT Imaging Intern](https://jobs.ascension.org/us/en/job/31946) | Appleton, WI, US |  | 2026-11-20 |  |
-| Ascension | [Student Nurse Intern Float](https://jobs.ascension.org/us/en/job/33601) | Baltimore, MD, US |  | 2026-11-20 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1109818) | 965 NORTH JUDGE ELY BLVD., Abilene, Texas,United States | $20 to $23.75/hour | 2026-11-20 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1110626) | 10555 N ORACLE RD, Oro Valley, Arizona,United States | $21.25 to $25/hour | 2026-11-20 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1110624) | 44274 WEST-SMITH ENKE RD., Maricopa, Arizona,United States | $21.25 to $25/hour | 2026-11-20 |  |
@@ -329,8 +331,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1110689) | 2600 ELIDA RD, Lima, Ohio,United States | $20 to $23.75/hour | 2026-11-20 |  |
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1109785) | 1127 N. BRIDGE STREET, Elkin, North Carolina,United States | $30 to $42/hour | 2026-11-20 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1110496) | 59 GEORGE ST., Charleston, South Carolina,United States | $20 to $23.75/hour | 2026-11-20 |  |
-| Ascension | [Nursing Intern](https://jobs.ascension.org/us/en/job/32262) | Franklin, WI, US |  | 2026-11-20 |  |
-| Ascension | [Youth Apprentice Certified Nursing Assistant](https://jobs.ascension.org/us/en/job/32261) | Franklin, WI, US |  | 2026-11-20 |  |
 | Re:Build Manufacturing | [Environmental, Health & Safety (EHS) Co-Op](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4755765005) | Rochester, NY | $20 to $25/hour | 2026-11-20 |  |
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105860) | 103 N MAYSVILLE ROAD, Zanesville, Ohio,United States | $30 to $42/hour | 2026-11-20 |  |
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105920) | 1208 MAPLE AVENUE, Zanesville, Ohio,United States | $30 to $42/hour | 2026-11-20 |  |

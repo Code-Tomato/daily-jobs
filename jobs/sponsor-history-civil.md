@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Civil, construction and environmental
 
-185 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
+184 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -8,7 +8,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 |---|---|---|---|---|---|
 | Kiewit | [Quality Field Engineer - Power](https://kiewitcareers.kiewit.com/job/Metairie-Quality-Field-Engineer-Power-LA-70001/1461144700/) | Denver, CO, US | $77,000 to $90,000 | 2026-12-24 | FY2026 H-1B LCAs (17) |
 | Olsson | [Transportation Engineer - Roadway](https://job-boards.greenhouse.io/olsson/jobs/5519391008) | Springfield, MO |  | 2026-12-24 | FY2026 H-1B LCAs (11) |
-| Stanley Consultants | [Student Intern 2027 - Construction Services](https://jobs.lever.co/stanleygroup/2c993a2d-cf32-45a2-acdd-c271f488846b) | Chicago, IL |  | 2026-12-24 | FY2026 H-1B LCAs (3) |
 | Kiewit | [Field Engineer 1 - Northern California District 1](https://kiewitcareers.kiewit.com/job/El-Portal-Field-Engineer-1-Northern-California-District-1-CA-95318/1460808300/) | Fairfield, CA, US | $87,000 to $96,000 | 2026-12-23 | FY2026 H-1B LCAs (17) |
 | THP Limited, Inc | [Project Engineer/ Designer](https://thp.breezy.hr/p/e78e0ca48a65-project-engineer-designer) | Cleveland, OH |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
 | Simpson Gumpertz & Heger | [Technical Intern, Structural Engineering Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8806894002?gh_jid=8806894002) · Summer 2027 | Washington, District of Columbia, United States | $30.25 to $38.25/hour | 2026-12-22 | FY2026 H-1B LCAs (17) |

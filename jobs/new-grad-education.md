@@ -1,6 +1,6 @@
 # New grad and entry level: Education
 
-365 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
+364 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -367,7 +367,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Texas Children's Hospital | [Diabetes Educator II](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/427793) | Houston, TX, United States |  | 2026-10-20 | FY2026 H-1B LCAs (15) |
 | Texas Southern University | [Academic Advisor](https://jobs.tsu.edu/postings/11682) | Houston, TX | $45,486.69 to $57,995.53 | 2026-10-20 |  |
 | H-E-B | [Houston School of Retail Leadership Program](https://careers.heb.com/careers-home/jobs/190134) | Spring, Texas |  | 2026-10-20 |  |
-| Cedars-Sinai | [Research Grant Specialist I - Department of Neurology - Hybrid](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19357) | Los Angeles, CA, United States (hybrid) |  | 2026-10-20 |  |
 | Zipline | [Ground Systems Instructor](https://www.zipline.com/open-roles/7809920003?gh_jid=7809920003) | Dallas-Fort Worth, Texas, USA |  | 2026-10-20 |  |
 | Loma Linda University Health | [Swim Instructor](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/13221) | Loma Linda, CA, United States |  | 2026-10-20 |  |
 | Applied Materials | [AGS Training Services New Product (NPI) Instructor (Early Career)](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/AGS-Training-Services-New-Product--NPI--Instructor--Early-Career-_R2618491) | Santa Clara,CA | $69,000 to $95,000 | 2026-10-19 |  |

@@ -1,6 +1,6 @@
 # Internships and co-ops: Science and research
 
-131 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
+132 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -63,6 +63,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Analog Devices | [Biomedical Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Biomedical-Engineering-Intern_R267570) · Summer 2027 | US, MA, Wilmington | $22 to $41/hour | 2026-11-20 | FY2026 H-1B LCAs (233) |
 | Nike | [NIKE Inc. Nike Sports Research Lab, Innovation, Researcher Graduate Internship](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/NIKE-Inc-Nike-Sports-Research-Lab--Innovation--Researcher-Graduate-Internship_R-97644) | Beaverton, Oregon |  | 2026-11-20 |  |
 | EFI Foundation | [Research Intern or Research Fellow, Spring 2027](https://efifoundation.bamboohr.com/careers/43) · Spring 2027 | Washington, District of Columbia, United States (hybrid) | $20 to $27/hour | 2026-11-19 |  |
+| Cresilon, Inc. | [Summer Biotechnology Internship 2027](https://apply.workable.com/j/744A9866BA) · Summer | Brooklyn, New York, United States | $30/hour | 2026-11-18 |  |
 | Amgen | [Grad Intern – Lead Discovery Lab (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Grad-Intern---Lead-Discovery-Lab--Summer-2027-_R-261941) · Summer 2027 | US - California - South San Francisco | $35.34 to $41.20/hour | 2026-11-18 |  |
 | Intuitive Surgical | [Clinical Research Intern](https://jobs.smartrecruiters.com/Intuitive/744000161532709-clinical-research-intern) | Sunnyvale, CA, us |  | 2026-11-14 | FY2026 H-1B LCAs (19) |
 | National Laboratory of the Rockies (NREL) | [Undergraduate/Graduate Internship – Biochemistry/Molecular Biology/Fermentation](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergraduate-Graduate-Internship---Biochemistry-Molecular-Biology-Fermentation_R14619) | Golden, CO | $39,600 to $63,400 | 2026-11-14 |  |
@@ -109,6 +110,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | KLA | [Analytical Chemist Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Totowa-NJ/Analytical-Chemist-Intern_2642081-2) | Totowa, NJ | $31.50 to $50/hour | 2026-10-22 |  |
 | Fluor | [Engineering Technician I- Chemical Engineering Internship](https://careers.fluor.com/careers/job/1099556116892) | Houston, US-TX, United States | $43,000 to $66,000 | 2026-10-21 |  |
 | HF Sinclair | [Intern Chemist](https://careers.hfsinclair.com/job/Petrolia-Intern-Chemist-PA-16050/1435063700/) | Petrolia, PA, US |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
+| Ascension | [Cath Lab Tech Intern](https://jobs.ascension.org/us/en/job/2026-445061) | Racine, WI, US |  | 2026-10-20 |  |
 | Marathon Petroleum | [Refining Chemical Engineering Intern/Co-op Summer 2027](https://mpc.wd1.myworkdayjobs.com/MPCCareers/job/Findlay-Ohio/Refining-Chemical-Engineering-Intern-Co-op-Summer-2027_00024022) · Summer 2027 | Findlay, Ohio |  | 2026-10-20 | no visa sponsorship |
 | Marathon Petroleum | [Refining Chemical Engineering Intern/Co-op Fall 2027](https://mpc.wd1.myworkdayjobs.com/MPCCareers/job/Findlay-Ohio/Refining-Chemical-Engineering-Intern-Co-op-Fall-2027_00024225) · Fall 2027 | Findlay, Ohio |  | 2026-10-20 | no visa sponsorship |
 | GM | [2027 Summer Intern - Research and Development - Defense Lab Support](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Defense-Lab-Support_JR-202621738) · Summer 2027 | Warren, Michigan, United States of America |  | 2026-10-20 | no visa sponsorship, US citizens/persons only, clearance |
@@ -128,7 +130,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Occidental University Recruiting | [Geophysics Intern](https://oxy.wd5.myworkdayjobs.com/UniversityRelations/job/Houston-Texas/Geophysics-Intern_JR110203) | Houston, Texas |  | 2026-10-20 |  |
 | Occidental University Recruiting | [Geology Intern](https://oxy.wd5.myworkdayjobs.com/UniversityRelations/job/Houston-Texas/Geology-Intern_JR110202) | Houston, Texas |  | 2026-10-20 |  |
 | Scripps Research | [INTERN RESEARCH STUDENT NONPAID - SANNA LAB](https://recruiting2.ultipro.com/SCR1003TSRI/JobBoard/98759e7d-7ede-4c0b-ac7b-2c6293c7b522/OpportunityDetail?opportunityId=d0dae5fa-a3a8-4a63-bb87-2c11e7c61a89) | San Diego, CA, USA |  | 2026-10-20 |  |
-| Ascension | [Cath Lab Tech Intern](https://jobs.ascension.org/us/en/job/2026-445061) | Racine, WI, US |  | 2026-10-20 |  |
 | Etched | [Lab Operations Intern](https://jobs.ashbyhq.com/Etched/7d400861-c124-475f-8cef-73b9fd5199cf) | San Jose |  | 2026-10-20 |  |
 | La Jolla Institute for Immunology | [Immunology Intern](https://jobs.dayforcehcm.com/en-US/lji/CANDIDATEPORTAL/jobs/1583) | 9420 Athena Cir, La Jolla, CA 92037, USA |  | 2026-10-20 | FY2026 H-1B LCAs (13) |
 | UTMB Health | [Student Assistant, Clinical Laboratory Sciences](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2506203&lang=en) | United States-Texas-Galveston |  | 2026-10-20 |  |

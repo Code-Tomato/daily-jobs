@@ -1,11 +1,18 @@
 # Early careers at employers with H-1B filing history: Business, consulting and operations
 
-1,517 open, newest first (by the date the scraper first saw them), updated 2026-12-27. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,521 open, newest first (by the date the scraper first saw them), updated 2026-12-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Equinox | [Front Desk Associate, Anthem Row](https://jobs.smartrecruiters.com/Equinox/744000169047729-front-desk-associate-anthem-row) | Washington, DC, us | $17.95/hour | 2026-12-28 | FY2026 H-1B LCAs (1) |
+| Republic Services | [Associate Account Executive (Houston Area)](https://jobs.republicservices.com/us/en/job/R-190182) | Houston, Texas, United States of America |  | 2026-12-28 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Environmental Solutions Territory Executive I](https://jobs.republicservices.com/us/en/job/R-190153) | St Gabriel, Louisiana, United States of America |  | 2026-12-28 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Environmental Solutions Territory Executive I](https://jobs.republicservices.com/us/en/job/R-190209) | Jenison, Michigan, United States of America |  | 2026-12-28 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Environmental Solutions Territory Executive I](https://jobs.republicservices.com/us/en/job/R-190207) | Elyria, Ohio, United States of America | $63,900 to $87,900 | 2026-12-28 | FY2026 H-1B LCAs (17) |
+| Republic Services | [ES Account Executive I](https://jobs.republicservices.com/us/en/job/R-185036) | San Jose, California, United States of America | $72,600 to $99,900 | 2026-12-28 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Associate Account Manager (Midwest)](https://jobs.republicservices.com/us/en/job/R-190125) | Chicago, Illinois, United States of America | $23.05 to $31.67/hour | 2026-12-28 | FY2026 H-1B LCAs (17) |
 | Texas Children's Hospital | [Orthopedic OR - Service Coordinator](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429597) | Houston, TX, United States |  | 2026-12-25 | FY2026 H-1B LCAs (15) |
 | Texas Children's Hospital | [Front Office Specialist I - TCP Float Pool](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429851) | Houston, TX, United States |  | 2026-12-25 | FY2026 H-1B LCAs (15) |
 | Texas Children's Hospital | [Front Office Specialist I - TCP Float Pool](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429850) | Houston, TX, United States |  | 2026-12-25 | FY2026 H-1B LCAs (15) |
@@ -394,6 +401,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Capture6 | [Associate Engineer](https://capture6.breezy.hr/p/8b41e53ccef2-associate-engineer) | San Francisco Bay Area, CA |  | 2026-12-03 | FY2026 H-1B LCAs (1) |
 | Innovation Charter High School | [Assistant Dean of Discipline](https://innovationhighschool.bamboohr.com/careers/38) | New York, New York, United States | $23 to $27/hour | 2026-12-03 | FY2026 H-1B LCAs (1) |
 | TikTok | [Creator Campaign Project Intern (TikTok LIVE) - 2027 Start](https://lifeattiktok.com/search/7714610241409894709) | Los Angeles, California, United States of America |  | 2026-12-03 | FY2026 H-1B LCAs (409) |
+| Republic Services | [Intern](https://jobs.republicservices.com/us/en/job/R-188731) | Phoenix, Arizona, United States of America |  | 2026-12-02 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Intern](https://jobs.republicservices.com/us/en/job/R-188732) | Phoenix, Arizona, United States of America | $18.90 to $22.55/hour | 2026-12-02 | FY2026 H-1B LCAs (17) |
 | BorgWarner | [Facilities Intern - Corporate Facilities (Year Round)](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Facilities-Intern---Corporate-Facilities--Year-Round-_R2026-4694) | Auburn Hills - Michigan - USA |  | 2026-12-02 | FY2026 H-1B LCAs (3) |
 | Elevance Health | [Utilization Management Representative I](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/ID-MERIDIAN-2888-W-EXCURSION-LN/Utilization-Management-Representative-I_JR211414) | ID-MERIDIAN, 2888 W EXCURSION LN |  | 2026-12-02 | FY2026 H-1B LCAs (233) |
 | Texas Children's Hospital | [Child Life Program & Events Coordinator](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/428685) | Houston, TX, United States |  | 2026-12-02 | FY2026 H-1B LCAs (15) |
@@ -432,8 +441,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Red Wing Shoe Company | [Retail Associate (FT) Bilingual Preferred](https://jobs.smartrecruiters.com/RedWingShoeCompany/744000164561164-retail-associate-ft-bilingual-preferred) | Corona, CA, us |  | 2026-12-02 | FY2026 H-1B LCAs (2) |
 | Red Wing Shoe Company | [Retail Associate (FT)-Bilingual Preferred](https://jobs.smartrecruiters.com/RedWingShoeCompany/744000164562419-retail-associate-ft-bilingual-preferred) | Moreno Valley, CA, us |  | 2026-12-02 | FY2026 H-1B LCAs (2) |
 | Red Wing Shoe Company | [Retail Associate (PT) - Bilingual Preferred](https://jobs.smartrecruiters.com/RedWingShoeCompany/744000164562099-retail-associate-pt-bilingual-preferred) | Upland, CA, us |  | 2026-12-02 | FY2026 H-1B LCAs (2) |
-| Republic Services | [Intern](https://jobs.republicservices.com/us/en/job/R-188732) | Phoenix, Arizona, United States of America |  | 2026-12-02 | FY2026 H-1B LCAs (17) |
-| Republic Services | [Intern](https://jobs.republicservices.com/us/en/job/R-188731) | Phoenix, Arizona, United States of America |  | 2026-12-02 | FY2026 H-1B LCAs (17) |
 | Sphere Entertainment Group, LLC | [Corporate Development - Summer 2027 Graduate Student Associate](https://www.sphereentertainmentco.com/job/5312200007?gh_jid=5312200007) · Summer 2027 | New York City, NY | $28.50/hour | 2026-12-02 | FY2026 H-1B LCAs (1) |
 | Sphere Entertainment Group, LLC | [Strategic Operations & Alliances - Summer 2027 Graduate Student Associate](https://www.sphereentertainmentco.com/job/5312190007?gh_jid=5312190007) · Summer 2027 | New York City, NY | $28.50/hour | 2026-12-02 | FY2026 H-1B LCAs (1) |
 | Sphere Entertainment Group, LLC | [Strategy & Consumer Insights - Summer 2027 Graduate Student Associate](https://www.sphereentertainmentco.com/job/5312195007?gh_jid=5312195007) · Summer 2027 | New York City, NY | $28.50/hour | 2026-12-02 | FY2026 H-1B LCAs (1) |
@@ -517,7 +524,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Accenture | [Sample Coordinator](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/New-York-154-Morgan-Avenue-Song/Sample-Coordinator_14927859) | New York, 154 Morgan Avenue, Song | $21.68 to $40.53/hour | 2026-11-21 | FY2026 H-1B LCAs (1,991) |
 | Ayar Labs | [Receptionist (Part-Time)](https://ayarlabs.com/careers/?gnk=job&gni=8a7885a8a1f5f45301a1fa64570b0b53) | San Jose, CA, United States | $32 to $35/hour | 2026-11-21 | FY2026 H-1B LCAs (18) |
 | Bank of America | [Litigation Operations Support Analyst - Legal Order Operations - Subpoena](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Phoenix/Litigation-Operations-Support-Analyst---Legal-Order-Operations_26041799) | Phoenix |  | 2026-11-21 | FY2026 H-1B LCAs (2) |
-| Coram AI | [GTM Engineer](https://jobs.ashbyhq.com/coram-ai/1f10faa4-cae1-4953-b7e0-531a6acb0ec1) | Sunnyvale |  | 2026-11-21 | FY2026 H-1B LCAs (1) |
 | Equifax | [Sales Rotational Development Associate](https://equifax.wd5.myworkdayjobs.com/External/job/USA---Georgia---Alpharetta---30005/Sales-Rotational-Development-Associate_J00178815-1) · Spring 2027 | USA - Georgia - Alpharetta - 30005 (hybrid) |  | 2026-11-21 | FY2026 H-1B LCAs (200) |
 | Formlabs | [Marketing Events Logistics Intern (Summer 2027)](https://careers.formlabs.com/job/8400561/apply/?gh_jid=8400561) · Summer 2027 | Somerville, MA |  | 2026-11-21 | FY2026 H-1B LCAs (19) |
 | Guidehouse | [Procurement Assistant 2 - Grants](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---Remote-Any-location/Procurement-Assistant-2---Grants_46795-1) | US - Remote (Any location) | $40,000 to $66,000 | 2026-11-21 | FY2026 H-1B LCAs (24) |
@@ -681,9 +687,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [Category Manager Graduate (TikTok Shop - Personal Care & Lifestyle) - 2027 Start (MBA) - 2027 Start (MBA)](https://lifeattiktok.com/search/7706676428134369541) | Los Angeles, California, United States of America |  | 2026-11-11 | FY2026 H-1B LCAs (409) |
 | CrowdStrike | [Analyst I, Falcon Complete (Hybrid, San Antonio)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Analyst-I--Falcon-Complete--Hybrid--San-Antonio-_R30220) | USA - Remote (hybrid) | $85,000 to $120,000 | 2026-11-10 | FY2026 H-1B LCAs (99) |
 | M&T Bank | [Commercial Card Payment Sales Consultant I (Open to Locations w/in the M&T Footprint)](https://mtb.wd5.myworkdayjobs.com/MTB/job/Buffalo-NY/Commercial-Card-Payment-Sales-Consultant-I_R91536) | Buffalo, NY | $71,600 to $119,300 | 2026-11-10 | FY2026 H-1B LCAs (52) |
-| Republic Services | [Associate Account Executive (Houston Area)](https://jobs.republicservices.com/us/en/job/R-188166) | Houston, Texas, United States of America |  | 2026-11-10 | FY2026 H-1B LCAs (17) |
 | Equinox | [Kids Club Associates, Tribeca - Equinox Fitness Clubs](https://jobs.smartrecruiters.com/Equinox/744000160646020-kids-club-associates-tribeca-equinox-fitness-clubs) | New York, NY, us | $17/hour | 2026-11-10 | FY2026 H-1B LCAs (1) |
-| Republic Services | [Associate Account Manager](https://jobs.republicservices.com/us/en/job/R-188227) | Springfield, Illinois, United States of America | $20.35 to $28/hour | 2026-11-10 | FY2026 H-1B LCAs (17) |
 | Symbotic | [Intern- Buyer](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Buyer_R8448) · Summer 2027 | USA Wilmington, MA - HQ | $29 to $37.95/hour | 2026-11-10 | FY2026 H-1B LCAs (63) |
 | Veeva Systems | [Travel Coordinator - Program/Event](https://jobs.lever.co/veeva/398125a9-51ab-43ca-a7ef-f9886f94a93a) | New Jersey - Lyndhurst | $22 to $28/hour | 2026-11-10 | FY2026 H-1B LCAs (62) |
 | Dick's Sporting Goods | [Assistant Inventory Planner - Water Sports and Snow Sports](https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Assistant-Inventory-Planner---Water-Sports-and-Snow-Sports_202642002) | Customer Support Center |  | 2026-11-09 | FY2026 H-1B LCAs (15) |
@@ -752,7 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | University of Pikeville | [WS - Spring Term INTERNSHIP - Pike Co Tourism Welcome Center – Tourism Assistant - FWS](https://upike.bamboohr.com/careers/567) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | University of Pikeville | [WS - Spring Term INTERNSHIP - Appalachian Center For The Arts Stage Management Intern - FWS](https://upike.bamboohr.com/careers/568) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | University of Pikeville | [WS - Spring Term INTERNSHIP - Appalachian Center For The Arts Tech/Design Assistant - FWS](https://upike.bamboohr.com/careers/569) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
-| University of Pikeville | [WS - Spring Term INTERNSHIP – Athletics - Athletic Administration - FWS](https://upike.bamboohr.com/careers/570) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
-| University of Pikeville | [WS - Spring Term INTERNSHIP - IT Help Desk Assistant](https://upike.bamboohr.com/careers/571) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
-| University of Pikeville | [WS - Spring Term INTERNSHIP - FaithLife Appalachia - Marketing Assistant - FWS](https://upike.bamboohr.com/careers/573) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
-| University of Pikeville | [WS - Spring Term INTERNSHIP - Appalachian Pregnancy Care Center (APCC) Administrative Operations Assistant - F](https://upike.bamboohr.com/careers/575) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |

@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: HR, legal and policy
 
-120 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
+120 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Republic Services | [Environmental Compliance Technician I - TSDF](https://jobs.republicservices.com/us/en/job/R-189753) | Beatty, Nevada, United States of America | $19.50 to $26.77/hour | 2026-12-28 | FY2026 H-1B LCAs (17) |
 | SentinelOne | [Legal Intern](https://www.sentinelone.com/jobs/?gh_jid=8236578003) | United States - Remote | $32 to $33/hour | 2026-12-24 | FY2026 H-1B LCAs (4) |
 | Electronic Arts | [Commercial Legal Intern (JD Level) - Summer 2027](https://jobs.ea.com/en_US/careers/JobDetail/Commercial-Legal-Intern-JD-Level-Summer-2027/216931) · Summer 2027 | Los Angeles - Del Rey, United States of America (hybrid) |  | 2026-12-23 | FY2026 H-1B LCAs (129) |
 | TikTok | [Talent Acquisition Intern (Product and Design) - 2027 Start](https://lifeattiktok.com/search/7721973320694024453) | Los Angeles, California, United States of America |  | 2026-12-23 | FY2026 H-1B LCAs (409) |
@@ -91,7 +92,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [NA Regional & Product Policy - Project Intern (Global Monetization Product and Technology) - 2027 Start](https://lifeattiktok.com/search/7701712657465035061) | New York, New York, United States of America |  | 2026-11-02 | FY2026 H-1B LCAs (409) |
 | BorgWarner | [HR Intern](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/HR-Intern_R2026-4332) | Arden - North Carolina - USA |  | 2026-10-30 | FY2026 H-1B LCAs (3) |
 | BorgWarner | [Government Affairs Intern - Year Round](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Government-Affairs-Intern---Year-Round_R2026-4275) | Auburn Hills - Michigan - USA |  | 2026-10-29 | FY2026 H-1B LCAs (3) |
-| Republic Services | [Compliance and Reporting Specialist (California Remote)](https://jobs.republicservices.com/us/en/job/R-187378) | Anaheim, California, United States of America (remote) | $20.35 to $28/hour | 2026-10-29 | FY2026 H-1B LCAs (17) |
 | BorgWarner | [HR Intern - Bilingual (English & Spanish)](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/HR-Intern_R2026-4081) | Auburn Hills - Michigan - USA |  | 2026-10-28 | FY2026 H-1B LCAs (3) |
 | Formlabs | [Legal Intern (Summer 2027)](https://careers.formlabs.com/job/8319490/apply/?gh_jid=8319490) · Summer 2027 | Somerville, MA |  | 2026-10-28 | FY2026 H-1B LCAs (19) |
 | Elevance Health | [Public Policy Intern - Summer 2027](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/DC-WASHINGTON-1001-PENNSYLVANIA-AVE-NW-STE-710/Public-Policy-Intern---Summer-2027_JR202078) · Summer 2027 | DC-WASHINGTON, 1001 PENNSYLVANIA AVE NW, STE 710 | $19.78 to $28.26/hour | 2026-10-27 | FY2026 H-1B LCAs (233) |

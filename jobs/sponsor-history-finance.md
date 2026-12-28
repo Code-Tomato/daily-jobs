@@ -1,11 +1,13 @@
 # Early careers at employers with H-1B filing history: Finance, accounting and banking
 
-442 open, newest first (by the date the scraper first saw them), updated 2026-12-27.
+440 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Republic Services | [Admin/Billing Clerk](https://jobs.republicservices.com/us/en/job/R-190525) | El Mirage, California, United States of America | $19.95 to $27.45/hour | 2026-12-28 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Internal Auditor](https://jobs.republicservices.com/us/en/job/R-190305) | Phoenix, Arizona, United States of America |  | 2026-12-28 | FY2026 H-1B LCAs (17) |
 | Frost Bank | [Wealth Advisors Operations Specialist I](https://careers.frostbank.com/us/en/job/R262561) | Austin, Texas, United States of America |  | 2026-12-24 | FY2026 H-1B LCAs (18) |
 | Rycon Construction | [JR216 Payroll Administrator](https://rycon.bamboohr.com/careers/923) | Pittsburgh, Pennsylvania, United States |  | 2026-12-24 | FY2026 H-1B LCAs (3) |
 | Deloitte | [Tax - Tax Intern - JD - Summer 2027](https://apply.deloitte.com/en_US/careers/JobDetail/Tax-Tax-Intern-JD-Summer-2027/364866) · Summer 2027 | Atlanta, Georgia, United States; Boston, Massachusetts, United States; | $25 to $49/hour | 2026-12-24 | FY2026 H-1B LCAs (8) |
@@ -128,7 +130,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | M&T Bank | [Universal Banker](https://mtb.wd5.myworkdayjobs.com/MTB/job/Lebanon-PA/Universal-Banker_R92331) | Lebanon, PA | $18.68 to $31.14/hour | 2026-11-20 | FY2026 H-1B LCAs (52) |
 | M&T Bank | [Universal Banker](https://mtb.wd5.myworkdayjobs.com/MTB/job/Mechanicsburg-PA/Universal-Banker_R92317-1) | Mechanicsburg, PA | $18.68 to $31.14/hour | 2026-11-20 | FY2026 H-1B LCAs (52) |
 | Nox Group | [PROJECT ACCOUNTANT](https://noxgroup.us/careers/?gh_jid=5486865008) | Austin, Texas, United States |  | 2026-11-20 | FY2026 H-1B LCAs (1) |
-| Republic Services | [Recycling Auditor](https://jobs.republicservices.com/us/en/job/R-188828) | Beacon, New York, United States of America | $18.85 to $25.90/hour | 2026-11-20 | FY2026 H-1B LCAs (17) |
 | Analog Devices | [Design Evaluation Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern_R269550-1) | US, MA, Wilmington | $22 to $41/hour | 2026-11-20 | FY2026 H-1B LCAs (233) |
 | Bank of America | [Market Financial Center Manager - Phoenix West Area](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Phoenix/Market-Financial-Center-Manager---Phoenix-West-Area_26031643-2) | Phoenix |  | 2026-11-20 | FY2026 H-1B LCAs (2) |
 | Bank of America | [Financial Solutions Advisor - Greater DFW Area](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Carrollton/Financial-Solutions-Advisor---Greater-DFW-Area_26036773) | Carrollton |  | 2026-11-20 | FY2026 H-1B LCAs (2) |
@@ -289,7 +290,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Morgan Stanley | [2027 Overnight Financial Services Representative / Alpharetta, GA & Sandy, UT](https://ms.wd5.myworkdayjobs.com/External/job/Alpharetta-Georgia-United-States-of-America/XMLNAME-2027-Overnight-Financial-Services-Representative---Alpharetta--GA---Sandy--UT_JR045992) | Alpharetta, Georgia, United States of America (hybrid) |  | 2026-11-02 | FY2026 H-1B LCAs (1) |
 | M&T Bank | [Universal Banker](https://mtb.wd5.myworkdayjobs.com/MTB/job/Monroe-NJ/Universal-Banker_R91446) | Monroe, NJ | $22.79 to $37.99/hour | 2026-11-02 | FY2026 H-1B LCAs (52) |
 | M&T Bank | [Universal Banker Huntington](https://mtb.wd5.myworkdayjobs.com/MTB/job/Huntington-NY/Universal-Banker-Huntington_R91725) | Huntington, NY | $22.79 to $37.99/hour | 2026-11-02 | FY2026 H-1B LCAs (52) |
-| Republic Services | [Field Billing Coordinator - ES](https://jobs.republicservices.com/us/en/job/R-187733) | Odessa, Texas, United States of America |  | 2026-11-02 | FY2026 H-1B LCAs (17) |
 | TensorWave | [Accounts Payable Specialist](https://jobs.ashbyhq.com/TensorWave/2e5f9587-2235-40ca-ba01-55233c91ef5a) | Las Vegas, Nevada |  | 2026-11-02 | FY2026 H-1B LCAs (2) |
 | Siemens Energy | [Cost Accountant](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Cost-Accountant/306547) | Richland, Mississippi, United States |  | 2026-11-02 | FY2026 H-1B LCAs (88) |
 | M&T Bank | [Universal Banker](https://mtb.wd5.myworkdayjobs.com/MTB/job/Vergennes-VT/Universal-Banker_R91781) | Vergennes, VT | $18.68 to $31.14/hour | 2026-10-30 | FY2026 H-1B LCAs (52) |
@@ -329,7 +329,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Morgan Stanley | [2027 Financial Services Representative (SIE) / Chicago, IL](https://ms.wd5.myworkdayjobs.com/External/job/Chicago-IL-10/XMLNAME-2027-Financial-Services-Representative--SIE----Chicago--IL_JR043194) | Chicago IL 10 (hybrid) | $24.04/hour | 2026-10-20 | FY2026 H-1B LCAs (1) |
 | M&T Bank | [Bilingual Universal Banker (Fluent in Spanish & English)](https://mtb.wd5.myworkdayjobs.com/MTB/job/Worcester-MA/Bilingual-Universal-Banker_R89673) | Worcester, MA | $20.55 to $34.25/hour | 2026-10-20 | FY2026 H-1B LCAs (52) |
 | M&T Bank | [Universal Banker](https://mtb.wd5.myworkdayjobs.com/MTB/job/Westborough-MA/Universal-Banker_R89961) | Westborough, MA | $20.55 to $34.25/hour | 2026-10-20 | FY2026 H-1B LCAs (52) |
-| Republic Services | [Billing Specialist for Hazardous Waste, In-Office Position](https://jobs.republicservices.com/us/en/job/R-184626) | Houston, Texas, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | M&T Bank | [Universal Banker - Float](https://mtb.wd5.myworkdayjobs.com/MTB/job/Manchester-Center-VT/Universal-Banker---Float_R89305) | Manchester Center, VT | $18.68 to $31.14/hour | 2026-10-20 | FY2026 H-1B LCAs (52) |
 | Frost Bank | [Commercial Account Manager - Frost Insurance Agency](https://careers.frostbank.com/us/en/job/R261082) | Austin, Texas, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (18) |
 | Protiviti | [Technology Audit & Advisory Experienced Consultant](https://roberthalf.wd1.myworkdayjobs.com/ProtivitiNA/job/OVERLAND-PARK/Kansas-City-Technology-Audit---Advisory-Experienced-Consultant_JR-261540) | OVERLAND PARK | $64,000 to $95,000 | 2026-10-20 | FY2026 H-1B LCAs (3) |
@@ -402,7 +401,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Danaher | [FP&A Intern](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Brea-California-United-States/FP-A-Intern_R1316429) | Brea, California, United States | $28/hour | 2026-10-20 | FY2026 H-1B LCAs (1) |
 | Danaher | [2027 Summer Tax Intern, Corporate Tax](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Orange-Village-Ohio-United-States/XMLNAME-2027-Summer-Tax-Intern--Corporate-Tax_R1319197) · Summer 2027 | Orange Village, Ohio, United States | $28/hour | 2026-10-20 | FY2026 H-1B LCAs (1) |
 | Point72 | [2028 Point72 Academy Investment Analyst Summer Internship Program - US](https://boards.greenhouse.io/point72/jobs/8876354002?gh_jid=8876354002) · Summer | United States | $120,000 to $140,000 | 2026-10-20 | FY2026 H-1B LCAs (80) |
-| Republic Services | [Financial Analyst Financial Accounting](https://jobs.republicservices.com/us/en/job/R-186665) | Phoenix, Arizona, United States of America (hybrid) |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
 | DV Trading | [Junior Fixed Income Relative Value Trader](https://job-boards.greenhouse.io/dvtrading/jobs/4742897005) | Chicago |  | 2026-10-20 | FY2026 H-1B LCAs (2) |
 | Intuit | [Summer 2027: MBA Strategic Finance Intern, Corporate FP&A](https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-corporate-fp-and-a/27595/101575696896) · Summer 2027 | Mountain View, California | $37 to $57/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
 | Republic Services | [Payroll Compliance Specialist](https://jobs.republicservices.com/us/en/job/R-183325) | Phoenix, Arizona, United States of America (hybrid) |  | 2026-10-20 | FY2026 H-1B LCAs (17) |
