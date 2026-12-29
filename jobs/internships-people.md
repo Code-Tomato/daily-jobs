@@ -1,6 +1,6 @@
 # Internships and co-ops: HR, legal and policy
 
-435 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
+431 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -8,7 +8,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 |---|---|---|---|---|---|
 | Humana | [Human Resources (HR) Internship - Summer 2027](https://careers.humana.com/us/en/job/R-441320) · Summer 2027 | Louisville, Kentucky, United States of America |  | 2026-12-28 | no visa sponsorship |
 | Law Offices of Sabrina Li | [Bilingual Legal Intern (Mandarin)](https://apply.workable.com/j/08045A6FD9) | Santa Ana, California, United States |  | 2026-12-27 |  |
-| Law Offices of Sabrina Li | [Legal Intern](https://apply.workable.com/j/329EB67D5F) | Dallas, Texas, United States |  | 2026-12-27 |  |
 | Our National Conversation | [Human Resources Intern](https://jobs.smartrecruiters.com/OurNationalConversation/744000168922689-human-resources-intern) | Los Angeles, CA, us (remote) |  | 2026-12-25 |  |
 | Eating Disorders Treatment Center, LLC | [Paid Counseling Internship II + Fellowship / Supervision, Mentorship & Career Advancement](https://eatingdisordersabq.bamboohr.com/careers/30) | Albuquerque, New Mexico, United States |  | 2026-12-25 |  |
 | tarte cosmetics | [Summer 2027 Compliance Internship](https://apply.workable.com/j/6B5A5FD04A) · Summer 2027 | New York, New York, United States | $21/hour | 2026-12-25 |  |
@@ -172,7 +171,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SharkNinja | [Spring 2027: Early Talent Access CO-OP (January to June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726471006) · Spring 2027 | Needham, MA, United States | $27 to $33/hour | 2026-11-14 |  |
 | SharkNinja | [Spring 2027: Talent Acceleration Co-op (January to June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726515006) · Spring 2027 | Needham, MA, United States |  | 2026-11-14 |  |
 | TriEdge Investments | [Legal Intern - Winter 2027](https://jobs.ashbyhq.com/triedge-investments/1dc3df72-8d51-4ef6-bc2e-20a7433cc3f5) · Winter 2027 | New York City | $30/hour | 2026-11-14 | FY2026 H-1B LCAs (3) |
-| Center for Strategic and International Studies, Inc. | [Spring Intern, Geopolitics and Foreign Policy Department and Middle East Program](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4503266009) · Spring 2027 | Washington, D.C. | $18.40 to $20.40/hour | 2026-11-13 | FY2026 H-1B LCAs (8) |
 | ERCOT | [Intern - Legal](https://ercot.wd1.myworkdayjobs.com/ercot_careers/job/Austin-TX/Intern---Legal_R2570) | Austin, TX |  | 2026-11-13 |  |
 | Lowe's | [Government Affairs Intern – Undergraduate Internship - Summer 2027](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mooresville-NC-SSC-1999/Government-Affairs-Intern---Undergraduate-Internship---Summer-2027_JR-02677540-1) · Summer 2027 | Mooresville, NC (SSC) 1999 |  | 2026-11-13 |  |
 | PMG | [HR Programs Intern](https://job-boards.greenhouse.io/pmg/jobs/8929431002) | Dallas, TX (hybrid) |  | 2026-11-13 | no visa sponsorship |
@@ -311,9 +309,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Democratic National Committee | [Summer 2027 DNC Civic Engagement and Voter Protection Legal Internship](https://ats.rippling.com/democratic-national-committee/jobs/152213e1-54d9-4b2c-9511-96eb02f38241) · Summer 2027 | Washington, DC |  | 2026-11-04 |  |
 | Democratic National Committee | [Summer 2027 DNC Legal Internship](https://ats.rippling.com/democratic-national-committee/jobs/05aee341-a46e-4a53-8bb0-ee4a45187219) · Summer 2027 | Washington, DC |  | 2026-11-04 |  |
 | Heven AeroTech | [HR & Recruiting Intern](https://job-boards.greenhouse.io/hevenaerotech/jobs/4409940009) | Sterling, Virginia | $19 to $20/hour | 2026-11-04 | no visa sponsorship, US citizens/persons only |
-| ACLU of Northern California | [Summer 2027 Democracy, Speech & Technology Internship](https://job-boards.greenhouse.io/aclunc/jobs/8829550002) · Summer 2027 | San Francisco, CA |  | 2026-11-04 |  |
 | The Lockwood Group, LLC | [HR Intern](https://job-boards.greenhouse.io/lockwood/jobs/5246227007) | Stamford, CT |  | 2026-11-04 |  |
-| ACLU of Northern California | [Summer 2027 Criminal Law & Immigration Project Internship](https://job-boards.greenhouse.io/aclunc/jobs/8822361002) · Summer 2027 | San Francisco, CA |  | 2026-11-04 |  |
 | Think Academy US | [Recruiting Intern](https://job-boards.greenhouse.io/thinkacademyus/jobs/7997492003) | Remote | $24 to $28/hour | 2026-11-04 |  |
 | CEO Lawyer | [Legal Interns Summer 2027](https://ats.rippling.com/ceo-lawyer/jobs/45a4d13f-6e12-4d5c-a457-ac8aa774aecb) · Summer 2027 | MI |  | 2026-11-04 |  |
 | Veeam Software | [Policy Engineering Intern- Summer 2027](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955482101) · Summer 2027 | San Jose, CA, USA | $40 to $50/hour | 2026-11-04 | FY2026 H-1B LCAs (6) |

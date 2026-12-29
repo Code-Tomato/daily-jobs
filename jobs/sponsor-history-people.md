@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: HR, legal and policy
 
-120 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
+119 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -55,7 +55,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Duetti | [2027 Summer Internship - Legal](https://jobs.lever.co/duetti/473392d1-a6ea-4b4a-a72a-65d6f36f2e26) · Summer 2027 | New York, NY | $109,000 to $111,360 | 2026-11-17 | FY2026 H-1B LCAs (2) |
 | Elevance Health | [Legal, Public Affairs and Compliance (LPAC) Intern – Summer 2027](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Legal--Public-Affairs-and-Compliance--LPAC--Intern---Summer-2027-_JR212773) · Summer 2027 | IN-INDIANAPOLIS, 220 VIRGINIA AVE | $20.64 to $38.32/hour | 2026-11-15 | FY2026 H-1B LCAs (233) |
 | TriEdge Investments | [Legal Intern - Winter 2027](https://jobs.ashbyhq.com/triedge-investments/1dc3df72-8d51-4ef6-bc2e-20a7433cc3f5) · Winter 2027 | New York City | $30/hour | 2026-11-14 | FY2026 H-1B LCAs (3) |
-| Center for Strategic and International Studies, Inc. | [Spring Intern, Geopolitics and Foreign Policy Department and Middle East Program](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4503266009) · Spring 2027 | Washington, D.C. | $18.40 to $20.40/hour | 2026-11-13 | FY2026 H-1B LCAs (8) |
 | BorgWarner | [Human Resources Internship (Jan 2027 start)](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Intern-Undergrad-Admin_R2026-4467) | Auburn Hills - Michigan - USA |  | 2026-11-12 | FY2026 H-1B LCAs (3) |
 | Create Music Group | [M&A Legal Intern - Spring 2027](https://ats.rippling.com/createmusicgroup/jobs/afd4db07-0bec-48b2-9b50-661542e5bc54) · Spring 2027 | Remote (United States) |  | 2026-11-12 | FY2026 H-1B LCAs (4) |
 | Revolution Medicines | [Senior Manager, Onboarding and Early Talent Programs](https://www.revmed.com/careers-list/?gh_jid=8200727003) | Redwood City, California, United States (hybrid) | $164,000 to $205,000 | 2026-11-12 | FY2026 H-1B LCAs (31) |

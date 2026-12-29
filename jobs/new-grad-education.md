@@ -1,11 +1,12 @@
 # New grad and entry level: Education
 
-364 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
+362 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Texas Health Resources | [Admissions Specialist – Admitting ER](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013295&lang=en) | Plano |  | 2026-12-29 | FY2026 H-1B LCAs (6) |
 | Texas Children's Hospital | [Diabetes Educator II](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429906) | Houston, TX, United States |  | 2026-12-26 | FY2026 H-1B LCAs (15) |
 | Cedars-Sinai | [Research Grant Specialist I - Heart Institute - Makkar Team](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22901) | Los Angeles, CA, United States |  | 2026-12-25 |  |
 | Ppgny | [Sexuality Educator](https://jobs.lever.co/ppgny/10e86bcc-f56c-446f-8a28-9d5eea3586c6) | Queens, NY |  | 2026-12-25 |  |
@@ -22,11 +23,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | UTRGV | [STUDENT SUCCESS SPECIALIST](https://careers.utrgv.edu/postings/53483) | Edinburg, Texas |  | 2026-12-23 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Yoga](https://ymcaboston.pinpointhq.com/en/postings/e06a3542-8c75-46d3-a63c-997fe70029a6) | Roxbury, MA |  | 2026-12-23 |  |
 | iFixit | [Junior Education Specialist](https://ifixit.breezy.hr/p/fab8be401db7-junior-education-specialist) | San Luis Obispo, CA | $23 to $27/hour | 2026-12-22 |  |
-| Playbook | [HIIT Instructor (Contractor)](https://jobs.lever.co/playbook/4952aa99-898c-47c1-90b1-bcd9f7a144ae) | Houston, TX | $50/hour | 2026-12-22 |  |
+| Playbook | [Bootcamp Instructor (Contractor)](https://jobs.lever.co/playbook/4952aa99-898c-47c1-90b1-bcd9f7a144ae) | Houston, TX | $50/hour | 2026-12-22 |  |
 | Texas Health Resources | [Admissions Specialist I - PRN - Nights](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26010164&lang=en) | Arlington |  | 2026-12-22 | FY2026 H-1B LCAs (6) |
 | UTRGV | [EARLY CHILDHOOD SPECIALIST](https://careers.utrgv.edu/postings/53461) | Edinburg, Texas |  | 2026-12-22 |  |
 | Svetness Personal Training | [Chair Yoga Instructor](https://svetness.bamboohr.com/careers/409) | Pittsburgh, Pennsylvania, United States (Remote) |  | 2026-12-21 |  |
-| Country Manor | [Toddler Teacher - Kids Country - Sign on Bonus!](https://countrymanor.bamboohr.com/careers/107) | Sartell, Minnesota, United States |  | 2026-12-21 |  |
 | Apollo After School | [After School Educator](https://apollo-after-school.breezy.hr/p/c29e396a10d7-after-school-educator) | Washington, DC | $20/hour | 2026-12-19 |  |
 | Apollo After School | [Part Time Substitute Educator](https://apollo-after-school.breezy.hr/p/56108caa2116-part-time-substitute-educator) | Somerville, MA | $20/hour | 2026-12-19 |  |
 | Texas Tech University | [Academic Advisor](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=930396) | Lubbock, Texas, US | $16.39 to $26.25/hour | 2026-12-18 | FY2026 H-1B LCAs (87) |
@@ -296,7 +296,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Think Academy US | [Remote Math Teacher (in Costa Rica）](https://job-boards.greenhouse.io/thinkacademyus/jobs/7701235003) | remote | $10 to $15/hour | 2026-11-04 |  |
 | Rivermont Schools | [Special Education Teacher](https://jobs.ashbyhq.com/Rivermont-Schools/e6f3dbaa-51d2-421a-8ca4-f78ee1e1afcf) | Roanoke, VA (Southeast) |  | 2026-11-04 |  |
 | Svetness Personal Training | [Water Aerobics Instructor - Pittsburgh, PA](https://job-boards.greenhouse.io/svetness/jobs/5106394007) | Pittsburgh, PA |  | 2026-11-04 |  |
-| Rivermont Schools | [Special Education Teacher](https://jobs.ashbyhq.com/Rivermont-Schools/232c5732-01dd-4082-b6c1-aa09cc1731ac) | Roanoke, VA (Southwest) |  | 2026-11-04 |  |
 | Svetness Personal Training | [Water Aerobics Instructor - Raleigh, NC](https://job-boards.greenhouse.io/svetness/jobs/5083837007) | Raleigh, NC |  | 2026-11-04 |  |
 | Tahoe Truckee Unified School District | [Basketball - Junior Varsity Women THS](https://tahoetruckeeusd.teamtailor.com/jobs/7404181-basketball-junior-varsity-women-ths) | Truckee, United States |  | 2026-11-04 |  |
 | Think Academy US | [Full-Time Remote Math Teacher](https://job-boards.greenhouse.io/thinkacademyus/jobs/7668579003) | Remote | $16 to $45/hour | 2026-11-04 |  |
@@ -348,7 +347,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | YMCA of Greater Boston | [Group Exercise Instructor - Cycle](https://ymcaboston.pinpointhq.com/en/postings/eb3202c4-94e3-467d-9820-f46cbdd3e68a) | Charlestown, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor](https://ymcaboston.pinpointhq.com/en/postings/4a629cd1-d56d-4235-83d3-1fccacfc4ca8) | Charlestown, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Strength Classes](https://ymcaboston.pinpointhq.com/en/postings/f8378fcc-cd55-4627-9036-8510862f862f) | Brighton, MA |  | 2026-11-04 |  |
-| YMCA of Greater Boston | [Sports Instructor - Jr. Celtics Coach](https://ymcaboston.pinpointhq.com/en/postings/4555bd69-12d3-4cc4-8dd0-f1aab52aa5c8) | Boston, Massachusetts |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Spin](https://ymcaboston.pinpointhq.com/en/postings/8bf23c56-aaf9-4cad-b0e1-f55bca044b32) | East Boston, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Cycle](https://ymcaboston.pinpointhq.com/en/postings/38f1c2d2-b798-4f40-b924-cf131f592964) | Boston, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Les Mills BodyPump](https://ymcaboston.pinpointhq.com/en/postings/ed042f1f-df32-4923-829e-b2e702095d75) | Boston, MA |  | 2026-11-04 |  |

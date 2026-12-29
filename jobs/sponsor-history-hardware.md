@@ -1,11 +1,14 @@
 # Early careers at employers with H-1B filing history: Hardware, chips and embedded
 
-361 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
+364 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Google | [Data Center Facilities Technician I, Electrical](https://www.google.com/about/careers/applications/jobs/results/106428247314440902) | Henderson, NV, USA | $86,000 to $118,000 | 2026-12-29 | FY2026 H-1B LCAs (8,870) |
+| Kiewit | [Substation Engineer - Kiewit Power Engineering](https://kiewitcareers.kiewit.com/job/Raleigh-Substation-Engineer-Kiewit-Power-Engineering-NC-27601/1426396200/) | Raleigh, NC, US |  | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Siemens | [Electrical Assembler- 2nd Shift](https://jobs.siemens.com/en_US/externaljobs/JobDetail/527139) | Wendell, North Carolina, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (68) |
 | Marketech International Corporation USA | [Warehouse Associate – Semiconductor Projects](https://job-boards.greenhouse.io/marketechinternationalcorporationusa/jobs/4569071009) | Surprise, AZ |  | 2026-12-27 | FY2026 H-1B LCAs (26) |
 | AHRC NYC | [DSP Complex Needs - Brooklyn](https://jobs.smartrecruiters.com/AHRCNYC1/744000168894744-dsp-complex-needs-brooklyn) | Brooklyn, New York, us | $22/hour | 2026-12-25 | FY2026 H-1B LCAs (12) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8998734002) | Asheville, NC 28806 / 35.581282476 / -82.610950259 | $18/hour | 2026-12-24 | FY2026 H-1B LCAs (1) |
@@ -129,9 +132,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Analog Devices | [Digital Design Engineering Intern - Summer 2027](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-TX-Austin-Plaza-on-the-Lake/Digital-Design-Engineering-Intern---Summer-2027_R268548) · Summer 2027 | US, TX, Austin, Plaza on the Lake |  | 2026-11-20 | FY2026 H-1B LCAs (233) |
 | Lightmatter | [Electrical Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473816008?gh_jid=5473816008) · Summer 2027 | Boston, MA | $40 to $45/hour | 2026-11-20 | FY2026 H-1B LCAs (27) |
 | Lightmatter | [Electrical Engineering Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5479814008?gh_jid=5479814008) · Summer 2027 | Mountain View, CA | $43 to $47/hour | 2026-11-20 | FY2026 H-1B LCAs (27) |
+| Lightmatter | [Analog Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008) · Summer 2027 | Mountain View, CA | $53 to $57/hour | 2026-11-20 | FY2026 H-1B LCAs (27) |
 | Lightmatter | [Analog Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008) · Summer 2027 | Boston, MA; Mountain View, CA | $50 to $57/hour | 2026-11-20 | FY2026 H-1B LCAs (27) |
 | Lightmatter | [Analog Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008) · Summer 2027 | Mountain View, CA | $53 to $57/hour | 2026-11-20 | FY2026 H-1B LCAs (27) |
-| Lightmatter | [Analog Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008) · Summer 2027 | Mountain View, CA | $53 to $57/hour | 2026-11-20 | FY2026 H-1B LCAs (27) |
 | Lightmatter | [Chip Architecture Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5468924008?gh_jid=5468924008) · Summer 2027 | Boston, MA; Mountain View, CA | $57 to $67/hour | 2026-11-20 | FY2026 H-1B LCAs (27) |
 | LotusWorks | [Engineering Internship - Quality and Commissioning](https://job-boards.eu.greenhouse.io/lotusworks/jobs/4915077101) | New Albany, Ohio, United States |  | 2026-11-20 | FY2026 H-1B LCAs (2) |
 | BAYADA Home Health Care | [Caregiver / DSP](https://jobs.bayada.com/en/jobs?gh_jid=8949727002) | Hickory, NC 28601 / 35.763055375 / -81.322928947 | $16/hour | 2026-11-19 | FY2026 H-1B LCAs (1) |

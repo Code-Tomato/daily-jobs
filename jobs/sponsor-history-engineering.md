@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: Other engineering
 
-137 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
+136 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Intuitive Surgical | [Reinforcement Learning Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000169163197-reinforcement-learning-engineer-intern) | Sunnyvale, CA, us |  | 2026-12-29 | FY2026 H-1B LCAs (19) |
 | SOCOTEC | [Life Safety – Fire & Life Safety Engineering Intern](https://jobs.smartrecruiters.com/Socotec/744000168909285-life-safety-fire-life-safety-engineering-intern) | Coral Gables, FL, us |  | 2026-12-25 | FY2026 H-1B LCAs (3) |
 | SOCOTEC | [Life Safety – Fire & Life Safety Engineering Intern](https://jobs.smartrecruiters.com/Socotec/744000168909639-life-safety-fire-life-safety-engineering-intern) | Worcester, MA, us |  | 2026-12-25 | FY2026 H-1B LCAs (3) |
 | Kiewit | [Commissioning Engineer 1](https://kiewitcareers.kiewit.com/job/Houston-Commissioning-Engineer-1-TX-77001/1460847400/) | Houston, TX, US |  | 2026-12-23 | FY2026 H-1B LCAs (17) |
@@ -30,7 +31,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Diamond Foundry | [Engineering Intern](https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85) | Bay Area, California |  | 2026-12-03 | FY2026 H-1B LCAs (9) |
 | Northwestern Memorial Healthcare | [Power Plant Stationary Engineer Full Time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164907789-power-plant-stationary-engineer-full-time-days) | Palos Heights, IL, us |  | 2026-12-03 | FY2026 H-1B LCAs (69) |
 | Northwestern Memorial Healthcare | [Power Plant Stationary Engineer Full Time Evenings](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164899717-power-plant-stationary-engineer-full-time-evenings) | Palos Heights, IL, us |  | 2026-12-03 | FY2026 H-1B LCAs (69) |
-| Diamond Foundry | [Engineering Intern](https://jobs.lever.co/diamondfoundry/b1099358-52d2-42e6-b49b-b55f84a1cf8a) | Bay Area, California |  | 2026-12-03 | FY2026 H-1B LCAs (9) |
 | Eight Sleep | [New Grad - Engineering (internship)](https://jobs.ashbyhq.com/eightsleep/3291df7a-cf2b-45f4-af52-34f00065255a) | New York City |  | 2026-11-26 | FY2026 H-1B LCAs (3) |
 | Eight Sleep | [New Grad - Engineering (full-time)](https://jobs.ashbyhq.com/eightsleep/1ea47d9f-b325-4fbb-a59e-f13646ad092c) | New York City |  | 2026-11-26 | FY2026 H-1B LCAs (3) |
 | Broadcom | [R&D Engineer IC Design 3](https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-CA-Irvine-Alton-Parkway-Bldg-2/R-D-Engineer-IC-Design-3_R027936) | USA-CA Irvine Alton Parkway Bldg 2 | $91,100 to $146,000 | 2026-11-25 | FY2026 H-1B LCAs (94) |
@@ -40,7 +40,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Broadcom | [PIC Characterization Engineer](https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-CA-San-Jose-Innovation-Drive/PIC-Characterization-Engineer_R027904) | USA-CA San Jose Innovation Drive | $121,900 to $195,000 | 2026-11-24 | FY2026 H-1B LCAs (94) |
 | Symbotic | [Site Engineer](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmer-TX/Site-Engineer_R8544) | USA Wilmer, TX | $69,000 to $101,200 | 2026-11-20 | FY2026 H-1B LCAs (63) |
 | Analog Devices | [Process Sustaining Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Alpha/Process-Sustaining-Engineering-Intern_R269554-1) | US, MA, Chelmsford, Alpha | $22 to $41/hour | 2026-11-20 | FY2026 H-1B LCAs (233) |
-| Axogen | [Intern, New Product Development (R&D)](https://www.axogeninc.com/about-axogen/careers/?gh_jid=8853157002) · Spring 2027 | Tampa, Florida, United States | $18 to $20/hour | 2026-11-19 | FY2026 H-1B LCAs (1) |
 | Deeplocal | [Engineering Intern - Summer 2027](https://job-boards.greenhouse.io/deeplocal/jobs/8395842) · Summer 2027 | Pittsburgh | $25 to $33/hour | 2026-11-18 | FY2026 H-1B LCAs (1) |
 | Northwestern Memorial Healthcare | [Power Plant Stationary Engineer Full Time Nights](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000162125839-power-plant-stationary-engineer-full-time-nights) | Palos Heights, IL, us |  | 2026-11-18 | FY2026 H-1B LCAs (69) |
 | Northwestern Memorial Healthcare | [Power Plant Stationary Engineer Full Time Evenings](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000162124918-power-plant-stationary-engineer-full-time-evenings) | Palos Heights, IL, us |  | 2026-11-18 | FY2026 H-1B LCAs (69) |
@@ -56,8 +55,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SunEnergy1 | [Junior Commissioning & SCADA Engineer](https://sunenergy1.breezy.hr/p/2889249faa84-junior-commissioning-scada-engineer) | Charlotte, NC |  | 2026-11-11 | FY2026 H-1B LCAs (1) |
 | Ampeers | [Summer 2027 Engineering Internship](https://jobs.ashbyhq.com/ampeers/65e8f3b8-85f7-4252-8563-a579bc12dc6d) · Summer 2027 | Houston |  | 2026-11-11 | FY2026 H-1B LCAs (1) |
 | City and County of San Francisco | [San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5380 Engineering Intern (L](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016732506-san-francisco-municipal-transportation-agency-student-intern-program-summer-2027-5380-engineering-intern-level-1-) · Summer 2027 | San Francisco, CA, us | $37.95/hour | 2026-11-10 | FY2026 H-1B LCAs (7) |
-| Simpson Gumpertz & Heger | [Technical Intern, Fire Protection Engineering Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8863492002?gh_jid=8863492002) · Summer 2027 | Waltham, Massachusetts, United States | $30.25 to $38.25/hour | 2026-11-09 | FY2026 H-1B LCAs (17) |
 | Simpson Gumpertz & Heger | [Technical Intern, Fire Protection Engineering Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8864358002?gh_jid=8864358002) · Summer 2027 | New York, New York, United States | $30.25 to $38.25/hour | 2026-11-09 | FY2026 H-1B LCAs (17) |
+| Simpson Gumpertz & Heger | [Technical Intern, Fire Protection Engineering Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8863492002?gh_jid=8863492002) · Summer 2027 | Waltham, Massachusetts, United States | $30.25 to $38.25/hour | 2026-11-09 | FY2026 H-1B LCAs (17) |
 | Simpson Gumpertz & Heger | [Entry-level Engineer, Fire Protection](https://www.sgh.com/careers/job-openings/view-job/8700637002?gh_jid=8700637002) | Los Angeles, California, United States |  | 2026-11-09 | FY2026 H-1B LCAs (17) |
 | City and County of San Francisco | [San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Engineering Intern (L](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016714546-san-francisco-municipal-transportation-agency-student-intern-program-summer-2027-5381-engineering-intern-level-2-) · Summer 2027 | San Francisco, CA, us | $40.77/hour | 2026-11-07 | FY2026 H-1B LCAs (7) |
 | Two95 International Inc. | [Technical Support Engineer at Provo Utah](https://apply.workable.com/j/AF28D2A839) | Provo, Utah, United States |  | 2026-11-07 | FY2026 H-1B LCAs (4) |
@@ -110,6 +109,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Wolfspeed | [Diffusion Engineering Intern](https://cree.wd108.myworkdayjobs.com/EXT/job/Marcy-New-York/Diffusion-Engineering-Intern_26-952) | Marcy, New York | $16.35 to $49.95/hour | 2026-10-22 | FY2026 H-1B LCAs (35) |
 | Wolfspeed | [Metrology Engineering Intern](https://cree.wd108.myworkdayjobs.com/EXT/job/Marcy-New-York/Metrology-Engineering-Intern_26-950) | Marcy, New York | $16.35 to $49.95/hour | 2026-10-21 | FY2026 H-1B LCAs (35) |
 | Hyannis Port Research | [Applications Engineering Intern - Summer 2027](https://job-boards.greenhouse.io/hyannisportresearch/jobs/8016173003) · Summer 2027 | Needham, MA | $40/hour | 2026-10-21 | FY2026 H-1B LCAs (2) |
+| LangChain | [Deployed Engineer (Early Career- SF)](https://jobs.ashbyhq.com/langchain/0f35c8e1-9318-411d-929b-04c60e6d8522) | San Francisco, CA |  | 2026-10-20 | FY2026 H-1B LCAs (21) |
 | HF Sinclair | [Intern Engineering](https://careers.hfsinclair.com/job/Petrolia-Intern-Engineering-PA-16050/1433813500/) | Petrolia, PA, US |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
 | Lam Research | [Field Service Engineer - Early Career Opportunity](https://careers.lamresearch.com/careers/job/1099554765641) | Austin, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (278) |
 | Samsung Semiconductor | [AMHS Engineer](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/1530-FM-973-Taylor-TX-USA/AMHS-Entry-level-Engineer_R120379) | 1530 FM 973 Taylor, TX, USA | $76,000 to $95,000 | 2026-10-20 | FY2026 H-1B LCAs (151) |
@@ -128,7 +128,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Danaher | [Continuous Improvement Engineering Intern summer 2027](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Logan-Utah-United-States/Continues-Improvement-Engineering-Intern-summer-2027_R1317746) · Summer 2027 | Logan, Utah, United States | $25/hour | 2026-10-20 | FY2026 H-1B LCAs (1) |
 | Danaher | [VAVE (Value Analysis/Value Engineering) Program Intern](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Coralville-Iowa-United-States/VAVE--Value-Analysis-Value-Engineering--Program-Intern_R1317058) | Coralville, Iowa, United States | $28/hour | 2026-10-20 | FY2026 H-1B LCAs (1) |
 | Danaher | [VAVE (Value Analysis/Value Engineering) Program Intern](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Fargo-North-Dakota-United-States/VAVE--Value-Analysis-Value-Engineering--Program-Intern_R1317056) | Fargo, North Dakota, United States | $28/hour | 2026-10-20 | FY2026 H-1B LCAs (1) |
-| LangChain | [Deployed Engineer (Early Career- SF)](https://jobs.ashbyhq.com/langchain/0f35c8e1-9318-411d-929b-04c60e6d8522) | San Francisco, CA |  | 2026-10-20 | FY2026 H-1B LCAs (21) |
 | Qualcomm | [Modular Engineering Internship – Summer 2027](https://careers.qualcomm.com/careers/job/446721246663) · Summer 2027 | Los Altos, CA, US | $17 to $98/hour | 2026-10-20 | FY2026 H-1B LCAs (45) |
 | Lam Research | [Field Service Engineer 1](https://careers.lamresearch.com/careers/job/1099556261879) | NM,US |  | 2026-10-20 | FY2026 H-1B LCAs (278) |
 | Bedrock Robotics | [2027 Internship Simulation Engineer, Neural Rendering](https://jobs.ashbyhq.com/bedrock-robotics/77759050-75f5-45ed-a3a8-35b665daaadc) | San Francisco, CA |  | 2026-10-20 | FY2026 H-1B LCAs (3) |

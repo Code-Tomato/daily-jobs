@@ -1,11 +1,14 @@
 # Early careers at employers with H-1B filing history: Science and research
 
-323 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
+325 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Natera | [Molecular Technologist I](https://job-boards.greenhouse.io/natera/jobs/6290480004) | Austin, TX |  | 2026-12-29 | FY2026 H-1B LCAs (71) |
+| Northwestern Memorial Healthcare | [Clinical Lab Assistant-Inpatient Huntley Part-time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169175759-clinical-lab-assistant-inpatient-huntley-part-time-days) | Huntley, IL, us |  | 2026-12-29 | FY2026 H-1B LCAs (69) |
+| SOCOTEC | [Laboratory Technician Co-Op/Internship](https://jobs.smartrecruiters.com/Socotec/744000169171119-laboratory-technician-co-op-internship) | Hamptonburgh, NY, us |  | 2026-12-29 | FY2026 H-1B LCAs (3) |
 | AbbVie | [Scientist I/II](https://jobs.smartrecruiters.com/AbbVie/3743990017613886-scientist-i-ii) | South San Francisco, CA, us |  | 2026-12-24 | FY2026 H-1B LCAs (178) |
 | Alamar Biosciences | [Assistant Scientist - Content Development](https://job-boards.greenhouse.io/alamarbiosciences/jobs/6304501004) | Fremont, California |  | 2026-12-23 | FY2026 H-1B LCAs (9) |
 | Alamar Biosciences | [Associate Scientist I, Product Development (Contract)](https://job-boards.greenhouse.io/alamarbiosciences/jobs/6304764004) | Fremont, California | $45 to $50/hour | 2026-12-23 | FY2026 H-1B LCAs (9) |
@@ -23,7 +26,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Baylor Scott & White Health | [Lab Tech II](https://jobs.bswhealth.com/us/en/job/26022684) | Irving, Texas, United States |  | 2026-12-19 | FY2026 H-1B LCAs (13) |
 | LOTTE BIOLOGICS USA, LLC | [Associate Scientist Microbiology, QC Client Services](https://job-boards.greenhouse.io/lottebiologicsusallc/jobs/5511404008) | Syracuse, NY | $28.85 to $42.31/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | LOTTE BIOLOGICS USA, LLC | [Associate Scientist, Microbiology, QC Client Services](https://job-boards.greenhouse.io/lottebiologicsusallc/jobs/5511366008) | Syracuse, NY | $28.85 to $42.31/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
-| Natera | [Clinical Lab Associate I](https://job-boards.greenhouse.io/natera/jobs/6284219004) | San Carlos, CA | $28.80 to $32/hour | 2026-12-19 | FY2026 H-1B LCAs (71) |
 | Baylor College of Medicine | [Research Technician I - Part -Time](https://jobs.bcm.edu/job/Houston-Research-Technician-I-Part-Time-TX-77001/1460138100/) | Houston, TX | $15 to $18/hour | 2026-12-19 | FY2026 H-1B LCAs (130) |
 | Christus Health | [Clinical Laboratory Scientist I - Lab AdminGeneral](https://careers.christushealth.org/opportunity/clinical-laboratory-scientist-i-lab-admingeneral-412789) | Jasper, TX, US |  | 2026-12-18 | FY2026 H-1B LCAs (40) |
 | Intuitive Surgical | [Medical Device Biological Safety, Sterilization and Reprocessing Intern](https://jobs.smartrecruiters.com/Intuitive/744000167741019-medical-device-biological-safety-sterilization-and-reprocessing-intern) | Sunnyvale, CA, us |  | 2026-12-18 | FY2026 H-1B LCAs (19) |

@@ -1,11 +1,13 @@
 # Early careers at employers with H-1B filing history: Product, program and project management
 
-131 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
+132 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Trace3 | [Program Management Intern](https://job-boards.greenhouse.io/trace3/jobs/8517788?gh_jid=8517788) | Colorado Springs, CO | $17 to $21/hour | 2026-12-29 | FY2026 H-1B LCAs (1) |
+| TikTok | [Operational Deployment Program Manager Graduate (Trust And Safety) - 2027 Start](https://lifeattiktok.com/search/7724453229922224389) | San Jose, California, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (409) |
 | Avery Dennison | [Associate Product Manager, Media Solutions](https://jobs.smartrecruiters.com/AveryDennison/744000168625859-associate-product-manager-media-solutions) | Little Rock, AR, us | $82,275 | 2026-12-23 | FY2026 H-1B LCAs (16) |
 | Frost Bank | [IT and Digital Product Owner II - Level 1](https://careers.frostbank.com/us/en/job/R262361) | San Antonio, Texas, United States of America |  | 2026-12-23 | FY2026 H-1B LCAs (18) |
 | Hunter Douglas | [Product Manager I](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8242095003?gh_jid=8242095003) | Broomfield, CO, United States |  | 2026-12-23 | FY2026 H-1B LCAs (7) |
@@ -21,7 +23,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Filevine | [Associate Product Manager - LOIS](https://jobs.lever.co/filevine/ed65234c-4916-4adc-9c31-a41df8022e88) | Salt Lake City, Utah | $140,000 to $155,000 | 2026-12-18 | FY2026 H-1B LCAs (2) |
 | Siemens Energy | [Product Management Intern - Summer 2027](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Product-Management-Intern-Summer-2027/309497) · Summer 2027 | Orlando, Florida, United States |  | 2026-12-17 | FY2026 H-1B LCAs (88) |
 | Google | [Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Comp](https://www.google.com/about/careers/applications/jobs/results/132824583739712198) | Moncks Corner, SC, USA | $116,000 to $165,000 | 2026-12-16 | FY2026 H-1B LCAs (8,870) |
-| Shield AI | [Senior Program Manager, Intern Experience](https://jobs.ashbyhq.com/shield/af061c1a-f291-4540-be30-2df5adc22cc5) | Seattle, WA, US |  | 2026-12-16 | defense-linked, FY2026 H-1B LCAs (2) |
 | Google | [Technical Program Manager I, Data Center, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/93211091051389638) | Atlanta, GA, USA | $116,000 to $165,000 | 2026-12-15 | FY2026 H-1B LCAs (8,870) |
 | Siemens Energy | [Project Management Organization Intern- Summer 2027](https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Project-Management-Organization-Intern-Summer-2027/309265) · Summer 2027 | Orlando, Florida, United States |  | 2026-12-15 | FY2026 H-1B LCAs (88) |
 | Pinterest | [Product Manager Intern 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | San Francisco, CA, US |  | 2026-12-12 | FY2026 H-1B LCAs (266) |

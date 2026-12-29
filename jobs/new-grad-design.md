@@ -1,11 +1,12 @@
 # New grad and entry level: Design and creative
 
-183 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
+182 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| TEGNA Inc. | [Producer](https://boards.greenhouse.io/tegnainc/jobs/5335419007?gh_jid=5335419007) | KIII-TV Corpus Christi |  | 2026-12-29 |  |
 | Vesta Home | [Junior Interior Designer](https://apply.workable.com/j/385050E2C0) | San Francisco, California, United States | $70,000 | 2026-12-27 |  |
 | iGaming Idol | [Junior Conference Producer](https://igamingidol.bamboohr.com/careers/108) | Remote |  | 2026-12-23 |  |
 | LPA, Inc. | [Entry Level Architecture Designer](https://jobs.ashbyhq.com/lpadesignstudios/2f62f49d-ee73-4762-9035-8187f11e39a0) | San Jose, CA |  | 2026-12-23 |  |
@@ -15,7 +16,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Christ Fellowship | [Jr. Producer](https://job-boards.greenhouse.io/christfellowship/jobs/8986619002) | Palm Beach Gardens, FL |  | 2026-12-22 |  |
 | Konrad | [UI/UX Designer](https://www.konrad.com/careers/job/8240188003?gh_jid=8240188003) | New York | $80,000 to $100,000 | 2026-12-22 |  |
 | Compass Health Center | [Graphic Designer](https://job-boards.greenhouse.io/compasshealthcenter/jobs/4547921003) | Chicago, Illinois, United States | $65,000 to $75,000 | 2026-12-22 |  |
-| Clera | [Founding Product Designer](https://jobs.ashbyhq.com/Clera/03def4aa-9b6e-4705-9d32-2d496e34e4c2) | San Francisco | $150,000 to $250,000 | 2026-12-21 | visa sponsorship possible |
 | OHM Advisors | [Plumbing Designer](https://apply.workable.com/j/0B3BB93685) | St. Petersburg, Florida, United States |  | 2026-12-21 |  |
 | 5WPR | [Junior Graphic Designer](https://job-boards.greenhouse.io/5wpr/jobs/5514972008) | Tampa, FL | $55,000 to $60,000 | 2026-12-19 |  |
 | Farmers District 40 | [Agent in Training](https://jobs.ashbyhq.com/farmersd40/5a90fdd0-5cbc-4ebf-9e2a-cb18db6c8eda) | Ben Smith Agency - Culver City |  | 2026-12-19 |  |
@@ -25,7 +25,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | 5WPR | [Junior Graphic Designer](https://job-boards.greenhouse.io/5wpr/jobs/5513901008) | Miami, FL | $55,000 to $60,000 | 2026-12-18 |  |
 | Novetus Engineering | [Junior Piping Designer & Modeler](https://novetus.bamboohr.com/careers/76) | Houston, Texas, United States |  | 2026-12-18 |  |
 | Chapter 2 | [Junior Designer - Newcastle](https://chapter2.teamtailor.com/jobs/8782718-junior-designer-newcastle) |  |  | 2026-12-18 |  |
-| Smithsonian Institution | [Visual Information Specialist, (IS-1084-07)](https://trustcareers.si.edu/en/postings/a99c549a-11b2-40d2-b543-258ba6107b32) | Washington, DC |  | 2026-12-18 | FY2026 H-1B LCAs (3) |
 | Cricut | [UX Designer](https://jobs.smartrecruiters.com/Cricut/744000167502939-ux-designer) | South Jordan, UT, us (remote) |  | 2026-12-17 | FY2026 H-1B LCAs (23) |
 | Crunchyroll, LLC | [Junior Graphic Designer, Crunchyroll Ecommerce](https://boards.greenhouse.io/crunchyroll/jobs/8487430?gh_jid=8487430) | Los Angeles, California, United States (hybrid) | $64,720 to $80,000 | 2026-12-17 | FY2026 H-1B LCAs (31) |
 | SOSi | [UI/UX Designer](https://jobs.smartrecruiters.com/SOSi1/3743990017496656-ui-ux-designer) | Chantilly, VA, us |  | 2026-12-17 |  |

@@ -1,11 +1,13 @@
 # Internships and co-ops: Product, program and project management
 
-216 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
+217 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Cologix | [Summer Internship - IT Project Management / Analyst](https://jobs.lever.co/cologix/c94dd807-4b22-47bc-af89-5c1403ff4fb5) · Summer | Denver, CO |  | 2026-12-29 | no visa sponsorship |
+| Trace3 | [Program Management Intern](https://job-boards.greenhouse.io/trace3/jobs/8517788?gh_jid=8517788) | Colorado Springs, CO | $17 to $21/hour | 2026-12-29 | FY2026 H-1B LCAs (1) |
 | City of New York | [Project Management Graduate Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624211-project-management-graduate-intern) | New York, NY, us |  | 2026-12-25 |  |
 | DTCC | [Product Management Intern [2027 Internship Program]](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214410) · Spring 2028 | Jersey City, NJ, United States (hybrid) |  | 2026-12-25 | no visa sponsorship |
 | Aircapture | [Technical Program Management Intern](https://job-boards.greenhouse.io/aircapture/jobs/4737862006) | Berkeley, CA | $25/hour | 2026-12-22 |  |
@@ -29,7 +31,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Oscar Health | [Technical Product Manager Intern](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | New York, New York, United States | $55/hour | 2026-12-16 |  |
 | T-Mobile | [Summer 2027 Project Manager, Development Internship](https://careers.t-mobile.com/summer-2027-project-manager-development-internship/job/C2122D94E0C813D79363EF197F658033) · Summer 2027 | Norton, MA, US | $27 to $50/hour | 2026-12-16 |  |
 | Smartsheet (University) | [Product Management Internship - vsActual Team](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) | Bellevue | $40 to $45/hour | 2026-12-16 |  |
-| Shield AI | [Senior Program Manager, Intern Experience](https://jobs.ashbyhq.com/shield/af061c1a-f291-4540-be30-2df5adc22cc5) | Seattle, WA, US |  | 2026-12-16 | defense-linked, FY2026 H-1B LCAs (2) |
 | Astera Labs Early Career - North America 2027 | [Workplace Strategy & Project Management Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732446005) | San Jose, CA | $38 to $46/hour | 2026-12-16 |  |
 | ParetoHealth | [Product Manager Summer Intern](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006) · Summer 2027 | Philadelphia, Pennsylvania, United States |  | 2026-12-16 | no visa sponsorship |
 | Astera Labs Early Career - North America 2027 | [Platform Solutions Product Management Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731590005) | Cary, NC | $35 to $55/hour | 2026-12-16 |  |

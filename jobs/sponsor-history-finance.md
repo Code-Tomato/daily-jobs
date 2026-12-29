@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: Finance, accounting and banking
 
-440 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
+440 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Baylor Scott & White Health | [Finance Intern](https://jobs.bswhealth.com/us/en/job/26022035) | Plano, Texas, United States |  | 2026-12-29 | FY2026 H-1B LCAs (13) |
 | Republic Services | [Admin/Billing Clerk](https://jobs.republicservices.com/us/en/job/R-190525) | El Mirage, California, United States of America | $19.95 to $27.45/hour | 2026-12-28 | FY2026 H-1B LCAs (17) |
 | Republic Services | [Internal Auditor](https://jobs.republicservices.com/us/en/job/R-190305) | Phoenix, Arizona, United States of America |  | 2026-12-28 | FY2026 H-1B LCAs (17) |
 | Frost Bank | [Wealth Advisors Operations Specialist I](https://careers.frostbank.com/us/en/job/R262561) | Austin, Texas, United States of America |  | 2026-12-24 | FY2026 H-1B LCAs (18) |
@@ -267,7 +268,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Ownwell | [Insurance Agent](https://job-boards.greenhouse.io/ownwell/jobs/4605270006) | Austin, TX |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Bertram Capital Management | [Investment Team Associate - Industrials (2026)](https://job-boards.greenhouse.io/bertramcapitalmanagement/jobs/7903404002) | Bay Area | $220,000 to $250,000 | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Filevine | [Collections Specialist](https://jobs.lever.co/filevine/f05ee7f9-50ef-43c6-b597-64a42b01ad44) | Salt Lake City, Utah |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
-| AQ Technology Partners | [Investment Banking Analyst](https://job-boards.greenhouse.io/aqtechnologypartners/jobs/4006683005) | Redwood City, CA |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Bertram Capital Management | [Investment Team Associate (2027)](https://job-boards.greenhouse.io/bertramcapitalmanagement/jobs/4923288002) | Bay Area | $220,000 to $250,000 | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Collabera | ["Accounting clerk"](https://jobs.smartrecruiters.com/Collabera2/743999656516875--quot-accounting-clerk-quot-) | Providence, RI, us |  | 2026-11-04 | FY2026 H-1B LCAs (136) |
 | Collabera | [Billing Clerk](https://jobs.smartrecruiters.com/Collabera2/108852841-billing-clerk) | Phoenix, AZ, us |  | 2026-11-04 | FY2026 H-1B LCAs (136) |
@@ -408,8 +408,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Coinbase | [Tax Information Reporting Intern](https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241) · Summer 2027 | Hybrid - New York, NY | $40/hour | 2026-10-20 | FY2026 H-1B LCAs (136) |
 | Intuit | [Summer 2027: MBA Strategic Finance Intern, Consumer Group](https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-consumer-group/27595/101319962560) · Summer 2027 | Mountain View, California | $37 to $57/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
 | Point72 | [2027 Summer Internship - Investment Services](https://boards.greenhouse.io/point72/jobs/8811167002?gh_jid=8811167002) · Summer 2027 | New York, New York, United States, Stamford, Connecticut, United State | $90,000 | 2026-10-20 | FY2026 H-1B LCAs (80) |
-| The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005) · Summer 2027 | New York, New York, United States | $1,850/week | 2026-10-20 | FY2026 H-1B LCAs (18) |
 | The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735518005) · Summer 2027 | Washington, District of Columbia, United States | $1,850/week | 2026-10-20 | FY2026 H-1B LCAs (18) |
+| The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005) · Summer 2027 | New York, New York, United States | $1,850/week | 2026-10-20 | FY2026 H-1B LCAs (18) |
 | The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735792005) · Summer 2027 | Washington, District of Columbia, United States | $1,850/week | 2026-10-20 | FY2026 H-1B LCAs (18) |
 | Base Power | [Accounting Intern](https://jobs.ashbyhq.com/base-power/1b275bc7-7ea3-49f2-a41a-209431458d36) | Austin, TX |  | 2026-10-20 | FY2026 H-1B LCAs (12) |
 | Base Power | [Finance & Business Operations, MBA Intern](https://jobs.ashbyhq.com/base-power/35b85c17-d6bc-4645-83f0-782049febce7) | Austin, TX |  | 2026-10-20 | FY2026 H-1B LCAs (12) |

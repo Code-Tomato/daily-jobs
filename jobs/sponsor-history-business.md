@@ -1,11 +1,33 @@
 # Early careers at employers with H-1B filing history: Business, consulting and operations
 
-1,521 open, newest first (by the date the scraper first saw them), updated 2026-12-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,530 open, newest first (by the date the scraper first saw them), updated 2026-12-29. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Embedding VC | [Business Development-GTM](https://jobs.ashbyhq.com/embedding-vc/db6d5721-127c-4d19-9292-02b29e9f5d24) | Palo Alto, CA |  | 2026-12-29 | FY2026 H-1B LCAs (1) |
+| Baylor Scott & White Health | [Office Coordinator 2 - Women's Imaging Center](https://jobs.bswhealth.com/us/en/job/26022768) | Irving, Texas, United States |  | 2026-12-29 | FY2026 H-1B LCAs (13) |
+| Baylor Scott & White Health | [Supply Chain Services Tech II](https://jobs.bswhealth.com/us/en/job/26022967) | Waco, Texas, United States |  | 2026-12-29 | FY2026 H-1B LCAs (13) |
+| Burns Engineering, Inc. | [Chemical Design Associate](https://www.burns-group.com/careers/current-openings/?gh_jid=4570080009) | Rock Island, Illinois, United States |  | 2026-12-29 | FY2026 H-1B LCAs (3) |
+| Eight Sleep | [Business Operations Associate (NY or SF)](https://jobs.ashbyhq.com/eightsleep/2f5a8b12-155a-4208-9787-051782b8c79c) | New York City |  | 2026-12-29 | FY2026 H-1B LCAs (3) |
+| Equinox | [Spa Desk Associates, Brickell (located in Four Seasons Miami)](https://jobs.smartrecruiters.com/Equinox/744000169143249-spa-desk-associates-brickell-located-in-four-seasons-miami-) | Miami, FL, us |  | 2026-12-29 | FY2026 H-1B LCAs (1) |
+| Equinox | [Spa Desk Associate, E 63rd Street](https://jobs.smartrecruiters.com/Equinox/744000169141509-spa-desk-associate-e-63rd-street) | New York, NY, us | $17/hour | 2026-12-29 | FY2026 H-1B LCAs (1) |
+| Equinox | [Front Desk Associates, Soho](https://jobs.smartrecruiters.com/Equinox/744000169135404-front-desk-associates-soho) | New York, NY, us |  | 2026-12-29 | FY2026 H-1B LCAs (1) |
+| Flow Engineering | [Founding Recruiting Coordinator](https://jobs.ashbyhq.com/flowengineering/d8fe58c5-25c7-40df-8971-c6f4553d771f) | San Francisco |  | 2026-12-29 | FY2026 H-1B LCAs (1) |
+| Loenbro | [Administrative Assistant](https://job-boards.greenhouse.io/loenbro/jobs/4570020009) | Great Falls, MT |  | 2026-12-29 | FY2026 H-1B LCAs (4) |
+| Navy Federal Credit Union | [Intern - Year Round (Facilities Management)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/35306) | Pensacola, FL, United States |  | 2026-12-29 | FY2026 H-1B LCAs (120) |
+| Northwestern Memorial Healthcare | [Administrative Tech CDH Resource Team Part-time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169131154-administrative-tech-cdh-resource-team-part-time-days) | Winfield, IL, us |  | 2026-12-29 | FY2026 H-1B LCAs (69) |
+| Red Wing Shoe Company | [Retail Associate (FT) Bilingual Preferred](https://jobs.smartrecruiters.com/RedWingShoeCompany/744000169161979-retail-associate-ft-bilingual-preferred) | Corona, CA, us |  | 2026-12-29 | FY2026 H-1B LCAs (2) |
+| Red Wing Shoe Company | [Retail Associate (PT) - Bilingual Preferred](https://jobs.smartrecruiters.com/RedWingShoeCompany/744000169161379-retail-associate-pt-bilingual-preferred) | Upland, CA, us |  | 2026-12-29 | FY2026 H-1B LCAs (2) |
+| Red Wing Shoe Company | [Retail Associate (FT)-Bilingual Preferred](https://jobs.smartrecruiters.com/RedWingShoeCompany/744000169161269-retail-associate-ft-bilingual-preferred) | Moreno Valley, CA, us |  | 2026-12-29 | FY2026 H-1B LCAs (2) |
+| Texas Children's Hospital | [Technical Support Analyst I](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/428030) | Houston, TX, United States |  | 2026-12-29 | FY2026 H-1B LCAs (15) |
+| Transition Management Corporation | [Corporate Receptionist](https://job-boards.greenhouse.io/transitionmanagementcorporation/jobs/4477408009) | 55 Hudson Yards, New York, NY 10001 | $30 to $32/hour | 2026-12-29 | FY2026 H-1B LCAs (1) |
+| Chef Robotics | [Robotic Operations Engineer](https://jobs.gem.com/chef-robotics/am9icG9zdDpMDCihE7nfOeKA-TZPjRCW) | San Francisco, California |  | 2026-12-29 | FY2026 H-1B LCAs (8) |
+| Vagaro | [Account Executive, SMB Outbound](https://vagaro.breezy.hr/p/d8308fcb67e0-account-executive-smb-outbound) | Pleasanton, CA | $55,000 to $70,000 | 2026-12-29 | FY2026 H-1B LCAs (3) |
+| TikTok | [Creator Education Project Intern (TikTok-Operations-Creators Growth) - 2027 Start](https://lifeattiktok.com/search/7724438508538251573) | Los Angeles, California, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (409) |
+| TikTok | [Creator Programs Project Intern (TikTok-Operations-Emerging Verticals) - 2027 Start (MBA)](https://lifeattiktok.com/search/7721822220305795381) | Los Angeles, California, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (409) |
+| TikTok | [Creator Programs Project Intern (TikTok-Operations-Emerging Verticals) - 2027 Start](https://lifeattiktok.com/search/7721816180982450485) | Los Angeles, California, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (409) |
 | Equinox | [Front Desk Associate, Anthem Row](https://jobs.smartrecruiters.com/Equinox/744000169047729-front-desk-associate-anthem-row) | Washington, DC, us | $17.95/hour | 2026-12-28 | FY2026 H-1B LCAs (1) |
 | Republic Services | [Associate Account Executive (Houston Area)](https://jobs.republicservices.com/us/en/job/R-190182) | Houston, Texas, United States of America |  | 2026-12-28 | FY2026 H-1B LCAs (17) |
 | Republic Services | [Environmental Solutions Territory Executive I](https://jobs.republicservices.com/us/en/job/R-190153) | St Gabriel, Louisiana, United States of America |  | 2026-12-28 | FY2026 H-1B LCAs (17) |
@@ -33,16 +55,16 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Envision Horizons LLC | [Account Coordinator (TikTok)](https://jobs.ashbyhq.com/envision-horizons/1da92d45-26c7-44b1-b51b-f3e37d779eaa) | United States - Remote |  | 2026-12-24 | FY2026 H-1B LCAs (1) |
 | Flexport | [Rotational Development Program](https://job-boards.greenhouse.io/flexport/jobs/8512086) | San Francisco, California, United States |  | 2026-12-24 | FY2026 H-1B LCAs (29) |
 | Industrial Electric Manufacturing | [Buyer](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4567429009) | Fremont, California, United States | $78,000 to $94,000 | 2026-12-24 | FY2026 H-1B LCAs (1) |
-| INFUSE | [Client Success Coordinator Agency Team (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4766771005) | Jersey City, New Jersey, United States (remote) | $55,000 to $65,000 | 2026-12-24 | FY2026 H-1B LCAs (1) |
-| INFUSE | [Client Success Coordinator Agency Team (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4766772005) | Paterson, New Jersey, United States (remote) | $55,000 to $65,000 | 2026-12-24 | FY2026 H-1B LCAs (1) |
 | INFUSE | [Client Success Coordinator Agency Team (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4766773005) | Bridgeport, Connecticut, United States (remote) |  | 2026-12-24 | FY2026 H-1B LCAs (1) |
-| INFUSE | [Client Success Coordinator Agency Team (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4766774005) | Round Rock, Texas, United States (remote) |  | 2026-12-24 | FY2026 H-1B LCAs (1) |
-| INFUSE | [Client Success Coordinator Agency Team (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4766775005) | Lakewood, New Jersey, United States (remote) | $55,000 to $65,000 | 2026-12-24 | FY2026 H-1B LCAs (1) |
-| INFUSE | [Client Success Coordinator Agency Team (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4766776005) | Stamford, Connecticut, United States (remote) |  | 2026-12-24 | FY2026 H-1B LCAs (1) |
 | INFUSE | [Client Success Coordinator Agency Team (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4766777005) | New Haven, Connecticut, United States (remote) |  | 2026-12-24 | FY2026 H-1B LCAs (1) |
-| INFUSE | [Client Success Coordinator Agency Team (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4766768005) | Austin, Texas, United States (remote) |  | 2026-12-24 | FY2026 H-1B LCAs (1) |
-| INFUSE | [Client Success Coordinator Agency Team (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4766769005) | Philadelphia, Pennsylvania, United States (remote) |  | 2026-12-24 | FY2026 H-1B LCAs (1) |
+| INFUSE | [Client Success Coordinator Agency Team (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4766776005) | Stamford, Connecticut, United States (remote) |  | 2026-12-24 | FY2026 H-1B LCAs (1) |
+| INFUSE | [Client Success Coordinator Agency Team (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4766775005) | Lakewood, New Jersey, United States (remote) | $55,000 to $65,000 | 2026-12-24 | FY2026 H-1B LCAs (1) |
+| INFUSE | [Client Success Coordinator Agency Team (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4766774005) | Round Rock, Texas, United States (remote) |  | 2026-12-24 | FY2026 H-1B LCAs (1) |
+| INFUSE | [Client Success Coordinator Agency Team (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4766772005) | Paterson, New Jersey, United States (remote) | $55,000 to $65,000 | 2026-12-24 | FY2026 H-1B LCAs (1) |
+| INFUSE | [Client Success Coordinator Agency Team (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4766771005) | Jersey City, New Jersey, United States (remote) | $55,000 to $65,000 | 2026-12-24 | FY2026 H-1B LCAs (1) |
 | INFUSE | [Client Success Coordinator Agency Team (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4766770005) | Newark, New Jersey, United States (remote) | $55,000 to $65,000 | 2026-12-24 | FY2026 H-1B LCAs (1) |
+| INFUSE | [Client Success Coordinator Agency Team (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4766769005) | Philadelphia, Pennsylvania, United States (remote) |  | 2026-12-24 | FY2026 H-1B LCAs (1) |
+| INFUSE | [Client Success Coordinator Agency Team (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4766768005) | Austin, Texas, United States (remote) |  | 2026-12-24 | FY2026 H-1B LCAs (1) |
 | Juniper Square | [Order Operations Analyst](https://jobs.ashbyhq.com/junipersquare/f75fd4ca-6922-49a2-9b1b-c3242f3ebc15) | USA | $73,000 to $82,800 | 2026-12-24 | FY2026 H-1B LCAs (47) |
 | Kiewit | [Field/Office Engineer Internship - Southern California District (Summer 2027) 1](https://kiewitcareers.kiewit.com/job/Costa-Mesa-FieldOffice-Engineer-Internship-Southern-California-District-%28Summer-2027%29-1-CA-92626/1461078300/) · Summer 2027 | Los Angeles, CA, US | $20 to $25/hour | 2026-12-24 | FY2026 H-1B LCAs (17) |
 | Northwestern Memorial Healthcare | [Supply Chain Specialist I Part Time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000168741479-supply-chain-specialist-i-part-time-days) | McHenry, IL, us |  | 2026-12-24 | FY2026 H-1B LCAs (69) |
@@ -73,7 +95,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Baylor Scott & White Health | [Practice Administrator 1](https://jobs.bswhealth.com/us/en/job/26020258) | College Station, Texas, United States |  | 2026-12-23 | FY2026 H-1B LCAs (13) |
 | Beauty Manufacturing Solutions Corp | [Quality Improvement Administrative Assistant](https://ats.rippling.com/bmsc-careers/jobs/6131a025-4acb-4235-b0a7-75976bc887b1) | Coppell, TX |  | 2026-12-23 | FY2026 H-1B LCAs (1) |
 | Eliot Community Human Services | [Administrative Assistant - PACT](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5496633008) | Saugus, Massachusetts | $19.50/hour | 2026-12-23 | FY2026 H-1B LCAs (12) |
-| Eliot Community Human Services | [Case Manager - Social Services](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/4813660008) | Lynn, Massachusetts | $47,362.60 | 2026-12-23 | FY2026 H-1B LCAs (12) |
 | Eliot Community Human Services | [Bachelor's Level Intern](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/4787830008) | Lexington, Massachusetts |  | 2026-12-23 | FY2026 H-1B LCAs (12) |
 | NRG Energy | [Growth GTM Integrated Planning Analyst](https://careers.nrgenergy.com/nrg/job/Houston-Growth-GTM-Integrated-Planning-Analyst-TX-77010/1460651100/) | Houston, TX, US |  | 2026-12-23 | FY2026 H-1B LCAs (33) |
 | Baylor Scott & White Health | [OR Scheduling Coordinator I](https://jobs.bswhealth.com/us/en/job/26023019) | SHERMAN, Texas, United States |  | 2026-12-22 | FY2026 H-1B LCAs (13) |
@@ -86,7 +107,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Intuitive Surgical | [Brand and Content Strategy Intern](https://jobs.smartrecruiters.com/Intuitive/744000168325879-brand-and-content-strategy-intern) | Sunnyvale, CA, us |  | 2026-12-22 | FY2026 H-1B LCAs (19) |
 | Kiewit | [Business Development Specialist 1](https://kiewitcareers.kiewit.com/job/Lenexa-Business-Development-Specialist-1-KS/1460439700/) | Lenexa, KS, US |  | 2026-12-22 | FY2026 H-1B LCAs (17) |
 | Marketech International Corporation USA | [Warehouse Associate](https://job-boards.greenhouse.io/marketechinternationalcorporationusa/jobs/4563052009) | Surprise, AZ |  | 2026-12-22 | FY2026 H-1B LCAs (26) |
-| Molina Healthcare | [Representative, Support Center - Remote](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040653) | United States (remote) |  | 2026-12-22 | FY2026 H-1B LCAs (43) |
 | Texas Tech University | [Student Assistant - Guest Services Specialist 2027](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5639&PageType=JobDetails&jobid=930631) | Lubbock, TX |  | 2026-12-22 | FY2026 H-1B LCAs (87) |
 | VaynerMedia LLC | [Associate, Social Commerce](https://vaynermedia.com/careers?gh_jid=8507295) | United States- New York, NY |  | 2026-12-22 | FY2026 H-1B LCAs (5) |
 | Woongjin, Inc | [Office Admin/ HR -Bilingual (Korean/English)](https://jobs.smartrecruiters.com/WJCompany/744000168323729-office-admin-hr-bilingual-korean-english-) | Buena Park, CA, us |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
@@ -121,10 +141,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | IXL Learning | [Schools Purchasing Coordinator, Teachers Pay Teachers](https://www.ixl.com/company/jobs?gh_jid=8993784002) | Raleigh, NC |  | 2026-12-19 | FY2026 H-1B LCAs (27) |
 | Loenbro | [Onboarding Coordinator](https://job-boards.greenhouse.io/loenbro/jobs/4559533009) | Leander, TX |  | 2026-12-19 | FY2026 H-1B LCAs (4) |
 | Northwestern Memorial Healthcare | [Technical Analyst Associate](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167945184-technical-analyst-associate-) | Chicago, IL, us |  | 2026-12-19 | FY2026 H-1B LCAs (69) |
-| Nourish | [Provider Partnerships Associate (Territory Sales)](https://job-boards.greenhouse.io/usenourish/jobs/5512583008) | Savannah, GA |  | 2026-12-19 | FY2026 H-1B LCAs (4) |
 | Nourish | [Provider Partnerships Associate (Territory Sales)](https://job-boards.greenhouse.io/usenourish/jobs/5511796008) | Waco, TX |  | 2026-12-19 | FY2026 H-1B LCAs (4) |
-| Nourish | [Provider Partnerships Associate (Territory Sales)](https://job-boards.greenhouse.io/usenourish/jobs/5512827008) | Mobile, AL |  | 2026-12-19 | FY2026 H-1B LCAs (4) |
 | Nourish | [Provider Partnerships Associate (Territory Sales)](https://job-boards.greenhouse.io/usenourish/jobs/5511791008) | Detroit, MI |  | 2026-12-19 | FY2026 H-1B LCAs (4) |
+| Nourish | [Provider Partnerships Associate (Territory Sales)](https://job-boards.greenhouse.io/usenourish/jobs/5512827008) | Mobile, AL |  | 2026-12-19 | FY2026 H-1B LCAs (4) |
+| Nourish | [Provider Partnerships Associate (Territory Sales)](https://job-boards.greenhouse.io/usenourish/jobs/5512583008) | Savannah, GA |  | 2026-12-19 | FY2026 H-1B LCAs (4) |
 | Revolution Medicines | [Intern, R&D Information Operations, Research Informatics](https://www.revmed.com/careers-list/?gh_jid=8238215003) | Redwood City, California, United States | $67,000 to $81,000 | 2026-12-19 | FY2026 H-1B LCAs (31) |
 | Shield AI | [2027 Summer Intern - Supplier Development Engineer - 6463](https://jobs.ashbyhq.com/shield/463966b6-fd51-47ef-b9b1-cb53c47cc275) · Summer 2027 | Dallas, TX, US |  | 2026-12-19 | defense-linked, FY2026 H-1B LCAs (2) |
 | Snowflake | [Associate Account Engineer](https://jobs.ashbyhq.com/snowflake/2b0155a2-5491-4451-b2fa-5a4354d87e68) | US-CA-Menlo Park |  | 2026-12-19 | FY2026 H-1B LCAs (513) |
@@ -140,16 +160,16 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | City of Philadelphia | [Planning and Development - Archival Intern](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167717939-planning-and-development-archival-intern) · Spring 2027 | Philadelphia, PA, us | $17.63/hour | 2026-12-18 | FY2026 H-1B LCAs (23) |
 | Dialpad | [Account Executive, Commercial](https://job-boards.greenhouse.io/dialpad/jobs/8985668002) | Austin, US |  | 2026-12-18 | FY2026 H-1B LCAs (3) |
 | Glyphic Biotechnologies | [Executive Assistant](https://job-boards.greenhouse.io/glyphicbiotechnologies/jobs/4383154009) | Berkeley, CA (hybrid) |  | 2026-12-18 | FY2026 H-1B LCAs (2) |
-| INFUSE | [Coordinator, Agency Relations (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4765553005) | Newark, New Jersey, United States (remote) | $55,000 to $65,000 | 2026-12-18 | FY2026 H-1B LCAs (1) |
-| INFUSE | [Coordinator, Agency Relations (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4765560005) | Lakewood, New Jersey, United States (remote) | $55,000 to $65,000 | 2026-12-18 | FY2026 H-1B LCAs (1) |
-| INFUSE | [Coordinator, Agency Relations (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4765557005) | Paterson, New Jersey, United States (remote) | $55,000 to $65,000 | 2026-12-18 | FY2026 H-1B LCAs (1) |
+| INFUSE | [Coordinator, Agency Relations (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4765561005) | Stamford, Connecticut, United States (remote) |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
 | INFUSE | [Coordinator, Agency Relations (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4762589005) | Austin, Texas, United States (remote) |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
 | INFUSE | [Coordinator, Agency Relations (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4765552005) | Philadelphia, Pennsylvania, United States (remote) |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
 | INFUSE | [Coordinator, Agency Relations (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4765558005) | Bridgeport, Connecticut, United States (remote) |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
 | INFUSE | [Coordinator, Agency Relations (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4765559005) | Round Rock, Texas, United States (remote) |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
-| INFUSE | [Coordinator, Agency Relations (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4765561005) | Stamford, Connecticut, United States (remote) |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
 | INFUSE | [Coordinator, Agency Relations (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4765562005) | New Haven, Connecticut, United States (remote) |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
+| INFUSE | [Coordinator, Agency Relations (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4765553005) | Newark, New Jersey, United States (remote) | $55,000 to $65,000 | 2026-12-18 | FY2026 H-1B LCAs (1) |
 | INFUSE | [Coordinator, Agency Relations (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4765556005) | Jersey City, New Jersey, United States (remote) | $55,000 to $65,000 | 2026-12-18 | FY2026 H-1B LCAs (1) |
+| INFUSE | [Coordinator, Agency Relations (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4765557005) | Paterson, New Jersey, United States (remote) | $55,000 to $65,000 | 2026-12-18 | FY2026 H-1B LCAs (1) |
+| INFUSE | [Coordinator, Agency Relations (Remote)](https://job-boards.greenhouse.io/infuse/jobs/4765560005) | Lakewood, New Jersey, United States (remote) | $55,000 to $65,000 | 2026-12-18 | FY2026 H-1B LCAs (1) |
 | InterSystems | [Sales Operations Intern](https://job-boards.greenhouse.io/intersystems/jobs/8237330003) | Boston, MA |  | 2026-12-18 | FY2026 H-1B LCAs (53) |
 | Juniper Square | [Associate II, Fund Administration (Core IS)](https://jobs.ashbyhq.com/junipersquare/e28771f6-522a-4473-9eeb-b07a2a6a7ea9) | Americas (USA or Canada) | $65,000 to $80,000 | 2026-12-18 | FY2026 H-1B LCAs (47) |
 | Molina Healthcare | [Associate Analyst, Provider Configuration](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040416) | United States |  | 2026-12-18 | FY2026 H-1B LCAs (43) |
@@ -189,7 +209,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Baylor Scott & White Health | [Security Officer 3 - Night Shift](https://jobs.bswhealth.com/us/en/job/26021943) | Waco, Texas, United States |  | 2026-12-16 | FY2026 H-1B LCAs (13) |
 | Daimler Truck North America | [Import Entry Review Analyst II](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Portland-OR-US/Import-Entry-Review-Analyst-II_DT-21037) | Portland, OR US | $78,000 to $100,000 | 2026-12-16 | FY2026 H-1B LCAs (30) |
 | Equinox | [Front Desk Associates, Houston](https://jobs.smartrecruiters.com/Equinox/744000167308689-front-desk-associates-houston) | Houston, TX, us |  | 2026-12-16 | FY2026 H-1B LCAs (1) |
-| Kinder Morgan | [E&C Tech, Level 1-4 (Cortez, CO)](https://careers.kindermorgan.com/careers-home/jobs/10655) | CORTEZ, Colorado | $40/hour | 2026-12-16 | FY2026 H-1B LCAs (5) |
 | Lakeshore Learning Materials, LLC | [INTERNAL APPLICANTS ONLY - Events Coordinator (Hybrid)](https://jobs.smartrecruiters.com/Lakeshore/744000167307289-internal-applicants-only-events-coordinator-hybrid-) | Carson, CA, us (hybrid) | $20 to $26.20/hour | 2026-12-16 | FY2026 H-1B LCAs (5) |
 | Lone Star Circle of Care | [Program Advisor](https://job-boards.greenhouse.io/lonestarcircleofcare/jobs/4551907009) | 7000 Woodhue Dr., Austin, TX |  | 2026-12-16 | FY2026 H-1B LCAs (5) |
 | Manay CPA | [Jr. Sales & Business Development Associate](https://jobs.lever.co/manaycpa.com/0137163a-551b-4b1e-97f4-0247c46a1abc) | Marietta, GA (hybrid) |  | 2026-12-16 | FY2026 H-1B LCAs (1) |
@@ -215,7 +234,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [Category Manager Graduate (TikTok Shop - Fashion) - 2027 Start](https://lifeattiktok.com/search/7719659024425879861) | Los Angeles, California, United States of America |  | 2026-12-16 | FY2026 H-1B LCAs (409) |
 | Clear Channel Outdoor | [Ad Operations Specialist](https://clearchanneloutdoor.wd5.myworkdayjobs.com/CCO/job/Chicago-IL-222-Merchandise-Mart-Suite-570-60654/Ad-Operations-Specialist_Req24277) | Chicago, IL (222 Merchandise Mart, Suite 570, 60654) | $26.14 to $27.78/hour | 2026-12-15 | FY2026 H-1B LCAs (1) |
 | Daimler Truck North America | [Aftermarket Procurement Intern](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Portland-OR-US/Aftermarket-Procurement-Intern_DT-21103-1) | Portland, OR US | $21 to $29/hour | 2026-12-15 | FY2026 H-1B LCAs (30) |
-| Navy Federal Credit Union | [Operations Strategist I (Supply Operations & Logistics)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/35258) | Pensacola, FL, United States |  | 2026-12-15 | FY2026 H-1B LCAs (120) |
 | RealPage | [Solutions Analyst](https://careers-realpagepms.icims.com/jobs/16454/solutions-analyst/job) | Remote, TX | $85,200 to $145,200 | 2026-12-15 | FY2026 H-1B LCAs (9) |
 | Baylor Scott & White Health | [Office Coordinator 2](https://jobs.bswhealth.com/us/en/job/26022384) | Dallas, Texas, United States |  | 2026-12-15 | FY2026 H-1B LCAs (13) |
 | Baylor Scott & White Health | [Security Officer 2 - McLane Childrens](https://jobs.bswhealth.com/us/en/job/26022342) | Temple, Texas, United States |  | 2026-12-15 | FY2026 H-1B LCAs (13) |
@@ -253,11 +271,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Christus Health | [Associate Relations Specialist I - Business Partners](https://careers.christushealth.org/opportunity/associate-relations-specialist-i-business-partners-412810-1) | Irving, TX, US |  | 2026-12-12 | FY2026 H-1B LCAs (40) |
 | Covista | [Student Learning Specialist](https://jobs.smartrecruiters.com/Covista/744000166749869-student-learning-specialist) | Stockbridge, GA, us | $70,199.33 to $80,000 | 2026-12-12 | FY2026 H-1B LCAs (8) |
 | David Zwirner | [Project Coordinator, Design](https://job-boards.greenhouse.io/davidzwirnergallery/jobs/5324976007) | New York, NY | $55,000 to $68,000 | 2026-12-12 | FY2026 H-1B LCAs (1) |
-| DigitalOcean | [Associate Cloud Support Engineer](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351046) | Austin (remote) | $29 to $37/hour | 2026-12-12 | FY2026 H-1B LCAs (38) |
-| DigitalOcean | [Associate Cloud Support Engineer](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351048) | Denver (remote) | $29 to $37/hour | 2026-12-12 | FY2026 H-1B LCAs (38) |
 | DigitalOcean | [Associate Cloud Support Engineer](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351047) | Boston (remote) | $29 to $37/hour | 2026-12-12 | FY2026 H-1B LCAs (38) |
-| DigitalOcean | [Associate Cloud Support Engineer](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351045) | San Francisco (remote) | $29 to $37/hour | 2026-12-12 | FY2026 H-1B LCAs (38) |
+| DigitalOcean | [Associate Cloud Support Engineer](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351046) | Austin (remote) | $29 to $37/hour | 2026-12-12 | FY2026 H-1B LCAs (38) |
 | DigitalOcean | [Associate Cloud Support Engineer](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351049) | Seattle (hybrid) | $29 to $37/hour | 2026-12-12 | FY2026 H-1B LCAs (38) |
+| DigitalOcean | [Associate Cloud Support Engineer](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351048) | Denver (remote) | $29 to $37/hour | 2026-12-12 | FY2026 H-1B LCAs (38) |
+| DigitalOcean | [Associate Cloud Support Engineer](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351045) | San Francisco (remote) | $29 to $37/hour | 2026-12-12 | FY2026 H-1B LCAs (38) |
 | Eating Recovery Center | [Program Coordinator III PRN](https://job-boards.greenhouse.io/erc8585757pathlight53t353/jobs/4548111009) | TX-Round Rock |  | 2026-12-12 | FY2026 H-1B LCAs (4) |
 | Flexport | [Customs Associate](https://job-boards.greenhouse.io/flexport/jobs/8477952) | U.S. Remote |  | 2026-12-12 | FY2026 H-1B LCAs (29) |
 | Lumen Bioscience | [QC Associate](https://job-boards.greenhouse.io/lumenbioscience/jobs/4512600009) | Seattle, WA | $65,000 to $70,000 | 2026-12-12 | FY2026 H-1B LCAs (1) |
@@ -274,6 +292,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TechSur Solutions | [Research Analyst](https://jobs.smartrecruiters.com/TechSurSolutions/3743990017404226-research-analyst) | Reston, VA, us | $85,000 to $110,000 | 2026-12-12 | FY2026 H-1B LCAs (2) |
 | Texas Children's Hospital | [Transaction Entry Clerk](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/427268) | Bellaire, TX, United States |  | 2026-12-12 | FY2026 H-1B LCAs (15) |
 | The Weather Company | [Social Media & Community Coordinator](https://job-boards.greenhouse.io/theweathercompany/jobs/5313530007) | New York, NY (hybrid) |  | 2026-12-12 | FY2026 H-1B LCAs (1) |
+| Commure | [Recruiting Coordinator](https://jobs.ashbyhq.com/Commure/1471c8b0-390b-4467-8183-820c97f5081a) | Boston, MA |  | 2026-12-11 | FY2026 H-1B LCAs (50) |
 | HF Sinclair | [Procurement Intern](https://careers.hfsinclair.com/job/Tulsa-Procurement-Intern-OK-74107/1430070600/) · Summer 2027 | Tulsa, OK, US |  | 2026-12-11 | FY2026 H-1B LCAs (6) |
 | Quintairos, Prieto, Wood & Boyer, P.A. | [Legal Assistant](https://ats.rippling.com/qpwblaw/jobs/58369a82-18e9-46fb-9c33-7897dc007c5c) | Pensacola, FL |  | 2026-12-11 | FY2026 H-1B LCAs (3) |
 | Zebra Technologies | [Warehouse Associate, II](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Morris-Plains-New-Jersey/Warehouse-Associate--II_JR104254) | Morris Plains, New Jersey | $18/hour | 2026-12-11 | FY2026 H-1B LCAs (46) |
@@ -281,7 +300,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bandwidth | [Number Inventory Specialist](https://job-boards.greenhouse.io/bandwidth/jobs/8469673) | Raleigh, NC |  | 2026-12-11 | FY2026 H-1B LCAs (8) |
 | Capstone Investment Advisors | [Recruiting Coordinator](https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8981207002) | New York, New York | $70,000 to $90,000 | 2026-12-11 | FY2026 H-1B LCAs (8) |
 | Christus Health | [Talent Development and Culture Consultant I - Talent Development and Culture](https://careers.christushealth.org/opportunity/talent-development-and-culture-consultant-i-talent-development-and-culture-411406) | Corpus Christi, TX, US |  | 2026-12-11 | FY2026 H-1B LCAs (40) |
-| Commure | [Recruiting Coordinator](https://jobs.ashbyhq.com/Commure/1471c8b0-390b-4467-8183-820c97f5081a) | Boston, MA |  | 2026-12-11 | FY2026 H-1B LCAs (50) |
 | Correlation One | [Teaching Assistant: Foundational Digital Skills (Somali speaking)](https://job-boards.greenhouse.io/correlationone/jobs/6288357004) | Remote |  | 2026-12-11 | FY2026 H-1B LCAs (1) |
 | Datadog | [Front Desk Associate](https://careers.datadoghq.com/detail/8471144/?gh_jid=8471144) | Denver, Colorado, USA | $44,000 to $58,000 | 2026-12-11 | FY2026 H-1B LCAs (75) |
 | Formlabs | [Marketing Events Logistics Intern (Winter/Spring 2027)](https://careers.formlabs.com/job/8439195/apply/?gh_jid=8439195) · Spring 2027 | Somerville, MA |  | 2026-12-11 | FY2026 H-1B LCAs (19) |
@@ -323,7 +341,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Insulet | [Quality Operations Technician I (Onsite - Acton, MA)](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Acton-Massachusetts/Quality-Operations-Technician-I--Onsite---Acton--MA-_REQ-2026-19429) | Acton, Massachusetts | $19.23 to $28.85/hour | 2026-12-09 | FY2026 H-1B LCAs (33) |
 | Kinder Morgan | [Gauger 1 - Carson](https://careers.kindermorgan.com/careers-home/jobs/9731) | CARSON, California | $37 to $42/hour | 2026-12-09 | FY2026 H-1B LCAs (5) |
 | Letter AI | [Strategy & Operations Associate](https://jobs.gem.com/letter-ai/am9icG9zdDqW1ZTJo1MWIy3jw4HTQ5-8) | Chicago | $100,000 | 2026-12-09 | FY2026 H-1B LCAs (1) |
-| Navy Federal Credit Union | [Intern - Year Round (Desktop Operations)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/33784) | Vienna, VA, United States |  | 2026-12-09 | FY2026 H-1B LCAs (120) |
 | Nourish | [Provider Partnerships Associate (Territory Sales)](https://job-boards.greenhouse.io/usenourish/jobs/5504180008) | Rio Grande Valley, TX |  | 2026-12-09 | FY2026 H-1B LCAs (4) |
 | QuinStreet | [Operations Analyst](https://www.quinstreet.com/careers/?gh_jid=8466160) | Foster City, California |  | 2026-12-09 | FY2026 H-1B LCAs (24) |
 | Red Wing Shoe Company | [Retail Associate (PT)](https://jobs.smartrecruiters.com/RedWingShoeCompany/744000166069379-retail-associate-pt-) | Patchogue, NY, us |  | 2026-12-09 | FY2026 H-1B LCAs (2) |
@@ -367,7 +384,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | DiLeonardo International | [Business Development/Marketing Internship (Spring 2027)](https://dileonardo.bamboohr.com/careers/59) · Spring 2027 | Warwick, Rhode Island, United States |  | 2026-12-05 | FY2026 H-1B LCAs (1) |
 | McWane, Inc. | [MPI Management Trainee](https://jobs.smartrecruiters.com/McWaneInc/3743990017246896-mpi-management-trainee) | Birmingham, AL, us |  | 2026-12-05 | FY2026 H-1B LCAs (2) |
 | McWane, Inc. | [MPI Management Trainee](https://jobs.smartrecruiters.com/McWaneInc/3743990017246797-mpi-management-trainee) | Exeter, CA, us |  | 2026-12-05 | FY2026 H-1B LCAs (2) |
-| Molina Healthcare | [Representative, Support Center](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040652) | United States |  | 2026-12-05 | FY2026 H-1B LCAs (43) |
 | Nordstrom | [Seasonal Asset Protection - Coordinator - Broadway Plaza](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Walnut-Creek-CA/Seasonal-Asset-Protection---Coordinator---Broadway-Plaza_R-902464) | Walnut Creek, CA | $28.15 to $29.25/hour | 2026-12-05 | FY2026 H-1B LCAs (163) |
 | Sharp HealthCare | [Security Officer I - Security - Memorial Hospital/Knollwood - Evening - Part Time (0.5)](https://sharp.wd1.myworkdayjobs.com/External/job/San-Diego-CA/Security-Officer-I---Security---Memorial-Hospital-Knollwood---Evening---Part-Time--05-_JR212329) | San Diego, CA | $25.81 to $31.48/hour | 2026-12-05 | FY2026 H-1B LCAs (1) |
 | Texas Children's Hospital | [Security Officer - NCSO Various Shift (Med Center)](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/423929) | Houston, TX, United States |  | 2026-12-05 | FY2026 H-1B LCAs (15) |
@@ -457,7 +473,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Ingram Micro | [Associate II, Logistics 2nd Shift](https://ingrammicro.wd5.myworkdayjobs.com/IngramMicro/job/Mira-Loma-CA-United-States-of-America/Associate-II--Logistics-2nd-Shift_R-117704) | Mira Loma, CA, United States of America | $36,600 to $54,900 | 2026-12-01 | FY2026 H-1B LCAs (87) |
 | Ingram Micro | [Business Development Representative](https://ingrammicro.wd5.myworkdayjobs.com/IngramMicro/job/Buffalo-NY-United-States-of-America/Business-Development-Representative_R-117910) | Buffalo, NY, United States of America | $49,500 to $79,200 | 2026-12-01 | FY2026 H-1B LCAs (87) |
 | Kinder Morgan | [Operations Specialist, Level 1-4 (Rankin, TX)](https://careers.kindermorgan.com/careers-home/jobs/8412) | RANKIN, Texas |  | 2026-12-01 | FY2026 H-1B LCAs (5) |
-| MSG Entertainment Holdings, LLC | [Associate Analyst Benefits](https://msgentertainment.com/job/5306955007?gh_jid=5306955007) | New York City, NY | $70,000 to $80,000 | 2026-12-01 | FY2026 H-1B LCAs (8) |
 | Red Wing Shoe Company | [Retail Associate (PT)](https://jobs.smartrecruiters.com/RedWingShoeCompany/744000164365729-retail-associate-pt-) | Burbank, CA, us |  | 2026-12-01 | FY2026 H-1B LCAs (2) |
 | Red Wing Shoe Company | [Factory Production- Day Shift-$25.30+/hour](https://jobs.smartrecruiters.com/RedWingShoeCompany/744000164341867-factory-production-day-shift-25-30-hour) | Red Wing, MN, us | $25.30/hour | 2026-12-01 | FY2026 H-1B LCAs (2) |
 | Republic Services | [DLP Security Analyst](https://jobs.republicservices.com/us/en/job/R-189036) | Phoenix, Arizona, United States of America |  | 2026-12-01 | FY2026 H-1B LCAs (17) |
@@ -712,7 +727,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Dick's Sporting Goods | [Assistant Merchant - Vertical Brands](https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Assistant-Merchant---Vertical-Brands_202642072) | Customer Support Center |  | 2026-11-06 | FY2026 H-1B LCAs (15) |
 | Formlabs | [Marketing Strategy MBA Intern (Summer 2027)](https://careers.formlabs.com/job/8319365/apply/?gh_jid=8319365) · Summer 2027 | Somerville, MA |  | 2026-11-06 | FY2026 H-1B LCAs (19) |
 | Hisense USA | [Bilingual Supply Planning Analyst](https://hisenseusacorporation.bamboohr.com/careers/355) | Alpharetta, Georgia, United States |  | 2026-11-06 | FY2026 H-1B LCAs (13) |
-| Snowflake | [Account Executive, Commercial](https://jobs.ashbyhq.com/snowflake/180efd2f-72d3-43db-840e-fb80d82695bf) | US-GA-Atlanta |  | 2026-11-06 | FY2026 H-1B LCAs (513) |
 | Texas A&M Transportation Institute | [Program Specialist I](https://tamus.wd1.myworkdayjobs.com/TTI_External/job/Dallas-TX/Program-Specialist-I_R-098652-1) | Dallas, TX (hybrid) |  | 2026-11-06 | FY2026 H-1B LCAs (11) |
 | Insurance Institute for Business & Home Safety | [2027 Intern and Fellowship with IBHS](https://apply.workable.com/j/E37D9F8A2E) | Richburg, South Carolina, United States |  | 2026-11-06 | FY2026 H-1B LCAs (1) |
 | Flexcompute Inc. | [Sales Operations Analyst](https://apply.workable.com/j/6CB1ED7A9C) | Watertown, Massachusetts, United States |  | 2026-11-06 | FY2026 H-1B LCAs (7) |
@@ -742,17 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Fehr & Peers | [Transportation Internship (Summer 2027)](https://jobs.lever.co/fehrandpeers/3f7375ac-1762-4f57-9a12-56687b5cf891) · Summer 2027 | San Diego, California |  | 2026-11-05 | FY2026 H-1B LCAs (15) |
 | Fehr & Peers | [Transportation Internship (Summer 2027)](https://jobs.lever.co/fehrandpeers/5c6a5d09-3a89-4069-bae5-fa138b67a4aa) · Summer 2027 | Orange County, California |  | 2026-11-05 | FY2026 H-1B LCAs (15) |
 | Fehr & Peers | [Transportation Internship (Summer 2027)](https://jobs.lever.co/fehrandpeers/6ef0ee11-f31a-475f-8140-44e108d5512e) · Summer 2027 | Dallas, Texas |  | 2026-11-05 | FY2026 H-1B LCAs (15) |
-| Fehr & Peers | [Transportation Internship (Summer 2027)](https://jobs.lever.co/fehrandpeers/7d7ae1aa-d77a-40d1-85d1-5ff71f91559a) · Summer 2027 | Seattle, Washington |  | 2026-11-05 | FY2026 H-1B LCAs (15) |
-| Fehr & Peers | [Transportation Internship (Summer 2027)](https://jobs.lever.co/fehrandpeers/de59e4af-bc9d-4a6b-bf5c-c3b6fb9f6a30) · Summer 2027 | Los Angeles, California |  | 2026-11-05 | FY2026 H-1B LCAs (15) |
-| Fehr & Peers | [Transportation Internship (Summer 2027)](https://jobs.lever.co/fehrandpeers/eaac4489-7f75-4b58-a0b6-27dcc08396e7) · Summer 2027 | Sacramento, California |  | 2026-11-05 | FY2026 H-1B LCAs (15) |
-| Diversified Automation | [Purchasing Agent](https://jobs.lever.co/diversified-automation/c10a34ab-4229-4255-8b9c-0e25d9d12e24) | Louisville, KY |  | 2026-11-05 | FY2026 H-1B LCAs (11) |
-| Pattern | [Seller & Creator Livestream Manager](https://jobs.lever.co/pattern/e892c045-4035-4979-b9bd-bb1eaff0ed5f) | Los Angeles, CA, US (hybrid) |  | 2026-11-05 | FY2026 H-1B LCAs (32) |
-| Pattern | [Customer Support Operations Specialist](https://jobs.lever.co/pattern/669c582b-38c6-4eba-a27a-ebcf679e2bde) | Lehi, UT, US |  | 2026-11-05 | FY2026 H-1B LCAs (32) |
-| University of Pikeville | [WS - Spring Term - INTERNSHIP – First Baptist Church of Pikeville – Ministry & Administrative Asst– IWS](https://upike.bamboohr.com/careers/582) · Spring | Pikeville, Kentucky, United States |  | 2026-11-05 | FY2026 H-1B LCAs (1) |
-| Duranta | [Junior Account Executive](https://jobs.lever.co/getduranta/3e85f39e-edbc-4acd-bbc5-67b2eec1956c) | Seattle, WA |  | 2026-11-05 | FY2026 H-1B LCAs (1) |
-| Everspring Inc | [Student Success Coordinator I](https://everspring-inc.breezy.hr/p/ec75448d6d58-student-success-coordinator-i) | Chicago, IL (hybrid) | $50,000 to $55,000 | 2026-11-05 | FY2026 H-1B LCAs (1) |
-| Konare Law | [2027 Summer Associate](https://konarelaw.bamboohr.com/careers/203) · Summer 2027 | Frederick, Maryland, United States |  | 2026-11-05 | FY2026 H-1B LCAs (3) |
-| Hunter Douglas | [2027 MBA Program - Internship](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8014482003?gh_jid=8014482003) | New York, Atlanta, Colorado, Irvine, Florida, Texas |  | 2026-11-05 | FY2026 H-1B LCAs (7) |
-| University of Pikeville | [WS - Spring Term INTERNSHIP - Pike Co Tourism Welcome Center – Tourism Assistant - FWS](https://upike.bamboohr.com/careers/567) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
-| University of Pikeville | [WS - Spring Term INTERNSHIP - Appalachian Center For The Arts Stage Management Intern - FWS](https://upike.bamboohr.com/careers/568) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
-| University of Pikeville | [WS - Spring Term INTERNSHIP - Appalachian Center For The Arts Tech/Design Assistant - FWS](https://upike.bamboohr.com/careers/569) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |

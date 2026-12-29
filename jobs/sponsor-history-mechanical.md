@@ -1,11 +1,14 @@
 # Early careers at employers with H-1B filing history: Mechanical, aerospace and manufacturing
 
-407 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
+410 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Forge Nano | [Manufacturing Technician I (2nd Shift w/shift premium)](https://forge-nano.breezy.hr/p/f48570212ac4-manufacturing-technician-i-2nd-shift-w-shift-premium) | Thornton, CO | $23 to $28/hour | 2026-12-29 | FY2026 H-1B LCAs (1) |
+| Northwestern Memorial Healthcare | [Nuclear Med Technologist-Part-time Day Shift](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169135149-nuclear-med-technologist-part-time-day-shift) | Winfield, IL, us |  | 2026-12-29 | FY2026 H-1B LCAs (69) |
+| Siemens | [Electro-Mechanical Quality Control Test Technician - 2nd Shift](https://jobs.siemens.com/en_US/externaljobs/JobDetail/527140) | Wendell, North Carolina, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (68) |
 | Shield AI | [Engineer I, Flight Test - New Grad - 6219](https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6) | San Diego, CA, US |  | 2026-12-25 | defense-linked, FY2026 H-1B LCAs (2) |
 | Kiewit | [Mining Engineer - Kiewit Mining Group 2027](https://kiewitcareers.kiewit.com/job/Gillette-Mining-Engineer-Kiewit-Mining-Group-2027-WY/1460751200/) | Soda Springs, ID, US | $86,000 to $95,000 | 2026-12-23 | FY2026 H-1B LCAs (17) |
 | Kiewit | [Proposal Intern - Infrastructure Business Development (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lone-Tree-Proposal-Intern-Infrastructure-Business-Development-%28Summer-2027%29-CO-80112/1460825100/) · Summer 2027 | Lone Tree, CO, US | $19 to $23/hour | 2026-12-23 | FY2026 H-1B LCAs (17) |

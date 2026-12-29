@@ -1,11 +1,12 @@
 # International students and practical training: Data, ML and AI
 
-21 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
+22 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Akuna Capital | [Junior Quantitative Researcher](https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541) | Chicago, IL | $150,000 | 2026-12-29 | conditional OPT, FY2026 H-1B LCAs (35), including F-1 students using OPT or STEM |
 | Realm Labs | [Machine Learning Research Intern (Spring/Summer 2027)](https://jobs.gem.com/realm-labs/am9icG9zdDpf8tte609FMhrhKi1PAioc) · Summer 2027 | Sunnyvale, CA |  | 2026-12-24 | conditional CPT, FY2026 H-1B LCAs (2), able to obtain CPT (Curricular Practical Training) approval |
 | Farm Credit Bank of Texas | [Data Engineer Intern - Cloud Data Platform, ML & AI](https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009) | Austin, TX |  | 2026-12-16 | conditional OPT, FY2026 H-1B LCAs (12), eligible to work in the U.S. under Optional Practical Training |
 | Akuna Capital | [Quantitative Development & Strategy Intern, Summer 2027](https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481) · Summer 2027 | Chicago, IL | $150,000 | 2026-12-12 | conditional CPT / OPT, FY2026 H-1B LCAs (35), including F-1 students using CPT, OPT or STEM |

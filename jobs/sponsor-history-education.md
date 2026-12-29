@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: Education
 
-60 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
+61 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Texas Health Resources | [Admissions Specialist – Admitting ER](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013295&lang=en) | Plano |  | 2026-12-29 | FY2026 H-1B LCAs (6) |
 | Texas Children's Hospital | [Diabetes Educator II](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429906) | Houston, TX, United States |  | 2026-12-26 | FY2026 H-1B LCAs (15) |
 | Texas Health Resources | [Admissions Specialist I](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013621&lang=en) | Fort Worth |  | 2026-12-24 | FY2026 H-1B LCAs (6) |
 | Texas Health Resources | [Admissions Specialist I - PRN - Nights](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26010164&lang=en) | Arlington |  | 2026-12-22 | FY2026 H-1B LCAs (6) |

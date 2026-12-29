@@ -1,11 +1,38 @@
 # Early careers at employers with H-1B filing history: Skilled trades, service and retail
 
-694 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
+717 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-190835) | Corpus Christi, Texas, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Heavy Equipment Technician Apprentice-paid Training](https://jobs.republicservices.com/us/en/job/R-190837) | Odessa, Texas, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-190833) | Stillwater, Oklahoma, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Diesel Technician Apprentice-paid Training](https://jobs.republicservices.com/us/en/job/R-190856) | Galena, Kansas, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-190818) | Osage Beach, Missouri, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Diesel Technician Apprentice-Paid training](https://jobs.republicservices.com/us/en/job/R-190814) | Dexter, Missouri, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-190800) | Commerce City, Colorado, United States of America | $16 to $23.45/hour | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-190807) | Grand Junction, Colorado, United States of America | $16 to $21.30/hour | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-190822) | Indianapolis, Indiana, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Heavy Equipment Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-190838) | Douglas, Wyoming, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-190813) | W Columbia, South Carolina, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Diesel Technician Apprentice-paid Training](https://jobs.republicservices.com/us/en/job/R-190842) | Mauston, Wisconsin, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Heavy Equipment Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-190839) | Eastover, South Carolina, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-190828) | Fort Wayne, Indiana, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-190809) | Bishopville, South Carolina, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-190804) | Sandusky, Ohio, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-190805) | Richmond, Virginia, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-190821) | Allentown, Pennsylvania, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-190802) | Mt Laurel, New Jersey, United States of America | $16 to $23.45/hour | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Diesel Technician Apprentice-paid Training](https://jobs.republicservices.com/us/en/job/R-190824) | Auburn, Massachusetts, United States of America | $16 to $25.45/hour | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Diesel Technician Apprentice-paid Training](https://jobs.republicservices.com/us/en/job/R-190819) | Fall River, Massachusetts, United States of America | $16 to $23.45/hour | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| AbbVie | [Production Technician I / Operator (Day Shift)](https://jobs.smartrecruiters.com/AbbVie/3743990017638186-production-technician-i-operator-day-shift-) | Tempe, AZ, us |  | 2026-12-29 | FY2026 H-1B LCAs (178) |
+| AbbVie | [Production Technician I / Operator (Night Shift)](https://jobs.smartrecruiters.com/AbbVie/3743990017638116-production-technician-i-operator-night-shift-) | Tempe, AZ, us |  | 2026-12-29 | FY2026 H-1B LCAs (178) |
+| Aspen Skiing Company | [Cook - Limelight Snowmass - Winter](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000169176419-cook-limelight-snowmass-winter) | Snowmass Village, CO, us | $21 to $25/hour | 2026-12-29 | FY2026 H-1B LCAs (1) |
+| Kiewit | [Substation Engineer - Kiewit Power Delivery Engineering](https://kiewitcareers.kiewit.com/job/Portland-Substation-Engineer-Kiewit-Power-Delivery-Engineering-OR-97086/1461461400/) | Portland, OR, US |  | 2026-12-29 | FY2026 H-1B LCAs (17) |
+| Northwestern Memorial Healthcare | [EVS Technician Full Time Evenings](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169178729-evs-technician-full-time-evenings) | Palos Heights, IL, us |  | 2026-12-29 | FY2026 H-1B LCAs (69) |
+| Republic Services | [Container Shop Welder](https://jobs.republicservices.com/us/en/job/R-190779) | Billings, Montana, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (17) |
 | Republic Services | [Driver Trainee](https://jobs.republicservices.com/us/en/job/R-190679) | Hickory, North Carolina, United States of America |  | 2026-12-28 | FY2026 H-1B LCAs (17) |
 | Republic Services | [Driver Trainee](https://jobs.republicservices.com/us/en/job/R-190625) | Hickory, North Carolina, United States of America |  | 2026-12-28 | FY2026 H-1B LCAs (17) |
 | Woodard & Curran | [Environmental Technician 1](https://jobs.lever.co/woodardcurran/dae3db22-ae44-466b-ad32-fa3d5ca40648) | Butte, MT |  | 2026-12-28 | FY2026 H-1B LCAs (1) |
@@ -175,7 +202,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Kinder Morgan | [Heavy Equipment Operator](https://careers.kindermorgan.com/careers-home/jobs/6444) | PORT ARTHUR, Texas |  | 2026-12-15 | FY2026 H-1B LCAs (5) |
 | Konecranes | [Industrial Technician - Evansville, IN](https://jobs.smartrecruiters.com/Konecranes/744000166971469-industrial-technician-evansville-in-) | Evansville, INDIANA, us | $22 to $48/hour | 2026-12-15 | FY2026 H-1B LCAs (1) |
 | Konecranes | [Industrial Technician - Evansville, IN](https://jobs.smartrecruiters.com/Konecranes/744000166970909-industrial-technician-evansville-in) | Evansville, IN, us | $22 to $48/hour | 2026-12-15 | FY2026 H-1B LCAs (1) |
-| Loenbro | [Apprentice Electrician (Industrial)](https://job-boards.greenhouse.io/loenbro/jobs/4551341009) | Nashville, Tennessee, United States |  | 2026-12-15 | FY2026 H-1B LCAs (4) |
 | Northwestern Memorial Healthcare | [Immediate Care Technician - ICC Lakeview Part-time](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167018810-immediate-care-technician-icc-lakeview-part-time) | Chicago, IL, us |  | 2026-12-15 | FY2026 H-1B LCAs (69) |
 | Spectrum Retirement Communities, LLC | [Housekeeper](https://jobs.smartrecruiters.com/SpectrumRetirementCommunities/3743990017436076-housekeeper) | Crestwood, MO, us |  | 2026-12-15 | FY2026 H-1B LCAs (1) |
 | AppDirect | [Warehouse Technician](https://job-boards.greenhouse.io/appdirect/jobs/8902878002) | Salt Lake City, Utah |  | 2026-12-15 | FY2026 H-1B LCAs (3) |
@@ -206,7 +232,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Konecranes | [Industrial Technician - Cleveland, OH](https://jobs.smartrecruiters.com/Konecranes/744000166295749-industrial-technician-cleveland-oh) | Cleveland, OH, us | $22 to $48/hour | 2026-12-10 | FY2026 H-1B LCAs (1) |
 | Northwestern Memorial Healthcare | [Housekeeping Technician - Environmental Services, Full-time, Evenings](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166257369-housekeeping-technician-environmental-services-full-time-evenings) | McHenry, IL, us |  | 2026-12-10 | FY2026 H-1B LCAs (69) |
 | Texas Tech University | [Technician I-Irrigation](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=930026) | Lubbock, Texas, US | $17.69 to $28.32/hour | 2026-12-10 | FY2026 H-1B LCAs (87) |
-| Loenbro | [Apprentice Electrician](https://job-boards.greenhouse.io/loenbro/jobs/4488490009) | Afton, TX |  | 2026-12-10 | FY2026 H-1B LCAs (4) |
 | Insulet | [Wire Technician (Third Shift - Onsite in Irvine, CA)](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---California/Wire-Technician--Third-Shift---Onsite-_REQ-2026-18515) | US - California | $19.97 to $29.95/hour | 2026-12-09 | FY2026 H-1B LCAs (33) |
 | Symbotic | [Cell Operator](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Perris-CA/Cell-Operator_R8713) | USA Perris, CA | $24 to $26/hour | 2026-12-09 | FY2026 H-1B LCAs (63) |
 | Kinder Morgan | [Heavy Equipment Operator](https://careers.kindermorgan.com/careers-home/jobs/8873) | PASADENA, Texas |  | 2026-12-09 | FY2026 H-1B LCAs (5) |
@@ -216,7 +241,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Veracyte | [Histology Technician l](https://veracyte.com/job-detail?gh_jid=5316940007) | San Diego, California, United States | $36 to $47/hour | 2026-12-09 | FY2026 H-1B LCAs (12) |
 | Veracyte | [Tissue Technician I](https://veracyte.com/job-detail?gh_jid=5317014007) | San Diego, California, United States | $24 to $27/hour | 2026-12-09 | FY2026 H-1B LCAs (12) |
 | fairlife | [Utilities Technician 1(2 Hour Days – Rotating Weekends) - Flex to Night Shift](https://job-boards.greenhouse.io/fairlife/jobs/5222680007) | Webster, New York, United States | $39/hour | 2026-12-09 | FY2026 H-1B LCAs (4) |
-| Texas Tech University | [Apprentice III - Plumbing Shop](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=929744) | Lubbock, Texas, US | $14.04 to $22.45/hour | 2026-12-08 | FY2026 H-1B LCAs (87) |
 | Flagship Pioneering, Inc. | [UAS Pilot and Field Technician](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8973418002?gh_jid=8973418002) | Louisville, CO USA | $62,000 to $92,500 | 2026-12-08 | FY2026 H-1B LCAs (4) |
 | Nordstrom | [Maintenance Technician 1 - Brea Mall](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Brea-CA/Maintenance-Technician-1---Brea-Mall_R-902826-1) | Brea, CA | $19.25 to $33/hour | 2026-12-08 | FY2026 H-1B LCAs (163) |
 | Nordstrom | [Maintenance Tech 1 - Old Orchard Center](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Skokie-IL/Maintenance-Tech-1---Old-Orchard-Center_R-902709) | Skokie, IL | $17.75 to $28.50/hour | 2026-12-08 | FY2026 H-1B LCAs (163) |
@@ -247,7 +271,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Siemens | [Material Handler I (1st Shift) - Rolling Stock - AH](https://jobs.siemens.com/en_US/externaljobs/JobDetail/531551) | Lexington, North Carolina, United States of America | $17 to $20.74/hour | 2026-12-04 | FY2026 H-1B LCAs (68) |
 | Sphere Entertainment Group, LLC | [Junior Sous Chef (Concessions, Full-Time)](https://www.sphereentertainmentco.com/job/5312345007?gh_jid=5312345007) | Las Vegas, NV | $30/hour | 2026-12-04 | FY2026 H-1B LCAs (1) |
 | Gotion, Inc. | [ESS Operator (3rd shift)](https://job-boards.greenhouse.io/gotion/jobs/8926949002) | Manteno, Illinois | $24/hour | 2026-12-04 | FY2026 H-1B LCAs (7) |
-| Group O | [Yard Jockey Driver](https://groupo.pinpointhq.com/en/postings/c35b10ca-7b7c-4c51-aeec-d11095000bb4) | Mansfield, Texas |  | 2026-12-04 | FY2026 H-1B LCAs (1) |
 | Kinder Morgan | [Network Control Technician](https://careers.kindermorgan.com/careers-home/jobs/8510) | HOUSTON, Texas |  | 2026-12-03 | FY2026 H-1B LCAs (5) |
 | Nordstrom | [Facilities Technician 1 - 2nd Shift - West Coast Omni Center](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Riverside-CA/Facilities-Technician-1---2nd-Shift---West-Coast-Omni-Center_R-897868) | Riverside, CA | $23.75 to $41.25/hour | 2026-12-03 | FY2026 H-1B LCAs (163) |
 | Northwestern Memorial Healthcare | [EVS Tech-Housekeeping Part Time Evenings](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164907119--evs-tech-housekeeping-part-time-evenings) | Lake Forest, IL, us |  | 2026-12-03 | FY2026 H-1B LCAs (69) |

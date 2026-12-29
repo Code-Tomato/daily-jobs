@@ -1,11 +1,12 @@
 # Internships and co-ops: Science and research
 
-132 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
+133 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| SOCOTEC | [Laboratory Technician Co-Op/Internship](https://jobs.smartrecruiters.com/Socotec/744000169171119-laboratory-technician-co-op-internship) | Hamptonburgh, NY, us |  | 2026-12-29 | FY2026 H-1B LCAs (3) |
 | MD Anderson | [Research Intern - Genetics](https://jobs.mdanderson.org/search/jobdetails/research-intern---genetics/cbb3786a-a05a-41a0-b4d8-e0929c2e1dd9) | Houston, Texas, US |  | 2026-12-24 |  |
 | MD Anderson | [Research Intern - Systems Biology](https://jobs.mdanderson.org/search/jobdetails/research-intern---systems-biology/d0ad0a9e-045a-4390-8610-e432440c00ef) | Houston, Texas, US | $28,000 to $37,440 | 2026-12-24 |  |
 | Eurofins | [Biochemistry Intern](https://jobs.smartrecruiters.com/Eurofins/744000168311339-biochemistry-intern) | Lancaster, PA, us |  | 2026-12-22 |  |
@@ -57,7 +58,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Amgen | [Grad Intern – Genetic Medicines (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---Thousand-Oaks/Grad-Intern---Genetic-Medicines--Summer-2027-_R-261455) · Summer 2027 | US - California - Thousand Oaks | $35.34 to $41.20/hour | 2026-11-24 |  |
 | Entegris | [Nanoparticle Research Associate Co-Op](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Aurora-IL/Nanoparticle-Research-Associate-Co-Op_REQ-14493) · Spring 2027 | Aurora, IL | $20 to $30/hour | 2026-11-24 | FY2026 H-1B LCAs (29) |
 | Cell Signaling Technology | [Lab Internship](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4730880006) | DANVERS, MA |  | 2026-11-24 | no visa sponsorship |
-| Capable Labs | [Chemistry Intern](https://jobs.ashbyhq.com/Capable/845ee46b-33f0-45fe-abcd-aee369f512b1) | San Francisco |  | 2026-11-21 | visa sponsorship possible |
+| Capable Labs | [Chemistry Intern](https://jobs.ashbyhq.com/Capable/845ee46b-33f0-45fe-abcd-aee369f512b1) | San Francisco | $30 to $45/hour | 2026-11-21 | visa sponsorship possible |
 | JPMorgan Chase | [2027 Applied Research Associate - Summer Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809359) · Summer | New York, NY, United States |  | 2026-11-21 |  |
 | Amgen | [Grad Intern – Biophysical Assay Technology Development (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Grad-Intern---Biophysical-Assay-Technology-Development--Summer-2027-_R-261996) · Summer 2027 | US - California - South San Francisco | $35.34 to $41.20/hour | 2026-11-20 |  |
 | Analog Devices | [Biomedical Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Biomedical-Engineering-Intern_R267570) · Summer 2027 | US, MA, Wilmington | $22 to $41/hour | 2026-11-20 | FY2026 H-1B LCAs (233) |

@@ -1,11 +1,20 @@
 # Internships and co-ops: Other
 
-1,469 open, newest first (by the date the scraper first saw them), updated 2026-12-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,475 open, newest first (by the date the scraper first saw them), updated 2026-12-29. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of New York | [CARES Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017644166-cares-intern) | New York City, NY, us |  | 2026-12-29 |  |
+| Haptica Robotics | [2027 Intern](https://jobs.ashbyhq.com/hapticarobotics/d724f6b6-d12d-4061-8064-b5ebf7f72a38) | San Francisco |  | 2026-12-29 |  |
+| Neuron | [Intern, Summer 2027](https://jobs.gem.com/neuron/am9icG9zdDrS8djFv-KTAhRs6x74_X4N) · Summer 2027 | Gardena |  | 2026-12-29 | no visa sponsorship |
+| Black & Veatch | [1239 - Quality Intern](https://careers.bv.com/job/Field-Assignment-1239-Quality-Intern-KS/1469498533/) | Overland Park, KS, US |  | 2026-12-29 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Codal | [Design Intern - Summer 2027 Internship](http://codal.jobs?gh_jid=5520858008) · Summer 2027 | Chicago, IL | $27 to $34/hour | 2026-12-29 |  |
+| ECOnorthwest | [Ed Whitelaw Memorial Summer Internship](https://ats.rippling.com/econorthwest/jobs/1c6fb1ab-5a7a-4dcf-bf25-bf2335508680) · Summer | Portland, OR | $20/hour | 2026-12-29 |  |
+| Maritime Aquarium | [Early Career Intern (Seasonal)](https://job-boards.greenhouse.io/themaritimeaquarium/jobs/5517108008) | Norwalk, Connecticut | $18/hour | 2026-12-29 |  |
+| Ramboll | [Intern, Air Quality](https://jobs.smartrecruiters.com/Ramboll3/744000169145788-intern-air-quality) | San Francisco, California, us | $20 to $25/hour | 2026-12-29 |  |
+| TMEIC Corporation Americas | [Intern - Roanoke College Scholar - IS (Summer 2027) - (ET26156)](https://apply.workable.com/j/7AE4167707) · Summer 2027 | Roanoke, Virginia, United States | $55,600 to $83,400 | 2026-12-29 | FY2026 H-1B LCAs (21), no visa sponsorship |
 | Humana | [CenterWell Student Extern - Unpaid (Internal Medicine Clerkship)](https://careers.humana.com/us/en/job/R-438735) | Remote, Missouri, United States of America |  | 2026-12-28 |  |
 | Humana | [CenterWell Student Extern - Unpaid (Internal Medicine Clerkship)](https://careers.humana.com/us/en/job/R-438738) | Remote, Kansas, United States of America |  | 2026-12-28 |  |
 | CLEAR - Corporate | [Product Intern, C1](https://job-boards.greenhouse.io/clear/jobs/8507034) | New York, New York, United States |  | 2026-12-27 |  |
@@ -56,8 +65,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Kids Count Too | [Intern-BG](https://kct.bamboohr.com/careers/20) | BOWLING GREEN, Ohio, United States |  | 2026-12-21 |  |
 | Kids Count Too | [Intern-CB](https://kct.bamboohr.com/careers/21) | Columbus, Ohio, United States |  | 2026-12-21 |  |
 | Linea Energy | [Renewable Energy Undergraduate Intern - Project Development](https://ats.rippling.com/linea-energy/jobs/bc6f3480-e024-441a-9bec-180f5acc3364) · Spring 2027 | Austin, TX |  | 2026-12-21 |  |
-| Hcgjobs | [LiDAR + BIM Coordination Intern](https://ats.rippling.com/hcgjobs/jobs/5af222c6-4d5c-434a-8aab-70ef0023025f) | Vernon, TX | $30/hour | 2026-12-21 |  |
 | Hcgjobs | [LiDAR + BIM Coordination Intern](https://ats.rippling.com/hcgjobs/jobs/5b902e03-531f-49df-aa20-9300cc1ec591) | McCarran, NV | $30/hour | 2026-12-21 |  |
+| Hcgjobs | [LiDAR + BIM Coordination Intern](https://ats.rippling.com/hcgjobs/jobs/5af222c6-4d5c-434a-8aab-70ef0023025f) | Vernon, TX | $30/hour | 2026-12-21 |  |
 | Linea Energy | [GIS Intern](https://ats.rippling.com/linea-energy/jobs/1247c5f0-eedf-4f15-9f81-065445d89d01) · Fall 2026 | Austin, TX |  | 2026-12-21 |  |
 | Pala Band of Mission Indians | [GIS Intern l (Unpaid)](https://palatribe.bamboohr.com/careers/115) | Pala, California, United States |  | 2026-12-21 |  |
 | Pala Band of Mission Indians | [GIS Intern ll (Unpaid)](https://palatribe.bamboohr.com/careers/116) | Pala, California, United States |  | 2026-12-21 |  |
@@ -323,7 +332,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Hyundai Motor America | [NVH Intern (Internship - Summer 2027)](https://careers-americas.hyundai.com/hatci/job/Irvine-NVH-Intern-%28Internship-Summer-2027%29-CA-92618/1455399800/) · Summer 2027 | Irvine, CA, US | $32 to $36/hour | 2026-12-03 | no visa sponsorship |
 | Hyundai Motor America | [EV Drivability Intern (Internship - Summer 2027)](https://careers-americas.hyundai.com/hatci/job/Chino-EV-Drivability-Intern-%28Internship-Summer-2027%29-CA-91710/1455400900/) · Summer 2027 | Chino, CA, US | $30 to $36/hour | 2026-12-03 | no visa sponsorship |
 | Innovaccer Analytics | [4848 Intern- Product Design](https://apply.workable.com/j/6397F9D7BF) | San Francisco, California, United States |  | 2026-12-03 |  |
-| Olsson | [Student Internship - Environmental Sciences](https://job-boards.greenhouse.io/olsson/jobs/5499141008) · Summer 2027 | Denver, CO |  | 2026-12-03 | FY2026 H-1B LCAs (11) |
 | Western Midstream | [Membrane Testing Intern](https://careers.westernmidstream.com/job/Billerica-Membrane-Testing-Intern-MA-01821/1455324000/) | Billerica, MA, US |  | 2026-12-03 |  |
 | Yelp | [Community Intern, Cleveland](https://www.yelp.careers/us/en/job/15193) | Cleveland, Ohio, United States | $15/hour | 2026-12-03 |  |
 | The Corning Museum of Glass | [2027 Curatorial Internship](https://ats.rippling.com/the-corning-museum-of-glass/jobs/a30264bd-9a99-4642-a9ee-661e8a8cf0ce) · Summer 2027 | Corning, NY |  | 2026-12-03 |  |
@@ -440,8 +448,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Yelp | [Community Intern, Rhode Island](https://www.yelp.careers/us/en/job/14867) | Providence, Rhode Island, United States | $18/hour | 2026-11-24 |  |
 | Yelp | [Community Intern, Jacksonville](https://www.yelp.careers/us/en/job/14698) | Remote, Remote, United States | $18/hour | 2026-11-24 |  |
 | Cell Signaling Technology | [Commercial Internship](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731457006) | DANVERS, MA |  | 2026-11-24 | no visa sponsorship |
-| Ogilvy | [2027 The Ogilvy Group General Summer Internship](https://www.ogilvy.com/careers/4757274005?gh_jid=4757274005) · Summer | New York, New York | $20 to $25/hour | 2026-11-24 |  |
 | Ogilvy | [2027 The Ogilvy Group General Summer Internship](https://www.ogilvy.com/careers/4757341005?gh_jid=4757341005) · Summer | Chicago, United States | $20 to $25/hour | 2026-11-24 |  |
+| Ogilvy | [2027 The Ogilvy Group General Summer Internship](https://www.ogilvy.com/careers/4757274005?gh_jid=4757274005) · Summer | New York, New York | $20 to $25/hour | 2026-11-24 |  |
 | Seagate | [Seagate Total Rewards Summer 2027 Intern - Americas](https://seagatecareers.com/job/Longmont-Seagate-Total-Rewards-Summer-2027-Intern-Americas-CO-80501/1452797800/) · Summer 2027 | Longmont, United States | $22 to $29.50/hour | 2026-11-24 |  |
 | Yelp | [Community Intern, Dallas](https://www.yelp.careers/us/en/job/14535) | Dallas, Texas, United States | $15/hour | 2026-11-24 |  |
 | Yelp | [Community Intern, Kansas City](https://www.yelp.careers/us/en/job/14468) | Kansas City, Missouri, United States | $18/hour | 2026-11-24 |  |
@@ -748,11 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Significance, Inc. | [DoD Skillbridge Internship](https://jobs.lever.co/significanceinc/fbc975f3-bf8c-4254-ab18-27ae09461138) | Remote |  | 2026-11-05 | defense-linked, FY2026 H-1B LCAs (1) |
 | Hcvt | [M&A Advisory Internship - Summer 2027](https://jobs.lever.co/hcvt/98d68656-0dfb-4fa6-9a95-8d668022c588) · Summer 2027 | Pasadena, CA (hybrid) | $38/hour | 2026-11-05 | no visa sponsorship |
 | Third City Christian Church | [12-Month Internship](https://thirdcitychristianchurch.bamboohr.com/careers/27) · Fall 2027 | Grand Island, Nebraska, United States |  | 2026-11-05 |  |
-| JR's Landscape Services | [Internships - Now Accepting Applications](https://jrslandscapeservices.bamboohr.com/careers/34) | Groveland, Illinois, United States |  | 2026-11-05 |  |
-| Bethel University | [Dining Services Student Employee](https://ats.rippling.com/bethel-university-students/jobs/498daa08-3f79-4edd-abee-0c79ce76d452) · Fall 2026 | Saint Paul, MN |  | 2026-11-05 |  |
-| Pneu-Dart | [Interested in Other Jobs / Internship Opportunities at Pneu-Dart?](https://pneudart.bamboohr.com/careers/121) | Williamsport, Pennsylvania, United States |  | 2026-11-05 |  |
-| Shields Asphalt Paving | [Dispatch Intern](https://shieldsasphaltpaving.bamboohr.com/careers/38) | Bakerstown, Pennsylvania, United States |  | 2026-11-05 |  |
-| Zionsville Fellowship | [Pastoral Internship for M.Div Students](https://zionsvillefellowship.bamboohr.com/careers/33) | Zionsville, Indiana, United States | $20,000 | 2026-11-05 |  |
-| PATH Inc. | [Student Field Placement (Practicum/Internship)](https://pathcrisis.bamboohr.com/careers/67) | Bloomington, Illinois, United States |  | 2026-11-05 |  |
-| Chinburg | [General Internship Application](https://chinburg.bamboohr.com/careers/48) | Newmarket, New Hampshire, United States |  | 2026-11-05 |  |
-| NAI Northern California | [NAI NorCal - Commercial Real Estate - DoD Skillbridge Internship](https://jobs.lever.co/nainnorcal/c798af0d-d2ba-47b6-b94b-835fefdec40a) | San Jose, California |  | 2026-11-05 | defense-linked |

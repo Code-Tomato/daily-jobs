@@ -1,13 +1,12 @@
 # Early careers at employers with H-1B filing history: Design and creative
 
-59 open, newest first (by the date the scraper first saw them), updated 2026-12-28.
+58 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
 | Embedding VC | [Product UI/UX Designer - Junior Level](https://jobs.ashbyhq.com/embedding-vc/9fa3c147-2caa-4231-bd99-3cb7d76c180a) | San Francisco Bay Area |  | 2026-12-18 | FY2026 H-1B LCAs (1), visa sponsorship possible |
-| Smithsonian Institution | [Visual Information Specialist, (IS-1084-07)](https://trustcareers.si.edu/en/postings/a99c549a-11b2-40d2-b543-258ba6107b32) | Washington, DC |  | 2026-12-18 | FY2026 H-1B LCAs (3) |
 | Cricut | [UX Designer](https://jobs.smartrecruiters.com/Cricut/744000167502939-ux-designer) | South Jordan, UT, us (remote) |  | 2026-12-17 | FY2026 H-1B LCAs (23) |
 | Crunchyroll, LLC | [Junior Graphic Designer, Crunchyroll Ecommerce](https://boards.greenhouse.io/crunchyroll/jobs/8487430?gh_jid=8487430) | Los Angeles, California, United States (hybrid) | $64,720 to $80,000 | 2026-12-17 | FY2026 H-1B LCAs (31) |
 | Gradient Experience | [Video & Photo Intern](https://gradient.bamboohr.com/careers/126) | New York, New York, United States | $1,500/month | 2026-12-17 | FY2026 H-1B LCAs (1) |

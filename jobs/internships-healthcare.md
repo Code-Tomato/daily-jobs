@@ -1,11 +1,15 @@
 # Internships and co-ops: Healthcare
 
-3,096 open, newest first (by the date the scraper first saw them), updated 2026-12-28. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,100 open, newest first (by the date the scraper first saw them), updated 2026-12-29. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Milliman | [Information Technology Support 2027 Spring Intern (Part-time) - CMH Health](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=f1717c99-a586-4686-a549-769063f326d6) · Spring 2027 | Brookfield, WI, USA |  | 2026-12-29 | FY2026 H-1B LCAs (15) |
+| Munson Healthcare | [Medical Assistant Apprenticeship - Family Practice Clinic](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017635206-medical-assistant-apprenticeship-family-practice-clinic-) | Traverse City, Michigan, us | $17.01 to $17.26/hour | 2026-12-29 |  |
+| Paradigm Treatment Centers | [Intern Therapist, Idaho](https://job-boards.greenhouse.io/paradigmtreatmentcenters/jobs/4464587009) | Coeur d'Alene, Idaho, United States | $20/hour | 2026-12-29 |  |
+| Ramboll | [Intern, Environment & Health](https://jobs.smartrecruiters.com/Ramboll3/744000169151750-intern-environment-health) | Hartford, Connecticut, us | $25 to $30/hour | 2026-12-29 |  |
 | Ascension | [Nurse Intern Oncology](https://jobs.ascension.org/us/en/job/40494) | Wichita, KS, US |  | 2026-12-28 |  |
 | Ascension | [Nurse Intern Oncology](https://jobs.ascension.org/us/en/job/40495) | Wichita, KS, US |  | 2026-12-28 |  |
 | Ascension | [Nurse Intern Medical ICU](https://jobs.ascension.org/us/en/job/44551) | Wichita, KS, US |  | 2026-12-28 |  |
@@ -752,7 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105716) | 2070 THUNDERING HERD RD, Barboursville, West Virginia,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105342) | 300 CLYDESDALE TRL, Medina, Minnesota,United States | $30 to $42/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105528) | 1744 SUBURBAN AVE, Saint Paul, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105354) | 8468 TAMARACK BAY, Woodbury, Minnesota,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105308) | 2150 EAGLE CREEK LN., Woodbury, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105546) | 1515 COUNTY ROAD B W, Roseville, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105483) | 41 EAST CALHOUN STREET, Sumter, South Carolina,United States | $30 to $42/hour | 2026-11-16 |  |
