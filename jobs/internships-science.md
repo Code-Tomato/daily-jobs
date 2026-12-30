@@ -1,11 +1,13 @@
 # Internships and co-ops: Science and research
 
-133 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
+135 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Lilac Solutions | [Chemistry & Process Technology Intern, Summer 2027](https://ats.rippling.com/lilac-solutions/jobs/de46d47a-4ffc-4e04-bf38-1fe5317173a3) · Summer 2027 | Berkeley, CA |  | 2026-12-30 | FY2026 H-1B LCAs (1) |
+| General Matter | [Summer 2027 Internship - Chemical Engineering](https://job-boards.greenhouse.io/generalmatter/jobs/5376051008) · Summer 2027 | Los Angeles, CA | $30 to $40/hour | 2026-12-30 |  |
 | SOCOTEC | [Laboratory Technician Co-Op/Internship](https://jobs.smartrecruiters.com/Socotec/744000169171119-laboratory-technician-co-op-internship) | Hamptonburgh, NY, us |  | 2026-12-29 | FY2026 H-1B LCAs (3) |
 | MD Anderson | [Research Intern - Genetics](https://jobs.mdanderson.org/search/jobdetails/research-intern---genetics/cbb3786a-a05a-41a0-b4d8-e0929c2e1dd9) | Houston, Texas, US |  | 2026-12-24 |  |
 | MD Anderson | [Research Intern - Systems Biology](https://jobs.mdanderson.org/search/jobdetails/research-intern---systems-biology/d0ad0a9e-045a-4390-8610-e432440c00ef) | Houston, Texas, US | $28,000 to $37,440 | 2026-12-24 |  |

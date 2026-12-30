@@ -1,6 +1,6 @@
 # Internships and co-ops: Design and creative
 
-177 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
+177 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -14,7 +14,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Attain Sports | [Summer 2027 Gameday and Promotions Intern - Frederick Keys](https://job-boards.greenhouse.io/attainsports/jobs/5519757008) · Summer 2027 | Frederick, MD |  | 2026-12-24 |  |
 | Attain Sports | [Summer 2027 Photography Intern - Frederick Keys](https://job-boards.greenhouse.io/attainsports/jobs/5519816008) · Summer 2027 | Frederick, MD |  | 2026-12-24 |  |
 | Detroit Lions | [Summer Video Intern](https://job-boards.greenhouse.io/detroitlions/jobs/4765085005) · Summer | Allen Park, MI 48101 |  | 2026-12-24 |  |
-| Ascension Publishing Group | [Graphic Design Intern, App/Alto Team](https://apply.workable.com/j/6EEA69AC60) | United States |  | 2026-12-23 |  |
+| Ascension Publishing Group | [Graphic Design Intern, App/Alto Team](https://apply.workable.com/j/6EEA69AC60) | Exton, Pennsylvania, United States |  | 2026-12-23 |  |
 | Phoenix Contact | [Creative Media Intern - Summer 2027](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241714003) · Summer 2027 | Middletown, Pennsylvania |  | 2026-12-23 |  |
 | POOLHOUSE | [Intern, Design](https://apply.workable.com/j/5BDEC7DFD8) | Richmond, Virginia, United States | $13.75 to $18.40/hour | 2026-12-23 |  |
 | Farmers District 40 | [Agent Apprentice](https://jobs.ashbyhq.com/farmersd40/1f8286ae-01c3-4003-a6c9-1a9101040c2b) | Morgan Raleigh Agency - Battle Creek | $35,000 to $55,000 | 2026-12-22 |  |

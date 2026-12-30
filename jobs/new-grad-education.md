@@ -1,11 +1,14 @@
 # New grad and entry level: Education
 
-362 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
+363 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Green Tree School & Services | [1:1 Support](https://jobs.ashbyhq.com/Green-Tree-School-and-Services/afac86cb-debe-4663-94cc-6d4acb9d45f9) | Philadelphia, PA |  | 2026-12-30 |  |
+| Hope Center for Children | [Direct Care Family Teacher](https://hopecfc.bamboohr.com/careers/76) | Spartanburg, South Carolina, United States |  | 2026-12-30 |  |
+| SafePlace | [Community Advocate - Educator](https://safeplace.bamboohr.com/careers/179) | Olympia, Washington, United States |  | 2026-12-30 |  |
 | Texas Health Resources | [Admissions Specialist – Admitting ER](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013295&lang=en) | Plano |  | 2026-12-29 | FY2026 H-1B LCAs (6) |
 | Texas Children's Hospital | [Diabetes Educator II](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429906) | Houston, TX, United States |  | 2026-12-26 | FY2026 H-1B LCAs (15) |
 | Cedars-Sinai | [Research Grant Specialist I - Heart Institute - Makkar Team](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22901) | Los Angeles, CA, United States |  | 2026-12-25 |  |
@@ -39,11 +42,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | KIPP | [Elementary School Teacher (Grades 2–5) (SY 27-28)](https://jobs.smartrecruiters.com/KIPP/744000167493509-elementary-school-teacher-grades-2-5-sy-27-28-) | Columbus, OH, us |  | 2026-12-17 |  |
 | KIPP | [Kindergarten/ 1st Grade Building-Wide Support Teacher (Team Teacher- SY 27-28)](https://jobs.smartrecruiters.com/KIPP/744000167485209-kindergarten-1st-grade-building-wide-support-teacher-team-teacher-sy-27-28-) | Columbus, OH, us |  | 2026-12-17 |  |
 | KIPP | [Kindergarten/ 1st Grade Teacher (SY 27-28)](https://jobs.smartrecruiters.com/KIPP/744000167479926-kindergarten-1st-grade-teacher-sy-27-28-) | Columbus, OH, us |  | 2026-12-17 |  |
-| Revolution Prep | [Professional Remote Tutor - SAT/ACT & Academics](https://ats.rippling.com/revolution-prep-careers/jobs/20245f30-40a4-411b-85e2-3dfdb6826d7c) | IL (remote) | $25 to $29/hour | 2026-12-17 |  |
+| Revolution Prep | [Professional Remote Tutor - SAT/ACT & Academics](https://ats.rippling.com/revolution-prep-careers/jobs/20245f30-40a4-411b-85e2-3dfdb6826d7c) | AL (remote) | $25 to $29/hour | 2026-12-17 |  |
 | Revolution Prep | [Professional Remote Tutor - SAT/ACT Math & Academics](https://ats.rippling.com/revolution-prep-careers/jobs/fa449d25-d8f8-4e5c-b41f-663402563e0a) | FL (remote) | $25 to $29/hour | 2026-12-17 |  |
 | Texas Tech University | [Academic Advisor - EET and Foundational Engineering](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25898&siteid=5635&PageType=JobDetails&jobid=930567) | Lubbock, Texas, US | $16.39 to $26.25/hour | 2026-12-17 | FY2026 H-1B LCAs (87) |
 | East Harlem Tutorial Program | [After School Youth Worker (Fall and Spring)](https://job-boards.greenhouse.io/eastharlemtutorialprogram/jobs/8008133) | New York, New York, United States | $17/hour | 2026-12-17 |  |
-| UC San Diego | [Graduate Academic Affairs Advisor - 142450](https://employment.ucsd.edu/graduate-academic-affairs-advisor-142450/job/CF11152A7245DB83697585BECCAAECA1) | San Diego, CA, US | $35 to $37/hour | 2026-12-16 |  |
 | The Arc of the Capital Area | [Substitute Community Program Instructor – Central Texas](https://arcaustin.bamboohr.com/careers/77) | Austin, Texas, United States |  | 2026-12-16 |  |
 | Parallel | [Speech-Language Pathologist – California (26-27 School Year)](https://job-boards.greenhouse.io/parallellearning/jobs/4764768005) | United States | $52 to $66/hour | 2026-12-16 |  |
 | Texas State University | [Academic Advisor I - Science Advising](https://jobs.hr.txstate.edu/postings/59561) | San Marcos, TX |  | 2026-12-16 | FY2026 H-1B LCAs (34) |
@@ -120,7 +122,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AHRC NYC | [Maintenance Worker (School) - Queens](https://jobs.smartrecruiters.com/AHRCNYC1/744000162095349-maintenance-worker-school-queens) | Queens, New York, us | $39,500 | 2026-11-18 | FY2026 H-1B LCAs (12) |
 | Covista | [FNP Capstone Practicum/Intensive - Part-time Faculty](https://jobs.smartrecruiters.com/Covista/744000161835039-fnp-capstone-practicum-intensive-part-time-faculty) | Remote, REMOTE, us |  | 2026-11-17 | FY2026 H-1B LCAs (8) |
 | LaAmistad | [Afterschool Classroom Teacher](https://laamistadinc.bamboohr.com/careers/499) | Atlanta, Georgia, United States |  | 2026-11-17 | no visa sponsorship |
-| Magical Beginnings | [Toddler Teacher - Paid Winter Break](https://jobs.lever.co/magicalbeginningslc/e238f1c0-f156-45e6-a609-2dbfb3e7ee96) | South Peabody, MA |  | 2026-11-17 |  |
 | Vivvi Early Learning | [Substitute Early Childhood Teacher - New York City](https://job-boards.greenhouse.io/vivvi/jobs/5530359003) | New York City | $20 to $23/hour | 2026-11-17 |  |
 | Texas Children's Hospital | [Childbirth Parenting Educator - PER DIEM, Saturday Sunday ONLY](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/428640) | Houston, TX, United States |  | 2026-11-13 | FY2026 H-1B LCAs (15) |
 | Assessment Intervention Management | [Math Test Prep Tutor and/or English Test Prep Tutor](https://assessment-intervention-management.breezy.hr/p/672addd8fec2-math-test-prep-tutor-and-or-english-test-prep-tutor) | San Antonio, TX | $25 to $40/hour | 2026-11-13 | no visa sponsorship |
@@ -130,7 +131,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Uncommon Schools | [High School Spanish Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000161375429-high-school-spanish-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-13 | FY2026 H-1B LCAs (4) |
 | Uncommon Schools | [High School ELA Teacher](https://jobs.smartrecruiters.com/UncommonSchools/744000161375219-high-school-ela-teacher) | Boston, Massachusetts, us | $71,000 to $116,000 | 2026-11-13 | FY2026 H-1B LCAs (4) |
 | Studyfetch | [Tutors](https://ats.rippling.com/studyfetch/jobs/f7a32366-8db5-4928-9c14-b60b5ddf2d65) | Beverly Hills, CA | $200 to $250/hour | 2026-11-12 | FY2026 H-1B LCAs (2) |
-| Brella | [Teacher - Pasadena](https://brella.breezy.hr/p/4ff105a72e15-teacher-pasadena) | Pasadena, CA |  | 2026-11-11 |  |
+| Brella | [Teacher - Pasadena](https://brella.breezy.hr/p/4ff105a72e15-teacher-pasadena) | Pasadena, CA | $21.50 to $24.50/hour | 2026-11-11 |  |
 | Big Ideas Educational Services | [Afterschool PE Teacher - 3PM-6PM](https://bigideas.bamboohr.com/careers/148) | Miami-Gardens, Florida, United States |  | 2026-11-11 |  |
 | DREAM | [[Immediate Start] Recess Coach - Mott Haven Elementary and Middle School](https://jobs.lever.co/wearedream/6ef77656-9bef-492b-aee3-d62e7de5f562) | New York, NY - Multi-Site | $17.50 to $18/hour | 2026-11-11 |  |
 | FLIPANY | [Per Diem Instructor](https://flipany.bamboohr.com/careers/294) | Belle Glade, Florida, United States |  | 2026-11-10 |  |
@@ -323,7 +324,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | The SwimSquad | [2025 Private Swim Instructor and/or Private Party Lifeguard in Manalapan, NJ](https://the-swim-squad.breezy.hr/p/0e4732aba82d-2025-private-swim-instructor-and-or-private-party-lifeguard-in-manalapan-nj) | Manalapan, NJ | $20 to $40/hour | 2026-11-04 |  |
 | Rhaegal - Arago Sandbox | [Tutor (800 A)](https://jobs.smartrecruiters.com/RhaegalSandbox/744000035615965-tutor-800-a-) | Buffalo Grove, IL, us |  | 2026-11-04 |  |
 | Kokua Education - LinkedIn | [Substitute Teacher - Austin, TX](https://job-boards.greenhouse.io/kokualinkedin/jobs/7684005002) | Austin, TX | $150 to $200/hour | 2026-11-04 |  |
-| BattleCreek Church | [Part Time Teacher (BattleCreek Kids PM Ministry)](https://ats.rippling.com/battlecreekchurch/jobs/17101a24-b3e5-4489-b533-4765c25e3934) | Broken Arrow, OK | $16/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
+| BattleCreek Church | [Part Time Teacher (BattleCreek Kids PM Ministry)](https://ats.rippling.com/battlecreekchurch/jobs/17101a24-b3e5-4489-b533-4765c25e3934) | Jenks, OK | $16/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Thrive Training Center | [Instructor II](https://thrivetc.bamboohr.com/careers/13) | Atascadero, California, United States |  | 2026-11-04 |  |
 | Thrive Training Center | [Instructor II](https://thrivetc.bamboohr.com/careers/14) | Paso Robles, California, United States |  | 2026-11-04 |  |
 | Oswegoland Park District | [Preschool Teacher (Fall)](https://oswegolandparkdistrict.bamboohr.com/careers/32) | Oswego, Illinois, United States | $19 to $21/hour | 2026-11-04 |  |

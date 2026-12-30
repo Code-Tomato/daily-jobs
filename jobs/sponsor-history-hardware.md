@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: Hardware, chips and embedded
 
-364 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
+366 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Lilac Solutions | [Process Engineer Intern – Separation Technologies, Summer 2027](https://ats.rippling.com/lilac-solutions/jobs/8d7d7543-274b-4530-b437-3c1412642cf7) · Summer 2027 | Berkeley, CA |  | 2026-12-30 | FY2026 H-1B LCAs (1) |
 | Google | [Data Center Facilities Technician I, Electrical](https://www.google.com/about/careers/applications/jobs/results/106428247314440902) | Henderson, NV, USA | $86,000 to $118,000 | 2026-12-29 | FY2026 H-1B LCAs (8,870) |
 | Kiewit | [Substation Engineer - Kiewit Power Engineering](https://kiewitcareers.kiewit.com/job/Raleigh-Substation-Engineer-Kiewit-Power-Engineering-NC-27601/1426396200/) | Raleigh, NC, US |  | 2026-12-29 | FY2026 H-1B LCAs (17) |
 | Siemens | [Electrical Assembler- 2nd Shift](https://jobs.siemens.com/en_US/externaljobs/JobDetail/527139) | Wendell, North Carolina, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (68) |
@@ -54,6 +55,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Shield AI | [Electrical Engineer I, X-BAT (New Grad)](https://jobs.ashbyhq.com/shield/10eb4e64-8f2d-473f-a53a-1dc53e90f1d6) | Seattle, WA, US |  | 2026-12-16 | defense-linked, FY2026 H-1B LCAs (2) |
 | Karman Industries | [Mechanical Design Engineer, Electrical Routing](https://jobs.ashbyhq.com/Karman%20Industries/db1718d7-5331-4db0-9150-4f2d359eb924) | Los Angeles |  | 2026-12-16 | FY2026 H-1B LCAs (1) |
 | SiTime Corporation | [Associate Electronics Engineer / 1565](https://job-boards.greenhouse.io/sitimecorporation/jobs/4453100009) | California, Santa Clara | $86,300 to $113,850 | 2026-12-16 | FY2026 H-1B LCAs (18) |
+| SiTime Corporation | [Engineer I, Test / 1794](https://job-boards.greenhouse.io/sitimecorporation/jobs/4452968009) | Arizona, Tempe |  | 2026-12-16 | FY2026 H-1B LCAs (18) |
 | Shield AI | [2027 Summer Intern - Hardware Test, Mechanical Engineering - 6426](https://jobs.ashbyhq.com/shield/ae99a34d-b5cc-44de-88ce-2aebe6874d0b) · Summer 2027 | Seattle, WA, US |  | 2026-12-16 | defense-linked, FY2026 H-1B LCAs (2) |
 | RosaicLabs | [CPU Architecture & Performance Engineer - Intern](https://jobs.lever.co/rosaiclabs/5c1436d6-6bb3-4978-8e3e-bdd103cbbcab) | Santa Clara, CA |  | 2026-12-16 | FY2026 H-1B LCAs (7) |
 | RosaicLabs | [CPU Design Verification Engineer - Intern](https://jobs.lever.co/rosaiclabs/11a93b50-2472-4ec9-85d9-c99a3a17405e) | Santa Clara, CA |  | 2026-12-16 | FY2026 H-1B LCAs (7) |
@@ -132,9 +134,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Analog Devices | [Digital Design Engineering Intern - Summer 2027](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-TX-Austin-Plaza-on-the-Lake/Digital-Design-Engineering-Intern---Summer-2027_R268548) · Summer 2027 | US, TX, Austin, Plaza on the Lake |  | 2026-11-20 | FY2026 H-1B LCAs (233) |
 | Lightmatter | [Electrical Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473816008?gh_jid=5473816008) · Summer 2027 | Boston, MA | $40 to $45/hour | 2026-11-20 | FY2026 H-1B LCAs (27) |
 | Lightmatter | [Electrical Engineering Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5479814008?gh_jid=5479814008) · Summer 2027 | Mountain View, CA | $43 to $47/hour | 2026-11-20 | FY2026 H-1B LCAs (27) |
-| Lightmatter | [Analog Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008) · Summer 2027 | Mountain View, CA | $53 to $57/hour | 2026-11-20 | FY2026 H-1B LCAs (27) |
 | Lightmatter | [Analog Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008) · Summer 2027 | Boston, MA; Mountain View, CA | $50 to $57/hour | 2026-11-20 | FY2026 H-1B LCAs (27) |
 | Lightmatter | [Analog Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008) · Summer 2027 | Mountain View, CA | $53 to $57/hour | 2026-11-20 | FY2026 H-1B LCAs (27) |
+| Lightmatter | [Analog Engineering Intern - Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008) · Summer 2027 | Mountain View, CA | $53 to $57/hour | 2026-11-20 | FY2026 H-1B LCAs (27) |
 | Lightmatter | [Chip Architecture Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5468924008?gh_jid=5468924008) · Summer 2027 | Boston, MA; Mountain View, CA | $57 to $67/hour | 2026-11-20 | FY2026 H-1B LCAs (27) |
 | LotusWorks | [Engineering Internship - Quality and Commissioning](https://job-boards.eu.greenhouse.io/lotusworks/jobs/4915077101) | New Albany, Ohio, United States |  | 2026-11-20 | FY2026 H-1B LCAs (2) |
 | BAYADA Home Health Care | [Caregiver / DSP](https://jobs.bayada.com/en/jobs?gh_jid=8949727002) | Hickory, NC 28601 / 35.763055375 / -81.322928947 | $16/hour | 2026-11-19 | FY2026 H-1B LCAs (1) |
@@ -194,7 +196,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8931803002) | Wilmington, NC 28401 / 34.228886611 / -77.938820083 | $16/hour | 2026-11-06 | FY2026 H-1B LCAs (1) |
 | Metalenz | [Optical Metrology Intern Summer 2027](https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4) · Summer 2027 | Boston, MA | $5,500 to $8,500/month | 2026-11-06 | FY2026 H-1B LCAs (1) |
 | Ultima Genomics | [Firmware Engineer I](https://job-boards.greenhouse.io/ultimagenomics/jobs/6250742004) | Fremont, California, United States | $95,000 | 2026-11-06 | FY2026 H-1B LCAs (5) |
-| Simbe Robotics | [Hardware / Mechanical Engineering Intern — Spring & Summer 2027](https://jobs.lever.co/SimbeRobotics/715377a7-1dc0-41b9-8146-ac2d2d752ca3) · Summer 2027 | San Francisco Bay Area |  | 2026-11-05 | FY2026 H-1B LCAs (2) |
+| Simbe Robotics | [Hardware / Mechanical Engineering Intern — Summer 2027](https://jobs.lever.co/SimbeRobotics/715377a7-1dc0-41b9-8146-ac2d2d752ca3) · Summer 2027 | San Francisco Bay Area |  | 2026-11-05 | FY2026 H-1B LCAs (2) |
 | Pivotal Systems | [Junior Electrical Engineer](https://pivotalsys.bamboohr.com/careers/91) | Reno, Nevada, United States |  | 2026-11-05 | FY2026 H-1B LCAs (5) |
 | Mainspring Energy | [Electrical R&D Technician](https://jobs.lever.co/mainspringenergy/23351fbd-4d39-4ff0-8d1f-f94c6be2e019) | Menlo Park, CA |  | 2026-11-05 | FY2026 H-1B LCAs (21) |
 | BranchPattern | [Electrical Engineering Intern - Summer 2027](https://improvinglife.bamboohr.com/careers/250) · Summer 2027 | Kansas City, Missouri, United States |  | 2026-11-05 | FY2026 H-1B LCAs (1) |
@@ -235,7 +237,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | LG Energy Solution Arizona | [Engineer I, Equipment](https://job-boards.greenhouse.io/lgenergyaz/jobs/5441942008) | Queen Creek, Arizona |  | 2026-11-04 | FY2026 H-1B LCAs (13) |
 | Solidigm | [Supply Chain & Procurement Intern for Integrated Circuits (ICs)](https://jobs.smartrecruiters.com/Solidigm/744000152988100-supply-chain-procurement-intern-for-integrated-circuits-ics-) | San Jose, CA, us |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
 | BAYADA Home Health Care | [Part-time DSP - IDD Support Professional](https://jobs.bayada.com/en/jobs?gh_jid=8858238002) | Camp Hill, PA 17001 / 40.249157 / -76.922516 | $18/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| Defendify | [Level 1 SOC Analyst](https://defendify.breezy.hr/p/71eac7fbd06b-level-1-soc-analyst) | Portland, ME |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | ChargePoint | [Power Systems Control Intern](https://www.chargepoint.com/about/opportunities/job/?gh_jid=8716808002) | US-CA-Campbell-254 |  | 2026-11-04 | FY2026 H-1B LCAs (21) |
 | Loenbro | [Electrical Apprentice](https://job-boards.greenhouse.io/loenbro/jobs/4397930009) | New Mexico |  | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | Voyant Photonics | [Electrical Engineer - Analog & Mixed-Signal](https://jobs.ashbyhq.com/voyant-photonics/ae08246e-3f98-4c39-91cf-bbd76e600f6a) | New York Office (HQ) |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
@@ -262,6 +263,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Mesh Optical Technologies | [Electrical Integration & Test Engineer](https://job-boards.greenhouse.io/meshopticaltechnologies/jobs/4134655009) | Gardena, CA | $115,000 to $140,000 | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Mesh Optical Technologies | [Mechanical Integration & Test Engineer](https://job-boards.greenhouse.io/meshopticaltechnologies/jobs/4134652009) | Gardena, CA | $110,000 to $135,000 | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8364462002) | Blairsville, PA 15717 / 40.439079393 / -79.250074053 | $17.50 to $18/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
+| Nox Group | [ELECTRICAL ESTIMATOR](https://noxgroup.us/careers/?gh_jid=4956975008) | Tulsa, Oklahoma, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | AHRC NYC | [DSP Paid Internship Program - NYC Youth (18-24yrs. old)](https://jobs.smartrecruiters.com/AHRCNYC1/744000079755635-dsp-paid-internship-program-nyc-youth-18-24yrs-old-) | New York, NY, us | $18/hour | 2026-11-04 | FY2026 H-1B LCAs (12) |
 | BAYADA Home Health Care | [Habilitation Technician (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8126299002) | Chester, PA 19013 / 39.850677829 / -75.375023292 | $18/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Nox Group | [Electrical Apprenticeship Interest](https://noxgroup.us/careers/?gh_jid=4882204008) | ALL; Austin, Texas, United States; Phoenix, Arizona, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |

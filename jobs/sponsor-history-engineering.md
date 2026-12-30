@@ -1,11 +1,13 @@
 # Early careers at employers with H-1B filing history: Other engineering
 
-136 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
+133 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Diamond Foundry | [Summer R&D Intern](https://jobs.lever.co/diamondfoundry/f8007144-e63d-4bea-8936-85af8a1697ff) · Summer | Bay Area, California | $30,000 | 2026-12-30 | FY2026 H-1B LCAs (9) |
+| LG Energy Solution Arizona | [Engineer I, Production](https://job-boards.greenhouse.io/lgenergyaz/jobs/5369341008) | Queen Creek, Arizona |  | 2026-12-30 | FY2026 H-1B LCAs (13) |
 | Intuitive Surgical | [Reinforcement Learning Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000169163197-reinforcement-learning-engineer-intern) | Sunnyvale, CA, us |  | 2026-12-29 | FY2026 H-1B LCAs (19) |
 | SOCOTEC | [Life Safety – Fire & Life Safety Engineering Intern](https://jobs.smartrecruiters.com/Socotec/744000168909285-life-safety-fire-life-safety-engineering-intern) | Coral Gables, FL, us |  | 2026-12-25 | FY2026 H-1B LCAs (3) |
 | SOCOTEC | [Life Safety – Fire & Life Safety Engineering Intern](https://jobs.smartrecruiters.com/Socotec/744000168909639-life-safety-fire-life-safety-engineering-intern) | Worcester, MA, us |  | 2026-12-25 | FY2026 H-1B LCAs (3) |
@@ -19,7 +21,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Anchor QEA | [Internship - Coastal Engineering](https://anchorqea.bamboohr.com/careers/884) | Corpus Christi, Texas, United States | $23/hour | 2026-12-16 | FY2026 H-1B LCAs (2) |
 | BorgWarner | [Engineering Intern - Powdered Metal Manfacturing](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Livonia---Michigan---USA/Engineering-Intern---Powdered-Metal-Manfacturing_R2026-4874) | Livonia - Michigan - USA |  | 2026-12-16 | FY2026 H-1B LCAs (3) |
 | ZEDEDA Inc | [Early Career & Internships (Opportunistic)](https://ats.rippling.com/zededa/jobs/ab1cfcd1-b531-4c3b-9d5b-e0da72dbd7a8) · Summer 2027 | San Jose, CA |  | 2026-12-16 | FY2026 H-1B LCAs (2) |
-| SiTime Corporation | [Engineer 1, Test / 1794](https://job-boards.greenhouse.io/sitimecorporation/jobs/4452968009) | California, Santa Clara |  | 2026-12-16 | FY2026 H-1B LCAs (18) |
 | Shield AI | [Engineer I, Quality (R5976)](https://jobs.ashbyhq.com/shield/dd6f21a8-c591-4c14-8d49-16e1c09d6a27) | Seattle, WA, US |  | 2026-12-16 | defense-linked, FY2026 H-1B LCAs (2) |
 | Daimler Truck North America | [Product Integrity Engineer I](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Portland-OR-US/Product-Integrity-Engineer-I_DT-20999) | Portland, OR US | $71,000 to $91,000 | 2026-12-13 | FY2026 H-1B LCAs (30) |
 | Monolithic Power Systems | [Field Applications Engineer Intern](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose-CA/Field-Applications-Engineer-Intern_R-2192) | San Jose, CA | $40 to $45/hour | 2026-12-12 | FY2026 H-1B LCAs (24) |
@@ -71,8 +72,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5462623008) | Allen, Texas, United States | $20 to $30/hour | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5462676008) | Denver, Colorado, United States | $20 to $30/hour | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5462641008) | Denver, Colorado, United States | $20 to $30/hour | 2026-11-04 | FY2026 H-1B LCAs (2) |
-| SOCOTEC | [Life Safety – Fire & Life Safety Engineering Intern](https://jobs.smartrecruiters.com/Socotec/744000157922529-life-safety-fire-life-safety-engineering-intern) | Worcester, MA, us |  | 2026-11-04 | FY2026 H-1B LCAs (3) |
-| SOCOTEC | [Life Safety – Fire & Life Safety Engineering Intern](https://jobs.smartrecruiters.com/Socotec/744000157921000-life-safety-fire-life-safety-engineering-intern) | Coral Gables, FL, us |  | 2026-11-04 | FY2026 H-1B LCAs (3) |
 | SOCOTEC | [Life Safety – Fire & Life Safety Engineering Intern](https://jobs.smartrecruiters.com/Socotec/744000157922330-life-safety-fire-life-safety-engineering-intern) | Boston, MA, us |  | 2026-11-04 | FY2026 H-1B LCAs (3) |
 | Skydio | [PhD Autonomy Engineer Intern, 2027](https://jobs.ashbyhq.com/skydio/fe26fdf8-15b2-44e6-8e43-ace13431453c) | San Mateo, California, United States | $47 to $70/hour | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (36) |
 | Skydio | [Autonomy Engineer Intern, 2027](https://jobs.ashbyhq.com/skydio/d39c46ce-a4e9-45d2-99bf-17e3b7dac34b) | San Mateo, California, United States | $47 to $70/hour | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (36) |
@@ -84,9 +83,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BillionToOne | [Automation Service Engineer I/II, Oncology](https://job-boards.greenhouse.io/billiontoone/jobs/4733813005) | Menlo Park, CA | $179,169 | 2026-11-04 | FY2026 H-1B LCAs (8) |
 | Olsson | [Entry-Level Engineer - Water/Wastewater](https://job-boards.greenhouse.io/olsson/jobs/5420753008) | Springfield, MO |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
 | Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5362903008) | Columbia, Maryland, United States | $20 to $30/hour | 2026-11-04 | FY2026 H-1B LCAs (2) |
-| HP Hood | [R&D Technical Documentation Specialist I](https://job-boards.greenhouse.io/hoodhp/jobs/5408675008) | Wilmington, MA | $78,000 to $88,000 | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | H3X Technologies | [Electromagnetics Engineering Intern (Spring)](https://jobs.ashbyhq.com/h3x-technologies/930b8250-4c6d-4df0-a326-892fd594759a) · Summer 2027 | Louisville, Colorado | $23 to $37/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| Tulip Interfaces | [Ecosystem Engineer Co-op](https://tulip.co/careers/job-posting/?gh_jid=7763800003) | Somerville, MA | $25 to $27/hour | 2026-11-04 | FY2026 H-1B LCAs (6) |
 | Olsson | [Entry-Level Bridge Engineer](https://job-boards.greenhouse.io/olsson/jobs/5381192008) | Overland Park, KS |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
 | Designed Conveyor Systems | [Controls Commissioning Engineer](https://job-boards.greenhouse.io/designedconveyorsystems/jobs/7776491003) | Franklin, TN or Remote |  | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | LG Energy Solution Arizona | [Engineer I, Production](https://job-boards.greenhouse.io/lgenergyaz/jobs/5285782008) | Queen Creek, Arizona |  | 2026-11-04 | FY2026 H-1B LCAs (13) |

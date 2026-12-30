@@ -1,11 +1,12 @@
 # Internships and co-ops: Education
 
-74 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
+74 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Seaway Valley Prevention Council | [Prevention Intern](https://svpc.bamboohr.com/careers/83) | Ogdensburg, New York, United States |  | 2026-12-30 |  |
 | Ace Electric | [Apprenticeship Instructor (Bilingual)](https://aceelectric.bamboohr.com/careers/1112) | VALDOSTA, Georgia, United States |  | 2026-12-29 |  |
 | Phipps Conservatory | [Discovery Education Intern](https://phippsconservatory.bamboohr.com/careers/111) | Pittsburgh, Pennsylvania, United States |  | 2026-12-23 |  |
 | The Wonderful Company | [Wonderful Education Internship, High School Success](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300228-wonderful-education-internship-high-school-success) | Shafter, CA, us | $19/hour | 2026-12-22 | clearance |
@@ -38,7 +39,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Seattle Sounders FC & Seattle Reign FC | [2027 Performance Internship (Educational) - Reign FC](https://job-boards.greenhouse.io/seattlesoundersfc/jobs/4759292005) | Tukwila, WA |  | 2026-12-01 | no visa sponsorship |
 | HOPKINS HOUSE-A CENTER FOR CHILDREN AND THEIR FAMILIES | [APPRENTICE TEACHER](https://hopkinshse.bamboohr.com/careers/68) | Franconia, Virginia, United States |  | 2026-11-30 |  |
 | Firestorm | [Curriculum Internship](https://jobs.gem.com/firestorm/am9icG9zdDqq7zt4nZbYlrlc3zt_7up4) | San Diego, CA | $28 to $34/hour | 2026-11-26 | US citizens/persons only, clearance |
-| AECOM | [High School Water Intern](https://jobs.smartrecruiters.com/AECOM2/744000162558310-high-school-water-intern) | Denver, CO, us |  | 2026-11-20 | US citizens/persons only |
 | TikTok | [LIVE Campaign, Education, & GTM Project Intern (TikTok LIVE-AMS) - 2027 Start](https://lifeattiktok.com/search/7706578355895388421) | Los Angeles, California, United States of America |  | 2026-11-19 | FY2026 H-1B LCAs (409) |
 | SiriusXM | [Spring Intern, Music Library - Part-Time](https://careers.siriusxm.com/careers-home/jobs/17678) · Spring | New York, New York | $18/hour | 2026-11-13 |  |
 | Clark Art Institute | [Rodgers' Spring Intern- Community and Family Programs](https://clarkart.bamboohr.com/careers/64) · Spring | Williamstown, Massachusetts, United States |  | 2026-11-12 |  |

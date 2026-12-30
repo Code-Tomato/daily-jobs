@@ -1,12 +1,68 @@
 # New grad and entry level: Finance, accounting and banking
 
-2,586 open, newest first (by the date the scraper first saw them), updated 2026-12-29. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+2,560 open, newest first (by the date the scraper first saw them), updated 2026-12-30. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
-| City of New York | [Portfolio Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017644436-portfolio-specialist) | New York City, NY, us |  | 2026-12-29 |  |
+| City of New York | [Portfolio Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017662266-portfolio-specialist) | New York City, NY, us |  | 2026-12-30 |  |
+| Huntington Bank | [Customer Experience Banker Non NMLS](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Madison-Heights-MI/Customer-Experience-Banker-Non-NMLS_R0078851-1) | Madison Heights, MI |  | 2026-12-30 | no visa sponsorship |
+| JPMorgan Chase | [Virtual Banker II - Garage - Plano, TX or Columbus, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210797636) | Columbus, OH, United States (remote) |  | 2026-12-30 |  |
+| JPMorgan Chase | [Associate Relationship Banker - Pickerington North - Pickerington, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819196) | Pickerington, OH, United States |  | 2026-12-30 |  |
+| Woongjin, Inc | [Logistic Billing Analyst](https://jobs.smartrecruiters.com/WJCompany/744000169299648-logistic-billing-analyst) | Cerritos, CA, us |  | 2026-12-30 | FY2026 H-1B LCAs (1) |
+| AlphaX | [Tax CPA](https://apply.workable.com/j/FD9A55A828) | Paramus, New Jersey, United States |  | 2026-12-30 |  |
+| Citizens | [Wealth Ops Specialist - Johnston, RI OR Charlotte, NC](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/50872) | Johnston, RI, United States |  | 2026-12-30 |  |
+| Distro | [Payroll Specialist](https://jobs.lever.co/distro/c0c08c9d-e580-42cf-9ba0-279984044166) | Duluth, Georgia | $21 to $24.50/hour | 2026-12-30 |  |
+| Evoplay Games | [Junior Accountant](https://job-boards.eu.greenhouse.io/evoplaygames/jobs/5090018101) | Remote |  | 2026-12-30 |  |
+| First Service Bank | [Lending Relationship Specialist](https://ats.rippling.com/firstservicebank/jobs/0482c0c2-b65f-4948-97ee-af3b10cef068) | Maumelle, AR |  | 2026-12-30 |  |
+| Frost Bank | [Commercial Loan Documentation Specialist I](https://careers.frostbank.com/us/en/job/R262589) | San Antonio, Texas, United States of America |  | 2026-12-30 | FY2026 H-1B LCAs (18) |
+| Glsllc | [Financial Planning Specialist - December 2026 - May 2027 Grads](https://jobs.lever.co/glsllc/a67a9811-0673-4f8c-9d5a-7ca1a881a3ba) | Greenville, South Carolina |  | 2026-12-30 |  |
+| Huntington Bank | [Customer Experience Banker](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Warren-OH/Customer-Experience-Banker_R0078750-1) | Warren, OH |  | 2026-12-30 | no visa sponsorship |
+| Huntington Bank | [Customer Experience Banker - Columbiana](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbiana-OH/Customer-Experience-Banker---Columbiana_R0078687) | Columbiana, OH |  | 2026-12-30 | no visa sponsorship |
+| Huntington Bank | [Customer Experience Banker](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Bethel-Park-PA/Customer-Experience-Banker_R0078646-1) | Bethel Park, PA |  | 2026-12-30 | no visa sponsorship |
+| Huntington Bank | [Customer Experience Banker - Westfield, IN (32-35 Hours/week)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Westfield-IN/Customer-Experience-Banker---Westfield--IN--32-35-Hours-week-_R0078878) | Westfield, IN |  | 2026-12-30 | no visa sponsorship |
+| Huntington Bank | [Customer Experience Banker - Cincinnati North College Hill](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Cincinnati-OH/Customer-Experience-Banker---Cincinnati-North-College-Hill_R0077652) | Cincinnati, OH |  | 2026-12-30 | no visa sponsorship |
+| Huntington Bank | [Customer Experience Banker - Toledo Riverwalk](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Toledo-OH/Customer-Experience-Banker---Toledo-Riverwalk_R0078786) | Toledo, OH |  | 2026-12-30 | no visa sponsorship |
+| Huntington Bank | [Customer Experience Banker - Belleville, MI (30-35 hrs week)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Belleville-MI/Customer-Experience-Banker---Belleville--MI---30-35-hrs-week-_R0078627-1) | Belleville, MI |  | 2026-12-30 | no visa sponsorship |
+| Huntington Bank | [Customer Experience Banker - Apple Valley](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Apple-Valley-MN/Customer-Experience-Banker---Apple-Valley_R0078900) | Apple Valley, MN | $22 to $24/hour | 2026-12-30 | no visa sponsorship |
+| Huntington Bank | [Customer Experience Banker - Lebanon](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Lebanon-OH/Customer-Experience-Banker---Lebanon_R0078898) | Lebanon, OH |  | 2026-12-30 | no visa sponsorship |
+| Huntington Bank | [Customer Experience Banker-(Rockford, MI)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Rockford-MI/Customer-Experience-Banker--Rockford--MI-_R0078881) | Rockford, MI |  | 2026-12-30 | no visa sponsorship |
+| JPMorgan Chase | [Credit Card Customer Service Account Specialist I](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811383) | Heathrow, FL, United States |  | 2026-12-30 |  |
+| JPMorgan Chase | [Associate Relationship Banker - Riverside and Royal Crest Branch - Austin, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817612) | Austin, TX, United States |  | 2026-12-30 |  |
+| JPMorgan Chase | [Relationship Banker - Peninsula Market - Daly City, CA and Surrounding Areas](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819653) | Daly City, CA, United States |  | 2026-12-30 |  |
+| JPMorgan Chase | [Relationship Banker - Peninsula Market - San Mateo, CA and Surrounding Areas](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819689) | San Mateo, CA, United States |  | 2026-12-30 |  |
+| JPMorgan Chase | [Relationship Banker- Southeast Valley- Phoenix, AZ](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820123) | Phoenix, AZ, United States |  | 2026-12-30 |  |
+| JPMorgan Chase | [Associate Relationship Banker- Southeast Valley- Chandler, AZ](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820239) | Chandler, AZ, United States |  | 2026-12-30 |  |
+| JPMorgan Chase | [Relationship Banker - Chicago North Shore Market - Highland Park, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820285) | Highland Park, IL, United States |  | 2026-12-30 |  |
+| Lendz Financial | [Mortgage Account Manager](https://job-boards.greenhouse.io/lendzfinancial/jobs/5521448008) | US / Remote |  | 2026-12-30 |  |
+| Money Mart | [Financial Service Representative](https://job-boards.greenhouse.io/moneymart/jobs/5521492008) | Fort Lauderdale, FL, United States |  | 2026-12-30 |  |
+| NextEra Energy | [Credit Risk Administrator I](https://jobs.nexteraenergy.com/job/Miami-Credit-Risk-Administrator-I-FL-33134/1461741000/) | Miami, FL, US |  | 2026-12-30 |  |
+| Nexxen | [Programmatic Trader](https://jobs.ashbyhq.com/nexxen/d3ae83bf-7862-4d03-8d74-8c394ad85585) | Los Angeles, CA (hybrid) | $65,000 to $85,000 | 2026-12-30 | FY2026 H-1B LCAs (6) |
+| Regions Financial | [Relationship Banker I - Fort Smith Main Branch](https://careers.regions.com/us/en/job/R108567) | Fort Smith, Arkansas, United States of America | $35,640.99 to $42,192 | 2026-12-30 |  |
+| Regions Financial | [Relationship Banker I - Mandeville Branch](https://careers.regions.com/us/en/job/R108565) | Mandeville, Louisiana, United States of America | $39,601.10 to $46,880 | 2026-12-30 |  |
+| Regions Financial | [Relationship Banker II - Harrison Hester Branch](https://careers.regions.com/us/en/job/R108564) | Harrison, Arkansas, United States of America | $39,663.37 to $47,437.60 | 2026-12-30 |  |
+| Regions Financial | [Relationship Banker I - Huffman Branch - Birmingham AL](https://careers.regions.com/us/en/job/R107310) | Birmingham, Alabama, United States of America | $39,601.10 to $46,880 | 2026-12-30 |  |
+| Regions Financial | [Relationship Banker I - Milton FL Branch](https://careers.regions.com/us/en/job/R108574) | Milton, Florida, United States of America | $37,621.05 to $44,536 | 2026-12-30 |  |
+| Regions Financial | [Relationship Banker I - University Murray Branch](https://careers.regions.com/us/en/job/R108577) | Murray, Kentucky, United States of America |  | 2026-12-30 |  |
+| Regions Financial | [Relationship Banker II - Picayune](https://careers.regions.com/us/en/job/R108575) | Picayune, Mississippi, United States of America | $43,814.19 to $52,402 | 2026-12-30 |  |
+| Regions Financial | [Relationship Banker II - Elberton Branch](https://careers.regions.com/us/en/job/R108578) | Elberton, Georgia, United States of America | $43,814.19 to $52,402 | 2026-12-30 |  |
+| Regions Financial | [Relationship Banker II - Brownsville Branch](https://careers.regions.com/us/en/job/R108579) | Brownsville, Tennessee, United States of America | $41,508.18 to $49,644 | 2026-12-30 |  |
+| TGG Accounting | [Equipment Finance Sales Representative](https://tggaccounting.bamboohr.com/careers/1197) | Oceanside, California, United States (hybrid) | $45,000 to $60,000 | 2026-12-30 | no visa sponsorship |
+| Truist | [Retail Mortgage Loan Originator](https://careers.truist.com/us/en/job/R0123247) | Chapel Hill, North Carolina, USA |  | 2026-12-30 | no visa sponsorship |
+| Truist | [Retail Mortgage Loan Originator](https://careers.truist.com/us/en/job/R0123252) | Raleigh, North Carolina, USA |  | 2026-12-30 | no visa sponsorship |
+| Truist | [Retail Mortgage Loan Originator](https://careers.truist.com/us/en/job/R0123254) | Durham, North Carolina, USA |  | 2026-12-30 | no visa sponsorship |
+| Truist | [Retail Mortgage Loan Originator](https://careers.truist.com/us/en/job/R0123258) | Charlotte, North Carolina, USA |  | 2026-12-30 | no visa sponsorship |
+| Truist | [Retail Mortgage Loan Originator](https://careers.truist.com/us/en/job/R0123257) | Asheville, North Carolina, USA |  | 2026-12-30 | no visa sponsorship |
+| Truist | [Retail Mortgage Loan Originator](https://careers.truist.com/us/en/job/R0123255) | Southern Pines, North Carolina, USA |  | 2026-12-30 | no visa sponsorship |
+| Yellowstone Local | [Accounting Assistant](https://jobs.yellowstonelocal.com/o/accounting-assistant-3) | Fernley, NV, US | $25 to $27/hour | 2026-12-30 |  |
+| Distro | [Payroll Specialist](https://jobs.lever.co/distro/b4cfa6ee-5e47-47a4-89e7-0d8a4f6fc89d) | Chandler, Arizona |  | 2026-12-30 |  |
+| Huntington Bank | [Customer Experience Banker Non NMLS; Grenada MS](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Grenada-MS/Customer-Experience-Banker-Non-NMLS--Grenada-MS_R0078321) | Grenada, MS |  | 2026-12-30 | no visa sponsorship |
+| Huntington Bank | [Customer Experience Banker - Brookville, OH](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Brookville-OH/Customer-Experience-Banker---Brookville--OH_R0078778) | Brookville, OH |  | 2026-12-30 | no visa sponsorship |
+| Huntington Bank | [Customer Experience Banker - Chillicothe, OH](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Chillicothe-OH/Customer-Experience-Banker---Chillicothe--OH_R0078017) | Chillicothe, OH |  | 2026-12-30 | no visa sponsorship |
+| Roland Foods, LLC | [Accounts Receivable Specialist](https://rolandfoods.com/careers?gh_jid=5329392007) | 115 W. 18th Street, New York, NY 10011 | $55,000 to $70,000 | 2026-12-30 |  |
+| The Knot Worldwide | [FP&A Analyst](https://job-boards.greenhouse.io/theknotworldwide/jobs/5489814008) | New York City, New York, United States (hybrid) |  | 2026-12-30 | FY2026 H-1B LCAs (4) |
+| TeleSolv Consulting | [Junior Financial/Acquisition Management Analyst](https://telesolvconsulting.pinpointhq.com/en/postings/fd2db661-b89f-4f69-86c9-3b54e5e078a4) | Washington, D.C., Washington DC |  | 2026-12-30 | clearance |
 | JPMorgan Chase | [Relationship Banker - Frederick Branch - Frederick, CO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818890) | Frederick, CO, United States |  | 2026-12-29 |  |
 | JPMorgan Chase | [Associate Relationship Banker- Idaho- Eagle, ID and Surrounding Areas](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819195) | Eagle, ID, United States |  | 2026-12-29 |  |
 | JPMorgan Chase | [Associate Relationship Banker - Southern CO - Colorado Springs, CO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819268) | Colorado Springs, CO, United States |  | 2026-12-29 |  |
@@ -17,7 +73,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | JPMorgan Chase | [Relationship Banker - Nolensville - Nolensville, TN](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820161) | Nolensville, TN, United States |  | 2026-12-29 |  |
 | AIR Communities | [Real Estate Accountant](https://jobs.smartrecruiters.com/AIRCommunities/744000169169159-real-estate-accountant) | Denver, CO, us | $65,000 to $80,000 | 2026-12-29 |  |
 | Chubb | [Insurance Specialist](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/36045) | Johnston, IA, United States |  | 2026-12-29 |  |
-| DH Pace | [Accounting Specialist](https://job-boards.greenhouse.io/dhpace/jobs/5520647008) | Olathe KS |  | 2026-12-29 |  |
 | EVERSANA | [Associate Programmatic Media Trader](https://jobs.smartrecruiters.com/EVERSANA1/744000169124942-associate-programmatic-media-trader) | Chicago, IL, us |  | 2026-12-29 |  |
 | JPMorgan Chase | [2028 Global Investment Banking Sophomore Analyst Program - Latin America Advisory](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815231) | New York, NY, United States |  | 2026-12-29 |  |
 | JPMorgan Chase | [Associate Relationship Banker - Ohio City - Cleveland, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817874) | Cleveland, OH, United States |  | 2026-12-29 |  |
@@ -27,7 +82,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | JPMorgan Chase | [Associate Relationship Banker - Downtown LA Market - Los Angeles, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819715) | Los Angeles, CA, United States |  | 2026-12-29 |  |
 | JPMorgan Chase | [Relationship Banker - Tacoma Narrows Branch - Tacoma, WA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819839) | Tacoma, WA, United States |  | 2026-12-29 |  |
 | JPMorgan Chase | [U.S. Private Bank - Investment Professional](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819854) | Las Vegas, NV, United States |  | 2026-12-29 |  |
-| livingHR | [Administrative Billing Specialist](https://jobs.ashbyhq.com/livingHR/2cdd2596-fb8e-4eaa-90b9-9c1e23fa94e9) | Texas | $17/hour | 2026-12-29 |  |
+| livingHR | [Administrative Billing Specialist](https://jobs.ashbyhq.com/livingHR/2cdd2596-fb8e-4eaa-90b9-9c1e23fa94e9) | Texas |  | 2026-12-29 |  |
 | Regions Financial | [Relationship Banker II - Mackenzie Pointe](https://careers.regions.com/us/en/job/R108207) | Shrewsbury, Missouri, United States of America | $46,120.20 to $55,160 | 2026-12-29 |  |
 | Regions Financial | [Relationship Banker I - Dedeaux](https://careers.regions.com/us/en/job/R108556) | Gulfport, Mississippi, United States of America | $37,621.05 to $44,536 | 2026-12-29 |  |
 | Regions Financial | [Loan Servicing Specialist / Default Services Support (Location: Hattiesburg, MS)](https://careers.regions.com/us/en/job/R108216) | Hattiesburg, Mississippi, United States of America | $33,975 to $40,446 | 2026-12-29 |  |
@@ -40,12 +95,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Ascension | [Billing Representative](https://jobs.ascension.org/us/en/job/44576) | Chilton, WI, US |  | 2026-12-28 |  |
 | Republic Services | [Admin/Billing Clerk](https://jobs.republicservices.com/us/en/job/R-190525) | El Mirage, California, United States of America | $19.95 to $27.45/hour | 2026-12-28 | FY2026 H-1B LCAs (17) |
 | Republic Services | [Internal Auditor](https://jobs.republicservices.com/us/en/job/R-190305) | Phoenix, Arizona, United States of America |  | 2026-12-28 | FY2026 H-1B LCAs (17) |
+| JPMorgan Chase | [Associate Relationship Banker - Greater Baltimore Market -](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802083) | Dundalk, MD, United States |  | 2026-12-27 |  |
 | Acquisition.com | [Business Consultant, Investments](https://jobs.ashbyhq.com/acquisition/e164adab-01e2-43d9-95fe-c808b6ca5911) | Las Vegas, NV (Fully Onsite) |  | 2026-12-27 |  |
 | Nivoda | [Junior Financial Controller](https://jobs.ashbyhq.com/Nivoda/dcc2275b-b727-4087-b800-36a307b9c3a6) | Remote - European timezone |  | 2026-12-27 | no visa sponsorship |
-| JPMorgan Chase | [Associate Relationship Banker - Greater Baltimore Market -](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802083) | Dundalk, MD, United States |  | 2026-12-27 |  |
 | JPMorgan Chase | [Relationship Banker-Woodland Hills (Humble, TX Area) Houston, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810278) | Humble, TX, United States |  | 2026-12-27 |  |
 | JPMorgan Chase | [Relationship Banker-Southbelt Branch-Houston, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813039) | Houston, TX, United States |  | 2026-12-27 |  |
-| JPMorgan Chase | [Relationship Banker - Long Beach Market - Long Beach CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815362) | Long Beach, CA, United States |  | 2026-12-27 |  |
 | JPMorgan Chase | [Relationship Banker - Holly Springs Town Center - Holly Springs, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816243) | Holly Springs, NC, United States |  | 2026-12-27 |  |
 | JPMorgan Chase | [Relationship Banker - Raleigh Durham West Area - Durham, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816729) | Durham, NC, United States |  | 2026-12-27 |  |
 | JPMorgan Chase | [Associate Relationship Banker - Hermitage Hills - Hermitage, TN](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816783) | Hermitage, TN, United States |  | 2026-12-27 |  |
@@ -106,7 +160,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | KPMG | [Associate, Federal Finance Transformation](https://www.kpmguscareers.com/jobdetail/?jobId=140830) | Washington, DC |  | 2026-12-24 |  |
 | Boyd Gaming | [Revenue Auditor I](https://jobs.smartrecruiters.com/BoydGaming/3743990017599416-revenue-auditor-i) | Kansas City, us |  | 2026-12-23 |  |
 | City of New York | [Auditor](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017603156-auditor) | New York City, NY, us |  | 2026-12-23 |  |
-| AlphaX | [Tax Accountant](https://apply.workable.com/j/9AAB69019C) | Paramus, New Jersey, United States |  | 2026-12-23 |  |
 | Altius Search Group | [Lease Specialist - Equipment Finance](https://altiussearchgroup.recruitee.com/o/lease-specialist-equipment-finance-3) | Irvine, CA, US; Tucson, AZ, US |  | 2026-12-23 |  |
 | Altruist | [Cashiering & Treasury Operations Analyst](https://altruist.com/join-altruist/6304795004?gh_jid=6304795004) | Dallas, TX (hybrid) |  | 2026-12-23 | FY2026 H-1B LCAs (15) |
 | EPIC Brokers | [Insurance Account Support (Entry-Level)](https://job-boards.greenhouse.io/edgewoodpartnersinsurancecenter/jobs/8996677002) | 8101 East Prentice Avenue Suite 410, Greenwood Village, CO 80111 | $30.77 to $38.46/hour | 2026-12-23 |  |
@@ -120,7 +173,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | JPMorgan Chase | [Relationship Banker - (New Build) Calabash Commons - Calabash, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818889) | Calabash, NC, United States |  | 2026-12-23 |  |
 | JPMorgan Chase | [Relationship Banker - (New Build) Mint Hill - Mint Hill, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818921) | Mint Hill, NC, United States |  | 2026-12-23 |  |
 | JPMorgan Chase | [Relationship Banker - (New Build) Jacksonville - Jacksonville, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818933) | Jacksonville, NC, United States |  | 2026-12-23 |  |
-| JPMorgan Chase | [Associate Banker Floating, 40 Hours, CF ORLANDO SOUTH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818939) | Kissimmee, FL, United States |  | 2026-12-23 |  |
 | JPMorgan Chase | [Relationship Banker - Foster City Branch - Foster City, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818950) | Foster City, CA, United States |  | 2026-12-23 |  |
 | JPMorgan Chase | [Asset Management - Private Equity Secondaries - Program Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819339) | New York, NY, United States |  | 2026-12-23 |  |
 | JPMorgan Chase | [Relationship Banker - Bloomingdales - New York, NY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819447) | New York, NY, United States |  | 2026-12-23 |  |
@@ -157,7 +209,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Lincoln Financial | [Integrated Absence Claims Specialist - 02/16/2027 Start Date](https://jobs.lincolnfinancial.com/job/Charlotte-Integrated-Absence-Claims-Specialist-02162027-Start-Date-NC-28201/1458942100/) | Charlotte, NC, US | $25.79 to $34.89/hour | 2026-12-23 |  |
 | AgWest Farm Credit | [Relationship Manager](https://job-boards.greenhouse.io/agwestfarmcredit/jobs/4411824009) | Wenatchee, WA | $72,600 to $191,400 | 2026-12-23 | no visa sponsorship |
 | COR Financial Partners | [Entry-Level Financial Advisor / Training Provided](https://corfinancialpartners.bamboohr.com/careers/56) | Orlando, Florida, United States (Remote) |  | 2026-12-22 |  |
-| JPMorgan Chase | [Virtual Banker II - Chicago, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210783920) | Chicago, IL, United States (remote) |  | 2026-12-22 |  |
 | JPMorgan Chase | [Associate Relationship Banker - New Albany - New Albany, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816707) | New Albany, OH, United States |  | 2026-12-22 |  |
 | JPMorgan Chase | [Relationship Banker - Palm Springs Market - Calimesa, CA and Surrounding Areas](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818049) | Calimesa, CA, United States |  | 2026-12-22 |  |
 | JPMorgan Chase | [Relationship Banker - Eagle Glen Branch - Corona, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818193) | Corona, CA, United States |  | 2026-12-22 |  |
@@ -174,7 +225,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Huntington Bank | [Customer Experience Banker - Sugar Land](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Sugar-Land-TX/Customer-Experience-Banker---Sugar-Land_R0078745) | Sugar Land, TX |  | 2026-12-22 | no visa sponsorship |
 | Huntington Bank | [Customer Experience Banker - Collierville](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Collierville-TN/Customer-Experience-Banker---Collierville_R0078743) | Collierville, TN |  | 2026-12-22 | no visa sponsorship |
 | Inizio | [Payroll Administrator](https://job-boards.greenhouse.io/inizio/jobs/8506418) | Yardley, Pennsylvania (hybrid) | $55,000 to $65,000 | 2026-12-22 | FY2026 H-1B LCAs (2) |
-| Integrated Specialty Coverages, LLC | [Underwriting Assistant Mid-Market](https://job-boards.greenhouse.io/isccareers/jobs/4762324005) | Carlsbad, California, United States | $26 to $33/hour | 2026-12-22 |  |
 | JPMorgan Chase | [Relationship Banker - Far Hills - Oakwood, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807168) | Oakwood, OH, United States |  | 2026-12-22 |  |
 | JPMorgan Chase | [Relationship Banker - Clinton and Adams Branch - Chicago, IL Mandarin Preferred](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812159) | Chicago, IL, United States |  | 2026-12-22 |  |
 | JPMorgan Chase | [Relationship Banker - Fifth Ave and 14th St - New York, NY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813788) | New York, NY, United States |  | 2026-12-22 |  |
@@ -188,7 +238,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | JPMorgan Chase | [Relationship Banker - Greenlawn, NY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818758) | Greenlawn, NY, United States |  | 2026-12-22 |  |
 | JPMorgan Chase | [Relationship Banker - Dubuque and Wacker (New Build) Branch - Dubuque, IA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818895) | Dubuque, IA, United States |  | 2026-12-22 |  |
 | JPMorgan Chase | [Relationship Banker - River Oaks Branch-Houston ,TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818958) | Houston, TX, United States |  | 2026-12-22 |  |
-| JPMorgan Chase | [Relationship Banker - Brooklyn West - Brooklyn, NY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819064) | Brooklyn, NY, United States |  | 2026-12-22 |  |
 | JPMorgan Chase | [Credit Card Fraud Specialist I Columbus](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819180) | Columbus, OH, United States |  | 2026-12-22 |  |
 | Molina Healthcare | [Processor, Payables](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040446) | United States |  | 2026-12-22 | FY2026 H-1B LCAs (43) |
 | Qualitate | [Controller](https://jobs.ashbyhq.com/qualitate/76c953e7-3435-4319-b95e-992959addc7f) | New York City |  | 2026-12-22 |  |
@@ -210,11 +259,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Regions Financial | [Relationship Banker I - Gause Slidell Branch](https://careers.regions.com/us/en/job/R108504) | Slidell, Louisiana, United States of America | $39,601.10 to $46,880 | 2026-12-22 |  |
 | Regions Financial | [Associate Financial Consultant - Vicksburg/Natchez, MS Market](https://careers.regions.com/us/en/job/R108493) | Vicksburg, Mississippi, United States of America |  | 2026-12-22 |  |
 | Regions Financial | [Relationship Banker I - Lavista-Northlake Branch](https://careers.regions.com/us/en/job/R108511) | Tucker, Georgia, United States of America | $41,581.16 to $49,224 | 2026-12-22 |  |
-| RR Donnelley | [eBilling Analyst - Remote](https://jobs.smartrecruiters.com/RRDonnelley/744000168305969-ebilling-analyst-remote-) | Warrenville, IL, us (remote) | $18.99 to $26.59/hour | 2026-12-22 |  |
 | Syncreon Consulting | [Logistic Billing Analyst - AR/AP](https://jobs.smartrecruiters.com/SyncreonConsulting/744000168270563-logistic-billing-analyst-ar-ap) | Cerritos, CA, us |  | 2026-12-22 |  |
 | TaxRise | [Remote Tax Preparer Associate (Texas Residents Only)](https://job-boards.greenhouse.io/taxrise/jobs/4563113009) | Remote - Texas | $20 to $24/hour | 2026-12-22 |  |
 | Truist | [Investment Banking Analyst - Technology, Media & Telecom (TMT)](https://careers.truist.com/us/en/job/R0123113) | New York, New York, USA | $105,000 | 2026-12-22 | no visa sponsorship |
-| Woongjin, Inc | [Logistic Billing Analyst](https://jobs.smartrecruiters.com/WJCompany/744000168313219-logistic-billing-analyst) | Cerritos, CA, us |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
 | Peak Credit Union | [Mortgage Loan Consultant](https://job-boards.greenhouse.io/peakcreditunion/jobs/6302072004) | United States | $47,080 to $53,500 | 2026-12-22 |  |
 | First Western | [Private Banker I](https://job-boards.greenhouse.io/firstwestern/jobs/8430146) | Vail, CO | $23.08 to $28.42/hour | 2026-12-22 |  |
 | Peak Credit Union | [Financial Solutions Guide 1](https://job-boards.greenhouse.io/peakcreditunion/jobs/6242269004) | Springfield, OR | $17 to $25.50/hour | 2026-12-22 |  |
@@ -232,6 +279,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Cognizant | [Workday Payroll, Absence and Time Tracking Analyst](https://careers.cognizant.com/us-en/jobs/47970/workday-payroll-absence-and-time-tracking-analyst/) | United States |  | 2026-12-21 |  |
 | GCHP | [Assistant Property Manager (Tax Credit & HUD required)](https://gchp.bamboohr.com/careers/421) | Baton Rouge, Louisiana, United States |  | 2026-12-21 |  |
 | Cognizant | [Entry-Level TriZetto Financial Operations Analyst](https://careers.cognizant.com/us-en/jobs/47792/entry-level-trizetto-financial-operations-analyst/) | United States | $65,000 | 2026-12-21 | no visa sponsorship |
+| JPMorgan Chase | [Virtual Banker II - Detroit, MI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210783928) | Detroit, MI, United States (remote) |  | 2026-12-19 |  |
 | Chubb | [Underwriter, Private/Not For Profit](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39049) | Chicago, IL, United States | $69,300 to $90,000 | 2026-12-19 |  |
 | GoodLeap | [Servicing Recoveries Specialist](https://jobs.lever.co/goodleap/0133943e-ddf3-4a01-8226-9daff644980d) | Bentonville, AR | $21 to $24/hour | 2026-12-19 | FY2026 H-1B LCAs (23) |
 | Huntington Bank | [Customer Experience Banker - Houston Airline](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Houston-TX/Customer-Experience-Banker---Houston-Airline_R0077714) | Houston, TX |  | 2026-12-19 | no visa sponsorship |
@@ -244,7 +292,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Huntington Bank | [Customer Experience Banker - Chester Ave Branch Cleveland, OH (32-35 hrs/wk - Full Benefits Eligibility)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Cleveland-OH/Customer-Experience-Banker---Chester-Ave-Branch-Cleveland--OH--32-35-hrs-wk---Full-Benefits-Eligibility-_R0078749-1) | Cleveland, OH |  | 2026-12-19 | no visa sponsorship |
 | JPMorgan Chase | [Relationship Banker - Commack Vanderbilt Pkwy - Commack, NY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805186) | Commack, NY, United States |  | 2026-12-19 |  |
 | JPMorgan Chase | [Associate Relationship Banker - Mission and Ocean Branch - San Francisco, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814239) | San Francisco, CA, United States |  | 2026-12-19 |  |
-| JPMorgan Chase | [Associate Relationship Banker - Revere Area, MA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814769) | Revere, MA, United States |  | 2026-12-19 |  |
 | JPMorgan Chase | [Relationship Banker - NW St Louis Market - Alton, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815342) | Alton, IL, United States |  | 2026-12-19 |  |
 | JPMorgan Chase | [Associate Relationship Banker - College Park - College Park Maryland](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818011) | College Park, MD, United States |  | 2026-12-19 |  |
 | JPMorgan Chase | [Associate Relationship Banker - Annapolis Bay Ridge - Annapolis Maryland](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818019) | Annapolis, MD, United States |  | 2026-12-19 |  |
@@ -287,8 +334,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | JPMorgan Chase | [Relationship Banker – Euclid Lakeshore – Euclid, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818113) | Euclid, OH, United States |  | 2026-12-19 |  |
 | JPMorgan Chase | [Relationship Banker - Steinway and Broadway - Astoria, NY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818129) | Astoria, NY, United States |  | 2026-12-19 |  |
 | JPMorgan Chase | [Relationship Banker - Seven Hills Tower - Aurora, CO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818388) | Aurora, CO, United States |  | 2026-12-19 |  |
-| JPMorgan Chase | [Virtual Banker II - Detroit, MI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210783928) | Detroit, MI, United States (remote) |  | 2026-12-19 |  |
-| JPMorgan Chase | [Relationship Banker - Everhard and Fulton - Canton, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816718) | Canton, OH, United States |  | 2026-12-19 |  |
 | JPMorgan Chase | [Relationship Banker - Dayton Market - Beavercreek, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816802) | Beavercreek, OH, United States |  | 2026-12-19 |  |
 | JPMorgan Chase | [Relationship Banker - Austin Northwest Market - Austin, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816859) | Austin, TX, United States |  | 2026-12-19 |  |
 | JPMorgan Chase | [Relationship Banker - WA West Market - Sequim, WA and Surrounding Areas](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816860) | Sequim, WA, United States |  | 2026-12-19 |  |
@@ -301,7 +346,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | City of New York | [Payroll Coordinator](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529306-payroll-coordinator) | New York City, NY, us |  | 2026-12-18 |  |
 | Sony Pictures Entertainment | [Project Coordinator, Finance Transformation](https://www.sonypicturesjobs.com/job/culver-city/project-coordinator-finance-transformation/22978/104749758912) | Culver City, California |  | 2026-12-18 | FY2026 H-1B LCAs (12) |
 | Trucordia | [Accounting Clerk](https://jobs.smartrecruiters.com/Trucordia1/3743990017526196-accounting-clerk) | Lindon, UT, us |  | 2026-12-18 |  |
-| AccorHotel | [Assistant Director, Finance & Business Support (January 2027 start)](https://jobs.smartrecruiters.com/AccorHotel/744000167746109-assistant-director-finance-business-support-january-2027-start-) | Sonoma, CA, us | $85,000 to $100,000 | 2026-12-18 |  |
 | Blueprint Technologies | [Customer (Billing) Support Agent (German)](https://job-boards.greenhouse.io/bpcs/jobs/8499631) | Bellevue, WA (hybrid) | $23 to $25.50/hour | 2026-12-18 |  |
 | Boyd Gaming | [Auditor Internal](https://jobs.smartrecruiters.com/BoydGaming/3743990017516916-auditor-internal) | Mulvane, us |  | 2026-12-18 |  |
 | External Only / Blueprint Technologies | [Customer (Billing) Support Agent (German)](https://job-boards.greenhouse.io/notexternal/jobs/8499632) | Bellevue, WA (hybrid) | $23 to $25.50/hour | 2026-12-18 |  |
@@ -398,9 +442,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | JPMorgan Chase | [Relationship Banker - Hermann Park Branch - Houston, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796510) | Houston, TX, United States |  | 2026-12-16 |  |
 | JPMorgan Chase | [Relationship Banker - Irvine Market - Irvine, Ca (Mandarin Language Required)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807613) | Irvine, CA, United States |  | 2026-12-16 |  |
 | JPMorgan Chase | [Associate Relationship Banker - Plano Market - Plano, Tx.](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808872) | Plano, TX, United States |  | 2026-12-16 |  |
-| JPMorgan Chase | [Associate Relationship Banker - Beavercreek - Beavercreek, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812160) | Beavercreek, OH, United States |  | 2026-12-16 |  |
 | JPMorgan Chase | [Relationship Banker E.14th San Leandro Branch- San Leandro, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814238) | San Leandro, CA, United States |  | 2026-12-16 |  |
-| JPMorgan Chase | [Relationship Banker - Stafford Branch - Houston, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815030) | Houston, TX, United States |  | 2026-12-16 |  |
 | JPMorgan Chase | [Relationship Banker - Newport Center Fashion Island - Newport Beach, Ca](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815058) | Newport Beach, CA, United States |  | 2026-12-16 |  |
 | JPMorgan Chase | [Relationship Banker - Nebraska Market - Papillion, NE](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815311) | Papillion, NE, United States |  | 2026-12-16 |  |
 | JPMorgan Chase | [Relationship Banker - Beverly Hills Downtown - Beverly Hills, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815363) | Beverly Hills, CA, United States |  | 2026-12-16 |  |
@@ -413,15 +455,13 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | JPMorgan Chase | [Relationship Banker - Akron Centre - Akron, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816759) | Akron, OH, United States |  | 2026-12-16 |  |
 | JPMorgan Chase | [Relationship Banker - Brighton Grand River - Brighton, MI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816762) | Brighton, MI, United States |  | 2026-12-16 |  |
 | JPMorgan Chase | [Relationship Banker - East Nashville Area - Murfreesboro, TN](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816771) | Murfreesboro, TN, United States |  | 2026-12-16 |  |
-| JPMorgan Chase | [Relationship Banker - Greeley CO - NORTHERN CO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816873) | Greeley, CO, United States |  | 2026-12-16 |  |
 | JPMorgan Chase | [Relationship Banker-Six Mile Inkster-Redford, MI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817023) | Redford, MI, United States |  | 2026-12-16 |  |
-| JPMorgan Chase | [Relationship Banker-West Eight Mile Haggerty-Northville, MI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817039) | Northville, MI, United States |  | 2026-12-16 |  |
 | JPMorgan Chase | [Relationship Banker - Carriage Town - New Build - Mobile, AL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817045) | Mobile, AL, United States |  | 2026-12-16 |  |
 | JPMorgan Chase | [Relationship Banker - Chicago Cook County NW Market - Mount Prospect, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817065) | Mount Prospect, IL, United States |  | 2026-12-16 |  |
 | JPMorgan Chase | [Relationship Banker – Sidney – Sidney, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817129) | Sidney, OH, United States |  | 2026-12-16 |  |
-| JPMorgan Chase | [Relationship Banker - Georgetown Commons - Georgetown, KY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817237) | Georgetown, KY, United States |  | 2026-12-16 |  |
+| JPMorgan Chase | [Relationship Banker - Georgetown Commons (New Build)- Georgetown, KY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817237) | Georgetown, KY, United States |  | 2026-12-16 |  |
 | JPMorgan Chase | [Associate Relationship Banker - Logan Smiths - Logan, UT](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817242) | Logan, UT, United States |  | 2026-12-16 |  |
-| JPMorgan Chase | [Relationship Banker - Frankfort Paddocks - Frankfort, KY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817249) | Frankfort, KY, United States |  | 2026-12-16 |  |
+| JPMorgan Chase | [Relationship Banker - Frankfort Paddocks (New Build) - Frankfort, KY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817249) | Frankfort, KY, United States |  | 2026-12-16 |  |
 | JPMorgan Chase | [Associate Relationship Banker - Appleton Main Branch - Appleton, WI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817250) | Appleton, WI, United States |  | 2026-12-16 |  |
 | JPMorgan Chase | [Relationship Banker - Dayton Market - Kettering, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817357) | Kettering, OH, United States |  | 2026-12-16 |  |
 | JPMorgan Chase | [Relationship Banker - Sawmill and 161 - Dublin, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817512) | Dublin, OH, United States |  | 2026-12-16 |  |
@@ -452,29 +492,19 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Star Mountain Capital | [Portfolio Operations Engineer](https://job-boards.greenhouse.io/starmountaincapital/jobs/4426665009) | New York City, NY |  | 2026-12-16 |  |
 | Shield AI | [Associate Asset Management Specialist (R5697)](https://jobs.ashbyhq.com/shield/8062d8fb-51ef-440e-973f-0537e36e15e0) | Dallas, TX, US |  | 2026-12-16 | defense-linked, FY2026 H-1B LCAs (2) |
 | Johns Hopkins Applied Physics Laboratory | [Associate Systems/Test and Evaluation Engineer](https://careers.jhuapl.edu/careers-home/jobs/59352) | Laurel, Maryland | $100,000 to $245,000 | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
-| JPMorgan Chase | [Credit Card Fraud Specialist I Bilingual English and Spanish Required](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813660) | Heathrow, FL, United States |  | 2026-12-15 |  |
-| JPMorgan Chase | [Credit Card Fraud Specialist I](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813665) | Heathrow, FL, United States |  | 2026-12-15 |  |
-| JPMorgan Chase | [Associate Relationship Banker - Flamingo and I215- Las Vegas, NV](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816493) | Las Vegas, NV, United States |  | 2026-12-15 |  |
-| JPMorgan Chase | [Relationship Banker - Northern AZ Market - Flagstaff, AZ](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816503) | Flagstaff, AZ, United States |  | 2026-12-15 |  |
 | JPMorgan Chase | [Relationship Banker - Country Club Branch - Winston Salem, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816653) | Winston Salem, NC, United States |  | 2026-12-15 |  |
-| JPMorgan Chase | [Relationship Banker - Smyrna - Smyrna, TN](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816777) | Smyrna, TN, United States |  | 2026-12-15 |  |
 | T1 Energy | [Accountant](https://jobs.ashbyhq.com/t1energy/cefc1c82-e59b-407b-9657-dcf740ecc39d) | Austin, TX |  | 2026-12-15 | FY2026 H-1B LCAs (1) |
 | Enova International | [NetCredit Outbound Collections Representative (Remote)](https://job-boards.greenhouse.io/enova/jobs/8485543) | Chicago, IL (remote) |  | 2026-12-15 | no visa sponsorship |
-| EVERSANA | [Associate Programmatic Trader](https://jobs.smartrecruiters.com/EVERSANA1/744000167002069-associate-programmatic-trader) | Chicago, IL, us |  | 2026-12-15 |  |
 | Huntington Bank | [Customer Experience Banker (Part-time) - Allen Park, MI](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Allen-Park-MI/Customer-Experience-Banker--Part-time----Allen-Park--MI_R0078376) | Allen Park, MI |  | 2026-12-15 | no visa sponsorship |
 | Huntington Bank | [Customer Experience Banker Non NMLS](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Youngstown-OH/Customer-Experience-Banker-Non-NMLS_R0078550) | Youngstown, OH |  | 2026-12-15 | no visa sponsorship |
 | Huntington Bank | [Customer Experience Banker](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Bethel-Park-PA/Customer-Experience-Banker_R0078562) | Bethel Park, PA |  | 2026-12-15 | no visa sponsorship |
 | Huntington Bank | [Customer Experience Banker- Apple Valley, MN](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Apple-Valley-MN/Customer-Experience-Banker--Apple-Valley--MN_R0077965) | Apple Valley, MN | $22 to $27.50/hour | 2026-12-15 | no visa sponsorship |
-| JPMorgan Chase | [Relationship Banker - Raleigh Durham West Area - Cary, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805851) | Cary, NC, United States |  | 2026-12-15 |  |
 | JPMorgan Chase | [Relationship Banker - Fresno Market, - Fresno, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808056) | Fresno, CA, United States |  | 2026-12-15 |  |
 | JPMorgan Chase | [Associate Relationship Banker- Scottsdale Main- Scottsdale, AZ](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809918) | Scottsdale, AZ, United States |  | 2026-12-15 |  |
 | JPMorgan Chase | [Credit Card: Customer Service Account Specialist I](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811009) | San Antonio, TX, United States |  | 2026-12-15 |  |
-| JPMorgan Chase | [Credit Ops Underwriter I](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811786) | San Antonio, TX, United States |  | 2026-12-15 |  |
 | JPMorgan Chase | [Relationship Banker- Greenbrier Market Center- Chesapeake, VA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814759) | Chesapeake, VA, United States |  | 2026-12-15 |  |
 | JPMorgan Chase | [Relationship Banker - SC St Louis Market - St Louis, MO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815986) | MO, United States |  | 2026-12-15 |  |
 | JPMorgan Chase | [Credit Card - Retail Fraud Specialist I](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816276) | Columbus, OH, United States |  | 2026-12-15 |  |
-| JPMorgan Chase | [Relationship Banker – Columbus Central East Market – Bexley, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816658) | Bexley, OH, United States |  | 2026-12-15 |  |
-| JPMorgan Chase | [Relationship Banker – Henderson Rd – Columbus, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816691) | Columbus, OH, United States |  | 2026-12-15 |  |
 | JPMorgan Chase | [Relationship Banker - Rosedale - White Plains, NY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817000) | White Plains, NY, United States |  | 2026-12-15 |  |
 | Playﬂy Sports | [Financial Analyst (FP&A)](https://www.playfly.com/careers?gh_jid=4551590009) | Los Angeles, California, United States; New York, New York, United Sta |  | 2026-12-15 | no visa sponsorship |
 | Regions Financial | [Relationship Banker I - Fayetteville Branch](https://careers.regions.com/us/en/job/R108298) | Fayetteville, Arkansas, United States of America | $37,621.05 to $44,536 | 2026-12-15 |  |
@@ -505,7 +535,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Huntington Bank | [Customer Experience Banker- Minneapolis, MN](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Minneapolis-MN/Customer-Experience-Banker--Minneapolis--MN_R0076800) | Minneapolis, MN | $22 to $27.50/hour | 2026-12-12 | no visa sponsorship |
 | Huntington Bank | [Customer Experience Banker - North Olmsted, OH](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/North-Olmsted-OH/Customer-Experience-Banker---North-Olmsted--OH_R0078560) | North Olmsted, OH |  | 2026-12-12 | no visa sponsorship |
 | JPMorgan Chase | [Relationship Banker - Main and Taylor - Reynoldsburg, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814053) | Reynoldsburg, OH, United States |  | 2026-12-12 |  |
-| Louis Dreyfus Company | [Food Ingredients Trader Trainee](https://jobs.smartrecruiters.com/LouisDreyfusCompany/744000166644179-food-ingredients-trader-trainee) | Wilton, CT, us |  | 2026-12-12 | FY2026 H-1B LCAs (9), no visa sponsorship |
 | Money Mart | [Financial Service Representative](https://job-boards.greenhouse.io/moneymart/jobs/5508758008) | Hollywood, FL, United States |  | 2026-12-12 |  |
 | OneAZ Credit Union | [Personal Banker](https://job-boards.greenhouse.io/oneazcreditunion/jobs/4549212009) | 6456 N Oracle Rd, Tucson, AZ 85704 | $20 to $25/hour | 2026-12-12 |  |
 | Public Storage | [Indirect Tax Analyst I](https://jobs.smartrecruiters.com/PublicStorage/744000166751452-indirect-tax-analyst-i) | Frisco, TX, us |  | 2026-12-12 | FY2026 H-1B LCAs (7), no visa sponsorship |
@@ -561,10 +590,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Liberty Mutual | [Surety Underwriting Development Program - June/July 2027 Start](https://searchjobs.libertymutualgroup.com/careers/job/618519579069) | Walnut Creek, California, United States |  | 2026-12-11 |  |
 | Lubrizol | [International Tax Analyst](https://jobs.lubrizol.com/job/Wickliffe-International-Tax-Analyst-OH-44092-2298/1457870600/) | Wickliffe, OH, US |  | 2026-12-11 |  |
 | Regions Financial | [Relationship Banker I - Kirkman Road Branch](https://careers.regions.com/us/en/job/R108208) | Orlando, Florida, United States of America | $39,601.10 to $46,880 | 2026-12-10 |  |
-| BCM One | [Billing Specialist](https://BCMOne.bamboohr.com/careers/631) | Alpharetta, Georgia, United States (hybrid) |  | 2026-12-10 | no visa sponsorship |
+| BCM One | [Billing Specialist](https://BCMOne.bamboohr.com/careers/631) | Blue Bell, Pennsylvania, United States (hybrid) |  | 2026-12-10 | no visa sponsorship |
 | Huntington Bank | [Customer Experience Banker (Grand Haven, MI)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Grand-Haven-MI/Customer-Experience-Banker--Grand-Haven--MI-_R0078519) | Grand Haven, MI |  | 2026-12-10 | no visa sponsorship |
 | Integrated Specialty Coverages, LLC | [Account Associate - Commercial Insurance](https://job-boards.greenhouse.io/isccareers/jobs/4762369005) | Pomona, California (hybrid) | $24 to $30/hour | 2026-12-10 |  |
-| JPMorgan Chase | [Relationship Banker - East Valley Redlands Market - San Bernardino, CA and Surrounding Areas](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812977) | San Bernardino, CA, United States |  | 2026-12-10 |  |
 | JPMorgan Chase | [Relationship Banker – Twelve Mile Farmington - Farmington Hills, MI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815247) | Farmington Hills, MI, United States |  | 2026-12-10 |  |
 | AEG Worldwide | [Accounting Assistant - Goldenvoice Festivals](https://job-boards.greenhouse.io/aegworldwide/jobs/8971771002) | Los Angeles, CA |  | 2026-12-10 | no visa sponsorship |
 | AgWest Farm Credit | [Relationship Manager](https://job-boards.greenhouse.io/agwestfarmcredit/jobs/4538650009) | Paso Robles, CA | $72,600 to $191,400 | 2026-12-10 | no visa sponsorship |
@@ -592,7 +620,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Regions Financial | [Relationship Banker II - Alternate 19](https://careers.regions.com/us/en/job/R108225) | Palm Harbor, Florida, United States of America | $46,120.20 to $55,160 | 2026-12-10 |  |
 | Regions Financial | [Relationship Banker II - Lakeway Main Branch](https://careers.regions.com/us/en/job/R108220) | Morristown, Tennessee, United States of America | $41,508.18 to $49,644 | 2026-12-10 |  |
 | Regions Financial | [Relationship Banker I -Hickory Ridge Branch](https://careers.regions.com/us/en/job/R108218) | Memphis, Tennessee, United States of America | $37,621.05 to $44,536 | 2026-12-10 |  |
-| Rippling | [Customer Support Specialist, Payroll](https://ats.rippling.com/rippling/jobs/b9d7f9e0-7081-4020-bf9e-e489d53d1a6d) | Remote (Arizona, US) |  | 2026-12-10 |  |
+| Rippling | [Customer Support Specialist, Payroll](https://ats.rippling.com/rippling/jobs/b9d7f9e0-7081-4020-bf9e-e489d53d1a6d) | Remote (New Mexico, US) |  | 2026-12-10 |  |
 | Duetti | [Investment Associate](https://jobs.lever.co/duetti/1327ea8b-e9a2-4c72-826b-702e968695cb) | New York, NY (hybrid) |  | 2026-12-10 | FY2026 H-1B LCAs (2) |
 | HealthCheck360 | [Billing & Contracting Specialist](https://job-boards.greenhouse.io/hc360/jobs/5462168008) | Dubuque, Iowa, United States |  | 2026-12-10 |  |
 | Cottingham & Butler | [Billing & Contracting Specialist](https://boards.greenhouse.io/cottinghambutlerinsuranceservicesinc/jobs/5461784008?gh_jid=5461784008) | Dubuque, Iowa, United States |  | 2026-12-10 |  |
@@ -613,7 +641,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Jack Henry | [Banking Back Office Operations Analyst (Traveling)](https://careers.jackhenry.com/job/springfield/banking-back-office-operations-analyst-traveling/42859/104349128096) | Springfield, Missouri (remote) |  | 2026-12-09 |  |
 | JPMorgan Chase | [Relationship Banker - The Colony - The Colony, Tx.](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814813) | The Colony, TX, United States |  | 2026-12-09 |  |
 | JPMorgan Chase | [Relationship - FM 407 and McMakin Rd - Lantana TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814879) | Lantana, TX, United States |  | 2026-12-09 |  |
-| JPMorgan Chase | [Relationship Banker - Near North Market - West Lakeview, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814905) | Chicago, IL, United States |  | 2026-12-09 |  |
 | JPMorgan Chase | [Relationship Banker - Chinatown - New York, NY - English/Cantonese Required.](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815163) | New York, NY, United States |  | 2026-12-09 |  |
 | JPMorgan Chase | [Relationship Banker - (New Build) Holmes Ave and Monroe, Huntsville, AL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815193) | Huntsville, AL, United States |  | 2026-12-09 |  |
 | Katapult Network | [Accounting Assistant (Entry-Level)](https://katapult.breezy.hr/p/dfc50769051d-accounting-assistant-entry-level) | Minneapolis, MN |  | 2026-12-09 |  |
@@ -630,10 +657,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Huron | [Corporate Finance Analyst - Financial Institutions Advisory (May 2026 or Dec 2027 Grad - NYC)](https://huron.wd1.myworkdayjobs.com/huroncareers/job/New-York---1166-Ave-of-Americas/Corporate-Finance-Analyst---Financial-Institutions-Advisory--May-2026-or-Dec-2027-Grad---NYC-_JR-0017386) | New York - 1166 Ave of Americas | $75,000 to $90,000 | 2026-12-09 |  |
 | Truist | [Treasury Sales Analyst](https://careers.truist.com/us/en/job/R0122457) | Memphis, Tennessee, USA |  | 2026-12-08 |  |
 | Huntington Bank | [Customer Experience Banker (Fenton, MI)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Fenton-MI/Customer-Experience-Banker--Fenton--MI-_R0078436) | Fenton, MI |  | 2026-12-08 | no visa sponsorship |
-| JPMorgan Chase | [Relationship Banker - Seattle North Market - Lynnwood, WA and Surrounding Areas](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814468) | Lynnwood, WA, United States |  | 2026-12-08 |  |
-| JPMorgan Chase | [Relationship Banker - Federal Way Marketplace Branch - Federal Way, WA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814470) | Federal Way, WA, United States |  | 2026-12-08 |  |
 | JPMorgan Chase | [Relationship Banker - West Islip, NY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814633) | West Islip, NY, United States |  | 2026-12-08 |  |
-| JPMorgan Chase | [Credit Ops Underwriter I](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815017) | Tempe, AZ, United States |  | 2026-12-08 |  |
 | Kiewit | [Finance Administrative Coordinator](https://kiewitcareers.kiewit.com/job/Itasca-Finance-Administrative-Coordinator-IL-60143/1411261800/) | Chicago, IL, US | $20 to $30/hour | 2026-12-08 | FY2026 H-1B LCAs (17) |
 | Asset Living | [Billing Specialist](https://job-boards.greenhouse.io/assetliving/jobs/6282512004) | Houston, TX |  | 2026-12-08 |  |
 | Huntington Bank | [Customer Experience Banker - Fayetteville, TX](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Fayetteville-TX/Customer-Experience-Banker---Fayetteville--TX_R0078224) | Fayetteville, TX |  | 2026-12-08 | no visa sponsorship |
@@ -645,10 +669,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Insperity | [Associate Payroll Specialist I](https://insperity.wd12.myworkdayjobs.com/NSP/job/Kingwood-TX/Associate-Payroll-Specialist-I_JR103696) | Kingwood, TX |  | 2026-12-08 |  |
 | JPMorgan Chase | [Relationship Banker - New Providence, NJ](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811837) | New Providence, NJ, United States |  | 2026-12-08 |  |
 | JPMorgan Chase | [Relationship Banker - South St Peters (New Build) - St Peters, MO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812954) | Saint Peters, MO, United States |  | 2026-12-08 |  |
-| JPMorgan Chase | [Relationship Banker - Nashboro Village - Nashville, TN (Bilingual English and Spanish) Required](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814323) | Nashville, TN, United States |  | 2026-12-08 |  |
-| JPMorgan Chase | [PricingDirect Evaluator - Mortgage-Backed Securities - Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814576) | New York, NY, United States |  | 2026-12-08 |  |
 | JPMorgan Chase | [Relationship Banker - Greenville - Greenville, SC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814598) | Greenville, SC, United States |  | 2026-12-08 |  |
-| JPMorgan Chase | [Relationship Banker- Moccasin Wallow Rd West (New Build) - Palmetto, FL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814609) | Palmetto, FL, United States |  | 2026-12-08 |  |
 | JPMorgan Chase | [Relationship Banker - Somerset Branch - Troy, MI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814659) | Troy, MI, United States |  | 2026-12-08 |  |
 | loanDepot | [Customer Lending Representative](https://jobs.jobvite.com/loandepot/job/oOLbBfw5) | United States | $18/hour | 2026-12-08 |  |
 | Money Mart | [Financial Service Representative](https://job-boards.greenhouse.io/moneymart/jobs/5504270008) | Miami, FL, United States |  | 2026-12-08 |  |
@@ -694,7 +715,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Huntington Bank | [Customer Experience Banker (Fenton, MI)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Fenton-MI/Customer-Experience-Banker--Fenton--MI-_R0076644) | Fenton, MI |  | 2026-12-05 | no visa sponsorship |
 | Huntington Bank | [Customer Experience Banker Non NMLS - Hattiesburg, MS (University)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Hattiesburg-MS/Customer-Experience-Banker-Non-NMLS---Hattiesburg--MS--University-_R0078330-1) | Hattiesburg, MS |  | 2026-12-05 | no visa sponsorship |
 | JPMorgan Chase | [Relationship Banker - Aspen Hill branch -Aspen Hill, Maryland](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813190) | Aspen Hill, MD, United States |  | 2026-12-05 |  |
-| JPMorgan Chase | [Associate Relationship Banker - The West End Minneapolis - Minneapolis, MN](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814144) | Saint Louis Park, MN, United States |  | 2026-12-05 |  |
 | loanDepot | [Loan Consultant](https://jobs.jobvite.com/loandepot/job/ovnbBfwo) | Sarasota, Florida, United States; Fort Myers, Florida, United States;  |  | 2026-12-05 |  |
 | Paychex | [Sales Representative I - Reseller - SurePayroll](https://careers.paychex.com/careers-home/jobs/44712) | Rochester, New York | $40,000 to $80,000 | 2026-12-05 |  |
 | Paychex | [Sales Representative I - Reseller - SurePayroll](https://careers.paychex.com/careers-home/jobs/44711) | Saint Petersburg, Florida | $40,000 to $80,000 | 2026-12-05 |  |
@@ -736,23 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | JPMorgan Chase | [Relationship Banker - Wilshire Center - Los Angeles, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813741) | Los Angeles, CA, United States |  | 2026-12-04 |  |
 | JPMorgan Chase | [Relationship Banker - Rand and Palatine - Arlington Heights, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813771) | Arlington Heights, IL, United States |  | 2026-12-04 |  |
 | Regions Financial | [Relationship Banker I - Hill St. Branch](https://careers.regions.com/us/en/job/R106973) | Thomson, Georgia, United States of America | $37,621.05 to $44,536 | 2026-12-04 |  |
-| Regions Financial | [Relationship Banker II - Overtown Branch - Miami](https://careers.regions.com/us/en/job/R108055) | Miami, Florida, United States of America | $48,426.21 to $57,918 | 2026-12-04 |  |
-| Regions Financial | [Relationship Banker II - Oneonta Main Branch - Oneonta AL](https://careers.regions.com/us/en/job/R108077) | Oneonta, Alabama, United States of America | $41,508.18 to $49,644 | 2026-12-04 |  |
-| Roofstock | [Financial Analyst](https://job-boards.greenhouse.io/roofstock/jobs/8969973002) | Atlanta, Georgia, United States; Charlotte, North Carolina, United Sta (remote) | $65,000 to $80,000 | 2026-12-04 | no visa sponsorship |
-| SpaceX | [Accountant (LATAM)](https://boards.greenhouse.io/spacex/jobs/8971425002?gh_jid=8971425002) | Hawthorne, CA | $85,000 to $140,000 | 2026-12-04 | US citizens/persons only |
-| Insperity | [Payroll Specialist I](https://insperity.wd12.myworkdayjobs.com/NSP/job/Dallas-TX/Payroll-Specialist-I_JR103321) | Dallas, TX |  | 2026-12-04 |  |
-| UC Irvine | [Project and Financial Analyst](https://jobs.uci.edu/careers-home/jobs/152088) | Irvine, California |  | 2026-12-04 |  |
-| Goldman Sachs | [Compliance, Asset Management Compliance, Analyst / Associate, Dallas](https://higher.gs.com/roles/190424) | Dallas, TX, United States |  | 2026-12-04 |  |
-| Cigna | [Life Insurance Account Analyst - CIGNA - Hybrid](https://jobs.thecignagroup.com/us/en/job/26009034) | Bloomfield, Connecticut, United States of America (hybrid) |  | 2026-12-03 |  |
-| Contrarian Thinking | [Sales Development Representative, Business Lending (Outbound)](https://contrarian-thinking.breezy.hr/p/6bbd4d81c9cb-sales-development-representative-business-lending-outbound) | Austin, TX | $60,000 to $97,500 | 2026-12-03 |  |
-| Propelus | [Financial Planning Analyst (Hybrid - Jacksonville, FL, USA)](https://jobs.ashbyhq.com/propelus/5346433c-cc3e-4432-91f5-4d5ceb9b733e) | Hybrid - Jacksonville, FL |  | 2026-12-03 |  |
-| The Quality Group | [Business Operations Controller (gn) – Product Costing & Inventory Valuation](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5057265101) | Hamburg (hybrid) |  | 2026-12-03 |  |
-| The Quality Group GmbH | [Business Operations Controller (gn) – Product Costing & Inventory Valuation](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5057264101) | Hamburg (hybrid) |  | 2026-12-03 |  |
-| Charles Schwab | [Specialist, Finance Rotation Program](https://www.schwabjobs.com/job/westlake/specialist-finance-rotation-program/33727/104101599728) | Westlake, Texas |  | 2026-12-03 |  |
-| Core Laboratories | [Accountant I - Financial Reporting](https://corelab.wd12.myworkdayjobs.com/CLB/job/Houston-Texas/Accountant-I---Financial-Reporting_R1625) | Houston, Texas |  | 2026-12-03 | FY2026 H-1B LCAs (3) |
-| Fanatics Collectibles | [Associate Product Manager - Trading Cards](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4525896009) | New York, NY, United States | $70,000 to $84,000 | 2026-12-03 |  |
-| Focus Financial Partners | [Associate Wealth Advisor](https://job-boards.greenhouse.io/focusfinancialpartners/jobs/6278387004) | New York, NY | $90,000 to $105,000 | 2026-12-03 |  |
-| JPMorgan Chase | [Associate Relationship Banker, Collier Branch, Bridgeville, PA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802508) | Bridgeville, PA, United States |  | 2026-12-03 |  |
-| JPMorgan Chase | [Associate Relationship Banker - Neenah- Neenah, WI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812145) | Neenah, WI, United States |  | 2026-12-03 |  |
-| JPMorgan Chase | [Relationship Banker - IA-IL Market - Cedar Rapids, IA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812404) | Cedar Rapids, IA, United States |  | 2026-12-03 |  |
-| JPMorgan Chase | [Relationship Banker - Metro Pkwy and Mount - Sterling Heights, MI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812439) | Sterling Heights, MI, United States |  | 2026-12-03 |  |

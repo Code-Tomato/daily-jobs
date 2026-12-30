@@ -1,13 +1,12 @@
 # International students and practical training: Business, consulting and operations
 
-30 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
+29 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
 | Exa | [Recruiting Coordinator](https://jobs.ashbyhq.com/exa/b66a45df-a552-4e6e-b023-85e6366b07e7) | San Francisco, California |  | 2026-12-16 | conditional OPT / STEM OPT, visa sponsorship possible, happy to sponsor international candidates (e.g., STEM OPT, OPT) |
-| Photon (photon.codes) | [Operations Associate](https://jobs.ashbyhq.com/photon.codes/6f2191a1-9d9b-4ab5-8341-db50b28ee54b) | San Francisco |  | 2026-12-16 | welcomes CPT / OPT |
 | Think Zone | [Business Management Trainee / New Grads Welcome](https://job-boards.greenhouse.io/thinkzone/jobs/8233187003) | Irvine, CA | $25 to $30/hour | 2026-12-16 | welcomes CPT / OPT, visa sponsorship possible |
 | Think Zone | [Business Management Trainee / New Grads Welcome](https://job-boards.greenhouse.io/thinkzone/jobs/8231351003) | Seattle, WA | $28 to $35/hour | 2026-12-16 | welcomes CPT / OPT, visa sponsorship possible |
 | Think Zone | [Business Management Trainee / New Grads Welcome](https://job-boards.greenhouse.io/thinkzone/jobs/8231345003) | Santa Clara, CA | $28 to $35/hour | 2026-12-16 | welcomes CPT / OPT, visa sponsorship possible |

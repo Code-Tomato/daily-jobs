@@ -1,11 +1,17 @@
 # Internships and co-ops: Finance, accounting and banking
 
-691 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
+688 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Arden Engineering Constructors | [Accounting Intern](https://ardeneng.bamboohr.com/careers/73) | Pawtucket, Rhode Island, United States |  | 2026-12-30 |  |
+| Aya Healthcare Inc. | [Accounting Intern (Summer 2027)](https://www.ayahealthcare.com/corporate-careers/jobs/8521584?gh_jid=8521584) · Summer 2027 | San Diego, CA | $25/hour | 2026-12-30 | FY2026 H-1B LCAs (1) |
+| Aya Healthcare Inc. | [Finance Intern (Summer 2027)](https://www.ayahealthcare.com/corporate-careers/jobs/8521592?gh_jid=8521592) · Summer 2027 | San Diego, CA | $25/hour | 2026-12-30 | FY2026 H-1B LCAs (1) |
+| BMO | [Finance Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks](https://jobs.bmo.com/us/en/job/R260032868) · Summer 2027 | Chicago, Illinois, United States of America | $45,000 to $95,000 | 2026-12-30 |  |
+| Farmers District 40 | [Insurance Agent Apprentice](https://jobs.ashbyhq.com/farmersd40/9b198dc1-0548-4884-8fa8-970bbef5e7ba) | John Kim Agency - California | $80,000 to $100,000 | 2026-12-30 |  |
+| Hilltop Holdings | [Internal Audit Intern](https://ejlu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/HilltopHoldingsAllJobs/job/32170) | Dallas, TX, United States |  | 2026-12-30 | no visa sponsorship |
 | Baylor Scott & White Health | [Finance Intern](https://jobs.bswhealth.com/us/en/job/26022035) | Plano, Texas, United States |  | 2026-12-29 | FY2026 H-1B LCAs (13) |
 | Cologix | [Summer Internship - Billing Financial Systems](https://jobs.lever.co/cologix/696d61e4-09d0-4d9b-9c95-61728d477b50) · Summer | Denver, CO |  | 2026-12-29 | no visa sponsorship |
 | Comstock | [Asset Management Internship (Real Estate)](https://job-boards.greenhouse.io/comstock/jobs/4570598009) | Reston VA |  | 2026-12-29 |  |
@@ -23,11 +29,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | UPS | [2027 Summer BaSE Finance Intern](https://www.jobs-ups.com/us/en/job/R26045864) · Summer 2027 | ATLANTA, Georgia, United States of America |  | 2026-12-23 |  |
 | Lenovo | [Finance Intern](https://jobs.lenovo.com/en_US/careers/JobDetail/Finance-Intern/82935) | United States of America, Illinois, Chicago |  | 2026-12-23 |  |
 | Celsius | [Accounting Internship](https://apply.workable.com/j/F8951EC325) | Boca Raton, Florida, United States |  | 2026-12-22 |  |
-| Celsius | [Finance Intern](https://apply.workable.com/j/B349429C38) · Summer 2027 | Boca Raton, Florida, United States |  | 2026-12-22 |  |
 | Cortland | [Investments Intern - Atlanta, GA](https://job-boards.greenhouse.io/cortland/jobs/4561732009) | Atlanta, GA |  | 2026-12-22 |  |
 | Cowboy Space Corp. | [Finance Manager Intern](https://jobs.ashbyhq.com/cowboyspace/06f14785-8e1d-48fe-b4ca-4885801bb90b) · Summer 2027 | Kent, Washington |  | 2026-12-22 | US citizens/persons only |
-| Hourglass Cosmetics | [Summer Intern, Finance & Accounting (West Hollywood or El Segundo Based)](https://www.hourglasscosmetics.com/pages/careers?gh_jid=8996334002) · Summer | West Hollywood, CA or El Segundo, CA (Hybrid) | $21 to $22/hour | 2026-12-22 |  |
-| JPMorgan Chase | [2027 - Commercial & Investment Bank - Global Investment Banking Summer Associate Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784644) · Summer | New York, NY, United States |  | 2026-12-22 |  |
 | NASA JPL | [Financial Strategy, Planning & Analysis Intern](https://www.jpl.jobs/us/en/job/R6194) | Pasadena, California, United States of America | $21 to $24.50/hour | 2026-12-22 |  |
 | Tapestry | [2027 Intern, Business Operations: Finance & Operations](https://job-boards.greenhouse.io/tapestryenergy/jobs/8994292002) | Mountain View, CA (HQ) (hybrid) |  | 2026-12-22 | FY2026 H-1B LCAs (17) |
 | National Life Insurance Company | [Insurance Systems Intern - Summer 2027](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4556489009) · Summer 2027 | Addison, TX; Montpelier, VT | $19 to $28/hour | 2026-12-22 | FY2026 H-1B LCAs (5), no visa sponsorship |
@@ -156,8 +159,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Sierra Space | [2027 Summer Internship - Finance](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO-Taylor---CO_CL1/XMLNAME-2027-Summer-Internship---Program-Finance_R26610) · Summer 2027 | Louisville, CO (Taylor) - CO_CL1 | $27 to $38.50/hour | 2026-12-06 | US citizens/persons only |
 | Starfish Space Inc. | [Finance Intern](https://jobs.ashbyhq.com/starfish-space-inc/d717d2d4-a0a4-4e11-922d-e81bfe7eaf19) · Summer 2027 | Tukwila, Washington |  | 2026-12-05 | US citizens/persons only |
 | EquipmentShare | [Intern: Accounting](https://www.equipmentshare.com/careers/openings/?gh_jid=8446717) | Columbia, MO (Headquarters) |  | 2026-12-05 |  |
-| EquipmentShare | [Intern: Accounting](https://www.equipmentshare.com/careers/openings/?gh_jid=8446892) | Columbia, MO (Headquarters) |  | 2026-12-05 |  |
 | EquipmentShare | [Intern: Accounting](https://www.equipmentshare.com/careers/openings/?gh_jid=8446716) | Columbia, MO (Headquarters) |  | 2026-12-05 |  |
+| EquipmentShare | [Intern: Accounting](https://www.equipmentshare.com/careers/openings/?gh_jid=8446892) | Columbia, MO (Headquarters) |  | 2026-12-05 |  |
 | GP Fund Solutions | [Accounting Internship - Spring 2027](https://gpfs.breezy.hr/p/37619fb82e47-accounting-internship-spring-2027) · Spring 2027 | Latham, NY |  | 2026-12-05 | FY2026 H-1B LCAs (1) |
 | Jencap | [2027 Summer Insurance Internship - Houston, TX](https://job-boards.greenhouse.io/jencapinc/jobs/5317348007) · Summer 2027 | Houston, TX |  | 2026-12-05 |  |
 | Jencap | [2027 Summer Insurance Internship - Worcester, MA](https://job-boards.greenhouse.io/jencapinc/jobs/5317349007) · Summer 2027 | Worcester, MA |  | 2026-12-05 |  |
@@ -166,7 +169,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Liberty Mutual | [Surety Underwriting Internship - Summer 2027](https://searchjobs.libertymutualgroup.com/careers/job/618519579075) · Summer 2027 | Denver, Colorado, United States |  | 2026-12-05 |  |
 | Virtu | [Internship - Trading Operations Analyst](https://job-boards.greenhouse.io/virtu/jobs/5827302002) | New York |  | 2026-12-05 |  |
 | JPMorgan Chase | [2027 Corporate Tax Internship - Emerging Talent Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812023) | Jersey City, NJ, United States |  | 2026-12-04 |  |
-| Farmers District 40 | [Insurance Agent Apprentice](https://jobs.ashbyhq.com/farmersd40/8309514d-ce88-446e-b7bc-dd29ba371425) | John Kim Agency - California |  | 2026-12-04 |  |
 | iCapital | [Pre-Investments Technology - Summer 2027 Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002) · Summer 2027 | New York, New York, United States |  | 2026-12-04 |  |
 | Lincoln Financial | [LTD Claims Ops Intern (MAY 2027)](https://jobs.lincolnfinancial.com/job/Charlotte-LTD-Claims-Ops-Intern-%28MAY-2027%29-NC-28201/1455781400/) | Charlotte, NC, US | $19 to $22/hour | 2026-12-04 | no visa sponsorship |
 | University of Pikeville | [WS - Spring Term - INTERNSHIP – CCOB - VITA Tax Preparer – IWS](https://upike.bamboohr.com/careers/639) · Spring | Pikeville, Kentucky, United States |  | 2026-12-04 | FY2026 H-1B LCAs (1) |
@@ -305,7 +307,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Robinhood | [Corporate Finance Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464) · Summer 2027 | New York, NY |  | 2026-11-14 |  |
 | Schonfeld | [2027 Compensation Accounting Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171705) | New York, New York, United States | $100,000 to $115,000 | 2026-11-14 |  |
 | Symbotic | [Co-Op- Finance](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Co-Op--Finance_R8500) | USA Wilmington, MA - HQ | $25 to $32.45/hour | 2026-11-14 | FY2026 H-1B LCAs (63) |
-| DBHW Wealth Partners | [Wealth Intern (Spring 2027)](https://ats.rippling.com/dbhw-wealth-partners/jobs/c329fca4-bf9d-42c0-b922-9b67a83d97d6) · Spring 2027 | South Milwaukee, WI |  | 2026-11-14 |  |
 | NetApp | [Intern - Finance](https://netapp.eightfold.ai/careers/job/45404370) · Summer 2027 | RTP, North Carolina, USA Office (NOCAROLINA) |  | 2026-11-14 | FY2026 H-1B LCAs (164) |
 | JPMorgan Chase | [2027 Asset & Wealth Management International Private Bank LatAm MBA Summer Associate Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806333) · Summer | Houston, TX, United States |  | 2026-11-13 |  |
 | S&P Global | [Summer Intern, Managed Services - Tax Outsourcing](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Massachusetts-US/Managed-Services---Tax-Outsourcing_332648) · Fall 2027 | Massachusetts, US | $20 to $25/hour | 2026-11-13 |  |
@@ -409,13 +410,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | EquipmentShare | [Intern: Accounting](https://www.equipmentshare.com/careers/openings/?gh_jid=8201421) | Columbia, MO (Headquarters) |  | 2026-11-04 |  |
 | BGM Group | [Summer 2028 Accounting Intern, Des Moines](https://bgmgroup.bamboohr.com/careers/265) · Summer 2028 | West Des Moines, Iowa, United States |  | 2026-11-04 |  |
 | AtriCure | [Accounting Co-op](https://job-boards.greenhouse.io/atricure/jobs/4455464009) | Mason, OH |  | 2026-11-04 | FY2026 H-1B LCAs (8) |
-| BGM Group | [2027 Tax Season Internship- Norwalk, CT](https://bgmgroup.bamboohr.com/careers/262) | Norwalk, Connecticut, United States |  | 2026-11-04 |  |
 | EQT Corporation | [Finance Intern](https://job-boards.greenhouse.io/eqtcorporation/jobs/5445051008) | Canonsburg, PA/Houston, TX |  | 2026-11-04 |  |
 | Arcesium LLC | [Finance Intern](https://job-boards.greenhouse.io/arcesiumllc/jobs/5262557007) | New York |  | 2026-11-04 | FY2026 H-1B LCAs (3) |
 | Wabanaki Public Health and Wellness | [TURTLE Internship](https://wabanakipublichealth.bamboohr.com/careers/602) | Bangor, Maine, United States |  | 2026-11-04 |  |
 | Waverly Advisors, LLC | [Tax Intern](https://job-boards.greenhouse.io/waverlyadvisorsllc/jobs/4437944009) | Dayton, OH or Cincinnati, OH |  | 2026-11-04 |  |
 | IB Abel Inc | [Finance/Accounting Intern (Spring 2027)](https://ibabel.bamboohr.com/careers/531) · Spring 2027 | York, Pennsylvania, United States |  | 2026-11-04 |  |
-| DBHW Wealth Partners | [Tax Intern](https://ats.rippling.com/dbhw-wealth-partners/jobs/de6908ef-de35-455c-bd6b-4cba0bbf3a77) | Brookfield, WI | $17 to $19/hour | 2026-11-04 |  |
 | RCLCO | [2027 Summer Intern, Investments & Portfolio Management](https://job-boards.greenhouse.io/rclco/jobs/8243963) · Summer 2027 | Los Angeles | $5,800/month | 2026-11-04 |  |
 | Retire SMART Holdings, Inc. | [Financial Advisor Intern](https://retiresmart.bamboohr.com/careers/47) | Omaha, Nebraska, United States |  | 2026-11-04 |  |
 | Sage Home Loans Corporation | [2027 Summer Intern / Sage Home Loans](https://job-boards.greenhouse.io/sagehomeloanscorporation/jobs/8223283) · Summer 2027 | Charlotte, NC | $20 to $35/hour | 2026-11-04 |  |
@@ -425,8 +424,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Farmers Mutual Hail Insurance Company | [Crop Adjuster Intern (Nebraska)](https://job-boards.greenhouse.io/farmersmutualhailinsurancecompany/jobs/4404035009) · Summer 2027 | US-Remote |  | 2026-11-04 | no visa sponsorship |
 | National Information Solutions Cooperative (NISC) | [Intern - Customer Care & Billing Support (Energy)](https://job-boards.greenhouse.io/nisc/jobs/8193381) · Summer 2027 | Lake Saint Louis, MO |  | 2026-11-04 |  |
 | Fireclay Partners | [Internship - Investment Banking Summer Associate (Summer 2027)](https://fireclay-partners.breezy.hr/p/b0cb24cbf7dd-internship-investment-banking-summer-associate-summer-2027) · Summer 2027 | Kansas City, MO |  | 2026-11-04 |  |
-| Secretariat | [Intern, Damages & Valuations (Summer 2027)](https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009) · Summer 2027 | Washington, District of Columbia, United States | $20 to $30/hour | 2026-11-04 | no visa sponsorship |
 | Secretariat | [Intern, Damages & Valuations (Summer 2027)](https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401579009) · Summer 2027 | Los Angeles, California, United States | $20 to $30/hour | 2026-11-04 | no visa sponsorship |
+| Secretariat | [Intern, Damages & Valuations (Summer 2027)](https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009) · Summer 2027 | Washington, District of Columbia, United States | $20 to $30/hour | 2026-11-04 | no visa sponsorship |
 | ATA | [Intern](https://ats.rippling.com/ata/jobs/96bf24cc-830a-4411-b7f4-8ba163f0d74e) | Milan, TN |  | 2026-11-04 |  |
 | Fireclay Partners | [Internship - Investment Banking Analyst (Summer 2027)](https://fireclay-partners.breezy.hr/p/7768f9e6d0cd-internship-investment-banking-analyst-summer-2027) · Summer 2027 | Kansas City, MO |  | 2026-11-04 |  |
 | AKS Internships | [2027 AKS Accounting Internship Program](https://job-boards.greenhouse.io/aks-internships/jobs/4395439009) | Tualatin, Oregon, United States | $19 to $25/hour | 2026-11-04 |  |
@@ -448,8 +447,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Zuckerman Investment Group | [Investment Analyst – MBA Internship](https://ats.rippling.com/zuckerman-investment-group/jobs/923b73b8-91a9-430c-9f84-b87014b8bbb3) | Chicago, IL | $10,000 to $15,000/month | 2026-11-04 | no visa sponsorship |
 | ATA | [Intern](https://ats.rippling.com/ata/jobs/01d02737-8cb1-4cd9-acb6-de3ba4b9780a) | Paris, TN |  | 2026-11-04 |  |
 | ATA | [Intern](https://ats.rippling.com/ata/jobs/de5227bc-6280-4217-81de-b22b9ce754bc) | Martin, TN |  | 2026-11-04 |  |
-| ATA | [Intern](https://ats.rippling.com/ata/jobs/26156020-6219-498d-9c6b-2f7594e5d426) | Nashville, TN |  | 2026-11-04 |  |
 | ATA | [Intern](https://ats.rippling.com/ata/jobs/8e247c2b-53f6-40e2-b15d-25802f337e36) | Murray, KY |  | 2026-11-04 |  |
+| ATA | [Intern](https://ats.rippling.com/ata/jobs/26156020-6219-498d-9c6b-2f7594e5d426) | Nashville, TN |  | 2026-11-04 |  |
 | ATA | [Intern](https://ats.rippling.com/ata/jobs/94ca52ba-f448-4419-a1df-9854ac831a2d) | Henderson, KY |  | 2026-11-04 |  |
 | Cottingham & Butler | [2027 Summer Claims Adjuster Internship](https://boards.greenhouse.io/cottinghambutlerinsuranceservicesinc/jobs/5290326008?gh_jid=5290326008) · Summer 2027 | Dubuque, Iowa, United States |  | 2026-11-04 |  |
 | Jencap | [2027 Summer Insurance Internship - Red Bank, NJ](https://job-boards.greenhouse.io/jencapinc/jobs/5198365007) · Summer 2027 | Red Bank, NJ |  | 2026-11-04 |  |
@@ -629,11 +628,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Intuit | [Summer 2027: MBA Strategic Finance Intern, Consumer Group](https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-consumer-group/27595/101319962560) · Summer 2027 | Mountain View, California | $37 to $57/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
 | Point72 | [2027 Summer Internship - Investment Services](https://boards.greenhouse.io/point72/jobs/8811167002?gh_jid=8811167002) · Summer 2027 | New York, New York, United States, Stamford, Connecticut, United State | $90,000 | 2026-10-20 | FY2026 H-1B LCAs (80) |
 | Qualcomm | [Finance & Accounting Internship - Summer 2027](https://careers.qualcomm.com/careers/job/446721159170) · Summer 2027 | San Diego, CA, US | $17 to $98/hour | 2026-10-20 | FY2026 H-1B LCAs (45), no visa sponsorship |
-| The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735518005) · Summer 2027 | Washington, District of Columbia, United States | $1,850/week | 2026-10-20 | FY2026 H-1B LCAs (18) |
 | The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005) · Summer 2027 | New York, New York, United States | $1,850/week | 2026-10-20 | FY2026 H-1B LCAs (18) |
+| The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735518005) · Summer 2027 | Washington, District of Columbia, United States | $1,850/week | 2026-10-20 | FY2026 H-1B LCAs (18) |
 | The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735792005) · Summer 2027 | Washington, District of Columbia, United States | $1,850/week | 2026-10-20 | FY2026 H-1B LCAs (18) |
 | Base Power | [Accounting Intern](https://jobs.ashbyhq.com/base-power/1b275bc7-7ea3-49f2-a41a-209431458d36) | Austin, TX |  | 2026-10-20 | FY2026 H-1B LCAs (12) |
-| Base Power | [Finance & Business Operations, MBA Intern](https://jobs.ashbyhq.com/base-power/35b85c17-d6bc-4645-83f0-782049febce7) | Austin, TX |  | 2026-10-20 | FY2026 H-1B LCAs (12) |
 | Five Rings | [Summer 2027 - Trading Operations Engineer Intern](https://job-boards.greenhouse.io/fiveringsllc/jobs/5420708008) · Summer 2027 | New York | $300,000 | 2026-10-20 | FY2026 H-1B LCAs (8) |
 | Robinhood | [Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187) · Summer 2027 | Menlo Park, CA |  | 2026-10-20 |  |
 | Waymo | [2027 Summer Intern, MBA, Strategic Finance](https://careers.withwaymo.com/jobs?gh_jid=8197014) · Summer 2027 | San Francisco, California, United States | $50/hour | 2026-10-20 |  |
@@ -651,8 +649,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Navy Federal Credit Union | [Summer Associate Internship (Credit Risk Analyst)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/32396) · Summer | Vienna, VA, United States |  | 2026-10-20 | FY2026 H-1B LCAs (120) |
 | Coinbase | [Accounting Intern](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) · Summer 2027 | Hybrid - New York, NY | $40/hour | 2026-10-20 | FY2026 H-1B LCAs (136) |
 | Coinbase | [Internal Audit Intern](https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432) · Summer 2027 | Hybrid - New York, NY | $40/hour | 2026-10-20 | FY2026 H-1B LCAs (136) |
-| BNSF Railway | [Corporate Audit Services (IT Audit) Summer Intern 2027](https://jobs.bnsf.com/us/en/job/95784) · Summer | Fort Worth, TX, United States |  | 2026-10-20 |  |
 | BNSF Railway | [Accounting Summer Intern (Fort Worth, TX) 2027](https://jobs.bnsf.com/us/en/job/95799) · Summer | Fort Worth, TX, United States |  | 2026-10-20 |  |
+| BNSF Railway | [Corporate Audit Services (IT Audit) Summer Intern 2027](https://jobs.bnsf.com/us/en/job/95784) · Summer | Fort Worth, TX, United States |  | 2026-10-20 |  |
 | Kinder Morgan | [2027-BOLT Intern-Accounting (Corporate Controller Group)](https://careers.kindermorgan.com/careers-home/jobs/6134) | HOUSTON, Texas |  | 2026-10-20 | FY2026 H-1B LCAs (5) |
 | New York Life | [NYL 2026 Underwriting Externship](https://careers.newyorklife.com/careers/job/44337482) | Phoenix, Arizona, United States |  | 2026-10-20 |  |
 | Liberty Mutual | [US Retail Markets Claims Apprenticeship Program-Summer 2027](https://searchjobs.libertymutualgroup.com/careers/job/618519617321) · Summer 2027 | Lake Mary, Florida, United States |  | 2026-10-20 |  |
@@ -695,5 +693,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Blue Origin | [Summer 2027 Finance Intern - Graduate](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Summer-2027-Finance-Intern---Graduate_R71500) · Summer 2027 | Greater Seattle Area | $34/hour | 2026-10-19 | US citizens/persons only |
 | Blue Origin | [Summer 2027 Finance Intern - Undergraduate](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Summer-2027-Finance-Intern---Undergraduate_R71499) · Summer 2027 | Greater Seattle Area | $28/hour | 2026-10-19 | US citizens/persons only |
 | Texas Instruments | [Corporate Audit Intern](https://careers.ti.com/en/sites/CX_1/job/25018724) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165), no visa sponsorship |
-| Texas Instruments | [Portfolio Marketing Engineering Intern](https://careers.ti.com/en/sites/CX_1/job/25017852) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165), no visa sponsorship |
 | JPMorgan Chase | [2027 Asset & Wealth Management U.S. Private Bank MBA Summer Associate Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210777867) · Summer | Baltimore, MD, United States |  | 2026-10-19 |  |

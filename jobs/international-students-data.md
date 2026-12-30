@@ -1,6 +1,6 @@
 # International students and practical training: Data, ML and AI
 
-22 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
+21 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -19,7 +19,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Analysis Group (Data Science) | [Senior Data Science Intern (PhD) - Boston (2027 Start Date)](https://datasciencecareers-analysisgroup.icims.com/jobs/3289/senior-data-science-intern-%28phd%29---boston-%282027-start-date%29/job) | Boston, MA |  | 2026-12-03 | conditional CPT, excludes OPT, authorized to work through F-1 Curricular Practical Training (CPT) approved by their school |
 | Cbai | [Program Manager, AI Safety & AIxBio](https://jobs.ashbyhq.com/cbai/7ccbaebc-42d2-4327-a0e8-0628ec5d1a87) | Cambridge, Massachusetts | $125,000 | 2026-12-03 | welcomes OPT |
 | Stack AV | [Research Intern (PhD), Autonomy](https://job-boards.greenhouse.io/stackav/jobs/5287594007) · Summer 2027 | Pittsburgh, PA or Remote (US) |  | 2026-11-13 | conditional CPT, offer competitive pay and support CPT |
-| Realm Labs | [Machine Learning Research Intern (Winter/Spring 2027)](https://jobs.gem.com/realm-labs/am9icG9zdDr3lWZf8Bc5OYsQA2x6p-Dl) · Spring 2027 | Sunnyvale, CA |  | 2026-11-04 | conditional CPT, FY2026 H-1B LCAs (2), able to obtain CPT (Curricular Practical Training) approval |
 | Illumio | [Security Research, Intern](https://jobs.ashbyhq.com/illumio/09d4895b-6de4-4d22-bbc3-aa45f2b24260) · Winter 2027 | Sunnyvale, California - HQ |  | 2026-11-04 | conditional CPT / OPT, FY2026 H-1B LCAs (42), including eligible F-1 students who obtain appropriate CPT or OPT authorization, may be considered, no visa sponsorship |
 | Realm Labs | [Intern: AI Red Teaming (Fall 2026)](https://jobs.gem.com/realm-labs/am9icG9zdDqk-lOxyC8b29uTMW5N72ri) · Fall 2026 | Sunnyvale, CA |  | 2026-11-04 | conditional CPT, FY2026 H-1B LCAs (2), able to obtain CPT (Curricular Practical Training) approval |
 | Goaly | [Applied AI Engineer — Early Career](https://jobs.ashbyhq.com/goaly/ff6ec280-f5c6-4151-8bfd-e75ff8004c89) | Palo Alto, CA, USA |  | 2026-11-04 | welcomes CPT / OPT, visa sponsorship possible |

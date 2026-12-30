@@ -1,6 +1,6 @@
 # New grad and entry level: Product, program and project management
 
-261 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
+249 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -21,7 +21,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | City of New York | [Associate Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580616-associate-project-manager) | New York City, NY, us |  | 2026-12-22 |  |
 | Eurofins | [Equipment Maintenance Specialist (TPM)](https://jobs.smartrecruiters.com/Eurofins/744000168293099-equipment-maintenance-specialist-tpm-) | Des Moines, IA, us |  | 2026-12-22 |  |
 | New York City Economic Development Corporation | [Project Manager, Capital Program](https://job-boards.greenhouse.io/nycedc/jobs/4737766006) | New York, New York, United States | $80,000 to $82,000 | 2026-12-22 |  |
-| Google | [Program Manager I, Supply Chain, Data Centers](https://www.google.com/about/careers/applications/jobs/results/130261656495104710) | Sunnyvale, CA, USA | $108,000 to $153,000 | 2026-12-21 | FY2026 H-1B LCAs (8,870) |
 | ION Group | [Product Management Analyst, 2027 Leadership Development Program, Uniondale](https://jobs.lever.co/ion/47f3dd5c-a704-4682-a65e-db6454d02836) · Winter 2026 | Uniondale, New York |  | 2026-12-21 |  |
 | Auberge Collection | [Project Manager](https://jobs.smartrecruiters.com/AubergeCollection/744000149723360-project-manager) | Waimea, HI, us | $90,000 to $100,000 | 2026-12-21 |  |
 | Cognizant | [Entry-Level TriZetto Product Management Analysts — PIM & PXM](https://careers.cognizant.com/us-en/jobs/47794/entry-level-trizetto-product-management-analysts-pim-pxm/) | United States | $65,000 | 2026-12-21 | no visa sponsorship |
@@ -64,7 +63,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Hyperproof | [Product Manager II](https://hyperproof.io/job-listings/?gh_jid=4760696005) | United States (remote) | $129,000 to $149,000 | 2026-12-05 |  |
 | City of New York | [Bureau of Bridges-Associate Project Manager I](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017241586-bureau-of-bridges-associate-project-manager-i) | New York City, NY, us |  | 2026-12-04 |  |
 | Positive Energy Solar | [Internal Hire - Commercial & Service Junior Project Manager](https://positiveenergysolar.bamboohr.com/careers/246) | Albuquerque , New Mexico, United States | $58,000 | 2026-12-04 |  |
-| Ford | [Product Manager](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73744) | Dearborn, MI, United States | $72,480 to $162,120 | 2026-12-03 | no visa sponsorship |
 | City of New York | [Associate Project Manager - Technical Reviewer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017211036-associate-project-manager-technical-reviewer) | Corona, NY, us |  | 2026-12-03 |  |
 | Sharp HealthCare | [Product Manager I - Digital Marketing - Day Shift - Full Time](https://sharp.wd1.myworkdayjobs.com/External/job/Virtual/Product-Manager-I---Digital-Marketing---Day-Shift---Full-Time_JR211933) | Virtual (remote) | $55.31 to $79.92/hour | 2026-12-03 | FY2026 H-1B LCAs (1) |
 | St. Joseph Center | [Licensed ICMS Program Manager - Care Campus](https://jobs.smartrecruiters.com/STJOSEPHCENTER/744000164671479-licensed-icms-program-manager-care-campus) | Los Angeles, CA, us |  | 2026-12-02 |  |
@@ -115,10 +113,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Honda | [Technical Project Manager](https://careers.honda.com/us/en/job/13329) | Raymond, Ohio, United States |  | 2026-11-10 |  |
 | J.C. Cannistraro LLC | [Assistant Project Manager](https://cannistraro.bamboohr.com/careers/679) | Waltham, Massachusetts, United States |  | 2026-11-09 |  |
 | Pacific Health Group | [Enhanced Care Management Program Manager](https://apply.workable.com/j/AE8FFD20CE) | Nevada County, California, United States | $85,000 to $90,000 | 2026-11-07 |  |
-| City of New York | [Project Manager, Flood Risk](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016686021-project-manager-flood-risk) | New York City, NY, us |  | 2026-11-06 |  |
-| City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016685566-project-manager) | New York City, NY, us |  | 2026-11-06 |  |
-| City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016685556-project-manager) | New York City, NY, us |  | 2026-11-06 |  |
-| City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016685546-project-manager) | New York City, NY, us |  | 2026-11-06 |  |
 | The Quality Group | [(Senior) Product Owner (gn) - Logistics](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5029445101) | Hamburg (hybrid) |  | 2026-11-06 |  |
 | The Quality Group GmbH | [(Senior) Product Owner (gn) - Logistics](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5029444101) | Hamburg (hybrid) |  | 2026-11-06 |  |
 | Owen Ames Kimball | [Assistant Project Manager](https://oakmi.bamboohr.com/careers/252) | Kalamazoo, Michigan, United States |  | 2026-11-06 |  |
@@ -142,19 +136,14 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Stefanini | [Client Service Project Manager](https://jobs.smartrecruiters.com/Stefanini1/83955683-client-service-project-manager) | New York, NY, us |  | 2026-11-05 | FY2026 H-1B LCAs (16) |
 | Netic | [Agent Product Manager](https://jobs.ashbyhq.com/netic/110ec0f2-63bf-4399-b2ed-44cf99b3727b) | San Francisco |  | 2026-11-04 |  |
 | Rho | [Associate Product Manager](https://jobs.ashbyhq.com/rho/ff7900c4-1561-4bc3-8799-694ac6e62d1e) | NYC | $133,000 to $160,000 | 2026-11-04 |  |
-| City of New York | [ASSISTANT PROJECT MANAGER](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016542846-assistant-project-manager) | Valhalla, NY, us |  | 2026-11-04 |  |
-| City of New York | [ASSISTANT PROJECT MANAGER](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016542826-assistant-project-manager) | Valhalla, NY, us |  | 2026-11-04 |  |
-| City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016488561-project-manager) | New York City, NY, us |  | 2026-11-04 | no visa sponsorship |
 | Pleasant Valley Corporation | [Associate Project Manager, Parking Lot Solutions](https://pleasant-valley-corporation.breezy.hr/p/aa9e01892321-associate-project-manager-parking-lot-solutions) | Medina, OH |  | 2026-11-04 |  |
-| City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016455876-project-manager) | New York City, NY, us |  | 2026-11-04 |  |
-| City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016455616-project-manager) | New York City, NY, us |  | 2026-11-04 |  |
 | AECOM | [Entry-Level Deputy Project Manager](https://jobs.smartrecruiters.com/AECOM2/744000157843708-entry-level-deputy-project-manager) | Philadelphia, PA, us |  | 2026-11-04 | no visa sponsorship |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464240008) | Olathe KS |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464243008) | Port St. Lucie FL |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464242008) | Omaha NE |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464229008) | Nashville TN |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464244008) | Atlanta GA |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464242008) | Omaha NE |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464243008) | Port St. Lucie FL |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464229008) | Nashville TN |  | 2026-11-04 |  |
 | Pleasant Valley Corporation | [Project Manager, Parking Lot Solutions](https://pleasant-valley-corporation.breezy.hr/p/ed5f415fafa0-project-manager-parking-lot-solutions) | Medina, OH |  | 2026-11-04 |  |
 | REI Engineers | [Project Manager- Building Enclosure](https://rei.bamboohr.com/careers/83) | Raleigh, North Carolina, United States |  | 2026-11-04 |  |
 | CodeHS, Inc. | [Associate Product Manager](https://ats.rippling.com/codehs/jobs/26051a07-467a-46e4-8ab3-da3019bc0199) | Chicago, IL | $90,000 to $110,000 | 2026-11-04 |  |
@@ -184,7 +173,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | REI Engineers | [Project Manager](https://rei.bamboohr.com/careers/77) | Charlotte, North Carolina, United States |  | 2026-11-04 |  |
 | IXL Learning | [Associate Product Manager, Rosetta Stone](https://www.ixl.com/company/jobs?gh_jid=8450013002) | San Mateo, CA |  | 2026-11-04 | FY2026 H-1B LCAs (27) |
 | Avida | [Associate Product Manager](https://jobs.ashbyhq.com/avida/0b436257-9455-4e8f-a414-2b2b0425e85a) | Remote |  | 2026-11-04 |  |
-| Alpharun | [Agent Product Manager](https://jobs.gem.com/alpharun/am9icG9zdDodLSabn9BVB4bhU9MfHeUj) | San Francisco |  | 2026-11-04 |  |
 | ProSidian Consulting, LLC | [Entry Level Program Manager / Program Manager [COC0068067]](https://jobs.smartrecruiters.com/prosidianconsulting/744000082056126-entry-level-program-manager-program-manager-coc0068067-) | Charlotte, NC, us |  | 2026-11-04 | clearance |
 | OpenEye | [Technical Product Manager](https://job-boards.greenhouse.io/openeye/jobs/8116408002) | Liberty Lake, Washington | $25 to $40/hour | 2026-11-04 |  |
 | Synergi LLC | [Assistant Project Manager](https://synergillc.bamboohr.com/careers/164) | Philadelphia, Pennsylvania, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |

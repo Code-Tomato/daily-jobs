@@ -1,11 +1,21 @@
 # New grad and entry level: Other engineering
 
-444 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
+448 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Black & Veatch | [Graduate Engineer, Instrument & Controls - Water](https://careers.bv.com/job/Cary-Graduate-Engineer%2C-Instrument-&-Controls-Water-NC/1434156433/) | Cary, NC, US |  | 2026-12-30 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| Dell | [Process Development Engineer 1](https://jobs.dell.com/en/sites/CX_1/job/303934) | Franklin, MA, United States |  | 2026-12-30 |  |
+| Dell | [Process Development Engineer 1](https://jobs.dell.com/en/sites/CX_1/job/303936) | Franklin, MA, United States |  | 2026-12-30 |  |
+| Boyd Gaming | [Engineer I](https://jobs.smartrecruiters.com/BoydGaming/3743990017653796-engineer-i) | East Peoria, us |  | 2026-12-30 |  |
+| Eventeny | [Mobile App Engineer](https://ats.rippling.com/eventeny/jobs/bcba5835-6b3e-4e07-969e-c187e01f6e66) | Remote (United States) | $65,000 | 2026-12-30 |  |
+| SBT Global, Inc. | [BIM Modeler / Junior Engineer (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017650176-bim-modeler-junior-engineer-korean-bilingual-) | Taylor, TX, us |  | 2026-12-30 | no visa sponsorship |
+| SpaceX | [Water Treatment Engineer, Solar Cell Factory (Starlink)](https://boards.greenhouse.io/spacex/jobs/9000233002?gh_jid=9000233002) | Bastrop, TX |  | 2026-12-30 | US citizens/persons only |
+| Trimark Associates | [TOC Engineer 1](https://trimarkassoc.bamboohr.com/careers/235) | Norfolk, Virginia, United States |  | 2026-12-30 |  |
+| Westgate Resorts | [Engineering Tech II](https://jobs.smartrecruiters.com/WestgateResorts/744000169260699-engineering-tech-ii) | Orlando, FL, us |  | 2026-12-30 |  |
+| LG Energy Solution Arizona | [Engineer I, Production](https://job-boards.greenhouse.io/lgenergyaz/jobs/5369341008) | Queen Creek, Arizona |  | 2026-12-30 | FY2026 H-1B LCAs (13) |
 | SpaceX | [Fire Protection Engineer](https://boards.greenhouse.io/spacex/jobs/8998020002?gh_jid=8998020002) | Hawthorne, CA (hybrid) | $110,000 to $160,000 | 2026-12-29 | US citizens/persons only |
 | Shield AI | [Engineer II, Integration - New Grad - 6202](https://jobs.ashbyhq.com/shield/1ecb2a62-28a4-405b-86cd-7a889996e989) | Arlington, VA, US |  | 2026-12-29 | defense-linked, FY2026 H-1B LCAs (2), clearance |
 | Clera | [Founding Engineer](https://jobs.ashbyhq.com/Clera/7ffd0527-7de3-40f0-93b1-e27376075943) | San Francisco | $150,000 to $250,000 | 2026-12-28 | no visa sponsorship |
@@ -20,7 +30,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | City of New York | [Engineer-In-Charge](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017603776-engineer-in-charge) | New York City, NY, us |  | 2026-12-23 |  |
 | Kiewit | [Commissioning Engineer 1](https://kiewitcareers.kiewit.com/job/Houston-Commissioning-Engineer-1-TX-77001/1460847400/) | Houston, TX, US |  | 2026-12-23 | FY2026 H-1B LCAs (17) |
 | Valar Atomics | [Criticality Safety Engineer](https://job-boards.greenhouse.io/valaratomics/jobs/4562681009) | Torrance, California, United States | $118,000 to $145,000 | 2026-12-23 | US citizens/persons only |
-| Westgate Resorts | [Engineering Tech II](https://jobs.smartrecruiters.com/WestgateResorts/744000168604129-engineering-tech-ii) | Orlando, FL, us |  | 2026-12-23 |  |
 | The Quality Group | [PHP Engineer (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5036921101) | Deutschland, remote |  | 2026-12-22 |  |
 | The Quality Group | [Senior Flutter Engineer (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5086800101) | Deutschland, remote |  | 2026-12-22 |  |
 | The Quality Group GmbH | [PHP Engineer (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5036920101) | Deutschland, remote |  | 2026-12-22 |  |
@@ -30,7 +39,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Trilon Group | [Drainage Engineer EI](https://trilongroup.pinpointhq.com/en/postings/947655a1-ff53-4f22-a193-604ce916acec) | Orlando, Florida |  | 2026-12-22 |  |
 | Microsoft | [Technical Support Engineering](https://apply.careers.microsoft.com/careers/job/1970393557138282) | Charlotte, NC, US; Irving, TX, US; Fargo, ND, US | $70,500 to $153,200 | 2026-12-20 | FY2026 H-1B LCAs (6,067) |
 | Bosch | [Engineering Specialist I-II (depending on exp) C shift, Sunday- Tuesday, every other Saturday 6pm-6am](https://jobs.smartrecruiters.com/BoschGroup/744000167941950-engineering-specialist-i-ii-depending-on-exp-c-shift-sunday-tuesday-every-other-saturday-6pm-6am) | Roseville, CA, us | $26.50 to $32/hour | 2026-12-19 |  |
-| Esri | [DevSecOps Engineer I](https://www.esri.com/careers/5316256007?gh_jid=5316256007) | Redlands, CA | $79,040 to $133,016 | 2026-12-19 |  |
 | Nintendo of America | [Assoc Engineer (NTD)](https://careers.nintendo.com/?gh_jid=4557423009) | Redmond, WA |  | 2026-12-19 | FY2026 H-1B LCAs (6), no visa sponsorship |
 | Siemens | [Application Engineer - Protection and Automation Proposals (Early Career)](https://jobs.siemens.com/en_US/externaljobs/JobDetail/533587) | Wendell, North Carolina, United States of America (hybrid) |  | 2026-12-19 | FY2026 H-1B LCAs (68), no visa sponsorship |
 | Turner Mining Group | [Mine Engineer Trainee](https://turner-mining-group.breezy.hr/p/7cbf073ece98-mine-engineer-trainee) | Rockford, IL |  | 2026-12-19 |  |
@@ -48,7 +56,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ICF | [Restoration Engineer](https://careers.icf.com/us/en/job/R2603644) | Seattle, Washington, United States of America | $67,355 to $114,503 | 2026-12-17 | no visa sponsorship |
 | Subsense | [Signal Processing Engineer](https://jobs.lever.co/subsense/e2f6f537-ba25-450f-a4c8-28b370547e89) | 319 N Bernardo Ave, Mountain View, CA 94043 |  | 2026-12-17 |  |
 | Teradyne | [Factory Applications Engineer, New College Graduate, (Teradyne, North Reading, MA)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineer%2C-New-College-Graduate%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1459187400/) | North Reading, MA, US | $82,800 to $132,500 | 2026-12-17 | FY2026 H-1B LCAs (54), no visa sponsorship |
-| Westgate Resorts | [Engineering Tech II](https://jobs.smartrecruiters.com/WestgateResorts/744000167456439-engineering-tech-ii) | Orlando, FL, us |  | 2026-12-17 |  |
 | Woodard & Curran | [2027 Entry-level Industrial Water Engineer (Chesterbrook, PA)](https://jobs.lever.co/woodardcurran/8107520b-1180-4fc0-a282-859876eca72c) | Chesterbrook, PA |  | 2026-12-16 | FY2026 H-1B LCAs (1), no visa sponsorship |
 | Woodard & Curran | [2027 Entry-level Wastewater Engineer (Tampa, FL)](https://jobs.lever.co/woodardcurran/29d9a055-c1c8-418a-ae4b-c4cc33d2b096) | Tampa, FL |  | 2026-12-16 | FY2026 H-1B LCAs (1), no visa sponsorship |
 | Didero | [GTM Engineer](https://jobs.ashbyhq.com/didero/e2a8abca-2153-4651-ab59-83f510aedf77) | San Francisco |  | 2026-12-16 |  |
@@ -217,7 +224,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Preload | [Drafter](https://job-boards.greenhouse.io/preload/jobs/5051438007) | Louisville, KY | $24 to $32/hour | 2026-11-05 |  |
 | Mechanical Solutions Inc. | [VDC Engineer / TWC](https://mechanicalsolutions.bamboohr.com/careers/113) | St. Louis, Missouri, United States |  | 2026-11-05 |  |
 | Chroma ATE Inc. | [Field Service Engineer - Supersizers](https://ats.rippling.com/chroma-ate-inc/jobs/036189ef-ab96-4593-9e47-2e300085fb86) | Remote (Oregon, US) |  | 2026-11-05 | FY2026 H-1B LCAs (3) |
-| City of New York | [Junior Engineer (Design)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016578896-junior-engineer-design-) | New York City, NY, us |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | Hankook Tire | [OE Engineer I (Bilingual Korean/English)](https://careers-hankooktire.breezy.hr/p/e67b228f6801-oe-engineer-i-bilingual-korean-english) | Clarksville, TN |  | 2026-11-04 |  |
 | KLA | [Customer Engagement Applications Engineer](https://kla.wd1.myworkdayjobs.com/Search/job/Chandler-AZ/Customer-Engagement-Applications-Engineer_2637438-1) | Chandler, AZ | $78,200 to $132,900 | 2026-11-04 |  |
 | Panasonic North America | [SCADA Engineer I](https://careers.na.panasonic.com/careers-home/jobs/50367) | Sparks, Nevada |  | 2026-11-04 |  |
@@ -252,7 +258,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Olsson | [Entry-Level Engineer - Water/Wastewater](https://job-boards.greenhouse.io/olsson/jobs/5420753008) | Springfield, MO |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
 | Syska Hennessy Group | [Engineer I (ICT)](https://job-boards.greenhouse.io/syskahennessy/jobs/8175497) | New York, NY | $72,408 to $102,613 | 2026-11-04 |  |
 | Syska Hennessy Group | [Engineer I (ICT)](https://job-boards.greenhouse.io/syskahennessy/jobs/8175269) | Boston, MA | $68,788 to $97,182 | 2026-11-04 |  |
-| HP Hood | [R&D Technical Documentation Specialist I](https://job-boards.greenhouse.io/hoodhp/jobs/5408675008) | Wilmington, MA | $78,000 to $88,000 | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | Greptile | [Engineering, Infra](https://jobs.ashbyhq.com/greptile/6be58456-a668-4f66-9a08-394dd9eb4842) | San Francisco |  | 2026-11-04 |  |
 | AECOM | [Entry-Level Water/Wastewater Engineer](https://jobs.smartrecruiters.com/AECOM2/744000143834408-entry-level-water-wastewater-engineer) | Rocky Hill, CT, us |  | 2026-11-04 | no visa sponsorship |
 | Clera | [GTM Engineer](https://jobs.ashbyhq.com/Clera/29497e56-b267-48bd-8502-e979b65de644) | San Francisco | $120,000 to $250,000 | 2026-11-04 | no visa sponsorship |
@@ -260,7 +265,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Olsson | [Entry-Level Bridge Engineer](https://job-boards.greenhouse.io/olsson/jobs/5381192008) | Overland Park, KS |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
 | Vailexa | [Junior Linux System Engineer](https://job-boards.greenhouse.io/vailexa/jobs/4343768009) | Boise, Idaho |  | 2026-11-04 |  |
 | Bitmovin | [Computer Science Graduate (Engineering/CX/Solutions)](https://bitmovin.com/careers/8660599002?gh_jid=8660599002) | Denver | $45,000 to $55,000 | 2026-11-04 |  |
-| Massman Construction Co. | [New Grad Engineer (December 2026 - May 2027 Graduates)](https://jobs.gem.com/massman-construction-co-/am9icG9zdDpZmZPkoGzE5Mxy7puXNZ7x) | New Orleans, LA, Saint Louis, MO, Home Office, Mobile, AL |  | 2026-11-04 |  |
+| Massman Construction Co. | [New Grad Engineer (December 2026 - May 2027 Graduates)](https://jobs.gem.com/massman-construction-co-/am9icG9zdDpZmZPkoGzE5Mxy7puXNZ7x) | Home Office, Mobile, AL, New Orleans, LA, Saint Louis, MO |  | 2026-11-04 |  |
 | Designed Conveyor Systems | [Controls Commissioning Engineer](https://job-boards.greenhouse.io/designedconveyorsystems/jobs/7776491003) | Franklin, TN or Remote |  | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | Sunsrce | [Hydraulic Engineer I](https://jobs.lever.co/sunsrce/6ca6a899-ab2e-4d67-9707-71d492c471ca) | Northborough, MA 01532 |  | 2026-11-04 |  |
 | LG Energy Solution Arizona | [Engineer I, Production](https://job-boards.greenhouse.io/lgenergyaz/jobs/5285782008) | Queen Creek, Arizona |  | 2026-11-04 | FY2026 H-1B LCAs (13) |
@@ -272,7 +277,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CaptiveAire | [Application Engineer](https://www.captiveaire.com/Careers/Opening.asp?id=8560951002&gh_jid=8560951002) | Raleigh, NC |  | 2026-11-04 |  |
 | AECOM | [Entry-Level Fire Protection Engineer](https://jobs.smartrecruiters.com/AECOM2/744000121053274-entry-level-fire-protection-engineer) | Arlington, VA, us |  | 2026-11-04 | no visa sponsorship, US citizens/persons only |
 | ASM | [Engineer, Field Service- Early Career](https://www.asm.com/open-vacancies/?gh_jid=4501039101) | US > Arizona > Phoenix |  | 2026-11-04 | no visa sponsorship |
-| ASM | [Engineer, Field Service- "Early Career"](https://www.asm.com/open-vacancies/?gh_jid=4806787101) | US > Idaho > Boise |  | 2026-11-04 | no visa sponsorship |
 | Focal | [Field Deployment Engineer (Entry Level)](https://jobs.ashbyhq.com/focal/f83af2f4-3d80-42fc-b1b5-8e65342ce152) | San Francisco | $75,000 to $90,000 | 2026-11-04 |  |
 | Anchor QEA | [Jr. Restoration Engineer](https://anchorqea.bamboohr.com/careers/759) | Bellingham, Washington, United States |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Morrison-Maierle | [Entry Bridge Engineer](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4019455009) | Bozeman, MT; Helena, MT | $70,000 to $85,000 | 2026-11-04 |  |
@@ -314,6 +318,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Seagate | [HDM Senior Engineer - Early Career](https://seagatecareers.com/job/Shakopee-HDM-Senior-Engineer-Early-Career-MN/1442447200/) | Shakopee, United States | $94,000 to $118,000 | 2026-10-22 |  |
 | GlobalFoundries | [Sr Failure Analysis Engineer (2027 New College Graduate)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Sr-Failure-Analysis-Engineer--2027-New-College-Graduate-_JR-2604786) | USA - New York - Malta | $69,000 to $120,000 | 2026-10-22 |  |
 | LangChain | [Deployed Engineer (Early Career- SF)](https://jobs.ashbyhq.com/langchain/0f35c8e1-9318-411d-929b-04c60e6d8522) | San Francisco, CA |  | 2026-10-20 | FY2026 H-1B LCAs (21) |
+| Hyundai Motor America | [(Engineer I / Engineer II)](https://careers-americas.hyundai.com/hatci/job/Chino-%28Engineer-I-Engineer-II%29-CA-91710/1362835400/) | Chino, CA, US | $75,000 to $130,000 | 2026-10-20 |  |
 | Kia America | [Technical Analysis and Investigation Engineer](https://careers-americas.kia.com/kus/job/Irvine-Technical-Analysis-and-Investigation-Engineer-CA-92606/1424210100/) | Irvine, CA, US | $77,105.26 to $110,272 | 2026-10-20 |  |
 | Black & Veatch | [Substation Commissioning Engineer - Central Region](https://careers.bv.com/job/Substation-Commissioning-Engineer-Central-Region-TX/1419475833/) | GA, US |  | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Hyundai Motor America | [NVH Engineer I](https://careers-americas.hyundai.com/hatci/job/Irvine-NVH-Engineer-I-CA-92618/1360612000/) | Irvine, CA, US | $78,000 | 2026-10-20 |  |
@@ -322,7 +327,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Black & Veatch | [Dam Safety Engineer](https://careers.bv.com/job/Rancho-Cordova-Dam-Safety-Engineer-CA-95670/1444521033/) | Rancho Cordova, CA, US | $91,047 to $152,053 | 2026-10-20 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Bechtel | [2026 University Hire (U.S.) - Startup Engineer](https://jobs.bechtel.com/us/en/job/287914) | United States | $81,372 to $97,656 | 2026-10-20 | US citizens/persons only |
 | Bechtel | [2026 University Hire (U.S.) - Project Controls (Estimating, Scheduling & Cost) Engineer](https://jobs.bechtel.com/us/en/job/287917) | United States | $78,468 to $94,164 | 2026-10-20 | no visa sponsorship |
-| Hyundai Motor America | [(Engineer I / Engineer II)](https://careers-americas.hyundai.com/hatci/job/Chino-%28Engineer-I-Engineer-II%29-CA-91710/1362835400/) | Chino, CA, US | $75,000 to $130,000 | 2026-10-20 |  |
 | KLA | [Product Development Applications Engineer](https://kla.wd1.myworkdayjobs.com/Search/job/Totowa-NJ/Product-Development-Applications-Engineer_2639658) | Totowa, NJ | $108,000 to $183,600 | 2026-10-20 |  |
 | KLA | [Applications Development Engineer](https://kla.wd1.myworkdayjobs.com/Search/job/Totowa-NJ/Applications-Development-Engineer_2637623) | Totowa, NJ | $108,000 to $183,600 | 2026-10-20 |  |
 | Samsung Semiconductor | [AMHS Engineer](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/1530-FM-973-Taylor-TX-USA/AMHS-Entry-level-Engineer_R120379) | 1530 FM 973 Taylor, TX, USA | $76,000 to $95,000 | 2026-10-20 | FY2026 H-1B LCAs (151) |

@@ -1,11 +1,15 @@
 # New grad and entry level: Data, ML and AI
 
-1,556 open, newest first (by the date the scraper first saw them), updated 2026-12-29. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,551 open, newest first (by the date the scraper first saw them), updated 2026-12-30. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| JPMorgan Chase | [Transactions Specialist I / Data Entry / 1st Shift](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818571) | Van Buren Twp, MI, United States |  | 2026-12-30 | clearance |
+| PayRange | [Data Analyst](https://payrange.bamboohr.com/careers/100) | Portland, Oregon, United States |  | 2026-12-30 | FY2026 H-1B LCAs (1) |
+| SpaceX_Global | [AI Tutor, Design - Temporary](https://job-boards.greenhouse.io/spacexglobal/jobs/8946340002) | Remote, United States | $35 to $75/hour | 2026-12-30 | no visa sponsorship |
+| SDG Group | [Data Analyst](https://careers.sdggroup.com/jobs/3371486-data-analyst) | Bedminster, United States |  | 2026-12-30 |  |
 | Google | [Data Engineer, Users and Products Engineering](https://www.google.com/about/careers/applications/jobs/results/74757914387980998) | Boulder, CO, USA | $106,000 to $150,000 | 2026-12-29 | FY2026 H-1B LCAs (8,870) |
 | Flagship Pioneering, Inc. | [Scientist I/II, Computational Protein Design](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8993788002?gh_jid=8993788002) | Somerville, MA USA | $132,000 to $209,000 | 2026-12-29 | FY2026 H-1B LCAs (4) |
 | LLNL | [Machine Learning Materials Scientist - Academic Graduate Appointee](https://jobs.smartrecruiters.com/LLNL/3743990017639836-machine-learning-materials-scientist-academic-graduate-appointee) | Livermore, CA, us |  | 2026-12-29 | defense-linked, US citizens/persons only |
@@ -17,7 +21,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | 10a Labs | [Misalignment Investigator – Agentic AI Safety](https://job-boards.greenhouse.io/10alabs/jobs/4567181009) | Washington DC, San Francisco, New York |  | 2026-12-24 |  |
 | Centre for Effective Altruism | [Associate Program Officer, Transformative AI Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/db0c5c3e-6f8d-4e50-93f7-94b7365535db) | Remote - Global | $113,959 to $138,242 | 2026-12-24 |  |
 | Bold Orange Company, LLC | [Snowflake Data Engineer](https://jobs.lever.co/bold-orange/187d856b-a86c-4cb9-9763-cefe867dc87c) | Minneapolis, MN - Open to candidates outside of MN (remote) |  | 2026-12-23 |  |
-| Boomi | [Data Engineer I](https://job-boards.greenhouse.io/boomilp/jobs/6303431004) | United States of America |  | 2026-12-23 |  |
+| Boomi | [Data Engineer I](https://job-boards.greenhouse.io/boomilp/jobs/6303431004) | United States of America | $75,159 to $93,949 | 2026-12-23 |  |
 | Carvana | [Data Entry Specialist](https://www.carvana.com/careers/apply?gh_jid=8510209) | Akron, NY | $18/hour | 2026-12-23 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | Clera | [AI Researcher / Engineer](https://jobs.ashbyhq.com/Clera/f00face0-0366-4970-b76f-25a04ffd0728) | Remote (United States) |  | 2026-12-23 |  |
 | Clera | [Data Engineer](https://jobs.ashbyhq.com/Clera/ef7478e0-78fc-4734-a365-cbf27f3432c5) | remote | $150,000 | 2026-12-23 | no visa sponsorship, US citizens/persons only |
@@ -26,14 +30,13 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SpaceX | [Machine Learning Engineer, Ads](https://boards.greenhouse.io/spacex/jobs/8975377002?gh_jid=8975377002) | Palo Alto, CA | $140,000 to $225,000 | 2026-12-23 | US citizens/persons only |
 | SpaceX | [Machine Learning Engineer, Recommendation Systems](https://boards.greenhouse.io/spacex/jobs/8975375002?gh_jid=8975375002) | Palo Alto, CA | $140,000 to $225,000 | 2026-12-23 | US citizens/persons only |
 | True Talent Solutions Partners | [Applied AI Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/ad422f1a-ff3a-488c-b2e7-550ae6053883) | San Francisco | $200,000 to $250,000 | 2026-12-23 |  |
-| Aflac | [IT Data Engineer I (AI/LLM's)](https://careers.aflac.com/job/IT-Data-Engineer-I-%28AILLM's%29-GA-31999/1459299500/) | Remote, OR, US | $71,000 to $90,000 | 2026-12-23 |  |
-| Potomac | [Investment Analyst, Quantitative Research](https://ats.rippling.com/potomac/jobs/e943be00-d3f7-4c71-b9a1-4ddecc9d0e95) | Bethesda, MD |  | 2026-12-23 |  |
+| Aflac | [IT Data Engineer I (AI/LLM)](https://careers.aflac.com/job/IT-Data-Engineer-I-%28AILLM%29-GA-31999/1459299500/) | Remote, OR, US | $71,000 to $90,000 | 2026-12-23 |  |
 | Millennium | [Quantitative Analyst – Quant Analyst Program](https://mlp.eightfold.ai/careers/job/755959471860) | New York, New York, United States of America | $160,000 | 2026-12-23 |  |
 | Smithsonian Institution | [Data Scientist, IS-1560-12](https://trustcareers.si.edu/en/postings/84ea59bb-92d2-4ff6-a2e2-b0af82269c9e) | Front Royal, VA |  | 2026-12-23 | FY2026 H-1B LCAs (3) |
 | CapTech Consulting | [Data Engineering Associate Consultant (Graduating Dec 2026 - Summer 2027)](https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097-data-engineering-associate-consultant-graduating-dec-2026-summer-2027-) · Summer 2026 | Richmond, VA, us | $84,000 to $88,000 | 2026-12-22 | no visa sponsorship |
 | SMX | [Data Analyst (5918)](https://www.smxtech.com/careers/?gh_jid=8238737003) | United States | $122,000 to $160,000 | 2026-12-22 | no visa sponsorship |
-| SpaceX | [Power Systems Specialist – Modeling & Studies](https://boards.greenhouse.io/spacex/jobs/8994662002?gh_jid=8994662002) | Memphis, TN |  | 2026-12-22 | US citizens/persons only |
 | SpaceX | [Power Systems Specialist – Modeling & Studies](https://boards.greenhouse.io/spacex/jobs/8994666002?gh_jid=8994666002) | Southaven, MS |  | 2026-12-22 | US citizens/persons only |
+| SpaceX | [Power Systems Specialist – Modeling & Studies](https://boards.greenhouse.io/spacex/jobs/8994662002?gh_jid=8994662002) | Memphis, TN |  | 2026-12-22 | US citizens/persons only |
 | TubeScience | [Digital Ad Quality Analyst (AI-Assisted QC) / Philippines based, Remote](https://job-boards.greenhouse.io/tubescience52/jobs/5333708007) | International Remote |  | 2026-12-22 |  |
 | Southwest Research Institute | [ENGINEER - RESEARCH ENGINEER - Thermal Engineer](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=18-01659) | San Antonio, Texas |  | 2026-12-22 | FY2026 H-1B LCAs (12), US citizens/persons only |
 | ION Group | [Product Management Quantitative Analyst, 2027 Leadership Development Program, Uniondale](https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6) · Winter 2026 | Uniondale, New York |  | 2026-12-21 |  |
@@ -46,9 +49,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CoreWeave | [Associate AI Operations Engineer](https://coreweave.com/careers/job?4736351006&board=coreweave&gh_jid=4736351006) | Sunnyvale, CA | $83,000 to $110,000 | 2026-12-19 | FY2026 H-1B LCAs (89) |
 | Dell | [Applied Data Scientist, User Insights](https://jobs.dell.com/en/sites/CX_1/job/302093) | Austin, TX, United States | $126,000 | 2026-12-19 |  |
 | Dragonfly | [ML Engineer, Reinforcement Learning - Dragonfly Portfolio](https://jobs.gem.com/dragonfly-careers/am9icG9zdDqYlY4LeUK9R4JXjeZm-NCb) | San Francisco, New York City | $130,000 | 2026-12-19 |  |
-| Expression | [Junior Data Engineer (DEA)](https://expression-networks.breezy.hr/p/84ba5b50591e-junior-data-engineer-dea) | Arlington, VA |  | 2026-12-19 |  |
 | JPMorgan Chase | [Data Scientist – Process Intelligence Analytics](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788270) | Plano, TX, United States |  | 2026-12-19 |  |
-| JPMorgan Chase | [Time Series Analytics - Market Risk - Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817076) | Jersey City, NJ, United States |  | 2026-12-19 |  |
 | Southwest Research Institute | [GRADUATE STUDENT-R&D - Computational Materials Integrity](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=18-01658) | San Antonio, Texas |  | 2026-12-19 | FY2026 H-1B LCAs (12) |
 | Lenovo | [AI Wearable SW Product Manager](https://jobs.lenovo.com/en_US/careers/JobDetail/Sr-Specialist-AI-Wearable-SW-Product-Management/84939) | United States of America, Illinois, Chicago |  | 2026-12-19 |  |
 | University of Wisconsin-Madison | [Research Specialist](https://jobs.wisc.edu/jobs/research-specialist-madison-wisconsin-united-states-fdd5d938-9e7b-4e5f-ab04-7b7af36b2a55) | Madison, Wisconsin, US | $55,000 | 2026-12-19 |  |
@@ -153,7 +154,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | New York Life | [Associate - Workforce Data & AI Engineer](https://careers.newyorklife.com/careers/job/44417724) | New York, New York, United States | $81,000 to $115,500 | 2026-12-15 |  |
 | ZS Associates | [AI Strategy Associate Consultant - Pharma](https://jobs.zs.com/careers-home/jobs/23841) | New York, New York |  | 2026-12-14 | no visa sponsorship |
 | Persona AI Inc | [Engineer I, Perception](https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6) | Pensacola, FL or Houston, TX |  | 2026-12-14 | FY2026 H-1B LCAs (2) |
-| City of New York | [Data Entry Clerk](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413476-data-entry-clerk) | New York City, NY, us |  | 2026-12-12 |  |
 | Terac | [SMB Hiring Managers: Evaluating AI Agents for Junior Roles](https://jobs.ashbyhq.com/terac/ee72dafc-2a6c-44be-a29d-0372d89d6e2d) | United States | $100/hour | 2026-12-12 |  |
 | Arizona Liver Health | [Research Advanced Practice Provider (APP) Peoria](https://azliver.com/careers-all-open-positions/?gh_jid=5508709008) | Peoria, AZ | $110,000 to $150,000 | 2026-12-12 |  |
 | ATOMS Careers page | [AI Researcher - New Grad (PhD)](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002) | San Francisco, CA | $190,000 | 2026-12-12 |  |
@@ -172,7 +172,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Qualcomm | [Associate Data Scientist](https://careers.qualcomm.com/careers/job/446722543799) | San Diego, CA, US | $35.35 to $53.05/hour | 2026-12-11 | FY2026 H-1B LCAs (45), no visa sponsorship |
 | Roblox | [[2027] Data Scientist - PhD Early Career - Economy](https://careers.roblox.com/jobs/8379556?gh_jid=8379556) | San Mateo, CA, United States | $189,580 to $225,810 | 2026-12-11 | FY2026 H-1B LCAs (215) |
 | City of New York | [RECEPTIONIST/DATA ENTRY CLERK](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017362456-receptionist-data-entry-clerk) | New York, NY, us |  | 2026-12-10 |  |
-| Ford | [Analytics Scientist](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74700) | Dearborn, MI, United States | $68,300 to $192,900 | 2026-12-10 | no visa sponsorship |
 | Tandem Diabetes Care | [Analytics Engineer I](https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Remote-US/Analytics-Engineer-I_JR101768) | Remote US | $66,200 | 2026-12-10 | FY2026 H-1B LCAs (8), no visa sponsorship |
 | ZS Associates | [Decision Analytics Associate Consultant](https://jobs.zs.com/careers-home/jobs/92205) | Boston, Massachusetts |  | 2026-12-10 | no visa sponsorship |
 | Quantifind | [Associate Data Scientist](https://www.quantifind.com/open-positions/?gh_jid=8241359) | Palo Alto, CA | $100,000 to $130,000 | 2026-12-10 | FY2026 H-1B LCAs (5) |
@@ -211,7 +210,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Simeon Global Consulting | [Data Analytics Associate](https://ats.rippling.com/simeon-global-consulting/jobs/7ffaa8ad-07f3-48ff-adb9-5e2e9a292946) | Tallahassee, FL (hybrid) |  | 2026-12-05 | FY2026 H-1B LCAs (3) |
 | ZS Associates | [Decision Analytics Associate Consultant](https://jobs.zs.com/careers-home/jobs/91545) | Chicago, Illinois |  | 2026-12-05 | no visa sponsorship |
 | Celonis | [Associate AI Solution Consultant](https://job-boards.greenhouse.io/celonis/jobs/7885877003?gh_jid=7885877003) | Raleigh, US, North Carolina (hybrid) |  | 2026-12-04 | FY2026 H-1B LCAs (10), no visa sponsorship |
-| Zoro | [Web Analytics Engineer I](https://www.zoro.com/careers/jobs?gh_jid=4733652006) | Chicago, Illinois, United States (hybrid) |  | 2026-12-04 |  |
+| Zoro | [Web Analytics Engineer I](https://www.zoro.com/careers/jobs?gh_jid=4733652006) | Chicago, Illinois, United States (hybrid) |  | 2026-12-04 | no visa sponsorship |
 | Volga Partners | [U.S. Gov. SME - AI Evaluator / T1](https://apply.workable.com/j/DBA74D04AC) | United States (remote) | $22 to $55/hour | 2026-12-04 | FY2026 H-1B LCAs (1) |
 | Network Connex | [Foreman - ISP Data Center](https://jobs.lever.co/networkconnex/d7b320b8-224f-4d36-af9d-a613dd5de57f) | Salt Lake City, UT |  | 2026-12-04 |  |
 | SpaceX | [Data Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8920514002?gh_jid=8920514002) | Redmond, WA | $125,000 to $200,000 | 2026-12-04 | US citizens/persons only |
@@ -248,7 +247,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [Data Scientist Graduate (TikTok Product) - 2027 Start (PhD)](https://lifeattiktok.com/search/7714180602812221701) | San Jose, California, United States of America |  | 2026-12-01 | FY2026 H-1B LCAs (409) |
 | TikTok | [Machine Learning Engineer Graduate (E-Commerce Supply Chain & Logistics - LLM/Agent) - 2027 Start (PhD)](https://lifeattiktok.com/search/7675842865566222597) | Seattle, Washington, United States of America |  | 2026-12-01 | FY2026 H-1B LCAs (409) |
 | Together AI | [GTM Data Analytics Engineer](https://job-boards.greenhouse.io/togetherai/jobs/5309022007) | San Francisco (hybrid) |  | 2026-11-30 |  |
-| OneStream | [AI Engineer](https://job-boards.greenhouse.io/onestream/jobs/4424953009) | Birmingham; Chicago; Fort Lauderdale; New York | $114,000 to $148,000 | 2026-11-30 | no visa sponsorship, clearance |
 | Mach Industries | [May 2027 New Graduate Engineer, GNC & Modeling and Simulation](https://job-boards.greenhouse.io/machindustries/jobs/4401441009) · Summer 2027 | Huntington Beach, California, United States | $130,000 to $135,000 | 2026-11-30 | FY2026 H-1B LCAs (2), no visa sponsorship, US citizens/persons only |
 | Abaka AI | [Machine Learning Engineer, Robotics](https://jobs.ashbyhq.com/abaka.ai/475f3b8c-1b3c-425a-b105-4c0b44423114) | Mountain View HQ | $100,000 to $200,000 | 2026-11-30 |  |
 | Tekmerion Capital | [Data Analyst](https://job-boards.greenhouse.io/tekmerion/jobs/7642698) | New York | $125,000 | 2026-11-30 | FY2026 H-1B LCAs (2) |
@@ -517,7 +515,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | NoGigiddy | [Remote Data Entry Clerk](https://apply.workable.com/j/27AC761460) | Miami, Florida, United States (remote) | $18 to $24/hour | 2026-11-07 |  |
 | Boston Consulting Group | [AI Experience Designer, United States - BCG X](https://careers.bcg.com/global/en/job/59463) | New York, New York, United States of America | $130,900 to $145,400 | 2026-11-06 | FY2026 H-1B LCAs (724) |
 | ERG | [Early-Career Research Scientist/Engineer- Aerosol & Environmental](https://jobs.lever.co/erg/ffa7e5a8-5d49-4608-a3b0-9a5ff07a3f0a) | Research Triangle Park (Laboratory), NC |  | 2026-11-06 |  |
-| Accellor | [Gen AI Engineer](https://jobs.gem.com/accellor/am9icG9zdDoUY28hMlIngfGiciN6eR3X) | San Jose | $90,000 to $130,000 | 2026-11-06 | FY2026 H-1B LCAs (3) |
 | Huckberry | [Business Analyst, AI & Automation](https://apply.workable.com/j/76FD110308) | Austin, Texas, United States |  | 2026-11-06 |  |
 | Ignite IT | [Jr. AI Prompt Engineer](https://apply.workable.com/j/310C67078E) | Ashburn, Virginia, United States |  | 2026-11-06 | US citizens/persons only |
 | Avanza LLC | [AI Engineer](https://avanzallc.bamboohr.com/careers/35) | Arlington, Virginia, United States (hybrid) |  | 2026-11-06 | US citizens/persons only |
@@ -756,3 +753,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | All Options | [Quantitative Trader](https://alloptions.bamboohr.com/careers/70) | Austin, Texas, United States |  | 2026-11-05 | no visa sponsorship |
 | Retirement Solutions Advisors | [Remote Data Entry Clerk](https://jobs.smartrecruiters.com/RetirementSolutionsAdvisors/744000071686925-remote-data-entry-clerk) | Charleston, WV, us (remote) |  | 2026-11-05 |  |
 | Da Vinci | [Graduate Quant](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4241558101) | Miami, Florida, United States |  | 2026-11-05 |  |
+| Jobs for Lebanon | [Data Entry Clerk](https://jobs.smartrecruiters.com/JobsForLebanon/744000039482640-data-entry-clerk) | Boston, MA, us |  | 2026-11-05 |  |
+| Revenue Analytics | [Data Scientist](https://jobs.lever.co/revenueanalytics/d1d069f6-be13-431b-94c9-626f5bed83c6) | Atlanta, GA (Open Remote - Eastern Time Zone) |  | 2026-11-05 | FY2026 H-1B LCAs (6), no visa sponsorship |
+| TSMG | [Property Data Collector](https://jobs.lever.co/tsmg/3618907f-358a-4f83-92e5-e8664de1fff3) | Muncy, PA |  | 2026-11-05 |  |

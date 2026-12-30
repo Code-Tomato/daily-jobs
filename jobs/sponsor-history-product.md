@@ -1,18 +1,18 @@
 # Early careers at employers with H-1B filing history: Product, program and project management
 
-132 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
+132 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Salesforce | [Summer 2027 Intern - Product Management, Enterprise Security](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) · Summer 2027 | California - San Francisco | $43 to $52/hour | 2026-12-30 | FY2026 H-1B LCAs (2,057) |
 | Trace3 | [Program Management Intern](https://job-boards.greenhouse.io/trace3/jobs/8517788?gh_jid=8517788) | Colorado Springs, CO | $17 to $21/hour | 2026-12-29 | FY2026 H-1B LCAs (1) |
 | TikTok | [Operational Deployment Program Manager Graduate (Trust And Safety) - 2027 Start](https://lifeattiktok.com/search/7724453229922224389) | San Jose, California, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (409) |
 | Avery Dennison | [Associate Product Manager, Media Solutions](https://jobs.smartrecruiters.com/AveryDennison/744000168625859-associate-product-manager-media-solutions) | Little Rock, AR, us | $82,275 | 2026-12-23 | FY2026 H-1B LCAs (16) |
 | Frost Bank | [IT and Digital Product Owner II - Level 1](https://careers.frostbank.com/us/en/job/R262361) | San Antonio, Texas, United States of America |  | 2026-12-23 | FY2026 H-1B LCAs (18) |
 | Hunter Douglas | [Product Manager I](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8242095003?gh_jid=8242095003) | Broomfield, CO, United States |  | 2026-12-23 | FY2026 H-1B LCAs (7) |
 | TikTok | [Public Figure Program Manager Project Intern (TikTok - Operations - Emerging Verticals) - 2027 Start](https://lifeattiktok.com/search/7720335628453775669) | Los Angeles, California, United States of America |  | 2026-12-22 | FY2026 H-1B LCAs (409) |
-| Google | [Program Manager I, Supply Chain, Data Centers](https://www.google.com/about/careers/applications/jobs/results/130261656495104710) | Sunnyvale, CA, USA | $108,000 to $153,000 | 2026-12-21 | FY2026 H-1B LCAs (8,870) |
 | Microsoft | [Program Manager, Intern Skilling & Mentorship](https://apply.careers.microsoft.com/careers/job/1970393557114733) | Redmond, WA, US | $97,600 to $206,400 | 2026-12-20 | FY2026 H-1B LCAs (6,067) |
 | Apex Clean Energy | [Project Management Summer Associate](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167965289-project-management-summer-associate) · Summer | Charlottesville, VA, us | $19 to $29/hour | 2026-12-19 | FY2026 H-1B LCAs (4) |
 | Appian Corporation | [Product Manager](https://job-boards.greenhouse.io/appian/jobs/8501506) | McLean, Virginia |  | 2026-12-19 | FY2026 H-1B LCAs (22) |

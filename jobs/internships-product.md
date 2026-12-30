@@ -1,11 +1,12 @@
 # Internships and co-ops: Product, program and project management
 
-217 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
+217 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Salesforce | [Summer 2027 Intern - Product Management, Enterprise Security](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) · Summer 2027 | California - San Francisco | $43 to $52/hour | 2026-12-30 | FY2026 H-1B LCAs (2,057) |
 | Cologix | [Summer Internship - IT Project Management / Analyst](https://jobs.lever.co/cologix/c94dd807-4b22-47bc-af89-5c1403ff4fb5) · Summer | Denver, CO |  | 2026-12-29 | no visa sponsorship |
 | Trace3 | [Program Management Intern](https://job-boards.greenhouse.io/trace3/jobs/8517788?gh_jid=8517788) | Colorado Springs, CO | $17 to $21/hour | 2026-12-29 | FY2026 H-1B LCAs (1) |
 | City of New York | [Project Management Graduate Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624211-project-management-graduate-intern) | New York, NY, us |  | 2026-12-25 |  |
@@ -56,7 +57,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | apexanalytix | [Project Management Intern](https://ats.rippling.com/apexanalytix-careers/jobs/a8bfeeca-64f4-4408-b37d-f0c251f6067e) | Greensboro, NC |  | 2026-12-03 |  |
 | Trimble | [Product Management Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295) | US - CO, Westminster | $22.69 to $34.04/hour | 2026-12-03 | FY2026 H-1B LCAs (56), no visa sponsorship |
 | Trimble | [Product Management Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296) | US - CO, Westminster | $22.69 to $34.04/hour | 2026-12-03 | FY2026 H-1B LCAs (56), no visa sponsorship |
-| Entrusted Contracting | [Project Manager Apprentice](https://jobs.gem.com/entrusted-contracting/am9icG9zdDpm_iLfx694lNfhnqkVosek) | West Palm Beach, FL, Jupiter, FL, Stuart, FL | $45,000 | 2026-12-03 |  |
+| Entrusted Contracting | [Project Manager Apprentice](https://jobs.gem.com/entrusted-contracting/am9icG9zdDpm_iLfx694lNfhnqkVosek) | Jupiter, FL, West Palm Beach, FL, Stuart, FL | $45,000 | 2026-12-03 |  |
 | Lennox | [Product Management Intern](https://globalcareers-lennox.icims.com/jobs/59838/product-management-intern/job) | Richardson, TX | $22.50 to $25/hour | 2026-12-02 |  |
 | Lenovo | [Product Management Intern - Summer 2027](https://jobs.lenovo.com/en_US/careers/JobDetail/Product-Management-Intern/84554) · Summer 2027 | United States of America, Illinois, Chicago |  | 2026-12-02 |  |
 | Rivian and Volkswagen Group Technologies | [Technical Program Management Intern (Summer 2027)](https://jobs.ashbyhq.com/rivianvw.tech/7dabfc30-b9b7-4227-a6f8-38f169f599aa) · Summer 2027 | Palo Alto, California |  | 2026-12-02 | FY2026 H-1B LCAs (133) |
@@ -222,4 +223,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [Project Manager Intern (Linehaul Management) - 2027 Summer](https://lifeattiktok.com/search/7677806275910617349) · Summer 2027 | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Product Manager Intern (Commerce Ads) - 2027 Summer](https://lifeattiktok.com/search/7672557943224961333) · Summer 2027 | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | Blue Origin | [Summer 2027 Terawave Product Management Internship - MBA](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Kent-WA/Summer-2027-Terawave-Product-Management-Internship---MBA_R74200) · Summer 2027 | Kent, WA | $50/hour | 2026-10-19 | US citizens/persons only |
-| Texas Instruments | [Program Management Engineer Intern](https://careers.ti.com/en/sites/CX_1/job/25017539) | Dallas, TX, United States |  | 2026-10-19 | FY2026 H-1B LCAs (165), no visa sponsorship |

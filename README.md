@@ -76,43 +76,43 @@ The script applies your filters and compares resume keywords to titles and depar
 ## Today's listings
 
 <!-- stats -->
-**656,092 US job postings from 20,504 companies**, updated 2026-12-29 (7,186 first seen that day).
+**650,592 US job postings from 20,463 companies**, updated 2026-12-30 (6,819 first seen that day).
 
-- [International students and practical training](jobs/international-students.md): 170 open, 2 new this week
-- [Early careers with possible visa sponsorship](jobs/sponsorship.md): 46 open, 5 new this week
-- [Early careers at employers with H-1B filing history](jobs/sponsor-history.md): 10,129 open, 602 new this week
-- [Internships and co-ops](jobs/internships.md): 15,616 open, 395 new this week
-- [New grad and entry level](jobs/new-grad.md): 50,493 open, 4,095 new this week
+- [International students and practical training](jobs/international-students.md): 167 open, 2 new this week
+- [Early careers with possible visa sponsorship](jobs/sponsorship.md): 49 open, 9 new this week
+- [Early careers at employers with H-1B filing history](jobs/sponsor-history.md): 10,115 open, 577 new this week
+- [Internships and co-ops](jobs/internships.md): 15,554 open, 420 new this week
+- [New grad and entry level](jobs/new-grad.md): 50,265 open, 3,999 new this week
 
 <details><summary>Postings by field</summary>
 
 | Field | Postings |
 |---|---:|
-| Business, consulting and operations | 132,146 |
-| Healthcare | 100,418 |
-| Sales, marketing and communications | 66,541 |
-| Skilled trades, service and retail | 65,454 |
-| Other | 56,044 |
-| Software engineering | 50,960 |
-| Finance, accounting and banking | 35,770 |
-| Mechanical, aerospace and manufacturing | 27,143 |
-| Data, ML and AI | 26,884 |
-| Hardware, chips and embedded | 18,063 |
-| Civil, construction and environmental | 16,418 |
-| Product, program and project management | 14,714 |
-| HR, legal and policy | 14,259 |
-| Other engineering | 9,452 |
-| Education | 9,427 |
-| Science and research | 7,370 |
-| Design and creative | 5,029 |
+| Business, consulting and operations | 130,911 |
+| Healthcare | 100,139 |
+| Sales, marketing and communications | 66,014 |
+| Skilled trades, service and retail | 64,799 |
+| Other | 55,587 |
+| Software engineering | 50,619 |
+| Finance, accounting and banking | 35,279 |
+| Mechanical, aerospace and manufacturing | 26,905 |
+| Data, ML and AI | 26,702 |
+| Hardware, chips and embedded | 17,783 |
+| Civil, construction and environmental | 16,152 |
+| Product, program and project management | 14,523 |
+| HR, legal and policy | 14,127 |
+| Other engineering | 9,383 |
+| Education | 9,360 |
+| Science and research | 7,327 |
+| Design and creative | 4,982 |
 
 </details>
 
-1,176 companies are a curated list; 19,328 more were found on the job-board systems with open APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, BambooHR and others) and are checked daily (52 failed on their last check).
+1,176 companies are a curated list; 19,287 more were found on the job-board systems with open APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, BambooHR and others) and are checked daily (88 failed on their last check).
 
 <details><summary>Boards with failed or unusual results (older listings kept)</summary>
 
-7-Eleven, AEP, AIG, AMD, AT&T, Abbott, Academy Sports + Outdoors, Accenture, Adobe, Air Liquide, Air Products, Airbus, Alcon, Allstate, Ally Financial, Altera, American Family Insurance, Ameriprise Financial, Amgen, Analog Devices, Analysis Group, Analysis Group (Data Science), Apiphany, Applied Materials, Applied Medical, Aptiv, Argonne National Laboratory, Arrowstreet Capital, Atlassian, Autodesk, Axiom Space, BD, Bank of America, Barclays, Barrios Technology, Barrios Technology (College), Bentley Systems, Blue Origin, Booking.com, Bose, Boston Dynamics, Broadcom, Broadridge, Brookhaven National Laboratory, CME Group, CNA Insurance, CVS Health, Cadence, Capital Group, Cardinal Health, Caterpillar, Cboe, Celanese, Centene, Central Health (Travis County), Chewy, Chipotle, Citi, City National Bank, Clear Channel Outdoor, Cohesity, Comcast, CommonSpirit Health (St. Luke's Health), Constellation Energy, Cook Children's, Corebridge Financial, Covestro, Cox Enterprises, CrowdStrike, Cursor, DNOW, Danaher, Deutsche Bank, Dexcom, Dick's Sporting Goods, Disney, DocuSign, Dow, East Texas A&M University, Edwards Lifesciences, Elevance Health, Enbridge, Entegris, Equifax, FICO, FIS, Fannie Mae, Federal Reserve System, Fidelity Investments, Fifth Third Bank, Flowserve, Fluor, FormFactor, Fox Corporation, Fractal Analytics, GE Aerospace, GE HealthCare, GEICO, GM, Gap Inc., Garmin, Gartner, Gilead Sciences, Global Payments, GlobalFoundries, Guardian Life, Guidehouse, Guidewire, H-E-B, HCSC, HP Inc, HPE, Harman, Headspace, Home Depot, Huntington Bank, Huntsman, Huron, IQVIA, Illumina, Insulet, Intel, Intercontinental Exchange, Invesco, Jain Global, JetZero, Joby Aviation, John Hancock (Manulife), Johns Hopkins Applied Physics Laboratory, Johnson & Johnson, KLA, KeyBank, Keysight, Kimberly-Clark, Kinder Morgan, Kyndryl, LCRA, LPL Financial, Lattice Semiconductor, Lennox, Lowe's, M&T Bank, MKS Instruments, MSCI, MUFG Americas, Marathon Petroleum, Marsh McLennan, Marvell, MassMutual, Mastercard, MaxLinear, Mazda North American Operations, McKesson, Medtronic, Mercury Insurance, Methodist Health System, Microchip, Micron, Microsoft, Mizuho Americas, Morgan Stanley, Morningstar, Motorola Solutions, NVIDIA, NXP, Nasdaq, Nationwide, New York Life, Nike, Northern Trust, Northwestern Mutual, ONEOK, Occidental University Recruiting, Old Mission, Onto Innovation, PIMCO, PNC, PTC, Pacific Northwest National Laboratory, Palo Alto Networks, Panasonic North America, Parkland Health, Pattern Energy, PayPal, Paychex, Prairie View A&M University, Princeton Plasma Physics Laboratory, Principal Financial Group, Proofpoint, Protiviti, Prudential, PwC, Q2, Quanta Services, Quantiphi, RELX, RSM US, RTI International, Rambus, Raymond James, RealPage, Repsol, ResMed, RingCentral, Rivian, Rocket Companies, Rockwell Automation, SAS Institute, SIG, Sabre, Samsung Semiconductor, Santander US, Service Corporation International, ServiceNow, ServiceTitan, Sharp HealthCare, Shell, SiFive, Sierra Space, SiriusXM, Snap, Sonos, Sony, State Farm, Stryker, Superhuman (Grammarly), Synchrony, T-Mobile, T. Rowe Price, TC Energy, TD Bank, TIAA, Tarleton State University, Tempus, Texas A&M International University, Texas A&M University, Texas A&M University System Offices, Texas A&M University-Kingsville, The Hartford, Thermo Fisher Scientific, Thomson Reuters, Thoughtworks, Thrivent, Tokyo Electron, Trafigura, TransUnion, Travelers, Trimble, U.S. Bank, UC Irvine, UC San Diego, UCAR / NCAR, UCLA, USAA, United Airlines, Universal Music Group, University of Chicago, University of Texas at Austin, University of Wisconsin-Madison, Unum, Vanguard, Viasat, Viavi Solutions, Visa, Vistra, Walmart Global Tech, Waste Connections, Wells Fargo, Westlake, Williams, Wood Mackenzie, Workday, Xcel Energy, ZS Associates, Zillow, bp, eBay, iHeartMedia, xAI.
+7-Eleven, AEP, AIG, AMD, AT&T, Abbott, Academy Sports + Outdoors, Accenture, Adobe, Air Liquide, Air Products, Airbus, Alcon, Allstate, Ally Financial, Altera, American Family Insurance, Ameriprise Financial, Amgen, Analog Devices, Analysis Group, Analysis Group (Data Science), Apiphany, Applied Materials, Applied Medical, Aptiv, Argonne National Laboratory, Arrowstreet Capital, Atlassian, Autodesk, Axiom Space, BD, Bank of America, Barclays, Barrios Technology, Barrios Technology (College), Bentley Systems, Blue Origin, Booking.com, Bose, Boston Dynamics, Broadcom, Broadridge, Brookhaven National Laboratory, CME Group, CNA Insurance, CVS Health, Cadence, Capital Group, Cardinal Health, Caterpillar, Cboe, Celanese, Centene, Central Health (Travis County), Charter Communications, Chewy, Chipotle, Citi, City National Bank, Clear Channel Outdoor, Cohesity, Comcast, CommonSpirit Health (St. Luke's Health), Constellation Energy, Cook Children's, Corebridge Financial, Covestro, Cox Enterprises, CrowdStrike, Cursor, DNOW, Danaher, Deutsche Bank, Dexcom, Dick's Sporting Goods, Disney, DocuSign, Dow, East Texas A&M University, Edwards Lifesciences, Elevance Health, Enbridge, Entegris, Enverus, Equifax, FICO, FIS, Fannie Mae, Federal Reserve System, Fidelity Investments, Fifth Third Bank, Flowserve, Fluor, FormFactor, Fox Corporation, Fractal Analytics, GE Aerospace, GE HealthCare, GEICO, GM, Gap Inc., Garmin, Gartner, Gilead Sciences, Global Payments, GlobalFoundries, Guardian Life, Guidehouse, Guidewire, H-E-B, HCSC, HP Inc, HPE, Harman, Harris Health, Headspace, Home Depot, Huntsman, Huron, IQVIA, Illumina, Insulet, Intel, Intercontinental Exchange, Invesco, Jain Global, JetZero, Joby Aviation, John Hancock (Manulife), Johns Hopkins Applied Physics Laboratory, Johnson & Johnson, KLA, KeyBank, Keysight, Kimberly-Clark, Kinder Morgan, Kyndryl, LCRA, LPL Financial, Lattice Semiconductor, Lennox, Lowe's, M&T Bank, MKS Instruments, MSCI, MUFG Americas, Marathon Petroleum, Marsh McLennan, Marvell, MassMutual, Mastercard, MaxLinear, Mazda North American Operations, McKesson, Medtronic, Mercury Insurance, Methodist Health System, Microchip, Micron, Microsoft, Mizuho Americas, Morgan Stanley, Morningstar, Motorola Solutions, NVIDIA, NXP, Nasdaq, Nationwide, New York Life, Nike, Northern Trust, Northwestern Mutual, ONEOK, Occidental University Recruiting, Old Mission, Onto Innovation, Oracle, PIMCO, PNC, PTC, Pacific Northwest National Laboratory, Palo Alto Networks, Panasonic North America, Pattern Energy, PayPal, Paychex, Prairie View A&M University, Princeton Plasma Physics Laboratory, Principal Financial Group, Proofpoint, Protiviti, Prudential, PwC, Q2, Qualcomm, Quanta Services, Quantiphi, RELX, RSM US, RTI International, Rambus, Raymond James, RealPage, Repsol, ResMed, RingCentral, Rippling, Rivian, Rocket Companies, Rockwell Automation, SAS Institute, SIG, Sabre, Samsung Semiconductor, Santander US, Service Corporation International, ServiceNow, ServiceTitan, Sharp HealthCare, Shell, SiFive, Sierra Space, SiriusXM, Snap, Sonos, Sony, State Farm, Stryker, Superhuman (Grammarly), Synchrony, T-Mobile, T. Rowe Price, TC Energy, TD Bank, TIAA, Tarleton State University, Tempus, Texas A&M International University, Texas A&M University, Texas A&M University System Offices, Texas A&M University-Kingsville, The Hartford, Thermo Fisher Scientific, Thomson Reuters, Thoughtworks, Thrivent, Tokyo Electron, Trafigura, TransUnion, Travelers, Trimble, U.S. Bank, UC Irvine, UC San Diego, UCAR / NCAR, UCLA, USAA, United Airlines, Universal Music Group, University of Chicago, University of Texas at Austin, University of Wisconsin-Madison, Unum, Vanguard, Viasat, Viavi Solutions, Visa, Vistra, WM (Waste Management), Walgreens, Walmart Global Tech, Waste Connections, Wells Fargo, Westlake, Williams, Wood Mackenzie, Workday, Xcel Energy, ZS Associates, Zillow, bp, eBay, iHeartMedia, xAI.
 
 </details>
 <!-- /stats -->

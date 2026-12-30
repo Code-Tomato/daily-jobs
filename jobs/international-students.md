@@ -1,19 +1,19 @@
 # International students and practical training
 
-Includes conditional routes for students. Read each condition and confirm timing, degree and future sponsorship. H-1B history is a name match to past filings. Updated 2026-12-29: **170** open, **2** first seen in the last 7 days.
+Includes conditional routes for students. Read each condition and confirm timing, degree and future sponsorship. H-1B history is a name match to past filings. Updated 2026-12-30: **167** open, **2** first seen in the last 7 days.
 
 | Field | Open | New this week |
 |---|---:|---:|
 | [Software engineering](international-students-software.md) | 21 | 0 |
-| [Data, ML and AI](international-students-data.md) | 22 | 2 |
-| [Hardware, chips and embedded](international-students-hardware.md) | 20 | 0 |
+| [Data, ML and AI](international-students-data.md) | 21 | 2 |
+| [Hardware, chips and embedded](international-students-hardware.md) | 19 | 0 |
 | [Mechanical, aerospace and manufacturing](international-students-mechanical.md) | 8 | 0 |
 | [Civil, construction and environmental](international-students-civil.md) | 2 | 0 |
 | [Science and research](international-students-science.md) | 4 | 0 |
 | [Healthcare](international-students-healthcare.md) | 27 | 0 |
 | [Finance, accounting and banking](international-students-finance.md) | 3 | 0 |
 | [Product, program and project management](international-students-product.md) | 7 | 0 |
-| [Business, consulting and operations](international-students-business.md) | 30 | 0 |
+| [Business, consulting and operations](international-students-business.md) | 29 | 0 |
 | [Sales, marketing and communications](international-students-sales.md) | 5 | 0 |
 | [HR, legal and policy](international-students-people.md) | 7 | 0 |
 | [Education](international-students-education.md) | 2 | 0 |

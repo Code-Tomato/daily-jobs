@@ -1,11 +1,26 @@
 # Internships and co-ops: Healthcare
 
-3,100 open, newest first (by the date the scraper first saw them), updated 2026-12-29. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,107 open, newest first (by the date the scraper first saw them), updated 2026-12-30. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Achieve Behavioral Health | [Social Work Intern - 2nd Year](https://achievebh.bamboohr.com/careers/98) | Monsey, New York, United States |  | 2026-12-30 |  |
+| Family Health Care | [Medical Assistant Apprenticeship](https://baldwinfamilyhealthcare.bamboohr.com/careers/1061) | Cadillac, Michigan, United States |  | 2026-12-30 |  |
+| Seasons Psychotherapy Associates LLC | [Registered Intern Mental Health Therapist (RMHCI, RCSWI, RMFTI)](https://seasonsfl.bamboohr.com/careers/102) | Fort Lauderdale, Florida, United States | $40 to $52/hour | 2026-12-30 |  |
+| Ascension | [Respiratory Therapy Intern](https://jobs.ascension.org/us/en/job/36227) | Evansville, IN, US |  | 2026-12-30 |  |
+| Cigna | [Pharmacy Underwriting Summer Internship Program](https://jobs.thecignagroup.com/us/en/job/26009219) · Summer | Morris Plains, New Jersey, United States of America (hybrid) | $25/hour | 2026-12-30 |  |
+| Humana | [Pharmacy Technician Extern - Unpaid](https://careers.humana.com/us/en/job/R-441496) | Phoenix, Arizona, United States of America |  | 2026-12-30 |  |
+| Sandstone Care - Alexandria, Virginia | [Clinical Internship](https://job-boards.greenhouse.io/sandstonecarealexandria/jobs/8392701) | Sandstone Care - Alexandria, Virginia |  | 2026-12-30 |  |
+| Sandstone Care - Baltimore, Maryland | [Clinical Internship](https://job-boards.greenhouse.io/sandstonebaltimore/jobs/8392703) | Baltimore, Maryland |  | 2026-12-30 |  |
+| Sandstone Care - Chantilly, Virginia | [Clinical Internship](https://job-boards.greenhouse.io/sandstonechantilly/jobs/8392704) | Sandstone Care - Chantilly, Virginia |  | 2026-12-30 |  |
+| Sandstone Care - Crownsville, Maryland | [Clinical Internship](https://job-boards.greenhouse.io/sandstonemaryland/jobs/8392707) | 2020 Martins Grant Ct., Crownsville, Maryland, 21032 |  | 2026-12-30 |  |
+| Sandstone Care | [Clinical Internship](https://job-boards.greenhouse.io/sandstonecare/jobs/8386203) | Maryland or Virginia |  | 2026-12-30 |  |
+| Sandstone Care - North Bethesda, Maryland | [Clinical Internship](https://job-boards.greenhouse.io/sandstonenorthbethesda/jobs/8392726) | Rockville, Maryland |  | 2026-12-30 |  |
+| Sandstone Care - Reston, Virginia | [Clinical Internship](https://job-boards.greenhouse.io/sandstonevirginia/jobs/8392727) | Sandstone Care - Reston, Virginia |  | 2026-12-30 |  |
+| Sandstone Care-Richmond,Virginia | [Clinical Internship](https://job-boards.greenhouse.io/sandstonecarerichmond/jobs/8392730) | Sandstone Care-Richmond,Virginia |  | 2026-12-30 |  |
+| Sandstone Care - Virginia Beach, Virginia | [Clinical Internship](https://job-boards.greenhouse.io/sandstonecarevirginiabeach/jobs/8392731) | Sandstone Care-Richmond,Virginia |  | 2026-12-30 |  |
 | Milliman | [Information Technology Support 2027 Spring Intern (Part-time) - CMH Health](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=f1717c99-a586-4686-a549-769063f326d6) · Spring 2027 | Brookfield, WI, USA |  | 2026-12-29 | FY2026 H-1B LCAs (15) |
 | Munson Healthcare | [Medical Assistant Apprenticeship - Family Practice Clinic](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017635206-medical-assistant-apprenticeship-family-practice-clinic-) | Traverse City, Michigan, us | $17.01 to $17.26/hour | 2026-12-29 |  |
 | Paradigm Treatment Centers | [Intern Therapist, Idaho](https://job-boards.greenhouse.io/paradigmtreatmentcenters/jobs/4464587009) | Coeur d'Alene, Idaho, United States | $20/hour | 2026-12-29 |  |
@@ -36,7 +51,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Alliance Animal Health | [DVM Student Externship - Creature Comforts Animal Emergency Clinic](https://jobs.smartrecruiters.com/AllianceAnimalHealth/744000168789509-dvm-student-externship-creature-comforts-animal-emergency-clinic) | Inman, SC, us |  | 2026-12-24 |  |
 | Henry Ford Health | [Respiratory Therapy Extern](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017612256-respiratory-therapy-extern) | West Bloomfield, MI, us |  | 2026-12-24 |  |
 | Ramboll | [Intern, Environment & Health](https://jobs.smartrecruiters.com/Ramboll3/744000168748377--intern-environment-health) | New York, New York, us | $25 to $30/hour | 2026-12-24 |  |
-| Ramboll | [Copy of Intern, Environment & Health](https://jobs.smartrecruiters.com/Ramboll3/744000168750439-copy-of-intern-environment-health) | Hartford, Connecticut, us | $25 to $30/hour | 2026-12-24 |  |
 | Ramboll | [Intern, Environment & Health](https://jobs.smartrecruiters.com/Ramboll3/744000168748372-intern-environment-health) | Westford, Massachusetts, us | $25 to $30/hour | 2026-12-24 |  |
 | Ramboll | [Intern, Environment & Health](https://jobs.smartrecruiters.com/Ramboll3/744000168749910-intern-environment-health) | Princeton, New Jersey, us | $25 to $30/hour | 2026-12-24 |  |
 | Ramboll | [Intern, Environment & Health](https://jobs.smartrecruiters.com/Ramboll3/744000168749999-intern-environment-health) | Boston, Massachusetts, us | $25 to $30/hour | 2026-12-24 |  |
@@ -52,7 +66,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Eliot Community Human Services | [Master’s Level Clinical Intern](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/4787810008) | Lexington, Massachusetts |  | 2026-12-23 | FY2026 H-1B LCAs (12) |
 | Eliot Community Human Services | [Specialty Clinical Intern](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/4787837008) | Lexington, Massachusetts |  | 2026-12-23 | FY2026 H-1B LCAs (12) |
 | UT Health San Antonio | [Mental Health Therapist Intern (Fort Hood)](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8764) | San Antonio, TX, United States |  | 2026-12-22 | FY2026 H-1B LCAs (1) |
-| Henry Ford Health | [2027 Summer College Intern Claims/Health Administration (Hybrid in Troy, MI) - Health Alliance Plan](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565946-2027-summer-college-intern-claims-health-administration-hybrid-in-troy-mi-health-alliance-plan) · Summer 2027 | Troy, MI, us (hybrid) |  | 2026-12-22 |  |
 | Henry Ford Health | [College Intern Product Operations (Hybrid in Troy, MI) - Health Alliance Plan](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436-college-intern-product-operations-hybrid-in-troy-mi-health-alliance-plan) | Troy, MI, us (hybrid) |  | 2026-12-22 |  |
 | The Wonderful Company | [Wonderful WCHI Internship, Family Wellness](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168299433-wonderful-wchi-internship-family-wellness) | Lost Hills, CA, us | $23/hour | 2026-12-22 |  |
 | Veterinary Emergency Group (VEG) | [Veterinary Technician Student Externship - Federal Way, WA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6303410004?gh_jid=6303410004) | Federal Way, Washington, United States |  | 2026-12-22 |  |
@@ -430,8 +443,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1107439) | 1914 SWIFT ST., North Kansas City, Missouri,United States | $20.50 to $24.25/hour | 2026-11-18 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1107712) | 801 LEFEVRE DR, Brookings, South Dakota,United States | $20 to $23.75/hour | 2026-11-18 |  |
 | Henry Ford Health | [Respiratory Therapy Extern](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990016909347-respiratory-therapy-extern) | Detroit, MI, us |  | 2026-11-18 |  |
-| Henry Ford Health | [Social Worker Intern](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990016902456-social-worker-intern) | Jackson, MI, us |  | 2026-11-18 |  |
-| Kaizo Health | [Paid Marketing Intern – Healthcare Outreach (Part-Time, Flexible Hours)](https://ats.rippling.com/kaizo-health/jobs/14216ae7-b167-4492-9d43-4fd912753835) | Rockville, MD |  | 2026-11-18 |  |
+| Kaizo Health | [Paid Marketing Intern – Healthcare Outreach (Part-Time, Flexible Hours)](https://ats.rippling.com/kaizo-health/jobs/14216ae7-b167-4492-9d43-4fd912753835) | Fort Washington, MD |  | 2026-11-18 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105178) | 15395 NW 82ND AVE., Miami Lakes, Florida,United States | $20.50 to $24.25/hour | 2026-11-18 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105174) | 12080 SOUTH JOG RD., Boynton Beach, Florida,United States | $20 to $23.75/hour | 2026-11-18 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105225) | 28740 S DIXIE HWY, Homestead, Florida,United States | $20.50 to $24.25/hour | 2026-11-18 |  |
@@ -744,15 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105738) | 3174 US ROUTE 60, Huntington, West Virginia,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105645) | 2901 FIFTH AVE, Huntington, West Virginia,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105599) | 505 TWENTIETH ST., Huntington, West Virginia,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105238) | N83 W15550 APPLETON AVE, Menomonee Falls, Wisconsin,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105639) | 4848 COUNTY ROAD 101, Minnetonka, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105859) | 703 W ERVIN ST, Van Wert, Ohio,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105239) | 10730 PROVIDENCE RD., Charlotte, North Carolina,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105187) | 8655 E POINT DOUGLAS RD S, Cottage Grove, Minnesota,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105198) | 1101 BELLEFONTAINE ST., Wapakoneta, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105614) | 4656 EXCELSIOR BLVD., Saint Louis Park, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105254) | 4656 EXCELSIOR BLVD., Saint Louis Park, Minnesota,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105934) | 4656 EXCELSIOR BLVD., Saint Louis Park, Minnesota,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105716) | 2070 THUNDERING HERD RD, Barboursville, West Virginia,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Foreign Pharmacy Grad - International Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105342) | 300 CLYDESDALE TRL, Medina, Minnesota,United States | $30 to $42/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105528) | 1744 SUBURBAN AVE, Saint Paul, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |

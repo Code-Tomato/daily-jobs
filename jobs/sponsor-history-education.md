@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Education
 
-61 open, newest first (by the date the scraper first saw them), updated 2026-12-29.
+61 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -63,7 +63,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Red Rabbit | [Porter/Dishwasher, In School (No Nights / Weekends) - Washington, DC](https://red-rabbit.breezy.hr/p/ee755354f6e2-porter-dishwasher-in-school-no-nights-weekends-washington-dc) | Washington, DC | $18.50 to $20.50/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Red Rabbit | [Food Service Worker/Packer , In-School - Washinton D.C.](https://red-rabbit.breezy.hr/p/9e21ccf451d1-food-service-worker-packer-in-school-washinton-d-c) | Washington, DC | $18 to $20/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Wonderschool | [Part-Time Substitute Teacher (Up to $144 daily)](https://job-boards.greenhouse.io/wonderschool/jobs/7778218003) | North Carolina, USA | $14 to $144/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| BattleCreek Church | [Part Time Teacher (BattleCreek Kids PM Ministry)](https://ats.rippling.com/battlecreekchurch/jobs/17101a24-b3e5-4489-b533-4765c25e3934) | Broken Arrow, OK | $16/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
+| BattleCreek Church | [Part Time Teacher (BattleCreek Kids PM Ministry)](https://ats.rippling.com/battlecreekchurch/jobs/17101a24-b3e5-4489-b533-4765c25e3934) | Jenks, OK | $16/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Texas Health Resources | [Admissions Specialist-ER-PRN](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26008277&lang=en) | Fort Worth |  | 2026-10-20 | FY2026 H-1B LCAs (6) |
 | East Texas A&M University | [Adjunct Faculty - Music (Specific Positions)](https://tamus.wd1.myworkdayjobs.com/ETAMU_External/job/Commerce-TX/Adjunct-Faculty---Music--Specific-Positions-_R-084144) | Commerce, TX |  | 2026-10-20 | FY2026 H-1B LCAs (7) |
 | Texas Children's Hospital | [Diabetes Educator II](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/427793) | Houston, TX, United States |  | 2026-10-20 | FY2026 H-1B LCAs (15) |
