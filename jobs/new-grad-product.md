@@ -1,11 +1,13 @@
 # New grad and entry level: Product, program and project management
 
-249 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
+245 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675006-project-manager) | New York City, NY, us |  | 2026-12-31 |  |
+| REXEL | [Project Manager](https://jobs.smartrecruiters.com/REXEL1/744000169447229-project-manager) | Pasadena, TX, us |  | 2026-12-31 |  |
 | Prometheus Group | [Project Manager](https://prometheusgroup.bamboohr.com/careers/105) | Raleigh, North Carolina, United States |  | 2026-12-29 |  |
 | Stocktwits Inc. | [Product Manager, Community and Trust](https://ats.rippling.com/stocktwits/jobs/190a726f-c710-4c2c-94c5-d4b493745a2e) | Remote (United States) |  | 2026-12-29 |  |
 | TikTok | [Operational Deployment Program Manager Graduate (Trust And Safety) - 2027 Start](https://lifeattiktok.com/search/7724453229922224389) | San Jose, California, United States of America |  | 2026-12-29 | FY2026 H-1B LCAs (409) |
@@ -118,13 +120,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Owen Ames Kimball | [Assistant Project Manager](https://oakmi.bamboohr.com/careers/252) | Kalamazoo, Michigan, United States |  | 2026-11-06 |  |
 | Bask Health | [Product Owner](https://apply.workable.com/j/88E8AC387F) | new york, New York, United States |  | 2026-11-06 |  |
 | Applied Business Communications (ABcom) | [Assistant Project Manager / Project Coordinator](https://apply.workable.com/j/02435A7A4E) | Saint Paul, Minnesota, United States |  | 2026-11-06 |  |
-| Prometheus Group | [Project Manager](https://prometheusgroup.bamboohr.com/careers/43) | Raleigh, North Carolina, United States |  | 2026-11-05 |  |
-| NMR Consulting | [Junior Project Manager](https://nmr.bamboohr.com/careers/44) | Huntsville, Alabama, United States | $65,000 to $85,000 | 2026-11-05 | clearance |
 | KLA | [Product Supportability Program Manager](https://kla.wd1.myworkdayjobs.com/Search/job/Phoenix-AZ/Product-Supportability-Program-Manager_2642335) | Phoenix, AZ | $109,000 to $185,300 | 2026-11-05 |  |
 | Double L Management | [Assistant Project Manager (Fireproofing)](https://doublel.bamboohr.com/careers/82) | Westerville, Ohio, United States |  | 2026-11-05 |  |
 | PMA Consultants | [Assistant Project Manager](https://jobs.lever.co/pmaconsultants/46af906e-a7da-47b0-a1ca-577937313264) | Springfield, MA (hybrid) |  | 2026-11-05 | FY2026 H-1B LCAs (9) |
 | Hive | [Associate Product Manager, Deploy Models](https://jobs.lever.co/hive/d5b22ed0-fdd2-4be1-8e6c-b6d734c17986) | San Francisco | $90,000 to $120,000 | 2026-11-05 |  |
-| Soluna | [Grid Interconnection Project Manager](https://ats.rippling.com/soluna-us-services-llc/jobs/074af315-7e3d-4dfb-b0a4-77eb801297c1) | Remote (Texas, US) |  | 2026-11-05 |  |
 | Matos Builders LLC | [Project Manager](https://matosbuilders.bamboohr.com/careers/61) | Baltimore, Maryland, United States |  | 2026-11-05 | FY2026 H-1B LCAs (4) |
 | Gleim | [Associate Marketing Brand Manager (Associate Product Manager)](https://gleim.bamboohr.com/careers/85) | Gainesville, Florida, United States |  | 2026-11-05 |  |
 | Sales Demo | [Associate Product Manager](https://jobs.lever.co/salesdemo-jr/b2b796b7-cc11-4456-bb00-a2a72fa11f09) | San Francisco, CA |  | 2026-11-05 |  |
@@ -139,17 +138,16 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Pleasant Valley Corporation | [Associate Project Manager, Parking Lot Solutions](https://pleasant-valley-corporation.breezy.hr/p/aa9e01892321-associate-project-manager-parking-lot-solutions) | Medina, OH |  | 2026-11-04 |  |
 | AECOM | [Entry-Level Deputy Project Manager](https://jobs.smartrecruiters.com/AECOM2/744000157843708-entry-level-deputy-project-manager) | Philadelphia, PA, us |  | 2026-11-04 | no visa sponsorship |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464240008) | Olathe KS |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464244008) | Atlanta GA |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464242008) | Omaha NE |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464229008) | Nashville TN |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464243008) | Port St. Lucie FL |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464229008) | Nashville TN |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464242008) | Omaha NE |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464244008) | Atlanta GA |  | 2026-11-04 |  |
 | Pleasant Valley Corporation | [Project Manager, Parking Lot Solutions](https://pleasant-valley-corporation.breezy.hr/p/ed5f415fafa0-project-manager-parking-lot-solutions) | Medina, OH |  | 2026-11-04 |  |
 | REI Engineers | [Project Manager- Building Enclosure](https://rei.bamboohr.com/careers/83) | Raleigh, North Carolina, United States |  | 2026-11-04 |  |
 | CodeHS, Inc. | [Associate Product Manager](https://ats.rippling.com/codehs/jobs/26051a07-467a-46e4-8ab3-da3019bc0199) | Chicago, IL | $90,000 to $110,000 | 2026-11-04 |  |
 | Construction Resources | [Project Manager - Field Operations](https://job-boards.greenhouse.io/constructionresources/jobs/5455263008) | 196 Rio Circle, Decatur, GA, 30030 |  | 2026-11-04 |  |
 | Verse | [Product Manager, Fleet Telemetry, Controls & Optimization](https://job-boards.greenhouse.io/verse/jobs/5448559008) | San Francisco, CA | $130,000 to $200,000 | 2026-11-04 |  |
-| Guidepoint | [Associate Project Manager](https://job-boards.greenhouse.io/guidepoint/jobs/8836428002) | Phoenix, Arizona, United States (hybrid) | $65,000 | 2026-11-04 |  |
 | IXL Learning | [Associate Product Manager, New Grad](https://www.ixl.com/company/jobs?gh_jid=8862211002) | San Mateo, CA |  | 2026-11-04 | FY2026 H-1B LCAs (27) |
 | ARCO Companies | [Project Manager (New Grad 2026)](https://job-boards.greenhouse.io/arco/jobs/4434892009) | Fort Myers, FL, US |  | 2026-11-04 |  |
 | ARCO/Murray Construction Company | [Project Manager (New Grad 2026)](https://job-boards.greenhouse.io/amcc/jobs/4434957009) | Fort Myers, FL, US |  | 2026-11-04 |  |
@@ -252,6 +250,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [Program Manager Graduate (PMO) - 2027 Start (MBA)](https://lifeattiktok.com/search/7673236143812184325) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Technical Project Manager(Distribution Partnerships)-TikTok](https://lifeattiktok.com/search/7633303697447913781) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | Micron | [TIQ Program Manager - US Expansions](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/TIQ-Program-Manager---US-Expansions_JR112989) | Boise, ID - ID1 | $68,000 to $203,000 | 2026-10-19 |  |
-| Applied Materials | [Service Product Manager/Product Line Management New College Grad- Master's (Santa Clara, CA/Austin, TX)](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Service-Product-Manager-Product-Line-Management-New-College-Grad--Master-s--Santa-Clara--CA-Austin--TX-_R2629842) | Santa Clara,CA | $86,500 to $119,000 | 2026-10-19 |  |
-| Applied Materials | [Product Management II New College Grad- Master's (Santa Clara, CA)](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Product-Management-II-New-College-Grad--Master-s--Santa-Clara--CA-_R2629882) | Santa Clara,CA | $100,000 to $136,500 | 2026-10-19 |  |
 | Micron | [New College Grad - Product Manager, HBM](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/HBM-Product-Manager--New-College-Grad-_JR102001) | Boise, ID - Main Site |  | 2026-10-19 |  |

@@ -1,11 +1,13 @@
 # Early careers at employers with H-1B filing history: Mechanical, aerospace and manufacturing
 
-408 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
+409 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Shield AI | [Engineer I, Mechanical](https://jobs.ashbyhq.com/shield/e058b36d-43a2-4a80-8df1-5034e40b53bb) | Dallas, TX, US |  | 2026-12-31 | defense-linked, FY2026 H-1B LCAs (2) |
+| Berkshire Grey | [Spring 2027 Mechanical Engineering Co-op](https://berkshiregrey.bamboohr.com/careers/761) · Spring 2027 | Bedford, Massachusetts, United States |  | 2026-12-31 | FY2026 H-1B LCAs (20) |
 | Cricut | [Materials Lab Technician](https://jobs.smartrecruiters.com/Cricut/744000169284529-materials-lab-technician) | South Jordan, UT, us |  | 2026-12-30 | FY2026 H-1B LCAs (23) |
 | Konecranes | [Industrial Technician - Mining - Phoenix AZ](https://jobs.smartrecruiters.com/Konecranes/744000169252939-industrial-technician-mining-phoenix-az) | Phoenix, AZ, us | $22 to $48/hour | 2026-12-30 | FY2026 H-1B LCAs (1) |
 | Tractian Technologies Inc. | [Tractian Robotics Engineering Intern](https://jobs.gem.com/tractian-technologies-inc-/am9icG9zdDo-4YVgw48j1fKYYZJGrvjK) | Atlanta, GA |  | 2026-12-30 | FY2026 H-1B LCAs (1) |
@@ -29,7 +31,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Ayar Labs | [Intern, Packaging Reliability Engineering](https://ayarlabs.com/careers/?gnk=job&gni=8a78859fa2397f4601a27f67a7434f7c) | San Jose, CA, United States | $50 to $60/hour | 2026-12-16 | FY2026 H-1B LCAs (18) |
 | Rocket EMS | [Mechanical Assembler](https://job-boards.greenhouse.io/rocketems/jobs/4551068009) | San Jose, CA | $23 to $28/hour | 2026-12-16 | FY2026 H-1B LCAs (3) |
 | Rocket EMS | [Mechanical Assembler (Second Shift)](https://job-boards.greenhouse.io/rocketems/jobs/4551078009) | San Jose, CA | $23 to $28/hour | 2026-12-16 | FY2026 H-1B LCAs (3) |
-| Rocket EMS | [Mechanical Assembler](https://job-boards.greenhouse.io/rocketems/jobs/4540636009) | Santa Clara, CA | $22 to $24/hour | 2026-12-16 | FY2026 H-1B LCAs (3) |
 | Rocket EMS | [Mechanical Assembler (Second Shift)](https://job-boards.greenhouse.io/rocketems/jobs/4540644009) | Santa Clara, CA | $23 to $24/hour | 2026-12-16 | FY2026 H-1B LCAs (3) |
 | Shield AI | [2027 Summer Intern - Solution Systems Engineer (6537, 6540, 6541)](https://jobs.ashbyhq.com/shield/354d464d-ca91-4ce3-bd3f-d811b13755be) · Summer 2027 | San Diego, CA, US |  | 2026-12-16 | defense-linked, FY2026 H-1B LCAs (2) |
 | Shield AI | [June 2027 Co-Op - Component Engineer - 5955](https://jobs.ashbyhq.com/shield/0591cbb2-aa91-4421-8746-6074b0c7e5e7) | Seattle, WA, US |  | 2026-12-16 | defense-linked, FY2026 H-1B LCAs (2) |

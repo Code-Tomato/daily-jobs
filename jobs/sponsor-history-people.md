@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: HR, legal and policy
 
-119 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
+117 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Northwestern Memorial Healthcare | [Human Resources Undergraduate Intern Program - Summer 2027](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169422359-human-resources-undergraduate-intern-program-summer-2027) · Summer 2027 | Chicago, IL, us |  | 2026-12-31 | FY2026 H-1B LCAs (69) |
 | City and County of San Francisco | [Worker's Compensation Adjuster (8141) - Department of Human Resources - (C00513)](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017656996-worker-s-compensation-adjuster-8141-department-of-human-resources-c00513-) | San Francisco, CA, us | $110,344 to $134,160 | 2026-12-30 | FY2026 H-1B LCAs (7) |
 | Republic Services | [Environmental Compliance Technician I - TSDF](https://jobs.republicservices.com/us/en/job/R-189753) | Beatty, Nevada, United States of America | $19.50 to $26.77/hour | 2026-12-28 | FY2026 H-1B LCAs (17) |
 | SentinelOne | [Legal Intern](https://www.sentinelone.com/jobs/?gh_jid=8236578003) | United States - Remote | $32 to $33/hour | 2026-12-24 | FY2026 H-1B LCAs (4) |
@@ -61,7 +62,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ByteDance | [Talent Acquisition Partner - Intern (Data) - 2027 Start](https://joinbytedance.com/search/7707038135587490053) | San Jose, California, United States of America |  | 2026-11-12 | FY2026 H-1B LCAs (660) |
 | ByteDance | [Talent Acquisition Partner - Intern (Data) - 2027 Start](https://joinbytedance.com/search/7707041395269355829) | Seattle, Washington, United States of America |  | 2026-11-12 | FY2026 H-1B LCAs (660) |
 | Trimble | [PX Compliance Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/PX-Compliance-Intern_R58108) · Summer 2027 | US - CO, Westminster | $19.62 to $29.47/hour | 2026-11-10 | FY2026 H-1B LCAs (56) |
-| Quintairos, Prieto, Wood & Boyer, P.A. | [Attorney](https://ats.rippling.com/qpwblaw/jobs/3af3d4b6-7b19-47c9-9cce-8fe4154dc086) | Henderson, NV |  | 2026-11-05 | FY2026 H-1B LCAs (3) |
 | Pattern | [Legal Internship](https://jobs.lever.co/pattern/79945988-cd73-422b-9694-a3a3b4be94f5) | Lehi, UT, US |  | 2026-11-05 | FY2026 H-1B LCAs (32) |
 | Hunter Douglas | [Talent Acquisition Manager](https://jobs.hunterdouglas.com/division/hunterdouglas/job/7814372003?gh_jid=7814372003) | Atlanta, GA, United States |  | 2026-11-05 | FY2026 H-1B LCAs (7) |
 | RTW Investments | [Policy Intern](https://job-boards.greenhouse.io/rtwinvestments/jobs/5164335008) | New York | $35 to $45/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
@@ -80,8 +80,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TransPerfect | [Legal Recruiter](https://transperfect.com/o/legal-recruiter) | Austin, TX, US (Remote) |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | AMOREPACIFIC US, INC | [Talent Acquisition Intern](https://job-boards.greenhouse.io/amorepacificusinc/jobs/4244501009) | New York, NY (hybrid) | $18 to $21/hour | 2026-11-04 | FY2026 H-1B LCAs (3) |
 | Fulfil Solutions | [Machine Safety and Compliance Engineer](https://job-boards.greenhouse.io/fulfil/jobs/7724087003) | Mountain View, CA | $100,000 to $135,000 | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [$16/hr 1 on 1 Care, PRN](https://jobs.bayada.com/en/jobs?gh_jid=8306102002) | Advance, NC 27006 / 35.974689772 / -80.43811038; Mocksville, NC 27028  |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| BAYADA Home Health Care | [$16/hr 1 on 1 Care, PRN](https://jobs.bayada.com/en/jobs?gh_jid=8167573002) | High Point, NC 27262 / 35.966111328 / -80.024362644; High Point, NC 27 |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Rocket Lawyer | [Freelance Attorney: Legal Pro](https://job-boards.greenhouse.io/rocketlawyer/jobs/4054618008) | United States (remote) |  | 2026-11-04 | FY2026 H-1B LCAs (3) |
 | Collabera | [Legal Researcher](https://jobs.smartrecruiters.com/Collabera2/93127308-legal-researcher) | New York, NY, us |  | 2026-11-04 | FY2026 H-1B LCAs (136) |
 | Collabera | [Paralegal](https://jobs.smartrecruiters.com/Collabera2/88318505-paralegal) | Rochester, NY, us |  | 2026-11-04 | FY2026 H-1B LCAs (136) |

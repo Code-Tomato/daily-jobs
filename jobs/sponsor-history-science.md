@@ -1,11 +1,14 @@
 # Early careers at employers with H-1B filing history: Science and research
 
-328 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
+330 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Christus Health | [Medical Laboratory Technician I - Lab AdminGeneral](https://careers.christushealth.org/opportunity/medical-laboratory-technician-i-lab-admingeneral-412161) | Bossier City, LA, US |  | 2026-12-31 | FY2026 H-1B LCAs (40) |
+| Republic Services | [Lab/Facility Technician I - Second Shift](https://jobs.republicservices.com/us/en/job/R-190882) | Vernon, California, United States of America | $22.40 to $30.80/hour | 2026-12-31 | FY2026 H-1B LCAs (17) |
+| Natera | [Lab Assistant I](https://job-boards.greenhouse.io/natera/jobs/6144474004) | Austin, TX |  | 2026-12-31 | FY2026 H-1B LCAs (71) |
 | Texas Health Resources | [Registered Nurse (RN) - Endo/GI Lab (Full Time/Mids)](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26012463&lang=en) | Plano |  | 2026-12-30 | FY2026 H-1B LCAs (6) |
 | Baylor Scott & White Health | [Lab Tech 2](https://jobs.bswhealth.com/us/en/job/26021565) | Fort Worth, Texas, United States |  | 2026-12-30 | FY2026 H-1B LCAs (13) |
 | Baylor Scott & White Health | [Lab Tech 2](https://jobs.bswhealth.com/us/en/job/26023157) | Fort Worth, Texas, United States |  | 2026-12-30 | FY2026 H-1B LCAs (13) |
@@ -77,7 +80,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Baylor Scott & White Health | [Lab Tech II](https://jobs.bswhealth.com/us/en/job/26022191) | Grapevine, Texas, United States |  | 2026-12-09 | FY2026 H-1B LCAs (13) |
 | Beam Therapeutics | [Specialist I/II, Quality Control Microbiology](https://job-boards.greenhouse.io/beamtherapeutics/jobs/8976810002) | Durham, NC | $105,000 to $145,000 | 2026-12-09 | FY2026 H-1B LCAs (12) |
 | Flagship Pioneering, Inc. | [Scientist I/II, Analytical Development](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8973430002?gh_jid=8973430002) | Cambridge, MA USA | $96,000 to $143,000 | 2026-12-09 | FY2026 H-1B LCAs (4) |
-| Natera | [Lab Associate](https://job-boards.greenhouse.io/natera/jobs/6264409004) | San Carlos, CA |  | 2026-12-09 | FY2026 H-1B LCAs (71) |
 | Natera | [Research Associate 1](https://job-boards.greenhouse.io/natera/jobs/6241707004) | Austin, TX |  | 2026-12-09 | FY2026 H-1B LCAs (71) |
 | AbbVie | [Scientist I - Biocompatibility](https://jobs.smartrecruiters.com/AbbVie/3743990017297096-scientist-i-biocompatibility) | Branchburg, NJ, us |  | 2026-12-08 | FY2026 H-1B LCAs (178) |
 | AbbVie | [2027 Safety Pharmacology Neurobehavioral Intern (Masters)](https://jobs.smartrecruiters.com/AbbVie/3743990017285797-2027-safety-pharmacology-neurobehavioral-intern-masters-) | North Chicago, IL, us |  | 2026-12-08 | FY2026 H-1B LCAs (178) |

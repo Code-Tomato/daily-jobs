@@ -1,11 +1,13 @@
 # New grad and entry level: Education
 
-363 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
+362 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Thomasville Child Care Center | [Twos Teacher](https://job-boards.greenhouse.io/thomasvillechildcare/jobs/5340868007) | 106 Covington Ave., Thomasville GA 31757 |  | 2026-12-31 |  |
+| Inspiroz | [School Technology Specialist- Sussex, DE](https://apply.workable.com/j/8F09175563) | Rehoboth Beach, Delaware, United States | $52,000 | 2026-12-31 |  |
 | Green Tree School & Services | [1:1 Support](https://jobs.ashbyhq.com/Green-Tree-School-and-Services/afac86cb-debe-4663-94cc-6d4acb9d45f9) | Philadelphia, PA |  | 2026-12-30 |  |
 | Hope Center for Children | [Direct Care Family Teacher](https://hopecfc.bamboohr.com/careers/76) | Spartanburg, South Carolina, United States |  | 2026-12-30 |  |
 | SafePlace | [Community Advocate - Educator](https://safeplace.bamboohr.com/careers/179) | Olympia, Washington, United States |  | 2026-12-30 |  |
@@ -71,10 +73,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Covista | [Primary Care of the Childbearing and Childrearing Family Practicum - Part-time Faculty](https://jobs.smartrecruiters.com/Covista/744000166004489-primary-care-of-the-childbearing-and-childrearing-family-practicum-part-time-faculty) | Remote, REMOTE, us |  | 2026-12-09 | FY2026 H-1B LCAs (8) |
 | KIPP | [Middle School Head Track Coach](https://jobs.smartrecruiters.com/KIPP/744000166042532-middle-school-head-track-coach) | Columbus, OH, us |  | 2026-12-09 |  |
 | Resource Area for Teaching | [Enrichment Teacher (Non-Certificated) - STEAM Camp](https://raft.bamboohr.com/careers/145) | San Jose, California, United States |  | 2026-12-09 | clearance |
-| Elmhurst Park District | [Recreational Gymnastics Instructor (Weekday Mornings)](https://elmhurstpark.bamboohr.com/careers/324) | Elmhurst, Illinois, United States | $16 to $35.50/hour | 2026-12-08 |  |
 | Elmhurst Park District | [Recreational Gymnastics Instructor](https://elmhurstpark.bamboohr.com/careers/325) | Elmhurst, Illinois, United States | $16 to $35.50/hour | 2026-12-08 |  |
+| Elmhurst Park District | [Recreational Gymnastics Instructor (Weekday Mornings)](https://elmhurstpark.bamboohr.com/careers/324) | Elmhurst, Illinois, United States | $16 to $35.50/hour | 2026-12-08 |  |
 | LaAmistad | [Afterschool Instructor SY26-27](https://laamistadinc.bamboohr.com/careers/501) | Atlanta, Georgia, United States |  | 2026-12-08 | no visa sponsorship |
-| IslandWood | [Urban Programs Educator](https://islandwood.bamboohr.com/careers/221) | Woodinville, Washington, United States | $23.98/hour | 2026-12-08 |  |
 | MLK Charter School Of Excellence | [Special Education Paraprofessional (SY26-27)](https://job-boards.greenhouse.io/mlkcharterschoolofexcellence/jobs/7570289003) | 285 Dorset Street, Springfield, MA | $20 to $25/hour | 2026-12-08 |  |
 | SLC Public Library | [Supervisory Librarian of a Department/Branch](https://slcpl.bamboohr.com/careers/76) | Salt Lake City, Utah, United States | $33.17/hour | 2026-12-07 |  |
 | Akron Children's Museum | [Museum Educator](https://akronkids.bamboohr.com/careers/26) | Akron, Ohio, United States | $18/hour | 2026-12-07 |  |
@@ -111,7 +112,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Rocketship Public Schools | [Teacher Resident](https://jobs.lever.co/rocketship/538b6582-f419-461d-8d32-9a79cc20d23a) | Concord, CA |  | 2026-11-24 |  |
 | Rocketship Public Schools | [Teacher Resident](https://jobs.lever.co/rocketship/6e89fd7b-89c4-41b6-8007-f27e2fde8aa7) | Redwood City, CA |  | 2026-11-24 |  |
 | Rocketship Public Schools | [Teacher Resident](https://jobs.lever.co/rocketship/a0a920c3-e5c8-409a-87ab-fdf27c7d8132) | Antioch, CA |  | 2026-11-24 |  |
-| TPAPT | [ISEE / SSAT Tutors (Remote)](https://apply.workable.com/j/AFB2239259) | San Francisco, California, United States (remote) | $45 to $65/hour | 2026-11-24 |  |
 | Rocketship Public Schools | [Teacher Resident](https://jobs.lever.co/rocketship/0f5c0a8a-b4a4-47e4-bc11-75d923bee078) | San Jose, CA |  | 2026-11-24 |  |
 | Equip Health | [Admissions Specialist (PST)](https://jobs.ashbyhq.com/equip/c55be18a-6d8f-4895-8963-f807924482a2) | Remote - USA |  | 2026-11-21 | FY2026 H-1B LCAs (2) |
 | Town Square Academy | [Floater](https://job-boards.greenhouse.io/townsquareacademy/jobs/5304031007) | 7597 Taylor Road Riverdale, GA 30274 |  | 2026-11-21 |  |
@@ -340,7 +340,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | YMCA of Greater Boston | [Group Exercise Instructor - Spin](https://ymcaboston.pinpointhq.com/en/postings/755b7cbe-05be-4301-99ea-6fe94c1c7d8e) | Hyde Park, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Tai Chi](https://ymcaboston.pinpointhq.com/en/postings/a83c85a8-17c7-446b-bbf2-fbc8f1a2534a) | Boston, Massachusetts |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor- Barre](https://ymcaboston.pinpointhq.com/en/postings/671a62a7-3f14-48de-9358-973c85e4dcc6) | Boston, MA |  | 2026-11-04 |  |
-| YMCA of Greater Boston | [Group Exercise Instructor](https://ymcaboston.pinpointhq.com/en/postings/2a2843a8-e7e8-422c-b00a-237feb4fdb41) | Woburn, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor- Conditioning](https://ymcaboston.pinpointhq.com/en/postings/a2ed6a33-db69-4446-b479-3fa0c64f7233) | Waltham, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor- Body Pump](https://ymcaboston.pinpointhq.com/en/postings/66e18ec5-0e1d-49d4-a72d-1e501ea67e30) | Waltham, MA |  | 2026-11-04 |  |
 | YMCA of Greater Boston | [Group Exercise Instructor - Pilates](https://ymcaboston.pinpointhq.com/en/postings/cba90df0-0e8e-478b-959d-32022fb616c3) | Dorchester, MA |  | 2026-11-04 |  |

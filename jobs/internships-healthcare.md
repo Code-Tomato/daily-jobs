@@ -1,11 +1,12 @@
 # Internships and co-ops: Healthcare
 
-3,107 open, newest first (by the date the scraper first saw them), updated 2026-12-30. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,106 open, newest first (by the date the scraper first saw them), updated 2026-12-31. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Oscar Health | [Pharmacy Intern](https://oscarhealth.com/careers/jobs?gh_jid=8521556) · Summer 2027 | New York, New York, United States (remote) | $25/hour | 2026-12-31 |  |
 | Achieve Behavioral Health | [Social Work Intern - 2nd Year](https://achievebh.bamboohr.com/careers/98) | Monsey, New York, United States |  | 2026-12-30 |  |
 | Family Health Care | [Medical Assistant Apprenticeship](https://baldwinfamilyhealthcare.bamboohr.com/careers/1061) | Cadillac, Michigan, United States |  | 2026-12-30 |  |
 | Seasons Psychotherapy Associates LLC | [Registered Intern Mental Health Therapist (RMHCI, RCSWI, RMFTI)](https://seasonsfl.bamboohr.com/careers/102) | Fort Lauderdale, Florida, United States | $40 to $52/hour | 2026-12-30 |  |
@@ -755,4 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105536) | 219 THIRD AVENUE, Chesapeake, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105738) | 3174 US ROUTE 60, Huntington, West Virginia,United States | $20 to $23.75/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105645) | 2901 FIFTH AVE, Huntington, West Virginia,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105599) | 505 TWENTIETH ST., Huntington, West Virginia,United States | $20 to $23.75/hour | 2026-11-16 |  |

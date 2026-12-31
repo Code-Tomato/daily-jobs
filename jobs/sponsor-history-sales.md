@@ -1,11 +1,13 @@
 # Early careers at employers with H-1B filing history: Sales, marketing and communications
 
-424 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
+424 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Patriot Growth Insurance Services, LLC | [Commercial Lines Account Manager](https://job-boards.greenhouse.io/patriotgrowthinsuranceservicesllc/jobs/4572032009) | Cheshire, CT (hybrid) | $70,000 to $80,000 | 2026-12-31 | FY2026 H-1B LCAs (1) |
+| GuidePoint Security | [Product Marketing Intern - GPSU](https://boards.greenhouse.io/guidepointsecurity/jobs/6306082004?gh_jid=6306082004) | Remote | $20/hour | 2026-12-31 | FY2026 H-1B LCAs (7) |
 | Clopay | [Customer Support Representative ll](https://clopay.bamboohr.com/careers/589) | Troy, Ohio, United States |  | 2026-12-30 | FY2026 H-1B LCAs (1) |
 | ABC Legal Services | [International Legal Support Specialist](https://www.abclegal.com/job-openings/job?id=8243892003&gh_jid=8243892003) | Seattle, WA |  | 2026-12-29 | FY2026 H-1B LCAs (2) |
 | AiPrise | [Sales Development Representative (SDR) - US](https://jobs.ashbyhq.com/aiprise/91d15a7a-b312-4b4f-a9b0-ebb417e40974) | United States | $65,000 to $100,000 | 2026-12-29 | FY2026 H-1B LCAs (3) |
@@ -133,7 +135,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | RevolutionParts | [Product Support Specialist I](https://jobs.gem.com/revolutionparts/am9icG9zdDowI1l0Bs5figymXgBf85u_) | Tempe, Arizona |  | 2026-12-02 | FY2026 H-1B LCAs (2) |
 | Siemens | [Sales Development Representative - January 2027 start](https://jobs.siemens.com/en_US/externaljobs/JobDetail/531274) | Raleigh, North Carolina, United States of America (hybrid) |  | 2026-12-02 | FY2026 H-1B LCAs (68) |
 | Solidigm | [Competitive Intelligence Undergraduate Intern](https://jobs.smartrecruiters.com/Solidigm/744000164654760-competitive-intelligence-undergraduate-intern) | Rancho Cordova, CA, us |  | 2026-12-02 | FY2026 H-1B LCAs (11) |
-| Trace3 | [Account Manager](https://job-boards.greenhouse.io/trace3/jobs/8434917?gh_jid=8434917) | Remote | $50,000 to $60,000 | 2026-12-02 | FY2026 H-1B LCAs (1) |
 | TransPerfect | [Account Manager, TransPerfect Legal](https://transperfect.com/o/account-manager-transperfect-legal-2) | New York City, NY, US |  | 2026-12-02 | FY2026 H-1B LCAs (1) |
 | TikTok | [Product Marketing & Communications (Product MarComms) - Intern (GBS) - 2027 Start](https://lifeattiktok.com/search/7684619278115490053) | New York, New York, United States of America |  | 2026-12-02 | FY2026 H-1B LCAs (409) |
 | Syntax | [Product Marketing Intern, Indices and Syntax Direct](https://jobs.lever.co/syntax/ef96708d-142c-47d0-9d8f-645d933cb149) | New York City |  | 2026-12-01 | FY2026 H-1B LCAs (4) |
@@ -211,7 +212,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Studyfetch | [Sales Intern (Honen Fellowship Program)](https://ats.rippling.com/studyfetch/jobs/7253c227-d81c-4312-b368-8d76658987ca) | Beverly Hills, CA |  | 2026-11-11 | FY2026 H-1B LCAs (2) |
 | Entrata | [Customer Service Representative (Homebody - Rent Reporting)](https://jobs.lever.co/entrata/0b76b68a-a15b-4846-b6c3-9697ccffb52e) | Logan, UT (hybrid) |  | 2026-11-11 | FY2026 H-1B LCAs (5) |
 | Intuitive Surgical | [Marketing Events Intern](https://jobs.smartrecruiters.com/Intuitive/744000160748558-marketing-events-intern) | Sunnyvale, CA, us |  | 2026-11-10 | FY2026 H-1B LCAs (19) |
-| DealerOn | [Customer Specialist I](https://ats.rippling.com/dealeron/jobs/051a9887-b6b9-41c7-aa66-d1137c612722) | Remote (United States) | $43,888 to $51,900 | 2026-11-10 | FY2026 H-1B LCAs (1) |
 | Tenable | [Sales Development Representative - LATAM](https://job-boards.greenhouse.io/tenableinc/jobs/5477336008) | US - Headquarters - Maryland - Columbia |  | 2026-11-10 | FY2026 H-1B LCAs (3) |
 | Tenable | [Sales Development Representative - LATAM](https://job-boards.greenhouse.io/tenableinc/jobs/5477334008) | US - Headquarters - Maryland - Columbia |  | 2026-11-10 | FY2026 H-1B LCAs (3) |
 | Dialpad | [Sales Development Representative](https://job-boards.greenhouse.io/dialpad/jobs/8931999002) | Tempe, US |  | 2026-11-07 | FY2026 H-1B LCAs (3) |

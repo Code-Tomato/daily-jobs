@@ -1,11 +1,22 @@
 # Early careers at employers with H-1B filing history: Skilled trades, service and retail
 
-720 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
+731 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Northwestern Memorial Healthcare | [OR EVS Technician Full time Second shift](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169529630--or-evs-technician-full-time-second-shift) | Geneva, IL, us |  | 2026-12-31 | FY2026 H-1B LCAs (69) |
+| Avery Dennison | [Label Machine Operator, 2nd shift, 2pm-10:30pm Tuesday-Saturday](https://jobs.smartrecruiters.com/AveryDennison/744000169404260-label-machine-operator-2nd-shift-2pm-10-30pm-tuesday-saturday) | Cypress, CA, us |  | 2026-12-31 | FY2026 H-1B LCAs (16) |
+| Avery Dennison | [Label Machine Operator, Night Shift Sun- Tues](https://jobs.smartrecruiters.com/AveryDennison/744000169395659-label-machine-operator-night-shift-sun-tues) | Charlotte, NC, us |  | 2026-12-31 | FY2026 H-1B LCAs (16) |
+| Baylor Scott & White Health | [Histotechnician 2](https://jobs.bswhealth.com/us/en/job/26022419) | Dallas, Texas, United States |  | 2026-12-31 | FY2026 H-1B LCAs (13) |
+| Baylor Scott & White Health | [Driver - PRN - College Station](https://jobs.bswhealth.com/us/en/job/26022969) | College Station, Texas, United States |  | 2026-12-31 | FY2026 H-1B LCAs (13) |
+| Bertelsmann | [Material Handler II](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000169411180-material-handler-ii) | Aberdeen, South Dakota (SD), us |  | 2026-12-31 | FY2026 H-1B LCAs (1) |
+| Republic Services | [Driver Trainee](https://jobs.republicservices.com/us/en/job/R-190947) | Union City, Tennessee, United States of America |  | 2026-12-31 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Driver Trainee](https://jobs.republicservices.com/us/en/job/R-190948) | Mayfield, Kentucky, United States of America |  | 2026-12-31 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-190915) | Springfield, Illinois, United States of America |  | 2026-12-31 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Driver Trainee](https://jobs.republicservices.com/us/en/job/R-190911) | Scottdale, Pennsylvania, United States of America |  | 2026-12-31 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Maintenance Shop Clerk](https://jobs.republicservices.com/us/en/job/R-190857) | Corvallis, Oregon, United States of America |  | 2026-12-31 | FY2026 H-1B LCAs (17) |
 | Northwestern Memorial Healthcare | [Emergency Department Technician In-House Registry Rotating](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169409336-emergency-department-technician-in-house-registry-rotating) | DeKalb, IL, us |  | 2026-12-30 | FY2026 H-1B LCAs (69) |
 | Northwestern Memorial Healthcare | [Sterile Processing Technician I Full-Time Nights](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169405919-sterile-processing-technician-i-full-time-nights) | Winfield, IL, us |  | 2026-12-30 | FY2026 H-1B LCAs (69) |
 | Northwestern Memorial Healthcare | [Housekeeping Technician - Environmental Services Full Time Evenings](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169388469-housekeeping-technician-environmental-services-full-time-evenings-) | Huntley, IL, us |  | 2026-12-30 | FY2026 H-1B LCAs (69) |

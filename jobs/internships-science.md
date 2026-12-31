@@ -1,6 +1,6 @@
 # Internships and co-ops: Science and research
 
-135 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
+131 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -11,7 +11,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SOCOTEC | [Laboratory Technician Co-Op/Internship](https://jobs.smartrecruiters.com/Socotec/744000169171119-laboratory-technician-co-op-internship) | Hamptonburgh, NY, us |  | 2026-12-29 | FY2026 H-1B LCAs (3) |
 | MD Anderson | [Research Intern - Genetics](https://jobs.mdanderson.org/search/jobdetails/research-intern---genetics/cbb3786a-a05a-41a0-b4d8-e0929c2e1dd9) | Houston, Texas, US |  | 2026-12-24 |  |
 | MD Anderson | [Research Intern - Systems Biology](https://jobs.mdanderson.org/search/jobdetails/research-intern---systems-biology/d0ad0a9e-045a-4390-8610-e432440c00ef) | Houston, Texas, US | $28,000 to $37,440 | 2026-12-24 |  |
-| Eurofins | [Biochemistry Intern](https://jobs.smartrecruiters.com/Eurofins/744000168311339-biochemistry-intern) | Lancaster, PA, us |  | 2026-12-22 |  |
 | Warp Sciences | [Scientist, Chemistry Internship](https://jobs.ashbyhq.com/warp-sciences/e4a81c06-d10a-454d-9942-56a86ad4fe74) | South San Francisco |  | 2026-12-22 |  |
 | HPE | [HPE Labs Research Associate Intern](https://careers.hpe.com/us/en/job/1219930/HPE-Labs-Research-Associate-Intern) | Milpitas, California, United States of America | $90,002 to $193,752 | 2026-12-22 |  |
 | HPE | [HPE Labs - Quantum Computing Research Associate Intern](https://careers.hpe.com/us/en/job/1218730/HPE-Labs-Quantum-Computing-Research-Associate-Intern) | Milpitas, California, United States of America | $90,002 to $193,752 | 2026-12-21 |  |
@@ -29,11 +28,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Johns Hopkins Applied Physics Laboratory | [2027 Internship - Engineer/Analyst/ Scientist - C2 Resilience Sciences](https://careers.jhuapl.edu/careers-home/jobs/59832) | Laurel, Maryland | $22.60 to $47.95/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | MIT Lincoln Laboratory | [Summer Research Program Intern 2027, Biological and Chemical Technologies (Group 02-23)](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Biological-and-Chemical-Technologies-%28Group-02-23%29-MA-02420/1442387900/) · Summer 2027 | Lexington, MA, US | $25 to $43.50/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | Interlune | [Lunar Science Intern - Experimental Geochemistry](https://interlune.breezy.hr/p/c0c9eb50d79c-lunar-science-intern-experimental-geochemistry) | Houston, TX |  | 2026-12-15 |  |
-| Eurofins | [Laboratory Intern](https://jobs.smartrecruiters.com/Eurofins/744000167044339-laboratory-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
-| Eurofins | [Chemistry Intern](https://jobs.smartrecruiters.com/Eurofins/744000167039619-chemistry-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
 | Eurofins | [Stability Intern](https://jobs.smartrecruiters.com/Eurofins/744000167039189-stability-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
 | Eurofins | [BioSafety Intern](https://jobs.smartrecruiters.com/Eurofins/744000167036920-biosafety-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
-| Eurofins | [BioSafety Intern](https://jobs.smartrecruiters.com/Eurofins/744000167035203-biosafety-intern) | Lancaster, PA, us |  | 2026-12-15 |  |
 | Eurofins | [Chemistry Intern](https://jobs.smartrecruiters.com/Eurofins/744000167030169-chemistry-intern-) | Lancaster, PA, us |  | 2026-12-15 |  |
 | Eurofins | [Sample Storage Internship](https://jobs.smartrecruiters.com/Eurofins/744000167017179-sample-storage-internship) | Lancaster, PA, us |  | 2026-12-15 |  |
 | HP Hood | [Research & Development 2027 Summer Internship (Scientist Team)](https://job-boards.greenhouse.io/hoodhp/jobs/5506584008) · Summer 2027 | Wilmington, MA | $27/hour | 2026-12-15 | FY2026 H-1B LCAs (4) |

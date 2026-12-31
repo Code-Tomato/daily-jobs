@@ -1,11 +1,15 @@
 # New grad and entry level: Other engineering
 
-448 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
+447 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Stream Realty | [Building Engineer I](https://jobs.smartrecruiters.com/StreamRealty/744000169443675-building-engineer-i) | San Antonio, TX, us |  | 2026-12-31 |  |
+| Stream Realty | [Building Engineer I](https://jobs.smartrecruiters.com/StreamRealty/744000169443839-building-engineer-i) | Washington, DC, us |  | 2026-12-31 |  |
+| Stream Realty | [Building Engineer I](https://jobs.smartrecruiters.com/StreamRealty/744000169443709-building-engineer-i) | Austin, TX, us |  | 2026-12-31 |  |
+| Westgate Resorts | [Engineering Tech II](https://jobs.smartrecruiters.com/WestgateResorts/744000169420599-engineering-tech-ii) | Kissimmee, FL, us |  | 2026-12-31 |  |
 | Black & Veatch | [Graduate Engineer, Instrument & Controls - Water](https://careers.bv.com/job/Cary-Graduate-Engineer%2C-Instrument-&-Controls-Water-NC/1434156433/) | Cary, NC, US |  | 2026-12-30 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Dell | [Process Development Engineer 1](https://jobs.dell.com/en/sites/CX_1/job/303934) | Franklin, MA, United States |  | 2026-12-30 |  |
 | Dell | [Process Development Engineer 1](https://jobs.dell.com/en/sites/CX_1/job/303936) | Franklin, MA, United States |  | 2026-12-30 |  |
@@ -87,7 +91,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SBT Global, Inc. | [BIM Modeler / Junior Engineer (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017288936-bim-modeler-junior-engineer-korean-bilingual-) | Taylor, TX, us |  | 2026-12-08 | no visa sponsorship |
 | SpaceX | [Loads Engineer (Starship)](https://boards.greenhouse.io/spacex/jobs/8975341002?gh_jid=8975341002) | Starbase, TX |  | 2026-12-08 | US citizens/persons only |
 | Technip Energies | [Engineer I](https://hcxg.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16646) | Houston, Texas, United States |  | 2026-12-08 |  |
-| Novva Data Centers | [Junior Mission Critical Engineer / Night Shift](https://novva.bamboohr.com/careers/164) | North Las Vegas, Nevada, United States |  | 2026-12-08 |  |
 | StarCompliance | [Junior Application Support Engineer](https://jobs.lever.co/starcompliance/8c6a2454-2ac8-4894-8939-b23b705b521e) | Leeds, Hybrid |  | 2026-12-07 |  |
 | Saronic | [Mission Operation Engineer (Platform - Effectors)](https://jobs.ashbyhq.com/saronic/1eb72659-5b57-4f31-97e2-82fa04b0bfdf) | Austin, TX |  | 2026-12-07 | defense-linked, US citizens/persons only |
 | Liberty Mutual | [Risk Engineering Development Program – Summer 2027](https://searchjobs.libertymutualgroup.com/careers/job/618519615954) · Summer 2027 | Raleigh, North Carolina, United States |  | 2026-12-07 |  |
@@ -159,7 +162,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | NASA JPL | [Electromagnetic Engineer I](https://www.jpl.jobs/us/en/job/R6307) | Pasadena, California, United States of America | $97,656 to $114,192 | 2026-11-20 |  |
 | Panasonic North America | [Vision Engineer I](https://careers.na.panasonic.com/careers-home/jobs/53232) | De Soto, Kansas |  | 2026-11-20 |  |
 | The Prolift Rigging Company | [Engineer 1](https://prolift-rigging.breezy.hr/p/591d064d727e-engineer-1) | Memphis, TN |  | 2026-11-20 |  |
-| Stream Realty | [Building Engineer I](https://jobs.smartrecruiters.com/StreamRealty/744000162375948-building-engineer-i) | Austin, TX, us |  | 2026-11-19 |  |
 | Intel | [Power Integrity Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Power-Integrity-Engineer_JR0288908) | US, Arizona, Phoenix (hybrid) | $105,650 to $172,860 | 2026-11-18 |  |
 | Ascension | [1st Class Steam Engineer](https://jobs.ascension.org/us/en/job/1315214) | Washington, DC, US | $29.60 to $39.06/hour | 2026-11-18 |  |
 | Ford | [Collision Avoidance Feature Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74536) | Dearborn, MI, United States (hybrid) | $102,793.68 to $175,912.32 | 2026-11-18 |  |
@@ -204,14 +206,12 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | BD | [Field Service Engineer (Orlando, Melbourne, Jupiter FL)](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA---Florida---Orlando/Field-Service-Engineer--Orlando--Melbourne--Jupiter-FL-_R-554911) | USA - Florida - Orlando | $28.20 to $45.10/hour | 2026-11-06 |  |
 | Cloudlinux | [Graduate Engineer (remote work)](https://apply.workable.com/j/C79D418683) | Georgia (remote) |  | 2026-11-06 |  |
 | Micron | [New College Grad - FAB Engineer](https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/FAB-Engineer_JR116576) | Manassas, VA - Fab 6 | $74,000 to $183,000 | 2026-11-06 |  |
-| Stream Realty | [Building Engineer I](https://jobs.smartrecruiters.com/StreamRealty/744000159959579-building-engineer-i) | San Antonio, TX, us |  | 2026-11-06 |  |
 | InterImage | [Junior System Engineer](https://apply.workable.com/j/169E6928BE) | Annapolis Junction, Maryland, United States | $94,213 to $122,500 | 2026-11-06 |  |
 | TechnipFMC | [Simulation Specialist I](https://careers.technipfmc.com/job/Houston-Simulation-Specialist-I-TX-77044/1447864700/) | Houston, TX, US |  | 2026-11-05 |  |
 | Cook Children's | [Utility Engineer](https://cookchildrens.wd1.myworkdayjobs.com/Cook_Childrens_Careers/job/Fort-Worth-TX/Utility-Engineer_JR-120082) | Fort Worth, TX |  | 2026-11-05 |  |
 | Applied Materials | [2027 Process Support Engineer, New College Grad - Bachelor's or Master's (Multiple Locations!)](https://amat.wd1.myworkdayjobs.com/External/job/BoiseID/XMLNAME-2027-Process-Support-Engineer--New-College-Grad---Bachelor-s--Multiple-Locations--_R2632289) | Boise,ID | $70,000 to $95,500 | 2026-11-05 |  |
 | Illumina | [Engineer 1/2 Process Development](https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---Bay-Area---Hayward/Engineer-1-2-Process-Development_43714-JOB) | US - Bay Area - Hayward | $78,900 to $118,300 | 2026-11-05 | FY2026 H-1B LCAs (76), no visa sponsorship |
 | Accenture | [Support Engineer - 6560285](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Nashville-4101-Charlotte-Ave-Corp/Support-Engineer---6560285_14855092) | Nashville, 4101 Charlotte Ave., Corp | $37 to $47/hour | 2026-11-05 | FY2026 H-1B LCAs (1,991) |
-| Stream Realty | [Building Engineer I](https://jobs.smartrecruiters.com/StreamRealty/744000159498503-building-engineer-i) | Washington, DC, us |  | 2026-11-05 |  |
 | Silver Star | [OSP Engineer I](https://silverstar.bamboohr.com/careers/337) | Freedom, Wyoming, United States |  | 2026-11-05 |  |
 | PhoenixAI | [Support Engineer (open to New Grad)](https://ats.rippling.com/celerdataopenroles/jobs/c2f3baa4-ea22-40c1-9a91-b9bce899fa1e) | Menlo Park, CA | $80,000 to $100,000 | 2026-11-05 |  |
 | Wind Energy Transmission Texas | [Jr. Metering Engineer](https://windenergyoftexas.bamboohr.com/careers/149) | Austin, Texas, United States |  | 2026-11-05 |  |
@@ -241,8 +241,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Egis Group | [Entry Roadway Engineer](https://jobs.smartrecruiters.com/EgisGroup/744000156074949-entry-roadway-engineer) | Harrisburg, PA, us |  | 2026-11-04 |  |
 | Continental Group Sector ContiTech | [Product and Process Industrialization Junior Engineer - Hydraulic Hose](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000155772859-product-and-process-industrialization-junior-engineer-hydraulic-hose-) | Fairlawn, Ohio, us |  | 2026-11-04 | no visa sponsorship |
 | Resource Environmental Solutions LLC | [Engineer I](https://job-boards.greenhouse.io/res/jobs/5436300008) | Orlando, Florida, United States |  | 2026-11-04 |  |
-| Burgess & Niple | [Bridge Inspection Engineer, EI/EIT](https://job-boards.greenhouse.io/burgessniple/jobs/4423926009) | Boise, ID; Portland, OR |  | 2026-11-04 |  |
 | Burgess & Niple | [Bridge Inspection Engineer, EI/EIT](https://job-boards.greenhouse.io/burgessniple/jobs/4423944009) | Flagstaff, AZ; Phoenix, AZ |  | 2026-11-04 |  |
+| Burgess & Niple | [Bridge Inspection Engineer, EI/EIT](https://job-boards.greenhouse.io/burgessniple/jobs/4423926009) | Boise, ID; Portland, OR |  | 2026-11-04 |  |
 | LG Energy Solution Arizona | [Engineer I, Production](https://job-boards.greenhouse.io/lgenergyaz/jobs/5441943008) | Queen Creek, Arizona |  | 2026-11-04 | FY2026 H-1B LCAs (13) |
 | GuidePoint Security | [Vulnerability Management Engineer (ServiceNow) - Mid-Atlantic region (Remote)](https://boards.greenhouse.io/guidepointsecurity/jobs/6212201004?gh_jid=6212201004) | Remote |  | 2026-11-04 | FY2026 H-1B LCAs (7), no visa sponsorship |
 | Westgate Resorts | [Engineering Tech I](https://jobs.smartrecruiters.com/WestgateResorts/744000152697620-engineering-tech-i) | Kissimmee, FL, us |  | 2026-11-04 |  |
@@ -435,7 +435,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Applied Materials | [Applied Early Career - Installation Team Field Service Engineer](https://amat.wd1.myworkdayjobs.com/External/job/BoiseID/Applied-Early-Career---Installation-Team-Field-Service-Engineer_R2622705) | Boise,ID | $27 to $37.40/hour | 2026-10-19 |  |
 | Blue Origin | [MK2 GN&C Navigation Engineer II](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/MK2-GN-C-Navigation-Engineer-II_R74013) | Denver, CO | $123,714 to $188,945.40 | 2026-10-19 | US citizens/persons only |
 | Applied Materials | [New College Grad - Product Safety Engineer (Bachelors/Masters - Gloucester, MA)](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/New-College-Grad---Product-Safety-Engineer--Bachelors-Masters---Santa-Clara--CA-_R2628099) | Gloucester,MA | $78,500 to $108,000 | 2026-10-19 |  |
-| Applied Materials | [Field Applications Engineer New College Grad- Master's/PhD (Santa Clara, Austin, Gloucester, Phoenix)](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Field-Applications-Engineer-New-College-Grad--Master-s-PhD--Santa-Clara--Austin--Gloucester--Phoenix-_R2626604) | Santa Clara,CA | $86,500 to $119,000 | 2026-10-19 |  |
 | Blue Origin | [Engineer - Quality II](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Space-Coast-FL/Engineer---Quality-II_R73317) | Space Coast, FL |  | 2026-10-19 | US citizens/persons only |
 | Blue Origin | [AM Applications Engineer - Early Career (2027 Starts)](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/AM-Applications-Engineer---Early-Career--2027-Starts-_R71755) · Fall 2027 | Greater Seattle Area | $81,313 to $113,837.85 | 2026-10-19 | US citizens/persons only |
 | Micron | [New College Grad - R2R FAB Engineer](https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/R2R-FAB-Engineer_JR113499) | Manassas, VA - Fab 6 | $74,000 to $183,000 | 2026-10-19 |  |

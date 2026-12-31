@@ -1,11 +1,15 @@
 # Internships and co-ops: Other
 
-1,462 open, newest first (by the date the scraper first saw them), updated 2026-12-30. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,460 open, newest first (by the date the scraper first saw them), updated 2026-12-31. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AEG Worldwide | [Spring Intern, Product Knowledge (AXS)](https://job-boards.greenhouse.io/aegworldwide/jobs/8971827002) · Spring | Los Angeles, CA |  | 2026-12-31 |  |
+| AXS | [Spring Intern, Product Knowledge (AXS)](https://job-boards.greenhouse.io/axs/jobs/8971826002) · Spring | Los Angeles, CA |  | 2026-12-31 |  |
+| M/I Homes | [Design Center Intern - Summer 2027](https://apply.workable.com/j/A8393764B6) · Summer 2027 | Naperville, Illinois, United States | $22 to $26/hour | 2026-12-31 |  |
+| Port of Morrow | [Summer Internship - SAGE Event Center](https://portofmorrow.bamboohr.com/careers/80) · Summer | Boardman, Oregon, United States |  | 2026-12-31 |  |
 | AECOM | [Interior Design Intern](https://jobs.smartrecruiters.com/AECOM2/744000169274592-interior-design-intern) · Summer 2027 | Boston, MA, us |  | 2026-12-30 | no visa sponsorship, US citizens/persons only |
 | World Wildlife Fund, Inc. | [Belonging & Employee Experience Graduate Intern](https://jobs.smartrecruiters.com/WorldWildlifeFundInc1/744000169269199-belonging-employee-experience-graduate-intern) | Washington D.C., us |  | 2026-12-30 | no visa sponsorship |
 | World Wildlife Fund, Inc. | [Wildlife and Conservation Tourism Intern](https://jobs.smartrecruiters.com/WorldWildlifeFundInc1/744000169264675-wildlife-and-conservation-tourism-intern) | Washington D.C., us | $21 to $23/hour | 2026-12-30 | no visa sponsorship |
@@ -248,7 +252,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Boston Dynamics | [Supplier Development Co-Op](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Supplier-Development-Co-Op_R3496) | Waltham Office (POST) | $32 to $37/hour | 2026-12-10 | FY2026 H-1B LCAs (9), no visa sponsorship |
 | Boston Dynamics | [Supplier Development Intern](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Supplier-Development-Intern_R3495) | Waltham Office (POST) | $32 to $37/hour | 2026-12-10 | FY2026 H-1B LCAs (9), no visa sponsorship |
 | Boston Dynamics | [Supplier Quality Intern](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Supplier-Quality-Intern_R3494) | Waltham Office (POST) | $32 to $37/hour | 2026-12-10 | FY2026 H-1B LCAs (9), no visa sponsorship |
-| Berkshire Grey | [Spring 2027 Quality Co-op](https://berkshiregrey.bamboohr.com/careers/804) · Spring 2027 | Bedford, Massachusetts, United States |  | 2026-12-10 | FY2026 H-1B LCAs (20) |
 | Lightmatter | [Laser Development Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5506048008?gh_jid=5506048008) · Summer 2027 | Mountain View, CA | $60 to $67/hour | 2026-12-10 | FY2026 H-1B LCAs (27) |
 | Colorado Legal Services | [Summer Law Student Internship – Denver Consumer Unit](https://coloradolegalservices.bamboohr.com/careers/176) · Summer | Denver, Colorado, United States |  | 2026-12-10 |  |
 | Colorado Legal Services | [Summer Law Student Internship – Denver Family & Children Unit](https://coloradolegalservices.bamboohr.com/careers/169) · Summer | Denver, Colorado, United States |  | 2026-12-10 |  |
@@ -296,7 +299,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Front Row Group | [Internship Spring 2027 - Influencer + Creator Focus](https://frontrowgroup.teamtailor.com/jobs/8845119-internship-spring-2027-influencer-creator-focus) · Spring 2027 | San Diego, United States |  | 2026-12-05 | FY2026 H-1B LCAs (1) |
 | McWane, Inc. | [Tyler Union - CMMS Intern](https://jobs.smartrecruiters.com/McWaneInc/3743990017245387-tyler-union-cmms-intern) | Anniston, AL, us |  | 2026-12-05 | FY2026 H-1B LCAs (2) |
 | Nemera | [Facilities and EHS Intern](https://jobs.smartrecruiters.com/Nemera/744000165291650-facilities-and-ehs-intern) | Buffalo Grove, Illinois, us | $24/hour | 2026-12-05 |  |
-| TerraPower LLC. | [Fuel Performance Model Validation Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535500009) | Bellevue, WA | $23.15 to $52.85/hour | 2026-12-05 |  |
 | Toyota Research Institute | [Automated Driving Advanced Development Intern, Pre-training and Interpretability](https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374) | Los Altos, CA | $45 to $70/hour | 2026-12-04 | FY2026 H-1B LCAs (21) |
 | Achira | [Internship - Expression of Interest](https://jobs.ashbyhq.com/achira/54d4c7fa-0668-4680-a654-87518e548d6a) · Summer 2027 | San Francisco Office |  | 2026-12-04 |  |
 | Black & Veatch | [Power System Protection Intern - Studies](https://careers.bv.com/job/Houston-Power-System-Protection-Intern-Studies-TX-77001/1463054033/) | Dallas, TX, US |  | 2026-12-04 | FY2026 H-1B LCAs (113), no visa sponsorship |
@@ -472,7 +474,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ONE Gas | [Summer 2027 Commercial Development Intern](https://ibedqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ONEGas-Careers/job/10207) · Summer 2027 | Tulsa, OK, United States |  | 2026-11-21 | FY2026 H-1B LCAs (2) |
 | Rockwell Automation | [Intern, Market Intelligence (LCS)](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Milwaukee-Wisconsin-United-States/Intern--Market-Intelligence--LCS-_R26-5032-1) | Milwaukee, Wisconsin, United States | $22 to $32/hour | 2026-11-21 | FY2026 H-1B LCAs (86), no visa sponsorship |
 | Rockwell Automation | [Intern, Field Service (LCS)](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/St-Louis-Missouri-United-States/Intern--Field-Service--LCS-_R26-5034-2) · Fall 2027 | St Louis, Missouri, United States | $22 to $32/hour | 2026-11-21 | FY2026 H-1B LCAs (86), no visa sponsorship |
-| Summit Financial Strategies | [Summer 2027 Internship](https://summitfin.bamboohr.com/careers/42) · Summer 2027 | Columbus, Ohio, United States |  | 2026-11-21 |  |
 | Woolpert | [Survey Internship (Summer 2027)](https://job-boards.greenhouse.io/woolpert/jobs/4426156009) · Summer 2027 | Boston, MA; Virginia Beach, VA | $23 to $27/hour | 2026-11-21 | no visa sponsorship |
 | LLNL | [Space Science Institute Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990016986026--space-science-institute-undergraduate-intern-summer-2027) · Summer 2027 | Livermore, CA, us | $23.26 to $31.62/hour | 2026-11-20 | defense-linked, clearance |
 | LLNL | [Space Science Institute Graduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990016985321-space-science-institute-graduate-intern-summer-2027) · Summer 2027 | Livermore, CA, us |  | 2026-11-20 | defense-linked, clearance |
@@ -696,7 +697,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Hive Financial Systems | [Product Internship-2027](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274970007) · Summer 2027 | Atlanta, Georgia |  | 2026-11-05 | FY2026 H-1B LCAs (4) |
 | Center for Disability & Elder Law | [2027 Winter Spring Undergraduate Intern](https://disability.bamboohr.com/careers/94) · Winter 2027 | Chicago, Illinois, United States |  | 2026-11-05 |  |
 | Center for Disability & Elder Law | [2027 Winter Spring Law Student Intern](https://disability.bamboohr.com/careers/95) · Winter 2027 | Chicago, Illinois, United States |  | 2026-11-05 |  |
-| Center for Disability & Elder Law | [2026 - 2027 Winter Break Intern](https://disability.bamboohr.com/careers/96) · Winter 2027 | Remote |  | 2026-11-05 |  |
 | Senesco Marine, LLC | [Shipbuilding Intern](https://senesco-marine.breezy.hr/p/a47f3d73b883-shipbuilding-intern) | North Kingstown, RI |  | 2026-11-05 | FY2026 H-1B LCAs (2) |
 | Michigan Advocacy Program | [Student Intern (unpaid)](https://miadvocacy.bamboohr.com/careers/320) | Ypsilanti, Michigan, United States |  | 2026-11-05 |  |
 | Pine Tree Legal Assistance | [Summer 2027 Internships for Law Students](https://ptla.bamboohr.com/careers/142) · Summer 2027 | Portland, Maine, United States |  | 2026-11-05 |  |

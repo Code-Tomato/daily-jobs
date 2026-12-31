@@ -1,16 +1,17 @@
 # Early careers at employers with H-1B filing history: Finance, accounting and banking
 
-442 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
+441 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Republic Services | [Payroll Compliance Analyst I](https://jobs.republicservices.com/us/en/job/R-190468) | Phoenix, Arizona, United States of America | $58,100 to $79,850 | 2026-12-31 | FY2026 H-1B LCAs (17) |
+| Nexxen | [Programmatic Trader](https://jobs.ashbyhq.com/nexxen/d3ae83bf-7862-4d03-8d74-8c394ad85585) | Los Angeles, CA (hybrid) | $65,000 to $85,000 | 2026-12-30 | FY2026 H-1B LCAs (6) |
 | Woongjin, Inc | [Logistic Billing Analyst](https://jobs.smartrecruiters.com/WJCompany/744000169299648-logistic-billing-analyst) | Cerritos, CA, us |  | 2026-12-30 | FY2026 H-1B LCAs (1) |
 | Aya Healthcare Inc. | [Accounting Intern (Summer 2027)](https://www.ayahealthcare.com/corporate-careers/jobs/8521584?gh_jid=8521584) · Summer 2027 | San Diego, CA | $25/hour | 2026-12-30 | FY2026 H-1B LCAs (1) |
 | Aya Healthcare Inc. | [Finance Intern (Summer 2027)](https://www.ayahealthcare.com/corporate-careers/jobs/8521592?gh_jid=8521592) · Summer 2027 | San Diego, CA | $25/hour | 2026-12-30 | FY2026 H-1B LCAs (1) |
 | Frost Bank | [Commercial Loan Documentation Specialist I](https://careers.frostbank.com/us/en/job/R262589) | San Antonio, Texas, United States of America |  | 2026-12-30 | FY2026 H-1B LCAs (18) |
-| Nexxen | [Programmatic Trader](https://jobs.ashbyhq.com/nexxen/d3ae83bf-7862-4d03-8d74-8c394ad85585) | Los Angeles, CA (hybrid) | $65,000 to $85,000 | 2026-12-30 | FY2026 H-1B LCAs (6) |
 | The Knot Worldwide | [FP&A Analyst](https://job-boards.greenhouse.io/theknotworldwide/jobs/5489814008) | New York City, New York, United States (hybrid) |  | 2026-12-30 | FY2026 H-1B LCAs (4) |
 | Baylor Scott & White Health | [Finance Intern](https://jobs.bswhealth.com/us/en/job/26022035) | Plano, Texas, United States |  | 2026-12-29 | FY2026 H-1B LCAs (13) |
 | Republic Services | [Admin/Billing Clerk](https://jobs.republicservices.com/us/en/job/R-190525) | El Mirage, California, United States of America | $19.95 to $27.45/hour | 2026-12-28 | FY2026 H-1B LCAs (17) |
@@ -18,7 +19,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Frost Bank | [Wealth Advisors Operations Specialist I](https://careers.frostbank.com/us/en/job/R262561) | Austin, Texas, United States of America |  | 2026-12-24 | FY2026 H-1B LCAs (18) |
 | Rycon Construction | [JR216 Payroll Administrator](https://rycon.bamboohr.com/careers/923) | Pittsburgh, Pennsylvania, United States |  | 2026-12-24 | FY2026 H-1B LCAs (3) |
 | Deloitte | [Tax - Tax Intern - JD - Summer 2027](https://apply.deloitte.com/en_US/careers/JobDetail/Tax-Tax-Intern-JD-Summer-2027/364866) · Summer 2027 | Atlanta, Georgia, United States; Boston, Massachusetts, United States; | $25 to $49/hour | 2026-12-24 | FY2026 H-1B LCAs (8) |
-| Dataiku | [Finance Intern, Tax, Treasury and Accounts Payable](https://job-boards.greenhouse.io/dataiku/jobs/6304228004) · Summer 2027 | United States, New York |  | 2026-12-23 | FY2026 H-1B LCAs (2) |
+| Dataiku | [Finance Intern, Tax, Treasury and Accounts Payable](https://job-boards.greenhouse.io/dataiku/jobs/6304228004) | United States, New York | $24/hour | 2026-12-23 | FY2026 H-1B LCAs (2) |
 | Altruist | [Cashiering & Treasury Operations Analyst](https://altruist.com/join-altruist/6304795004?gh_jid=6304795004) | Dallas, TX (hybrid) |  | 2026-12-23 | FY2026 H-1B LCAs (15) |
 | PopStroke Holdings LLC | [Financial Analyst](https://ats.rippling.com/popstroke-job-board-1924/jobs/6cd43d51-1ed7-475e-8141-df283b59a10b) | Jupiter, FL |  | 2026-12-23 | FY2026 H-1B LCAs (1) |
 | Rocket EMS | [Stockroom Auditor (Swing Shift)](https://job-boards.greenhouse.io/rocketems/jobs/4566230009) | San Jose, CA | $22 to $24/hour | 2026-12-23 | FY2026 H-1B LCAs (3) |
@@ -33,7 +34,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SAX Advisory Group | [Tax Internship - January to April 2027 (On-site)](https://job-boards.greenhouse.io/saxllp/jobs/4239927009) | Livingston, New Jersey, United States | $20 to $21/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | Sony Pictures Entertainment | [Project Coordinator, Finance Transformation](https://www.sonypicturesjobs.com/job/culver-city/project-coordinator-finance-transformation/22978/104749758912) | Culver City, California |  | 2026-12-18 | FY2026 H-1B LCAs (12) |
 | Silvercrest Asset Management Group | [Buy Side Equity Research Analyst - Technology Sector](https://ats.rippling.com/silvercrest-asset-management-group/jobs/33fe546e-0239-4557-a76f-d48eb415aa30) | Milwaukee, WI |  | 2026-12-18 | FY2026 H-1B LCAs (2) |
-| Hunter Douglas | [EPM Financial System Administrator](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8052358003?gh_jid=8052358003) | New York, NY, United States |  | 2026-12-18 | FY2026 H-1B LCAs (7) |
 | Crown Innovations, Inc. | [Payroll Specialist I](https://jobs.smartrecruiters.com/CrownInnovationsInc/744000167528279-payroll-specialist-i) | Arlington, VA, us |  | 2026-12-17 | FY2026 H-1B LCAs (2) |
 | Duetti | [Accounts Payable & Accounting Associate](https://jobs.lever.co/duetti/248fea12-2eee-40e5-a0db-51af48cae9e6) | New York, NY (hybrid) |  | 2026-12-17 | FY2026 H-1B LCAs (2) |
 | Patriot Growth Insurance Services, LLC | [Direct Bill Accountant](https://job-boards.greenhouse.io/patriotgrowthinsuranceservicesllc/jobs/4555175009) | Remote | $55,000 to $65,000 | 2026-12-17 | FY2026 H-1B LCAs (1) |
@@ -414,7 +414,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005) · Summer 2027 | New York, New York, United States | $1,850/week | 2026-10-20 | FY2026 H-1B LCAs (18) |
 | The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735518005) · Summer 2027 | Washington, District of Columbia, United States | $1,850/week | 2026-10-20 | FY2026 H-1B LCAs (18) |
 | The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735792005) · Summer 2027 | Washington, District of Columbia, United States | $1,850/week | 2026-10-20 | FY2026 H-1B LCAs (18) |
-| Base Power | [Accounting Intern](https://jobs.ashbyhq.com/base-power/1b275bc7-7ea3-49f2-a41a-209431458d36) | Austin, TX |  | 2026-10-20 | FY2026 H-1B LCAs (12) |
 | Five Rings | [Summer 2027 - Trading Operations Engineer Intern](https://job-boards.greenhouse.io/fiveringsllc/jobs/5420708008) · Summer 2027 | New York | $300,000 | 2026-10-20 | FY2026 H-1B LCAs (8) |
 | Five Rings | [Recent Graduate - Trading Assistant (NYC)](https://job-boards.greenhouse.io/fiveringsllc/jobs/5414190008) | New York |  | 2026-10-20 | FY2026 H-1B LCAs (8) |
 | Intuit | [Summer 2027: MBA Strategic Finance Intern, GBSG](https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-gbsg/27595/101319962576) · Summer 2027 | Mountain View, California | $37 to $57/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |

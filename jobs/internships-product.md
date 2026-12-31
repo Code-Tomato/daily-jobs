@@ -1,11 +1,12 @@
 # Internships and co-ops: Product, program and project management
 
-217 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
+218 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Muon Space | [Product Management Intern-Information Systems (Summer 2027)](https://job-boards.greenhouse.io/muonspace/jobs/5341005007) · Summer 2027 | San Jose, CA | $40 to $50/hour | 2026-12-31 | US citizens/persons only |
 | Salesforce | [Summer 2027 Intern - Product Management, Enterprise Security](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) · Summer 2027 | California - San Francisco | $43 to $52/hour | 2026-12-30 | FY2026 H-1B LCAs (2,057) |
 | Cologix | [Summer Internship - IT Project Management / Analyst](https://jobs.lever.co/cologix/c94dd807-4b22-47bc-af89-5c1403ff4fb5) · Summer | Denver, CO |  | 2026-12-29 | no visa sponsorship |
 | Trace3 | [Program Management Intern](https://job-boards.greenhouse.io/trace3/jobs/8517788?gh_jid=8517788) | Colorado Springs, CO | $17 to $21/hour | 2026-12-29 | FY2026 H-1B LCAs (1) |

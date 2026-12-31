@@ -1,6 +1,6 @@
 # New grad and entry level: Design and creative
 
-183 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
+182 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -72,7 +72,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TEGNA Inc. | [Producer](https://boards.greenhouse.io/tegnainc/jobs/5294878007?gh_jid=5294878007) | KUSA KTVD-TV Denver | $26.44 to $31.25/hour | 2026-11-24 |  |
 | TEGNA Inc. | [Sports Producer](https://boards.greenhouse.io/tegnainc/jobs/5304412007?gh_jid=5304412007) | KHOU-TV Houston |  | 2026-11-24 |  |
 | Thinkingbox | [Junior Designer - Thinkingbox](https://jobs.lever.co/thinkingbox/2b99aa8b-428c-4b84-bc63-516882e0e27c) | New York City |  | 2026-11-24 |  |
-| VSC Fire & Security | [Integrated Systems Designer l](https://job-boards.greenhouse.io/vscfiresecurityinc/jobs/5486824008) | Baltimore, Maryland, United States | $28 to $38/hour | 2026-11-21 |  |
 | Rapt Studio | [Designer (Interior Design/Architecture)](https://jobs.lever.co/RaptStudio/e638743f-f0a9-4731-8a88-565bce4e82d7) | Los Angeles, CA | $50,000 to $80,000 | 2026-11-20 |  |
 | ICF | [Junior Instructional Designer - Onsite Required](https://careers.icf.com/us/en/job/R2603833) | Vienna, Virginia, United States of America | $61,232 to $104,094 | 2026-11-20 | no visa sponsorship |
 | ICF | [Instructional Designer - Onsite Required](https://careers.icf.com/us/en/job/R2603835) | Vienna, Virginia, United States of America | $61,232 to $104,094 | 2026-11-20 | no visa sponsorship |

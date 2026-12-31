@@ -1,6 +1,6 @@
 # International students and practical training: Software engineering
 
-21 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
+21 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -17,8 +17,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Creatify Lab Inc | [Software Engineer Intern](https://jobs.ashbyhq.com/creatify/75a1f1ad-13d2-4513-952c-71b6dfcaa84f) | Mountain View |  | 2026-11-04 | welcomes CPT / OPT |
 | Exa | [Software Engineer, Security](https://jobs.ashbyhq.com/exa/c4081592-fa8c-4fed-9041-70c62feee157) | San Francisco, California |  | 2026-10-30 | conditional OPT / STEM OPT, visa sponsorship possible, happy to sponsor international candidates (e.g., STEM OPT, OPT) |
 | Exa | [Software Engineer, Knowledge Engine – Query](https://jobs.ashbyhq.com/exa/d785f622-9b1c-4e27-9cb6-686546028576) | San Francisco, California |  | 2026-10-23 | conditional OPT / STEM OPT, visa sponsorship possible, happy to sponsor international candidates (e.g., STEM OPT, OPT) |
-| DoorDash | [Software Engineer, Intern - Labs (Summer 2027)](https://job-boards.greenhouse.io/doordashusa/jobs/8263774) · Summer 2027 | San Francisco, CA | $107,400 to $158,000 | 2026-10-20 | conditional CPT, F-1 students are eligible if they are using Curricular Practical Training |
-| DoorDash | [Software Engineer, Intern (Summer 2027) - US](https://job-boards.greenhouse.io/doordashusa/jobs/8171041) · Summer 2027 | New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seatt | $107,400 to $158,000 | 2026-10-20 | conditional CPT, F-1 students are eligible if they are using Curricular Practical Training |
+| DoorDash | [Software Engineer, Intern - Labs (Summer 2027)](https://job-boards.greenhouse.io/doordashusa/jobs/8263774) · Summer 2027 | San Francisco, CA | $110,600 to $162,700 | 2026-10-20 | conditional CPT, F-1 students are eligible if they are using Curricular Practical Training |
+| DoorDash | [Software Engineer, Intern (Summer 2027) - US](https://job-boards.greenhouse.io/doordashusa/jobs/8171041) · Summer 2027 | New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seatt | $110,600 to $162,700 | 2026-10-20 | conditional CPT, F-1 students are eligible if they are using Curricular Practical Training |
 | Exa | [Software Engineer, Intern](https://jobs.ashbyhq.com/exa/a9e01521-66f1-481b-89da-ec01d4620f16) | San Francisco, California |  | 2026-10-20 | conditional OPT / STEM OPT, visa sponsorship possible, happy to sponsor international candidates (e.g., STEM OPT, OPT) |
 | Exa | [Forward Deployed Engineer, NYC](https://jobs.ashbyhq.com/exa/c542d672-691c-46c1-9741-856d66f2c2ea) | New York City |  | 2026-10-20 | conditional OPT / STEM OPT, visa sponsorship possible, happy to sponsor international candidates (e.g., STEM OPT, OPT) |
 | PDT Partners | [Summer 2027 Software Engineering Intern](https://job-boards.greenhouse.io/pdtpartners/jobs/8077685) · Summer 2027 | New York, NY |  | 2026-10-20 | conditional CPT / OPT / international students, international students authorized to work under CPT or OPT |

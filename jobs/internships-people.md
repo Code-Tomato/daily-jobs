@@ -1,11 +1,14 @@
 # Internships and co-ops: HR, legal and policy
 
-429 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
+431 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Dalio Family Office | [Legal Intern - Summer 2027](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307859004) · Summer 2027 | Westport, CT (hybrid) | $20 to $30/hour | 2026-12-31 | no visa sponsorship |
+| DFO Referrals | [Legal Intern - Summer 2027](https://job-boards.greenhouse.io/dforeferrals/jobs/6307861004) · Summer 2027 | Westport, CT (hybrid) | $20 to $30/hour | 2026-12-31 | no visa sponsorship |
+| Northwestern Memorial Healthcare | [Human Resources Undergraduate Intern Program - Summer 2027](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169422359-human-resources-undergraduate-intern-program-summer-2027) · Summer 2027 | Chicago, IL, us |  | 2026-12-31 | FY2026 H-1B LCAs (69) |
 | Cowboy Space Corp. | [Legal Intern](https://jobs.ashbyhq.com/cowboyspace/d2b9796b-4f5d-4ab3-80dc-25480f7dd8bd) · Summer 2027 | San Carlos, California |  | 2026-12-30 | US citizens/persons only |
 | Aumovio | [Human Resources Internship-Summer 2027](https://jobs.smartrecruiters.com/Aumovio/744000169295689-human-resources-internship-summer-2027) · Summer 2027 | New Braunfels, TX, us |  | 2026-12-30 | no visa sponsorship |
 | Fried Frank Business Services | [Paralegal Intern](https://www.friedfrank.com/careers/businessprofessionaljobopportunities?gh_jid=6307897004) | New York, New York, United States | $20/hour | 2026-12-30 |  |
@@ -82,7 +85,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Central Health (Travis County) | [Government Affairs Intern (Part-Time)](https://careers-centralhealth.icims.com/jobs/11590/government-affairs-intern-%28part-time%29/job) | Austin, TX |  | 2026-12-08 |  |
 | SAX Advisory Group | [Human Resources Intern](https://job-boards.greenhouse.io/saxllp/jobs/4539468009) | New York, New York, United States | $20 to $26/hour | 2026-12-08 | FY2026 H-1B LCAs (1), no visa sponsorship |
 | Columbia Legal Services | [2027 Summer Legal Intern](https://columbialegal.bamboohr.com/careers/55) · Summer 2027 | Yakima, Washington, United States | $30/hour | 2026-12-07 |  |
-| Wyoming Outdoor Council | [Legal Intern](https://wyomingoutdoorcouncil.bamboohr.com/careers/45) | Lander, Wyoming, United States | $20 to $22/hour | 2026-12-07 |  |
 | EarthRights International | [U.S. Summer Legal Internship](https://earthrightsinternational.bamboohr.com/careers/66) · Summer 2027 | Washington, District of Columbia, United States (Remote) |  | 2026-12-07 |  |
 | Golden Hippo | [Legal Intern, Contracts - Spring 2027](https://www.golden-careers.com/jobs/4761087005?gh_jid=4761087005) · Spring 2027 | Remote | $18 to $20/hour | 2026-12-06 |  |
 | SLB | [DCN HR Intern](https://careers.slb.com/jobdescription.aspx?id=EF23125-en_US%201) · Summer 2027 | Houston, United States |  | 2026-12-05 |  |

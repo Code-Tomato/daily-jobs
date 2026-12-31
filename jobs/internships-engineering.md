@@ -1,11 +1,15 @@
 # Internships and co-ops: Other engineering
 
-419 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
+422 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AECOM | [Roadway Engineering Intern - Hiring Event with AECOM - Coral Gables, FL](https://jobs.smartrecruiters.com/AECOM2/744000169430784-roadway-engineering-intern-hiring-event-with-aecom-coral-gables-fl) · Summer 2027 | Tampa, FL, us |  | 2026-12-31 | no visa sponsorship |
+| Dalio Family Office | [Knowledge Engineering Intern - Summer 2027](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307415004) · Summer 2027 | Westport, CT (hybrid) | $20/hour | 2026-12-31 | no visa sponsorship |
+| DFO Referrals | [Knowledge Engineering Intern - Summer 2027](https://job-boards.greenhouse.io/dforeferrals/jobs/6307417004) · Summer 2027 | Westport, CT (hybrid) | $20/hour | 2026-12-31 | no visa sponsorship |
+| Terac | [Engineering Intern (2027 Summer)](https://jobs.ashbyhq.com/terac/5a7820f1-90f6-4c52-a749-d8b4a8fdf137) · Summer 2027 | San Francisco | $90/hour | 2026-12-31 |  |
 | AECOM | [Engineering Intern III](https://jobs.smartrecruiters.com/AECOM2/744000169355199-engineering-intern-iii) | Honolulu, HI, us |  | 2026-12-30 | no visa sponsorship |
 | Diamond Foundry | [Summer R&D Intern](https://jobs.lever.co/diamondfoundry/f8007144-e63d-4bea-8936-85af8a1697ff) · Summer | Bay Area, California | $30,000 | 2026-12-30 | FY2026 H-1B LCAs (9) |
 | City of Marion | [Engineering Tech Intern (2027)](https://cityofmarion.bamboohr.com/careers/314) · Summer 2027 | Marion, Iowa, United States | $17/hour | 2026-12-29 |  |
@@ -202,9 +206,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | STR | [5G SA O-RAN Test Bed Co-Op (Engineering Co-Op)](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4726405006) | Woburn, MA | $25.20 to $54/hour | 2026-11-04 | US citizens/persons only |
 | 42dot | [Internship, Foundation Models](https://jobs.ashbyhq.com/42dot/da2487a2-afa1-464e-9f08-bf448e2b2f3b) | Sunnyvale, United States |  | 2026-11-04 |  |
 | EraDrive | [Engineering Intern](https://jobs.ashbyhq.com/eradrive/2e859dab-3dfa-4d27-b0ab-67f70f0412ec) | Palo Alto |  | 2026-11-04 |  |
-| Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5462623008) | Allen, Texas, United States | $20 to $30/hour | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5462676008) | Denver, Colorado, United States | $20 to $30/hour | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5462641008) | Denver, Colorado, United States | $20 to $30/hour | 2026-11-04 | FY2026 H-1B LCAs (2) |
+| Jensen Hughes | [Intern, Fire Protection Engineering](https://job-boards.greenhouse.io/jensenhughes/jobs/5462623008) | Allen, Texas, United States | $20 to $30/hour | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | SOCOTEC | [Life Safety – Fire & Life Safety Engineering Intern](https://jobs.smartrecruiters.com/Socotec/744000157922330-life-safety-fire-life-safety-engineering-intern) | Boston, MA, us |  | 2026-11-04 | FY2026 H-1B LCAs (3) |
 | Skydio | [PhD Autonomy Engineer Intern, 2027](https://jobs.ashbyhq.com/skydio/fe26fdf8-15b2-44e6-8e43-ace13431453c) | San Mateo, California, United States | $47 to $70/hour | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (36) |
 | Skydio | [Autonomy Engineer Intern, 2027](https://jobs.ashbyhq.com/skydio/d39c46ce-a4e9-45d2-99bf-17e3b7dac34b) | San Mateo, California, United States | $47 to $70/hour | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (36) |
@@ -400,7 +404,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Infineon | [Internship - PDK Engineer](https://jobs.infineon.com/careers/job/563808971999082) | Lexington, KY, US | $29 to $42.50/hour | 2026-10-20 |  |
 | Qualcomm | [Multimedia Engineering Internship – Summer 2027](https://careers.qualcomm.com/careers/job/446720740640) · Summer 2027 | San Diego, CA, US; Santa Clara, CA, US | $17 to $98/hour | 2026-10-20 | FY2026 H-1B LCAs (45) |
 | Rivian | [Engineering Intern - Test and Validation, Charging Products (Spring 2027 Co-Op)](https://careers.rivian.com/careers-home/jobs/33725) · Spring 2027 | Torrance, California | $26 to $45/hour | 2026-10-20 | no visa sponsorship |
-| Rocket Lab | [R&D Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7996576003) · Summer 2027 | Albuquerque, NM | $20/hour | 2026-10-20 | US citizens/persons only |
 | Quanta Services | [Engineer Intern](https://careers-quanta.icims.com/jobs/18589/engineer-intern/job) | Spokane Valley, WA | $19/hour | 2026-10-20 |  |
 | Constellation Energy | [Summer 2027 Enviromental Engineering Internship - Kennett Square, PA](https://jobs.constellationenergy.com/careers-home/jobs/138705) · Summer 2027 | Kennett Square, Pennsylvania |  | 2026-10-20 |  |
 | Garmin | [Aviation Human Factors Intern](https://careers.garmin.com/careers-home/jobs/20158) | Olathe, Kansas |  | 2026-10-20 |  |

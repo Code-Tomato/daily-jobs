@@ -1,11 +1,14 @@
 # Early careers at employers with H-1B filing history: Software engineering
 
-742 open, newest first (by the date the scraper first saw them), updated 2026-12-30.
+745 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Google | [Systems Architecture Engineer, Communication Theory, PhD, Early Career](https://www.google.com/about/careers/applications/jobs/results/115136473895707334) | Sunnyvale, CA, USA / San Jose, CA, USA | $138,000 to $197,000 | 2026-12-31 | FY2026 H-1B LCAs (8,870) |
+| Skydio | [Embedded Software Engineer Intern - Fall 2027](https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260) · Fall 2027 | San Mateo, California, United States | $47 to $58/hour | 2026-12-31 | defense-linked, FY2026 H-1B LCAs (36) |
+| Farm Credit Bank of Texas | [Quality Assurance Analyst I](https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4572045009) | Austin, TX |  | 2026-12-30 | FY2026 H-1B LCAs (12) |
 | Glydways | [Autonomy Software Engineering Intern](https://job-boards.greenhouse.io/glydways/jobs/5340331007) | Remote |  | 2026-12-30 | FY2026 H-1B LCAs (5) |
 | Prime Electric | [IT Support Engineer](https://jobs.lever.co/primee/992eb698-cf9a-4e18-a6db-aa791c9c1f3d) | Rancho Cordova, CA |  | 2026-12-30 | FY2026 H-1B LCAs (1) |
 | Google | [Platform Customer Engineer SMB, Google Cloud](https://www.google.com/about/careers/applications/jobs/results/137245359217746630) | Austin, TX, USA | $87,000 to $123,000 | 2026-12-29 | FY2026 H-1B LCAs (8,870) |
@@ -13,7 +16,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Baylor Scott & White Health | [Analytics Developer 1](https://jobs.bswhealth.com/us/en/job/26021534) | Remote, United States | $60,798 to $91,228 | 2026-12-25 | FY2026 H-1B LCAs (13) |
 | Cognitiv | [ML Infrastructure Engineer, Feature Platform (AdTech)](https://job-boards.greenhouse.io/cognitiv/jobs/4567157009) | San Mateo (hybrid) | $185,000 to $215,000 | 2026-12-24 | FY2026 H-1B LCAs (13) |
 | Cognitiv | [Software Engineer, ML Infrastructure (New Grad 2027)](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009) · Summer 2027 | San Mateo (hybrid) | $145,000 to $175,000 | 2026-12-24 | FY2026 H-1B LCAs (13) |
-| Databricks | [AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) · Spring 2027 | New York City, New York; San Francisco, California |  | 2026-12-24 | FY2026 H-1B LCAs (623) |
+| Databricks | [AI FDE (Forward Deployed Engineer) - New Grad (2027)](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) · Spring 2027 | New York City, New York; San Francisco, California | $150,000 to $160,000 | 2026-12-24 | FY2026 H-1B LCAs (623) |
 | Datalab USA | [Production Programmer - Entry Level SQL Developer 122326](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28) | Germantown, MD |  | 2026-12-24 | FY2026 H-1B LCAs (4) |
 | Frost Bank | [Software Engineer I - Financial Crimes](https://careers.frostbank.com/us/en/job/R262568) | San Antonio, Texas, United States of America |  | 2026-12-24 | FY2026 H-1B LCAs (18) |
 | GuidePoint Security | [IT Support Specialist- Chicago, IL](https://boards.greenhouse.io/guidepointsecurity/jobs/6306059004?gh_jid=6306059004) | Remote |  | 2026-12-24 | FY2026 H-1B LCAs (7) |
@@ -355,11 +358,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Amperesand | [Software Intern, Factory & Ops](https://job-boards.greenhouse.io/amperesand/jobs/4409254009) · Spring 2027 | Reno, Nevada, United States |  | 2026-11-04 | FY2026 H-1B LCAs (27) |
 | Lyte AI | [Intern - Software Engineering](https://ats.rippling.com/lyte/jobs/13e9e743-b6bd-4e76-a4ce-27d4dc61c73e) | Sunnyvale, CA |  | 2026-11-04 | FY2026 H-1B LCAs (4) |
 | Cogent Security | [Forward Deployed Agent Engineer, Early Career](https://jobs.ashbyhq.com/cogent-security/0ee6520e-8da8-4498-9580-57e9ff255d21) · Spring 2027 | New York, NY | $100,000 to $160,000 | 2026-11-04 | FY2026 H-1B LCAs (4) |
-| Xometry | [Associate Solutions Engineer, Aerospace & Defense](https://job-boards.greenhouse.io/xometry/jobs/5236803007) | Lexington, KY |  | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (13) |
 | Xometry | [Associate Solutions Engineer, Aerospace & Defense](https://job-boards.greenhouse.io/xometry/jobs/5236799007) | North Bethesda, MD | $71,250 to $73,500 | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (13) |
 | Xometry | [Associate Solutions Engineer, Aerospace & Defense](https://job-boards.greenhouse.io/xometry/jobs/5236805007) | Waltham, MA | $71,250 to $73,500 | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (13) |
-| Xometry | [Associate Solutions Engineer, Aerospace & Defense](https://job-boards.greenhouse.io/xometry/jobs/5236806007) | Los Angeles, CA | $71,250 to $73,500 | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (13) |
 | Xometry | [Associate Solutions Engineer, Aerospace & Defense](https://job-boards.greenhouse.io/xometry/jobs/5236804007) | Denver, CO | $71,250 to $73,500 | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (13) |
+| Xometry | [Associate Solutions Engineer, Aerospace & Defense](https://job-boards.greenhouse.io/xometry/jobs/5236806007) | Los Angeles, CA | $71,250 to $73,500 | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (13) |
+| Xometry | [Associate Solutions Engineer, Aerospace & Defense](https://job-boards.greenhouse.io/xometry/jobs/5236803007) | Lexington, KY |  | 2026-11-04 | defense-linked, FY2026 H-1B LCAs (13) |
 | Bertram Capital Management | [Forward Deployed AI Engineer](https://job-boards.greenhouse.io/bertramcapitalmanagement/jobs/8789855002) | Foster City, CA | $140,000 to $160,000 | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Solvea | [Founding MTS – Data Platform](https://jobs.ashbyhq.com/Solvea/e30a81f4-7f0d-4c8f-9bcd-b71b4e011013) | San Francisco | $150,000 to $300,000 | 2026-11-04 | FY2026 H-1B LCAs (3) |
 | Solvea | [Founding MTS – Simulations](https://jobs.ashbyhq.com/Solvea/c929a413-2f25-4ae3-b190-13ace5c1b20d) | San Francisco | $150,000 to $300,000 | 2026-11-04 | FY2026 H-1B LCAs (3) |
