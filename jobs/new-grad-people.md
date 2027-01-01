@@ -1,11 +1,33 @@
 # New grad and entry level: HR, legal and policy
 
-627 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
+617 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/54544c72-07fc-4df9-acf8-146c0fb9c06b) | Caldwell, Idaho (remote) |  | 2027-01-01 |  |
+| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/73d073a5-e768-46a9-bd79-db9701e97410) | Midwest City, Oklahoma (remote) |  | 2027-01-01 |  |
+| Adaptive Home Health | [Talent Acquisition Specialist](https://jobs.ashbyhq.com/fira-health/a058132e-68d5-431e-bd75-c530b322cdf1) | Remote |  | 2027-01-01 |  |
+| American Income Life | [VIRTUAL Entry Level Benefits Specialist](https://apply.workable.com/j/A0B5EB0E99) | Georgia, United States (remote) |  | 2027-01-01 |  |
+| Ingram Content Group | [Forklift Operator - 1C Shift, $19.50/hr](https://jobs.smartrecruiters.com/IngramContentGroup1/744000169545500-forklift-operator-1c-shift-19-50-hr) | La Vergne, TN, us | $19.50/hour | 2027-01-01 |  |
+| Ingram Content Group | [Forklift Operator - 1st Shift, $19.50/hr](https://jobs.smartrecruiters.com/IngramContentGroup1/744000169535690-forklift-operator-1st-shift-19-50-hr) | La Vergne, TN, us | $19.50/hour | 2027-01-01 |  |
+| Merge | [Recruiter](https://jobs.ashbyhq.com/merge/7f3b41be-4aa0-48fa-b3f5-1c8ac49218b5) | New York, NY | $95,000 to $120,000 | 2027-01-01 |  |
+| Surge Staffing | [Bilingual Talent Advisor](https://surge.breezy.hr/p/9706cb206868-bilingual-talent-advisor) | Gladstone, MO |  | 2027-01-01 |  |
+| Surge Staffing | [Bilingual Talent Advisor](https://surge.breezy.hr/p/326d96298fb4-bilingual-talent-advisor) | South Bend, IN |  | 2027-01-01 |  |
+| Surge Staffing | [Talent Advisor](https://surge.breezy.hr/p/0f174993bad5-talent-advisor) | West Lafayette, IN |  | 2027-01-01 |  |
+| Surge Staffing | [Talent Advisor](https://surge.breezy.hr/p/2ddd1c9d2ab7-talent-advisor) | Scottsburg, IN |  | 2027-01-01 |  |
+| Surge Staffing | [Talent Advisor](https://surge.breezy.hr/p/a3ced6d5138c-talent-advisor) | Durand, MI |  | 2027-01-01 |  |
+| Surge Staffing | [Talent Advisor](https://surge.breezy.hr/p/c04819cea240-talent-advisor) | Richmond, KY |  | 2027-01-01 |  |
+| WM (Waste Management) | [CDL Truck Driver Residential - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357714) | Ferris, TX, United States |  | 2027-01-01 |  |
+| WM (Waste Management) | [CDL Truck Driver, Roll Off Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2354759) | Flagstaff, AZ, United States | $26/hour | 2027-01-01 |  |
+| WM (Waste Management) | [CDL Truck Driver, Roll Off Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357079) | Payson, AZ, United States |  | 2027-01-01 |  |
+| WM (Waste Management) | [CDL Truck Driver – Commercial / Benefits Day 1, Home Every Night](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357590) | Hyattsville, MD, United States | $30/hour | 2027-01-01 |  |
+| WM (Waste Management) | [CDL Truck Driver – Roll Off / Benefits Day 1, Home Every Night](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357610) | Gaithersburg, MD, United States | $30/hour | 2027-01-01 |  |
+| WM (Waste Management) | [CDL Truck Driver Residential, Benefits Day One](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357629) | Norcross, GA, United States |  | 2027-01-01 |  |
+| WM (Waste Management) | [CDL Truck Driver - Commercial - Benefits Day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357772) | Little Rock, AR, United States | $25.50/hour | 2027-01-01 |  |
+| WM (Waste Management) | [CDL Driver, Residential- PTO, Benefits Day 1, Home Daily](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357574) | Gaithersburg, MD, United States | $30/hour | 2027-01-01 |  |
+| WM (Waste Management) | [CDL Truck Driver – Commercial / Benefits Day 1, Home Every Night](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357647) | Gaithersburg, MD, United States | $30/hour | 2027-01-01 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/2088b30b-d21d-4924-ba4d-8f639f5099b6) | Fort Mill, South Carolina (remote) |  | 2026-12-31 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/7e33d38a-3906-4e41-aede-44933a3dfe25) | Salina, Kansas (remote) |  | 2026-12-31 |  |
 | Evolution | [Legal Counsel](https://jobs.smartrecruiters.com/Evolution/744000169420581-legal-counsel) | Southfield, MI, us |  | 2026-12-31 |  |
@@ -25,7 +47,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/89d7facf-b301-44a5-9a01-356d6d68e6df) | La Crosse, Wisconsin (remote) |  | 2026-12-29 |  |
 | Mangone Law Firm | [Humanitarian Immigration and/or Removal Attorney - TVisa, UVisa & VAWA (Remote)](https://apply.workable.com/j/F38FF13765) | United States (remote) | $90,000 to $150,000 | 2026-12-29 |  |
 | The United Firm / La Liga Defensora, APC | [Entry-Level Criminal Defense Attorney](https://job-boards.greenhouse.io/unitedfirm/jobs/9001012002) | Los Angeles, CA | $80,000 to $100,000 | 2026-12-29 |  |
-| WM (Waste Management) | [CDL Truck Driver Transfer Stations Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357412) | St Augustine, FL, United States | $24/hour | 2026-12-29 |  |
+| WM (Waste Management) | [CDL Truck Driver Commercial - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356101) | San Antonio, TX, United States | $26.47/hour | 2026-12-29 |  |
+| WM (Waste Management) | [CDL Truck Driver Roll Off - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356112) | San Antonio, TX, United States | $26.46/hour | 2026-12-29 |  |
 | WM (Waste Management) | [CDL Truck Driver - Residential Recycling - Benefits day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357631) | Gastonia, NC, United States | $25/hour | 2026-12-29 |  |
 | WM (Waste Management) | [CDL Truck Driver - Roll Off - Benefits Day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357724) | Grand Rapids, MI, United States | $27/hour | 2026-12-29 |  |
 | Home Genius Exteriors | [Entry Level Recruiter](https://home-genius-exteriors.breezy.hr/p/921517f16415-entry-level-recruiter) | Pittsburgh, PA | $15 to $20/hour | 2026-12-29 |  |
@@ -42,13 +65,17 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Law Offices of Sabrina Li | [Immigration Law Clerk (Mandarin & English)](https://apply.workable.com/j/3DE1746EF5) | San Jose, California, United States |  | 2026-12-27 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/20d4ba73-42e9-4cdd-bb89-77d08da21113) | Lansing, Michigan (remote) |  | 2026-12-26 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/692eb29d-cd13-44e2-8b02-3981da1de58b) | Brattleboro, Vermont (remote) |  | 2026-12-26 |  |
+| WM (Waste Management) | [CDL Truck Driver Roll Off - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357387) | Lewisville, TX, United States |  | 2026-12-25 |  |
+| WM (Waste Management) | [CDL Truck Driver Roll Off - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357404) | Humble, TX, United States |  | 2026-12-25 |  |
+| WM (Waste Management) | [CDL Truck Driver Roll Off - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357453) | Austin, TX, United States |  | 2026-12-25 |  |
+| WM (Waste Management) | [CDL Truck Driver Commercial - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357454) | Humble, TX, United States |  | 2026-12-25 |  |
+| WM (Waste Management) | [CDL Truck Driver Roll Off - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357497) | Ferris, TX, United States |  | 2026-12-25 |  |
+| WM (Waste Management) | [CDL Truck Driver Commercial - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357506) | Ferris, TX, United States |  | 2026-12-25 |  |
+| WM (Waste Management) | [CDL Truck Driver Commercial - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357510) | Tulsa, OK, United States |  | 2026-12-25 |  |
+| WM (Waste Management) | [CDL Truck Driver Commercial Swing - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357583) | Austin, TX, United States |  | 2026-12-25 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/58e96d4d-b3b3-4a29-81fb-2488ddebea83) | Casper, Wyoming (remote) |  | 2026-12-25 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/f3022788-fd05-417b-8109-14c9cb4f8ea0) | Billings, Montana (remote) |  | 2026-12-25 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/7d962dde-09d8-4dfa-a648-339ceaf7af46) | Peoria, Arizona (remote) |  | 2026-12-24 |  |
-| WM (Waste Management) | [CDL Truck Driver - Commercial Swing - Benefits Day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357599) | Heiskell, TN, United States | $28/hour | 2026-12-24 |  |
-| WM (Waste Management) | [CDL Truck Driver - Commercial - Benefits Day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357619) | Little Rock, AR, United States | $25.50/hour | 2026-12-24 |  |
-| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/1d810538-93cb-4b3c-bee6-f7e62918320a) | Santa Fe, New Mexico (remote) |  | 2026-12-24 |  |
-| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/89cb0edd-301d-4892-ae9c-a777b89b2264) | Greenwich, Connecticut (remote) |  | 2026-12-24 |  |
 | Cgsfederal | [Law Clerk](https://jobs.lever.co/cgsfederal/86e66d13-316f-4e29-adbe-7bb2a887c760) | Macon, GA |  | 2026-12-24 |  |
 | Cgsfederal | [Paralegal](https://jobs.lever.co/cgsfederal/0992b3e1-b00a-4cf5-b766-5a3bb338d6fc) | Chantilly, VA |  | 2026-12-24 |  |
 | Cgsfederal | [Paralegal](https://jobs.lever.co/cgsfederal/a560b998-3a5b-45f4-9b64-b8eee6bb2bc5) | Washington, DC |  | 2026-12-24 |  |
@@ -62,41 +89,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | WM (Waste Management) | [CDL Truck Driver - Roll Off - Benefits day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357348) | Orangeburg, SC, United States | $21/hour | 2026-12-24 |  |
 | WM (Waste Management) | [CDL Truck Driver - Roll Off Tractor Trailer - Benefits day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357359) | Columbia, SC, United States | $21/hour | 2026-12-24 |  |
 | WM (Waste Management) | [CDL Truck Driver - Residential Container - Benefits day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357422) | Columbia, SC, United States | $21/hour | 2026-12-24 |  |
-| WM (Waste Management) | [Container Delivery / PTO, Home Daily, Day 1 Benefits](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357425) | Vero Beach, FL, United States |  | 2026-12-24 |  |
 | WM (Waste Management) | [CDL Truck Driver - Roll Off - Benefits day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357490) | Florence, SC, United States | $21/hour | 2026-12-24 |  |
-| WM (Waste Management) | [CDL Truck Driver - Swing - Benefits Day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357621) | Little Rock, AR, United States | $26/hour | 2026-12-24 |  |
 | Block LLP | [Bilingual Habitability Intake Specialist](https://apply.workable.com/j/81A2601835) | Burbank, California, United States | $26 to $32/hour | 2026-12-24 |  |
 | Block LLP | [Bilingual Personal Injury Intake Specialist](https://apply.workable.com/j/BAF8CA51D0) | Burbank, California, United States | $26 to $32/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Entry Level BCBA, Remote Assessments and Treatment Plans, Salt Lake City, UT / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567911009) | Remote, Utah; Salt Lake City, UT | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Part Time Remote BCBA, Logan, UT, New Grads Welcome / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567908009) | Remote, Utah; Salt Lake City, UT | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Work From Home BCBA in Lehi, UT / Entry Level / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567906009) | Remote, Utah; Salt Lake City, UT | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Entry Level BCBA, Remote Assessments and Treatment Plans, Paterson, NJ / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567934009) | Newark, NJ; Remote, New Jersey; Spring, TX | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Part Time Remote BCBA, Hackensack, NJ, New Grads Welcome / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567931009) | Newark, NJ; Remote, New Jersey; Spring, TX | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Work From Home BCBA in Trenton, NJ / Entry Level / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567929009) | Newark, NJ; Remote, New Jersey; Spring, TX | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Entry Level BCBA, Remote Assessments and Treatment Plans, Fort Worth, TX / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567957009) | Houston, TX; Remote, Texas; Spring, TX | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Entry Level BCBA, Remote Assessments and Treatment Plans, Fredericksburg, VA / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567878009) | Chesterfield, VA; Remote, Virginia; Virginia | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Part Time Remote BCBA, Arlington, VA, New Grads Welcome / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567875009) | Chesterfield, VA; Remote, Virginia; Virginia | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Part Time Remote BCBA, Dallas, TX, New Grads Welcome / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567954009) | Houston, TX; Remote, Texas; Spring, TX | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Work From Home BCBA in El Paso, TX / Entry Level / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567952009) | Houston, TX; Remote, Texas; Spring, TX | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Work From Home BCBA in Norfolk, VA / Entry Level / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567872009) | Chesterfield, VA; Remote, Virginia; Virginia | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Entry Level BCBA, Remote Assessments and Treatment Plans, Everett, WA / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567967009) | Puyallup, WA; Remote, Washington | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Part Time Remote BCBA, Spokane, WA, New Grads Welcome / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567964009) | Puyallup, WA; Remote, Washington | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Work From Home BCBA in Seattle, WA / Entry Level / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567962009) | Puyallup, WA; Remote, Washington | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Entry Level BCBA, Remote Assessments and Treatment Plans, Bend, OR / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567864009) | Remote, Oregon; Salem, Oregon | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Part Time Remote BCBA, Gresham, OR, New Grads Welcome / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567861009) | Remote, Oregon; Salem, Oregon | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Work From Home BCBA in Salem, OR / Entry Level / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567859009) | Remote, Oregon; Salem, Oregon | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Entry Level BCBA, Remote Assessments and Treatment Plans, Decatur, GA / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567889009) | Georgia; Remote, Georgia | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Part Time Remote BCBA, Athens, GA, New Grads Welcome / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567886009) | Georgia; Remote, Georgia | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Work From Home BCBA in Columbus, GA / Entry Level / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567884009) | Georgia; Remote, Georgia | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Entry Level BCBA, Remote Assessments and Treatment Plans, Stamford, CT / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567945009) | Connecticut, United States; Remote, Connecticut | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Part Time Remote BCBA, Hartford, CT, New Grads Welcome / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567942009) | Connecticut, United States; Remote, Connecticut | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Work From Home BCBA in Middletown, CT / Entry Level / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567940009) | Connecticut, United States; Remote, Connecticut | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Entry Level BCBA, Remote Assessments and Treatment Plans, Queens, NY / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567923009) | Long Island, NY; Remote, New York | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Part Time Remote BCBA, Albany, NY, New Grads Welcome / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567920009) | Long Island, NY; Remote, New York | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Work From Home BCBA in Buffalo, NY / Entry Level / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567918009) | Long Island, NY; Remote, New York | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Entry Level BCBA, Remote Assessments and Treatment Plans, Gainesville, FL / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567900009) | Miami, FL; Remote, Florida | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Part Time Remote BCBA, Tallahassee, FL, New Grads Welcome / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567897009) | Miami, FL; Remote, Florida | $40 to $55/hour | 2026-12-24 |  |
-| OOS Management Corp. | [Work From Home BCBA in Fort Lauderdale, FL / Entry Level / $40-$55/hr](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4567895009) | Miami, FL; Remote, Florida | $40 to $55/hour | 2026-12-24 |  |
 | Concourse | [Recruiter](https://jobs.ashbyhq.com/concoursetech/e5efb752-3eaa-47d0-94c2-2daa3f345350) | New York City | $90,000 to $130,000 | 2026-12-23 |  |
 | EVERSANA | [Talent Acquisition Specialist](https://jobs.smartrecruiters.com/EVERSANA1/744000168609739-talent-acquisition-specialist) | Overland Park, KS, us |  | 2026-12-23 |  |
 | HexArmor | [Talent Acquisition Specialist (Temporary)](https://job-boards.greenhouse.io/hexarmor/jobs/8241660003) | Grand Rapids, Michigan, United States |  | 2026-12-23 |  |
@@ -113,14 +108,14 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Marketech International Corporation USA | [Entry-Level Recruiter](https://job-boards.greenhouse.io/marketechinternationalcorporationusa/jobs/4562147009) | Phoenix, AZ |  | 2026-12-22 | FY2026 H-1B LCAs (26) |
 | SpaceX | [Recruiter, SpaceX Legal and Regulatory (Bastrop)](https://boards.greenhouse.io/spacex/jobs/8995418002?gh_jid=8995418002) | Bastrop, TX |  | 2026-12-22 | US citizens/persons only |
 | WM (Waste Management) | [Heavy Equipment Operator Benefits Day 1, Stable Hours, 401K Match](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2349532) | Palmdale, CA, United States | $31.20/hour | 2026-12-22 |  |
-| WM (Waste Management) | [Heavy Equipment Operator, Day Shift, Day 1 Benefits](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355610) | Charleston, SC, United States | $20 to $23/hour | 2026-12-22 |  |
 | WM (Waste Management) | [CDL Truck Driver - Roll Off - Benefits day ONE!](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356817) | Sanford, NC, United States | $21/hour | 2026-12-22 |  |
+| WM (Waste Management) | [CDL Driver Roll Off PTO, Benefits Day 1, Home Daily](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356958) | Salem, VA, United States | $24 to $26/hour | 2026-12-22 |  |
 | WM (Waste Management) | [CDL Truck Driver - Residential - Benefits day ONE!](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357144) | Columbia, SC, United States | $21/hour | 2026-12-22 |  |
 | WM (Waste Management) | [CDL Truck Driver - Roll Off - Benefits day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357298) | Columbia, SC, United States | $24/hour | 2026-12-22 |  |
 | WM (Waste Management) | [CDL Truck Driver, Roll Off- Benefits Day One](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357352) | Greencastle, PA, United States |  | 2026-12-22 |  |
+| WM (Waste Management) | [Driver, Roll Off-PTO, Benefits Day 1, Home Daily](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357358) | Chesapeake, VA, United States | $24 to $26/hour | 2026-12-22 |  |
 | WM (Waste Management) | [CDL Truck Driver - Roll Off - Benefits Day One](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357374) | Martinsburg, WV, United States |  | 2026-12-22 |  |
 | WM (Waste Management) | [CDL Truck Driver, Residential- Benefits Day One](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357377) | Greencastle, PA, United States |  | 2026-12-22 |  |
-| WM (Waste Management) | [CDL Truck Driver - Commercial - Benefits Day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357455) | Birmingham, AL, United States | $27/hour | 2026-12-22 |  |
 | Morgan & Morgan, P.A. | [General Liability Pre Suit Attorney](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6302056004) | Los Angeles, California, United States | $100,000 to $125,000 | 2026-12-22 |  |
 | Tax Relief Advocates | [Agency Recruiter (Level 1)](https://job-boards.greenhouse.io/taxreliefadvocates/jobs/5516267008) | Irvine, CA | $23/hour | 2026-12-22 |  |
 | Arlo Solutions LLC | [(776) Physical Security Support SME (Governance/Policy)](https://job-boards.greenhouse.io/arlosolutionsllc/jobs/5266376007) | Pentagon, Arlington, VA |  | 2026-12-22 | clearance |
@@ -134,23 +129,23 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Cgsfederal | [Paralegal](https://jobs.lever.co/cgsfederal/e28c59e4-2b2c-424f-95d5-8f584a7f3e0b) | Boston, MA |  | 2026-12-19 |  |
 | Eurofins | [Employment Compliance Specialist I](https://jobs.smartrecruiters.com/Eurofins/744000167971164-employment-compliance-specialist-i) | Leola, PA, us | $23 to $27/hour | 2026-12-19 |  |
 | Surge Staffing | [Talent Advisor](https://surge.breezy.hr/p/f52becc09808-talent-advisor) | Richmond, KY |  | 2026-12-19 |  |
-| WM (Waste Management) | [CDL Truck Driver Portables (Day Shift) Benefits Day1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357102) | Phoenix, AZ, United States | $25.50/hour | 2026-12-19 |  |
-| WM (Waste Management) | [CDL Truck Driver Residential, Benefits Day One](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357172) | Alpharetta, GA, United States |  | 2026-12-19 |  |
 | WM (Waste Management) | [CDL Truck Driver Residential- Benefits Day One](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357196) | Ball Ground, GA, United States |  | 2026-12-19 |  |
 | WM (Waste Management) | [CDL Truck Driver- Roll Off - Benefits Day One](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357227) | Ball Ground, GA, United States |  | 2026-12-19 |  |
-| WM (Waste Management) | [CDL Truck Driver - Roll Off - Benefits Day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357236) | Springdale, AR, United States | $23.75/hour | 2026-12-19 |  |
-| WM (Waste Management) | [Heavy Equipment Operator Benefits Day 1, Stable Hours, 401K Match](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357253) | New Boston, TX, United States | $22/hour | 2026-12-19 |  |
+| WM (Waste Management) | [Heavy Equipment Operator Benefits Day 1, Stable Hours, 401K Match](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357253) | New Boston, TX, United States | $23.50/hour | 2026-12-19 |  |
 | WM (Waste Management) | [CDL Truck Driver Commercial- Benefits Day One](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357326) | Ball Ground, GA, United States |  | 2026-12-19 |  |
 | WM (Waste Management) | [CDL Truck Driver, $5000 Sign on Bonus, 401k, Benefits Day 1, PTO](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357437) | Burnsville, MN, United States | $27 to $31/hour | 2026-12-19 |  |
 | Extant Aerospace | [Management Development Program Candidate](https://extantaero.bamboohr.com/careers/92) | Melbourne, Florida, United States |  | 2026-12-19 |  |
+| WM (Waste Management) | [CDL Truck Driver – Roll Off / Benefits Day 1, Home Every Night](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2354944) | Sterling, VA, United States | $30/hour | 2026-12-18 |  |
+| WM (Waste Management) | [CDL Truck Driver Commercial - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356996) | Oklahoma City, OK, United States | $26.46/hour | 2026-12-18 |  |
+| WM (Waste Management) | [CDL Truck Driver Commercial - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357205) | Austin, TX, United States | $26.46/hour | 2026-12-18 |  |
+| WM (Waste Management) | [CDL Truck Driver Residential - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357313) | Oklahoma City, OK, United States | $26/hour | 2026-12-18 |  |
+| WM (Waste Management) | [CDL Truck Driver Residential ASL - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357371) | Conroe, TX, United States | $28.02/hour | 2026-12-18 |  |
 | Glsllc | [Entry Level Corporate Counsel](https://jobs.lever.co/glsllc/42bb94be-c0a4-454c-8fcc-aa1cfd9c82d0) | Greenville, South Carolina |  | 2026-12-18 |  |
 | Honda | [Environmental Compliance & Sustainability Specialist](https://careers.honda.com/us/en/job/13477) | Marysville, Ohio, United States |  | 2026-12-18 |  |
 | Surge Staffing | [Talent Advisor](https://surge.breezy.hr/p/cd9169fdc8d7-talent-advisor) | West Lafayette, IN |  | 2026-12-18 |  |
 | WM (Waste Management) | [Heavy Equipment Operator Benefits Day 1, Stable Hours, 401K Match](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2354076) | Oklahoma City, OK, United States | $23/hour | 2026-12-18 |  |
 | WM (Waste Management) | [CDL Truck Driver - Roll Off - Benefits Day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356219) | Lewisburg, TN, United States | $25/hour | 2026-12-18 |  |
 | WM (Waste Management) | [CDL Truck Driver - Roll Off - Benefits day ONE!](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356737) | Hardeeville, SC, United States | $21/hour | 2026-12-18 |  |
-| WM (Waste Management) | [CDL Truck Driver - Roll Off - Benefits day ONE!](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356759) | Fayetteville, NC, United States | $25/hour | 2026-12-18 |  |
-| WM (Waste Management) | [CDL Truck Driver - Roll Off - Benefits Day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357323) | Huntsville, AL, United States | $26/hour | 2026-12-18 |  |
 | WM (Waste Management) | [CDL Truck Driver - Swing Driver - Benefits Day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357329) | Huntsville, AL, United States | $26/hour | 2026-12-18 |  |
 | Skillz Inc | [Trust and Integrity Agent](https://job-boards.greenhouse.io/skillzinc/jobs/7455973) | Las Vegas, Nevada, United States | $23/hour | 2026-12-18 |  |
 | UTRGV | [OUTREACH REPRESENTATIVE](https://careers.utrgv.edu/postings/53424) | Rio Grande Valley, Texas |  | 2026-12-17 |  |
@@ -167,8 +162,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | WM (Waste Management) | [Heavy Equipment Mechanic Benefits Day 1, Stable Hours, 401K](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357032) | Marana, AZ, United States |  | 2026-12-16 |  |
 | WM (Waste Management) | [Heavy Equipment Operator Benefits Day 1, Stable Hours, 401K Match](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357085) | San Antonio, TX, United States | $22/hour | 2026-12-16 |  |
 | WM (Waste Management) | [Swing, Driver- Benefits Day One](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357193) | West Sunbury, PA, United States |  | 2026-12-16 |  |
-| WM (Waste Management) | [CDL Truck Driver - Roll Off - Benefits Day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357238) | South Bend, IN, United States | $25/hour | 2026-12-16 |  |
-| OOS Management Corp. | [Entry Level Remote BCBA, Virginia: $40-$55/hr, New BCBAs Welcome](https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4555423009) | Remote, Virginia; Virginia (Hybrid) | $40 to $55/hour | 2026-12-16 |  |
 | Plata Card | [Test](https://plata.careers/vacancy/details?id=5183985008&gh_jid=5183985008) | Worldwide |  | 2026-12-16 |  |
 | Koley Jessen P.C., L.L.O | [Employment & Benefits Attorney (1-4 Years)](https://job-boards.greenhouse.io/koleyjessen/jobs/4908531008) | Omaha, Nebraska, United States |  | 2026-12-16 |  |
 | Brooklyn Legal Services Corporation A | [Staff Attorney, Litigation - Community Economic Development Program](https://buj.bamboohr.com/careers/207) | Brooklyn, New York, United States (hybrid) | $81,600 to $110,600 | 2026-12-15 | FY2026 H-1B LCAs (3) |
@@ -179,14 +172,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SpaceX | [Technical Recruiter (Starlink)](https://boards.greenhouse.io/spacex/jobs/8985697002?gh_jid=8985697002) | Palo Alto, CA | $105,000 to $150,000 | 2026-12-15 | US citizens/persons only |
 | Surge Staffing | [Talent Advisor](https://surge.breezy.hr/p/346abfdd38e9-talent-advisor) | Scottsburg, IN |  | 2026-12-15 |  |
 | Traba | [Talent Recruiter](https://jobs.ashbyhq.com/traba/d3d5ff7e-f88c-4623-8d32-a03203fc48a3) | New York City, NY |  | 2026-12-15 |  |
-| WM (Waste Management) | [CDL Roll Off Driver- Benefits Day One](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357005) | Lake City, GA, United States |  | 2026-12-15 |  |
 | WM (Waste Management) | [CDL Truck Driver, 401k, Benefits Day 1, PTO](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357128) | St Louis, MO, United States |  | 2026-12-15 |  |
 | WM (Waste Management) | [CDL Truck Driver - Roll Off - Benefits Day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357165) | Winslow, IN, United States | $26.25/hour | 2026-12-15 |  |
-| WM (Waste Management) | [CDL Truck Driver - Roll Off - Benefits Day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357192) | Russellville, AR, United States | $21/hour | 2026-12-15 |  |
 | WM (Waste Management) | [CDL Truck Driver - Commercial - Benefits day ONE!](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357191) | Indian Trail, NC, United States | $26/hour | 2026-12-15 |  |
 | MAU | [Talent Acquisition Specialist](https://mau.bamboohr.com/careers/2167) | Richmond, Virginia, United States |  | 2026-12-15 |  |
 | Allegiant | [Records and Qualifications Specialist I](https://jobs.lever.co/allegiantair/1ef524e5-3904-4e8a-ae3b-21d2ccf3ed87) | Las Vegas, NV |  | 2026-12-15 | no visa sponsorship |
-| Ingram Content Group | [Forklift Operator - 1st Shift, $19.50/hr](https://jobs.smartrecruiters.com/IngramContentGroup1/744000166687452-forklift-operator-1st-shift-19-50-hr) | La Vergne, TN, us | $19.50/hour | 2026-12-12 |  |
 | Keenfinity | [Product Compliance Engineer I](https://jobs.smartrecruiters.com/Keenfinity/744000166658439-product-compliance-engineer-i) | Fairport, NY, us | $80,000 to $88,000 | 2026-12-12 | no visa sponsorship |
 | Surge Staffing | [Talent Advisor](https://surge.breezy.hr/p/900976016a3a-talent-advisor) | Durand, MI |  | 2026-12-12 |  |
 | WM (Waste Management) | [CDL Swing Driver FEL Commercial Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356345) | Goodyear, AZ, United States |  | 2026-12-12 |  |
@@ -195,9 +185,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | WM (Waste Management) | [CDL Truck Driver - Residential - Benefits day ONE!](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357149) | Stoneville, NC, United States | $26/hour | 2026-12-12 |  |
 | WM (Waste Management) | [CDL Truck Driver - Benefits Day 1, PTO, Home Daily](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357176) | Phoenix, AZ, United States | $26.50/hour | 2026-12-12 |  |
 | WM (Waste Management) | [CDL Truck Driver - Residential (Home Daily, Benefits Day 1)](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355167) | Canal Winchester, OH, United States |  | 2026-12-11 |  |
+| WM (Waste Management) | [CDL Truck Driver Roll Off - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356949) | Tulsa, OK, United States | $26/hour | 2026-12-11 |  |
+| WM (Waste Management) | [CDL Truck Driver Residential - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357118) | Temple, TX, United States | $26.46/hour | 2026-12-11 |  |
 | Pariveda | [Technical Corporate Recruiter](https://jobs.ashbyhq.com/pariveda/6f534e0a-6f05-45a9-8500-6a93557d3312) | Philadelphia |  | 2026-12-11 | no visa sponsorship |
 | SpaceX | [Product Compliance Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8976576002?gh_jid=8976576002) | Bastrop, TX |  | 2026-12-11 | US citizens/persons only |
-| WM (Waste Management) | [PM CDL Truck Driver Roll Off Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356526) | Phoenix, AZ, United States |  | 2026-12-11 |  |
 | WM (Waste Management) | [Small Equipment Operator - Early Shift & Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356908) | Minneapolis, MN, United States | $21/hour | 2026-12-11 |  |
 | WM (Waste Management) | [Driver Roll Off, Benefits Day One](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356950) | Smyrna, GA, United States |  | 2026-12-11 |  |
 | pony.ai | [Technical Recruiter](https://apply.workable.com/j/F45EE3481E) | Fremont, California, United States | $60,000 to $100,000 | 2026-12-11 | FY2026 H-1B LCAs (12) |
@@ -208,8 +199,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | WM (Waste Management) | [Heavy Equipment Operator Benefits Day 1, Stable Hours, 401K Match](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356651) | Washington, DC, United States | $24/hour | 2026-12-10 |  |
 | WM (Waste Management) | [Heavy Equipment Technician I Day 1 Benefits](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356928) | Naples, FL, United States | $28 to $32/hour | 2026-12-10 |  |
 | Southwest Research Institute | [STUDENT SPECIALIST - Recruitment](https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=70-00125) | San Antonio, Texas |  | 2026-12-10 | FY2026 H-1B LCAs (12) |
+| WM (Waste Management) | [CDL Truck Driver Roll Off - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356765) | Beaumont, TX, United States | $24/hour | 2026-12-09 |  |
 | SpaceX | [Recruiter, Go-To-Market (Starlink)](https://boards.greenhouse.io/spacex/jobs/8976783002?gh_jid=8976783002) | Hawthorne, CA | $85,000 to $135,000 | 2026-12-09 | US citizens/persons only |
-| WM (Waste Management) | [CDL Truck Driver Residential Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356786) | Dewey, AZ, United States |  | 2026-12-09 |  |
 | WM (Waste Management) | [CDL Truck Driver - Home Daily, Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356921) | Canton, OH, United States |  | 2026-12-08 |  |
 | WM (Waste Management) | [CDL Truck Driver - Home Daily, Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356923) | Chardon, OH, United States |  | 2026-12-08 |  |
 | WM (Waste Management) | [Heavy Equipment Operator Benefits Day 1, Stable Hours, 401K Match](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2352970) | Philadelphia, PA, United States | $26/hour | 2026-12-08 |  |
@@ -221,7 +212,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Spectrum Vascular | [Regulatory Affairs Specialist](https://job-boards.greenhouse.io/spectrumvascular/jobs/5504610008) | Hybrid - Warren NJ |  | 2026-12-08 |  |
 | TechnipFMC | [Legal Commercial & Contracts Graduate](https://careers.technipfmc.com/job/Houston-Legal-Commercial-&-Contracts-Graduate-TX-77044/1456512100/) | Houston, TX, US |  | 2026-12-08 |  |
 | True Zero Technologies | [Jr Recruiter Specialist I (R-00293)](https://jobs.lever.co/truezerotech/14d978af-f9b7-4f3b-a027-aa1747e6cffe) | United States |  | 2026-12-08 |  |
-| WM (Waste Management) | [Residential Driver - Benefits Day One](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356850) | Charleston, WV, United States |  | 2026-12-08 |  |
 | ALTEN Technology USA | [Engineering Recruiter](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5242427007) | Greensboro, NC |  | 2026-12-08 |  |
 | EarthRights International | [Legal Fellowship](https://earthrightsinternational.bamboohr.com/careers/67) | Washington, District of Columbia, United States (Remote) |  | 2026-12-07 |  |
 | Oil Change International | [Asia Legal Campaigner](https://oilchange.pinpointhq.com/en/postings/893c14f7-6724-49e5-b7c0-c242ebec2518) | Washington, DC (Remote) |  | 2026-12-07 |  |
@@ -240,6 +230,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Prudential | [Manager, Early Talent Programs (Hybrid)](https://pru.wd5.myworkdayjobs.com/Careers/job/Newark-NJ-USA/Manager--Early-Talent-Programs--Hybrid-_R-125509-1) | Newark, NJ, USA (hybrid) | $106,000 to $174,900 | 2026-12-04 |  |
 | SpaceX | [Recruiter, Go-To-Market (Starlink)](https://boards.greenhouse.io/spacex/jobs/8966921002?gh_jid=8966921002) | Bastrop, TX |  | 2026-12-04 | US citizens/persons only |
 | SpaceX | [Technical Recruiter (Bastrop)](https://boards.greenhouse.io/spacex/jobs/8966903002?gh_jid=8966903002) | Bastrop, TX |  | 2026-12-04 | US citizens/persons only |
+| WM (Waste Management) | [CDL Truck Driver Commercial - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356623) | Lewisville, TX, United States | $27/hour | 2026-12-04 |  |
+| WM (Waste Management) | [CDL Truck Driver Residential - ASL - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356695) | Marble Falls, TX, United States | $26.46/hour | 2026-12-04 |  |
 | Robertson, Anschutz, Schneid, Crane & Partners, PLLC | [Foreclosure Paralegal](https://ats.rippling.com/raslegalgroup/jobs/702686e9-2ef3-4dd3-b789-0b0c6f7a7e71) | Remote (Minnesota, US) |  | 2026-12-04 |  |
 | WM (Waste Management) | [CDL Truck Driver - $2,500 Sign On Bonus (Home Daily, Benefits Day 1)](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356711) | Indianapolis, IN, United States |  | 2026-12-03 |  |
 | Sperton Global AS | [Personal Injury Litigation Attorney / Los Angeles](https://career.sperton.com/jobs/8833985-personal-injury-litigation-attorney-los-angeles) | United States, United States |  | 2026-12-03 | no visa sponsorship |
@@ -267,8 +259,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Buzz Oates | [In-House Attorney (Commercial Real Estate Leasing)](https://apply.workable.com/j/3CCE75244F) | Sacramento, California, United States |  | 2026-12-01 |  |
 | SpaceX | [Talent Sourcer](https://boards.greenhouse.io/spacex/jobs/8962704002?gh_jid=8962704002) | Memphis, TN |  | 2026-12-01 | US citizens/persons only |
 | Surge Staffing | [Bilingual Talent Advisor](https://surge.breezy.hr/p/cb0635880135-bilingual-talent-advisor) | South Bend, IN |  | 2026-12-01 |  |
+| WM (Waste Management) | [CDL Truck Driver - ASL Residential - PTO, Home Daily, Day 1 Benefits](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356503) | Vero Beach, FL, United States |  | 2026-11-26 |  |
 | SpaceX | [Regulatory Affairs Engineer (Starship)](https://boards.greenhouse.io/spacex/jobs/8957654002?gh_jid=8957654002) | Starbase, TX |  | 2026-11-26 | US citizens/persons only |
-| United Airlines | [Recruiter (Hybrid)](https://careers.united.com/us/en/job/IAH00005726) | Houston, Texas, United States (hybrid) | $66,500 to $86,616 | 2026-11-26 | FY2026 H-1B LCAs (17), no visa sponsorship |
 | GTS Transportation | [Driver Recruiter](https://ats.rippling.com/gts-transportation/jobs/f64e3c68-5be2-401d-a2df-d6a5727ea953) | BURR RIDGE, IL | $39,000 to $65,000 | 2026-11-25 |  |
 | Smiths Group | [Human Resources Generalist](https://jobs.smartrecruiters.com/SmithsGroup2/744000163471299-human-resources-generalist) | Elmwood Park, NJ, us |  | 2026-11-25 |  |
 | Next Level Exchange | [Recruiter](https://nlh.hiring.com/o/recruiter-39) | Solon, OH, US |  | 2026-11-24 |  |
@@ -287,18 +279,15 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Coker, Robb & Cannon, PC | [Family Law Attorney - Denton](https://cokerlegal.bamboohr.com/careers/140) | Denton, Texas, United States |  | 2026-11-18 |  |
 | Quintairos, Prieto, Wood & Boyer, P.A. | [Paralegal– Foreclosure / Default Servicing](https://ats.rippling.com/qpwblaw/jobs/80685070-7423-40cc-b1fb-abeae0260340) | FL |  | 2026-11-18 | FY2026 H-1B LCAs (3) |
 | WM (Waste Management) | [CDL Truck Driver Swing, 401k, Benefits Day 1, PTO](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356168) | Saint Paul, MN, United States | $25 to $30/hour | 2026-11-18 |  |
-| WM (Waste Management) | [CDL Truck Roll Off Driver- Home Daily, Benefits Effective Day 1, PTO](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355612) | Lake City, GA, United States |  | 2026-11-17 |  |
 | WM (Waste Management) | [CDL Class A Roll-Off Truck Driver - Benefits Day One](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355619) | Lake City, GA, United States |  | 2026-11-17 |  |
 | SpaceX | [HR Generalist](https://boards.greenhouse.io/spacex/jobs/8943824002?gh_jid=8943824002) | Redmond, WA (hybrid) | $80,500 to $95,000 | 2026-11-17 | US citizens/persons only |
 | SpaceX | [HR Generalist](https://boards.greenhouse.io/spacex/jobs/8943821002?gh_jid=8943821002) | Hawthorne, CA (hybrid) | $72,000 to $90,000 | 2026-11-17 | US citizens/persons only |
 | WM (Waste Management) | [Container Yard Ops Specialist Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355973) | Phoenix, AZ, United States |  | 2026-11-17 |  |
 | Match Group | [Remediation Specialist](https://jobs.lever.co/matchgroup/5d3aa533-3a5f-478e-9713-71b0b4f7cfe8) | New York, New York |  | 2026-11-17 |  |
 | JND | [[Entry Level] HR Specialist - Compensation Analysis & Benchmarking (18601-1)](https://jnd-inc.breezy.hr/p/54f5064c91c1-entry-level-hr-specialist-compensation-analysis-benchmarking-18601-1) | Plano, TX |  | 2026-11-14 |  |
-| Next Level Exchange | [Junior Recruiter](https://nlh.hiring.com/o/junior-recruiter-5) | Plano, TX, US |  | 2026-11-14 |  |
-| WM (Waste Management) | [CDL Truck Driver - Residential ASL - $2,500 Sign On Bonus (Home Daily, Benefits Day 1)](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355873) | Morristown, IN, United States | $23/hour | 2026-11-12 |  |
 | MidPen Housing | [People Generalist](https://job-boards.greenhouse.io/midpenhousing/jobs/4502721009) | Foster City, California | $95,000 to $105,000 | 2026-11-12 |  |
 | Pre-Doctoral in Economics Program (PREP) | [Research Professional – Stephane Bonhomme, Kirill Ponomarev, David Ritzwoller (Full-Time, Benefits Eligible)](https://job-boards.greenhouse.io/bfiprep/jobs/8201702003) | Chicago, IL | $59,000 to $62,000 | 2026-11-12 |  |
-| Revolution Medicines | [Senior Manager, Onboarding and Early Talent Programs](https://www.revmed.com/careers-list/?gh_jid=8200727003) | Redwood City, California, United States (hybrid) | $164,000 to $205,000 | 2026-11-12 | FY2026 H-1B LCAs (31) |
+| Revolution Medicines | [Senior Manager, Onboarding and Early Talent Programs](https://www.revmed.com/careers-list/?gh_jid=8200727003) | Redwood City, California, United States (hybrid) | $180,000 to $225,000 | 2026-11-12 | FY2026 H-1B LCAs (31) |
 | SpaceX | [Technical Recruiter, IT](https://boards.greenhouse.io/spacex/jobs/8938238002?gh_jid=8938238002) | Hawthorne, CA | $85,000 to $135,000 | 2026-11-12 | US citizens/persons only |
 | WM (Waste Management) | [Heavy Equipment Operator Benefits Day 1, Stable Hours, 401K Match](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2351483) | Austin, TX, United States | $22/hour | 2026-11-12 |  |
 | Cgsfederal | [Paralegal (Top Secret Clearance Required)](https://jobs.lever.co/cgsfederal/771b0d2d-0a1c-417b-b2c4-b2225e2c5fe6) | Washington, DC |  | 2026-11-11 |  |
@@ -320,7 +309,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | The Symicor Group | [HMDA Compliance Specialist - To 75K - Remote - Job 3704B](https://apply.workable.com/j/BAA6108D22) | United States (remote) | $75,000 | 2026-11-07 |  |
 | NoGigiddy | [(Remote) Entry-Level Community Manager at (20 - 27 / hr)](https://apply.workable.com/j/ECD88589AE) | atlanta, Georgia, United States (remote) | $20 to $27/hour | 2026-11-07 |  |
 | NoGigiddy | [Entry-Level Remote Human Resources Generalist (20 - 27 per hour)](https://apply.workable.com/j/04F7E61A7F) | Dallas, Texas, United States (remote) | $20 to $27/hour | 2026-11-07 |  |
-| WM (Waste Management) | [CDL Truck Driver - Class A - Tractor Trailer - Home Daily, Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355365) | Indianapolis, IN, United States | $28/hour | 2026-11-06 |  |
 | Collective | [Seasonal Corporate Compliance Specialist](https://jobs.ashbyhq.com/collective/64dbfdb8-8dbb-4074-a3b1-14f932dc9812) | United States |  | 2026-11-06 |  |
 | Runway | [Commercial Counsel Fellowship](https://jobs.ashbyhq.com/runway-ml/f4aa3f24-a6ff-4168-97ef-7e9d140ee19e) | Hybrid |  | 2026-11-06 |  |
 | WM (Waste Management) | [CDL Residential Driver, Benefits Day One](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355663) | Chester, WV, United States |  | 2026-11-06 |  |
@@ -499,7 +487,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Morgan & Morgan, P.A. | [Personal Injury Pre Suit Attorney](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6217321004) | Palm Harbor, Florida, United States |  | 2026-11-04 |  |
 | Marshall Dennehey | [Entry Level Paralegal – Litigation / Casualty Defense – Mount Laurel, NJ / Hybrid Schedule](https://marshall-dennehey.breezy.hr/p/63bf295806fa-entry-level-paralegal-litigation-casualty-defense-mount-laurel-nj-hybrid-schedule) | Mt. Laurel, NJ (hybrid) | $40,000 to $50,000 | 2026-11-04 |  |
 | Morgan & Morgan, P.A. | [Seeking Paralegal New Grads!](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6215721004) | Alpharetta, Georgia, United States |  | 2026-11-04 |  |
-| Next Level Exchange | [Legal Recruiter](https://nlh.hiring.com/o/legal-recruiter-3) | Solon, OH, US (Remote) |  | 2026-11-04 |  |
 | Ontra | [Legal Engineer](https://jobs.ashbyhq.com/ontra/7dbc9ce4-e8d6-46c4-a81a-1804b8bc94fc) | United States |  | 2026-11-04 |  |
 | Cordell & Cordell | [Litigation Family Law Attorney - Town and Country, MO](https://cordellcordell.com/about/careers/current-openings/?gh_jid=5425735008) | Town and Country, MO |  | 2026-11-04 |  |
 | Nexus Management | [Community Campaigns Organizer - Syracuse](https://nexusmanagement.bamboohr.com/careers/283) | Syracuse, New York, United States | $64,405 to $68,619 | 2026-11-04 |  |
@@ -581,15 +568,18 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | WM (Waste Management) | [CDL Truck Driver - Roll Off (Home Daily, Benefits Day 1)](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355372) | Cleveland, OH, United States |  | 2026-11-03 |  |
 | WM (Waste Management) | [CDL Driver $2500 Sign on Bonus - Benefits Day One](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355407) | Greencastle, PA, United States |  | 2026-10-30 |  |
 | SpaceX | [Technical Recruiter, IT](https://boards.greenhouse.io/spacex/jobs/8922622002?gh_jid=8922622002) | Bastrop, TX |  | 2026-10-29 | US citizens/persons only |
+| WM (Waste Management) | [CDL Truck Driver Residential - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355301) | Fort Worth, TX, United States | $26.46/hour | 2026-10-27 |  |
 | SpaceX | [Talent Sourcer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8907749002?gh_jid=8907749002) | Redmond, WA | $95,000 to $140,000 | 2026-10-23 | US citizens/persons only |
 | SpaceX | [Talent Sourcer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8907678002?gh_jid=8907678002) | Bastrop, TX |  | 2026-10-23 | US citizens/persons only |
 | Applied Medical | [Compliance Documentation Engineer I/II](https://careers.appliedmedical.com/careers-home/jobs/15312) | Rancho Santa Margarita, California | $7 to $9/hour | 2026-10-22 |  |
 | Datadog | [Manager, Business Recruiting - GTM](https://careers.datadoghq.com/detail/8306557/?gh_jid=8306557) | Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, | $143,000 to $190,000 | 2026-10-22 | FY2026 H-1B LCAs (75) |
+| WM (Waste Management) | [CDL Truck Driver - Roll Off - PTO, Home Daily, Day 1 Benefits](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2354716) | Key West, FL, United States |  | 2026-10-21 |  |
+| WM (Waste Management) | [CDL Truck Driver - Residential -PTO, Home Daily, Day 1 Benefits](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2354575) | Key West, FL, United States |  | 2026-10-21 |  |
 | Hyundai Motor America | [Corporate Counsel](https://careers-americas.hyundai.com/hatci/job/superior-township-Corporate-Counsel-MI-48198/1441877300/) | superior township, MI, US |  | 2026-10-21 |  |
 | WM (Waste Management) | [CDL Truck Driver - Commercial - Benefits Day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2353680) | Logansport, IN, United States | $30/hour | 2026-10-21 |  |
-| WM (Waste Management) | [Heavy Equipment Operator I Benefits Day 1, Stable Hours, 401K Match](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2349643) | Palmdale, CA, United States | $31.20/hour | 2026-10-21 |  |
 | SpaceX | [Technical Recruiter, Security](https://boards.greenhouse.io/spacex/jobs/8902884002?gh_jid=8902884002) | Bastrop, TX |  | 2026-10-21 | US citizens/persons only |
 | WM (Waste Management) | [CDL Truck Driver Commercial Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2354756) | Flagstaff, AZ, United States | $27/hour | 2026-10-21 |  |
+| WM (Waste Management) | [CDL Truck Driver – Roll Off / $5K Sign-On Bonus, Benefits Day 1, Home Every Night](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2354622) | Manassas, VA, United States | $30/hour | 2026-10-21 |  |
 | WM (Waste Management) | [CDL Truck Driver Swing, $2500 Sign on Bonus 401k, Benefits Day 1, PTO](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2354026) | Saint Joseph, MO, United States |  | 2026-10-21 |  |
 | WM (Waste Management) | [CDL Truck Driver Commercial FEL Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2354361) | Mesa, AZ, United States |  | 2026-10-21 |  |
 | WM (Waste Management) | [Heavy Equipment Operator Benefits Day 1, Stable Hours, 401K Match](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2352783) | Waverly, VA, United States | $20.50/hour | 2026-10-21 |  |

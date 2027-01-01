@@ -1,11 +1,96 @@
 # New grad and entry level: Healthcare
 
-12,045 open, newest first (by the date the scraper first saw them), updated 2026-12-31. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+12,077 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Cheer Home Care | [Experienced Hospice & Palliative Caregiver - La Jolla, CA](https://apply.workable.com/j/CCC5E509C0) | San Diego, California, United States | $20 to $23/hour | 2027-01-01 |  |
+| Cheer Home Care | [Experienced Private In-Home Caregiver - Executive Client](https://apply.workable.com/j/75CB006760) | San Diego, California, United States | $23 to $29/hour | 2027-01-01 |  |
+| AdvisaCare | [Full Time Hospice Registered Nurse - Ludington, MI](https://apply.workable.com/j/9CCB33A05B) | Muskegon, Michigan, United States |  | 2027-01-01 |  |
+| AdvisaCare | [Full Time Hospice Registered Nurse - Muskegon, Grand Rapids, & surrounding areas](https://apply.workable.com/j/ED96B00547) | Muskegon, Michigan, United States |  | 2027-01-01 |  |
+| AdvisaCare | [Per Diem Hospice Registered Nurse](https://apply.workable.com/j/4B2BA6C21F) | Port Huron, Michigan, United States |  | 2027-01-01 |  |
+| Alls Well | [Entry Level Adult Caregiver - Paid Training](https://allswell.bamboohr.com/careers/349) | Redwood City, California, United States | $19.30 to $24/hour | 2027-01-01 |  |
+| Alls Well | [Entry Level Adult Caregiver - Paid Training](https://allswell.bamboohr.com/careers/351) | San Rafael, California, United States | $17.40 to $22/hour | 2027-01-01 |  |
+| Alls Well | [Entry Level Adult Caregiver - Paid Training](https://allswell.bamboohr.com/careers/352) | Sutter Creek, California, United States | $17.40 to $21/hour | 2027-01-01 |  |
+| Amity Foundation | [AOD Counselor II/III - CMC](https://jobs.lever.co/amityfdn/e88ddcad-ba50-4c21-b6c9-0646617c429d) | Colony Dr, San Luis Obispo, CA 93409 |  | 2027-01-01 |  |
+| Amity Foundation | [AOD Counselor II/III - PVSP](https://jobs.lever.co/amityfdn/704438ff-5562-493f-bf5b-4ca23d7dfff1) | 24863 West Jayne Avenue, Coalinga, CA 93210 |  | 2027-01-01 |  |
+| Bluetree Practice Services | [Orthodontic Front Desk](https://ats.rippling.com/bluetree/jobs/379b67a0-ed79-4566-b008-125d58403cf8) | Sacramento, CA | $18 to $21/hour | 2027-01-01 |  |
+| Cadence Health | [Bilingual/Spanish Speaking NBC-HWC Health Coach](https://job-boards.greenhouse.io/cadencehealth/jobs/4739492006) | Remote | $22 to $26/hour | 2027-01-01 |  |
+| Cadence Health | [NBC-HWC Health Coach](https://job-boards.greenhouse.io/cadencehealth/jobs/4739494006) | Remote | $22 to $26/hour | 2027-01-01 |  |
+| Children's Health (Dallas) | [RN - Weekend Option (Days)](https://jobsearch.childrens.com/us/en/job/34448) | Plano, TX, US |  | 2027-01-01 |  |
+| Citizens Health | [Surgery Clinic Scheduler](https://cmciks.bamboohr.com/careers/438) | Colby, Kansas, United States |  | 2027-01-01 |  |
+| City and County of San Francisco | [Medical Record Technician (2112) – Department of Public Health - H00188](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017676956-medical-record-technician-2112-department-of-public-health-h00188) | San Francisco, CA, us |  | 2027-01-01 | FY2026 H-1B LCAs (7) |
+| City of Hope | [Licensed Vocational Nurse II](https://www.cityofhopejobs.org/job/12943/licensed-vocational-nurse-ii-allied-health-us-ca-duarte/) | Duarte, CA, US |  | 2027-01-01 |  |
+| Crestwood Behavioral Health | [Recovery Coach / Entry-Level Mental Health Aide](https://job-boards.greenhouse.io/crestwoodcareers/jobs/8248034003) | Sacramento, California, United States | $23 to $24.17/hour | 2027-01-01 |  |
+| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5504365008) | Fairhope, AL |  | 2027-01-01 | no visa sponsorship |
+| Datavant | [Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5501545008) | Fairhope, AL |  | 2027-01-01 | no visa sponsorship |
+| Dental365 | [Dental Assistant](https://job-boards.greenhouse.io/dental365/jobs/8247761003) | Coventry, Rhode Island, United States | $22 to $25/hour | 2027-01-01 |  |
+| Dental365 | [Dental Assistant](https://job-boards.greenhouse.io/dental365/jobs/8247757003) | Hanson, Massachusetts, United States | $26 to $30/hour | 2027-01-01 |  |
+| Ennoble Care | [Transitional Care Coordinator (Cincinnati, OH)](https://job-boards.greenhouse.io/ennoblecare/jobs/4739515006) | Cincinnati, OH |  | 2027-01-01 |  |
+| Ennoble Care | [Transitional Care Coordinator (Cleveland, OH)](https://job-boards.greenhouse.io/ennoblecare/jobs/4739518006) | Cleveland, OH |  | 2027-01-01 |  |
+| Ennoble Care | [Transitional Care Coordinator (Dayton, OH)](https://job-boards.greenhouse.io/ennoblecare/jobs/4739520006) | Dayton, OH |  | 2027-01-01 |  |
+| Guideway Care | [Medical Customer Service Representative [Weekends]](https://guidewaycare.bamboohr.com/careers/118) | United States (Remote) | $15 to $16.30/hour | 2027-01-01 | no visa sponsorship |
+| Headlight | [Psychiatric Mental Health Nurse Practitioner - Campbell](https://jobs.lever.co/headlight.health/d1397115-7e39-4f3c-9fbb-98866e1477ab) | Campbell, California |  | 2027-01-01 |  |
+| Headlight | [Psychiatric Mental Health Nurse Practitioner - Hybrid ***SIGN ON BONUS***](https://jobs.lever.co/headlight.health/99806622-21e0-4cec-b166-316451424fd7) | Palm Desert, California (hybrid) |  | 2027-01-01 |  |
+| Katapult Network | [Medical Device Sales Specialist (Entry-Level)](https://katapult.breezy.hr/p/201e7af3f316-medical-device-sales-specialist-entry-level) | Bloomington, MN |  | 2027-01-01 |  |
+| Lakefield Veterinary Group | [Veterinary Assistant](https://job-boards.greenhouse.io/lakefieldveterinarygroup/jobs/4573783009) | United States | $19 to $24/hour | 2027-01-01 |  |
+| Loma Linda University Health | [LVN - HOPD](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18757) | Loma Linda, CA, United States |  | 2027-01-01 |  |
+| Loma Linda University Health | [Clinical Nurse B-Inpatient Cardiac ICU NOC 9A](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18880) | Loma Linda, CA, United States |  | 2027-01-01 |  |
+| Luminis Health | [Medical Assistant](https://boards.greenhouse.io/luminishealth/jobs/5482012008?gh_jid=5482012008) | Pasadena, MD | $20 to $26/hour | 2027-01-01 |  |
+| Metro Vein Centers | [Patient Service Representative](https://job-boards.greenhouse.io/metroveincenters/jobs/4573820009) | Jersey City, NJ | $21 to $24/hour | 2027-01-01 |  |
+| Metro Vein Centers | [Patient Service Representative](https://job-boards.greenhouse.io/metroveincenters/jobs/4573831009) | Alpharetta, GA |  | 2027-01-01 |  |
+| Metro Vein Centers | [Patient Service Representative](https://job-boards.greenhouse.io/metroveincenters/jobs/4573828009) | Duluth, GA |  | 2027-01-01 |  |
+| Molina Healthcare | [Care Management Processor](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040837) | Des Moines, IA, United States |  | 2027-01-01 | FY2026 H-1B LCAs (43) |
+| Monarch Communities | [Caregiver (HHA/CNA)- Overnight Full Time & Part Time](https://jobs.smartrecruiters.com/MonarchCommunities/744000169537819-caregiver-hha-cna-overnight-full-time-part-time) | Mahwah, NJ, us | $20.31 to $21.31/hour | 2027-01-01 |  |
+| Northpoint Recovery Holdings, LLC | [Inpatient Therapist/Counselor](https://job-boards.greenhouse.io/northpointrecoveryholdingsllc/jobs/5522035008) | Edmonds, WA | $32 to $42/hour | 2027-01-01 |  |
+| Northwestern Memorial Healthcare | [Phlebotomist-Full Time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169541719-phlebotomist-full-time-days) | Lake Forest, IL, us |  | 2027-01-01 | FY2026 H-1B LCAs (69) |
+| Northwestern Memorial Healthcare | [Phlebotomist- Primary Care Full Time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169541410-phlebotomist-primary-care-full-time-days) | Chicago, IL, us |  | 2027-01-01 | FY2026 H-1B LCAs (69) |
+| Northwestern Memorial Healthcare | [Client Office Phlebotomist-Full-time Days KR](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169539739-client-office-phlebotomist-full-time-days-kr) | Wheaton, IL, us |  | 2027-01-01 | FY2026 H-1B LCAs (69) |
+| Northwestern Memorial Healthcare | [Interventional Radiologic Technologist Float Internal Agency Full-time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169529882-interventional-radiologic-technologist-float-internal-agency-full-time-days) | Winfield, IL, us |  | 2027-01-01 | FY2026 H-1B LCAs (69) |
+| Optimal Care | [Home Health Registered Nurse](https://job-boards.greenhouse.io/optimalcare/jobs/5521209008) | Saginaw, MI | $84,000 to $89,000 | 2027-01-01 |  |
+| Planned Parenthood California Central Coast | [Patient Accounts Representative](https://jobs.lever.co/ppcentralcoast/2785a077-aac5-4916-9dcd-93d1d26331e7) | Santa Barbara, CA | $32.50/hour | 2027-01-01 |  |
+| Planned Parenthood of the Pacific Southwest | [Medical Assistant (Flex) - Moreno Valley, CA](https://jobs.lever.co/planned/aca32aba-3a09-46cf-80ba-39e0d1ec219d) | Moreno Valley, CA | $23 to $23.75/hour | 2027-01-01 |  |
+| Surgery Partners | [Registered Nurse - Full Time - PreOp/PACU](https://job-boards.greenhouse.io/surgerypartners/jobs/4573393009) | Durham, North Carolina, United States |  | 2027-01-01 |  |
+| Swish Dental | [Dental Assistant](https://ats.rippling.com/swish-dental-test/jobs/6d51bb8f-e9d8-49d6-a749-b4534b32b1c5) | Austin, TX |  | 2027-01-01 |  |
+| Symetria Recovery | [Counselor](https://symetria-recovery.breezy.hr/p/eb9c4985dc45-counselor) | Frisco, TX | $24 to $29/hour | 2027-01-01 |  |
+| Terrestris Global Solutions | [Dispensing Optician](https://terrestris-global-solutions.breezy.hr/p/56a957c01c6601-dispensing-optician) | Lewiston, ME |  | 2027-01-01 | US citizens/persons only |
+| Terrestris Global Solutions | [Dispensing Optician](https://terrestris-global-solutions.breezy.hr/p/20ba81c2a49901-dispensing-optician) | Portland, ME |  | 2027-01-01 | US citizens/persons only |
+| Terrestris Global Solutions | [Dispensing Optician](https://terrestris-global-solutions.breezy.hr/p/6e008c3474aa01-dispensing-optician) | Augusta, ME |  | 2027-01-01 | US citizens/persons only |
+| Terrestris Global Solutions | [Dispensing Optician](https://terrestris-global-solutions.breezy.hr/p/7cfee2cf812601-dispensing-optician) | Bangor, ME |  | 2027-01-01 | US citizens/persons only |
+| Texas Children's Hospital | [Phlebotomy Patient Care Technician I](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429911) | Houston, TX, United States |  | 2027-01-01 | FY2026 H-1B LCAs (15) |
+| Texas Health Resources | [RN Registered Nurse Neonatal ICU NICU Part-time nights](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013086&lang=en) | Fort Worth |  | 2027-01-01 | FY2026 H-1B LCAs (6) |
+| Texas Health Resources | [CT Technologist](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013311&lang=en) | Fort Worth |  | 2027-01-01 | FY2026 H-1B LCAs (6) |
+| US Physical Therapy | [Industrial Injury Prevention - Exercise Science / EMT / Kinesiologist / Athletic Trainer / Licensed Massage Th](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017680806-industrial-injury-prevention-exercise-science-emt-kinesiologist-athletic-trainer-licensed-massage-therapist-part-time-) | Juneau, Alaska, us | $33 to $45/hour | 2027-01-01 |  |
+| UT Southwestern | [RN Cardiac Step Down - 5k Bonus Nights](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=260000P5&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2027-01-01 |  |
+| Veterinary Emergency Group (VEG) | [Veterinary Nursing Manager - Columbia, MD](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6310232004?gh_jid=6310232004) | Elkridge, Maryland, United States | $80,000 to $101,500 | 2027-01-01 |  |
+| Veterinary Practice Partners | [Veterinary Receptionist](https://boards.greenhouse.io/veterinarypracticepartners/jobs/9004439002?gh_jid=9004439002) | Cottage Grove, MN | $18 to $22/hour | 2027-01-01 |  |
+| Veterinary Practice Partners | [Veterinary Receptionist](https://boards.greenhouse.io/veterinarypracticepartners/jobs/9004401002?gh_jid=9004401002) | Orland, ME | $15.50 to $20/hour | 2027-01-01 |  |
+| Veterinary Practice Partners | [Veterinary Receptionist](https://boards.greenhouse.io/veterinarypracticepartners/jobs/9004413002?gh_jid=9004413002) | Brooklyn, NY | $24 to $30/hour | 2027-01-01 |  |
+| Veterinary Practice Partners | [Veterinary Receptionist](https://boards.greenhouse.io/veterinarypracticepartners/jobs/9004422002?gh_jid=9004422002) | East Meadow, NY | $22 to $24/hour | 2027-01-01 |  |
+| VitalCaring Group | [Hospice Nurse Practitioner - PRN](https://job-boards.greenhouse.io/vitalcaringgroup/jobs/4572120009) | Tucson, Arizona, United States |  | 2027-01-01 |  |
+| VitalCaring Group | [RN, Registered Nurse Hospice](https://job-boards.greenhouse.io/vitalcaringgroup/jobs/4573027009) | Mobile, Alabama, United States |  | 2027-01-01 |  |
+| VitalCaring Group | [RN, Registered Nurse Hospice - PRN](https://job-boards.greenhouse.io/vitalcaringgroup/jobs/4568067009) | Lafayette,Louisiana, United States |  | 2027-01-01 |  |
+| VitalCaring Group | [RN, Registered Nurse Hospice - PRN](https://job-boards.greenhouse.io/vitalcaringgroup/jobs/4571354009) | Longview, Texas, United States |  | 2027-01-01 |  |
+| Western Veterinary Partners | [Veterinary Receptionist / Client Service Representative](https://job-boards.greenhouse.io/westernveterinarypartnersllc/jobs/4573453009) | Terrell, TX | $15 to $18/hour | 2027-01-01 |  |
+| AdvisaCare | [3rd Shift Caregiver or Home Health Aide](https://apply.workable.com/j/238E799BD5) | Dorr, Michigan, United States |  | 2027-01-01 |  |
+| AdvisaCare | [Hospice Registered Nurse](https://apply.workable.com/j/88E599BBE5) | Lansing, Michigan, United States |  | 2027-01-01 |  |
+| AdvisaCare | [LPN Care Manager](https://apply.workable.com/j/1B4ACC9AE5) | East Lansing, Michigan, United States |  | 2027-01-01 |  |
+| AdvisaCare | [Part Time Home Health Respiratory Therapist](https://apply.workable.com/j/21FB30380A) | Muskegon, Michigan, United States |  | 2027-01-01 |  |
+| AdvisaCare | [Triage Licensed Practical Nurse or Registered Nurse](https://apply.workable.com/j/FAB266F094) | East Lansing, Michigan, United States |  | 2027-01-01 |  |
+| Children's Health (Dallas) | [Equipment Technician I - Medical Equipment](https://jobsearch.childrens.com/us/en/job/33676) | Dallas, TX, US |  | 2027-01-01 |  |
+| Habitat Health | [Float Enrollment RN](https://job-boards.greenhouse.io/habitathealth/jobs/5522037008) | California | $59 to $63/hour | 2027-01-01 |  |
+| Loma Linda University Health | [Clinical Nurse B-Inpatient*~Med Tele/Onc](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/14694) | Murrieta, CA, United States |  | 2027-01-01 |  |
+| Texas Children's Hospital | [Patient Care Assistant - PACU](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429959) | Houston, TX, United States |  | 2027-01-01 | FY2026 H-1B LCAs (15) |
+| Texas Health Resources | [Patient Care Tech, PCT, FT, Nights, Float Pool](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013702&lang=en) | Denton |  | 2027-01-01 | FY2026 H-1B LCAs (6) |
+| Texas Health Resources | [Patient Care Tech, PCT, FT, Nights, Medical](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013898&lang=en) | Denton |  | 2027-01-01 | FY2026 H-1B LCAs (6) |
+| Veterinary Emergency Group (VEG) | [Emergency Veterinarian - San Jose, CA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6307097004?gh_jid=6307097004) | San Jose, California, United States | $140,000 to $350,000 | 2027-01-01 |  |
+| One Medical | [Medical Receptionist (Farragut Square)](http://www.onemedical.com/careers/all-departments/8510110?gh_jid=8510110) | Washington, DC | $21.50/hour | 2027-01-01 |  |
+| One Medical | [Medical Receptionist (Metro Center)](http://www.onemedical.com/careers/all-departments/8510109?gh_jid=8510109) | Washington, DC | $21.50/hour | 2027-01-01 |  |
+| Planned Parenthood of the Pacific Southwest | [Medical Assistant (Flex) - San Diego, CA](https://jobs.lever.co/planned/285b5077-a720-4e84-90b5-d946d78bbf93) | San Diego, CA | $23 to $23.75/hour | 2027-01-01 |  |
+| LifeStance Health | [Psychiatric Nurse Practitioner (PMHNP)](https://jobs.lever.co/lifestance/004c08ba-b404-4f85-b6f4-0069ed2fea60) | Frisco, TX (hybrid) |  | 2027-01-01 | FY2026 H-1B LCAs (1) |
+| Datavant | [Area Health Information Specialist I](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5495618008) | Rahway, NJ 07065 | $15.92 to $19.44/hour | 2027-01-01 | no visa sponsorship |
 | Ascension | [Registered Nurse Clinic Dermatology](https://jobs.ascension.org/us/en/job/47026) | Austin, TX, US |  | 2026-12-31 |  |
 | Ascension | [Medical Front Office Assistant](https://jobs.ascension.org/us/en/job/24927) | Round Rock, TX, US |  | 2026-12-31 |  |
 | Ascension | [Registered Nurse](https://jobs.ascension.org/us/en/job/45724) | Wamego, KS, US |  | 2026-12-31 |  |
@@ -213,7 +298,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CityVet DVM | [City Vet - Veterinary Technician - VT](https://job-boards.greenhouse.io/cityvetinc/jobs/4411129009) |  |  | 2026-12-31 |  |
 | CityVet DVM | [CityVet Chamblee Veterinary Technician - VT](https://job-boards.greenhouse.io/cityvetinc/jobs/4410581009) |  |  | 2026-12-31 |  |
 | CityVet DVM | [CityVet Capitol Hill Veterinary Technician](https://job-boards.greenhouse.io/cityvetinc/jobs/4405680009) |  | $22 to $25/hour | 2026-12-31 |  |
-| Mission Healthcare | [RN Case Manager / RNCM (Home Health)](https://job-boards.greenhouse.io/missionhealthcare/jobs/4405401009) | Modesto, CA | $70/hour | 2026-12-31 |  |
 | Christus Health | [Registered Nurse - LDRPN](https://careers.christushealth.org/opportunity/registered-nurse-ldrpn-375589) | Shreveport, LA, US |  | 2026-12-31 | FY2026 H-1B LCAs (40) |
 | Vail Health Hospital | [Registered Nurse Preop/PACU - PRN](https://www.vailhealth.org/careers/jobs/6098035004?gh_jid=6098035004) | Vail, Colorado, United States | $40 to $63.15/hour | 2026-12-31 |  |
 | Christus Health | [Registered Nurse - IMC MedSurgical E](https://careers.christushealth.org/opportunity/registered-nurse-imc-medsurgical-e-364512) | New Braunfels, TX, US |  | 2026-12-31 | FY2026 H-1B LCAs (40) |
@@ -257,13 +341,12 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Northwestern Memorial Healthcare | [Interventional Radiology Tech - Interventional Radiology Full-time Days Sign On Bonus Offered](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169402539-interventional-radiology-tech-interventional-radiology-full-time-days-sign-on-bonus-offered) | Chicago, IL, us |  | 2026-12-30 | FY2026 H-1B LCAs (69) |
 | Rady Children's Health San Diego | [Registered Nurse - Pediatric Emergency Department](https://jobs.rchsd.org/job/san-diego/registered-nurse-pediatric-emergency-department/1717/105225242880) | San Diego, CA |  | 2026-12-30 |  |
 | Texas Children's Hospital | [Patient Care Assistant - Flex Team](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/430096) | Austin, TX, United States |  | 2026-12-30 | FY2026 H-1B LCAs (15) |
-| Virtual Peace of Mind | [License-Eligible Therapist/Counselor (Resident in Counseling) — Student Assistance Program, K–12 wit](https://virtualpeace.bamboohr.com/careers/64) | Suffolk, Virginia, United States (Remote) | $45/hour | 2026-12-30 |  |
-| Virtual Peace of Mind | [Licensed Therapist/Counselor — Student Assistance Program, K–12 with a $1,500 Sign-On Bonus](https://virtualpeace.bamboohr.com/careers/65) | Suffolk, Virginia, United States (Remote) | $60 to $65/hour | 2026-12-30 |  |
+| Virtual Peace of Mind | [License-Eligible Counselor (Resident in Counseling), K–12](https://virtualpeace.bamboohr.com/careers/64) | Suffolk, Virginia, United States (Remote) | $45/hour | 2026-12-30 |  |
+| Virtual Peace of Mind | [Licensed Therapist/Counselor, K–12](https://virtualpeace.bamboohr.com/careers/65) | Suffolk, Virginia, United States (Remote) | $60 to $65/hour | 2026-12-30 |  |
 | Western Veterinary Partners | [Veterinary Assistant](https://job-boards.greenhouse.io/westernveterinarypartnersllc/jobs/4572313009) | Savannah, GA | $18 to $23/hour | 2026-12-30 |  |
 | Abby Care | [RN Clinical Instructor (Part-Time) $2,000 Sign-on Bonus](https://jobs.ashbyhq.com/abby-care/621eca21-7570-4e7e-bdec-3a008c463ba9) | Pittsburgh |  | 2026-12-30 |  |
 | AdvisaCare | [Home Health Certified Nursing Assistant](https://apply.workable.com/j/F53A40945B) | Tucson, Arizona, United States |  | 2026-12-30 |  |
 | AdvisaCare | [Home Health Intake Coordinator](https://apply.workable.com/j/3A5954BDA0) | Portage, United States |  | 2026-12-30 |  |
-| AdvisaCare | [LPN Care Manager](https://apply.workable.com/j/853EFF6094) | East Lansing, Michigan, United States |  | 2026-12-30 |  |
 | Alliance Animal Health | [Veterinary Assistant](https://jobs.smartrecruiters.com/AllianceAnimalHealth/744000169270389-veterinary-assistant-) | Alice, TX, us |  | 2026-12-30 |  |
 | Arizona Liver Health | [Research Phlebotomist/Data Entry (Chandler)](https://azliver.com/careers-all-open-positions/?gh_jid=5521257008) | Chandler, AZ | $18 to $25/hour | 2026-12-30 |  |
 | Ascension | [Registered Nurse Charge Labor and Delivery](https://jobs.ascension.org/us/en/job/46509) | Austin, TX, US |  | 2026-12-30 |  |
@@ -306,8 +389,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Eliot Community Human Services | [Engagement Counselor - Homeless Services](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5521117008) | Boston, Massachusetts | $48,000 to $55,000 | 2026-12-30 | FY2026 H-1B LCAs (12) |
 | Eye Care Partners | [Medical Assistant, Ophthalmology - Paid training, no weekends!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9003023002) | Henrico, VA |  | 2026-12-30 |  |
 | Eye Care Partners | [Medical Assistant, Ophthalmology - PRN](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9003005002) | Southgate, MI |  | 2026-12-30 |  |
-| Eye Care Partners | [Optometric Technician - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9002900002) | Valley Park, MO |  | 2026-12-30 |  |
 | Eye Care Partners | [Optometric Technician - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9002784002) | Sierra Vista, AZ |  | 2026-12-30 |  |
+| Eye Care Partners | [Optometric Technician - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9002900002) | Valley Park, MO |  | 2026-12-30 |  |
 | Eye Care Partners | [Patient Coordinator](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9001965002) | Millburn, NJ |  | 2026-12-30 |  |
 | Finni Health | [Registered Behavior Technician (RBT)](https://jobs.ashbyhq.com/finni-health/0993e3f2-8416-4b63-8489-0670f9b642c7) | Parker, Colorado | $28 to $32/hour | 2026-12-30 |  |
 | Great Falls Hospital | [Registered Nurse (RN) - PCU - New Grads](https://job-boards.greenhouse.io/greatfallshospital/jobs/4571943009) | Great Falls, Montana, United States |  | 2026-12-30 |  |
@@ -384,7 +467,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | VitalCaring Group | [RN, Registered Nurse Hospice - Full-Time](https://job-boards.greenhouse.io/vitalcaringgroup/jobs/4571316009) | Flowood, Mississippi, United States |  | 2026-12-30 |  |
 | Vynca | [Registered Nurse](https://jobs.ashbyhq.com/vynca/dffd615d-940c-4273-8f86-d69319750658) | Van Nuys, CA (hybrid) |  | 2026-12-30 |  |
 | Western Veterinary Partners | [Veterinary Assistant](https://job-boards.greenhouse.io/westernveterinarypartnersllc/jobs/4571554009) | San Pedro, CA | $20 to $22/hour | 2026-12-30 |  |
-| Western Veterinary Partners | [Veterinary Receptionist / Client Service Representative](https://job-boards.greenhouse.io/westernveterinarypartnersllc/jobs/4571580009) | Chino Valley, AZ | $16 to $20/hour | 2026-12-30 |  |
 | Western Veterinary Partners | [Veterinary Technician](https://job-boards.greenhouse.io/westernveterinarypartnersllc/jobs/4571575009) | Chino Valley, AZ | $16 to $23/hour | 2026-12-30 |  |
 | AdvisaCare | [Admissions Hospice Registered Nurse](https://apply.workable.com/j/ED7575B292) | Midland, Michigan, United States |  | 2026-12-30 |  |
 | AdvisaCare | [Full and Part time Hospice Registered Nurse or Licensed Practical Nurse](https://apply.workable.com/j/356D219F09) | Midland, Michigan, United States |  | 2026-12-30 |  |
@@ -441,7 +523,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Baylor Scott & White Health | [Clinical Exercise Phys1](https://jobs.bswhealth.com/us/en/job/26023204) | Plano, Texas, United States |  | 2026-12-29 | FY2026 H-1B LCAs (13) |
 | Baylor Scott & White Health | [Patient Services Specialist I - Pediatric Referral Management (McLane Children's)](https://jobs.bswhealth.com/us/en/job/26019679) | Temple, Texas, United States |  | 2026-12-29 | FY2026 H-1B LCAs (13) |
 | Baylor Scott & White Health | [Patient Services Specialist 1 - General Pediatrics](https://jobs.bswhealth.com/us/en/job/26022708) | Killeen, Texas, United States |  | 2026-12-29 | FY2026 H-1B LCAs (13) |
-| EnableComp | [Experienced Medicaid Medical Biller - REMOTE](https://jobs.lever.co/enablecomp/e16778e8-3f08-4d0a-b5f9-cccecd6cf1be) | Franklin, TN (remote) |  | 2026-12-29 |  |
 | Excel Prep | [RBT- Experienced](https://excelprep.bamboohr.com/careers/155) | Bloomington, Illinois, United States | $23/hour | 2026-12-29 |  |
 | Shriners Children's | [Patient Services Representative](https://shrinerschildrens.wd12.myworkdayjobs.com/Shriners/job/Medford-Oregon/Patient-Services-Representative_JR103097) | Medford, Oregon |  | 2026-12-29 |  |
 | Unitek Learning | [NCLEX Success Specialist - travel required](https://jobs.smartrecruiters.com/UnitekLearning/744000169184309-nclex-success-specialist-travel-required) | Ontario, CA, us |  | 2026-12-29 |  |
@@ -589,10 +670,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Veterinary Emergency Group (VEG) | [Emergency Veterinarian - Seattle, WA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6306729004?gh_jid=6306729004) | Seattle, Washington, United States |  | 2026-12-29 |  |
 | Veterinary Emergency Group (VEG) | [Emergency Veterinary Nursing Trainer - Pittsburgh, PA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6306109004?gh_jid=6306109004) | Pittsburgh, Pennsylvania, United States |  | 2026-12-29 |  |
 | Veterinary Practice Partners | [Veterinary Assistant](https://boards.greenhouse.io/veterinarypracticepartners/jobs/9000661002?gh_jid=9000661002) | Brooklyn, NY | $21 to $29/hour | 2026-12-29 |  |
-| Veterinary Practice Partners | [Veterinary Assistant](https://boards.greenhouse.io/veterinarypracticepartners/jobs/9000665002?gh_jid=9000665002) | Wildwood, MO | $20 to $24/hour | 2026-12-29 |  |
 | Veterinary Practice Partners | [Veterinary Assistant](https://boards.greenhouse.io/veterinarypracticepartners/jobs/9000708002?gh_jid=9000708002) | Roseville, CA | $20 to $24/hour | 2026-12-29 |  |
-| Veterinary Practice Partners | [Veterinary Receptionist](https://boards.greenhouse.io/veterinarypracticepartners/jobs/9001027002?gh_jid=9001027002) | Hiram, GA | $17/hour | 2026-12-29 |  |
+| Veterinary Practice Partners | [Veterinary Assistant](https://boards.greenhouse.io/veterinarypracticepartners/jobs/9000665002?gh_jid=9000665002) | Wildwood, MO | $20 to $24/hour | 2026-12-29 |  |
 | Veterinary Practice Partners | [Veterinary Receptionist](https://boards.greenhouse.io/veterinarypracticepartners/jobs/9000654002?gh_jid=9000654002) | Leesburg, VA | $17 to $24/hour | 2026-12-29 |  |
+| Veterinary Practice Partners | [Veterinary Receptionist](https://boards.greenhouse.io/veterinarypracticepartners/jobs/9001027002?gh_jid=9001027002) | Hiram, GA | $17/hour | 2026-12-29 |  |
 | Veterinary Practice Partners | [Veterinary Technician](https://boards.greenhouse.io/veterinarypracticepartners/jobs/9000652002?gh_jid=9000652002) | Pompano Beach, FL | $19 to $22/hour | 2026-12-29 |  |
 | Veterinary Practice Partners | [Veterinary Technician](https://boards.greenhouse.io/veterinarypracticepartners/jobs/9000663002?gh_jid=9000663002) | Brooklyn, NY | $30 to $35/hour | 2026-12-29 |  |
 | West Cancer Center | [Oncology Nurse Navigator/Rounding RN - Full Time - Memphis, TN](https://job-boards.greenhouse.io/westcancercenter/jobs/9001029002) | Memphis, TN |  | 2026-12-29 |  |
@@ -675,84 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Ascension | [Certified Medical Assistant OBGyn](https://jobs.ascension.org/us/en/job/1316158) | Austin, TX, US |  | 2026-12-28 |  |
 | Ascension | [Medical Front Office Assistant](https://jobs.ascension.org/us/en/job/37489) | Austin, TX, US |  | 2026-12-28 |  |
 | Ascension | [Medical Front Office Assistant](https://jobs.ascension.org/us/en/job/37746) | Austin, TX, US |  | 2026-12-28 |  |
-| Ascension | [New Grad Registered Nurse Residency Neurology](https://jobs.ascension.org/us/en/job/45719) · Winter 2027 | Austin, TX, US |  | 2026-12-28 |  |
-| Ascension | [New Grad Registered Nurse Residency Orthopedics](https://jobs.ascension.org/us/en/job/45715) · Winter 2027 | Austin, TX, US |  | 2026-12-28 |  |
-| Ascension | [Registered Nurse Med Surg](https://jobs.ascension.org/us/en/job/45253) | Round Rock, TX, US |  | 2026-12-28 |  |
-| Ascension | [Patient Care Technician ICU](https://jobs.ascension.org/us/en/job/43768) | Round Rock, TX, US |  | 2026-12-28 |  |
-| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/37135) | Kyle, TX, US |  | 2026-12-28 |  |
-| Ascension | [Licensed Practical Nurse Med Surg](https://jobs.ascension.org/us/en/job/43877) | Waco, TX, US |  | 2026-12-28 |  |
-| Ascension | [New Grad Registered Nurse Residency Oncology](https://jobs.ascension.org/us/en/job/44722) · Winter 2027 | Waco, TX, US |  | 2026-12-28 |  |
-| Ascension | [Certified Medical Assistant General Surgery](https://jobs.ascension.org/us/en/job/43281) | Tulsa, OK, US |  | 2026-12-28 |  |
-| Ascension | [Certified Medical Assistant OBGYN](https://jobs.ascension.org/us/en/job/44248) | Tulsa, OK, US |  | 2026-12-28 |  |
-| Ascension | [LPN Primary Care Clinic](https://jobs.ascension.org/us/en/job/43279) | Tulsa, OK, US |  | 2026-12-28 |  |
-| Ascension | [Certified Medical Assistant Primary Care](https://jobs.ascension.org/us/en/job/41861) | Owasso, OK, US |  | 2026-12-28 |  |
-| Ascension | [Certified Medical Assistant Primary Care](https://jobs.ascension.org/us/en/job/41324) | Skiatook, OK, US |  | 2026-12-28 |  |
-| Ascension | [Certified Medical Assistant](https://jobs.ascension.org/us/en/job/40615) | Bartlesville, OK, US |  | 2026-12-28 |  |
-| Ascension | [Assistant Medical](https://jobs.ascension.org/us/en/job/44754) | Wichita, KS, US |  | 2026-12-28 |  |
-| Ascension | [Patient Care Tech Stepdown](https://jobs.ascension.org/us/en/job/42646) | Panama City, FL, US |  | 2026-12-28 |  |
-| Ascension | [Certified Sterile Processing Tech](https://jobs.ascension.org/us/en/job/44959) | Nashville, TN, US |  | 2026-12-28 |  |
-| Ascension | [Certified Medical Assistant Short Term Option](https://jobs.ascension.org/us/en/job/45862) | NASHVILLE, TN, US | $32/hour | 2026-12-28 |  |
-| Ascension | [Certified Medical Assistant](https://jobs.ascension.org/us/en/job/45781) | Evansville, IN, US |  | 2026-12-28 |  |
-| Ascension | [Patient Transporter](https://jobs.ascension.org/us/en/job/24056) | Evansville, IN, US |  | 2026-12-28 |  |
-| Ascension | [Patient Transport Dispatcher](https://jobs.ascension.org/us/en/job/44359) | Indianapolis, IN, US |  | 2026-12-28 |  |
-| Ascension | [Certified Medical Assistant Primary Care](https://jobs.ascension.org/us/en/job/45904) | Middleburg, FL, US |  | 2026-12-28 |  |
-| Ascension | [Certified Medical Assistant Cardiology](https://jobs.ascension.org/us/en/job/45658) | Jacksonville, FL, US |  | 2026-12-28 |  |
-| Ascension | [Patient Scheduler Coordinator Cardiology](https://jobs.ascension.org/us/en/job/45902) | Jacksonville, FL, US |  | 2026-12-28 |  |
-| Ascension | [Certified Sterile Processing Tech](https://jobs.ascension.org/us/en/job/1316567) | Elk Grove Village, IL, US |  | 2026-12-28 |  |
-| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/37724) | Racine, WI, US |  | 2026-12-28 |  |
-| Ascension | [Medical Assistant Primary Care](https://jobs.ascension.org/us/en/job/45948) | Racine, WI, US |  | 2026-12-28 |  |
-| Ascension | [Clinic LPN LVN Primary Care](https://jobs.ascension.org/us/en/job/45944) | Racine, WI, US |  | 2026-12-28 |  |
-| Ascension | [Medical Assistant Heart and Vascular](https://jobs.ascension.org/us/en/job/45583) | Wauwatosa, WI, US |  | 2026-12-28 |  |
-| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/30193) | Milwaukee, WI, US |  | 2026-12-28 |  |
-| Ascension | [Registered Nurse Charge GI](https://jobs.ascension.org/us/en/job/44841) | Glendale, WI, US |  | 2026-12-28 |  |
-| Ascension | [Patient Care Tech PCU](https://jobs.ascension.org/us/en/job/44353) | Baltimore, MD, US | $19.68 to $24.32/hour | 2026-12-28 |  |
-| Ascension | [Patient Attendant ED](https://jobs.ascension.org/us/en/job/39191) | Baltimore, MD, US | $19.56 to $22.95/hour | 2026-12-28 |  |
-| Ascension | [Patient Care Tech Med Surg Obs](https://jobs.ascension.org/us/en/job/44349) | Baltimore, MD, US | $19.68 to $24.32/hour | 2026-12-28 |  |
-| Humana | [Medical Assistant](https://careers.humana.com/us/en/job/R-439905) | Brownsville, Texas, United States of America | $43,000 to $56,200 | 2026-12-28 |  |
-| Humana | [Home Health Office Coordinator](https://careers.humana.com/us/en/job/R-440873) | Beckley, West Virginia, United States of America | $36,000 to $47,100 | 2026-12-28 |  |
-| Humana | [Home Health PTA](https://careers.humana.com/us/en/job/R-440234) | Doral, Florida, United States of America | $64,000 to $87,500 | 2026-12-28 |  |
-| Memorial Hermann | [Nutrition and Dietetics Technician Registered (NDTR)](https://jobs.memorialhermann.org/us/en/job/100190792) | Houston, Texas, United States of America |  | 2026-12-28 |  |
-| Ascension | [Pharmacy Technician](https://jobs.ascension.org/us/en/job/45587) | Murfreesboro, TN, US |  | 2026-12-28 |  |
-| Ascension | [Home Health Aide](https://jobs.ascension.org/us/en/job/44356) | Chattanooga, TN, US |  | 2026-12-28 |  |
-| Ascension | [LPN Clinic](https://jobs.ascension.org/us/en/job/45433) | Indianapolis, IN, US |  | 2026-12-28 |  |
-| Ascension | [Patient Care Tech Labor and Delivery](https://jobs.ascension.org/us/en/job/45332) | Carmel, IN, US |  | 2026-12-28 |  |
-| Ascension | [Surgical Scheduler](https://jobs.ascension.org/us/en/job/45610) | Elk Grove Village, IL, US |  | 2026-12-28 |  |
-| Ascension | [LPN LVN](https://jobs.ascension.org/us/en/job/45065) | Racine, WI, US |  | 2026-12-28 |  |
-| Ascension | [Patient Care Technician Surgical Stepdown](https://jobs.ascension.org/us/en/job/43497) | Brookfield, WI, US |  | 2026-12-28 |  |
-| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/44739) | Brookfield, WI, US |  | 2026-12-28 |  |
-| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/44816) | Milwaukee, WI, US |  | 2026-12-28 |  |
-| Ascension | [Licensed Practical Nurse Long Term Care](https://jobs.ascension.org/us/en/job/43407) | Milwaukee, WI, US |  | 2026-12-28 |  |
-| Ascension | [Patient Care Technician MedSurg](https://jobs.ascension.org/us/en/job/44811) | Milwaukee, WI, US |  | 2026-12-28 |  |
-| Ascension | [LPN MedSurg Oncology](https://jobs.ascension.org/us/en/job/44804) | Milwaukee, WI, US |  | 2026-12-28 |  |
-| Ascension | [Licensed Practical Nurse Long Term Care](https://jobs.ascension.org/us/en/job/34185) | Milwaukee, WI, US |  | 2026-12-28 |  |
-| Ascension | [Cardiology Medical Coder Certified](https://jobs.ascension.org/us/en/job/45224) | Glendale, WI, US |  | 2026-12-28 |  |
-| Ascension | [Patient Care Tech ICU](https://jobs.ascension.org/us/en/job/44641) | Mequon, WI, US |  | 2026-12-28 |  |
-| Ascension | [Patient Care Tech ICU](https://jobs.ascension.org/us/en/job/44656) | Mequon, WI, US |  | 2026-12-28 |  |
-| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/38008) | Oshkosh, WI, US |  | 2026-12-28 |  |
-| Humana | [Bilingual Call Center Specialist](https://careers.humana.com/us/en/job/R-439084) | Jacksonville, Florida, United States of America | $53,700 to $72,600 | 2026-12-28 |  |
-| Ascension | [Licensed Practical Nurse General Surgery Clinic](https://jobs.ascension.org/us/en/job/34411) | Tulsa, OK, US |  | 2026-12-28 |  |
-| Ascension | [Certified Medical Assistant](https://jobs.ascension.org/us/en/job/45204) | Nashville, TN, US |  | 2026-12-28 |  |
-| Ascension | [Certified Medical Assistant Float](https://jobs.ascension.org/us/en/job/44627) | Nashville, TN, US |  | 2026-12-28 |  |
-| Ascension | [Certified Medical Assistant Cardiac Post Transplant](https://jobs.ascension.org/us/en/job/45197) | Nashville, TN, US |  | 2026-12-28 |  |
-| Ascension | [Certified Medical Assistant Neurosurgery treach](https://jobs.ascension.org/us/en/job/44594) | Nashville, TN, US |  | 2026-12-28 |  |
-| Ascension | [Certified Medical Assistant Float](https://jobs.ascension.org/us/en/job/44564) | McMinnville, TN, US |  | 2026-12-28 |  |
-| Ascension | [Certified Pharmacy Technician](https://jobs.ascension.org/us/en/job/44988) | Nashville, TN, US |  | 2026-12-28 |  |
-| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/44964) | Nashville, TN, US |  | 2026-12-28 |  |
-| Ascension | [Behavioral Health Assistant](https://jobs.ascension.org/us/en/job/1320392) | Broadview, IL, US |  | 2026-12-28 |  |
-| Ascension | [Medical Assistant Primary Care](https://jobs.ascension.org/us/en/job/44327) | Racine, WI, US |  | 2026-12-28 |  |
-| Ascension | [Patient Care Technician](https://jobs.ascension.org/us/en/job/44665) | Brookfield, WI, US |  | 2026-12-28 |  |
-| Ascension | [LPN Long Term Care](https://jobs.ascension.org/us/en/job/44664) | Brookfield, WI, US |  | 2026-12-28 |  |
-| Ascension | [Surgical Scheduler Surgery General](https://jobs.ascension.org/us/en/job/44992) | Baltimore, MD, US |  | 2026-12-28 |  |
-| Ascension | [Registered Nurse Med Surg](https://jobs.ascension.org/us/en/job/15999) | Austin, TX, US |  | 2026-12-28 |  |
-| Ascension | [Licensed Vocational Nurse Urgent Care Westlake](https://jobs.ascension.org/us/en/job/44649) | West Lake Hills, TX, US |  | 2026-12-28 |  |
-| Ascension | [Licensed Vocational Nurse Urgent Care Westlake](https://jobs.ascension.org/us/en/job/44651) | West Lake Hills, TX, US |  | 2026-12-28 |  |
-| Ascension | [Certified Medical Assistant Orthopedics](https://jobs.ascension.org/us/en/job/43355) | Georgetown, TX, US |  | 2026-12-28 |  |
-| Ascension | [Registered Nurse Clinic Rural Health Center Smithville](https://jobs.ascension.org/us/en/job/45101) | Smithville, TX, US |  | 2026-12-28 |  |
-| Ascension | [Medical Assistant Cardiology](https://jobs.ascension.org/us/en/job/44100) | Pensacola, FL, US |  | 2026-12-28 |  |
-| Ascension | [Patient Care Technician Cardiac](https://jobs.ascension.org/us/en/job/44973) | Nashville, TN, US |  | 2026-12-28 |  |
-| Ascension | [Patient Care Technician Cardiac](https://jobs.ascension.org/us/en/job/44975) | Nashville, TN, US |  | 2026-12-28 |  |
-| Ascension | [Patient Care Tech Multispecialty Med Surg Observation](https://jobs.ascension.org/us/en/job/45014) | Indianapolis, IN, US |  | 2026-12-28 |  |
-| Ascension | [Certified Nursing Assistant Homecare](https://jobs.ascension.org/us/en/job/41444) | Indianapolis, IN, US |  | 2026-12-28 |  |
-| Ascension | [Patient Care Tech Multispecialty Med Surg Observation](https://jobs.ascension.org/us/en/job/45013) | Indianapolis, IN, US |  | 2026-12-28 |  |
-| Ascension | [Medical Assistant Primary Care](https://jobs.ascension.org/us/en/job/42701) | Jacksonville, FL, US |  | 2026-12-28 |  |
-| Ascension | [Medical Assistant Urgent Care](https://jobs.ascension.org/us/en/job/43798) | Jacksonville, FL, US |  | 2026-12-28 |  |

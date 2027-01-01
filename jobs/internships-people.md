@@ -1,11 +1,13 @@
 # Internships and co-ops: HR, legal and policy
 
-431 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
+421 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Prometheus Real Estate Group | [Prometheus Summer Internship - Promethean Services (HR) and Learning & Development](https://job-boards.greenhouse.io/prometheusrealestategroup/jobs/8247867003) · Summer | San Mateo, California, United States | $26.25/hour | 2027-01-01 |  |
+| BMO | [Legal and Regulatory Compliance Intern, Summer 2027 (Co-op/Internship) - 10 Weeks](https://jobs.bmo.com/us/en/job/R260035192) · Summer 2027 | Chicago, Illinois, United States of America | $43,000 to $75,000 | 2027-01-01 |  |
 | Dalio Family Office | [Legal Intern - Summer 2027](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307859004) · Summer 2027 | Westport, CT (hybrid) | $20 to $30/hour | 2026-12-31 | no visa sponsorship |
 | DFO Referrals | [Legal Intern - Summer 2027](https://job-boards.greenhouse.io/dforeferrals/jobs/6307861004) · Summer 2027 | Westport, CT (hybrid) | $20 to $30/hour | 2026-12-31 | no visa sponsorship |
 | Northwestern Memorial Healthcare | [Human Resources Undergraduate Intern Program - Summer 2027](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169422359-human-resources-undergraduate-intern-program-summer-2027) · Summer 2027 | Chicago, IL, us |  | 2026-12-31 | FY2026 H-1B LCAs (69) |
@@ -30,10 +32,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Wr | [Policy and Advocacy Intern – Washington, D.C.](https://jobs.lever.co/wr/a591a10b-f878-4981-bf4d-663394078d0b) | Washington D.C. |  | 2026-12-22 |  |
 | Stedi | [Summer 1L Legal Intern](https://jobs.ashbyhq.com/stedi/c13ffb59-a355-470c-95de-0023a4a4ea03) · Summer 2027 | Remote in the USA |  | 2026-12-22 |  |
 | Jumpstart:HR, LLC | [Legal Intern](https://jobs.smartrecruiters.com/JumpstartHRLLC/743999713480128-legal-intern) | Washington, DC, us |  | 2026-12-21 |  |
-| Renaissance Learning North America | [Government Affairs Intern](https://job-boards.greenhouse.io/renaissancelearning-nam/jobs/5508493008) | Remote - US | $20/hour | 2026-12-19 | no visa sponsorship |
 | Unanet | [Talent Development Intern](https://job-boards.greenhouse.io/unanet/jobs/8236373003) | Remote | $20/hour | 2026-12-19 |  |
 | United Talent Agency | [2027 Summer Technology Internship](https://jobs.ashbyhq.com/united-talent-agency/60a5daf6-c89e-4c52-9041-4ab3ba3310fc) · Summer 2027 | Los Angeles Office | $25/hour | 2026-12-19 | FY2026 H-1B LCAs (6) |
-| WM (Waste Management) | [CDL Apprentice POL Driver Benefits Day1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357069) | Phoenix, AZ, United States | $22.50/hour | 2026-12-19 |  |
 | Keeley Construction | [Spring 2027 Talent Acquisition Co-Op (Full-Time)](https://job-boards.greenhouse.io/keeleyconstruction/jobs/4749988005) · Spring 2027 | St. Louis, Missouri, United States |  | 2026-12-19 | FY2026 H-1B LCAs (1) |
 | Goldman Sachs | [2027 / Americas / Returnship Program / Dallas / Compliance / Seasonal Intern](https://higher.gs.com/roles/191789) | Dallas, TX, United States |  | 2026-12-19 |  |
 | Goldman Sachs | [2027 / Americas / Returnship Program / Salt Lake City / Compliance / Seasonal Intern](https://higher.gs.com/roles/191819) | Salt Lake City, UT, United States |  | 2026-12-19 |  |
@@ -55,7 +55,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Emerson Collective | [Summer Intern, Immigration: Federal Policy](https://jobs.lever.co/emersoncollective/9f2336bb-b947-4027-a6a6-a30fe53adf27) · Summer | Washington, D.C. | $25/hour | 2026-12-16 | FY2026 H-1B LCAs (1) |
 | Emerson Collective | [Summer Intern, Policy & Government Affairs: Climate and Energy](https://jobs.lever.co/emersoncollective/8d604cbf-9a73-42b8-ad5c-d5558809d260) · Summer | Washington, D.C. | $25/hour | 2026-12-16 | FY2026 H-1B LCAs (1) |
 | Emerson Collective | [Summer Intern, Policy & Government Affairs: State and Federal Policy](https://jobs.lever.co/emersoncollective/73e59ff3-15bf-4e05-96ca-f94f3b71f347) · Summer | Washington, D.C. | $25/hour | 2026-12-16 | FY2026 H-1B LCAs (1) |
-| EP Wealth Advisors | [HR Intern](https://jobs.lever.co/epwealth/34ddfd6f-b6d0-4295-8b16-c44b1c57e163) · Summer 2027 | Torrance CA | $25/hour | 2026-12-16 |  |
 | ISO New England, Inc Student Internships | [Student Intern - Market Analysis Tool](https://job-boards.greenhouse.io/studentinternships/jobs/4456528009) | Holyoke, Massachusetts, United States |  | 2026-12-16 | no visa sponsorship |
 | ISO New England, Inc Student Internships | [Student Internship - Market Analysis Engineer](https://job-boards.greenhouse.io/studentinternships/jobs/4455620009) | Holyoke, Massachusetts, United States |  | 2026-12-16 | no visa sponsorship |
 | NextGen Federal Systems | [Recruiting / Business Support Internship – Remote](https://jobs.lever.co/nextgenfed/a0b3a592-0dac-4cae-bee4-1e733bd73d55) | Morgantown, West Virginia (remote) |  | 2026-12-16 | defense-linked, US citizens/persons only |
@@ -63,7 +62,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CAMS | [Human Resources Intern](https://jobs.lever.co/camstex/20d232eb-986a-449c-aff4-e50086aed060) | Houston, Texas |  | 2026-12-16 |  |
 | Astera Labs Early Career - North America 2027 | [Talent Management Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732415005) | San Jose, CA | $35 to $55/hour | 2026-12-16 |  |
 | Nypl | [Legal Summer Intern](https://nypl.pinpointhq.com/en/postings/fe39924c-2246-4c8c-864d-7df635d4d8a8) · Summer | New York, New York |  | 2026-12-16 |  |
-| Emerson (NI) | [Human Resources Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013589) · Summer 2027 | Round Rock, TX, United States |  | 2026-12-15 | no visa sponsorship |
 | GoFundMe | [Product Design Intern (2027)](https://job-boards.greenhouse.io/gofundme/jobs/8380503) | San Francisco, CA (hybrid) | $35 to $50/hour | 2026-12-15 |  |
 | Navy Federal Credit Union | [Intern - Year Round (HR Data Risk Governance)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/35253) | Vienna, VA, United States |  | 2026-12-15 | FY2026 H-1B LCAs (120) |
 | NYISO Internship Program | [Intern - Regulatory Affairs](https://job-boards.greenhouse.io/nyisointernships/jobs/5325994007) | Rensselaer, New York, United States | $22 to $33/hour | 2026-12-15 |  |
@@ -86,7 +84,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SAX Advisory Group | [Human Resources Intern](https://job-boards.greenhouse.io/saxllp/jobs/4539468009) | New York, New York, United States | $20 to $26/hour | 2026-12-08 | FY2026 H-1B LCAs (1), no visa sponsorship |
 | Columbia Legal Services | [2027 Summer Legal Intern](https://columbialegal.bamboohr.com/careers/55) · Summer 2027 | Yakima, Washington, United States | $30/hour | 2026-12-07 |  |
 | EarthRights International | [U.S. Summer Legal Internship](https://earthrightsinternational.bamboohr.com/careers/66) · Summer 2027 | Washington, District of Columbia, United States (Remote) |  | 2026-12-07 |  |
-| Golden Hippo | [Legal Intern, Contracts - Spring 2027](https://www.golden-careers.com/jobs/4761087005?gh_jid=4761087005) · Spring 2027 | Remote | $18 to $20/hour | 2026-12-06 |  |
 | SLB | [DCN HR Intern](https://careers.slb.com/jobdescription.aspx?id=EF23125-en_US%201) · Summer 2027 | Houston, United States |  | 2026-12-05 |  |
 | Tactile Medical | [Human Resources Business Partner Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4532981009) · Summer 2027 | Minneapolis, Minnesota (hybrid) | $24/hour | 2026-12-05 | no visa sponsorship |
 | Xometry | [Recruiting Intern](https://job-boards.greenhouse.io/xometry/jobs/5317288007) | North Bethesda, MD | $22/hour | 2026-12-05 | FY2026 H-1B LCAs (13) |
@@ -111,12 +108,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | INFICON | [Legal Intern - Summer 2027](https://jobs.smartrecruiters.com/INFICON2/744000164557470-legal-intern-summer-2027) · Summer 2027 | East Syracuse, NY, us | $20 to $34/hour | 2026-12-02 | FY2026 H-1B LCAs (1) |
 | Q2 | [2027 Summer Internship - Talent Enablement](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/XMLNAME-2027-Summer-Internship---Talent-Enablement_REQ-13045) · Summer 2027 | Austin, TX |  | 2026-12-02 | no visa sponsorship |
 | Sony Music Global | [Summer 2027 Business & Legal Affairs Internship, New York City - Onsite](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966372002) · Summer 2027 | United States, New York, New York | $20/hour | 2026-12-02 |  |
-| Robinhood | [Corporate and Commercial Legal Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840) · Summer 2027 | Washington, DC |  | 2026-12-01 |  |
-| Robinhood | [Crypto Compliance Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058) · Summer 2027 | New York, NY |  | 2026-12-01 |  |
-| Robinhood | [Crypto Legal Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792) · Summer 2027 | Washington, DC |  | 2026-12-01 |  |
-| Robinhood | [Government Affairs Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762) · Summer 2027 | Washington, DC |  | 2026-12-01 |  |
 | Robinhood | [Product Regulatory and Privacy Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091) · Summer 2027 | New York, NY; Washington, DC |  | 2026-12-01 |  |
-| The Florida Panthers | [Florida Panthers 2027 Summer Internship Program](https://job-boards.greenhouse.io/thefloridapanthers/jobs/4732838006) · Summer 2027 | Sunrise, FL 33323 | $20/hour | 2026-12-01 |  |
 | Visa | [Cryptocurrency Compliance, MBA Intern - Summer 2027](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Cryptocurrency-Compliance--MBA-Intern---Summer-2027_REF091146W) · Summer 2027 | US - Austin, TX | $47/hour | 2026-12-01 |  |
 | AEP | [HR/Talent Acquisition - Campus Intern](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/HR-Talent-Acquisition---Campus-Intern_R19835) · Summer 2027 | Columbus, OH | $22 to $26/hour | 2026-12-01 | excludes CPT / OPT, no visa sponsorship |
 | Federal Reserve System | [Summer Intern: People & Culture (HR)](https://rb.wd5.myworkdayjobs.com/FRS/job/Boston-MA/Summer-Intern--People---Culture-Intern_R-0000034145-1) · Summer | Boston, MA | $18 to $36/hour | 2026-12-01 |  |
@@ -314,7 +306,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Think Academy US | [Recruiting Intern](https://job-boards.greenhouse.io/thinkacademyus/jobs/7997492003) | Remote | $24 to $28/hour | 2026-11-04 |  |
 | CEO Lawyer | [Legal Interns Summer 2027](https://ats.rippling.com/ceo-lawyer/jobs/45a4d13f-6e12-4d5c-a457-ac8aa774aecb) · Summer 2027 | WI |  | 2026-11-04 |  |
 | Veeam Software | [Policy Engineering Intern- Summer 2027](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955482101) · Summer 2027 | San Jose, CA, USA | $40 to $50/hour | 2026-11-04 | FY2026 H-1B LCAs (6) |
-| Xcimer Energy | [Summer 2027 Internship - Physics](https://jobs.lever.co/xcimer/27e40b7a-0008-42e6-b43f-200d727f9b49) · Summer 2027 | Denver, CO |  | 2026-11-04 | US citizens/persons only |
 | Langan Engineering & Environmental Services | [Intern/Co-op – Environmental Permitting & Compliance (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393453009) · Summer 2027 | Houston, TX |  | 2026-11-04 |  |
 | Sierra Club | [Legal Intern](https://jobs.lever.co/sierraclub/1d928d1f-09d1-4a8e-85d3-7fe711636186) | Oakland, CA |  | 2026-11-04 |  |
 | IDMe University | [Summer Intern 2027 - General Program](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986697003) · Summer | Mountain View, CA |  | 2026-11-04 |  |
@@ -392,7 +383,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Danaher | [IT Governance, Risk & Compliance Intern](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Coralville-Iowa-United-States/IT-Governance--Risk---Compliance-Intern_R1316774) | Coralville, Iowa, United States | $30/hour | 2026-10-20 | FY2026 H-1B LCAs (1) |
 | Rocket Lab | [Export Compliance Intern Spring 2027](https://job-boards.greenhouse.io/rocketlab/jobs/8013534003) · Spring 2027 | Long Beach, CA | $25/hour | 2026-10-20 | US citizens/persons only |
 | Databricks | [Product Design Intern (2027 Start)](https://databricks.com/company/careers/open-positions/job?gh_jid=8787352002) · Spring 2028 | San Francisco, California; Seattle, Washington | $34 to $42/hour | 2026-10-20 | FY2026 H-1B LCAs (623) |
-| Intuit | [Summer 2027: Technical Compliance Manager Intern](https://jobs.intuit.com/job/san-diego/summer-2027-technical-compliance-manager-intern/27595/101632992496) · Summer 2027 | San Diego, California | $39 to $70/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
 | Quanta Services | [Quanta Services Internship(s) - All Degrees / Summer 2027](https://careers-quanta.icims.com/jobs/19003/quanta-services-internship%28s%29---all-degrees-%7c-summer-2027/job) · Summer 2027 | Houston, TX |  | 2026-10-20 |  |
 | Muon Space | [Legal Intern (Summer 2027)](https://job-boards.greenhouse.io/muonspace/jobs/5253395007) · Summer 2027 | Remote | $50/hour | 2026-10-20 | US citizens/persons only |
 | Garmin | [International Trade Compliance Intern](https://careers.garmin.com/careers-home/jobs/19975) | Olathe, Kansas |  | 2026-10-20 |  |

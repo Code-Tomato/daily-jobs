@@ -1,6 +1,6 @@
 # New grad and entry level: Product, program and project management
 
-245 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
+242 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -30,7 +30,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | FieldPulse | [Associate Product Manager](https://ats.rippling.com/fieldpulse/jobs/98527465-4bad-4609-834a-925c32847c42) | Dallas, TX |  | 2026-12-18 |  |
 | FieldPulse | [Product Manager](https://ats.rippling.com/fieldpulse/jobs/f69960ac-08a7-4cd8-88cf-2131aeb9e45f) | Dallas, TX |  | 2026-12-18 |  |
 | Jack Henry | [Technical Release Project Manager](https://careers.jackhenry.com/job/monett/technical-release-project-manager/42859/104724487456) | Monett, Missouri (remote) | $60,000 to $70,000 | 2026-12-18 |  |
-| PAR Technology | [Loyalty & Rewards Program Manager, PAR Retail](https://jobs.ashbyhq.com/PAR%20Technology/522fa9fd-9bdf-4a30-9963-bed10ee1ebf9) | Remote United States |  | 2026-12-18 |  |
 | Anduril Industries | [2027 New Grad Product Manager](https://boards.greenhouse.io/andurilindustries/jobs/5277788007?gh_jid=5277788007) | Costa Mesa, California, United States; Washington, District of Columbi |  | 2026-12-17 | defense-linked, US citizens/persons only |
 | SGS | [Project Manager Assistant](https://jobs.smartrecruiters.com/SGS/744000167520209-project-manager-assistant) | City of Industry, CA, us | $20 to $25/hour | 2026-12-17 |  |
 | Trove Brands | [Product Owner](https://job-boards.greenhouse.io/trovebrands/jobs/4554729009) | Lehi, UT |  | 2026-12-17 |  |
@@ -42,7 +41,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Google | [Technical Program Manager, Data Center, Risk and Compliance, CSRM, Strategic Policy, Assurance, Risk, and Comp](https://www.google.com/about/careers/applications/jobs/results/132824583739712198) | Moncks Corner, SC, USA | $116,000 to $165,000 | 2026-12-16 | FY2026 H-1B LCAs (8,870) |
 | Cook Systems | [Digital Product Owner III](https://job-boards.greenhouse.io/cooksys/jobs/5511227008) | San Antonio, Texas |  | 2026-12-16 |  |
 | DH Pace | [Project Manager - Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5511909008) | Dallas TX |  | 2026-12-16 |  |
-| PAR Technology | [Associate Technical Program Manager, PAR Retail](https://jobs.ashbyhq.com/PAR%20Technology/72dbeb55-6630-4eb5-aa1c-3428f1ffa212) | Remote - North Carolina |  | 2026-12-16 |  |
 | WebFX | [Jr. Copy Project Manager](https://jobs.ashbyhq.com/webfx/0ad19a3d-9af8-405a-a0ab-1af9c3de1d75) | Harrisburg, PA | $50,000 to $52,500 | 2026-12-16 |  |
 | WebFX | [Jr. Digital Project Specialist](https://jobs.ashbyhq.com/webfx/fb6dc1dc-5b6a-4432-866c-53a532815ee1) | Harrisburg, PA | $50,000 to $52,500 | 2026-12-16 |  |
 | Sela AI | [Associate Product Manager](https://jobs.ashbyhq.com/sela/bed4b178-8620-4e10-90b3-ff3898072c81) | San Francisco, CA |  | 2026-12-16 |  |
@@ -93,7 +91,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | City of New York | [BOB - Associate Project Manager II](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016930046-bob-associate-project-manager-ii) | New York City, NY, us |  | 2026-11-18 |  |
 | Primoris | [Transmission Project Manager I](https://prim.wd108.myworkdayjobs.com/Primoris/job/Denton-TX/Transmission-Project-Manager-I_JR103366) | Denton, TX |  | 2026-11-18 |  |
 | TikTok | [Logistics Product Manager Graduate (Supply Chain and Logistics) - 2027 Start (MBA)](https://lifeattiktok.com/search/7704910847553931573) | Seattle, Washington, United States of America |  | 2026-11-18 | FY2026 H-1B LCAs (409) |
-| ServiceNow | [Inbound Product Manager (Masters Summer 2027)](https://jobs.smartrecruiters.com/ServiceNow/744000161885234-inbound-product-manager-masters-summer-2027-) · Summer 2027 | San Diego, CALIFORNIA, us | $33.87 to $43/hour | 2026-11-17 | FY2026 H-1B LCAs (656) |
 | HPE | [Networking MBA Product Manager Graduate](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Roseville-California/Campus-Switching-Product-Manager-Graduate_1214267-1) | Roseville, California | $108,500 to $218,500 | 2026-11-16 |  |
 | Palo Alto Networks | [Associate IT Product Manager](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Associate-IT-Product-Manager_JR-024824) | Office - USA - CA - Headquarters |  | 2026-11-15 | FY2026 H-1B LCAs (580), no visa sponsorship |
 | ICF | [Program Manager – Commercial and Industrial Energy Efficiency](https://careers.icf.com/us/en/job/R2603727) | Columbia, South Carolina, United States of America | $73,738 to $125,354 | 2026-11-13 | no visa sponsorship |
@@ -138,11 +135,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Pleasant Valley Corporation | [Associate Project Manager, Parking Lot Solutions](https://pleasant-valley-corporation.breezy.hr/p/aa9e01892321-associate-project-manager-parking-lot-solutions) | Medina, OH |  | 2026-11-04 |  |
 | AECOM | [Entry-Level Deputy Project Manager](https://jobs.smartrecruiters.com/AECOM2/744000157843708-entry-level-deputy-project-manager) | Philadelphia, PA, us |  | 2026-11-04 | no visa sponsorship |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464240008) | Olathe KS |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464242008) | Omaha NE |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
+| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464244008) | Atlanta GA |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464229008) | Nashville TN |  | 2026-11-04 |  |
 | DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464243008) | Port St. Lucie FL |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464233008) | Phoenix AZ EDS |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464242008) | Omaha NE |  | 2026-11-04 |  |
-| DH Pace | [Project Manager-Commercial Entry Door Experience is a Plus](https://job-boards.greenhouse.io/dhpace/jobs/5464244008) | Atlanta GA |  | 2026-11-04 |  |
 | Pleasant Valley Corporation | [Project Manager, Parking Lot Solutions](https://pleasant-valley-corporation.breezy.hr/p/ed5f415fafa0-project-manager-parking-lot-solutions) | Medina, OH |  | 2026-11-04 |  |
 | REI Engineers | [Project Manager- Building Enclosure](https://rei.bamboohr.com/careers/83) | Raleigh, North Carolina, United States |  | 2026-11-04 |  |
 | CodeHS, Inc. | [Associate Product Manager](https://ats.rippling.com/codehs/jobs/26051a07-467a-46e4-8ab3-da3019bc0199) | Chicago, IL | $90,000 to $110,000 | 2026-11-04 |  |

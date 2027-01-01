@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: Science and research
 
-330 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
+331 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Northwestern Memorial Healthcare | [Clinical Lab Assistant - Central Specimen Receiving, Full-Time, Evenings](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169550579-clinical-lab-assistant-central-specimen-receiving-full-time-evenings) | Chicago, IL, us |  | 2027-01-01 | FY2026 H-1B LCAs (69) |
 | Christus Health | [Medical Laboratory Technician I - Lab AdminGeneral](https://careers.christushealth.org/opportunity/medical-laboratory-technician-i-lab-admingeneral-412161) | Bossier City, LA, US |  | 2026-12-31 | FY2026 H-1B LCAs (40) |
 | Republic Services | [Lab/Facility Technician I - Second Shift](https://jobs.republicservices.com/us/en/job/R-190882) | Vernon, California, United States of America | $22.40 to $30.80/hour | 2026-12-31 | FY2026 H-1B LCAs (17) |
 | Natera | [Lab Assistant I](https://job-boards.greenhouse.io/natera/jobs/6144474004) | Austin, TX |  | 2026-12-31 | FY2026 H-1B LCAs (71) |
@@ -42,7 +43,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AbbVie | [2027 Biologics Analytical Research & Development Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017490836-2027-biologics-analytical-research-development-intern) | North Chicago, IL, us |  | 2026-12-17 | FY2026 H-1B LCAs (178) |
 | AbbVie | [Associate Scientist II, Biologics Drug Product Development](https://jobs.smartrecruiters.com/AbbVie/3743990017472646-associate-scientist-ii-biologics-drug-product-development) | South San Francisco, CA, us |  | 2026-12-16 | FY2026 H-1B LCAs (178) |
 | Lila Sciences | [Scientist I, Translational Biology](https://job-boards.greenhouse.io/lilasciences/jobs/4548721009) | Cambridge, MA USA | $108,000 to $144,000 | 2026-12-16 | FY2026 H-1B LCAs (46) |
-| Revolution Medicines | [Scientist I, Process Chemistry](https://www.revmed.com/careers-list/?gh_jid=8234616003) | Redwood City, California, United States | $119,000 to $149,000 | 2026-12-16 | FY2026 H-1B LCAs (31) |
+| Revolution Medicines | [Scientist I, Process Chemistry](https://www.revmed.com/careers-list/?gh_jid=8234616003) | Redwood City, California, United States | $132,000 to $165,000 | 2026-12-16 | FY2026 H-1B LCAs (31) |
 | Texas A&M University-Kingsville | [Pronghorn Research Technician I (Alpine, TX)](https://tamus.wd1.myworkdayjobs.com/TAMUK_External/job/Kingsville-TX/Pronghorn-Research-Technician-I--Alpine--TX-_R-099660-1) | Kingsville, TX |  | 2026-12-16 | FY2026 H-1B LCAs (6) |
 | Texas A&M University-Kingsville | [Pronghorn Research Technician I (Dalhart, TX)](https://tamus.wd1.myworkdayjobs.com/TAMUK_External/job/Kingsville-TX/Pronghorn-Research-Technician-I--Dalhart--TX-_R-099658-1) | Kingsville, TX |  | 2026-12-16 | FY2026 H-1B LCAs (6) |
 | AbbVie | [2027 Peptide Process Chemistry Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017462826-2027-peptide-process-chemistry-intern-phd-) | North Chicago, IL, us |  | 2026-12-16 | FY2026 H-1B LCAs (178) |
@@ -126,7 +127,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | City Therapeutics | [Scientist, Conjugation Chemistry](https://job-boards.greenhouse.io/citytherapeutics/jobs/5490688008) | Cambridge, MA | $117,000 to $130,000 | 2026-11-21 | FY2026 H-1B LCAs (4) |
 | Plasmidsaurus | [R&D Research Associate](https://jobs.ashbyhq.com/plasmidsaurus/e09f7f31-8ddf-416b-9a3c-926259fc300e) | San Francisco |  | 2026-11-21 | FY2026 H-1B LCAs (6) |
 | Prolific Machines | [Scientist, Protein Engineering & High-Throughput Screening](https://jobs.lever.co/prolific-machines/80db353b-0bc1-4672-b9b4-1cd6a84eb3d2) | Emeryville, California |  | 2026-11-21 | FY2026 H-1B LCAs (1) |
-| Revolution Medicines | [Safety Scientist](https://www.revmed.com/careers-list/?gh_jid=8208896003) | Redwood City, California, United States | $143,000 to $178,000 | 2026-11-21 | FY2026 H-1B LCAs (31) |
+| Revolution Medicines | [Safety Scientist](https://www.revmed.com/careers-list/?gh_jid=8208896003) | Redwood City, California, United States | $155,000 to $194,000 | 2026-11-21 | FY2026 H-1B LCAs (31) |
 | Texas A&M University | [Research Technician I](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/Houston-TX/Research-Technician-I_R-098988) | Houston, TX | $17.30/hour | 2026-11-21 | FY2026 H-1B LCAs (160) |
 | University of Chicago | [Junior Research Technician](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Junior-Research-Technician_JR35928) | Chicago, IL | $19.23 to $26.44/hour | 2026-11-21 | FY2026 H-1B LCAs (15) |
 | Analog Devices | [Biomedical Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Biomedical-Engineering-Intern_R267570) · Summer 2027 | US, MA, Wilmington | $22 to $41/hour | 2026-11-20 | FY2026 H-1B LCAs (233) |

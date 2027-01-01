@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Finance, accounting and banking
 
-441 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
+439 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -128,7 +128,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | M&T Bank | [Bilingual Universal Banker (Spanish & English) - Meriden, CT](https://mtb.wd5.myworkdayjobs.com/MTB/job/Meriden-CT/Bilingual-Universal-Banker--Spanish---English----Meriden--CT_R91825) | Meriden, CT | $20.55 to $34.25/hour | 2026-11-21 | FY2026 H-1B LCAs (52) |
 | M&T Bank | [Universal Banker - Milford, CT](https://mtb.wd5.myworkdayjobs.com/MTB/job/Milford-CT/Universal-Banker---Milford--CT_R92076) | Milford, CT | $20.55 to $34.25/hour | 2026-11-21 | FY2026 H-1B LCAs (52) |
 | The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4757511005) · Summer 2027 | Chicago, Illinois, United States | $1,850/week | 2026-11-21 | FY2026 H-1B LCAs (18) |
-| Wilshire Advisors LLC | [Internship: Investment Solutions (Summer 2027)](https://jobs.smartrecruiters.com/WilshireAdvisorsLLC/744000162833240-internship-investment-solutions-summer-2027-) · Summer 2027 | Santa Monica, CA, us |  | 2026-11-21 | FY2026 H-1B LCAs (7) |
 | M&T Bank | [Bilingual Universal Banker (English & Spanish)](https://mtb.wd5.myworkdayjobs.com/MTB/job/Peekskill-NY/Bilingual-Universal-Banker--English---Spanish-_R86752) | Peekskill, NY | $22.79 to $37.99/hour | 2026-11-20 | FY2026 H-1B LCAs (52) |
 | Elevance Health | [Actuarial Analyst I](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Actuarial-Analyst-I_JR213040) | GA-ATLANTA, 740 W PEACHTREE ST NW | $66,240 to $114,264 | 2026-11-20 | FY2026 H-1B LCAs (233) |
 | M&T Bank | [Universal Banker](https://mtb.wd5.myworkdayjobs.com/MTB/job/Lebanon-PA/Universal-Banker_R92331) | Lebanon, PA | $18.68 to $31.14/hour | 2026-11-20 | FY2026 H-1B LCAs (52) |
@@ -289,7 +288,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | M&T Bank | [Universal Banker](https://mtb.wd5.myworkdayjobs.com/MTB/job/Dallas-PA/Universal-Banker_R91805) | Dallas, PA | $18.68 to $31.14/hour | 2026-11-03 | FY2026 H-1B LCAs (52) |
 | M&T Bank | [Universal Banker - New Haven, CT](https://mtb.wd5.myworkdayjobs.com/MTB/job/New-Haven-CT/Universal-Banker---New-Haven--CT_R91334) | New Haven, CT | $20.55 to $34.25/hour | 2026-11-03 | FY2026 H-1B LCAs (52) |
 | M&T Bank | [Bilingual Universal Banker (Spanish & English) - Bristol, CT](https://mtb.wd5.myworkdayjobs.com/MTB/job/Bristol-CT/Bilingual-Universal-Banker--Spanish---English----Bristol--CT_R91627) | Bristol, CT | $20.55 to $34.25/hour | 2026-11-03 | FY2026 H-1B LCAs (52) |
-| ServiceNow | [Finance Intern - Undergrad Summer 2027](https://jobs.smartrecruiters.com/ServiceNow/744000159255618-finance-intern-undergrad-summer-2027) · Summer 2027 | Santa Clara, CALIFORNIA, us | $37.56/hour | 2026-11-03 | FY2026 H-1B LCAs (656) |
 | Morgan Stanley | [2027 Overnight Financial Services Representative / Alpharetta, GA & Sandy, UT](https://ms.wd5.myworkdayjobs.com/External/job/Alpharetta-Georgia-United-States-of-America/XMLNAME-2027-Overnight-Financial-Services-Representative---Alpharetta--GA---Sandy--UT_JR045992) | Alpharetta, Georgia, United States of America (hybrid) |  | 2026-11-02 | FY2026 H-1B LCAs (1) |
 | M&T Bank | [Universal Banker](https://mtb.wd5.myworkdayjobs.com/MTB/job/Monroe-NJ/Universal-Banker_R91446) | Monroe, NJ | $22.79 to $37.99/hour | 2026-11-02 | FY2026 H-1B LCAs (52) |
 | M&T Bank | [Universal Banker Huntington](https://mtb.wd5.myworkdayjobs.com/MTB/job/Huntington-NY/Universal-Banker-Huntington_R91725) | Huntington, NY | $22.79 to $37.99/hour | 2026-11-02 | FY2026 H-1B LCAs (52) |
@@ -412,8 +410,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Intuit | [Summer 2027: MBA Strategic Finance Intern, Consumer Group](https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-consumer-group/27595/101319962560) · Summer 2027 | Mountain View, California | $37 to $57/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |
 | Point72 | [2027 Summer Internship - Investment Services](https://boards.greenhouse.io/point72/jobs/8811167002?gh_jid=8811167002) · Summer 2027 | New York, New York, United States, Stamford, Connecticut, United State | $90,000 | 2026-10-20 | FY2026 H-1B LCAs (80) |
 | The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005) · Summer 2027 | New York, New York, United States | $1,850/week | 2026-10-20 | FY2026 H-1B LCAs (18) |
-| The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735518005) · Summer 2027 | Washington, District of Columbia, United States | $1,850/week | 2026-10-20 | FY2026 H-1B LCAs (18) |
 | The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735792005) · Summer 2027 | Washington, District of Columbia, United States | $1,850/week | 2026-10-20 | FY2026 H-1B LCAs (18) |
+| The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735518005) · Summer 2027 | Washington, District of Columbia, United States | $1,850/week | 2026-10-20 | FY2026 H-1B LCAs (18) |
 | Five Rings | [Summer 2027 - Trading Operations Engineer Intern](https://job-boards.greenhouse.io/fiveringsllc/jobs/5420708008) · Summer 2027 | New York | $300,000 | 2026-10-20 | FY2026 H-1B LCAs (8) |
 | Five Rings | [Recent Graduate - Trading Assistant (NYC)](https://job-boards.greenhouse.io/fiveringsllc/jobs/5414190008) | New York |  | 2026-10-20 | FY2026 H-1B LCAs (8) |
 | Intuit | [Summer 2027: MBA Strategic Finance Intern, GBSG](https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-gbsg/27595/101319962576) · Summer 2027 | Mountain View, California | $37 to $57/hour | 2026-10-20 | FY2026 H-1B LCAs (762) |

@@ -1,6 +1,6 @@
 # Early careers with possible visa sponsorship
 
-Internships, entry-level and new grad roles with positive sponsorship language. Confirm terms with the employer. Updated 2026-12-31: **49** open, **8** first seen in the last 7 days.
+Internships, entry-level and new grad roles with positive sponsorship language. Confirm terms with the employer. Updated 2027-01-01: **49** open, **7** first seen in the last 7 days.
 
 | Field | Open | New this week |
 |---|---:|---:|
@@ -11,7 +11,7 @@ Internships, entry-level and new grad roles with positive sponsorship language. 
 | [Science and research](sponsorship-science.md) | 2 | 0 |
 | [Healthcare](sponsorship-healthcare.md) | 1 | 0 |
 | [Finance, accounting and banking](sponsorship-finance.md) | 1 | 0 |
-| [Business, consulting and operations](sponsorship-business.md) | 15 | 1 |
+| [Business, consulting and operations](sponsorship-business.md) | 15 | 0 |
 | [Sales, marketing and communications](sponsorship-sales.md) | 3 | 2 |
 | [Design and creative](sponsorship-design.md) | 3 | 1 |
 | [Skilled trades, service and retail](sponsorship-trades.md) | 1 | 0 |

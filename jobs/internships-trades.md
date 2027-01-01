@@ -1,11 +1,16 @@
 # Internships and co-ops: Skilled trades, service and retail
 
-604 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
+595 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Texas Instruments | [DoW SkillBridge / Equipment Technician Intern (Lehi, UT)](https://careers.ti.com/en/sites/CX_1/job/25020938) | Lehi, UT, United States |  | 2027-01-01 | FY2026 H-1B LCAs (165) |
+| Texas Instruments | [DoW SkillBridge / Equipment Technician Intern (South Portland, ME)](https://careers.ti.com/en/sites/CX_1/job/25020939) | South Portland, ME, United States |  | 2027-01-01 | FY2026 H-1B LCAs (165) |
+| Texas Instruments | [DoW SkillBridge / Equipment Technician Intern (Dallas/Richardson, TX)](https://careers.ti.com/en/sites/CX_1/job/25020941) | Dallas, TX, United States |  | 2027-01-01 | FY2026 H-1B LCAs (165) |
+| Palmetto Propane | [Propane Service Technician Apprentice - Moncks Corner](https://palmettopropane.bamboohr.com/careers/257) | Moncks Corner, South Carolina, United States |  | 2027-01-01 |  |
+| Sonic Automotive | [Apprentice Motorcycle Technician - Treasure Coast Harley-Davidson](https://jobs.smartrecruiters.com/SonicAutomotive/744000169547530-apprentice-motorcycle-technician-treasure-coast-harley-davidson) | Stuart, FL, us |  | 2027-01-01 |  |
 | JGM | [Shop Apprentices-Overnight- Sun-Thurs](https://jgmusa.bamboohr.com/careers/354) | Sinking Spring, Pennsylvania, United States | $20 to $150/hour | 2026-12-31 |  |
 | Ocean Casino Resort | [Apprentice Carpenter - Facilities - Full Time](https://apply.workable.com/j/A85AED9F48) | Atlantic City, New Jersey, United States |  | 2026-12-31 |  |
 | Republic Services | [Diesel Technician Apprentice-Paid Training](https://jobs.republicservices.com/us/en/job/R-190915) | Springfield, Illinois, United States of America |  | 2026-12-31 | FY2026 H-1B LCAs (17) |
@@ -47,10 +52,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Vast | [Space Food Systems Intern](https://boards.greenhouse.io/vast/jobs/4738248006?gh_jid=4738248006) | Long Beach, California, United States | $30 to $35/hour | 2026-12-29 |  |
 | Entergy | [Apprentice-Journeyman Lineman](https://jobs.entergy.com/job/Gonzales-Apprentice-Journeyman-Lineman-Loui/1461439800/) | Gonzales, Louisiana, United States |  | 2026-12-29 | no visa sponsorship |
 | Nxcus | [Sprinkler Fitter Apprentice](https://nxcus.pinpointhq.com/en/postings/d75b7744-a85e-45b0-b5ef-cf0baf4714e5) | Rochester, New York |  | 2026-12-29 |  |
+| CD & Power | [Diesel Generator Apprentice Technician](https://gotpower.bamboohr.com/careers/80) | Martinez, California, United States |  | 2026-12-24 |  |
 | Ericsson | [Networks CNS Intern](https://jobs.ericsson.com/careers/job/563121777071349) · Summer 2027 | Plano, TX, US |  | 2026-12-24 | FY2026 H-1B LCAs (74), no visa sponsorship |
 | Ericsson | [Networks NPI Intern](https://jobs.ericsson.com/careers/job/563121777071328) | Plano, TX, US |  | 2026-12-24 | FY2026 H-1B LCAs (74) |
 | CSN Collision | [Auto Body Apprentice](https://apply.workable.com/j/31A53D0E30) | American Fork, Utah, United States |  | 2026-12-24 |  |
-| CD & Power | [Diesel Generator Apprentice Technician](https://gotpower.bamboohr.com/careers/80) | Martinez, California, United States |  | 2026-12-24 |  |
 | STUDS | [Apprentice Piercer](https://job-boards.greenhouse.io/studsinc/jobs/6178812004) | New York, New York | $19 to $35.65/hour | 2026-12-24 |  |
 | Logan A/C & Heat Services | [Plumbing Apprentice](https://logan-a-c-heat-services-b29ac6f9712d.breezy.hr/p/b84df4c2ec0c-plumbing-apprentice) | Dayton, OH |  | 2026-12-24 |  |
 | Avanath | [Maintenance Apprentice](https://job-boards.greenhouse.io/communitymanager/jobs/5334712007) | 490 South Van Ness Avenue, San Francisco, CA 94103 | $19 to $21/hour | 2026-12-23 |  |
@@ -62,7 +67,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CenterPoint Energy | [IBEW 1393 GAS SPECIALIST APPRENTICE 1-4](https://careers.centerpointenergy.com/job/Sellersburg-IBEW-1393-GAS-SPECIALIST-APPRENTICE-1-4-IN-47172/1460445000/) | Sellersburg, IN, US |  | 2026-12-22 |  |
 | Loenbro | [Apprentice Electrician](https://job-boards.greenhouse.io/loenbro/jobs/4561855009) | Afton, TX |  | 2026-12-22 | FY2026 H-1B LCAs (4) |
 | Twelve NYC | [Production Intern, Retail Kitting](https://twelvenyc.bamboohr.com/careers/211) · Spring 2027 | Brooklyn, New York, United States | $22/hour | 2026-12-22 |  |
-| WM (Waste Management) | [Residential Driver Apprentice](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356349) | Naples, FL, United States | $20/hour | 2026-12-22 |  |
 | Renesas | [Intern- Equipment Maintenance Technician](https://jobs.smartrecruiters.com/RenesasElectronics/744000166012869-intern-equipment-maintenance-technician) | Palm Bay, Florida, us |  | 2026-12-22 | US citizens/persons only |
 | Renesas | [Intern- Equipment Maintenance Technician](https://jobs.smartrecruiters.com/RenesasElectronics/744000166008844-intern-equipment-maintenance-technician) | Palm Bay, Florida, us |  | 2026-12-22 | US citizens/persons only |
 | Rossmonster | [Sub Assembly Apprentice](https://rossmonster.bamboohr.com/careers/54) | LONGMONT, Colorado, United States | $24 to $27/hour | 2026-12-21 |  |
@@ -96,7 +100,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | POWERX Edge | [Field Service Technician Intern](https://job-boards.greenhouse.io/powerxedge/jobs/4556843009) | Dallas, Texas |  | 2026-12-17 |  |
 | Primoris | [Groundman / Apprentice Lineman - NALTC Career Fair](https://prim.wd108.myworkdayjobs.com/Primoris/job/Denton-TX/Groundman---Apprentice-Lineman----NALTC-Career-Fair_JR103693) | Denton, TX |  | 2026-12-17 |  |
 | Sonic Automotive | [Apprentice Technician - Audi Pensacola](https://jobs.smartrecruiters.com/SonicAutomotive/744000167529269-apprentice-technician-audi-pensacola) | Pensacola, FL, us |  | 2026-12-17 |  |
-| WM (Waste Management) | [Apprentice Driver- Residential](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355308) | Port Charlotte, FL, United States | $18/hour | 2026-12-17 |  |
 | Loenbro | [Apprentice Electrician](https://job-boards.greenhouse.io/loenbro/jobs/4527189009) | Thompson Falls, Montana, United States |  | 2026-12-17 | FY2026 H-1B LCAs (4) |
 | Black & Veatch | [Laborer Apprentice, Solar. Bogalusa Louisiana](https://careers.bv.com/OCI/job/Bogalusa-Laborer-Apprentice%2C-Solar_-Bogalusa-Louisiana-LA/1466401933/) | Bogalusa, LA, US |  | 2026-12-16 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | Chesapeake Electric | [Apprentice](https://ats.rippling.com/cheselectriccareers/jobs/4dd8a41c-51e5-46ce-814f-696e273f6396) | Annapolis, MD |  | 2026-12-16 |  |
@@ -141,18 +144,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Entergy | [Substation Apprentice 2nd Year - Technician](https://jobs.entergy.com/job/Conroe-Substation-Apprentice-2nd-Year-Technician-Texa/1455241500/) | Conroe, Texas, United States |  | 2026-12-09 | no visa sponsorship |
 | WM (Waste Management) | [Apprentice Truck Driver No CDL or experience required! Home daily, PTO and 401k](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356872) | Sheboygan, WI, United States |  | 2026-12-08 |  |
 | fairlife | [Engineering Utilities Intern (Summer 2027)](https://job-boards.greenhouse.io/fairlife/jobs/5231477007) · Summer 2027 | Goodyear, Arizona, United States | $28/hour | 2026-12-08 | FY2026 H-1B LCAs (4) |
-| FSS Technologies | [Apprentice Inspector (Fire Alarm & Sprinkler)](https://fsstechnologies.bamboohr.com/careers/224) | Waukegan, Illinois, United States (Remote) | $20 to $25/hour | 2026-12-07 |  |
-| FSS Technologies | [Apprentice Inspector (Fire Alarm & Sprinkler)](https://fsstechnologies.bamboohr.com/careers/225) | Lake Zurich, Illinois, United States (Remote) | $20 to $25/hour | 2026-12-07 |  |
-| FSS Technologies | [Apprentice Inspector (Fire Alarm & Sprinkler)](https://fsstechnologies.bamboohr.com/careers/226) | Arlington Heights, Illinois, United States | $20 to $25/hour | 2026-12-07 |  |
-| FSS Technologies | [Apprentice Inspector (Fire Alarm & Sprinkler)](https://fsstechnologies.bamboohr.com/careers/210) | Ypsilanti, Michigan, United States | $20 to $25/hour | 2026-12-07 |  |
-| FSS Technologies | [Apprentice Inspector (Fire Alarm & Sprinkler)](https://fsstechnologies.bamboohr.com/careers/222) | Canton, Michigan, United States (Remote) | $20 to $25/hour | 2026-12-07 |  |
-| FSS Technologies | [Apprentice Inspector (Fire Alarm & Sprinkler)](https://fsstechnologies.bamboohr.com/careers/223) | Detroit, Michigan, United States (Remote) | $20 to $25/hour | 2026-12-07 |  |
-| FSS Technologies | [Apprentice Inspector (Fire Alarm & Sprinkler)](https://fsstechnologies.bamboohr.com/careers/227) | White Bear Lake, Minnesota, United States | $20 to $25/hour | 2026-12-07 |  |
-| FSS Technologies | [Apprentice Inspector (Fire Alarm & Sprinkler)](https://fsstechnologies.bamboohr.com/careers/228) | Brainerd, Minnesota, United States (Remote) | $20 to $25/hour | 2026-12-07 |  |
-| FSS Technologies | [Apprentice Fire Sprinkler Technician](https://fsstechnologies.bamboohr.com/careers/201) | Ypsilanti, Michigan, United States | $18 to $23/hour | 2026-12-07 |  |
-| FSS Technologies | [Apprentice Fire Radio Technician](https://fsstechnologies.bamboohr.com/careers/208) | Arlington Heights, Illinois, United States | $18 to $22/hour | 2026-12-07 |  |
-| FSS Technologies | [Apprentice - Install Technician - Fire Systems](https://fsstechnologies.bamboohr.com/careers/209) | Mishawaka, Indiana, United States | $18 to $25/hour | 2026-12-07 |  |
-| FSS Technologies | [Apprentice Fire Sprinkler Technician](https://fsstechnologies.bamboohr.com/careers/213) | Dell Rapids, South Dakota, United States | $18 to $23/hour | 2026-12-07 |  |
 | Chipotle | [Apprentice Hourly](https://chipotle.wd5.myworkdayjobs.com/ChipotleCareers/job/3393---Oakleaf/Apprentice-Hourly_JR-2026-01515726) | 3393 - Oakleaf |  | 2026-12-06 |  |
 | Chipotle | [Apprentice](https://chipotle.wd5.myworkdayjobs.com/ChipotleCareers/job/2010---Kingston/Apprentice_JR-2026-01515427) | 2010 - Kingston | $20.10 to $22.35/hour | 2026-12-06 |  |
 | Black & Veatch | [Engineering Technician Intern](https://careers.bv.com/job/Overland-Park-Engineering-Technician-Intern-KS-66062/1434063933/) | Ann Arbor, MI, US | $14.16 to $31.02/hour | 2026-12-05 | FY2026 H-1B LCAs (113), no visa sponsorship |
@@ -265,7 +256,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Galaxy Service Partners | [Door Technician Apprentice](https://job-boards.greenhouse.io/galaxyservicepartners/jobs/4485733009) | New Berlin, WI | $22 to $28/hour | 2026-11-09 |  |
 | Galaxy Service Partners | [Door Technician Apprentice](https://job-boards.greenhouse.io/galaxyservicepartners/jobs/4485731009) | Plover, WI | $22 to $28/hour | 2026-11-09 |  |
 | Samsung Semiconductor | [eCom Fulfillment Final Mile Intern](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/eCom-Fulfillment-Final-Mile-Intern_R121972) | 6625 Excellence Way, Plano, TX, USA |  | 2026-11-09 | FY2026 H-1B LCAs (151), no visa sponsorship |
-| STUDS | [Apprentice Piercer](https://job-boards.greenhouse.io/studsinc/jobs/6252253004) | 1003 Newport Center Drive Newport Beach, CA 92660 | $19 to $35.65/hour | 2026-11-09 |  |
+| STUDS | [Apprentice Piercer](https://job-boards.greenhouse.io/studsinc/jobs/6252253004) | 767 Spectrum Center Dr, Irvine, CA 92618 | $19 to $35.65/hour | 2026-11-09 |  |
 | STUDS | [Apprentice Piercer](https://job-boards.greenhouse.io/studsinc/jobs/6252251004) | 1961 Chain Bridge Road, Space #J8U Mclean, VA 22102 | $19 to $35.65/hour | 2026-11-09 |  |
 | WSA Americas | [Audiology Extern - Lake Oswego](https://careersusa.wsa.com/jobs/8460307-audiology-extern-lake-oswego) | Lake Oswego, United States |  | 2026-11-09 |  |
 | Hamanaka Painting Co.,Inc | [Painting & Coatings Apprentice - Training & Career Opportunity](https://hamanakapainting.bamboohr.com/careers/25) | EUREKA, California, United States | $16 to $28/hour | 2026-11-09 |  |

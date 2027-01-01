@@ -1,11 +1,13 @@
 # Early careers at employers with H-1B filing history: Sales, marketing and communications
 
-424 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
+424 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Kikoff | [Sales Development Representative, Kikoff Ambassadors](https://job-boards.greenhouse.io/kikoff/jobs/4415036009) | Phoenix | $55,000 to $110,000 | 2027-01-01 | FY2026 H-1B LCAs (25) |
+| Edelman Financial Engines, LLC | [Client Marketing Specialist](https://job-boards.greenhouse.io/edelmanfinancialenginesllc/jobs/4386449009) | Remote |  | 2027-01-01 | FY2026 H-1B LCAs (22) |
 | Patriot Growth Insurance Services, LLC | [Commercial Lines Account Manager](https://job-boards.greenhouse.io/patriotgrowthinsuranceservicesllc/jobs/4572032009) | Cheshire, CT (hybrid) | $70,000 to $80,000 | 2026-12-31 | FY2026 H-1B LCAs (1) |
 | GuidePoint Security | [Product Marketing Intern - GPSU](https://boards.greenhouse.io/guidepointsecurity/jobs/6306082004?gh_jid=6306082004) | Remote | $20/hour | 2026-12-31 | FY2026 H-1B LCAs (7) |
 | Clopay | [Customer Support Representative ll](https://clopay.bamboohr.com/careers/589) | Troy, Ohio, United States |  | 2026-12-30 | FY2026 H-1B LCAs (1) |
@@ -49,7 +51,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | OpenGov | [Sales Development Representative](https://jobs.ashbyhq.com/opengov/2e7702fc-e9a4-48b9-afb4-87e6e9d16c1d) | US / Illinois / Chicago | $55,000 to $65,000 | 2026-12-18 | FY2026 H-1B LCAs (12) |
 | OpenGov | [Sales Development Representative](https://jobs.ashbyhq.com/opengov/5a6030bf-73a4-41fe-baf2-730f5bdc33a5) | US / California / San Francisco | $65,000 to $75,000 | 2026-12-18 | FY2026 H-1B LCAs (12) |
 | Penumbra | [Strategic Accounts Specialist - Temp](https://jobs.lever.co/penumbrainc/7baa87da-ae0d-409d-8db7-13ce0cd4e43f) | Alameda, CA | $32 to $40/hour | 2026-12-18 | FY2026 H-1B LCAs (49) |
-| ABC Legal Services | [Jr. Account Manager-Internal Opening Only](https://www.abclegal.com/job-openings/job?id=8237400003&gh_jid=8237400003) | Remote |  | 2026-12-17 | FY2026 H-1B LCAs (2) |
 | AMOREPACIFIC US, INC | [LANEIGE Social Media Marketing Intern](https://job-boards.greenhouse.io/amorepacificusinc/jobs/4556337009) | New York NY | $18 to $21/hour | 2026-12-17 | FY2026 H-1B LCAs (3) |
 | Hachette Book Group | [Marketing & Publicity Internship, Little, Brown & Co.](https://jobs.gem.com/hachette-book-group/am9icG9zdDpYvA6NuhSMswFur6xLYriK) | 1290 Avenue of the Americas |  | 2026-12-17 | FY2026 H-1B LCAs (4) |
 | Skydio | [Communications Intern](https://jobs.ashbyhq.com/skydio/1aea0bdd-0aa0-4aa7-b472-dd849cb07408) | San Mateo, California, United States | $41 to $53/hour | 2026-12-17 | defense-linked, FY2026 H-1B LCAs (36) |
@@ -120,7 +121,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Sharp HealthCare | [Customer Support Specialist - Marketing-Consumer Info Services - Remote - Day Shift - Per Diem](https://sharp.wd1.myworkdayjobs.com/External/job/Virtual/Customer-Support-Specialist---Marketing-Consumer-Info-Services---Remote---Day-Shift---Per-Diem_JR212858) | Virtual (remote) | $28.73 to $38.61/hour | 2026-12-05 | FY2026 H-1B LCAs (1) |
 | Suvoda | [Sales Development Representative](https://www.suvoda.com/careers/job-openings?gh_jid=8973244002) | Portland, Oregon; Remote - United States |  | 2026-12-05 | FY2026 H-1B LCAs (2) |
 | Texas A&M University-Corpus Christi | [Communications Specialist I](https://tamus.wd1.myworkdayjobs.com/TAMUCC_External/job/Corpus-Christi-TX/Communications-Specialist-I_R-098542-1) | Corpus Christi, TX | $43,888.08 | 2026-12-05 | FY2026 H-1B LCAs (15) |
-| Wilshire Advisors LLC | [Internship: Client Solutions (Summer 2027)](https://jobs.smartrecruiters.com/WilshireAdvisorsLLC/744000165337910-internship-client-solutions-summer-2027-) · Summer 2027 | Santa Monica, CA, us |  | 2026-12-05 | FY2026 H-1B LCAs (7) |
 | Multiplier | [Communications Intern](https://multiplier-careers.pinpointhq.com/en/postings/306d7cfd-909f-435b-ae8e-11af377a358e) · Spring 2027 | San Francisco, California (Remote) | $18.40/hour | 2026-12-05 | FY2026 H-1B LCAs (1) |
 | Proofpoint | [Technical Account Manager Co-op](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Pittsburgh-PA/Technical-Account-Manager-Co-op_R15077) | Pittsburgh, PA |  | 2026-12-04 | FY2026 H-1B LCAs (35) |
 | RealPage | [Account Rep I](https://careers-realpagepms.icims.com/jobs/15959/account-rep-i/job) | Boston, MA | $23.32 to $39.66/hour | 2026-12-04 | FY2026 H-1B LCAs (9) |
@@ -190,8 +190,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Constellation Software, Inc. | [Customer Success Specialist](https://job-boards.greenhouse.io/constellationsoftwareinc/jobs/4729851006) | New York, New York | $70,000 to $80,000 | 2026-11-17 | FY2026 H-1B LCAs (6) |
 | RealPage | [Account Representative I](https://careers-realpagepms.icims.com/jobs/14936/account-representative-i/job) | Richardson, TX | $23.32 to $39.66/hour | 2026-11-17 | FY2026 H-1B LCAs (9) |
 | TransPerfect | [Account Manager (TransPerfect Legal)](https://transperfect.com/o/account-manager-transperfect-legal) | New York City, NY, US |  | 2026-11-17 | FY2026 H-1B LCAs (1) |
-| Xometry | [Sales Intern](https://job-boards.greenhouse.io/xometry/jobs/5296559007) | Lexington, KY | $22/hour | 2026-11-17 | FY2026 H-1B LCAs (13) |
 | Xometry | [Sales Intern](https://job-boards.greenhouse.io/xometry/jobs/5296555007) | North Bethesda, MD | $22/hour | 2026-11-17 | FY2026 H-1B LCAs (13) |
+| Xometry | [Sales Intern](https://job-boards.greenhouse.io/xometry/jobs/5296559007) | Lexington, KY | $22/hour | 2026-11-17 | FY2026 H-1B LCAs (13) |
 | Motorola Solutions | [Junior Account Manager](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Oklahoma-US-Offsite/Junior-Account-Manager_R70596) | Oklahoma, US Offsite | $60,000 to $115,500 | 2026-11-15 | FY2026 H-1B LCAs (143) |
 | FloSports, Inc. | [Spring Internship - FloTrack](https://jobs.ashbyhq.com/flosports/94f1affe-e181-49f2-aef6-4b4973c56a85) · Spring | Austin, TX | $18/hour | 2026-11-14 | FY2026 H-1B LCAs (1) |
 | Nintendo of America | [CONTRACT - Online Merchandising Specialist](https://careers.nintendo.com/?gh_jid=4439340009) | Redmond, WA (hybrid) | $30 to $45/hour | 2026-11-14 | FY2026 H-1B LCAs (6) |
@@ -265,14 +265,14 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Circle Logistics | [Customer Service Representative](https://jobs.smartrecruiters.com/CircleLogistics1/3743990016617786-customer-service-representative) | Orlando, Florida, us |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Motorola Solutions | [Presales Business Manager - Internship 2027](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Presales-Business-Manager---Internship-2027_R70094) | Allen, TX (TX139) (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (143) |
 | OpenTable | [Sales Development Representative (Hybrid)](https://job-boards.greenhouse.io/opentable/jobs/8927353002) | Chicago, IL (hybrid) | $55,000 to $65,000 | 2026-11-04 | FY2026 H-1B LCAs (8) |
-| KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://job-boards.greenhouse.io/knowbe4/jobs/8919174002) · Summer | Arlington, Virginia (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (9) |
 | KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://job-boards.greenhouse.io/knowbe4/jobs/8919154002) · Summer | Clearwater, FL (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (9) |
+| KnowBe4 | [Sales Development Representative Summer Internship (Hybrid)](https://job-boards.greenhouse.io/knowbe4/jobs/8919174002) · Summer | Arlington, Virginia (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (9) |
 | AccuWeather | [Editorial Intern](https://job-boards.greenhouse.io/accuweather/jobs/8337176) · Spring 2027 | State College, PA; Wichita, KS; or Remote |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Constellation Software, Inc. | [Growth Specialist](https://job-boards.greenhouse.io/constellationsoftwareinc/jobs/4726115006) | New York, New York (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (6) |
 | Center for Strategic and International Studies, Inc. | [Intern, Communications (Spring 2027)](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4467776009) · Spring 2027 | Washington, D.C. | $18.40 to $20.40/hour | 2026-11-04 | FY2026 H-1B LCAs (8) |
-| ShipBob, Inc. | [Warehouse Support Specialist](https://job-boards.greenhouse.io/shipbobinc/jobs/4746935005) | 4755 Hanoverville Rd, Bethlehem, PA 18020 | $24/hour | 2026-11-04 | FY2026 H-1B LCAs (7) |
 | ShipBob, Inc. | [Warehouse Support Specialist](https://job-boards.greenhouse.io/shipbobinc/jobs/4746927005) | 21803 Authority Way, Riverside, CA 92508 | $24/hour | 2026-11-04 | FY2026 H-1B LCAs (7) |
 | ShipBob, Inc. | [Warehouse Support Specialist](https://job-boards.greenhouse.io/shipbobinc/jobs/4746931005) | 1998 Melissa Ln, Aurora, IL 60506 | $24/hour | 2026-11-04 | FY2026 H-1B LCAs (7) |
+| ShipBob, Inc. | [Warehouse Support Specialist](https://job-boards.greenhouse.io/shipbobinc/jobs/4746935005) | 4755 Hanoverville Rd, Bethlehem, PA 18020 | $24/hour | 2026-11-04 | FY2026 H-1B LCAs (7) |
 | Aledade PBC | [Growth Development Representative](https://jobs.lever.co/aledade/e0334429-933a-496b-921d-b9660d7fdb36) | Remote, United States |  | 2026-11-04 | FY2026 H-1B LCAs (2) |
 | MAT Holdings, Inc | [Account Manager - Aftermarket](https://jobs.smartrecruiters.com/MATHoldings/744000157892541-account-manager-aftermarket) | Farmington Hills, MI, us |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Motive | [Customer Marketing Specialist (Austin TX - hybrid)](https://job-boards.greenhouse.io/gomotive/jobs/8909273002) | Hybrid - Austin, Texas |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
@@ -290,8 +290,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Embedding VC | [Brand Designer](https://jobs.ashbyhq.com/embedding-vc/62e711eb-183a-48ad-a022-4f016400e4c0) | Mountain View, CA | $90,000 to $140,000 | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Louis Dreyfus Company | [Merchandising Intern](https://jobs.smartrecruiters.com/LouisDreyfusCompany/744000154913889-merchandising-intern) | Grand Junction, IA, us |  | 2026-11-04 | FY2026 H-1B LCAs (9) |
 | Evosus, Inc. | [Sales Engineer](https://ats.rippling.com/evosus-inc/jobs/05be4813-b6e8-4471-96e9-9d523a3de729) | Remote (United States) | $28.85 to $31.25/hour | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| KnowBe4 | [Sales Development Representative Intern (Hybrid)](https://job-boards.greenhouse.io/knowbe4/jobs/8870350002) | Clearwater, Florida (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (9) |
 | KnowBe4 | [Sales Development Representative Intern (Hybrid)](https://job-boards.greenhouse.io/knowbe4/jobs/8870388002) | Arlington, Virginia (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (9) |
+| KnowBe4 | [Sales Development Representative Intern (Hybrid)](https://job-boards.greenhouse.io/knowbe4/jobs/8870350002) | Clearwater, Florida (hybrid) |  | 2026-11-04 | FY2026 H-1B LCAs (9) |
 | Tractian Technologies Inc. | [Sales Development Intern](https://jobs.gem.com/tractian-technologies-inc-/am9icG9zdDoUirNwzetha6zEJCwhkC0D) | Atlanta, GA |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | SonicWall | [Inside Territory Manager- Entry level](https://job-boards.greenhouse.io/sonicwall/jobs/8213233) | Remote, United States |  | 2026-11-04 | FY2026 H-1B LCAs (12) |
 | Juul Labs | [Territory Sales Specialist, Twin Cities, Minneapolis](https://job-boards.greenhouse.io/juullabs/jobs/8234053) | Minneapolis–Saint Paul, Minnesota; Remote-Minnesota | $58,000 to $68,000 | 2026-11-04 | FY2026 H-1B LCAs (8) |

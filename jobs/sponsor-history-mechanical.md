@@ -1,11 +1,13 @@
 # Early careers at employers with H-1B filing history: Mechanical, aerospace and manufacturing
 
-409 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
+406 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Beta Technologies | [Systems Engineer, Flight Controls](https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4572670009) | South Burlington, Vermont, United States | $88,000 to $100,000 | 2027-01-01 | FY2026 H-1B LCAs (5) |
+| Hunter Douglas | [Manufacturing Technician](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8208554003?gh_jid=8208554003) | Broomfield, CO, United States |  | 2027-01-01 | FY2026 H-1B LCAs (7) |
 | Shield AI | [Engineer I, Mechanical](https://jobs.ashbyhq.com/shield/e058b36d-43a2-4a80-8df1-5034e40b53bb) | Dallas, TX, US |  | 2026-12-31 | defense-linked, FY2026 H-1B LCAs (2) |
 | Berkshire Grey | [Spring 2027 Mechanical Engineering Co-op](https://berkshiregrey.bamboohr.com/careers/761) · Spring 2027 | Bedford, Massachusetts, United States |  | 2026-12-31 | FY2026 H-1B LCAs (20) |
 | Cricut | [Materials Lab Technician](https://jobs.smartrecruiters.com/Cricut/744000169284529-materials-lab-technician) | South Jordan, UT, us |  | 2026-12-30 | FY2026 H-1B LCAs (23) |
@@ -119,11 +121,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Edwards Lifesciences | [Technician, Maintenance & Manufacturing Support](https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---Utah--Salt-Lake-City/Technician--Maintenance---Manufacturing-Support_Req-52231) | USA - Utah – Salt Lake City |  | 2026-11-26 | FY2026 H-1B LCAs (41) |
 | M&T Bank | [Pipeline Universal Banker](https://mtb.wd5.myworkdayjobs.com/MTB/job/Rockville-MD/Pipeline-Universal-Banker_R92455) | Rockville, MD | $21.68 to $36.13/hour | 2026-11-26 | FY2026 H-1B LCAs (52) |
 | Walker Consultants | [Junior Structural Engineer – Existing Structures](https://jobs.lever.co/walkerconsultants/74de9a05-a447-40b0-9429-4ace417ba411) | Waltham, MA |  | 2026-11-26 | FY2026 H-1B LCAs (18) |
-| United Airlines | [Flight Attendant (Italian Speakers Only)](https://careers.united.com/us/en/job/FA2026-LQ-ITA-4) | Newark, New Jersey, United States | $38.21 to $100.13/hour | 2026-11-26 | FY2026 H-1B LCAs (17) |
-| United Airlines | [Flight Attendant (Hebrew Speakers Only)](https://careers.united.com/us/en/job/FA2026-LQ-HEB-4) | Newark, New Jersey, United States | $38.21 to $100.13/hour | 2026-11-26 | FY2026 H-1B LCAs (17) |
-| United Airlines | [Flight Attendant (Dutch Speakers Only)](https://careers.united.com/us/en/job/FA2026-LQ-DUT-4) | Newark, New Jersey, United States | $38.21 to $100.13/hour | 2026-11-26 | FY2026 H-1B LCAs (17) |
-| United Airlines | [Flight Attendant (German Speakers Only)](https://careers.united.com/us/en/job/FA2026-LQ-GER-4) | Newark, New Jersey, United States | $38.21 to $100.13/hour | 2026-11-26 | FY2026 H-1B LCAs (17) |
-| United Airlines | [Flight Attendant (Greek Speakers Only)](https://careers.united.com/us/en/job/FA2026-LQ-GRE-4) | Newark, New Jersey, United States | $38.21 to $100.13/hour | 2026-11-26 | FY2026 H-1B LCAs (17) |
 | Beta Technologies | [Junior CNC Operator, Composites](https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4465283009) | South Burlington, Vermont, United States | $26 to $30/hour | 2026-11-25 | FY2026 H-1B LCAs (5) |
 | Entegris | [Mechanical Technician I - 2nd Shift](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/San-Luis-Obispo-CA/Mechanical-Technician-I---2nd-Shift_REQ-14896) | San Luis Obispo, CA | $23 to $25/hour | 2026-11-25 | FY2026 H-1B LCAs (29) |
 | Medtronic | [Manufacturing Engineer I - Jacksonville](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Jacksonville-Florida-United-States-of-America/Manufacturing-Engineer-I---Jacksonville_R82752-1) | Jacksonville, Florida, United States of America | $69,600 to $104,400 | 2026-11-25 | FY2026 H-1B LCAs (229) |

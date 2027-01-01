@@ -1,11 +1,16 @@
 # Internships and co-ops: Healthcare
 
-3,106 open, newest first (by the date the scraper first saw them), updated 2026-12-31. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,108 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Henry Ford Health | [Social Worker Intern, LLMSW](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017679316-social-worker-intern-llmsw) | Jackson, MI, us |  | 2027-01-01 |  |
+| Intuitive Surgical | [Strategic Funding & Patient Access Intern](https://jobs.smartrecruiters.com/Intuitive/744000169536417-strategic-funding-patient-access-intern) | Sunnyvale, CA, us |  | 2027-01-01 | FY2026 H-1B LCAs (19) |
+| Northwestern Memorial Healthcare | [Pre-Physician Assistant Undergraduate Intern Program - Northwestern Medicine Lake Forest Hospital - Summer 202](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169535130-pre-physician-assistant-undergraduate-intern-program-northwestern-medicine-lake-forest-hospital-summer-2027) · Summer 2027 | Lake Forest, IL, us |  | 2027-01-01 | FY2026 H-1B LCAs (69) |
+| Northwestern Memorial Healthcare | [Pre-Physician Assistant Undergraduate Intern Program - Northwestern Memorial Hospital - Summer 2027](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169536089-pre-physician-assistant-undergraduate-intern-program-northwestern-memorial-hospital-summer-2027) · Summer 2027 | Chicago, IL, us |  | 2027-01-01 | FY2026 H-1B LCAs (69) |
+| Texas Health Resources | [Nurse Extern, PT, Days, Float Pool](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013749&lang=en) | Denton |  | 2027-01-01 | FY2026 H-1B LCAs (6) |
 | Oscar Health | [Pharmacy Intern](https://oscarhealth.com/careers/jobs?gh_jid=8521556) · Summer 2027 | New York, New York, United States (remote) | $25/hour | 2026-12-31 |  |
 | Achieve Behavioral Health | [Social Work Intern - 2nd Year](https://achievebh.bamboohr.com/careers/98) | Monsey, New York, United States |  | 2026-12-30 |  |
 | Family Health Care | [Medical Assistant Apprenticeship](https://baldwinfamilyhealthcare.bamboohr.com/careers/1061) | Cadillac, Michigan, United States |  | 2026-12-30 |  |
@@ -73,8 +78,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Houston Methodist | [Pharmacy Intern](https://houstonmethodist.wd12.myworkdayjobs.com/GTI/job/HM-Texas-Medical-Center---Dunn-Tower/Pharmacy-Intern_JR-11815-1) | HM Texas Medical Center - Dunn Tower |  | 2026-12-19 |  |
 | American Veterinary Group | [Veterinary Student Externship](https://careers.americanveterinarygroup.com/en/postings/8d98f48c-5dc3-43ad-98de-90767a321613) | Lexington, South Carolina |  | 2026-12-19 |  |
 | Texas Health Resources | [Medical Assistant Apprentice – Full-Time, Days](https://texashealth.taleo.net/careersection/ex3/jobdetail.ftl?job=26013315&lang=en) | Plano |  | 2026-12-18 | FY2026 H-1B LCAs (6) |
-| Revolution Medicines | [Intern, Clinical Operations](https://www.revmed.com/careers-list/?gh_jid=8237475003) | Redwood City, California, United States | $67,000 to $81,000 | 2026-12-18 | FY2026 H-1B LCAs (31) |
-| Revolution Medicines | [Intern, Clinical Operations, CORE](https://www.revmed.com/careers-list/?gh_jid=8237477003) | Redwood City, California, United States | $67,000 to $81,000 | 2026-12-18 | FY2026 H-1B LCAs (31) |
+| Revolution Medicines | [Intern, Clinical Operations](https://www.revmed.com/careers-list/?gh_jid=8237475003) | Redwood City, California, United States | $34.13 to $40.87/hour | 2026-12-18 | FY2026 H-1B LCAs (31) |
+| Revolution Medicines | [Intern, Clinical Operations, CORE](https://www.revmed.com/careers-list/?gh_jid=8237477003) | Redwood City, California, United States | $34.13 to $40.87/hour | 2026-12-18 | FY2026 H-1B LCAs (31) |
 | The Wonderful Company | [Wonderful WCHI Internship, Physical Wellness](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167764598-wonderful-wchi-internship-physical-wellness) | Lost Hills, CA, us | $23/hour | 2026-12-18 | clearance |
 | HealthCorps | [Teen Health Education Internship](https://apply.workable.com/j/1B760E701F) | Huntington, West Virginia, United States |  | 2026-12-18 |  |
 | HealthCorps | [Teens Make Health Happen Marketing & Communications Internship at HealthCorps](https://apply.workable.com/j/AE64B716B6) | Houston, Texas, United States |  | 2026-12-18 |  |
@@ -103,7 +108,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | MIT Lincoln Laboratory | [Human Health and Performance Systems Co-op (January - August 2027) - Group 02-24](https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-%28January-August-2027%29-Group-02-24-MA-02420/1441842300/) | Lexington, MA, US | $23 to $32/hour | 2026-12-16 | defense-linked |
 | MIT Lincoln Laboratory | [Human Health and Performance Systems Co-op (June - December 2027) - Group 02-24](https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-%28June-December-2027%29-Group-02-24-MA-02420/1448624200/) | Lexington, MA, US | $25.50 to $43.50/hour | 2026-12-16 | defense-linked, US citizens/persons only, clearance |
 | UTHealth Houston | [Administrative Intern in Medical Writing](https://careers.uth.tmc.edu/us/en/job/260002OI) | Texas Medical Center-Houston, Texas, United States |  | 2026-12-15 |  |
-| Milliman | [Healthcare Policy Analyst – Intern (NYATL Health)](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=e9c83197-5ad7-4a34-93f9-c32ad55bbe13) | New York, NY, USA | $19 to $43/hour | 2026-12-15 | FY2026 H-1B LCAs (15) |
 | Alliance Animal Health | [DVM Student Externship - Ocala Veterinary Hospital](https://jobs.smartrecruiters.com/AllianceAnimalHealth/744000166999545-dvm-student-externship-ocala-veterinary-hospital) | Ocala, FL, us |  | 2026-12-15 |  |
 | CommonSpirit Health (St. Luke's Health) | [Patient Registration Apprentice](https://www.commonspirit.careers/job/grass-valley/patient-registration-apprentice/35300/104620201872) | GRASS VALLEY, CA |  | 2026-12-15 |  |
 | Intuit | [Summer 2027: Design Technologist Intern](https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912) · Summer 2027 | Mountain View, California | $39 to $75/hour | 2026-12-15 | FY2026 H-1B LCAs (762) |
@@ -163,7 +167,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | NuvoAir | [Clinical Operations Intern](https://jobs.lever.co/NuvoAir/6f7d4083-cce8-461e-8ddf-4b42981f8a29) | United States |  | 2026-12-03 |  |
 | HealthCorps | [Teens Make Health Happen Marketing & Communications Internship](https://apply.workable.com/j/1497997B99) · Spring 2027 | Wilmington, Delaware, United States |  | 2026-12-03 |  |
 | HealthCorps | [Teens Make Health Happen Marketing and Communication Internship](https://apply.workable.com/j/4E4DD3A240) | Tucson, Arizona, United States |  | 2026-12-03 |  |
-| Intuitive Surgical | [Medical Imaging Intern](https://jobs.smartrecruiters.com/Intuitive/744000164668289-medical-imaging-intern) | Sunnyvale, CA, us |  | 2026-12-02 | FY2026 H-1B LCAs (19) |
 | Central Health (Travis County) | [Medical Assistant Apprentice (On Site, Austin, TX)](https://careers-centralhealth.icims.com/jobs/11403/medical-assistant-apprentice-%28on-site%2c-austin%2c-tx%29/job) | Austin, TX |  | 2026-12-02 |  |
 | CommonSpirit Health (St. Luke's Health) | [Summer Nurse Intern Grand Island](https://www.commonspirit.careers/job/grand-island/summer-nurse-intern-grand-island/35300/104035477664) · Summer 2028 | GRAND ISLAND, NE |  | 2026-12-02 |  |
 | CommonSpirit Health (St. Luke's Health) | [Summer Nurse Intern Kearney](https://www.commonspirit.careers/job/kearney/summer-nurse-intern-kearney/35300/104035477680) · Summer 2028 | KEARNEY, NE |  | 2026-12-02 |  |
@@ -753,6 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105634) | 1411 VERMILLION, Hastings, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105968) | 8936 LYNDALE AVE., Bloomington, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105643) | 210 E. EMMITT AVE.,, Waverly, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105536) | 219 THIRD AVENUE, Chesapeake, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105738) | 3174 US ROUTE 60, Huntington, West Virginia,United States | $20 to $23.75/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105645) | 2901 FIFTH AVE, Huntington, West Virginia,United States | $20 to $23.75/hour | 2026-11-16 |  |

@@ -1,6 +1,6 @@
 # New grad and entry level: Data, ML and AI
 
-1,549 open, newest first (by the date the scraper first saw them), updated 2026-12-31. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,547 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -18,7 +18,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | True Talent Solutions Partners | [AI Deployment Strategist](https://jobs.ashbyhq.com/true-talent-solutions-partners/9c9188e1-bf08-43b5-bb13-e6dc6cffe4d3) | San Francisco | $120,000 to $150,000 | 2026-12-29 | visa sponsorship possible |
 | Carvana | [Data Entry Specialist](https://www.carvana.com/careers/apply?gh_jid=8107017) | Latham, NY | $19/hour | 2026-12-29 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | Akuna Capital | [Junior Quantitative Researcher](https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541) | Chicago, IL | $150,000 | 2026-12-29 | conditional OPT, FY2026 H-1B LCAs (35), including F-1 students using OPT or STEM |
-| Jobgether | [Forensic Regulatory Data Analyst](https://jobs.lever.co/jobgether/d6f471f9-5c4d-4080-82af-8a60fbfaa503) | New York, NY | $40,000 to $76,000 | 2026-12-24 |  |
 | Kiewit | [Data Engineer 1 - Kiewit Technology Group](https://kiewitcareers.kiewit.com/job/Omaha-Data-Engineer-1-Kiewit-Technology-Group-NE-68046/1437057500/) | Omaha, NE, US |  | 2026-12-24 | FY2026 H-1B LCAs (17) |
 | 10a Labs | [Misalignment Investigator – Agentic AI Safety](https://job-boards.greenhouse.io/10alabs/jobs/4567181009) | Washington DC, San Francisco, New York |  | 2026-12-24 |  |
 | Centre for Effective Altruism | [Associate Program Officer, Transformative AI Fund](https://jobs.ashbyhq.com/centreforeffectivealtruism/db0c5c3e-6f8d-4e50-93f7-94b7365535db) | Remote - Global | $113,959 to $138,242 | 2026-12-24 |  |
@@ -234,7 +233,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Volga Partners | [AI Evaluators, T1 / Manufacturing SME / Engineers, Inventory Clerks, Supervisors](https://apply.workable.com/j/88C8D5687A) | United States (remote) |  | 2026-12-02 | FY2026 H-1B LCAs (1) |
 | Volga Partners | [AI Evaluators, T1 / Real Estate SME - Real Estate Agent/Broker](https://apply.workable.com/j/28C08E26CA) | United States (remote) | $18 to $50/hour | 2026-12-02 | FY2026 H-1B LCAs (1) |
 | Volga Partners | [Professional & Technical SME / AI Evaluator / T1](https://apply.workable.com/j/FA8B70CD06) | United States (remote) | $22 to $60/hour | 2026-12-02 | FY2026 H-1B LCAs (1) |
-| Burgess & Niple | [Water/Wastewater Engineer, Early Career](https://job-boards.greenhouse.io/burgessniple/jobs/4388104009) | Columbus, OH |  | 2026-12-02 |  |
+| Burgess & Niple | [Water/Wastewater Engineer, Early Career](https://job-boards.greenhouse.io/burgessniple/jobs/4388104009) | Columbus, OH | $75,400 to $84,240 | 2026-12-02 |  |
 | Goldman Sachs | [Asset & Wealth Management, Quantitative Investment Strategies, Liquid Alternatives, Analyst / Associate - New ](https://higher.gs.com/roles/186421) | New York, NY, United States | $100,000 to $180,000 | 2026-12-02 |  |
 | Botrista | [Beverage Research and Development Mixologist - Chicago or New York](https://apply.workable.com/j/F79381CEC4) | New York, New York, United States |  | 2026-12-01 |  |
 | Zoom | [AI Engineer](https://zoom.wd5.myworkdayjobs.com/Zoom/job/Seattle-WA/AI-Engineer_R19823-1) | Seattle (WA) | $137,700 to $275,400 | 2026-12-01 |  |
@@ -265,7 +264,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Chubb | [Claims Transformation AI Product Owner](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38856) | Philadelphia, PA, United States | $80,300 to $117,700 | 2026-11-26 |  |
 | KLA | [Research Scientist](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Research-Scientist_2643918) | Ann Arbor, MI | $105,900 to $180,000 | 2026-11-26 |  |
 | Mercury Insurance | [Data Engineer I](https://careers-mercuryinsurance.icims.com/jobs/6826/data-engineer-i/job) | Remote, UNAVAILABLE | $76,064 to $161,815 | 2026-11-26 |  |
-| United Airlines | [Associate Analyst - Operations Performance & Analytics](https://careers.united.com/us/en/job/WHQ00027108) | Chicago, Illinois, United States | $53,960 to $70,334 | 2026-11-26 | FY2026 H-1B LCAs (17), no visa sponsorship |
 | The Quality Group | [DTC Analytics & Automations Manager – More Nutrition (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/4858125101) | Deutschland, remote |  | 2026-11-26 |  |
 | The Quality Group GmbH | [DTC Analytics & Automations Manager – More Nutrition (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/4858123101) | Deutschland, remote |  | 2026-11-26 |  |
 | Two Sigma | [Quantitative Trader - Full-Time Campus Hire](https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Trader-Full-Time-Campus-Hire/14440) | United States - NY New York | $250,000 | 2026-11-26 |  |
@@ -756,3 +754,5 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Revenue Analytics | [Data Scientist](https://jobs.lever.co/revenueanalytics/d1d069f6-be13-431b-94c9-626f5bed83c6) | Atlanta, GA (Open Remote - Eastern Time Zone) |  | 2026-11-05 | FY2026 H-1B LCAs (6), no visa sponsorship |
 | TSMG | [Property Data Collector](https://jobs.lever.co/tsmg/3618907f-358a-4f83-92e5-e8664de1fff3) | Muncy, PA |  | 2026-11-05 |  |
 | TSMG | [Property Data Collector](https://jobs.lever.co/tsmg/a6740caf-5093-4a7b-af8e-fa6a8994f7b3) | Okome, PA |  | 2026-11-05 |  |
+| TSMG | [Property Data Collector](https://jobs.lever.co/tsmg/d5a75f02-2cd8-4ae4-b458-a7327d9c7b44) | Liberty, PA |  | 2026-11-05 |  |
+| TSMG | [Property Data Collector](https://jobs.lever.co/tsmg/dcedf879-02d9-4e73-97ec-ee1a78011207) | Jersey Shore, PA |  | 2026-11-05 |  |

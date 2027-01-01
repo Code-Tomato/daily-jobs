@@ -1,11 +1,76 @@
 # New grad and entry level: Business, consulting and operations
 
-10,408 open, newest first (by the date the scraper first saw them), updated 2026-12-31. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+10,422 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City and County of San Francisco | [Junior Clerk (Temporary As-Needed) - Operations - Department of Human Resources (1402)](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017682096-junior-clerk-temporary-as-needed-operations-department-of-human-resources-1402-) | San Francisco, CA, us |  | 2027-01-01 | FY2026 H-1B LCAs (7) |
+| City of New York | [Office Coordinator, Bureau of Communicable Diseases](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017683146-office-coordinator-bureau-of-communicable-diseases) | Long Island City, NY, us |  | 2027-01-01 |  |
+| City of New York | [ACCOUNTABLE MANAGER](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682941-accountable-manager) | Queens, NY, us |  | 2027-01-01 |  |
+| City of New York | [ACCOUNTABLE MANAGER](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682966-accountable-manager) | Queens, NY, us |  | 2027-01-01 |  |
+| City of New York | [ACCOUNTABLE MANAGER](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682711-accountable-manager) | Yonkers, NY, us |  | 2027-01-01 |  |
+| City of New York | [ACCOUNTABLE MANAGER](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682776-accountable-manager) | Yonkers, NY, us |  | 2027-01-01 |  |
+| City of New York | [Bureau of Bridges - Contract Compliance Coordinator](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682756-bureau-of-bridges-contract-compliance-coordinator) | New York City, NY, us |  | 2027-01-01 |  |
+| City of New York | [Assistant Commissioner of Ferry Operations](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682646-assistant-commissioner-of-ferry-operations) | New York City, NY, us |  | 2027-01-01 |  |
+| KIPP | [High School Behavior Assistant (SY 27-28)](https://jobs.smartrecruiters.com/KIPP/744000169631760-high-school-behavior-assistant-sy-27-28-) | Columbus, OH, us | $35,000 | 2027-01-01 |  |
+| KIPP | [High School Behavior Assistant](https://jobs.smartrecruiters.com/KIPP/744000169631869-high-school-behavior-assistant) | Columbus, OH, us | $35,000 | 2027-01-01 |  |
+| KIPP | [High School Behavior Assistant](https://jobs.smartrecruiters.com/KIPP/744000169631769-high-school-behavior-assistant) | Columbus, OH, us | $35,000 | 2027-01-01 |  |
+| KIPP | [Middle School Behavior Assistant (SY 27-28)](https://jobs.smartrecruiters.com/KIPP/744000169631719-middle-school-behavior-assistant-sy-27-28-) | Columbus, OH, us | $35,000 | 2027-01-01 |  |
+| Stellar Health | [Business Development Representative](https://jobs.ashbyhq.com/stellar-health/3278ace6-e432-41e6-a8fa-1c0a36ca9502) | Remote |  | 2027-01-01 |  |
+| Advanced Space | [Marketing Insights Analyst](https://job-boards.greenhouse.io/advancedspace/jobs/4573517009) | Westminster, Colorado |  | 2027-01-01 | no visa sponsorship, US citizens/persons only |
+| Advantage Hospice | [Hospice Navigator / Community Care Consultant](https://advantagehospice.bamboohr.com/careers/37) | Canton, Ohio, United States |  | 2027-01-01 |  |
+| Alls Well | [Entry Level Day Program Specialist](https://allswell.bamboohr.com/careers/363) | San Jose, California, United States | $17.45 to $22/hour | 2027-01-01 |  |
+| Alls Well | [Entry Level Day Program Specialist](https://allswell.bamboohr.com/careers/368) | Gilroy, California, United States | $17.40 to $20/hour | 2027-01-01 |  |
+| Auberge Collection | [Assistant Food and Beverage Manager](https://jobs.smartrecruiters.com/AubergeCollection/744000169544719-assistant-food-and-beverage-manager) | Santa Fe, NM, us |  | 2027-01-01 |  |
+| Black & Veatch | [Drinking Water Process Associate Engineer](https://careers.bv.com/job/Houston-Drinking-Water-Process-Associate-Engineer-TX-77001/1442064533/) | Tampa, FL, US |  | 2027-01-01 | FY2026 H-1B LCAs (113), no visa sponsorship |
+| California Closets | [Office Administrator](https://jobs.smartrecruiters.com/CaliforniaClosets/744000169542539-office-administrator) | Inglewood, CA, us | $23 to $25/hour | 2027-01-01 |  |
+| Citizens | [Citizens Teller](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/51142) | Buffalo, NY, United States | $21 to $25.96/hour | 2027-01-01 |  |
+| Citizens | [Citizens Teller](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/51151) | NH, United States | $20.67 to $25.48/hour | 2027-01-01 |  |
+| City of Hope | [Pathologist Assistant - Surgical Pathology (Full-Time)](https://www.cityofhopejobs.org/job/12942/pathologist-assistant-surgical-pathology-full-time-pathology-clinical-laboratory-us-ca-irvine/) | Irvine, CA, US | $53.28 to $85.26/hour | 2027-01-01 |  |
+| Dungarvin | [Supportive Housing Case Manager / ** Up to $1500 Hiring Bonus **](https://jobs.smartrecruiters.com/Dungarvin/744000169541799-supportive-housing-case-manager-up-to-1500-hiring-bonus-) | Tacoma, WA, us |  | 2027-01-01 |  |
+| Dynamic Eco Home | [Energy Sales Consultant (Warm Leads Provided / In-Home Closers)](https://ats.rippling.com/dynamic-slr/jobs/80de7991-0da2-4a67-8ed5-15ad6fc31af9) | Richardson, TX | $120,000 to $200,000 | 2027-01-01 |  |
+| Equinox | [Front Desk Associate, Wisconsin Ave](https://jobs.smartrecruiters.com/Equinox/744000169544159-front-desk-associate-wisconsin-ave) | Washington, DC, us | $18.40/hour | 2027-01-01 | FY2026 H-1B LCAs (1) |
+| Eye Care Partners | [Sales Associate / Optician - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9004445002) | Maplewood, MO |  | 2027-01-01 |  |
+| Katapult Network | [Administrative & Front Desk Coordinator (Entry-Level)](https://katapult.breezy.hr/p/0b7f6d9cc405-administrative-front-desk-coordinator-entry-level) | Minneapolis, MN |  | 2027-01-01 |  |
+| Katapult Network | [Office Assistant (Entry-Level)](https://katapult.breezy.hr/p/d2a7ddbdc891-office-assistant-entry-level) | Overland Park, KS |  | 2027-01-01 |  |
+| Katapult Network | [Office Assistant (Entry-Level)](https://katapult.breezy.hr/p/e623db82bc70-office-assistant-entry-level) | Saint Paul, MN |  | 2027-01-01 |  |
+| Katapult Network | [Sales & Account Coordinator (Entry-Level)](https://katapult.breezy.hr/p/b4a7f869ddfc-sales-account-coordinator-entry-level) | Minneapolis, MN |  | 2027-01-01 |  |
+| Katapult Network | [Scheduling Coordinator (Entry-Level)](https://katapult.breezy.hr/p/86f8254ba630-scheduling-coordinator-entry-level) | Saint Louis, MO |  | 2027-01-01 |  |
+| Kroger | [Cherry Picker/Replenisher](https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/267148) | Phoenix, AZ, United States |  | 2027-01-01 |  |
+| Loma Linda University Health | [Referral Assistant](https://egln.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/18018) | Loma Linda, CA, United States |  | 2027-01-01 |  |
+| Mountfitchet Group | [Entry-Level Cargo Sales Consultant (West Los Angeles)](https://jobs.smartrecruiters.com/MountfitchetGroup/744000169545659-entry-level-cargo-sales-consultant-west-los-angeles-) | Los Angeles, CA, us |  | 2027-01-01 |  |
+| Network Connex | [Project Coordinator](https://jobs.lever.co/networkconnex/78281799-4492-4b67-8f7c-577c51aabd3d) | Dallas, TX |  | 2027-01-01 |  |
+| Primoris | [Logistics Analyst I](https://prim.wd108.myworkdayjobs.com/Primoris/job/Dallas-TX/Logistics-Analyst-I_JR103875) | Dallas, TX |  | 2027-01-01 |  |
+| Regions Financial | [Institutional Trust Relationship Consultant](https://careers.regions.com/us/en/job/R108518) | Little Rock, Arkansas, United States of America | $58,703.04 to $78,381 | 2027-01-01 |  |
+| Senior Lifestyle | [Part-time Care Associate/PSS - Assisted Living (AL)](https://jobs.smartrecruiters.com/SeniorLifestyle1/744000169544229-part-time-care-associate-pss-assisted-living-al-) | Auburn, ME, us |  | 2027-01-01 |  |
+| Silverado | [Full Time Receptionist (AM)](https://job-boards.greenhouse.io/silverado/jobs/5341917007) | Costa Mesa, California | $18 to $21/hour | 2027-01-01 |  |
+| talentpluto | [Account Associate](https://apply.workable.com/j/C289C63718) | New York, New York, United States | $85,000 to $125,000 | 2027-01-01 |  |
+| tastylive | [Junior Execution Quality Analyst](https://job-boards.greenhouse.io/tastylive/jobs/6307081004) | Chicago, Illinois |  | 2027-01-01 | FY2026 H-1B LCAs (4) |
+| tastytrade | [Junior Execution Quality Analyst](https://job-boards.greenhouse.io/tastytrade/jobs/6307082004) | Chicago, Illinois |  | 2027-01-01 |  |
+| Texas Children's Hospital | [Front Office Specialist I - TCP FM 2920](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429935) | Spring, TX, United States |  | 2027-01-01 | FY2026 H-1B LCAs (15) |
+| UT Southwestern | [Legal Assistant, Legal Affairs](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=989121&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2027-01-01 |  |
+| Verizon | [Retail Sales Associate](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/11511-Parkside-DR-Knoxville-Tennessee/Retail-Sales-Associate_R-1105318) | 11511 Parkside DR, Knoxville, Tennessee | $16 to $21/hour | 2027-01-01 |  |
+| Verizon | [Retail Sales Associate](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/9635-N-Milwaukee-AVE-Niles-Illinois/Retail-Sales-Associate_R-1105315) | 9635 N Milwaukee AVE, Niles, Illinois | $16 to $21/hour | 2027-01-01 |  |
+| Verizon | [Retail Sales Associate](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/3107-Daniels-RD-Winter-Garden-Florida/Retail-Sales-Associate_R-1098183) | 3107 Daniels RD, Winter Garden, Florida | $16 to $21/hour | 2027-01-01 |  |
+| Verizon | [Retail Sales Associate](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/13020-Worth-Ave-Woodbridge-Virginia/Retail-Sales-Associate_R-1105309-2) | 13020 Worth Ave, Woodbridge, Virginia | $16 to $21/hour | 2027-01-01 |  |
+| Verizon | [Retail Sales Associate](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/1628-Laskin-RD-Virginia-Beach-Virginia/Retail-Sales-Associate_R-1105308-1) | 1628 Laskin RD, Virginia Beach, Virginia | $16 to $21/hour | 2027-01-01 |  |
+| Verizon | [Retail Sales Associate](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/2208-General-Booth-Blvd-Virginia-Beach-Virginia/Retail-Sales-Associate_R-1105307-1) | 2208 General Booth Blvd, Virginia Beach, Virginia | $16 to $21/hour | 2027-01-01 |  |
+| Verizon | [Retail Sales Associate](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/4407-Concord-Pike-Wilmington-Delaware/Retail-Sales-Associate_R-1105303) | 4407 Concord Pike, Wilmington, Delaware | $16 to $21/hour | 2027-01-01 |  |
+| Westgate Resorts | [Facilities Maintenance Inventory Coordinator](https://jobs.smartrecruiters.com/WestgateResorts/744000169538500-facilities-maintenance-inventory-coordinator) | Park City, UT, us | $21/hour | 2027-01-01 |  |
+| Worley | [Santos Program - Wells Intervention Technician – (Rotational Schedule) Prudhoe Bay, AK](https://jobs.worley.com/careers/job/1133917841598) | Prudhoe Bay, AK, US |  | 2027-01-01 |  |
+| AdvisaCare | [Intake Coordinator](https://apply.workable.com/j/BCFDDE50F4) | East Lansing, Michigan, United States |  | 2027-01-01 |  |
+| American Income Life | [VIRTUAL Entry Level Leadership](https://apply.workable.com/j/ABCB3CC569) | Florida, United States (remote) |  | 2027-01-01 |  |
+| Biocytogen | [Business Systems Analyst](https://apply.workable.com/j/D037F9B014) | Waltham, Massachusetts, United States |  | 2027-01-01 |  |
+| Bosch | [Associate Equipment Engineer](https://jobs.smartrecruiters.com/BoschGroup/744000169453239-associate-equipment-engineer) | Roseville, CA, us | $70,000 to $80,000 | 2027-01-01 |  |
+| County of Blair | [Deputy Sheriff (Part-Time)](https://apply.workable.com/j/D693D7D19D) | Hollidaysburg, Pennsylvania, United States | $19.35/hour | 2027-01-01 |  |
+| Hilltop Holdings | [Operations Specialist, Mutual Funds](https://ejlu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/HilltopHoldingsAllJobs/job/32346) | Dallas, TX, United States |  | 2027-01-01 |  |
+| Kiewit | [Material Coordinator - Industrial](https://kiewitcareers.kiewit.com/job/Abilene-Material-Coordinator-Industrial-TX-79601/1461956000/) | Abilene, TX, US |  | 2027-01-01 | FY2026 H-1B LCAs (17) |
+| Veterinary Emergency Group (VEG) | [Inventory Coordinator - Brentwood, CA](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6308822004?gh_jid=6308822004) | Brentwood, California, United States | $23 to $36/hour | 2027-01-01 |  |
+| Carvana | [Asset Protection & Safety Associate I - 2nd Shift](https://www.carvana.com/careers/apply?gh_jid=8435093) | Framingham, MA | $21/hour | 2027-01-01 | FY2026 H-1B LCAs (28), no visa sponsorship |
+| Carvana | [Asset Protection & Safety Associate I - 3rd Shift](https://www.carvana.com/careers/apply?gh_jid=8435189) | Charlotte, NC | $17/hour | 2027-01-01 | FY2026 H-1B LCAs (28), no visa sponsorship |
+| Oak Ridge National Laboratory | [Distinguished Staff Fellowship Program](https://jobs.ornl.gov/job/Oak-Ridge-Distinguished-Staff-Fellowship-Program-TN-37830/1461919800/) | Oak Ridge, TN, US |  | 2027-01-01 |  |
 | Ascension | [Office Operations Assistant](https://jobs.ascension.org/us/en/job/47757) | Miramar Beach, FL, US |  | 2026-12-31 |  |
 | Avive | [Contracts Administrator](https://jobs.lever.co/AviveSolutions/bd47d76f-d070-4a34-87f7-337f14be0f81) | Remote |  | 2026-12-31 |  |
 | Balfour & Company | [Trainee Photographers & Assistants](https://balfour.bamboohr.com/careers/506) | Columbia, Missouri, United States (Remote) |  | 2026-12-31 |  |
@@ -46,8 +111,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bozzuto | [Leasing Manager](https://www.bozzuto.com/careers/job-search/5521857008/?gh_jid=5521857008) | Alexandria, VA, 22301 |  | 2026-12-31 |  |
 | Carvana | [Asset Protection & Safety Associate I - 1st Shift](https://www.carvana.com/careers/apply?gh_jid=8522308) | Plainfield, IN | $17 to $18/hour | 2026-12-31 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | Carvana | [Asset Protection & Safety Associate I - 2nd Shift](https://www.carvana.com/careers/apply?gh_jid=8522448) | Plainfield, IN | $18/hour | 2026-12-31 | FY2026 H-1B LCAs (28), no visa sponsorship |
-| Carvana | [Asset Protection & Safety Associate I - 3rd Shift](https://www.carvana.com/careers/apply?gh_jid=8522446) | Plainfield, IN | $18/hour | 2026-12-31 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | Carvana | [Asset Protection & Safety Associate I - 3rd Shift](https://www.carvana.com/careers/apply?gh_jid=8522337) | Framingham, MA | $21/hour | 2026-12-31 | FY2026 H-1B LCAs (28), no visa sponsorship |
+| Carvana | [Asset Protection & Safety Associate I - 3rd Shift](https://www.carvana.com/careers/apply?gh_jid=8522446) | Plainfield, IN | $18/hour | 2026-12-31 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | Centria Autism | [Entry Level Operations Role](https://job-boards.greenhouse.io/centriaautism/jobs/9003898002) | Taylor, Michigan, United States | $22 to $24/hour | 2026-12-31 |  |
 | Clearway Energy | [Communications & Operations Analyst](https://job-boards.greenhouse.io/clearwayjobs/jobs/5330194007) | Houston, Texas, United States (hybrid) | $79,000 to $90,000 | 2026-12-31 | no visa sponsorship |
 | Cognizant | [Business Analyst – Customer Support & Troubleshooting](https://careers.cognizant.com/us-en/jobs/00071788201/business-analyst-customer-support-troubleshooting/) | Philadelphia, Pennsylvania, United States (hybrid) |  | 2026-12-31 |  |
@@ -58,12 +123,12 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Distro | [Solutions Consultant](https://jobs.lever.co/distro/43910c04-6ed9-43f5-8b3d-75e9ecc30d6e) | Duluth, Georgia |  | 2026-12-31 |  |
 | Equinox | [Front Desk Associates, Chicago Gold Coast](https://jobs.smartrecruiters.com/Equinox/744000169440944-front-desk-associates-chicago-gold-coast) | Chicago, IL, us | $17.05/hour | 2026-12-31 | FY2026 H-1B LCAs (1) |
 | Equinox | [Front Desk Associates, Chicago Loop](https://jobs.smartrecruiters.com/Equinox/744000169439444-front-desk-associates-chicago-loop) | Chicago, IL, us | $17.05/hour | 2026-12-31 | FY2026 H-1B LCAs (1) |
-| Eye Care Partners | [Front Office Specialist - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9003667002) | Topeka, KS |  | 2026-12-31 |  |
 | Eye Care Partners | [Front Office Specialist - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9003660002) | Lawrence, KS |  | 2026-12-31 |  |
-| Eye Care Partners | [Sales Associate / Optician - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9003652002) | Lawrence, KS |  | 2026-12-31 |  |
+| Eye Care Partners | [Front Office Specialist - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9003667002) | Topeka, KS |  | 2026-12-31 |  |
 | Eye Care Partners | [Sales Associate / Optician - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9003631002) | Paola, KS |  | 2026-12-31 |  |
-| Eye Care Partners | [Sales Associate / Optician - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9003712002) | Ottawa, KS |  | 2026-12-31 |  |
+| Eye Care Partners | [Sales Associate / Optician - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9003652002) | Lawrence, KS |  | 2026-12-31 |  |
 | Eye Care Partners | [Sales Associate / Optician - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9003696002) | Topeka, KS |  | 2026-12-31 |  |
+| Eye Care Partners | [Sales Associate / Optician - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9003712002) | Ottawa, KS |  | 2026-12-31 |  |
 | Hearst | [Broadcast Operations Technician](https://job-boards.greenhouse.io/hearst/jobs/4571682009) | Cincinnati, OH, United States |  | 2026-12-31 |  |
 | Home Genius Exteriors | [Customer Care Associate](https://home-genius-exteriors.breezy.hr/p/a44104bc21d1-customer-care-associate) | Streetsboro, OH | $18 to $20/hour | 2026-12-31 |  |
 | Humana | [Receptionist](https://careers.humana.com/us/en/job/R-440309) | Lauderdale Lakes, Florida, United States of America | $38,000 to $45,800 | 2026-12-31 |  |
@@ -179,9 +244,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | DH Pace | [Management Trainee, Assistant Manager](https://job-boards.greenhouse.io/dhpace/jobs/5521267008) | Las Vegas NV |  | 2026-12-30 |  |
 | Distro | [Service Operations Distribution Specialist](https://jobs.lever.co/distro/fdc861c3-e682-4e31-b7bf-01397fb1e390) | Miami, Florida | $15 to $20/hour | 2026-12-30 |  |
 | Eating Recovery Center | [Program Coordinator](https://job-boards.greenhouse.io/erc8585757pathlight53t353/jobs/4571533009) | CA-Sacramento | $21 to $29/hour | 2026-12-30 | FY2026 H-1B LCAs (4) |
-| Eye Care Partners | [Front Office Specialist](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9003024002) | Mesa, AZ |  | 2026-12-30 |  |
-| Eye Care Partners | [Front Office Specialist](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9002840002) | Green Valley, AZ |  | 2026-12-30 |  |
 | Eye Care Partners | [Front Office Specialist](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9002799002) | Sierra Vista, AZ |  | 2026-12-30 |  |
+| Eye Care Partners | [Front Office Specialist](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9002840002) | Green Valley, AZ |  | 2026-12-30 |  |
+| Eye Care Partners | [Front Office Specialist](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9003024002) | Mesa, AZ |  | 2026-12-30 |  |
 | Eye Care Partners | [Sales Associate / Optician - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9002862002) | Manhattan, KS |  | 2026-12-30 |  |
 | First American | [Associate Administrative Assistant (In Office)](https://careers.firstam.com/us/en/job/R059986) | New York, New York, United States of America | $19.28 to $25.70/hour | 2026-12-30 |  |
 | Frost Bank | [Commercial Appraisal Analyst I](https://careers.frostbank.com/us/en/job/R262501) | San Antonio, Texas, United States of America |  | 2026-12-30 | FY2026 H-1B LCAs (18) |
@@ -368,7 +433,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Serenity Mental Health Centers | [Events & Marketing Coordinator](https://apply.workable.com/j/A11C5EBEE0) | Sandy Springs, Georgia, United States |  | 2026-12-29 |  |
 | Silverado | [Part Time Maintenance Assistant (AM)](https://job-boards.greenhouse.io/silverado/jobs/5338641007) | Tustin, California | $20 to $22/hour | 2026-12-29 |  |
 | SoFi | [Collections Associate](https://sofi.com/careers/job/8241756003?gh_jid=8241756003) | UT - Cottonwood Heights |  | 2026-12-29 |  |
-| SoFi | [Recruiting Coordinator (Contract)](https://sofi.com/careers/job/8238155003?gh_jid=8238155003) | CA - San Francisco HQ; WA - Seattle; NY - New York City |  | 2026-12-29 |  |
+| SoFi | [Recruiting Coordinator (Contract)](https://sofi.com/careers/job/8238155003?gh_jid=8238155003) | CA - San Francisco; WA - Seattle; NY - New York City |  | 2026-12-29 |  |
 | Sunsrce | [ID - Warehouse Associate/Driver - Boise, ID](https://jobs.lever.co/sunsrce/6177fd27-1d89-46cc-ab1c-b1fa2fd2d19f) | Boise, ID 83704 |  | 2026-12-29 |  |
 | Tend | [Treatment Coordinator](https://app.careerpuck.com/job-board/tend/job/5338599007?gh_jid=5338599007) | Arlington, VA | $20 to $28/hour | 2026-12-29 |  |
 | The Scion Group | [Assistant Community Manager](https://job-boards.greenhouse.io/thesciongroupllc/jobs/9001069002) | Tenn, Knoxville, Tennessee, United States |  | 2026-12-29 | no visa sponsorship |
@@ -521,7 +586,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Verizon | [Retail Sales Associate](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/106-Town-Center-Pkwy-Slidell-Louisiana/Retail-Sales-Associate_R-1101800) | 106 Town Center Pkwy, Slidell, Louisiana | $16 to $21/hour | 2026-12-25 |  |
 | Verizon | [Retail Sales Associate](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/15239-W-119th-ST-Olathe-Kansas/Retail-Sales-Associate_R-1101260-1) | 15239 W 119th ST, Olathe, Kansas | $16 to $21/hour | 2026-12-25 |  |
 | YQN | [Supply Chain Management Trainee - Savannah GA](https://job-boards.greenhouse.io/yqn/jobs/4568790009) | Pooler, Georgia, United States, Buford, Georgia, United States |  | 2026-12-25 | visa sponsorship possible |
-| AdvisaCare | [Intake Coordinator](https://apply.workable.com/j/6CACF00B31) | East Lansing, Michigan, United States |  | 2026-12-25 |  |
 | Steno | [Inside Sales Account Executive](https://ats.rippling.com/steno-careers-page/jobs/1be5460a-22fb-472e-9206-6b9b7d8808d4) | Remote (United States) | $6,000/month | 2026-12-25 |  |
 | Charter Communications | [Advertising Account Executive](https://jobs.spectrum.com/job/killeen/advertising-account-executive/4673/104791705536) | Killeen, Texas |  | 2026-12-25 | no visa sponsorship |
 | The Pokémon Company International | [Logistics Coordinator](https://job-boards.greenhouse.io/pokemoncareers/jobs/8208860003) | Bellevue, Washington, United States | $92,200 to $132,000 | 2026-12-25 |  |
@@ -569,9 +633,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Envoy | [SMB Account Executive](https://jobs.ashbyhq.com/Envoy/db008e0b-f70b-4c5e-bf8b-18942158e841) | San Francisco, CA |  | 2026-12-24 |  |
 | Expeditors | [Critical Logistics Services Coordinator - Weekends](https://jobs.smartrecruiters.com/Expeditors/744000168788566-critical-logistics-services-coordinator-weekends-) | Doral, Florida, us |  | 2026-12-24 |  |
 | Eye Care Partners | [Front Office Specialist](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8999104002) | Fayetteville, NC |  | 2026-12-24 |  |
+| Eye Care Partners | [Front Office Specialist](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8998914002) | Raleigh, NC |  | 2026-12-24 |  |
 | Eye Care Partners | [Front Office Specialist](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8999047002) | Mobile, AL |  | 2026-12-24 |  |
 | Eye Care Partners | [Front Office Specialist](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8998969002) | Fredericksburg, VA |  | 2026-12-24 |  |
-| Eye Care Partners | [Front Office Specialist](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8998914002) | Raleigh, NC |  | 2026-12-24 |  |
 | Fiserv | [Collections Associate](https://careers.fiserv.com/us/en/job/R-10407565) | Marietta, Georgia, United States of America |  | 2026-12-24 | no visa sponsorship |
 | Flexport | [Rotational Development Program](https://job-boards.greenhouse.io/flexport/jobs/8512086) | San Francisco, California, United States |  | 2026-12-24 | FY2026 H-1B LCAs (29) |
 | Huntington Bank | [Personal Production Assistant - Raleigh NC](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Raleigh-NC/Personal-Production-Assistant---Raleigh-NC_R0078822) | Raleigh, NC |  | 2026-12-24 | no visa sponsorship |
@@ -594,7 +658,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Moonshot | [Planner (Pass-Through)](https://job-boards.greenhouse.io/moonshot/jobs/4567755009) | Lewisville |  | 2026-12-24 |  |
 | Nourish | [Provider Partnerships Associate (Territory Sales)](https://job-boards.greenhouse.io/usenourish/jobs/5511801008) | Charlottesville, VA |  | 2026-12-24 | FY2026 H-1B LCAs (4) |
 | OneCrew | [Business Development Representative](https://jobs.ashbyhq.com/onecrew/ebe445f7-c6cd-4433-be7b-4f5d955382d7) | Austin, TX |  | 2026-12-24 | no visa sponsorship |
-| Orchestra | [Experiential Coordinator](https://job-boards.greenhouse.io/orchestra/jobs/8999356002) | New York, N.Y. (hybrid) | $55,000 | 2026-12-24 |  |
 | Phipps Conservatory | [Business Office Administrative Assistant](https://phippsconservatory.bamboohr.com/careers/133) | Pittsburgh, Pennsylvania, United States |  | 2026-12-24 |  |
 | Primoris | [Scheduling and Data Coordinator](https://prim.wd108.myworkdayjobs.com/Primoris/job/Little-Canada-MN/Scheduling-and-Data-Coordinator_JR103805) | Little Canada, MN | $24/hour | 2026-12-24 |  |
 | Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000168808549-restaurant-zone-manager) | Woodbury, MN, us |  | 2026-12-24 |  |
@@ -609,7 +672,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | San Francisco Campus for Jewish Living | [Junior IT Service Desk Analyst](https://job-boards.greenhouse.io/sanfranciscocampusforjewishliving/jobs/4562230009) | 302 Silver Ave. San Francisco, CA 94112 |  | 2026-12-24 |  |
 | Silverado | [Part Time Receptionist (PM)](https://job-boards.greenhouse.io/silverado/jobs/5336084007) | Brea, California | $17 to $18.50/hour | 2026-12-24 |  |
 | SLB | [Sourcing Specialist](https://careers.slb.com/jobdescription.aspx?id=EF24807-en_US%201) | Houston, United States |  | 2026-12-24 |  |
-| Small Girls PR | [Experiential Coordinator](https://job-boards.greenhouse.io/smallgirlspr2/jobs/8999219002) | New York, N.Y. (hybrid) | $55,000 | 2026-12-24 |  |
 | Tanium | [Quoting Operations Analyst](https://job-boards.greenhouse.io/tanium/jobs/8510284) | Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Rest | $68,000 to $104,000 | 2026-12-24 | FY2026 H-1B LCAs (1) |
 | Truist | [Fraud Specialist I](https://careers.truist.com/us/en/job/R0122783) | Charlotte, North Carolina, USA |  | 2026-12-24 | no visa sponsorship |
 | UnitedHealth Group | [Business Development Analyst - Field Based in Nevada](https://careers.unitedhealthgroup.com/job/las-vegas/business-development-analyst-field-based-in-nevada/34088/104966819040) | Las Vegas, Nevada | $24 to $43/hour | 2026-12-24 |  |
@@ -618,7 +680,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | UT Southwestern | [Certified Ophthalmic Assistant (Ft. Worth)](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=990898&lang=en) | Texas-Fort Worth-600 South Main street |  | 2026-12-24 |  |
 | Verizon | [Retail Sales Associate](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/401-W-81st-Ave-Merrillville-Indiana/Retail-Sales-Associate_R-1105212) | 401 W 81st Ave, Merrillville, Indiana | $16 to $21/hour | 2026-12-24 |  |
 | Window Nation | [Installation Coordinator](https://jobs.lever.co/windownation/5c9a11b6-4e7f-427f-9253-c29ee08b4451) | Buffalo, NY |  | 2026-12-24 | no visa sponsorship |
-| Biocytogen | [Business Operations Associate](https://apply.workable.com/j/8A4CF1BF25) | Waltham, Massachusetts, United States |  | 2026-12-24 |  |
 | CATHEXIS | [Junior Legal Analyst (req-338)](https://apply.workable.com/j/DABD25C360) | Arlington, Virginia, United States | $80,000 to $95,000 | 2026-12-24 | clearance |
 | Clarkston Consulting | [Recruiting Coordinator](https://apply.workable.com/j/542F9C1DEA) | Durham, North Carolina, United States (hybrid) |  | 2026-12-24 |  |
 | ConsumerAffairs | [Jr. Content Operations Associate - CONTRACT](https://apply.workable.com/j/3E3ADBC4B4) | United States |  | 2026-12-24 |  |
@@ -695,64 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168569956-sales-associate) | Fresno, CA, us |  | 2026-12-23 |  |
 | Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168570065-sales-associate) | Bakersfield, CA, us |  | 2026-12-23 |  |
 | Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168566459-sales-associate) | Tucson, AZ, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168565579-sales-associate) | Scottsdale, AZ, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168564919-sales-associate) | Queen Creek, AZ, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168552311-sales-associate) | Phoenix, AZ, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168551015-sales-associate) | Peoria, AZ, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168551477-sales-associate) | Mesa, AZ, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168551947-sales-associate) | Goodyear, AZ, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168552370-sales-associate) | Albuquerque, NM, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168551298-sales-associate) | Pinecrest, FL, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168550290-sales-associate) | Prosper, TX, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168548172-sales-associate) | Arlington, TX, us |  | 2026-12-23 |  |
-| Comstock | [Security Officer Mon - Thurs 12pm-6pm, Fri - Sat 1pm-9pm](https://job-boards.greenhouse.io/comstock/jobs/4564037009) | Fairfax, VA | $18 to $18.50/hour | 2026-12-23 |  |
-| Connections Health Solutions | [Case Manager (Part Time, .4 Days)](https://job-boards.greenhouse.io/connectionshealthsolutions/jobs/4566455009) | San Francisco, California, United States |  | 2026-12-23 |  |
-| Crossroads Inc | [Case Manager](https://crossroadsinc.bamboohr.com/careers/1076) | Phoenix, Arizona, United States |  | 2026-12-23 | clearance |
-| Dandy | [Product Line Business Development Representative](https://jobs.ashbyhq.com/dandy/0344d651-75f9-48af-a508-6cc7eae09d11) | USA - Lehi UT |  | 2026-12-23 |  |
-| Destination | [Entry Level / Online Scheduling Coordinator](https://jobs.lever.co/destinationknot/5bd93f11-f4ea-4d85-995a-d3c124c066db) | New York (remote) |  | 2026-12-23 |  |
-| Destination | [Entry-Level Hospitality Support Coordinator](https://jobs.lever.co/destinationknot/47daed61-b9e7-43dd-a821-b6b5981aa026) | Houston, Texas (remote) |  | 2026-12-23 |  |
-| DH Pace | [Invoicing Support](https://job-boards.greenhouse.io/dhpace/jobs/5519040008) | Olathe KS |  | 2026-12-23 |  |
-| DH Pace | [Manager Trainee](https://job-boards.greenhouse.io/dhpace/jobs/5518849008) | Denver CO | $23 to $35/hour | 2026-12-23 |  |
-| Dozee | [Installation Specialist](https://jobs.lever.co/dozee/2f92b6ba-0c2d-43ac-907b-1cffea06a806) | Dallas/Fort Worth, Texas |  | 2026-12-23 |  |
-| Dozee | [Installation Specialist](https://jobs.lever.co/dozee/cacd9374-513d-4297-8a73-e60a414cc618) | Ohio |  | 2026-12-23 |  |
-| Emerson (NI) | [Supply Chain Analyst](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015893) | Boulder, CO, United States | $70,000 to $90,000 | 2026-12-23 | no visa sponsorship |
-| EquipmentShare | [Business Development Representative](https://www.equipmentshare.com/careers/openings/?gh_jid=8444108) | Columbia, MO (Headquarters) |  | 2026-12-23 |  |
-| Eye Care Partners | [Front Office Specialist](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8996986002) | Alexandria, VA |  | 2026-12-23 |  |
-| Eye Care Partners | [Sales Associate / Optician - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8997161002) | Affton, MO |  | 2026-12-23 |  |
-| Eye Care Partners | [Sales Associate / Optician - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8997309002) | Farmington, MO |  | 2026-12-23 |  |
-| Eye Care Partners | [Sales Associate / Optician - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8997320002) | Union, MO |  | 2026-12-23 |  |
-| Eye Care Partners | [Sales Associate / Optician - Training Provided!](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8997342002) | Chesterfield, MO |  | 2026-12-23 |  |
-| Fiserv | [Warehouse Associate](https://careers.fiserv.com/us/en/job/R-10409366) | Shoreview, Minnesota, United States of America | $20 to $22/hour | 2026-12-23 | no visa sponsorship |
-| Foley | [Business Development Representative](https://jobs.ashbyhq.com/foley/1ee1b72f-5c8d-42ee-88d6-24b01af764fd) | Boston Office |  | 2026-12-23 |  |
-| GLG | [Associate, Client Success – Mandarin Speaking](https://glginsights.com/careers/jobs/8241012003?gh_jid=8241012003) | Austin |  | 2026-12-23 |  |
-| HackerRank | [Account Executive - Mid Market](https://job-boards.greenhouse.io/hackerrank/jobs/8509591) | Hybrid in Santa Clara, CA and Hybrid in Mountain View, CA | $125,000 | 2026-12-23 |  |
-| Henry Ford Health | [Food Service Assistant](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017596006-food-service-assistant) | Wyandotte, MI, us |  | 2026-12-23 |  |
-| Highstreet | [Resource Management Lead - Early-Career Leadership Opportunity / MBA Graduate(1668)](https://jobs.lever.co/highstreetit/5968e57d-07df-421a-ab92-c36231b148ff) | United States |  | 2026-12-23 |  |
-| Ingram Content Group | [Client Services Coordinator](https://jobs.smartrecruiters.com/IngramContentGroup1/744000168620640-client-services-coordinator) | La Vergne, TN, us | $18.35 to $22.20/hour | 2026-12-23 |  |
-| J&J Snack Foods | [Sales Planning Analyst](https://job-boards.greenhouse.io/jjsnackfoods/jobs/5515403008) | TN - La Vergne |  | 2026-12-23 |  |
-| JPMorgan Chase | [Business Relationship Manager I - Officer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812928) | Hickory Hills, IL, United States |  | 2026-12-23 |  |
-| JPMorgan Chase | [Business Relationship Manager I - Officer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818908) | Fullerton, CA, United States |  | 2026-12-23 |  |
-| JPMorgan Chase | [Business Relationship Manager I - Officer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819162) | Berkeley, CA, United States |  | 2026-12-23 |  |
-| JPMorgan Chase | [Business Relationship Manager I - Officer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819278) | Federal Way, WA, United States |  | 2026-12-23 |  |
-| Jubilee Housing | [Bilingual Spanish English Resident Services Coordinator](https://ats.rippling.com/jubilee-housing/jobs/e389a516-3ca5-425c-91f2-bb191603856a) | Washington, DC |  | 2026-12-23 |  |
-| Kimball Equipment Company | [Heavy Equipment Warehouse Associate](https://job-boards.greenhouse.io/kimballequipmentcompany/jobs/6304489004) | Spanish Fork, Utah, United States |  | 2026-12-23 |  |
-| Macy's | [Assistant Textile Designer-Home](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/95975) | New York, NY, United States |  | 2026-12-23 |  |
-| Marksman Security LLC | [Security Officer - FLEX](https://job-boards.greenhouse.io/marksman/jobs/4566481009) | Plano, Texas |  | 2026-12-23 |  |
-| Mercor | [Data Partnerships Associate](https://jobs.ashbyhq.com/mercor/63c60be0-6b52-4037-910f-dae8d21aa41d) | San Francisco |  | 2026-12-23 |  |
-| Misfits Market | [2nd Shift CHI - Forklift Receiving Associate](https://job-boards.greenhouse.io/misfitsmarket/jobs/8237206003) | Northlake, IL | $20/hour | 2026-12-23 | FY2026 H-1B LCAs (1) |
-| Natera | [Human Resource Coordinator](https://job-boards.greenhouse.io/natera/jobs/6250163004) | Pleasanton, CA; San Carlos, CA |  | 2026-12-23 | FY2026 H-1B LCAs (71) |
-| Navy Federal Credit Union | [Business Transform Analyst I](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/35683) | Winchester, VA, United States |  | 2026-12-23 | FY2026 H-1B LCAs (120) |
-| NBCUniversal | [Analyst I, Technology Asset Supply Chain](https://jobs.smartrecruiters.com/NBCUniversal3/744000168604079-analyst-i-technology-asset-supply-chain) | Orlando, Florida, us |  | 2026-12-23 |  |
-| NerdWallet | [Mid-Market Account Executive](https://jobs.ashbyhq.com/nerdwallet/157fd40c-1ab3-4b2c-abdb-753533c34ee7) | New York, NY |  | 2026-12-23 | FY2026 H-1B LCAs (5) |
-| Openly | [Inside Territory Manager - Northeast (Remote, US)](https://jobs.ashbyhq.com/openly/7682a809-8044-4745-8a5d-0ac73c68d2f3) | Remote - United States |  | 2026-12-23 |  |
-| Penske Media Corp. | [She Media: Temporary Media & Events Coordinator](https://www.pmc.com/join-our-team/?gh_jid=4766607005#/jobs/4766607005) | New York - New York City Office | $33.50/hour | 2026-12-23 | FY2026 H-1B LCAs (2) |
-| Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000168624785-restaurant-manager) | Addison, TX, us |  | 2026-12-23 |  |
-| Raising Cane's | [Hourly Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000168622209-hourly-restaurant-zone-manager) | Baton Rouge, LA, us |  | 2026-12-23 |  |
-| Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000168600751-restaurant-manager) | Summerville, SC, us |  | 2026-12-23 |  |
-| Raising Cane's | [Restaurant Manager (Hourly Manager)](https://jobs.smartrecruiters.com/RaisingCanes/744000168593729-restaurant-manager-hourly-manager-) | Commack, NY, us |  | 2026-12-23 |  |
-| Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000168592309-restaurant-zone-manager) | Lawton, OK, us |  | 2026-12-23 |  |
-| Raising Cane's | [Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000168588439-restaurant-zone-manager) | Blaine, MN, us |  | 2026-12-23 |  |
-| Raising Cane's | [Restaurant Manager - Relocation Assistance to Danvers, MA!](https://jobs.smartrecruiters.com/RaisingCanes/744000168566647-restaurant-manager-relocation-assistance-to-danvers-ma-) | Portsmouth, NH, us |  | 2026-12-23 |  |
-| Raising Cane's | [Restaurant Manager - Relocation Assistance to Danvers, MA!](https://jobs.smartrecruiters.com/RaisingCanes/744000168566618-restaurant-manager-relocation-assistance-to-danvers-ma-) | Portland, ME, us |  | 2026-12-23 |  |
-| Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000168561869-restaurant-manager) | Houston, TX, us |  | 2026-12-23 |  |
-| Raising Cane's | [Hourly Restaurant Zone Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000168542377--hourly-restaurant-zone-manager) | Florence, KY, us |  | 2026-12-23 |  |

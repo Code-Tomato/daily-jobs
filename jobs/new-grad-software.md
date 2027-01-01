@@ -1,11 +1,17 @@
 # New grad and entry level: Software engineering
 
-1,613 open, newest first (by the date the scraper first saw them), updated 2026-12-31. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,609 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Dext Capital | [AO Credit Analyst I](https://ats.rippling.com/dext-capital-llc/jobs/d8042e75-16ee-43c0-b10d-fa2bf0586c0f) | Lake Oswego, OR | $55,000 to $65,000 | 2027-01-01 |  |
+| Lyntris | [C2 Infrastructure Engineer](https://ats.rippling.com/accelintjobboardtest/jobs/cfd6d54c-690d-41eb-8cee-7bcef0ef0ff5) | San Diego, CA |  | 2027-01-01 | US citizens/persons only |
+| Lyntris | [Microsoft Windows Infrastructure Engineer](https://ats.rippling.com/accelintjobboardtest/jobs/1c6c0d4c-360f-4a87-88c3-a592d1ba0d7f) | San Diego, CA |  | 2027-01-01 | US citizens/persons only |
+| Surge Staffing | [Quality Assurance Technician - CMM Operator](https://surge.breezy.hr/p/1a4898825a53-quality-assurance-technician-cmm-operator) | Bucyrus, OH | $23/hour | 2027-01-01 |  |
+| Redwood Credit Union | [DevOps Engineer I](https://jobs.lever.co/redwoodcu/69c327df-2541-4395-b14a-2f66d3236bf4) | Napa, California | $100,604 to $118,351 | 2027-01-01 |  |
+| Gavin de Becker & Associates | [IT Helpdesk / IT Support Specialist (Entry-Level)](https://job-boards.greenhouse.io/gavindebeckerassociates/jobs/7445311) | San Antonio, TX | $45,000 to $60,000 | 2027-01-01 |  |
 | Google | [Systems Architecture Engineer, Communication Theory, PhD, Early Career](https://www.google.com/about/careers/applications/jobs/results/115136473895707334) | Sunnyvale, CA, USA / San Jose, CA, USA | $138,000 to $197,000 | 2026-12-31 | FY2026 H-1B LCAs (8,870) |
 | MD Anderson | [Associate Cybersecurity Analyst](https://jobs.mdanderson.org/search/jobdetails/associate-cybersecurity-analyst/c9b8497c-048e-4ce7-804e-ed2d53d0eb88) | Houston, Texas, US | $102,500 | 2026-12-31 |  |
 | Bland | [Internal Platform Engineer](https://jobs.ashbyhq.com/bland/1dccae4d-33aa-48d4-af15-eb29829c11b9) | San Francisco |  | 2026-12-31 |  |
@@ -70,7 +76,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Orca Bio | [Specialist, Quality Assurance, Swing Shift](https://jobs.lever.co/orcabiosystems/45c7890c-f2cf-4362-bfa1-27979b46e2cf) | Princeton, NJ |  | 2026-12-22 |  |
 | T-Rex Solutions | [Junior Java Developer](https://www.trexsolutionsllc.com/current-opportunities-at-trex/?gh_jid=8996229002) | 100% Remote | $65,000 to $87,000 | 2026-12-22 | US citizens/persons only, clearance |
 | Verista, Inc. | [Automation Engineer](https://job-boards.greenhouse.io/veristainc/jobs/5513044008) | Fishers, IN | $90,000 to $120,000 | 2026-12-22 |  |
-| WM (Waste Management) | [CDL Truck Driver -Commercial Front End Loader PTO, Home Daily, Day 1 Benefits](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356991) | Vero Beach, FL, United States |  | 2026-12-22 |  |
 | Everlaw | [Software Engineer I](https://job-boards.greenhouse.io/everlaw/jobs/4705236006) | Oakland, California, United States | $140,000 | 2026-12-22 | FY2026 H-1B LCAs (15) |
 | ION Group | [Software Developer, 2027 Leadership Development Program, Uniondale](https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98) · Winter 2026 | Uniondale, New York |  | 2026-12-21 |  |
 | Cognizant | [Full Stack Software Developer](https://careers.cognizant.com/us-en/jobs/00071257501/full-stack-software-developer/) | New Jersey, New Jersey, United States |  | 2026-12-21 |  |
@@ -110,7 +115,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Appian Corporation | [Solution Engineering Analyst (Dec 2026 Grads)](https://job-boards.greenhouse.io/appian/jobs/8458492) | McLean, Virginia |  | 2026-12-18 | FY2026 H-1B LCAs (22) |
 | BGE, Inc | [NORTH AUSTIN - Transportation, New Grad](https://job-boards.greenhouse.io/bgeinc/jobs/5514091008) | 101 W Louis Henna Blvd, Suite 400, Austin, Texas 78728 |  | 2026-12-18 |  |
 | BGE Inc. Campus | [NORTH AUSTIN - Transportation, New Grad](https://job-boards.greenhouse.io/bgeinccampus/jobs/5514092008) | 101 W Louis Henna Blvd, Suite 400, Austin, Texas 78728 |  | 2026-12-18 |  |
-| BMO | [Cyber Security Data Protection Engineer (New or Recent Graduate)](https://jobs.bmo.com/us/en/job/R260033013) | Chicago, Illinois, United States of America | $55,000 to $110,000 | 2026-12-18 |  |
 | Evio | [Associate AI Software Engineer](https://job-boards.greenhouse.io/evio/jobs/4765515005) | Remote, United States | $85,000 to $100,000 | 2026-12-18 |  |
 | Gauntlet | [Software Engineer (Early Career)](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565) | New York City / San Francisco / Los Angeles / Remote |  | 2026-12-18 |  |
 | Hermeus | [Cybersecurity Analyst](https://jobs.lever.co/hermeus/052211c1-9a98-4d94-891a-23b120064cae) | Los Angeles, CA |  | 2026-12-18 | defense-linked, US citizens/persons only |
@@ -279,7 +283,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Affirm | [Software Engineer, Early Career (NYC)](https://job-boards.greenhouse.io/affirm/jobs/8008649003) | New York, New York, United States (remote) | $61/hour | 2026-12-10 | FY2026 H-1B LCAs (85) |
 | Affirm | [Software Engineer, Early Career (SF)](https://job-boards.greenhouse.io/affirm/jobs/8010617003) | San Francisco, California, United States (remote) | $61/hour | 2026-12-10 | FY2026 H-1B LCAs (85) |
 | Beta Bionics, Inc. | [Complaint Handling Specialist](https://beta-bionics-inc.breezy.hr/p/8f824ae3db6e-complaint-handling-specialist) | United States | $66,000 to $75,000 | 2026-12-10 |  |
-| WM (Waste Management) | [CDL Truck Driver - Commercial Front End Loader - Benefits Day ONE](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356948) | Evansville, IN, United States | $24/hour | 2026-12-09 |  |
+| talentpluto | [Software Engineer](https://apply.workable.com/j/0EFF131F07) | San Francisco, California, United States |  | 2026-12-09 |  |
 | Barrios Technology | [Ground Software Engineer](https://careers-barrios.icims.com/jobs/3345/ground-software-engineer/job) | Houston, TX |  | 2026-12-09 | US citizens/persons only |
 | Baylor Scott & White Health | [Analytics Developer 1](https://jobs.bswhealth.com/us/en/job/26021960) | Remote, United States | $60,798 to $91,228 | 2026-12-09 | FY2026 H-1B LCAs (13) |
 | Cisco | [Software Engineer Data & AI I (Full Time) – United States](https://careers.cisco.com/global/en/job/2024526) | San Jose, California, United States of America | $107,800 to $157,400 | 2026-12-09 |  |
@@ -296,7 +300,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | United Placement Group | [AI Developer (Claude + Python) - Bradenton / Sarasota (On-Site)](https://apply.workable.com/j/4B78B681E6) | Bradenton, Florida, United States |  | 2026-12-09 |  |
 | Restaurant365 | [IT Support Operations Specialist](https://jobs.lever.co/restaurant365/e581f40b-0772-4df3-b246-88be1ca848b0) | Denver, CO (hybrid) | $72,500 to $85,000 | 2026-12-09 |  |
 | talentpluto | [Forward Deployed Engineer](https://apply.workable.com/j/F489E10223) | San Francisco, California, United States |  | 2026-12-09 |  |
-| talentpluto | [Software Engineer](https://apply.workable.com/j/0EFF131F07) | San Francisco, California, United States |  | 2026-12-09 |  |
 | Neuralink | [Software Engineer, Hippocampus](https://boards.greenhouse.io/neuralink/jobs/6521585003?gh_jid=6521585003) | Austin, Texas, United States |  | 2026-12-09 | FY2026 H-1B LCAs (23) |
 | ByteDance | [Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start](https://joinbytedance.com/search/7717152533458979125) | San Jose, California, United States of America |  | 2026-12-09 | FY2026 H-1B LCAs (660) |
 | ByteDance | [Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start](https://joinbytedance.com/search/7717151597931776309) | Seattle, Washington, United States of America |  | 2026-12-09 | FY2026 H-1B LCAs (660) |
@@ -426,7 +429,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Thrivent | [Associate Engineer - QA, Thrivent Asset Management](https://thrivent.wd5.myworkdayjobs.com/External/job/MN---Minneapolis/Associate-Engineer---QA--Thrivent-Asset-Management_REQ-48353) | MN - Minneapolis (hybrid) | $72,031 to $97,455 | 2026-11-26 |  |
 | Nationwide | [Engineer, Software Engineer](https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Iowa---Des-Moines-1100-Locust-Street/Engineer--Software-Engineer_101372-1) | Iowa - Des Moines, 1100 Locust Street (hybrid) | $60,900 to $113,300 | 2026-11-25 |  |
 | City of New York | [Quality Assurance Auditor](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017084106-quality-assurance-auditor) | New York City, NY, us |  | 2026-11-25 |  |
-| Applied Materials | [Software Engineer II New College Grad- Master's (Chandler, AZ)](https://amat.wd1.myworkdayjobs.com/External/job/ChandlerAZ/Software-Engineer-II-New-College-Grad--Master-s--Chandler--AZ-_R2627909) | Chandler,AZ | $108,000 to $148,500 | 2026-11-25 |  |
 | Cox Enterprises | [Software Engineer I - 13851](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Software-Engineer-I----13851_R202684592-1) | Atlanta GA |  | 2026-11-25 | no visa sponsorship |
 | CVS Health | [Claim Benefit Specialist](https://jobs.cvshealth.com/us/en/job/R1100443) | Work At Home, Phoenix, Arizona,United States | $17 to $28.46/hour | 2026-11-25 |  |
 | Kyndryl | [SQL Server Database Administrator](https://kyndryl.wd5.myworkdayjobs.com/KyndrylProfessionalCareers/job/Dallas-USDALFRI-Frisco-AI-HUB/SQL-Server-Database-Administrator_R-72339-1) | Dallas (USDALFRI) Frisco AI HUB | $55,200 to $119,040 | 2026-11-25 | US citizens/persons only |
@@ -456,7 +458,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | webAI | [Jr Software Developer](https://jobs.ashbyhq.com/webAI/571ff25a-c3ad-44f5-8f35-f4a7944899df) | Austin, TX |  | 2026-11-24 |  |
 | HPE | [Embedded Software Developer - Entry](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-2) | Spring, Texas, United States of America | $73,900 to $170,800 | 2026-11-24 |  |
 | M&T Bank | [Software Engineer - .Net / API](https://mtb.wd5.myworkdayjobs.com/MTB/job/Philadelphia-PA/Software-Engineer---Net---API_R88163) | Philadelphia, PA | $89,000 to $148,300 | 2026-11-21 | FY2026 H-1B LCAs (52), no visa sponsorship |
-| ServiceNow | [Assoc Software Engineer](https://jobs.smartrecruiters.com/ServiceNow/744000162837679-assoc-software-engineer) | Santa Clara, CALIFORNIA, us | $121,051 to $136,000 | 2026-11-21 | FY2026 H-1B LCAs (656) |
 | Accenture Federal Services | [ServiceNow Jr. Developer (O&M)](https://boards.greenhouse.io/accenturefederalservices/jobs/4707684006?gh_jid=4707684006) | Herndon, VA |  | 2026-11-21 | defense-linked, clearance |
 | Garmin | [Software Engineer 1](https://careers.garmin.com/careers-home/jobs/21486) | Salem, Oregon |  | 2026-11-21 |  |
 | Guidehouse | [Data Analyst (Dashboard Developer)](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---Remote-Any-location/Data-Analyst--Dashboard-Developer-_46807) | US - Remote (Any location) | $68,000 to $113,000 | 2026-11-21 | FY2026 H-1B LCAs (24), US citizens/persons only |
@@ -492,7 +493,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Woodard & Curran | [2027 Entry-level Instrumentation, Controls & Automation Engineer (St. Charles, MO)](https://jobs.lever.co/woodardcurran/31e5954e-76c5-4021-af09-af45b26fdc61) | St. Charles, MO |  | 2026-11-20 | FY2026 H-1B LCAs (1), no visa sponsorship |
 | Motive | [Associate Solutions Engineer, Commercial (Austin - Onsite)](https://job-boards.greenhouse.io/gomotive/jobs/7251832002) | Hybrid - Austin, Texas; United States - Austin, Texas | $70,000 to $75,000 | 2026-11-20 | FY2026 H-1B LCAs (1) |
 | ByteDance | [IT Management Engineer](https://joinbytedance.com/search/7709718981412423941) | Ashburn, Virginia, United States of America |  | 2026-11-20 | FY2026 H-1B LCAs (660) |
-| Savvy | [Forward Deployed Engineer](https://jobs.ashbyhq.com/savvy/90602fc4-1827-406c-beba-16cd602e8344) | NYC Office |  | 2026-11-19 |  |
+| Savvy | [Forward Deployed Engineer](https://jobs.ashbyhq.com/savvy/90602fc4-1827-406c-beba-16cd602e8344) | NYC |  | 2026-11-19 |  |
 | Jack Link's Protein Snacks | [Quality Assurance Technician](https://jobs.smartrecruiters.com/JackLinksProteinSnacks/744000162379639-quality-assurance-technician) | New Glarus, WI, us | $17 to $25/hour | 2026-11-19 |  |
 | Kira | [Software Engineer (Entry Level)](https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7) | New York or San Francisco | $115,000 | 2026-11-19 |  |
 | Neal R Gross & Co | [Digital Court Reporter (Contract)](https://apply.workable.com/j/73C56942BA) | Laramie, Wyoming, United States | $25 to $45/hour | 2026-11-19 |  |
@@ -755,4 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | 360 IT Professionals | [Oregon_Jr. ASP.NET Developer_Javamail exp_w2](https://jobs.smartrecruiters.com/360ITProfessionals1/743999653424082-oregon-jr-asp-net-developer-javamail-exp-w2) | Salem, OR, us |  | 2026-11-05 |  |
 | 360 IT Professionals | [Local Only! Need Jr .NET Developer](https://jobs.smartrecruiters.com/360ITProfessionals1/743999651690835-local-only-need-jr-net-developer) | Raleigh, NC, us |  | 2026-11-05 |  |
 | 360 IT Professionals | [Jr. Network engineer_PBX, mobile device exp-Richmond VA](https://jobs.smartrecruiters.com/360ITProfessionals1/743999650682341-jr-network-engineer-pbx-mobile-device-exp-richmond-va) | Richmond, VA, us |  | 2026-11-05 |  |
-| 360 IT Professionals | [Junior VB.NET Developer/Programmer](https://jobs.smartrecruiters.com/360ITProfessionals1/115737715-junior-vb-net-developer-programmer) | Raleigh, NC, us |  | 2026-11-05 |  |

@@ -1,11 +1,18 @@
 # Early careers at employers with H-1B filing history: Hardware, chips and embedded
 
-367 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
+374 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Siemens | [Electrical Assembler - 1st Shift](https://jobs.siemens.com/en_US/externaljobs/JobDetail/534330) | Wendell, North Carolina, United States of America | $20.36/hour | 2027-01-01 | FY2026 H-1B LCAs (68) |
+| Kiewit | [Civil Engineer Intern - Kiewit Power Engineering (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lenexa-Civil-Engineer-Intern-Kiewit-Power-Engineering-%28Summer-2027%29-KS/1461631700/) · Summer 2027 | Lenexa, KS, US |  | 2027-01-01 | FY2026 H-1B LCAs (17) |
+| Kiewit | [Electrical Design Intern - Kiewit Power Engineering (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lenexa-Electrical-Design-Intern-Kiewit-Power-Engineering-%28Summer-2027%29-KS/1461634500/) · Summer 2027 | Lenexa, KS, US |  | 2027-01-01 | FY2026 H-1B LCAs (17) |
+| Kiewit | [Structural Engineer Intern - Kiewit Power Engineering (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lenexa-Structural-Engineer-Intern-Kiewit-Power-Engineering-%28Summer-2027%29-KS/1461637600/) · Summer 2027 | Lenexa, KS, US |  | 2027-01-01 | FY2026 H-1B LCAs (17) |
+| Kiewit | [Structural Design Intern - Kiewit Power Engineering (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lenexa-Structural-Design-Intern-Kiewit-Power-Engineering-%28Summer-2027%29-KS/1461650900/) · Summer 2027 | Lenexa, KS, US |  | 2027-01-01 | FY2026 H-1B LCAs (17) |
+| Kiewit | [Mechanical Design Intern - Kiewit Power Engineering (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lenexa-Mechanical-Design-Intern-Kiewit-Power-Engineering-%28Summer-2027%29-KS/1461655800/) · Summer 2027 | Lenexa, KS, US |  | 2027-01-01 | FY2026 H-1B LCAs (17) |
+| Kiewit | [Commissioning Engineer Intern - Kiewit Power Engineering (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lenexa-Commissioning-Engineer-Intern-Kiewit-Power-Engineering-%28Summer-2027%29-KS/1461659300/) · Summer 2027 | Tampa, FL, US |  | 2027-01-01 | FY2026 H-1B LCAs (17) |
 | Google | [Silicon Digital Design Engineer, PhD, Early Career, 2027 Start](https://www.google.com/about/careers/applications/jobs/results/139167400032379590) | Sunnyvale, CA, USA / San Jose, CA, USA | $138,000 to $197,000 | 2026-12-31 | FY2026 H-1B LCAs (8,870) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=9003592002) | Calabash, NC 28467 / 33.913507446 / -78.568103836 | $16/hour | 2026-12-31 | FY2026 H-1B LCAs (1) |
 | BAYADA Home Health Care | [Direct Support Professional (DSP)](https://jobs.bayada.com/en/jobs?gh_jid=8936929002) | Wilmington, NC 28401 / 34.228886611 / -77.938820083 | $16/hour | 2026-12-31 | FY2026 H-1B LCAs (1) |

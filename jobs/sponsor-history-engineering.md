@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: Other engineering
 
-133 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
+133 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City and County of San Francisco | [San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Engineering Intern (L](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017680366-san-francisco-municipal-transportation-agency-student-intern-program-summer-2027-5381-engineering-intern-level-2-) · Summer 2027 | San Francisco, CA, us | $40.77/hour | 2027-01-01 | FY2026 H-1B LCAs (7) |
 | Diamond Foundry | [Summer R&D Intern](https://jobs.lever.co/diamondfoundry/f8007144-e63d-4bea-8936-85af8a1697ff) · Summer | Bay Area, California | $30,000 | 2026-12-30 | FY2026 H-1B LCAs (9) |
 | LG Energy Solution Arizona | [Engineer I, Production](https://job-boards.greenhouse.io/lgenergyaz/jobs/5369341008) | Queen Creek, Arizona |  | 2026-12-30 | FY2026 H-1B LCAs (13) |
 | Intuitive Surgical | [Reinforcement Learning Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000169163197-reinforcement-learning-engineer-intern) | Sunnyvale, CA, us |  | 2026-12-29 | FY2026 H-1B LCAs (19) |
@@ -49,7 +50,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Entegris | [Product Development Engineering Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Chaska-MN/Product-Development-Engineering-Intern_REQ-15875) · Summer 2027 | Chaska, MN | $20 to $30/hour | 2026-11-13 | FY2026 H-1B LCAs (29) |
 | Entegris | [Product Design R&D Intern - Summer 2027](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Colorado-Springs-CO/Product-Design-R-D-Intern---Summer-2027_REQ-15877) · Summer 2027 | Colorado Springs, CO | $20 to $30/hour | 2026-11-13 | FY2026 H-1B LCAs (29) |
 | Kiewit | [Piping Engineer Intern (Summer 2027) - Kiewit OGC Engineering](https://kiewitcareers.kiewit.com/job/Houston-Piping-Engineer-Intern-%28Summer-2027%29-Kiewit-OGC-Engineering-TX-77001/1443822200/) · Summer 2027 | Houston, TX, US |  | 2026-11-12 | FY2026 H-1B LCAs (17) |
-| ServiceNow | [Assoc Detection Engineering Intern](https://jobs.smartrecruiters.com/ServiceNow/744000161210069-assoc-detection-engineering-intern-) | Kirkland, Washington, us | $50.12/hour | 2026-11-12 | FY2026 H-1B LCAs (656) |
 | AtriCure | [R&D Engineer](https://job-boards.greenhouse.io/atricure/jobs/4480201009) | Mason, OH |  | 2026-11-12 | FY2026 H-1B LCAs (8) |
 | Entegris | [New Product Introduction Engineering Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Colorado-Springs-CO/New-Product-Introduction-Engineering-Intern_REQ-15880) · Summer 2027 | Colorado Springs, CO | $20 to $30/hour | 2026-11-11 | FY2026 H-1B LCAs (29) |
 | Entegris | [R&D Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Franklin-MA/R-D-Intern_REQ-15857-1) · Summer 2027 | Franklin, MA | $20 to $30/hour | 2026-11-11 | FY2026 H-1B LCAs (29) |

@@ -1,11 +1,25 @@
 # Early careers at employers with H-1B filing history: Skilled trades, service and retail
 
-731 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
+738 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Texas Instruments | [Entry Level Equipment Technician (Dallas/Richardson, TX)](https://careers.ti.com/en/sites/CX_1/job/25020932) | Dallas, TX, United States |  | 2027-01-01 | FY2026 H-1B LCAs (165) |
+| Texas Instruments | [Entry Level Equipment Technician (Sherman, TX)](https://careers.ti.com/en/sites/CX_1/job/25020933) | Sherman, TX, United States |  | 2027-01-01 | FY2026 H-1B LCAs (165) |
+| Texas Instruments | [Entry Level Equipment Technician (Lehi, UT)](https://careers.ti.com/en/sites/CX_1/job/25020935) | Lehi, UT, United States |  | 2027-01-01 | FY2026 H-1B LCAs (165) |
+| Texas Instruments | [Entry Level Equipment Technician (South Portland, ME)](https://careers.ti.com/en/sites/CX_1/job/25020937) | South Portland, ME, United States |  | 2027-01-01 | FY2026 H-1B LCAs (165) |
+| Texas Instruments | [DoW SkillBridge / Equipment Technician Intern (Lehi, UT)](https://careers.ti.com/en/sites/CX_1/job/25020938) | Lehi, UT, United States |  | 2027-01-01 | FY2026 H-1B LCAs (165) |
+| Texas Instruments | [DoW SkillBridge / Equipment Technician Intern (South Portland, ME)](https://careers.ti.com/en/sites/CX_1/job/25020939) | South Portland, ME, United States |  | 2027-01-01 | FY2026 H-1B LCAs (165) |
+| Texas Instruments | [DoW SkillBridge / Equipment Technician Intern (Dallas/Richardson, TX)](https://careers.ti.com/en/sites/CX_1/job/25020941) | Dallas, TX, United States |  | 2027-01-01 | FY2026 H-1B LCAs (165) |
+| Aspen Skiing Company | [PM Back Server - Element 47 - Winter](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000169543729-pm-back-server-element-47-winter) | Aspen, CO, us |  | 2027-01-01 | FY2026 H-1B LCAs (1) |
+| Northwestern Memorial Healthcare | [Housekeeper Full time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169539839-housekeeper-full-time-days) | Winfield, IL, us |  | 2027-01-01 | FY2026 H-1B LCAs (69) |
+| Northwestern Memorial Healthcare | [OR EVS Technician Full time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169535019--or-evs-technician-full-time-days) | Winfield, IL, us |  | 2027-01-01 | FY2026 H-1B LCAs (69) |
+| Northwestern Memorial Healthcare | [Housekeeper Part time Second shift](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169534769-housekeeper-part-time-second-shift) | Winfield, IL, us |  | 2027-01-01 | FY2026 H-1B LCAs (69) |
+| Northwestern Memorial Healthcare | [Housekeeper Full time Nights](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169534599-housekeeper-full-time-nights) | Winfield, IL, us |  | 2027-01-01 | FY2026 H-1B LCAs (69) |
+| Northwestern Memorial Healthcare | [Housekeeper-Emergency Dept Full Time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169531229-housekeeper-emergency-dept-full-time-days) | Geneva, IL, us |  | 2027-01-01 | FY2026 H-1B LCAs (69) |
+| Quadient | [Field Service Technician](https://jobs.smartrecruiters.com/Quadient1/744000169531799-field-service-technician) | Columbus, OH, us (hybrid) |  | 2027-01-01 | FY2026 H-1B LCAs (5) |
 | Northwestern Memorial Healthcare | [OR EVS Technician Full time Second shift](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169529630--or-evs-technician-full-time-second-shift) | Geneva, IL, us |  | 2026-12-31 | FY2026 H-1B LCAs (69) |
 | Avery Dennison | [Label Machine Operator, 2nd shift, 2pm-10:30pm Tuesday-Saturday](https://jobs.smartrecruiters.com/AveryDennison/744000169404260-label-machine-operator-2nd-shift-2pm-10-30pm-tuesday-saturday) | Cypress, CA, us |  | 2026-12-31 | FY2026 H-1B LCAs (16) |
 | Avery Dennison | [Label Machine Operator, Night Shift Sun- Tues](https://jobs.smartrecruiters.com/AveryDennison/744000169395659-label-machine-operator-night-shift-sun-tues) | Charlotte, NC, us |  | 2026-12-31 | FY2026 H-1B LCAs (16) |
@@ -165,7 +179,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Qualcomm | [Engineering Technician, HSIO & DDR Characterization](https://careers.qualcomm.com/careers/job/446722793480) | San Diego, CA, US | $34.20 to $51.30/hour | 2026-12-23 | FY2026 H-1B LCAs (45) |
 | Avery Dennison | [Label Machine Operator, Day Shift Sun-Weds](https://jobs.smartrecruiters.com/AveryDennison/744000168262689-label-machine-operator-day-shift-sun-weds) | Bensalem Township, PA, us | $20/hour | 2026-12-22 | FY2026 H-1B LCAs (16) |
 | Black & Veatch | [4664 - Operator Equip Apprentice 2](https://careers.bv.com/BirdElectric/job/4664-Operator-Equip-Apprentice-2-TX/1468389333/) | TX, US |  | 2026-12-22 | FY2026 H-1B LCAs (113), visa sponsorship possible |
-| Intuitive Surgical | [Engineering Technician 1- Swing](https://jobs.smartrecruiters.com/Intuitive/744000168291320-engineering-technician-1-swing) | Peachtree Corners, GA, us |  | 2026-12-22 | FY2026 H-1B LCAs (19) |
 | Konecranes | [Industrial Technician - Frankfort, KY](https://jobs.smartrecruiters.com/Konecranes/744000168255349-industrial-technician-frankfort-ky) | Midway, us | $22 to $48/hour | 2026-12-22 | FY2026 H-1B LCAs (1) |
 | Konecranes | [Industrial Site Technician - Lafayette, IN](https://jobs.smartrecruiters.com/Konecranes/744000168250097-industrial-site-technician-lafayette-in) | Lafayette, IN, us | $22 to $48/hour | 2026-12-22 | FY2026 H-1B LCAs (1) |
 | Konecranes | [Crane Technician - Swing Shift - Lafayette, IN](https://jobs.smartrecruiters.com/Konecranes/744000168252799-crane-technician-swing-shift-lafayette-in) | Lafayette, IN, us | $22 to $48/hour | 2026-12-22 | FY2026 H-1B LCAs (1) |
@@ -187,13 +200,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Louis Dreyfus Company | [Grader / Scale Operator](https://jobs.smartrecruiters.com/LouisDreyfusCompany/744000167708510-grader-scale-operator) | Upper Sandusky, OH, us |  | 2026-12-18 | FY2026 H-1B LCAs (9) |
 | Northwestern Memorial Healthcare | [Housekeeper Part time Second shift](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167719016-housekeeper-part-time-second-shift) | Winfield, IL, us |  | 2026-12-18 | FY2026 H-1B LCAs (69) |
 | Symbotic | [Cell Operator](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Las-Vegas-NV/Cell-Operator_R8805) | USA Las Vegas, NV | $24 to $26/hour | 2026-12-18 | FY2026 H-1B LCAs (63) |
-| Keystone Clearwater Solutions | [Diesel Mechanic – Pumps & Equipment](https://keystoneclear.pinpointhq.com/en/postings/494c816e-2e2a-433e-a5c6-11983b57de85) | Triadelphia, West Virginia |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
-| Keystone Clearwater Solutions | [Diesel Mechanic – Pumps & Equipment](https://keystoneclear.pinpointhq.com/en/postings/b8a7189d-d453-4b9a-9774-a510ce5e05d9) | Washington, Pennsylvania |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
-| Keystone Clearwater Solutions | [Diesel Mechanic – Pumps & Equipment](https://keystoneclear.pinpointhq.com/en/postings/f1aff08a-f7b9-4634-8e8c-20ed441b83e4) | Steubenville, Ohio |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
-| Keystone Clearwater Solutions | [Diesel Mechanic – Pumps & Equipment](https://keystoneclear.pinpointhq.com/en/postings/0910c790-2008-45e4-a56d-89b40f8fa8ae) | Moundsville, West Virginia |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
 | Keystone Clearwater Solutions | [Diesel Mechanic – Pumps & Equipment](https://keystoneclear.pinpointhq.com/en/postings/570dd5b1-60d4-4f1c-adb3-fc85afa41c56) | Mansfield, Pennsylvania |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
 | Keystone Clearwater Solutions | [Diesel Mechanic – Pumps & Equipment](https://keystoneclear.pinpointhq.com/en/postings/38b16c05-15f0-4421-a052-8c8b6c197947) | Williamsport, Pennsylvania |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
-| Keystone Clearwater Solutions | [Diesel Mechanic – Pumps & Equipment](https://keystoneclear.pinpointhq.com/en/postings/a3995114-85ed-4219-8ae4-d57fb24d427f) | Cadiz, Ohio |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
 | Keystone Clearwater Solutions | [Diesel Mechanic – Pumps & Equipment](https://keystoneclear.pinpointhq.com/en/postings/e1eeb5c7-5bc8-49a0-9815-cdda7fd370f0) | Elmira, New York |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
 | Keystone Clearwater Solutions | [Diesel Mechanic – Pumps & Equipment](https://keystoneclear.pinpointhq.com/en/postings/039db06f-5435-4fb5-a3fa-8ac6d86de86d) | Towanda, Pennsylvania |  | 2026-12-18 | FY2026 H-1B LCAs (1) |
 | Nordstrom | [Service Desk Technician 1 (Remote)](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/United-States/Technician-1--Remote-_R-904097-1) | United States (remote) | $18.25 to $38.50/hour | 2026-12-17 | FY2026 H-1B LCAs (163) |
@@ -377,7 +385,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Republic Services | [Technician I - TSDF-1](https://jobs.republicservices.com/us/en/job/R-188835) | Tampa, Florida, United States of America |  | 2026-11-21 | FY2026 H-1B LCAs (17) |
 | Baylor Scott & White Health | [Histotechnician 1](https://jobs.bswhealth.com/us/en/job/26021184) | Temple, Texas, United States |  | 2026-11-21 | FY2026 H-1B LCAs (13) |
 | Industrial Electric Manufacturing | [Test Technician I](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4517699009) | Fremont, California, United States | $23.55 to $30.75/hour | 2026-11-21 | FY2026 H-1B LCAs (1) |
-| Leland Saylor Associates | [Document Control Technician I](https://job-boards.greenhouse.io/lelandsaylorassociates/jobs/8406475) | Los Angeles, CA (hybrid) |  | 2026-11-21 | FY2026 H-1B LCAs (4) |
 | Loenbro | [Apprentice Electrician](https://job-boards.greenhouse.io/loenbro/jobs/4517681009) | Huntsville, AL |  | 2026-11-21 | FY2026 H-1B LCAs (4) |
 | Republic Services | [Environmental Technician - CL](https://jobs.republicservices.com/us/en/job/R-188840) | Livingston, Louisiana, United States of America |  | 2026-11-21 | FY2026 H-1B LCAs (17) |
 | Republic Services | [Diesel Mechanic C](https://jobs.republicservices.com/us/en/job/R-188936) | Scottdale, Pennsylvania, United States of America |  | 2026-11-21 | FY2026 H-1B LCAs (17) |

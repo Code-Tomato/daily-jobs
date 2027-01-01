@@ -1,11 +1,12 @@
 # New grad and entry level: Design and creative
 
-182 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
+182 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| ODK Media Inc | [Jr. Visual Designer (Motion & Graphic Design)](https://odkmedia.bamboohr.com/careers/163) | Irvine, California, United States |  | 2027-01-01 | FY2026 H-1B LCAs (2), no visa sponsorship |
 | City of New York | [Natural Resources Designer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017662356-natural-resources-designer) | Rego Park, NY, us |  | 2026-12-30 |  |
 | Clera | [Founding Product Designer](https://jobs.ashbyhq.com/Clera/d01eaa8c-b85c-4685-bdf8-8322f410fab8) | San Francisco | $150,000 to $250,000 | 2026-12-30 | visa sponsorship possible |
 | TEGNA Inc. | [Producer](https://boards.greenhouse.io/tegnainc/jobs/5335419007?gh_jid=5335419007) | KIII-TV Corpus Christi |  | 2026-12-29 |  |
@@ -98,7 +99,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Panasonic North America | [Technician I Visual Inspection, Rotating Days / C-Shift / 7AM-7PM](https://careers.na.panasonic.com/careers-home/jobs/51991) | Sparks, Nevada |  | 2026-11-11 |  |
 | AccuWeather | [Weather Graphics Production Artist](https://job-boards.greenhouse.io/accuweather/jobs/8367396) | State College, PA |  | 2026-11-10 | FY2026 H-1B LCAs (1) |
 | RTM Business Group | [Junior Producer](https://apply.workable.com/j/C95C318714) | Georgia, United States (hybrid) | $50,000 to $70,000 | 2026-11-07 |  |
-| ConsumerAffairs | [Video Producer](https://apply.workable.com/j/45BACC36FD) | Tulsa, Oklahoma, United States |  | 2026-11-06 |  |
 | Airrack | [Junior Producer](https://apply.workable.com/j/BE04CD0080) | Los Angeles, California, United States |  | 2026-11-06 |  |
 | NewSpring Church | [Children's Ministry Designer-Illustrator](https://newspring.bamboohr.com/careers/97) | Anderson, South Carolina, United States |  | 2026-11-05 |  |
 | ARC'TERYX | [Colour Designer 1, Footwear](https://jobs.lever.co/arcteryx.com/d13eb8f4-c1a1-42a5-b27c-6326ac92a8a5) | Portland, Oregon | $70,000 to $92,000 | 2026-11-05 |  |

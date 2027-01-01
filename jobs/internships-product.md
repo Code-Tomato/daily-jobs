@@ -1,6 +1,6 @@
 # Internships and co-ops: Product, program and project management
 
-218 open, newest first (by the date the scraper first saw them), updated 2026-12-31.
+214 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -100,8 +100,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | HPE | [Go-to-Market - Project Manager Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Go-to-Market---Project-Manager-Intern_1216628) | Spring, Texas, United States of America | $26 to $30/hour | 2026-11-17 |  |
 | T-Mobile | [Summer 2027 Assoc Program Manager Internship](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Assoc-Program-Manager-Internship_REQ381566) · Summer 2027 | Overland Park, Kansas | $27 to $50/hour | 2026-11-17 |  |
 | Fanatics Collectibles | [Summer 2027 Internship - Product Management Intern](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507819009) · Summer 2027 | Seattle, WA, United States | $27/hour | 2026-11-16 |  |
-| ServiceNow | [Sr Outbound Product Manager Intern (MBA Summer 2027)](https://jobs.smartrecruiters.com/ServiceNow/744000161590090-sr-outbound-product-manager-intern-mba-summer-2027-) · Summer 2027 | San Diego, CALIFORNIA, us | $55.46 to $71/hour | 2026-11-14 | FY2026 H-1B LCAs (656) |
-| ServiceNow | [Sr Inbound Product Manager Intern (MBA Summer 2027)](https://jobs.smartrecruiters.com/ServiceNow/744000161584449-sr-inbound-product-manager-intern-mba-summer-2027-) · Summer 2027 | San Diego, CALIFORNIA, us | $55.46 to $71/hour | 2026-11-14 | FY2026 H-1B LCAs (656) |
 | NetApp | [Intern - Product Manager](https://netapp.eightfold.ai/careers/job/45500454) | San Jose, CA, USA Office (SANJOSE) |  | 2026-11-14 | FY2026 H-1B LCAs (164) |
 | Entegris | [Associate Product Manager Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Chaska-MN/Associate-Product-Manager-Intern_REQ-15844) · Summer 2027 | Chaska, MN | $20 to $30/hour | 2026-11-13 | FY2026 H-1B LCAs (29) |
 | Entegris | [Product Management Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Rockrimmon-Colorado-Springs-CO/Product-Management-Intern_REQ-15838) · Summer 2027 | Rockrimmon, Colorado Springs, CO | $20 to $30/hour | 2026-11-13 | FY2026 H-1B LCAs (29) |
@@ -153,8 +151,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Rise8 | [SkillBridge Intern - Product Manager](https://job-boards.greenhouse.io/rise8/jobs/4359627007) | Remote |  | 2026-11-04 | US citizens/persons only |
 | Technergetics | [SkillBridge Project Management Internship](https://job-boards.greenhouse.io/technergetics/jobs/4345298006) | Remote |  | 2026-11-04 | US citizens/persons only |
 | ProSidian Consulting, LLC | [Program Manager - Youth Apprenticeships Project](https://jobs.smartrecruiters.com/prosidianconsulting/743999686635345-program-manager-youth-apprenticeships-project) | Charlotte, NC, us |  | 2026-11-04 |  |
-| Applied Materials | [Summer 2027 Data Intelligence/Technical Program Management Intern- Master's (Santa Clara, CA)](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Intelligence-Technical-Program-Management-Intern--Master-s--Santa-Clara--CA-_R2627705) · Summer 2027 | Santa Clara,CA |  | 2026-11-03 |  |
-| Applied Materials | [Summer 2027 Technical Project/Program Management Intern- Master's (Santa Clara, CA)](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Technical-Project-Program-Management-Intern--Master-s--Santa-Clara--CA-_R2627706) · Summer 2027 | Santa Clara,CA |  | 2026-11-03 |  |
 | Motorola Solutions | [Program Manager Intern - Summer 2027](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Program-Manager-Intern---Summer-2027_R69762) · Summer 2027 | Plantation, FL |  | 2026-11-02 | conditional CPT, FY2026 H-1B LCAs (143), F1 Visa on CPT accepted only for masters-level students |
 | Microsoft | [Business Program Manager, Global Intern Experience & Innovation](https://apply.careers.microsoft.com/careers/job/1970393557043712) | Redmond, WA, US | $97,600 to $206,400 | 2026-11-02 | FY2026 H-1B LCAs (6,067) |
 | HP Inc | [Product Management Intern](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Product-Management-Intern_UNI4358-1) · Winter 2027 | Spring, Texas, United States of America | $23 to $28/hour | 2026-11-02 | no visa sponsorship |

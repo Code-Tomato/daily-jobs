@@ -1,11 +1,14 @@
 # New grad and entry level: Science and research
 
-770 open, newest first (by the date the scraper first saw them), updated 2026-12-31. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+772 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Integral Molecular | [Research Associate](https://job-boards.greenhouse.io/integralmolecular/jobs/5522373008) | Philadelphia, PA |  | 2027-01-01 |  |
+| Northwestern Memorial Healthcare | [Clinical Lab Assistant - Central Specimen Receiving, Full-Time, Evenings](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169550579-clinical-lab-assistant-central-specimen-receiving-full-time-evenings) | Chicago, IL, us |  | 2027-01-01 | FY2026 H-1B LCAs (69) |
+| City of Hope | [Clinical Technician Cytogenetics](https://www.cityofhopejobs.org/job/12940/clinical-technician-cytogenetics-pathology-clinical-laboratory-us-ca-duarte/) | Duarte, CA, US |  | 2027-01-01 |  |
 | Eurofins | [Analytical Chemist, Entry Level](https://jobs.smartrecruiters.com/Eurofins/744000169481759-analytical-chemist-entry-level) | Easton, MD, us |  | 2026-12-31 |  |
 | A-TEK Inc. | [Associate Scientist I El Paso](https://job-boards.greenhouse.io/atek/jobs/5521465008) | El Paso, Texas, United States |  | 2026-12-31 | US citizens/persons only |
 | Christus Health | [Medical Laboratory Technician I - Lab AdminGeneral](https://careers.christushealth.org/opportunity/medical-laboratory-technician-i-lab-admingeneral-412161) | Bossier City, LA, US |  | 2026-12-31 | FY2026 H-1B LCAs (40) |
@@ -118,7 +121,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | PitchBook Data | [Primary Research Associate, Spanish Speaking](https://job-boards.greenhouse.io/pitchbookdata/jobs/4732912006) | New York, New York, United States |  | 2026-12-17 | FY2026 H-1B LCAs (12), no visa sponsorship |
 | Pplm | [Laboratory Testing Personnel (Medical Lab Technologist)](https://jobs.lever.co/pplm/96f7fd18-aad2-4ac0-bfa9-c9f0c883f68b) | Boston, MA |  | 2026-12-17 |  |
 | Lila Sciences | [Scientist I, Translational Biology](https://job-boards.greenhouse.io/lilasciences/jobs/4548721009) | Cambridge, MA USA | $108,000 to $144,000 | 2026-12-16 | FY2026 H-1B LCAs (46) |
-| Revolution Medicines | [Scientist I, Process Chemistry](https://www.revmed.com/careers-list/?gh_jid=8234616003) | Redwood City, California, United States | $119,000 to $149,000 | 2026-12-16 | FY2026 H-1B LCAs (31) |
+| Revolution Medicines | [Scientist I, Process Chemistry](https://www.revmed.com/careers-list/?gh_jid=8234616003) | Redwood City, California, United States | $132,000 to $165,000 | 2026-12-16 | FY2026 H-1B LCAs (31) |
 | AbbVie | [Scientist I](https://jobs.smartrecruiters.com/AbbVie/3743990017459316-scientist-i) | North Chicago, IL, us |  | 2026-12-16 | FY2026 H-1B LCAs (178) |
 | AECOM | [Entry Level Air Quality Scientist](https://jobs.smartrecruiters.com/AECOM2/744000167246689-entry-level-air-quality-scientist) | Austin, TX, us |  | 2026-12-16 | US citizens/persons only |
 | Baylor Scott & White Health | [Lab Tech 2](https://jobs.bswhealth.com/us/en/job/26022297) | Bee Cave, Texas, United States |  | 2026-12-16 | FY2026 H-1B LCAs (13) |
@@ -313,7 +316,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Eurofins | [Lab Tech/CLS I, II, or III - Tues-Sat, 1:00AM-9:30AM](https://jobs.smartrecruiters.com/Eurofins/744000162762060-lab-tech-cls-i-ii-or-iii-tues-sat-1-00am-9-30am) | Lenexa, KS, us |  | 2026-11-21 | no visa sponsorship |
 | Plasmidsaurus | [R&D Research Associate](https://jobs.ashbyhq.com/plasmidsaurus/e09f7f31-8ddf-416b-9a3c-926259fc300e) | San Francisco |  | 2026-11-21 | FY2026 H-1B LCAs (6) |
 | Prolific Machines | [Scientist, Protein Engineering & High-Throughput Screening](https://jobs.lever.co/prolific-machines/80db353b-0bc1-4672-b9b4-1cd6a84eb3d2) | Emeryville, California |  | 2026-11-21 | FY2026 H-1B LCAs (1) |
-| Revolution Medicines | [Safety Scientist](https://www.revmed.com/careers-list/?gh_jid=8208896003) | Redwood City, California, United States | $143,000 to $178,000 | 2026-11-21 | FY2026 H-1B LCAs (31) |
+| Revolution Medicines | [Safety Scientist](https://www.revmed.com/careers-list/?gh_jid=8208896003) | Redwood City, California, United States | $155,000 to $194,000 | 2026-11-21 | FY2026 H-1B LCAs (31) |
 | UnitedHealth Group | [Clinical Research Coordinator- Remote](https://careers.unitedhealthgroup.com/job/mount-kisco/clinical-research-coordinator-remote/34088/103563681040) | Mount Kisco, New York (remote) | $24 to $43/hour | 2026-11-21 |  |
 | University of Chicago | [Junior Research Technician](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Junior-Research-Technician_JR35928) | Chicago, IL | $19.23 to $26.44/hour | 2026-11-21 | FY2026 H-1B LCAs (15) |
 | UT Southwestern | [Clinical Research Coordinator I, Pediatric Cystic Fibrosis](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=989003&lang=en) | Texas-Dallas-5323 Harry Hines Blvd |  | 2026-11-21 |  |
@@ -594,7 +597,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Eye Care Partners | [Clinical Research Coordinator - Ophthalmology](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=8533332002) | Blue Ash, Ohio |  | 2026-11-04 |  |
 | GenScript | [Order Management Associate Scientist](https://job-boards.greenhouse.io/genscript/jobs/5116456007) | Piscataway, New Jersey, United States | $60,000 | 2026-11-04 |  |
 | Sadnaconsulting Com | [Mobile Lab Technician](https://jobs.gem.com/sadnaconsulting-com/am9icG9zdDpo9XxRjw8kpEY-1_YKrmEk) | New Martinsville |  | 2026-11-04 |  |
-| Integral Molecular | [Research Associate](https://job-boards.greenhouse.io/integralmolecular/jobs/4108503008) | Philadelphia, PA |  | 2026-11-04 |  |
 | Terasaki Institute for Biomedical Innovation | [Research Associate](https://terasakiinstitute.bamboohr.com/careers/52) | Woodland Hills, California, United States |  | 2026-11-04 |  |
 | Alabama Oncology | [Lab Technician/ Medical Assistant - Grandview Clinic Location](https://alabama-oncology.breezy.hr/p/9d5ed3936d23-lab-technician-medical-assistant-grandview-clinic-location) | Birmingham, AL (hybrid) |  | 2026-11-04 |  |
 | ProSidian Consulting, LLC | [JUNIOR GEOLOGIST/HYDROGEOLOGIST (A016)](https://jobs.smartrecruiters.com/prosidianconsulting/743999859703713-junior-geologist-hydrogeologist-a016-) | Jacksonville, FL, us |  | 2026-11-04 | US citizens/persons only |
@@ -754,5 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | UTRGV | [Graduate Research Assistant for Occupational Therapy 2026-2027](https://careers.utrgv.edu/postings/51691) | Rio Grande Valley, Texas |  | 2026-10-20 |  |
 | Christus Health | [Histologist - Laboratory](https://careers.christushealth.org/opportunity/histologist-laboratory-360421) | Tyler, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (40) |
 | UTRGV | [Graduate Research Assistant](https://careers.utrgv.edu/postings/51474) | Edinburg, Texas |  | 2026-10-20 |  |
-| UTMB Health | [Graduate Assistant, Microbiology And Immunology](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2603493&lang=en) | United States-Texas-Galveston |  | 2026-10-20 |  |
-| Tenet Healthcare | [Cath Lab Tech](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603012730) | Glendale, AZ, United States |  | 2026-10-20 |  |

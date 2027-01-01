@@ -1,11 +1,15 @@
 # Internships and co-ops: Other
 
-1,460 open, newest first (by the date the scraper first saw them), updated 2026-12-31. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,457 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| City of New York | [Correspondence Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682811-correspondence-intern) | New York City, NY, us |  | 2027-01-01 |  |
+| City of New York | [Adjudications Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017683076-adjudications-intern) | New York City, NY, us |  | 2027-01-01 |  |
+| City of New York | [Census Field Intern - PAR](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682836-census-field-intern-par) | New York, NY, us |  | 2027-01-01 |  |
+| RosaicLabs | [Platforms - Intern](https://jobs.lever.co/rosaiclabs/ee22c3b4-9a3d-433d-adb2-6bb0affb126c) | Santa Clara, CA |  | 2027-01-01 | FY2026 H-1B LCAs (7) |
 | AEG Worldwide | [Spring Intern, Product Knowledge (AXS)](https://job-boards.greenhouse.io/aegworldwide/jobs/8971827002) · Spring | Los Angeles, CA |  | 2026-12-31 |  |
 | AXS | [Spring Intern, Product Knowledge (AXS)](https://job-boards.greenhouse.io/axs/jobs/8971826002) · Spring | Los Angeles, CA |  | 2026-12-31 |  |
 | M/I Homes | [Design Center Intern - Summer 2027](https://apply.workable.com/j/A8393764B6) · Summer 2027 | Naperville, Illinois, United States | $22 to $26/hour | 2026-12-31 |  |
@@ -291,7 +295,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | North Suburban Legal Aid Clinic | [Law Student Internship](https://nslegalaid.bamboohr.com/careers/52) · Summer 2027 | Highland Park, Illinois, United States (hybrid) |  | 2026-12-07 |  |
 | North Suburban Legal Aid Clinic | [Undergraduate Student Internship](https://nslegalaid.bamboohr.com/careers/53) · Summer 2027 | Highland Park, Illinois, United States |  | 2026-12-07 |  |
 | Thrive Scholars | [Academies Intern](https://ats.rippling.com/thrive-scholars-jobs/jobs/c9186e1d-9c52-4d4e-ae15-38ad43092ef7) · Summer 2027 | Remote (United States) | $18/hour | 2026-12-07 |  |
-| Paul Bunyan Communications | [GIS Internship](https://paulbunyancommunications.bamboohr.com/careers/52) | Bemidji, Minnesota, United States |  | 2026-12-07 |  |
 | Saronic | [EHS Intern (Summer 2027)](https://jobs.ashbyhq.com/saronic/45058422-8f60-426d-af8a-a5567d68deb7) · Summer 2027 | Austin, TX |  | 2026-12-07 | defense-linked, US citizens/persons only |
 | Sierra Space | [2027 Summer Internship - Real Estate / Facilities](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Real-Estate---Facilities_R26627-1) · Summer 2027 | Louisville, CO | $27 to $38.50/hour | 2026-12-06 | US citizens/persons only |
 | Sierra Space | [2027 Summer Internship - Real Estate](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Real-Estate_R26628-1) · Summer 2027 | Louisville, CO | $27 to $38.50/hour | 2026-12-06 | US citizens/persons only |
@@ -426,7 +429,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Yelp | [Community Intern, Central Valley North](https://www.yelp.careers/us/en/job/14995) | Fresno, California, United States | $18/hour | 2026-11-25 |  |
 | Yelp | [Community Intern, Honolulu](https://www.yelp.careers/us/en/job/15029) | Honolulu, Hawaii, United States | $18/hour | 2026-11-25 |  |
 | Capital Technology Group | [Summer Internship - Agile](https://boards.greenhouse.io/capitaltg/jobs/5307095007?gh_jid=5307095007) · Summer 2027 | Hybrid (Silver Spring, MD) | $800 to $900/week | 2026-11-24 |  |
-| Dreamgolf | [Agronomy Internship at The Lido](https://jobs.lever.co/dreamgolf/36e221a6-e1e4-4126-97c4-f3162893ae80) | Nekoosa, WI |  | 2026-11-24 |  |
 | GM | [2027 Summer Intern – Global Product Development](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Global-Product-Development_JR-202624624) · Summer 2027 | Warren, Michigan, United States of America (hybrid) |  | 2026-11-24 | no visa sponsorship |
 | IMA Financial Group | [Retirement Intern - Summer 2027](https://imacorp.com/careers/openings/5275186007?gh_jid=5275186007) · Summer 2027 | Atlanta, GA | $18 to $22/hour | 2026-11-24 |  |
 | Oceaneering | [2027 Quality Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11965) | Hanover, MD, United States | $30/hour | 2026-11-24 |  |
@@ -526,7 +528,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Intuitive Machines | [Loads and Dynamics Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=575805&lang=en_US) · Summer 2027 | Houston, TX, US |  | 2026-11-17 | no visa sponsorship |
 | The American Housing Corporation | [Architecture Internship (Summer 2027)](https://jobs.ashbyhq.com/american-housing/951b27c0-38ce-42aa-8cd1-ca7c1db4c0c4) · Summer 2027 | Austin |  | 2026-11-17 |  |
 | Blizzard Entertainment | [Blizzard 2027 Summer Internships - Applied Science (PhD)](https://careers.blizzard.com/global/en/job/R028347) · Summer 2027 | Irvine, California, United States of America | $20 to $50/hour | 2026-11-17 | FY2026 H-1B LCAs (46) |
-| Blue Energy | [Licensing Intern - Summer 27'](https://jobs.ashbyhq.com/blue-energy/dee90df5-22fc-4863-a75a-12075bdc09a5) · Summer 2027 | DC - Chevy Chase, MD |  | 2026-11-17 |  |
 | Blue Energy | [Project Development Intern - Summer 27'](https://jobs.ashbyhq.com/blue-energy/7364b2ee-400a-432f-bec6-790296384f12) · Summer 2027 | DC - Chevy Chase, MD |  | 2026-11-17 |  |
 | BorgWarner | [EPM Support Intern (Year-Round)](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/EPM-Support-Intern--Year-Round-_R2026-4129) | Auburn Hills - Michigan - USA |  | 2026-11-17 | FY2026 H-1B LCAs (3) |
 | Christ Community Church | [Internship](https://christcommunity.bamboohr.com/careers/12) | Huntersville, North Carolina, United States |  | 2026-11-17 |  |
@@ -622,9 +623,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | UCAR / NCAR | [NSF NCAR Earth System Science Internship (NESSI)](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/NSF-NCAR-Earth-System-Science-Internship--NESSI-_REQ-2026-234-1) | Boulder, CO |  | 2026-11-09 | no visa sponsorship |
 | Lehman Daman Construction Services, Inc. | [Co-Op Fall 2027](https://ld2021.bamboohr.com/careers/82) · Fall 2027 | Westerville, Ohio, United States |  | 2026-11-09 |  |
 | Magnet Media, Inc. | [Production Intern Spring 2027](http://www.magnetmediafilms.com/careers?gh_jid=8036329) · Spring 2027 | New York, NY |  | 2026-11-09 |  |
+| The Burnette Agency | [Winter/Spring Semester Internship](https://jobs.smartrecruiters.com/TheBurnetteAgency/743999664782818-winter-spring-semester-internship) · Winter | Atlanta, GA, us |  | 2026-11-09 |  |
 | blackcrows | [Unsolicited Application (no internship) / Candidature spontanée (hors stage)](https://jobs.black-crows.com/jobs/5396474-unsolicited-application-no-internship-candidature-spontanee-hors-stage) | Los Angeles, United States; Chamonix-Mont-Blanc, France; Paris, France |  | 2026-11-09 |  |
 | blackcrows | [Internship - Unsolicited application // Stage/alternance - Candidature spontanée](https://jobs.black-crows.com/jobs/5396414-internship-unsolicited-application-stage-alternance-candidature-spontanee) | Los Angeles, United States; Paris, France; Lausanne, Switzerland; Cham |  | 2026-11-09 |  |
-| The Burnette Agency | [Winter/Spring Semester Internship](https://jobs.smartrecruiters.com/TheBurnetteAgency/743999664782818-winter-spring-semester-internship) · Winter | Atlanta, GA, us |  | 2026-11-09 |  |
 | TechnipFMC | [Field Service Intern](https://careers.technipfmc.com/job/Stephenville-Field-Service-Intern-TX-76401/1448759500/) | Stephenville, TX, US |  | 2026-11-07 |  |
 | TH Experiential | [Production Internship Fall/Winter 2026](https://thexperiential.bamboohr.com/careers/190) · Winter 2026 | New York, New York, United States (Remote) |  | 2026-11-07 |  |
 | Bohler | [Permitting Intern, Summer 2027](https://jobs.gem.com/bohler-/am9icG9zdDqQDfldgG6ExmRA-SlCiLvv) · Summer 2027 | NY - Melville |  | 2026-11-07 | no visa sponsorship, US citizens/persons only |
@@ -735,7 +736,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Martin Concrete | [Intern](https://martinconcrete.bamboohr.com/careers/206) | Kennesaw, Georgia, United States |  | 2026-11-05 |  |
 | Ascension Recovery Services | [Internship](https://ascensionrecovery.bamboohr.com/careers/905) | Remote |  | 2026-11-05 |  |
 | Vital Chemicals USA LLC | [NPI Project Intern](https://vitalchemicalsusa.bamboohr.com/careers/188) | Bowling Green, Ohio, United States |  | 2026-11-05 | FY2026 H-1B LCAs (1) |
-| Dreamgolf | [Agronomy Internship at Sand Valley](https://jobs.lever.co/dreamgolf/07493547-74d6-4f1d-8eba-9a9d5043c4f2) | Nekoosa, WI |  | 2026-11-05 |  |
 | Adjective & Co. | [General Intern](https://jobs.smartrecruiters.com/AdjectiveCo/744000136556430-general-intern) | Jacksonville Beach, FL, us |  | 2026-11-05 |  |
 | Rushton | [2027 Spring Assurance Internship](https://rushton.bamboohr.com/careers/89) · Spring 2027 | Gainesville, Georgia, United States |  | 2026-11-05 |  |
 | Linc | [College Internship 2026/2027](https://linc.bamboohr.com/careers/41) · Fall 2026 | Ohio, United States (Remote) |  | 2026-11-05 |  |
