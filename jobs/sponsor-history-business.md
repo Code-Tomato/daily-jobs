@@ -1,11 +1,13 @@
 # Early careers at employers with H-1B filing history: Business, consulting and operations
 
-1,498 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,500 open, newest first (by the date the scraper first saw them), updated 2027-01-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Baylor Scott & White Health | [Supply Chain Services Tech I (Sat - Wed)](https://jobs.bswhealth.com/us/en/job/26018825) | Temple, Texas, United States |  | 2027-01-02 | FY2026 H-1B LCAs (13) |
+| Hinge Health | [Associate RMA Specialist](https://jobs.ashbyhq.com/hinge-health/f5fd84a2-54a0-4dba-a8a8-28849c7ef222) | Remote US |  | 2027-01-02 | FY2026 H-1B LCAs (15) |
 | City and County of San Francisco | [Junior Clerk (Temporary As-Needed) - Operations - Department of Human Resources (1402)](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017682096-junior-clerk-temporary-as-needed-operations-department-of-human-resources-1402-) | San Francisco, CA, us |  | 2027-01-01 | FY2026 H-1B LCAs (7) |
 | Equinox | [Front Desk Associate, Wisconsin Ave](https://jobs.smartrecruiters.com/Equinox/744000169544159-front-desk-associate-wisconsin-ave) | Washington, DC, us | $18.40/hour | 2027-01-01 | FY2026 H-1B LCAs (1) |
 | tastylive | [Junior Execution Quality Analyst](https://job-boards.greenhouse.io/tastylive/jobs/6307081004) | Chicago, Illinois |  | 2027-01-01 | FY2026 H-1B LCAs (4) |
@@ -754,5 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Hunter Douglas | [2027 MBA Program - Internship](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8014482003?gh_jid=8014482003) | New York, Atlanta, Colorado, Irvine, Florida, Texas |  | 2026-11-05 | FY2026 H-1B LCAs (7) |
 | University of Pikeville | [WS - Spring Term INTERNSHIP - Pike Co Tourism Welcome Center – Tourism Assistant - FWS](https://upike.bamboohr.com/careers/567) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
 | University of Pikeville | [WS - Spring Term INTERNSHIP - Appalachian Center For The Arts Stage Management Intern - FWS](https://upike.bamboohr.com/careers/568) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
-| University of Pikeville | [WS - Spring Term INTERNSHIP - Appalachian Center For The Arts Tech/Design Assistant - FWS](https://upike.bamboohr.com/careers/569) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |
-| University of Pikeville | [WS - Spring Term INTERNSHIP – Athletics - Athletic Administration - FWS](https://upike.bamboohr.com/careers/570) · Spring | Pikeville, Kentucky, United States | $8.75/hour | 2026-11-05 | FY2026 H-1B LCAs (1) |

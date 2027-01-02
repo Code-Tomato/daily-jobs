@@ -1,11 +1,24 @@
 # Early careers at employers with H-1B filing history: Healthcare
 
-3,231 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,244 open, newest first (by the date the scraper first saw them), updated 2027-01-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Baylor Scott & White Health | [Patient Care Technician - Radiology](https://jobs.bswhealth.com/us/en/job/26024068) | Brenham, Texas, United States |  | 2027-01-02 | FY2026 H-1B LCAs (13) |
+| Baylor Scott & White Health | [Patient Transporter 1- Grapevine](https://jobs.bswhealth.com/us/en/job/26023126) | Grapevine, Texas, United States |  | 2027-01-02 | FY2026 H-1B LCAs (13) |
+| Baylor Scott & White Health | [Sterile Processing Tech II](https://jobs.bswhealth.com/us/en/job/26024043) | Pflugerville, Texas, United States |  | 2027-01-02 | FY2026 H-1B LCAs (13) |
+| Baylor Scott & White Health | [Patient Care Technician - Radiology](https://jobs.bswhealth.com/us/en/job/26024072) | Brenham, Texas, United States |  | 2027-01-02 | FY2026 H-1B LCAs (13) |
+| Baylor Scott & White Health | [Patient Services Specialist I / Occupational Medicine / Temple, TX](https://jobs.bswhealth.com/us/en/job/26023018) | Temple, Texas, United States |  | 2027-01-02 | FY2026 H-1B LCAs (13) |
+| Baylor Scott & White Health | [Patient Services Specialist I - M-F, 8am-5pm](https://jobs.bswhealth.com/us/en/job/26023473) | Waco, Texas, United States |  | 2027-01-02 | FY2026 H-1B LCAs (13) |
+| Baylor Scott & White Health | [Patient Care Technician - Radiology](https://jobs.bswhealth.com/us/en/job/26024067) | Brenham, Texas, United States |  | 2027-01-02 | FY2026 H-1B LCAs (13) |
+| Baylor Scott & White Health | [RN IMCU FT Night](https://jobs.bswhealth.com/us/en/job/26024060) | Dallas, Texas, United States |  | 2027-01-02 | FY2026 H-1B LCAs (13) |
+| Baylor Scott & White Health | [LVN](https://jobs.bswhealth.com/us/en/job/26023421) | Waco, Texas, United States |  | 2027-01-02 | FY2026 H-1B LCAs (13) |
+| Baylor Scott & White Health | [Patient Services Specialist I / Primary Care / Frisco, TX](https://jobs.bswhealth.com/us/en/job/26023398) | Frisco, Texas, United States |  | 2027-01-02 | FY2026 H-1B LCAs (13) |
+| Christus Health | [Child Life Specialist I Seasonal - Other Anc Child Life](https://careers.christushealth.org/opportunity/child-life-specialist-i-seasonal-other-anc-child-life-416286) | San Antonio, TX, US |  | 2027-01-02 | FY2026 H-1B LCAs (40) |
+| Baylor Scott & White Health | [Patient Services Specialist I – Referral & Scheduling Contact Center](https://jobs.bswhealth.com/us/en/job/26020029) | Temple, Texas, United States |  | 2027-01-02 | FY2026 H-1B LCAs (13) |
+| Baylor Scott & White Health | [Radiologic Technologist PRN](https://jobs.bswhealth.com/us/en/job/26019220) | Mckinney, Texas, United States |  | 2027-01-02 | FY2026 H-1B LCAs (13) |
 | City and County of San Francisco | [Medical Record Technician (2112) – Department of Public Health - H00188](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017676956-medical-record-technician-2112-department-of-public-health-h00188) | San Francisco, CA, us |  | 2027-01-01 | FY2026 H-1B LCAs (7) |
 | Intuitive Surgical | [Strategic Funding & Patient Access Intern](https://jobs.smartrecruiters.com/Intuitive/744000169536417-strategic-funding-patient-access-intern) | Sunnyvale, CA, us |  | 2027-01-01 | FY2026 H-1B LCAs (19) |
 | Molina Healthcare | [Care Management Processor](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040837) | Des Moines, IA, United States |  | 2027-01-01 | FY2026 H-1B LCAs (43) |
@@ -743,16 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Baylor Scott & White Health | [RN Seasonal Cardiac PCU Days](https://jobs.bswhealth.com/us/en/job/26022834) | Grapevine, Texas, United States |  | 2026-12-17 | FY2026 H-1B LCAs (13) |
 | Baylor Scott & White Health | [RN Emergency Department](https://jobs.bswhealth.com/us/en/job/26022912) | Round Rock, Texas, United States |  | 2026-12-17 | FY2026 H-1B LCAs (13) |
 | Baylor Scott & White Health | [Monitor Tech Nights](https://jobs.bswhealth.com/us/en/job/26022881) | Fort Worth, Texas, United States |  | 2026-12-17 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN Seasonal Acute Surg Onc](https://jobs.bswhealth.com/us/en/job/26022749) | Dallas, Texas, United States | $51/hour | 2026-12-17 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Monitor Tech](https://jobs.bswhealth.com/us/en/job/26022883) | Fort Worth, Texas, United States |  | 2026-12-17 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Patient Care Tech HUC](https://jobs.bswhealth.com/us/en/job/26022859) | Marble Falls, Texas, United States |  | 2026-12-17 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN Patient Advisory Nurse PRN Nights](https://jobs.bswhealth.com/us/en/job/26022910) | Temple, Texas, United States |  | 2026-12-17 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Patient Care Tech HUC Days](https://jobs.bswhealth.com/us/en/job/26021946) | Waxahachie, Texas, United States |  | 2026-12-17 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Certified Medical Assistant Primary Care](https://jobs.bswhealth.com/us/en/job/26022614) | Austin, Texas, United States |  | 2026-12-17 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN Internal Medicine](https://jobs.bswhealth.com/us/en/job/26022175) | Dallas, Texas, United States |  | 2026-12-17 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [Certified Medical Assistant](https://jobs.bswhealth.com/us/en/job/26022685) | Mckinney, Texas, United States |  | 2026-12-17 | FY2026 H-1B LCAs (13) |
-| Baylor Scott & White Health | [RN Med Surg PRN](https://jobs.bswhealth.com/us/en/job/26020619) | Lakeway, Texas, United States |  | 2026-12-17 | FY2026 H-1B LCAs (13) |
-| Celerion | [Participant Screening Nurse- Bilingual](https://jobs.lever.co/celerion/7676dda4-9471-4e70-bb78-28edddc5ce66) | Tempe, AZ |  | 2026-12-17 | FY2026 H-1B LCAs (4) |
-| Christus Health | [Registered Nurse - ICU Neonatal](https://careers.christushealth.org/opportunity/registered-nurse-icu-neonatal-411476) | Texarkana, TX, US |  | 2026-12-17 | FY2026 H-1B LCAs (40) |
-| Christus Health | [Registered Nurse - IMC Telemetry](https://careers.christushealth.org/opportunity/registered-nurse-imc-telemetry-402392) | Texarkana, TX, US |  | 2026-12-17 | FY2026 H-1B LCAs (40) |
-| Northwestern Memorial Healthcare | [CT Technologist Full Time Nights Sign On Bonus Eligible](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167533649-ct-technologist-full-time-nights-sign-on-bonus-eligible) | Palos Heights, IL, us |  | 2026-12-17 | FY2026 H-1B LCAs (69) |

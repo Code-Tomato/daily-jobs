@@ -1,6 +1,6 @@
 # New grad and entry level: Mechanical, aerospace and manufacturing
 
-1,649 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,648 open, newest first (by the date the scraper first saw them), updated 2027-01-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -140,7 +140,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | OHM Advisors | [Mechanical Engineer](https://apply.workable.com/j/BE09B7BD03) | St. Petersburg, Florida, United States |  | 2026-12-21 |  |
 | American Access | [Cut Room](https://americanaccess.bamboohr.com/careers/31) | Alamo, Tennessee, United States |  | 2026-12-21 |  |
 | Panatrol | [Control Systems Engineer](https://ats.rippling.com/panatrol/jobs/a466b483-9833-401f-b383-91b6ed731b9f) | Oak Forest, IL |  | 2026-12-21 |  |
-| Cognizant | [Entry-level Life Sciences Manufacturing Systems Engineer](https://careers.cognizant.com/us-en/jobs/47243/entry-level-life-sciences-manufacturing-systems-engineer/) | United States | $65,000 | 2026-12-21 | no visa sponsorship |
 | HOLT Group | [Manufacturing Methods Analyst 1 - HOLT Manufacturing](https://holtgrp.pinpointhq.com/en/postings/5d8d9dc8-aa1d-4738-b0cd-c8e68f513034) | Waco, Texas |  | 2026-12-21 |  |
 | HOLT Group | [Manufacturing Field Service Technician 1](https://holtgrp.pinpointhq.com/en/postings/31d01d9c-9812-4646-9cdb-61545dec0039) | Waco, Texas |  | 2026-12-21 |  |
 | HOLT Group | [Logistics Associate 1 - Weekend Day Shift - HOLT Manufacturing](https://holtgrp.pinpointhq.com/en/postings/a5fd4c38-92d9-4fc4-8a6a-92764082ec63) | Waco, Texas |  | 2026-12-21 |  |
@@ -756,3 +755,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633432) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
 | Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633439) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
 | Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633443) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |
+| Applied Materials | [Manufacturing Technician](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Manufacturing-Technician_R2633444) | Austin,TX | $20 to $27.50/hour | 2026-11-12 |  |

@@ -1,11 +1,13 @@
 # New grad and entry level: Product, program and project management
 
-242 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
+241 open, newest first (by the date the scraper first saw them), updated 2027-01-02.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| EliseAI | [Associate Product Manager / Housing](https://jobs.ashbyhq.com/EliseAI/be621d3f-b466-4167-b547-6e70168a706c) | New York City | $150,000 to $220,000 | 2027-01-02 |  |
+| EliseAI | [Associate Product Manager / Housing](https://jobs.ashbyhq.com/EliseAI/06e6947f-5336-40ed-bd61-fd1d035171e4) | San Francisco | $150,000 to $220,000 | 2027-01-02 |  |
 | City of New York | [Project Manager](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675006-project-manager) | New York City, NY, us |  | 2026-12-31 |  |
 | REXEL | [Project Manager](https://jobs.smartrecruiters.com/REXEL1/744000169447229-project-manager) | Pasadena, TX, us |  | 2026-12-31 |  |
 | Prometheus Group | [Project Manager](https://prometheusgroup.bamboohr.com/careers/105) | Raleigh, North Carolina, United States |  | 2026-12-29 |  |
@@ -25,7 +27,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | New York City Economic Development Corporation | [Project Manager, Capital Program](https://job-boards.greenhouse.io/nycedc/jobs/4737766006) | New York, New York, United States | $80,000 to $82,000 | 2026-12-22 |  |
 | ION Group | [Product Management Analyst, 2027 Leadership Development Program, Uniondale](https://jobs.lever.co/ion/47f3dd5c-a704-4682-a65e-db6454d02836) · Winter 2026 | Uniondale, New York |  | 2026-12-21 |  |
 | Auberge Collection | [Project Manager](https://jobs.smartrecruiters.com/AubergeCollection/744000149723360-project-manager) | Waimea, HI, us | $90,000 to $100,000 | 2026-12-21 |  |
-| Cognizant | [Entry-Level TriZetto Product Management Analysts — PIM & PXM](https://careers.cognizant.com/us-en/jobs/47794/entry-level-trizetto-product-management-analysts-pim-pxm/) | United States | $65,000 | 2026-12-21 | no visa sponsorship |
 | Appian Corporation | [Product Manager](https://job-boards.greenhouse.io/appian/jobs/8501506) | McLean, Virginia |  | 2026-12-19 | FY2026 H-1B LCAs (22) |
 | FieldPulse | [Associate Product Manager](https://ats.rippling.com/fieldpulse/jobs/98527465-4bad-4609-834a-925c32847c42) | Dallas, TX |  | 2026-12-18 |  |
 | FieldPulse | [Product Manager](https://ats.rippling.com/fieldpulse/jobs/f69960ac-08a7-4cd8-88cf-2131aeb9e45f) | Dallas, TX |  | 2026-12-18 |  |
@@ -149,12 +150,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ARCO Companies | [Project Manager (New Grad 2026)](https://job-boards.greenhouse.io/arco/jobs/4434892009) | Fort Myers, FL, US |  | 2026-11-04 |  |
 | ARCO/Murray Construction Company | [Project Manager (New Grad 2026)](https://job-boards.greenhouse.io/amcc/jobs/4434957009) | Fort Myers, FL, US |  | 2026-11-04 |  |
 | ProSidian Consulting, LLC | [International Development Program/Project Manager (PILAB009)](https://jobs.smartrecruiters.com/prosidianconsulting/744000153376709-international-development-program-project-manager-pilab009-) | Washington, DC, us |  | 2026-11-04 |  |
-| EliseAI | [Associate Product Manager / Housing](https://jobs.ashbyhq.com/EliseAI/f0c8d0af-8021-4a04-b0f9-de1baff48ee4) | New York City | $150,000 to $220,000 | 2026-11-04 |  |
 | AmeriPharma | [Product Manager I (On-site in Laguna Hills, CA)](https://ameripharma.bamboohr.com/careers/817) | Laguna Hills, California, United States |  | 2026-11-04 |  |
 | Garner Health | [Product Manager II](https://job-boards.greenhouse.io/garnerhealth/jobs/6200765004) | New York City, New York | $143,000 to $170,000 | 2026-11-04 | no visa sponsorship |
 | AECOM | [Entry-Level Deputy Project Managers - Hiring Event with AECOM - Boston](https://jobs.smartrecruiters.com/AECOM2/744000150216610-entry-level-deputy-project-managers-hiring-event-with-aecom-boston) | Boston, MA, us |  | 2026-11-04 | no visa sponsorship |
 | Canam | [Project Management Assistant](https://jobs.smartrecruiters.com/GroupeCanam/744000148851569-project-management-assistant) | Glendale, AZ, us (hybrid) |  | 2026-11-04 |  |
-| EliseAI | [Associate Product Manager / Housing](https://jobs.ashbyhq.com/EliseAI/85db5edc-d93e-4b7b-be46-3895046f1dab) | San Francisco | $150,000 to $220,000 | 2026-11-04 |  |
 | Eurofins | [Project Management Associate](https://jobs.smartrecruiters.com/Eurofins/744000146219840-project-management-associate) | Louisville, KY, us |  | 2026-11-04 |  |
 | Solace | [Associate Product Manager (College Grad 2027)](https://jobs.ashbyhq.com/Solace/ee8ee239-ad20-4c1e-868d-3357799589ea) | Redwood City, CA |  | 2026-11-04 |  |
 | Construction Resources | [Associate Project Manager, Sales](https://job-boards.greenhouse.io/constructionresources/jobs/5391838008) | 9735 Patriot Blvd, North Charleston, SC, 29456 |  | 2026-11-04 |  |

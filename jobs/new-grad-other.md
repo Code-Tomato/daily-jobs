@@ -1,11 +1,20 @@
 # New grad and entry level: Other
 
-7,779 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+7,780 open, newest first (by the date the scraper first saw them), updated 2027-01-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Destination | [Remote Travel Advisor / Entry Level](https://jobs.lever.co/destinationknot/4f396ef6-5606-4a88-bd63-cd82d0136ef7) | Maryland (remote) |  | 2027-01-02 |  |
+| Destination | [Travel Specialist / Work From Home / Entry Level](https://jobs.lever.co/destinationknot/e2856ba7-c0c2-417d-811d-c6eaed9775eb) | North Carolina (remote) |  | 2027-01-02 |  |
+| Cortica - Neurodevelopmental | [Entry Level Behavioral Specialist (Paid Training)](https://job-boards.greenhouse.io/allcareers/jobs/9004778002) | Glendale, CA | $20.87 to $28/hour | 2027-01-02 |  |
+| Destination | [Cruise Travel Specialist / Work From Home / Entry Level](https://jobs.lever.co/destinationknot/71e31d68-5445-4d07-9ea6-d57539c21aa3) | Florida (remote) |  | 2027-01-02 |  |
+| Destination | [Cruise Travel Specialist / Work From Home / Entry Level](https://jobs.lever.co/destinationknot/d9c59ffc-2e53-4b60-82ab-f9638b121c24) | Texas (remote) |  | 2027-01-02 |  |
+| Destination | [Online Cruise Reservations Specialist / Entry Level](https://jobs.lever.co/destinationknot/c40dea02-e779-4d35-b7b7-3fd515c1aa70) | Fort Worth, Texas (remote) |  | 2027-01-02 |  |
+| Destination | [Online Hotel Reservationist / Entry Level](https://jobs.lever.co/destinationknot/5056097d-6fa9-45b0-9bf4-f5a69efced81) | Baltimore, Maryland |  | 2027-01-02 |  |
+| O'Hara Corporation | [Processor 2027-1](https://apply.workable.com/j/656535B242) | Seattle, Washington, United States | $15,000 to $30,000 | 2027-01-02 |  |
+| Chevron | [Field Specialist A](https://careers.chevron.com/job/fort-stockton/field-specialist-a/38138/105253630656) | Fort Stockton, Texas |  | 2027-01-02 | FY2026 H-1B LCAs (12), no visa sponsorship |
 | AccorHotel | [Cafe 410 - Waithelp, On Call, (AM Shifts Only)](https://jobs.smartrecruiters.com/AccorHotel/744000169554469-cafe-410-waithelp-on-call-am-shifts-only-) | Honolulu, HI, us | $16 to $18.75/hour | 2027-01-01 | clearance |
 | City of New York | [Landmarks Preservationist, Preservation Department](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682586-landmarks-preservationist-preservation-department) | New York City, NY, us |  | 2027-01-01 |  |
 | Family Promise of Spokane | [Family Advocate Full Time](https://familypromiseofspokane.bamboohr.com/careers/97) | Spokane, Washington, United States |  | 2027-01-01 |  |
@@ -747,12 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | American Logistics Authority | [Earn $6,000–$12,000+ Per Month / Freight Dispatchers Wanted (Experienced & Entry-Level)](https://american-logistics-authority.breezy.hr/p/9fa2c038bd7f-earn-6-000-12-000-per-month-freight-dispatchers-wanted-experienced-entry-level) | Bridgeport, CT |  | 2026-12-28 |  |
 | American Logistics Authority | [Earn $6,000–$12,000+ Per Month / Freight Dispatchers Wanted (Experienced & Entry-Level)](https://american-logistics-authority.breezy.hr/p/071539b9816e-earn-6-000-12-000-per-month-freight-dispatchers-wanted-experienced-entry-level) | Fort Smith, AR |  | 2026-12-28 |  |
 | American Logistics Authority | [Earn $6,000–$12,000+ Per Month / Freight Dispatchers Wanted (Experienced & Entry-Level)](https://american-logistics-authority.breezy.hr/p/8d85a5568ae3-earn-6-000-12-000-per-month-freight-dispatchers-wanted-experienced-entry-level) | Columbia, MD |  | 2026-12-28 |  |
-| American Logistics Authority | [Earn $6,000–$12,000+ Per Month / Freight Dispatchers Wanted (Experienced & Entry-Level)](https://american-logistics-authority.breezy.hr/p/c7f69ce9900e-earn-6-000-12-000-per-month-freight-dispatchers-wanted-experienced-entry-level) | Lewiston, ME |  | 2026-12-28 |  |
-| American Logistics Authority | [Earn $6,000–$12,000+ Per Month / Freight Dispatchers Wanted (Experienced & Entry-Level)](https://american-logistics-authority.breezy.hr/p/1aad0be675bb-earn-6-000-12-000-per-month-freight-dispatchers-wanted-experienced-entry-level) | Baton Rouge, LA |  | 2026-12-28 |  |
-| American Logistics Authority | [Earn $6,000–$12,000+ Per Month / Freight Dispatchers Wanted (Experienced & Entry-Level)](https://american-logistics-authority.breezy.hr/p/4b65e927c1f6-earn-6-000-12-000-per-month-freight-dispatchers-wanted-experienced-entry-level) | Lexington, KY |  | 2026-12-28 |  |
-| American Logistics Authority | [Earn $6,000–$12,000+ Per Month / Freight Dispatchers Wanted (Experienced & Entry-Level)](https://american-logistics-authority.breezy.hr/p/5d98bf31aa4d-earn-6-000-12-000-per-month-freight-dispatchers-wanted-experienced-entry-level) | Overland Park, KS |  | 2026-12-28 |  |
-| American Logistics Authority | [Earn $6,000–$12,000+ Per Month / Freight Dispatchers Wanted (Experienced & Entry-Level)](https://american-logistics-authority.breezy.hr/p/d9501f3e9d98-earn-6-000-12-000-per-month-freight-dispatchers-wanted-experienced-entry-level) | Cedar Rapids, IA |  | 2026-12-28 |  |
-| American Logistics Authority | [Earn $6,000–$12,000+ Per Month / Freight Dispatchers Wanted (Experienced & Entry-Level)](https://american-logistics-authority.breezy.hr/p/b01ec0b74205-earn-6-000-12-000-per-month-freight-dispatchers-wanted-experienced-entry-level) | Fort Wayne, IN |  | 2026-12-28 |  |
-| American Logistics Authority | [Earn $6,000–$12,000+ Per Month / Freight Dispatchers Wanted (Experienced & Entry-Level)](https://american-logistics-authority.breezy.hr/p/15d6aeeb8716-earn-6-000-12-000-per-month-freight-dispatchers-wanted-experienced-entry-level) | Aurora, IL |  | 2026-12-28 |  |
-| American Logistics Authority | [Earn $6,000–$12,000+ Per Month / Freight Dispatchers Wanted (Experienced & Entry-Level)](https://american-logistics-authority.breezy.hr/p/c43580e6ba58-earn-6-000-12-000-per-month-freight-dispatchers-wanted-experienced-entry-level) | Meridian, ID |  | 2026-12-28 |  |
-| American Logistics Authority | [Earn $6,000–$12,000+ Per Month / Freight Dispatchers Wanted (Experienced & Entry-Level)](https://american-logistics-authority.breezy.hr/p/8d4a608fc61e-earn-6-000-12-000-per-month-freight-dispatchers-wanted-experienced-entry-level) | Augusta, GA |  | 2026-12-28 |  |

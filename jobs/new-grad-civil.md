@@ -1,11 +1,13 @@
 # New grad and entry level: Civil, construction and environmental
 
-805 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+805 open, newest first (by the date the scraper first saw them), updated 2027-01-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| SOCOTEC | [Junior Lab Technician - Construction Testing](https://jobs.smartrecruiters.com/Socotec/744000169632709-junior-lab-technician-construction-testing) | Farmingdale, NY, us | $18 to $22/hour | 2027-01-02 | FY2026 H-1B LCAs (3) |
+| HireHawk | [Plaintiff-Side Civil Litigation Paralegal (Hybrid) / CA](https://apply.workable.com/j/13C90675B7) | Financial District, California, United States (hybrid) | $75,000 to $100,000 | 2027-01-02 |  |
 | City of New York | [Construction Project Manager, Design and Construction](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682826-construction-project-manager-design-and-construction) | Long Island City, NY, us |  | 2027-01-01 |  |
 | ICF | [Construction Project Manager](https://careers.icf.com/us/en/job/R2604037) | San Diego, California, United States of America | $89,261 to $151,744 | 2027-01-01 | no visa sponsorship |
 | ICF | [Construction Project Manager](https://careers.icf.com/us/en/job/R2604048) | San Diego, California, United States of America | $89,261 to $151,744 | 2027-01-01 | no visa sponsorship |
@@ -255,7 +257,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Houston Engineering, Inc. | [Engineer (EIT) - Water Resources](https://jobs.smartrecruiters.com/HoustonEngineeringInc/744000162320009-engineer-eit-water-resources) | Eden Prairie, MN, us |  | 2026-11-19 |  |
 | Olsson | [Entry-Level Geotechnical Engineer (EIT)](https://job-boards.greenhouse.io/olsson/jobs/5487572008) | Oklahoma City, OK |  | 2026-11-19 | FY2026 H-1B LCAs (11) |
 | Simpson Gumpertz & Heger | [Entry-Level Structural Engineer, Advanced Analysis](https://www.sgh.com/careers/job-openings/view-job/8949803002?gh_jid=8949803002) | Houston, Texas, United States |  | 2026-11-19 | FY2026 H-1B LCAs (17) |
-| OHM Advisors | [Graduate Civil Engineer (Hiring for May 2027) - Tennessee, Alabama & Florida](https://apply.workable.com/j/1303D86158) | St. Petersburg, Florida, United States |  | 2026-11-19 |  |
 | Perry Homes | [Construction General Labor - Montgomery, TX - Wildtree 40'](https://apply.workable.com/j/4DAF8288F7) | Magnolia, Texas, United States |  | 2026-11-19 |  |
 | Perry Homes | [Construction General Labor - New Braunfels, TX - Mayfair](https://apply.workable.com/j/9BBF6B3A4F) | New Braunfels, Texas, United States |  | 2026-11-19 |  |
 | Zeeco | [Entry Level Health, Safety & Environmental Specialist](https://jobs.lever.co/zeeco/061634d7-101e-4a76-b787-438d50761ce9) | Broken Arrow, Oklahoma |  | 2026-11-19 |  |
@@ -268,7 +269,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Zachry Group | [Engineer I Civil/Structural](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16502) | Charlotte, NC, United States |  | 2026-11-18 |  |
 | Olsson | [Entry-Level Geotechnical Driller](https://job-boards.greenhouse.io/olsson/jobs/5483154008) | La Vista, NE; Lincoln, NE |  | 2026-11-17 | FY2026 H-1B LCAs (11) |
 | Quantum Space | [Structural Analyst I](https://job-boards.greenhouse.io/quantumspacellc/jobs/4509811009) | Rockville, MD or Hawthorne, CA | $85,000 to $110,000 | 2026-11-17 | US citizens/persons only |
-| OHM Advisors | [Graduate Civil Engineer (Hiring for May 2027) - Indiana & Kentucky](https://apply.workable.com/j/420D4EC6A4) | Louisville, Kentucky, United States |  | 2026-11-15 |  |
 | AMT Engineering | [Transportation Construction Inspector](https://jobs.lever.co/amtengineering/64a25cc9-6a65-44fa-8721-0f011ec57513) | Charlottesville, VA |  | 2026-11-14 |  |
 | AMT Engineering | [Transportation Construction Inspector](https://jobs.lever.co/amtengineering/af922111-e9f1-4198-9460-0e8a8743da73) | Culpeper, VA |  | 2026-11-14 |  |
 | Crystalia Glass | [Engineering Coordinator (Construction)](https://apply.workable.com/j/30F1896E6E) | Tbilisi, Tbilisi, Georgia |  | 2026-11-14 |  |

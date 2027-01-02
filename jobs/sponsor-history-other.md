@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Other
 
-523 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
+523 open, newest first (by the date the scraper first saw them), updated 2027-01-02.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -372,9 +372,9 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Equinox | [Personal Trainer Internship, Philadelphia](https://jobs.smartrecruiters.com/Equinox/744000152418099-personal-trainer-internship-philadelphia) | Philadelphia, PA, us |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Covista | [Student Support Liaison](https://jobs.smartrecruiters.com/Covista/744000151895869-student-support-liaison-) | Atlanta, GA, us | $23 to $25/hour | 2026-11-04 | FY2026 H-1B LCAs (8) |
 | Veeam Software | [Professional Services Intern- Summer 2027](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4987734101) · Summer 2027 | Alpharetta, GA, USA (hybrid) | $20 to $25/hour | 2026-11-04 | FY2026 H-1B LCAs (6) |
-| Industrial Electric Manufacturing | [Field Service Representative](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4420321009) | Salt Lake City, Utah, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
-| Industrial Electric Manufacturing | [Field Service Representative](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4420356009) | Denver, Colorado, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Industrial Electric Manufacturing | [Field Service Representative](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4420330009) | Seattle, Washington, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
+| Industrial Electric Manufacturing | [Field Service Representative](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4420356009) | Denver, Colorado, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
+| Industrial Electric Manufacturing | [Field Service Representative](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4420321009) | Salt Lake City, Utah, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Eliot Community Human Services | [Behavioral Specialist I - ACCS](https://job-boards.greenhouse.io/eliotcommunityhumanservices/jobs/5429940008) | Arlington, Massachusetts | $20.50/hour | 2026-11-04 | FY2026 H-1B LCAs (12) |
 | Industrial Electric Manufacturing | [Field Service Representative - CLT](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4413139009) | North Carolina, USA |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
 | Maverick Engineering | [Jr Instrument Survey Tech](https://maverickeng.bamboohr.com/careers/90) | Midland, Texas, United States |  | 2026-11-04 | FY2026 H-1B LCAs (1) |
@@ -445,8 +445,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Bank of America | [Fraud Servicing ATM/Zelle Class- 2nd Shift](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Fort-Worth/Fraud-Servicing-ATM-Zelle-Class--2nd-Shift_26039465) | Fort Worth |  | 2026-10-27 | FY2026 H-1B LCAs (2) |
 | Elevance Health | [CarelonRx Intern - Summer 2027](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/FL-LAKE-MARY-3200-LAKE-EMMA-RD-STE-1000/CarelonRx-Intern---Summer-2027_JR211120-1) · Summer 2027 | FL-LAKE MARY, 3200 LAKE EMMA RD, STE 1000 |  | 2026-10-27 | FY2026 H-1B LCAs (233) |
 | Natera | [Shipping Specialist - Pleasanton, CA (Day Shift)](https://job-boards.greenhouse.io/natera/jobs/6230422004) | Pleasanton, CA | $17.09 to $21.37/hour | 2026-10-27 | FY2026 H-1B LCAs (71) |
-| Samsara | [(New Grad) Account Development Representative II - Atlanta](https://www.samsara.com/company/careers/roles/8325360?gh_jid=8325360) | Atlanta, Georgia, United States (hybrid) | $54,621 to $73,440 | 2026-10-27 | FY2026 H-1B LCAs (66) |
 | Samsara | [(New Grad) Account Development Representative II - Atlanta](https://www.samsara.com/company/careers/roles/8325055?gh_jid=8325055) | Atlanta, Georgia, United States (hybrid) | $54,621 to $73,440 | 2026-10-27 | FY2026 H-1B LCAs (66) |
+| Samsara | [(New Grad) Account Development Representative II - Atlanta](https://www.samsara.com/company/careers/roles/8325360?gh_jid=8325360) | Atlanta, Georgia, United States (hybrid) | $54,621 to $73,440 | 2026-10-27 | FY2026 H-1B LCAs (66) |
 | Samsara | [(New Grad) Account Development Representative II - Phoenix](https://www.samsara.com/company/careers/roles/8325054?gh_jid=8325054) | Phoenix, Arizona, United States (hybrid) | $54,621 to $73,400 | 2026-10-27 | FY2026 H-1B LCAs (66) |
 | Samsara | [(New Grad) Account Development Representative II - Phoenix](https://www.samsara.com/company/careers/roles/8325356?gh_jid=8325356) | Phoenix, Arizona, United States (hybrid) | $54,621 to $73,400 | 2026-10-27 | FY2026 H-1B LCAs (66) |
 | Chevron | [Field Specialist](https://careers.chevron.com/job/carlsbad/field-specialist/38138/102254955280) | Carlsbad, New Mexico |  | 2026-10-22 | FY2026 H-1B LCAs (12) |

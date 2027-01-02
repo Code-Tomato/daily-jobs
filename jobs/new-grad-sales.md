@@ -1,11 +1,16 @@
 # New grad and entry level: Sales, marketing and communications
 
-3,017 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,018 open, newest first (by the date the scraper first saw them), updated 2027-01-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/b575f47d-eff3-4dcf-8e44-adde6c65729a) | Las Cruces, New Mexico (remote) |  | 2027-01-02 |  |
+| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/ec45f8f9-fa04-4fb0-a546-f0af7a022aea) | Milford, Connecticut (remote) |  | 2027-01-02 |  |
+| True Talent Solutions Partners | [Sales Development Representative](https://jobs.ashbyhq.com/true-talent-solutions-partners/c81c0390-788a-44ed-8024-e272c1f6ef99) | San Francisco | $100,000 | 2027-01-02 | no visa sponsorship |
+| Veritas Veterinary Partners | [Client Experience Representative - Dayshift](https://job-boards.greenhouse.io/veritasvetpartners/jobs/5522462008) | 246 Industrial Way, Eatontown, NJ 07724 | $21/hour | 2027-01-02 |  |
+| Veritas Veterinary Partners | [Client Experience Representative - Swing](https://job-boards.greenhouse.io/veritasvetpartners/jobs/5522461008) | 246 Industrial Way, Eatontown, NJ 07724 | $21/hour | 2027-01-02 |  |
 | AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/881c54c6-9a2e-4183-872a-40adcfb7201b) | Twin Falls, Idaho (remote) |  | 2027-01-01 |  |
 | AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/f66e8b94-54bf-4a1a-9e26-6fbd30f02838) | Bartlesville, Oklahoma (remote) |  | 2027-01-01 |  |
 | Better Debt Solutions | [Outbound Sales Representative - Debt Relief (High-Volume Dialer)](https://job-boards.greenhouse.io/betterdebtsolutions/jobs/5341978007) | Irvine | $8,000 to $15,000/month | 2027-01-01 |  |
@@ -146,13 +151,11 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/ec46e57f-bc22-469e-b062-35e44f734b50) | North Bennington, Vermont (remote) |  | 2026-12-26 |  |
 | City of New York | [Data Support Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624161-data-support-specialist) | New York City, NY, us |  | 2026-12-25 |  |
 | AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/6446ab4b-b3df-400e-a4d3-7c74e08b58fc) | Sheridan, Wyoming (remote) |  | 2026-12-25 |  |
-| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/da24acda-9b55-4307-aa0c-fdfea682e9cd) | Lincoln, Nebraska (remote) |  | 2026-12-25 |  |
 | Cranial Technologies | [Regional Sales Manager - Chesapeake Region](https://job-boards.greenhouse.io/cranialtechnologies/jobs/8999733002) | ** Corporate **; Pittsburgh, Pennsylvania, United States |  | 2026-12-25 | no visa sponsorship |
 | Cranial Technologies | [Regional Sales Manager - Chesapeake Region](https://job-boards.greenhouse.io/cranialtechnologies/jobs/8999732002) | ** Corporate **; Baltimore, Maryland, United States; Washington, Distr |  | 2026-12-25 | no visa sponsorship |
 | Geotab | [Technical Support Specialist - Bilingual French](https://job-boards.greenhouse.io/geotab/jobs/5514029008) | Atlanta, Georgia - USA; Detroit, Michigan - USA; Las Vegas, Nevada - U (hybrid) |  | 2026-12-25 |  |
 | Geotab | [Technical Support Specialist - Bilingual Spanish](https://job-boards.greenhouse.io/geotab/jobs/5514011008) | Atlanta, Georgia - USA; Detroit, Michigan - USA; Las Vegas, Nevada - U (hybrid) |  | 2026-12-25 |  |
 | UnitedHealth Group | [Hospice Sales Representative](https://careers.unitedhealthgroup.com/job/ontario/hospice-sales-representative/34088/105012888864) | Ontario, Ohio | $59,040 to $88,560 | 2026-12-25 |  |
-| AO Garcia Agency | [Remote - Client Relations Manager Trainee](https://jobs.lever.co/aogarciaagency/c21f7d43-3e6e-49bd-ba0e-d07e42d6b1ec) | Goodyear, Arizona (remote) |  | 2026-12-24 |  |
 | Farmers Insurance | [Licensed Direct Sales Representative : Base Pay + Uncapped Incentive (Hybrid - Dallas)](https://jobs.farmersinsurance.com/job/Dallas-Licensed-Direct-Sales-Representative-Base-Pay-%2B-Uncapped-Incentive-%28Hybrid-Dallas%29-TX-75207/1375292857/) | Dallas, TX, US (hybrid) | $27,300 to $75,000 | 2026-12-24 |  |
 | BNY | [Specialist, Client Service Management](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84369) | Boston, MA, United States |  | 2026-12-24 |  |
 | Cogent Talent Solutions | [Service Writer - Diesel Shop](https://jobs.lever.co/cogentanalytics/ce7093c5-bf63-4757-b63c-23874d1443a2) | Des Moines, IA |  | 2026-12-24 |  |
@@ -753,6 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Dungarvin | [Customer Support Technician](https://jobs.smartrecruiters.com/Dungarvin/744000167962389-customer-support-technician) | Mendota Heights, MN, us |  | 2026-12-19 |  |
 | Fernstone | [Founding Sales Development Representative](https://jobs.ashbyhq.com/fernstone/996caf1d-f956-40ba-926f-abaa0f7eab76) | New York City |  | 2026-12-19 |  |
 | Heavy Construction Systems Specialists, LLC | [Sales Development Representative](https://jobs.gem.com/heavy-construction-systems-specialists-llc/am9icG9zdDr_O_D_CVyPgPkHHxBzfhp9) | Houston, TX (hybrid) |  | 2026-12-19 |  |
-| Hunter Douglas | [Territory Sales Manager](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8239072003?gh_jid=8239072003) | Tucson, AZ, United States | $80,000 to $85,000 | 2026-12-19 | FY2026 H-1B LCAs (7) |
-| INFUSE | [Proofreader (Remote, Contract)](https://job-boards.greenhouse.io/infuse/jobs/4765805005) | Georgia (remote) |  | 2026-12-19 | FY2026 H-1B LCAs (1) |
-| Manychat, Inc | [Sales Development Rep](https://jobs.ashbyhq.com/manychat/dd62e871-17d1-45b7-9eae-0e4c78497fc2) | New York, US |  | 2026-12-19 |  |

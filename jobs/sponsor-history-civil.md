@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: Civil, construction and environmental
 
-182 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
+183 open, newest first (by the date the scraper first saw them), updated 2027-01-02.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| SOCOTEC | [Junior Lab Technician - Construction Testing](https://jobs.smartrecruiters.com/Socotec/744000169632709-junior-lab-technician-construction-testing) | Farmingdale, NY, us | $18 to $22/hour | 2027-01-02 | FY2026 H-1B LCAs (3) |
 | Kiewit | [Field Engineer - Kiewit Underground District](https://kiewitcareers.kiewit.com/job/Omaha-Field-Engineer-Kiewit-Underground-District-NE-68046/1461887000/) | Baltimore, MD, US | $85,000 to $86,580 | 2027-01-01 | FY2026 H-1B LCAs (17) |
 | Olsson | [Entry-Level Transportation Engineer - Traffic & ITS](https://job-boards.greenhouse.io/olsson/jobs/5521759008) | Dallas, TX |  | 2026-12-31 | FY2026 H-1B LCAs (11) |
 | SOCOTEC | [Geotechnical Engineering Summer 2027 Intern](https://jobs.smartrecruiters.com/Socotec/744000169294509-geotechnical-engineering-summer-2027-intern) · Summer 2027 | San Jose, CA, us | $20 to $25/hour | 2026-12-30 | FY2026 H-1B LCAs (3) |

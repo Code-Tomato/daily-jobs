@@ -1,12 +1,11 @@
 # Early careers with possible visa sponsorship: Data, ML and AI
 
-11 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
+10 open, newest first (by the date the scraper first saw them), updated 2027-01-02.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
-| True Talent Solutions Partners | [AI Deployment Strategist](https://jobs.ashbyhq.com/true-talent-solutions-partners/9c9188e1-bf08-43b5-bb13-e6dc6cffe4d3) | San Francisco | $120,000 to $150,000 | 2026-12-29 | visa sponsorship possible |
 | Anthropic | [Associate Applied AI, Rotational Program](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) | San Francisco, CA | $190,000 | 2026-12-19 | visa sponsorship possible |
 | Goaly | [Applied AI Engineer Intern — Summer 2027](https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db) · Summer 2027 | Palo Alto, CA, USA |  | 2026-12-10 | welcomes CPT / OPT, visa sponsorship possible |
 | Goaly | [AI Research Scientist Intern - Summer 2027 (PHD/MS)](https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363) · Summer 2027 | Palo Alto, CA, USA |  | 2026-12-10 | welcomes CPT / OPT, visa sponsorship possible |

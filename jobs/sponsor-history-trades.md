@@ -1,11 +1,15 @@
 # Early careers at employers with H-1B filing history: Skilled trades, service and retail
 
-738 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
+742 open, newest first (by the date the scraper first saw them), updated 2027-01-02.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| SOCOTEC | [Field Technician](https://jobs.smartrecruiters.com/Socotec/744000169632629-field-technician) | Farmingdale, NY, us | $26 to $30/hour | 2027-01-02 | FY2026 H-1B LCAs (3) |
+| SOCOTEC | [Junior Field Technician](https://jobs.smartrecruiters.com/Socotec/744000169632024-junior-field-technician) | Farmingdale, NY, us | $20 to $26/hour | 2027-01-02 | FY2026 H-1B LCAs (3) |
+| Republic Services | [Heavy Equipment Mechanic (Yellow Iron) - $5,000 Sign On Bonus](https://jobs.republicservices.com/us/en/job/R-190956) | San Antonio, Texas, United States of America |  | 2027-01-02 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Maintenance Technician](https://jobs.republicservices.com/us/en/job/R-190960) | Lake Havasu City, Arizona, United States of America |  | 2027-01-02 | FY2026 H-1B LCAs (17) |
 | Texas Instruments | [Entry Level Equipment Technician (Dallas/Richardson, TX)](https://careers.ti.com/en/sites/CX_1/job/25020932) | Dallas, TX, United States |  | 2027-01-01 | FY2026 H-1B LCAs (165) |
 | Texas Instruments | [Entry Level Equipment Technician (Sherman, TX)](https://careers.ti.com/en/sites/CX_1/job/25020933) | Sherman, TX, United States |  | 2027-01-01 | FY2026 H-1B LCAs (165) |
 | Texas Instruments | [Entry Level Equipment Technician (Lehi, UT)](https://careers.ti.com/en/sites/CX_1/job/25020935) | Lehi, UT, United States |  | 2027-01-01 | FY2026 H-1B LCAs (165) |

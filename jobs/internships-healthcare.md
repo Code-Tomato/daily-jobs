@@ -1,11 +1,13 @@
 # Internships and co-ops: Healthcare
 
-3,108 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+3,110 open, newest first (by the date the scraper first saw them), updated 2027-01-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Ascension | [Intern Imaging](https://jobs.ascension.org/us/en/job/45889) | Milwaukee, WI, US |  | 2027-01-02 |  |
+| UTMB Health | [CMC Medication Aide Student Trainee - Ellis Unit](https://aa083.taleo.net/careersection/ex/jobdetail.ftl?job=2605585&lang=en) | United States-Texas-Huntsville | $16.25/hour | 2027-01-02 | clearance |
 | Henry Ford Health | [Social Worker Intern, LLMSW](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017679316-social-worker-intern-llmsw) | Jackson, MI, us |  | 2027-01-01 |  |
 | Intuitive Surgical | [Strategic Funding & Patient Access Intern](https://jobs.smartrecruiters.com/Intuitive/744000169536417-strategic-funding-patient-access-intern) | Sunnyvale, CA, us |  | 2027-01-01 | FY2026 H-1B LCAs (19) |
 | Northwestern Memorial Healthcare | [Pre-Physician Assistant Undergraduate Intern Program - Northwestern Medicine Lake Forest Hospital - Summer 202](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169535130-pre-physician-assistant-undergraduate-intern-program-northwestern-medicine-lake-forest-hospital-summer-2027) · Summer 2027 | Lake Forest, IL, us |  | 2027-01-01 | FY2026 H-1B LCAs (69) |
@@ -754,5 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105531) | 4241 JOHNNY CAKE RIDGE RD., Eagan, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105661) | 2000 CLIFF LAKE RD, Eagan, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
 | CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105634) | 1411 VERMILLION, Hastings, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105968) | 8936 LYNDALE AVE., Bloomington, Minnesota,United States | $20.50 to $24.25/hour | 2026-11-16 |  |
-| CVS Health | [Pharmacy Intern](https://jobs.cvshealth.com/us/en/job/R1105643) | 210 E. EMMITT AVE.,, Waverly, Ohio,United States | $20 to $23.75/hour | 2026-11-16 |  |

@@ -1,11 +1,14 @@
 # Internships and co-ops: Finance, accounting and banking
 
-715 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
+716 open, newest first (by the date the scraper first saw them), updated 2027-01-02.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| DESRI | [Investment/Strategy Intern (Summer 2028)](https://ats.rippling.com/desri-careers/jobs/38c3be52-0d80-45da-ad9d-2be75f424c5d) · Summer 2028 | Houston, TX | $6,000/month | 2027-01-02 |  |
+| Truist | [2028 Investment Banking Summer Analyst – Industry Coverage & Real Estate Investment Banking (Internship)](https://careers.truist.com/us/en/job/R0123139) · Summer | Atlanta, Georgia, USA | $48/hour | 2027-01-02 | no visa sponsorship |
+| Truist | [2028 Investment Banking Summer Analyst – Industrials & Services - Chicago, IL (Internship)](https://careers.truist.com/us/en/job/R0123154) · Summer | Chicago, Illinois, USA | $48/hour | 2027-01-02 | no visa sponsorship |
 | Huntington Bank | [Summer 2028 Corporate and Investment Banking Intern](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Summer-2028-Corporate-and-Investment-Banking-Intern_R0078823) · Summer 2028 | Columbus, OH |  | 2027-01-01 | no visa sponsorship |
 | Goldman Sachs | [2028 / Americas / Houston / Investment Banking, Classic / Summer Analyst](https://higher.gs.com/roles/187871) · Summer | Houston, TX, United States |  | 2027-01-01 |  |
 | Goldman Sachs | [2028 / Americas / Boston / FICC and Equities, Sales and Trading / Summer Analyst](https://higher.gs.com/roles/189853) · Summer | Boston, MA, United States |  | 2027-01-01 |  |
@@ -269,8 +272,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | PNC | [Asset Management Group Undergraduate Intern](https://pnc.wd5.myworkdayjobs.com/External/job/Phoenix---East-Camelback-Exec-Suite-AZ014/Asset-Management-Group-Undergraduate-Intern_R242550-1) | Phoenix - East Camelback Exec Suite (AZ014) | $18 to $35/hour | 2026-11-26 | no visa sponsorship |
 | Waymo | [2027 Summer Intern, PhD, Driver Understanding and Evaluation, Large Model Evaluation](https://careers.withwaymo.com/jobs?gh_jid=8415223) · Summer 2027 | Mountain View, California, USA | $85/hour | 2026-11-26 |  |
 | Santander US | [2027 Internal Audit Summer Program – Miami](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Miami/XMLNAME-2027-Internal-Audit-Summer-Program---Miami_Req1636553) · Summer | Miami |  | 2026-11-25 | no visa sponsorship |
-| Santander US | [2028 Investment Banking Summer Analyst - Los Angeles](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/UCM---Los-Angeles/XMLNAME-2028-Investment-Banking-Summer-Analyst---Los-Angeles_Req1636509) · Summer | UCM - Los Angeles |  | 2026-11-25 | no visa sponsorship |
-| Santander US | [2028 Investment Banking Summer Analyst Program – San Francisco](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/UCM---San-Francisco/XMLNAME-2028-Investment-Banking-Summer-Analyst-Program---San-Francisco_Req1636519) · Summer | UCM - San Francisco |  | 2026-11-25 | no visa sponsorship |
 | JPMorgan Chase | [2027 Latin American Debt Capital Markets Analyst Internship – Emerging Talent Summer Experience Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811409) · Summer | New York, NY, United States |  | 2026-11-25 |  |
 | Santander US | [2027 Internal Audit Summer Program - New York](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madison-Ave-Corp/XMLNAME-2027-Internal-Audit-Summer-Program---New-York_Req1636536) · Summer | Madison Ave Corp |  | 2026-11-25 | no visa sponsorship |
 | Comcast | [Spring 2027 Accounting Intern](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Philadelphia-3601-S-Broad-St/Spring-2027-Accounting-Intern_R449815) · Spring 2027 | PA - Philadelphia, 3601 S Broad St | $15/hour | 2026-11-25 |  |

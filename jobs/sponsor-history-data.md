@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Data, ML and AI
 
-789 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+787 open, newest first (by the date the scraper first saw them), updated 2027-01-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -395,7 +395,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Trace3 | [Innovation Research Intern](https://job-boards.greenhouse.io/trace3/jobs/8274770?gh_jid=8274770) | Remote | $18 to $27/hour | 2026-10-27 | FY2026 H-1B LCAs (1) |
 | Lila Sciences | [Co-Op, Reaction Prediction & Benchmarking](https://job-boards.greenhouse.io/lilasciences/jobs/4465064009) | Cambridge, MA USA; San Francisco, CA USA |  | 2026-10-27 | FY2026 H-1B LCAs (46) |
 | Texas A&M AgriLife Research | [Associate Research Scientist: One Health Bioinformatics and Molecular Diagnostics](https://tamus.wd1.myworkdayjobs.com/AgriLife_Research_External/job/College-Station-TX/Associate-Research-Scientist--One-Health-Bioinformatics-and-Molecular-Diagnostics_R-098277) | College Station, TX |  | 2026-10-24 | FY2026 H-1B LCAs (39) |
-| Microsoft | [Research Intern - Algorithms Group: Theory](https://apply.careers.microsoft.com/careers/job/1970393557045963) | Redmond, WA, US | $6,810 to $14,610/month | 2026-10-24 | FY2026 H-1B LCAs (6,067) |
 | ByteDance | [Research Scientist - Graduate (Video and Edge, Multimedia Lab) - 2027 Start (PhD)](https://joinbytedance.com/search/7670374385110599989) | San Jose, California, United States of America |  | 2026-10-24 | FY2026 H-1B LCAs (660) |
 | Symbotic | [Co-op- Machine Learning Ops](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Co-op--Machine-Learning-Ops_R8327) | USA Wilmington, MA - HQ | $32 to $41.80/hour | 2026-10-23 | FY2026 H-1B LCAs (63) |
 | Databricks | [Data Science Intern (2027 Start)](https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002) · Fall 2027 | Mountain View, California; San Francisco, California | $54 to $60/hour | 2026-10-23 | FY2026 H-1B LCAs (623) |
@@ -432,7 +431,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Danaher | [Research & Development Graduate Intern](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Waltham-Massachusetts-United-States/Research---Development-Graduate-Intern_R1316744) | Waltham, Massachusetts, United States | $35 to $38/hour | 2026-10-20 | FY2026 H-1B LCAs (1) |
 | Danaher | [Research and Development Intern](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Fargo-North-Dakota-United-States/Research-and-Development-Intern_R1316743) | Fargo, North Dakota, United States | $28/hour | 2026-10-20 | FY2026 H-1B LCAs (1) |
 | Microsoft | [Research Intern - Extended Perception Interaction Cognition (EPIC)](https://apply.careers.microsoft.com/careers/job/1970393557043754) | Redmond, WA, US | $6,810 to $14,610/month | 2026-10-20 | FY2026 H-1B LCAs (6,067) |
-| Microsoft | [Research Intern - Algorithms Group: Generative Modeling](https://apply.careers.microsoft.com/careers/job/1970393557043740) | Redmond, WA, US | $5,690 to $14,610/month | 2026-10-20 | FY2026 H-1B LCAs (6,067) |
 | Scale AI | [Machine Learning Research Intern (Summer 2027)](https://job-boards.greenhouse.io/scaleai/jobs/4735665005) · Summer 2027 | New York, NY; San Francisco, CA | $120,000 to $150,000 | 2026-10-20 | FY2026 H-1B LCAs (92) |
 | Microsoft | [Research Intern - Agentic Data Memory](https://apply.careers.microsoft.com/careers/job/1970393557040344) | Redmond, WA, US | $6,810 to $14,610/month | 2026-10-20 | FY2026 H-1B LCAs (6,067) |
 | Microsoft | [Research Intern - Machine Learning at MSR NYC](https://apply.careers.microsoft.com/careers/job/1970393557042145) | New York, NY, US; Cambridge, MA, US | $6,810 to $14,610/month | 2026-10-20 | FY2026 H-1B LCAs (6,067) |
@@ -756,3 +754,5 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TikTok | [Machine Learning Engineer Graduate (E-Commerce Recommendation Live) - 2027 Start](https://lifeattiktok.com/search/7670285949553707317) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Machine Learning Engineer Graduate (Commerce Ads) - 2027 Start](https://lifeattiktok.com/search/7669711968024430853) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
 | TikTok | [Research Scientist Graduate (E-Commerce Recommendation Region) - 2027 Start](https://lifeattiktok.com/search/7695929967028750645) | Seattle, Washington, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Data Engineer Graduate (Data Platform Global Live) - 2027 Start](https://lifeattiktok.com/search/7678120538997098805) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |
+| TikTok | [Machine Learning Engineer Graduate (App Ads and Gaming) - 2027 Start](https://lifeattiktok.com/search/7669709290431236357) | San Jose, California, United States of America |  | 2026-10-20 | FY2026 H-1B LCAs (409) |

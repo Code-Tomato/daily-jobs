@@ -1,6 +1,6 @@
 # Internships and co-ops: Civil, construction and environmental
 
-614 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
+612 open, newest first (by the date the scraper first saw them), updated 2027-01-02.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -167,7 +167,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Fluor | [Construction Engineering Aide I- Summer Internship](https://careers.fluor.com/careers/job/1099556889731) · Summer | Lebanon, US-IN, United States | $39,000 to $53,000 | 2026-11-17 |  |
 | Fluor | [Construction Engineering Aide II- Summer Internship](https://careers.fluor.com/careers/job/1099556886863) · Summer | Lebanon, US-IN, United States | $43,000 to $66,000 | 2026-11-17 |  |
 | Simpson Gumpertz & Heger | [Technical Intern, Structural Engineering Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8827635002?gh_jid=8827635002) · Summer 2027 | Los Angeles, California, United States | $30.25 to $38.25/hour | 2026-11-17 | FY2026 H-1B LCAs (17) |
-| OHM Advisors | [Civil Engineering Intern (Hiring for May 2027) - Indiana & Kentucky](https://apply.workable.com/j/0BE2892FC8) | Louisville, Kentucky, United States |  | 2026-11-15 |  |
 | Nabors | [Intern - Civil/Structural Engineering (Nabors)](https://jobs.nabors.com/en/sites/nabors-careers/job/1002015) | Houston, TX, United States |  | 2026-11-14 |  |
 | Galaxy | [2027 Construction Intern-Afton, Texas](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6256113004) | Afton, Texas |  | 2026-11-13 |  |
 | Langan Engineering & Environmental Services | [Intern/Co-op – Geotechnical Engineering (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4485319009) · Summer 2027 | Phoenix, Arizona, United States |  | 2026-11-13 |  |
@@ -193,7 +192,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | LaBella Associates | [Civil Intern](https://apply.workable.com/j/2B1FE0D2BB) | Albany, New York, United States | $16 to $20/hour | 2026-11-07 |  |
 | Middlebury College | [Civil Rights & Title IX Intern (AY 26-27 901792)](https://apply.workable.com/j/C851E055F6) | Middlebury, Vermont, United States | $15.40/hour | 2026-11-07 |  |
 | Paradigm Power Delivery Inc. | [Intern - Summer 2027](https://apply.workable.com/j/BF3FD1470E) · Summer 2027 | Overland Park, Kansas, United States |  | 2026-11-07 |  |
-| OHM Advisors | [Civil Engineering Intern (Hiring for May 2027) - Tennessee, Alabama & Florida](https://apply.workable.com/j/D41C528D76) | St. Petersburg, Florida, United States |  | 2026-11-07 |  |
 | M/I Homes | [Construction Intern - Cincinnati](https://apply.workable.com/j/C1D6096B8E) | Cincinnati, Ohio, United States |  | 2026-11-07 |  |
 | Black & Veatch | [Civil Engineer Intern - Water (Phoenix)](https://careers.bv.com/job/Phoenix-Civil-Engineer-Intern-Water-%28Phoenix%29-AZ-85001/1454915433/) | Phoenix, AZ, US |  | 2026-11-06 | FY2026 H-1B LCAs (113), no visa sponsorship |
 | General Matter | [Summer 2027 Internship - Field Engineer](https://job-boards.greenhouse.io/generalmatter/jobs/5473803008) · Summer 2027 | Paducah, Kentucky, United States | $30 to $40/hour | 2026-11-06 | clearance |

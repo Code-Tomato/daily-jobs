@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Other engineering
 
-133 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
+133 open, newest first (by the date the scraper first saw them), updated 2027-01-02.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 

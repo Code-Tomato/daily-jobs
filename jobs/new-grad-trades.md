@@ -1,11 +1,21 @@
 # New grad and entry level: Skilled trades, service and retail
 
-5,177 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+5,185 open, newest first (by the date the scraper first saw them), updated 2027-01-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Castellucci Hospitality Group | [Server - The Iberian Pig - Buckhead](https://chgcareers.recruitee.com/o/server-the-iberian-pig-buckhead) | Atlanta, GA, US |  | 2027-01-02 |  |
+| Dynamic Eco Home | [Solar Service Technician](https://ats.rippling.com/dynamic-slr/jobs/041eb1ab-1497-411d-b533-0988e8a89b51) | Houston, TX | $25 to $35/hour | 2027-01-02 |  |
+| Dynamic Eco Home | [Solar Service Technician](https://ats.rippling.com/dynamic-slr/jobs/a5a5198a-ecc2-418b-b59c-5f22580578aa) | Richardson, TX | $25 to $35/hour | 2027-01-02 |  |
+| Dynamic Eco Home | [Solar Service Technician](https://ats.rippling.com/dynamic-slr/jobs/989a11ba-7ffe-43b0-a59a-cd9b19d65591) | Corpus Christi, TX | $25 to $35/hour | 2027-01-02 |  |
+| SOCOTEC | [Field Technician](https://jobs.smartrecruiters.com/Socotec/744000169632629-field-technician) | Farmingdale, NY, us | $26 to $30/hour | 2027-01-02 | FY2026 H-1B LCAs (3) |
+| SOCOTEC | [Junior Field Technician](https://jobs.smartrecruiters.com/Socotec/744000169632024-junior-field-technician) | Farmingdale, NY, us | $20 to $26/hour | 2027-01-02 | FY2026 H-1B LCAs (3) |
+| Kooner Fleet Management Solutions | [Entry Level Diesel Mechanic/Technician (2243)](https://apply.workable.com/j/72E6DBF590) | Tucson, Arizona, United States | $20 to $25/hour | 2027-01-02 |  |
+| Republic Services | [Heavy Equipment Mechanic (Yellow Iron) - $5,000 Sign On Bonus](https://jobs.republicservices.com/us/en/job/R-190956) | San Antonio, Texas, United States of America |  | 2027-01-02 | FY2026 H-1B LCAs (17) |
+| Republic Services | [Maintenance Technician](https://jobs.republicservices.com/us/en/job/R-190960) | Lake Havasu City, Arizona, United States of America |  | 2027-01-02 | FY2026 H-1B LCAs (17) |
+| The Common Market | [Delivery Driver (Part-Time) - 26' Box Truck](https://apply.workable.com/j/368E5A731D) | Houston, Texas, United States | $21/hour | 2027-01-02 |  |
 | Better Homes and Gardens Real Estate Advantage Realty | [Real Estate Data Entry Operator](https://jobs.smartrecruiters.com/BetterHomesAndGardensRealEstateAdvantageRealty/744000169629109-real-estate-data-entry-operator) | Columbus, TX, us | $27.85 to $29.95/hour | 2027-01-01 |  |
 | Traba | [Customer On-Site - Minneapolis, MN](https://jobs.ashbyhq.com/traba/b8f3249a-c7f5-4a51-b004-8372eee822f5) | Minneapolis, MN |  | 2027-01-01 |  |
 | Aspen Skiing Company | [PM Back Server - Element 47 - Winter](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000169543729-pm-back-server-element-47-winter) | Aspen, CO, us |  | 2027-01-01 | FY2026 H-1B LCAs (1) |
@@ -576,7 +586,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Phoenix Stamping Group | [Welder - 2nd shift](https://jobs.smartrecruiters.com/PhoenixStampingGroup/744000168269569-welder-2nd-shift) | Atlanta, GA, us |  | 2026-12-22 |  |
 | Salt City Trucking | [TD: CDL-A Local Driver – $32/Hour / TWIC Required / Twin Cities](https://salt-city-trucking.breezy.hr/p/98df917280d8-td-cdl-a-local-driver-32-hour-twic-required-twin-cities) | Minneapolis, MN | $32/hour | 2026-12-22 |  |
 | Salt City Trucking | [TD: Experienced CDL-A Local Driver – $32/Hour + Multiple Start Time Options](https://salt-city-trucking.breezy.hr/p/219075c95c6c-td-experienced-cdl-a-local-driver-32-hour-multiple-start-time-options) | Burnsville, MN | $32/hour | 2026-12-22 |  |
-| Silverado | [Full Time Cook (AM)](https://job-boards.greenhouse.io/silverado/jobs/5334157007) | Costa Mesa, California | $20 to $23/hour | 2026-12-22 |  |
 | SOSi | [Spanish Engagement Operator](https://jobs.smartrecruiters.com/SOSi1/3743990017560126-spanish-engagement-operator) | Tampa, FL, us |  | 2026-12-22 | clearance |
 | SpaceX | [Integration Technician (Starlink)](https://boards.greenhouse.io/spacex/jobs/8993216002?gh_jid=8993216002) | Redmond, WA | $26 to $43/hour | 2026-12-22 | US citizens/persons only |
 | SpaceX | [Satellite Integration Technician (Starlink)](https://boards.greenhouse.io/spacex/jobs/8995835002?gh_jid=8995835002) | Redmond, WA | $26 to $43/hour | 2026-12-22 | US citizens/persons only |
@@ -747,12 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Surgery Partners | [Certified Surgical Tech PRN- West Chester ASC](https://job-boards.greenhouse.io/surgerypartners/jobs/4560807009) | West Chester, Pennsylvania, United States |  | 2026-12-19 |  |
 | Walmart | [Fire Alarm Technician](https://jobs.smartrecruiters.com/Walmart30/744000167961658-fire-alarm-technician-) | Winder, GA, us |  | 2026-12-19 |  |
 | Walmart | [Fire Alarm Technician with $5,000 Sign-On Bonus](https://jobs.smartrecruiters.com/Walmart30/744000167961278-fire-alarm-technician-with-5-000-sign-on-bonus) | Longview, TX, us |  | 2026-12-19 |  |
-| WM (Waste Management) | [Heavy Equipment Operator](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357159) | Humble, TX, United States | $22 to $24/hour | 2026-12-19 |  |
-| WM (Waste Management) | [CDL Truck Driver - Home Daily, PTO, 401k](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357333) | Visalia, CA, United States | $24/hour | 2026-12-19 |  |
-| Woodard & Curran | [Wastewater Technician (Trainee)](https://jobs.lever.co/woodardcurran/67001f5c-3834-40e8-9840-8583433517cc) | Bridgewater, NJ | $26 to $30/hour | 2026-12-19 | FY2026 H-1B LCAs (1) |
-| Prestage | [CDL- Feed Driver (Nights)](https://apply.workable.com/j/2BCE2C77A2) | Clinton, North Carolina, United States |  | 2026-12-19 |  |
-| Nebholdings, LLC | [Workcamper/Groundskeeper/Maintenance](https://nebholdings.bamboohr.com/careers/32) | Elkhorn, Nebraska, United States | $16 to $20/hour | 2026-12-19 |  |
-| Baylor Scott & White Health | [Labor and Delivery Surgical Tech (CST)](https://jobs.bswhealth.com/us/en/job/26022934) | Waco, Texas, United States |  | 2026-12-18 | FY2026 H-1B LCAs (13) |
-| BNSF Railway | [Conductor Trainee - Primary Recall - Greybull, WY](https://jobs.bnsf.com/us/en/job/96454) | Greybull, WY, United States | $259.65/hour | 2026-12-18 |  |
-| Liaison Technology Group | [Home Integration Technician – Entry Level](https://liaisonhomes.bamboohr.com/careers/89) | Nashville, Tennessee, United States | $16 to $20/hour | 2026-12-18 |  |
-| Macy's | [Starbucks Barista Trainer, Walnut Creek Broadway Plaza - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/REQ_832061) | Walnut Creek, CA, United States |  | 2026-12-18 |  |

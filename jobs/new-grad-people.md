@@ -1,11 +1,13 @@
 # New grad and entry level: HR, legal and policy
 
-617 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
+617 open, newest first (by the date the scraper first saw them), updated 2027-01-02.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/ad37b6d1-46f8-4118-9af7-ee7f5bab8561) | Vineland, New Jersey (remote) |  | 2027-01-02 |  |
+| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/c8dd526e-2234-4204-8953-ec6843f14240) | New Britain, Connecticut (remote) |  | 2027-01-02 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/54544c72-07fc-4df9-acf8-146c0fb9c06b) | Caldwell, Idaho (remote) |  | 2027-01-01 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/73d073a5-e768-46a9-bd79-db9701e97410) | Midwest City, Oklahoma (remote) |  | 2027-01-01 |  |
 | Adaptive Home Health | [Talent Acquisition Specialist](https://jobs.ashbyhq.com/fira-health/a058132e-68d5-431e-bd75-c530b322cdf1) | Remote |  | 2027-01-01 |  |
@@ -74,8 +76,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | WM (Waste Management) | [CDL Truck Driver Commercial - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357510) | Tulsa, OK, United States |  | 2026-12-25 |  |
 | WM (Waste Management) | [CDL Truck Driver Commercial Swing - Benefits Day 1](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2357583) | Austin, TX, United States |  | 2026-12-25 |  |
 | AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/58e96d4d-b3b3-4a29-81fb-2488ddebea83) | Casper, Wyoming (remote) |  | 2026-12-25 |  |
-| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/f3022788-fd05-417b-8109-14c9cb4f8ea0) | Billings, Montana (remote) |  | 2026-12-25 |  |
-| AO Garcia Agency | [Fully Remote - Benefits Leadership Trainee](https://jobs.lever.co/aogarciaagency/7d962dde-09d8-4dfa-a648-339ceaf7af46) | Peoria, Arizona (remote) |  | 2026-12-24 |  |
 | Cgsfederal | [Law Clerk](https://jobs.lever.co/cgsfederal/86e66d13-316f-4e29-adbe-7bb2a887c760) | Macon, GA |  | 2026-12-24 |  |
 | Cgsfederal | [Paralegal](https://jobs.lever.co/cgsfederal/0992b3e1-b00a-4cf5-b766-5a3bb338d6fc) | Chantilly, VA |  | 2026-12-24 |  |
 | Cgsfederal | [Paralegal](https://jobs.lever.co/cgsfederal/a560b998-3a5b-45f4-9b64-b8eee6bb2bc5) | Washington, DC |  | 2026-12-24 |  |

@@ -1,11 +1,12 @@
 # Internships and co-ops: Sales, marketing and communications
 
-949 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+950 open, newest first (by the date the scraper first saw them), updated 2027-01-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Clera | [Growth & Marketing Intern / New Graduate](https://jobs.ashbyhq.com/Clera/220318b0-3382-4e64-a38c-7e830ebd6290) | San Francisco |  | 2027-01-02 | visa sponsorship possible |
 | Celsius | [Field Sales Intern - Los Angeles](https://apply.workable.com/j/36CB473390) | Los Angeles, California, United States |  | 2027-01-01 |  |
 | Townsquare Media | [Part-Time Radio & Digital Media Internship – NYS Broadcaster](https://careers.townsquaremedia.com/job-details/?gh_jid=8523126) | Albany, NY | $16/hour | 2027-01-01 |  |
 | Townsquare Media | [Sales Internship, Townsquare Media Group – Boise](https://careers.townsquaremedia.com/job-details/?gh_jid=8523113) | Boise, ID |  | 2027-01-01 |  |
@@ -755,4 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Ethereum Address Service (EAS) | [Sales & Marketing Internship - Global](https://jobs.smartrecruiters.com/EthereumAddressServiceEAS/743999898308663-sales-marketing-internship-global) | New York, NY, us |  | 2026-11-04 |  |
 | Ethereum Address Service (EAS) | [Sales & Marketing Internship - United States](https://jobs.smartrecruiters.com/EthereumAddressServiceEAS/743999898070074-sales-marketing-internship-united-states) | New York, NY, us |  | 2026-11-04 |  |
 | Sightline Media Group | [Editorial Intern, Military Times](https://job-boards.greenhouse.io/sightlinemediagroup/jobs/4819763) | Washington, DC |  | 2026-11-04 |  |
-| RevNet LLC | [Digital Marketing Intern](https://jobs.smartrecruiters.com/RevNetLLC/743999853800309-digital-marketing-intern) | Pompano Beach, FL, us | $24.70/hour | 2026-11-04 |  |

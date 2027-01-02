@@ -1,11 +1,18 @@
 # New grad and entry level: Finance, accounting and banking
 
-2,582 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+2,585 open, newest first (by the date the scraper first saw them), updated 2027-01-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| EliseAI | [Product Operations Associate, Finance Transformation - Future Platforms / Housing](https://jobs.ashbyhq.com/EliseAI/72c85c04-2c1d-4447-a000-511d7e8fe645) | New York City | $100,000 to $140,000 | 2027-01-02 |  |
+| JPMorgan Chase | [Business Banking Virtual Specialist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820671) | Columbus, OH, United States (remote) |  | 2027-01-02 |  |
+| JPMorgan Chase | [Relationship Banker - Hilltop - Saint Joseph, MI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804412) | Saint Joseph, MI, United States |  | 2027-01-02 |  |
+| JPMorgan Chase | [Relationship Banker - Northeast Market (Humble/Kingwood TX Area) -Houston, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819912) | Humble, TX, United States |  | 2027-01-02 |  |
+| JPMorgan Chase | [Relationship Banker - Townline and Lake - Mundelein, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820556) | Mundelein, IL, United States |  | 2027-01-02 |  |
+| JPMorgan Chase | [Relationship Banker - Stevens Creek Branch - Cupertino, CA (Mandarin and English Bilingual Preferred)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820600) | Cupertino, CA, United States |  | 2027-01-02 |  |
+| JPMorgan Chase | [Relationship Banker - Frederick Branch - Frederick, CO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820644) | Frederick, CO, United States |  | 2027-01-02 |  |
 | Kiewit | [Finance Analyst - Power Market](https://kiewitcareers.kiewit.com/job/Lenexa-Finance-Analyst-Power-Market-KS/1426160100/) | Homer City, PA, US | $70,000 to $77,000 | 2027-01-01 | FY2026 H-1B LCAs (17), no visa sponsorship |
 | Diversified Treatment Alternative Centers | [Billing Specialist](https://dtac.bamboohr.com/careers/158) | Wyomissing, Pennsylvania, United States | $20.67 to $27.88/hour | 2027-01-01 | clearance |
 | Huntington Bank | [Customer Experience Banker (Boyne City, MI)](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Boyne-City-MI/Customer-Experience-Banker--Boyne-City--MI-_R0078848) | Boyne City, MI |  | 2027-01-01 | no visa sponsorship |
@@ -44,7 +51,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | JPMorgan Chase | [Relationship Banker - Lakeland South - Lakeland, FL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820324) | Lakeland, FL, United States |  | 2026-12-31 |  |
 | JPMorgan Chase | [Relationship Banker - North Louisiana Market - Shreveport, LA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820485) | Shreveport, LA, United States |  | 2026-12-31 |  |
 | North Point Hospitality | [Night Auditor](https://ats.rippling.com/north-point-hospitality/jobs/0411d42b-0f2d-4393-b418-9874aeb5a2fe) | Lumberton, NC |  | 2026-12-31 |  |
-| Propelus | [Financial Planning Analyst (Hybrid - Jacksonville, FL, USA)](https://jobs.ashbyhq.com/propelus/e105635e-ddf0-4ffa-986f-b7e64203d750) | Hybrid - Jacksonville, FL |  | 2026-12-31 |  |
 | Republic Services | [Payroll Compliance Analyst I](https://jobs.republicservices.com/us/en/job/R-190468) | Phoenix, Arizona, United States of America | $58,100 to $79,850 | 2026-12-31 | FY2026 H-1B LCAs (17) |
 | Revolution Mortgage | [Loan Officer- 8064 Hobart](https://ats.rippling.com/revolution-mortgage/jobs/cb9accaa-0046-4c33-8b15-7efed85da34c) | Schererville, IN |  | 2026-12-31 |  |
 | SBT Global, Inc. | [Logistics Billing Analyst](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017672706-logistics-billing-analyst) | Cerritos, CA, us |  | 2026-12-31 |  |
@@ -314,9 +320,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Regions Financial | [Relationship Banker I - Kentucky Oaks Branch - Paducah KY](https://careers.regions.com/us/en/job/R107970) | Paducah, Kentucky, United States of America | $35,640.99 to $42,192 | 2026-12-21 |  |
 | GCHP | [Assistant Property Manager (Tax Credit & HUD required)](https://gchp.bamboohr.com/careers/419) | St. Martinville, Louisiana, United States |  | 2026-12-21 |  |
 | GCHP | [Assistant Property Manager (Tax Credit & HUD required)](https://gchp.bamboohr.com/careers/433) | Baton Rouge, Louisiana, United States |  | 2026-12-21 |  |
-| Cognizant | [Workday Payroll, Absence and Time Tracking Analyst](https://careers.cognizant.com/us-en/jobs/47970/workday-payroll-absence-and-time-tracking-analyst/) | United States |  | 2026-12-21 |  |
+| Cognizant | [Workday Payroll, Absence and Time Tracking Analyst](https://cognizant-careers-lb.happydance.website/us-en/jobs/47970/workday-payroll-absence-and-time-tracking-analyst/) | United States |  | 2026-12-21 |  |
 | GCHP | [Assistant Property Manager (Tax Credit & HUD required)](https://gchp.bamboohr.com/careers/421) | Baton Rouge, Louisiana, United States |  | 2026-12-21 |  |
-| Cognizant | [Entry-Level TriZetto Financial Operations Analyst](https://careers.cognizant.com/us-en/jobs/47792/entry-level-trizetto-financial-operations-analyst/) | United States | $65,000 | 2026-12-21 | no visa sponsorship |
 | JPMorgan Chase | [Virtual Banker II - Detroit, MI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210783928) | Detroit, MI, United States (remote) |  | 2026-12-19 |  |
 | Chubb | [Underwriter, Private/Not For Profit](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39049) | Chicago, IL, United States | $69,300 to $90,000 | 2026-12-19 |  |
 | GoodLeap | [Servicing Recoveries Specialist](https://jobs.lever.co/goodleap/0133943e-ddf3-4a01-8226-9daff644980d) | Bentonville, AR | $21 to $24/hour | 2026-12-19 | FY2026 H-1B LCAs (23) |
@@ -521,7 +526,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Western Digital | [Undergraduate Finance Rotational Program](https://jobs.smartrecruiters.com/WesternDigital/744000167321162-undergraduate-finance-rotational-program) | San Jose, CA, us |  | 2026-12-16 | no visa sponsorship |
 | Western Digital | [MBA Finance Rotational Program](https://jobs.smartrecruiters.com/WesternDigital/744000167321219-mba-finance-rotational-program-) | San Jose, CA, us |  | 2026-12-16 | no visa sponsorship |
 | Pavago | [Licensed Insurance Virtual Assistant](https://apply.workable.com/j/4C5CD63FF2) | United States (remote) |  | 2026-12-16 |  |
-| Rocket EMS | [Stockroom Auditor](https://job-boards.greenhouse.io/rocketems/jobs/4540761009) | San Jose, CA | $22/hour | 2026-12-16 | FY2026 H-1B LCAs (3) |
 | O'Brien Veterinary Group | [Payroll Administrator](https://job-boards.greenhouse.io/obrienveterinarygroup/jobs/5486643008) | Westville, Indiana, United States |  | 2026-12-16 |  |
 | EP Wealth Advisors | [Financial Planning Associate - Phoenix](https://jobs.lever.co/epwealth/4ff8a23b-b563-4564-9025-9f6cf3a2b80b) | Phoenix AZ |  | 2026-12-16 |  |
 | Star Mountain Capital | [Portfolio Operations Engineer](https://job-boards.greenhouse.io/starmountaincapital/jobs/4426665009) | New York City, NY |  | 2026-12-16 |  |
@@ -752,7 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | loanDepot | [Loan Consultant](https://jobs.jobvite.com/loandepot/job/ovnbBfwo) | Sarasota, Florida, United States; Fort Myers, Florida, United States;  |  | 2026-12-05 |  |
 | Paychex | [Sales Representative I - Reseller - SurePayroll](https://careers.paychex.com/careers-home/jobs/44712) | Rochester, New York | $40,000 to $80,000 | 2026-12-05 |  |
 | Paychex | [Sales Representative I - Reseller - SurePayroll](https://careers.paychex.com/careers-home/jobs/44711) | Saint Petersburg, Florida | $40,000 to $80,000 | 2026-12-05 |  |
-| Peak Credit Union | [Financial Solutions Guide 1](https://job-boards.greenhouse.io/peakcreditunion/jobs/6278453004) | North Bend, OR | $17 to $25.50/hour | 2026-12-05 |  |
-| Procare Solutions | [Credit Underwriting Specialist](https://job-boards.greenhouse.io/procaresolutions/jobs/5502211008) | Denver, CO |  | 2026-12-05 |  |
-| Regions Financial | [Relationship Banker I - RSA Battle House Tower Branch - Mobile AL](https://careers.regions.com/us/en/job/R108095) | Mobile, Alabama, United States of America | $37,621.05 to $44,536 | 2026-12-05 |  |
-| Regions Financial | [Relationship Banker II - Breakfast Point Branch - Panama City Beach FL](https://careers.regions.com/us/en/job/R108099) | Panama City Beach, Florida, United States of America | $41,508.18 to $49,644 | 2026-12-05 |  |

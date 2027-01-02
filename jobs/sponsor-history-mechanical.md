@@ -1,11 +1,12 @@
 # Early careers at employers with H-1B filing history: Mechanical, aerospace and manufacturing
 
-406 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
+407 open, newest first (by the date the scraper first saw them), updated 2027-01-02.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Relling | [Manufacturing Engineering Intern](https://jobs.ashbyhq.com/Relling/a87ee9bf-1080-4793-afb9-052b54230e88) | San Francisco |  | 2027-01-02 | FY2026 H-1B LCAs (2) |
 | Beta Technologies | [Systems Engineer, Flight Controls](https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4572670009) | South Burlington, Vermont, United States | $88,000 to $100,000 | 2027-01-01 | FY2026 H-1B LCAs (5) |
 | Hunter Douglas | [Manufacturing Technician](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8208554003?gh_jid=8208554003) | Broomfield, CO, United States |  | 2027-01-01 | FY2026 H-1B LCAs (7) |
 | Shield AI | [Engineer I, Mechanical](https://jobs.ashbyhq.com/shield/e058b36d-43a2-4a80-8df1-5034e40b53bb) | Dallas, TX, US |  | 2026-12-31 | defense-linked, FY2026 H-1B LCAs (2) |

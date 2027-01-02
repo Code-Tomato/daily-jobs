@@ -1,11 +1,12 @@
 # Internships and co-ops: Software engineering
 
-1,337 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,335 open, newest first (by the date the scraper first saw them), updated 2027-01-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Teradata | [Product Manager Intern - Agentic Developer Platform](https://careers.teradata.com/jobs/221217/product-manager-intern-agentic-developer-platform) | San Diego, California, United States |  | 2027-01-02 |  |
 | Samsung Research America Internship | [2027 Summer Intern, Information-Theoretic Foundations of On-Device Intelligence](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002) · Summer 2027 | 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 | $44 to $59/hour | 2027-01-01 |  |
 | DFO Referrals | [Cybersecurity Summer Intern](https://job-boards.greenhouse.io/dforeferrals/jobs/6307867004) · Summer 2027 | Westport, CT (hybrid) | $20/hour | 2026-12-31 | no visa sponsorship |
 | Nuro | [2027 Summer Intern, Embedded Software Engineer](https://nuro.ai/careersitem?gh_jid=8470421) · Summer 2027 | Mountain View, California (HQ) |  | 2026-12-31 |  |
@@ -402,7 +403,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Skyworks | [Product Engineering Summer/Fall Co-Op (June-Dec'27)](https://careers.skyworksinc.com/job/Irvine-Product-Engineering-SummerFall-Co-Op-%28June-Dec'27%29-CA-92617/1453124300/) · Summer | Irvine, CA, US | $23 to $49/hour | 2026-11-24 |  |
 | TikTok | [Mobile Security Researcher - Intern (TikTok BRIC) - 2027 Start](https://lifeattiktok.com/search/7705023349533346101) | San Jose, California, United States of America |  | 2026-11-24 | FY2026 H-1B LCAs (409) |
 | Teradata | [Software Engineer Intern — Agentic Database](https://careers.teradata.com/jobs/220844/software-engineer-intern-agentic-database) | San Diego, California, United States |  | 2026-11-21 |  |
-| Teradata | [Product Manager Intern - Agentic Developer Platform](https://careers.teradata.com/jobs/220857/product-manager-intern-agentic-developer-platform) | San Diego, California, United States |  | 2026-11-21 |  |
 | Feyen Zylstra | [Help Desk / IT Intern](https://fz.bamboohr.com/careers/258) · Summer 2027 | Grand Rapids, Michigan, United States |  | 2026-11-21 |  |
 | Garmin | [Software Engineering Intern (Web/Mobile)](https://careers.garmin.com/careers-home/jobs/22650) | Yarmouth, Maine |  | 2026-11-21 |  |
 | GlobalFoundries | [Fab Systems Setup & Routing Intern (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Electrical-Test-Engineering-Intern--Summer-2027-_JR-2604641) · Summer 2027 | USA - Vermont - Essex Junction | $20 to $40/hour | 2026-11-21 |  |
@@ -467,7 +467,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Truveta | [Winter Software Engineering Intern](https://job-boards.greenhouse.io/truveta/jobs/6249810004) · Winter | Seattle, WA | $20/hour | 2026-11-19 | FY2026 H-1B LCAs (19), no visa sponsorship |
 | Falcomm | [AI/ML Software Engineer Graduate Intern - AI/CAD Integration](https://apply.workable.com/j/41F139E6F7) · Spring 2027 | Atlanta, Georgia, United States |  | 2026-11-19 | US citizens/persons only |
 | Falcomm | [AI/ML Software Engineer Undergraduate Intern - AI/CAD Integration](https://apply.workable.com/j/64D0E86EFE) · Spring 2027 | Atlanta, Georgia, United States |  | 2026-11-19 | US citizens/persons only |
-| Hoffmann Brothers | [IT Intern](https://apply.workable.com/j/0FE8E910A0) | Brentwood, Missouri, United States |  | 2026-11-19 |  |
 | State Street | [Software Engineering Intern - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801241) | Quincy, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-18 |  |
 | State Street | [Software Engineer (Intergration Services) - Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801234) | Quincy, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-18 |  |
 | State Street | [Full Stack Development Intern, Full-time Internship (Jan - June 2027)](https://careers.statestreet.com/global/en/job/R-801232) | Quincy, Massachusetts, United States of America | $41,600 to $65,000 | 2026-11-18 |  |
@@ -623,7 +622,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | staffeto.com | [Software Engineering Intern](https://jobs.gem.com/staffeto-com/am9icG9zdDoLAB05RqE5jtpp8ybTr-Du) | Austin |  | 2026-11-05 |  |
 | Extreme Networks | [Intern - Lab/TAC Network Engineer](https://jobs.lever.co/extremenetworks/c3017f47-8150-44ae-8522-71fd28657e25) | Raleigh, North Carolina, United States |  | 2026-11-05 | FY2026 H-1B LCAs (24) |
 | Powered by Pioneer | [Developer Relations Intern](https://jobs.lever.co/pioneer-services/193f4aff-1b07-46cd-9c3c-abcb09354299) | North America |  | 2026-11-05 |  |
-| Multiply Labs | [Software Intern](https://jobs.lever.co/multiplylabs/8203fbb3-4d42-4f6a-ae64-f05c3dcf0e9b) | San Francisco | $5,000 to $7,000/month | 2026-11-05 | FY2026 H-1B LCAs (7) |
 | Axicom | [Summer Internship](https://job-boards.greenhouse.io/axicom/jobs/5123539008) · Summer | San Francisco, California, United States | $20/hour | 2026-11-05 |  |
 | Axicom | [Summer Internship](https://job-boards.greenhouse.io/axicom/jobs/5123576008) · Summer | Austin, Texas, United States | $20/hour | 2026-11-05 |  |
 | Axicom | [Summer Internship](https://job-boards.greenhouse.io/axicom/jobs/5123583008) · Summer | New York, New York, United States | $20/hour | 2026-11-05 |  |
@@ -756,3 +754,5 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | The Exploration Company | [Spring 2027 Internship (Software)](https://jobs.ashbyhq.com/the-exploration-company/e23f19f1-b5fa-408a-822c-c6c37631a2fe) · Spring 2027 | Los Angeles |  | 2026-11-04 | US citizens/persons only |
 | The Exploration Company | [Summer 2027 Internship (Software)](https://jobs.ashbyhq.com/the-exploration-company/86270058-8eec-4692-b49d-97ce59fd54ac) · Summer 2027 | Los Angeles |  | 2026-11-04 | US citizens/persons only |
 | Armadin | [Summer 2027 Internship - Member of Technical Staff - Agent Systems](https://jobs.ashbyhq.com/armadin/8ddb9c3a-3031-42d4-ad68-adcc865e32cf) · Summer 2027 | Palo Alto |  | 2026-11-04 | FY2026 H-1B LCAs (11) |
+| Dynamic Catholic | [Internship - Software Developer - Commerce Cloud](https://jobs.lever.co/dynamiccatholic/e94fa581-892c-4958-9515-0221f862ce57) | Erlanger, Kentucky |  | 2026-11-04 |  |
+| Hadrian Automation | [Software Engineer Intern](https://jobs.ashbyhq.com/hadrian-automation/2b0423c6-947d-4226-8d23-90743bd5e63e) · Fall 2026 | Los Angeles, CA | $46.15 to $50.71/hour | 2026-11-04 | US citizens/persons only |

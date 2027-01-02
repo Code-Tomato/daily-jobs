@@ -1,11 +1,29 @@
 # New grad and entry level: Business, consulting and operations
 
-10,422 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+10,421 open, newest first (by the date the scraper first saw them), updated 2027-01-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Dungarvin | [Supportive Housing Case Manager / ** Up to $1500 Hiring Bonus **](https://jobs.smartrecruiters.com/Dungarvin/744000169640169-supportive-housing-case-manager-up-to-1500-hiring-bonus-) | Tacoma, WA, us |  | 2027-01-02 |  |
+| EliseAI | [Talent Acquisition Associate](https://jobs.ashbyhq.com/EliseAI/54d788f7-7585-4404-b62a-4cfe4f494216) | New York City | $90,000 to $130,000 | 2027-01-02 |  |
+| EliseAI | [Affordable Housing Compliance Analyst / Housing](https://jobs.ashbyhq.com/EliseAI/3f58efac-3f90-4076-ad2f-0b381c5b136a) | New York City | $80,000 to $100,000 | 2027-01-02 |  |
+| Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000169660739-restaurant-manager) | Cedar Park, TX, us |  | 2027-01-02 |  |
+| Raising Cane's | [Restaurant Manager](https://jobs.smartrecruiters.com/RaisingCanes/744000169660689-restaurant-manager) | Round Rock, TX, us |  | 2027-01-02 |  |
+| Destination | [Remote Entry Level Sports Travel & Event Coordinator](https://jobs.lever.co/destinationknot/5e7ebece-b9cf-42a2-b785-5bb9c69c5d5e) | New York (remote) |  | 2027-01-02 |  |
+| Destination | [Remote Entry Level Sports Travel & Event Coordinator](https://jobs.lever.co/destinationknot/5fdbfc3b-e1ee-400f-ae4a-823e1fd7dee3) | Texas (remote) |  | 2027-01-02 |  |
+| Destination | [Remote Travel Planner / Entry Level (Training Provided)](https://jobs.lever.co/destinationknot/4795e6d4-dc65-4380-a161-3477ee040871) | Georgia (remote) |  | 2027-01-02 |  |
+| EliseAI | [GTM Strategy and Operations Associate / Housing](https://jobs.ashbyhq.com/EliseAI/41821e0c-f2f9-4483-a394-a2175bc86c77) | New York City | $110,000 to $140,000 | 2027-01-02 |  |
+| EliseAI | [People Operations Associate, Immigration and Compliance](https://jobs.ashbyhq.com/EliseAI/c5b9c294-0fae-482c-99f0-6c35ac24eca5) | New York City | $85,000 to $115,000 | 2027-01-02 |  |
+| Green Mountain | [Events Coordinator](https://greenmt.bamboohr.com/careers/38) | Memphis, Tennessee, United States (hybrid) |  | 2027-01-02 |  |
+| Ascension | [Front Office Assistant Infectious Disease](https://jobs.ascension.org/us/en/job/45590) | Tulsa, OK, US |  | 2027-01-02 |  |
+| Ascension | [Front Office Assistant Cardio](https://jobs.ascension.org/us/en/job/M12012608) | Tulsa, OK, US |  | 2027-01-02 |  |
+| Baylor Scott & White Health | [Supply Chain Services Tech I (Sat - Wed)](https://jobs.bswhealth.com/us/en/job/26018825) | Temple, Texas, United States |  | 2027-01-02 | FY2026 H-1B LCAs (13) |
+| Humana | [Receptionist 2](https://careers.humana.com/us/en/job/R-441540) | North Miami, Florida, United States of America |  | 2027-01-02 |  |
+| Huk Gear | [Graphic Design Assistant](https://apply.workable.com/j/C6F574022D) | Charleston, South Carolina, United States |  | 2027-01-02 |  |
+| Hinge Health | [Associate RMA Specialist](https://jobs.ashbyhq.com/hinge-health/f5fd84a2-54a0-4dba-a8a8-28849c7ef222) | Remote US |  | 2027-01-02 | FY2026 H-1B LCAs (15) |
+| Robinhood | [Customer Experience Associate, Money](https://boards.greenhouse.io/robinhood/jobs/8327450?t=gh_src=&gh_jid=8327450) | Denver, CO; Westlake, TX |  | 2027-01-02 |  |
 | City and County of San Francisco | [Junior Clerk (Temporary As-Needed) - Operations - Department of Human Resources (1402)](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017682096-junior-clerk-temporary-as-needed-operations-department-of-human-resources-1402-) | San Francisco, CA, us |  | 2027-01-01 | FY2026 H-1B LCAs (7) |
 | City of New York | [Office Coordinator, Bureau of Communicable Diseases](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017683146-office-coordinator-bureau-of-communicable-diseases) | Long Island City, NY, us |  | 2027-01-01 |  |
 | City of New York | [ACCOUNTABLE MANAGER](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682941-accountable-manager) | Queens, NY, us |  | 2027-01-01 |  |
@@ -115,7 +133,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Carvana | [Asset Protection & Safety Associate I - 3rd Shift](https://www.carvana.com/careers/apply?gh_jid=8522446) | Plainfield, IN | $18/hour | 2026-12-31 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | Centria Autism | [Entry Level Operations Role](https://job-boards.greenhouse.io/centriaautism/jobs/9003898002) | Taylor, Michigan, United States | $22 to $24/hour | 2026-12-31 |  |
 | Clearway Energy | [Communications & Operations Analyst](https://job-boards.greenhouse.io/clearwayjobs/jobs/5330194007) | Houston, Texas, United States (hybrid) | $79,000 to $90,000 | 2026-12-31 | no visa sponsorship |
-| Cognizant | [Business Analyst – Customer Support & Troubleshooting](https://careers.cognizant.com/us-en/jobs/00071788201/business-analyst-customer-support-troubleshooting/) | Philadelphia, Pennsylvania, United States (hybrid) |  | 2026-12-31 |  |
+| Cognizant | [Business Analyst – Customer Support & Troubleshooting](https://cognizant-careers-lb.happydance.website/us-en/jobs/00071788201/business-analyst-customer-support-troubleshooting/) | Philadelphia, Pennsylvania, United States (hybrid) |  | 2026-12-31 |  |
 | Comstock | [Full-Time Security Officer: (Mon-Fri 11pm-7am)](https://job-boards.greenhouse.io/comstock/jobs/4572326009) | Arlington, VA | $18 to $19/hour | 2026-12-31 |  |
 | Crestwood Behavioral Health | [Administrative Assistant](https://job-boards.greenhouse.io/crestwoodcareers/jobs/8246868003) | Angwin, California, United States | $23 to $24.17/hour | 2026-12-31 |  |
 | Crestwood Behavioral Health, Inc. | [Administrative Assistant](https://job-boards.greenhouse.io/crestwoodziprecruiterjobs/jobs/8246871003) | Angwin, California, United States | $23 to $24.17/hour | 2026-12-31 |  |
@@ -408,7 +426,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Northwestern Memorial Healthcare | [Administrative Tech CDH Resource Team Part-time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169131154-administrative-tech-cdh-resource-team-part-time-days) | Winfield, IL, us |  | 2026-12-29 | FY2026 H-1B LCAs (69) |
 | Odyssey School of Denver | [Long Term Sub - Teaching Assistant - 1st Grade](https://odysseyschoolofdenver.recruitee.com/o/long-term-sub-teaching-assistant-1st-grade) | Denver, CO, US |  | 2026-12-29 |  |
 | Olympus Property | [Leasing Consultant - Chevy Chase](https://job-boards.greenhouse.io/olympusproperty/jobs/8244170003) | Austin, TX | $21 to $22/hour | 2026-12-29 |  |
-| One Medical | [Administrative Assistant (Mission Bay)](http://www.onemedical.com/careers/all-departments/8518110?gh_jid=8518110) | Sunnyvale, CA | $24/hour | 2026-12-29 |  |
 | One Medical | [Administrative Assistant (Sunnyvale)](http://www.onemedical.com/careers/all-departments/8518091?gh_jid=8518091) | Sunnyvale, CA | $24/hour | 2026-12-29 |  |
 | OneEnergy Renewables | [Accounts Payable Associate](https://ats.rippling.com/oneenergyrenewables/jobs/68af8f15-76d0-44cf-8191-010c5270ffe5) | Madison, WI (hybrid) | $50,000 to $65,000 | 2026-12-29 |  |
 | Ooma | [Account Executive, Events](https://job-boards.greenhouse.io/ooma/jobs/5321523007) | Remote, US |  | 2026-12-29 |  |
@@ -442,7 +459,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | The Tile Shop | [Assistant Manager](https://jobs.smartrecruiters.com/TheTileShop1/744000169165674-assistant-manager) | Livingston, NJ, us |  | 2026-12-29 |  |
 | Theracare INC | [MDS Coordinator](https://jobs.smartrecruiters.com/TheracareINC/744000169143747-mds-coordinator) | Hope, IN, us |  | 2026-12-29 |  |
 | Thuma | [Retail Associate](https://jobs.lever.co/thuma/9a733df7-d60b-4321-8554-7e5d9238855e) | Washington, D.C. |  | 2026-12-29 |  |
-| True Talent Solutions Partners | [Scientific Implementation Associate](https://jobs.ashbyhq.com/true-talent-solutions-partners/0c4df56d-9a7c-4635-99c1-3aa81dd81979) | New York | $65,000 to $85,000 | 2026-12-29 | no visa sponsorship |
 | Uber | [Account Executive - Rotational, Uber Advertising](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Uber/job/307036) | New York City, NY, United States | $119,000 to $132,000 | 2026-12-29 |  |
 | Verizon | [Retail Sales Associate Spanish Bilingual](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/1340-W-Osceola-PKWY-Kissimmee-Florida/Retail-Sales-Associate-Spanish-Bilingual_R-1105263-1) | 1340 W Osceola PKWY, Kissimmee, Florida | $16 to $21/hour | 2026-12-29 |  |
 | Verizon | [Retail Sales Associate](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/3742-E-Colonial-DR-Orlando-Florida/Retail-Sales-Associate_R-1105262-1) | 3742 E Colonial DR, Orlando, Florida | $16 to $21/hour | 2026-12-29 |  |
@@ -727,7 +743,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Citizens | [Citizens Teller - Part Time](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/51086) | MA, United States | $20.67 to $25.48/hour | 2026-12-23 |  |
 | Citizens | [Citizens Teller](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/51087) | MA, United States | $20.67 to $25.48/hour | 2026-12-23 |  |
 | Cleveland Construction | [Talent Coordinator](https://jobs.lever.co/clevelandconstruction/e013c0c8-f2e8-40d2-8f59-7cd1e73fc232) | Mentor, OH |  | 2026-12-23 |  |
-| Cognizant | [Service Desk Analyst](https://careers.cognizant.com/us-en/jobs/00071726851/service-desk-analyst/) | Houston, Texas, United States (hybrid) |  | 2026-12-23 |  |
 | Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168599576-sales-associate) | Colorado Springs, CO, us |  | 2026-12-23 |  |
 | Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168599748-sales-associate) | Thornton, CO, us |  | 2026-12-23 |  |
 | Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168599718-sales-associate) | Lakewood, CO, us |  | 2026-12-23 |  |
@@ -741,18 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168583359-sales-associate) | Novi, MI, us |  | 2026-12-23 |  |
 | Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168583309-sales-associate) | Sterling Heights, MI, us |  | 2026-12-23 |  |
 | Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168581144-sales-associate) | Taylor, MI, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168580888-sales-associate) | Orange, CT, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168580850-sales-associate) | Manchester, CT, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168579862-sales-associate) | Cherry Hill, NJ, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168580009-sales-associate) | Edison, NJ, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168579824-sales-associate) | Hasbrouck Heights, NJ, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168577509-sales-associate) | San Jose, CA, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168577049-sales-associate) | Visalia, CA, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168576418-sales-associate) | Victorville, CA, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168572831-sales-associate) | Seaside, CA, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168574989-sales-associate) | San Luis Obispo, CA, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168571457-sales-associate) | Oxnard, CA, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168572074-sales-associate) | Gilroy, CA, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168569956-sales-associate) | Fresno, CA, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168570065-sales-associate) | Bakersfield, CA, us |  | 2026-12-23 |  |
-| Comoto | [Sales Associate](https://jobs.smartrecruiters.com/Comoto/744000168566459-sales-associate) | Tucson, AZ, us |  | 2026-12-23 |  |

@@ -1,11 +1,12 @@
 # Internships and co-ops: HR, legal and policy
 
-421 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
+422 open, newest first (by the date the scraper first saw them), updated 2027-01-02.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Alliance Defending Freedom | [Legal Extern](https://job-boards.greenhouse.io/alliancedefendingfreedom/jobs/4799896008) | Lansdowne, VA |  | 2027-01-02 |  |
 | Prometheus Real Estate Group | [Prometheus Summer Internship - Promethean Services (HR) and Learning & Development](https://job-boards.greenhouse.io/prometheusrealestategroup/jobs/8247867003) · Summer | San Mateo, California, United States | $26.25/hour | 2027-01-01 |  |
 | BMO | [Legal and Regulatory Compliance Intern, Summer 2027 (Co-op/Internship) - 10 Weeks](https://jobs.bmo.com/us/en/job/R260035192) · Summer 2027 | Chicago, Illinois, United States of America | $43,000 to $75,000 | 2027-01-01 |  |
 | Dalio Family Office | [Legal Intern - Summer 2027](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307859004) · Summer 2027 | Westport, CT (hybrid) | $20 to $30/hour | 2026-12-31 | no visa sponsorship |

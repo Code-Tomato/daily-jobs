@@ -1,6 +1,6 @@
 # International students and practical training: Hardware, chips and embedded
 
-19 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
+19 open, newest first (by the date the scraper first saw them), updated 2027-01-02.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 

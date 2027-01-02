@@ -1,6 +1,6 @@
 # New grad and entry level: Data, ML and AI
 
-1,547 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,544 open, newest first (by the date the scraper first saw them), updated 2027-01-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -15,7 +15,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Google | [Data Engineer, Users and Products Engineering](https://www.google.com/about/careers/applications/jobs/results/74757914387980998) | Boulder, CO, USA | $106,000 to $150,000 | 2026-12-29 | FY2026 H-1B LCAs (8,870) |
 | Flagship Pioneering, Inc. | [Scientist I/II, Computational Protein Design](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8993788002?gh_jid=8993788002) | Somerville, MA USA | $132,000 to $209,000 | 2026-12-29 | FY2026 H-1B LCAs (4) |
 | LLNL | [Machine Learning Materials Scientist - Academic Graduate Appointee](https://jobs.smartrecruiters.com/LLNL/3743990017639836-machine-learning-materials-scientist-academic-graduate-appointee) | Livermore, CA, us |  | 2026-12-29 | defense-linked, US citizens/persons only |
-| True Talent Solutions Partners | [AI Deployment Strategist](https://jobs.ashbyhq.com/true-talent-solutions-partners/9c9188e1-bf08-43b5-bb13-e6dc6cffe4d3) | San Francisco | $120,000 to $150,000 | 2026-12-29 | visa sponsorship possible |
 | Carvana | [Data Entry Specialist](https://www.carvana.com/careers/apply?gh_jid=8107017) | Latham, NY | $19/hour | 2026-12-29 | FY2026 H-1B LCAs (28), no visa sponsorship |
 | Akuna Capital | [Junior Quantitative Researcher](https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541) | Chicago, IL | $150,000 | 2026-12-29 | conditional OPT, FY2026 H-1B LCAs (35), including F-1 students using OPT or STEM |
 | Kiewit | [Data Engineer 1 - Kiewit Technology Group](https://kiewitcareers.kiewit.com/job/Omaha-Data-Engineer-1-Kiewit-Technology-Group-NE-68046/1437057500/) | Omaha, NE, US |  | 2026-12-24 | FY2026 H-1B LCAs (17) |
@@ -42,7 +41,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ION Group | [Product Management Quantitative Analyst, 2027 Leadership Development Program, Uniondale](https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6) · Winter 2026 | Uniondale, New York |  | 2026-12-21 |  |
 | Weekday AI | [Junior Machine Learning Engineer](https://apply.workable.com/j/D276E439B7) | United States | $60 to $120/hour | 2026-12-21 |  |
 | Norm | [AI-Enabled Paralegal](https://jobs.ashbyhq.com/norm/ed61b593-b9fe-4d53-ac9f-45a605b6887d) | New York City | $100,000 to $120,000 | 2026-12-21 |  |
-| Cognizant | [Entry-Level Engineer – Python, Data Analytics & Generative AI Life Sciences Commercial](https://careers.cognizant.com/us-en/jobs/47523/entry-level-engineer-python-data-analytics-generative-ai-life-sciences-commercial/) | United States | $65,000 | 2026-12-21 | no visa sponsorship |
 | Baylor College of Medicine | [Bioinformatics Analyst I](https://jobs.bcm.edu/job/Houston-Bioinformatics-Analyst-I-TX-77001/1460247400/) | Houston, TX | $57,320 to $67,435 | 2026-12-21 | FY2026 H-1B LCAs (130) |
 | Bechtel | [AI Engineer](https://jobs.bechtel.com/us/en/job/302421) | Reston, Virginia, United States | $84,600 to $122,400 | 2026-12-19 |  |
 | Anthropic | [Associate Applied AI, Rotational Program](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) | San Francisco, CA | $190,000 | 2026-12-19 | visa sponsorship possible |
@@ -154,7 +152,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | New York Life | [Associate - Workforce Data & AI Engineer](https://careers.newyorklife.com/careers/job/44417724) | New York, New York, United States | $81,000 to $115,500 | 2026-12-15 |  |
 | ZS Associates | [AI Strategy Associate Consultant - Pharma](https://jobs.zs.com/careers-home/jobs/23841) | New York, New York |  | 2026-12-14 | no visa sponsorship |
 | Persona AI Inc | [Engineer I, Perception](https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6) | Pensacola, FL or Houston, TX |  | 2026-12-14 | FY2026 H-1B LCAs (2) |
-| Terac | [SMB Hiring Managers: Evaluating AI Agents for Junior Roles](https://jobs.ashbyhq.com/terac/ee72dafc-2a6c-44be-a29d-0372d89d6e2d) | United States | $100/hour | 2026-12-12 |  |
 | Arizona Liver Health | [Research Advanced Practice Provider (APP) Peoria](https://azliver.com/careers-all-open-positions/?gh_jid=5508709008) | Peoria, AZ | $110,000 to $150,000 | 2026-12-12 |  |
 | ATOMS Careers page | [AI Researcher - New Grad (PhD)](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002) | San Francisco, CA | $190,000 | 2026-12-12 |  |
 | Atoms | [AI Researcher - New Grad (PhD)](https://job-boards.greenhouse.io/atoms/jobs/8980500002) | San Francisco, CA | $190,000 | 2026-12-12 |  |
@@ -756,3 +753,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | TSMG | [Property Data Collector](https://jobs.lever.co/tsmg/a6740caf-5093-4a7b-af8e-fa6a8994f7b3) | Okome, PA |  | 2026-11-05 |  |
 | TSMG | [Property Data Collector](https://jobs.lever.co/tsmg/d5a75f02-2cd8-4ae4-b458-a7327d9c7b44) | Liberty, PA |  | 2026-11-05 |  |
 | TSMG | [Property Data Collector](https://jobs.lever.co/tsmg/dcedf879-02d9-4e73-97ec-ee1a78011207) | Jersey Shore, PA |  | 2026-11-05 |  |
+| TSMG | [Property Data Collector](https://jobs.lever.co/tsmg/ea398dc4-84da-470a-8191-3e5149c109b8) | Milton, PA |  | 2026-11-05 |  |
+| TSMG | [Property Data Collector](https://jobs.lever.co/tsmg/6a5c77f1-2499-4665-9cdc-977793c7d345) | Williamsport, PA |  | 2026-11-05 |  |
+| ION Group | [Reporter - Mergermarket](https://jobs.lever.co/ion/cfd16832-10bb-4974-8530-2be314f43446) | New York | $80,000 to $120,000 | 2026-11-05 |  |

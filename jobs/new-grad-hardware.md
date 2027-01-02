@@ -1,6 +1,6 @@
 # New grad and entry level: Hardware, chips and embedded
 
-1,093 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,092 open, newest first (by the date the scraper first saw them), updated 2027-01-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -536,7 +536,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | MSR-FSR | [Entry Level Install Technician- Semiconductor](https://apply.workable.com/j/E15F63E24C) | Taylor, Texas, United States |  | 2026-11-07 |  |
 | MSR-FSR | [Analytical Test Technician - Semiconductor](https://apply.workable.com/j/C28949F72F) | Austin, Texas, United States |  | 2026-11-07 |  |
 | MSR-FSR | [Entry Level Semiconductor Install Technician](https://apply.workable.com/j/F32B7FDBB7) | Hillsboro, Oregon, United States |  | 2026-11-07 |  |
-| HPE | [VLSI ASIC Logic Design Engineer](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/VLSI-ASIC-Logic-Design-Engineer_1218196-2) | Ft. Collins, Colorado, United States of America | $101,500 to $191,700 | 2026-11-06 |  |
 | Motorola Solutions | [Electronics Quality Technician-I (Salt Lake City)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Salt-Lake-City-UT---Factory/Electronics-Quality-Technician-I--Salt-Lake-City-_R67552-1) | Salt Lake City, UT - Factory | $30 to $32/hour | 2026-11-06 | FY2026 H-1B LCAs (143), US citizens/persons only |
 | KLA | [Electrical Systems Engineer](https://kla.wd1.myworkdayjobs.com/Search/job/Allentown-PA/Electrical-Systems-Engineer_2643118) | Allentown, PA | $80,800 to $137,400 | 2026-11-06 |  |
 | Advanced Technology Services | [Entry Level Industrial Electronics Repair Technician](https://job-boards.greenhouse.io/advancedtechnologyservices/jobs/4726443006) | United States- Peoria, Illinois |  | 2026-11-06 |  |
@@ -756,3 +755,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | ISG | [Electrical Engineer](https://isginc.pinpointhq.com/en/postings/83749e61-35a0-417f-9776-10c315cac2ba) | North Olmsted, Ohio |  | 2026-11-04 | US citizens/persons only |
 | Lam Research | [2027 PhD College Graduate - Process Engineer 3](https://careers.lamresearch.com/careers/job/1099556944140) | Fremont, CA, US | $104,000 to $192,000 | 2026-11-03 | FY2026 H-1B LCAs (278) |
 | John Deere | [Engineer, Electrical Systems](https://careers.deere.com/careers/job/137483239881) | Dubuque, IA, US |  | 2026-11-03 | no visa sponsorship |
+| GlobalFoundries | [Design Verification Engineer (2027 New College Graduate)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Design-Verification-Engineer--2027-New-College-Graduate-_JR-2604120) | USA - Texas - Richardson | $86,000 to $148,000 | 2026-11-03 |  |

@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Finance, accounting and banking
 
-439 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
+438 open, newest first (by the date the scraper first saw them), updated 2027-01-02.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -42,7 +42,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Celanese | [Accountant](https://career-celanese.icims.com/jobs/25209/accountant/job) | Irving, TX |  | 2026-12-17 | FY2026 H-1B LCAs (4) |
 | NRG Energy | [Audit Capabilities & Technology Intern](https://careers.nrgenergy.com/nrg/job/Houston-Audit-Capabilities-&-Technology-Intern-TX-77010/1459204200/) | Houston, TX, US |  | 2026-12-17 | FY2026 H-1B LCAs (33) |
 | LinkedIn | [Data Center Asset Management & Logistics Engineer (Hillsboro, OR)](https://jobs.smartrecruiters.com/LinkedIn3/744000167321087-data-center-asset-management-logistics-engineer-hillsboro-or-) | Hillsboro, OR, us | $90,000 to $148,000 | 2026-12-16 | FY2026 H-1B LCAs (1,178) |
-| Rocket EMS | [Stockroom Auditor](https://job-boards.greenhouse.io/rocketems/jobs/4540761009) | San Jose, CA | $22/hour | 2026-12-16 | FY2026 H-1B LCAs (3) |
 | Emerson Collective | [Summer Intern, Finance](https://jobs.lever.co/emersoncollective/36b6fde7-959c-42d4-8040-255923060a39) · Summer | San Francisco, CA | $25/hour | 2026-12-16 | FY2026 H-1B LCAs (1) |
 | Shield AI | [Associate Asset Management Specialist (R5697)](https://jobs.ashbyhq.com/shield/8062d8fb-51ef-440e-973f-0537e36e15e0) | Dallas, TX, US |  | 2026-12-16 | defense-linked, FY2026 H-1B LCAs (2) |
 | T1 Energy | [Accountant](https://jobs.ashbyhq.com/t1energy/cefc1c82-e59b-407b-9657-dcf740ecc39d) | Austin, TX |  | 2026-12-15 | FY2026 H-1B LCAs (1) |

@@ -1,11 +1,12 @@
 # Internships and co-ops: Other engineering
 
-418 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
+419 open, newest first (by the date the scraper first saw them), updated 2027-01-02.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| CLO Virtual Fashion | [R&D, Summer Intern (2027) - Madrid (On-Site)](https://jobs.lever.co/clovirtualfashion/1e8133b5-68e8-422e-b9b2-696d29f24731) · Summer | United States |  | 2027-01-02 |  |
 | Boston Scientific | [Quality Design Assurance Engineer Intern](https://bostonscientific.eightfold.ai/careers/job/563602814257339) · Fall 2028 | US |  | 2027-01-01 | no visa sponsorship |
 | City and County of San Francisco | [San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Engineering Intern (L](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017680366-san-francisco-municipal-transportation-agency-student-intern-program-summer-2027-5381-engineering-intern-level-2-) · Summer 2027 | San Francisco, CA, us | $40.77/hour | 2027-01-01 | FY2026 H-1B LCAs (7) |
 | AECOM | [Roadway Engineering Intern - Hiring Event with AECOM - Coral Gables, FL](https://jobs.smartrecruiters.com/AECOM2/744000169430784-roadway-engineering-intern-hiring-event-with-aecom-coral-gables-fl) · Summer 2027 | Tampa, FL, us |  | 2026-12-31 | no visa sponsorship |

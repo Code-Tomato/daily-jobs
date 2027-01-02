@@ -1,6 +1,6 @@
 # Early careers at employers with H-1B filing history: Software engineering
 
-731 open, newest first (by the date the scraper first saw them), updated 2027-01-01.
+730 open, newest first (by the date the scraper first saw them), updated 2027-01-02.
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -284,7 +284,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SK hynix memory solutions America Inc. | [Software Engineer Intern](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4402959009) | San Jose | $35 to $45/hour | 2026-11-05 | FY2026 H-1B LCAs (10) |
 | Cypress Global Services, Inc | [Jr. Full stack .net developer (Charlotte, NC)](https://jobs.smartrecruiters.com/CypressGlobalServicesInc/744000120538977-jr-full-stack-net-developer-charlotte-nc-) | Charlotte, NC, us |  | 2026-11-05 | FY2026 H-1B LCAs (2) |
 | Extreme Networks | [Intern - Lab/TAC Network Engineer](https://jobs.lever.co/extremenetworks/c3017f47-8150-44ae-8522-71fd28657e25) | Raleigh, North Carolina, United States |  | 2026-11-05 | FY2026 H-1B LCAs (24) |
-| Multiply Labs | [Software Intern](https://jobs.lever.co/multiplylabs/8203fbb3-4d42-4f6a-ae64-f05c3dcf0e9b) | San Francisco | $5,000 to $7,000/month | 2026-11-05 | FY2026 H-1B LCAs (7) |
 | Veryable | [Platform Engineer Intern](https://ats.rippling.com/veryable-careers/jobs/87c0311c-cd08-449c-8353-03c48314e4cb) | Dallas, TX |  | 2026-11-05 | FY2026 H-1B LCAs (7) |
 | The Bridge Group | [IT Service Desk Intern - Dayton, OH](https://bridgegroup.bamboohr.com/careers/23) | Dayton, Ohio, United States |  | 2026-11-05 | FY2026 H-1B LCAs (2) |
 | Nityo Infotech | [IT Support Specialist](https://jobs.smartrecruiters.com/NityoInfotech1/743999801238396-it-support-specialist) | Florence, KY, us |  | 2026-11-05 | FY2026 H-1B LCAs (2) |

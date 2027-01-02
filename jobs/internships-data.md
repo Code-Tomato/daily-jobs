@@ -1,6 +1,6 @@
 # Internships and co-ops: Data, ML and AI
 
-1,322 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,319 open, newest first (by the date the scraper first saw them), updated 2027-01-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -86,7 +86,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Synopsys | [Computational Mechanics & Meshing Summer 2027 Internship](https://synopsys.avature.net/careers/JobDetail/Computational-Mechanics-Meshing-19909/19909) · Summer 2027 | Sunnyvale | $33 to $41/hour | 2026-12-22 | FY2026 H-1B LCAs (200) |
 | Entergy | [Summer 2027, Student Intern (Data Scientist/Engineering)](https://jobs.entergy.com/job/New-Orleans-Summer-2027%2C-Student-Intern-%28Data-ScientistEngineering%29-Loui/1460543600/) · Summer 2027 | New Orleans, Louisiana, United States |  | 2026-12-22 | no visa sponsorship |
 | Motional | [2027 Research Engineering Intern – PhD – Behaviors](https://motional.com/open-positions/?gh_jid=8238532003#/8238532003) | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United |  | 2026-12-21 |  |
-| Cognizant | [Fusion Internship Program / Frontier Engineer Track (Agentic/AI)](https://careers.cognizant.com/us-en/jobs/48052/fusion-internship-program-frontier-engineer-track-agenticai/) | United States | $50/hour | 2026-12-21 | no visa sponsorship |
+| Cognizant | [Fusion Internship Program / Frontier Engineer Track (Agentic/AI)](https://cognizant-careers-lb.happydance.website/us-en/jobs/48052/fusion-internship-program-frontier-engineer-track-agenticai/) | United States | $50/hour | 2026-12-21 | no visa sponsorship |
 | DUIT | [AI Learning Apprentice](https://dstaffing.bamboohr.com/careers/258) | Baltimore, Maryland, United States |  | 2026-12-21 | clearance |
 | Microsoft | [Research Intern - AI Systems Architecture & Codesign](https://apply.careers.microsoft.com/careers/job/1970393557140508) | Mountain View, CA, US; Redmond, WA, US | $6,810 to $14,610/month | 2026-12-20 | FY2026 H-1B LCAs (6,067) |
 | Microsoft | [Research Intern - Efficient AI](https://apply.careers.microsoft.com/careers/job/1970393557139312) | Redmond, WA, US | $6,810 to $14,610/month | 2026-12-20 | FY2026 H-1B LCAs (6,067) |
@@ -406,7 +406,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Skyworks | [Modeling Engineer Summer/Fall Co-Op (June-Dec '27)](https://careers.skyworksinc.com/job/Irvine-Modeling-Engineer-SummerFall-Co-Op-%28June-Dec-'27%29-CA-92617/1454307200/) · Summer | Irvine, CA, US | $23 to $49/hour | 2026-11-30 |  |
 | Microsoft | [Research Intern - Machine Learning for Biology and Healthcare](https://apply.careers.microsoft.com/careers/job/1970393557097217) | Redmond, WA, US | $6,810 to $14,610/month | 2026-11-29 | FY2026 H-1B LCAs (6,067) |
 | Laminar | [Laminar / Technical Intern](https://jobs.ashbyhq.com/laminar-jobs/b8bf92af-a213-4f50-a22c-4a2413c4ab87) | San Francisco (remote) |  | 2026-11-28 |  |
-| Hiverge Ltd | [Machine Learning Engineer Intern](https://jobs.ashbyhq.com/hiverge/ea6edea4-5216-4cdc-b368-909ba91c78a3) | Cambridge |  | 2026-11-27 |  |
 | JPMorgan Chase | [2027 Applied AI - HR CDAO - Summer Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806549) · Summer | New York, NY, United States |  | 2026-11-26 |  |
 | Eulerity | [Digital Marketing Intern - Technical AI & Automation](https://job-boards.greenhouse.io/eulerity/jobs/4732314006) · Spring 2027 | New York, NY | $18 to $20/hour | 2026-11-26 | FY2026 H-1B LCAs (3) |
 | KLA | [Internship: Computational & Electromagnetics](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Internship--Computational---Electromagnetics_2642325) | Ann Arbor, MI |  | 2026-11-26 |  |
@@ -756,3 +755,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | SESCO | [Quantitative Research and Trading Intern](https://job-boards.greenhouse.io/sesco/jobs/4284446009) | Pittsburgh |  | 2026-11-04 |  |
 | Veeam Software | [AI/ML Intern Summer 2027](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971207101) · Summer 2027 | San Jose, CA, USA | $40 to $50/hour | 2026-11-04 | FY2026 H-1B LCAs (6) |
 | Cylake, Inc | [Security Research Intern (2027 Masters/PhD)](https://jobs.ashbyhq.com/cylake-inc/9cf7d73e-84cf-4bf6-aaae-75c58f72e56d) | Sunnyvale |  | 2026-11-04 | FY2026 H-1B LCAs (3), no visa sponsorship |
+| Henry Ford Health | [Research Student- Surgical Research](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990015157186-research-student-surgical-research) | Detroit, MI, us |  | 2026-11-04 |  |

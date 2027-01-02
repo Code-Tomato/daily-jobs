@@ -1,11 +1,16 @@
 # New grad and entry level: Software engineering
 
-1,609 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,608 open, newest first (by the date the scraper first saw them), updated 2027-01-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| RecordPoint | [Associate Solutions Engineer](https://jobs.lever.co/recordpoint/01b7ef4b-fedc-4067-99db-b93a5e951890) | Bellevue, WA, USA |  | 2027-01-02 |  |
+| EliseAI | [Associate Solutions Engineer / Housing](https://jobs.ashbyhq.com/EliseAI/dbeae549-c62d-4f97-88ba-f697143c9b2f) | New York City | $100,000 to $135,000 | 2027-01-02 |  |
+| EliseAI | [Associate Solutions Engineer / Healthcare](https://jobs.ashbyhq.com/EliseAI/dc9307ff-1924-4ba3-87c9-59cf56679d81) | New York City | $100,000 to $135,000 | 2027-01-02 |  |
+| True Talent Solutions Partners | [Founding Forward Deployed Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/4b7166af-2bfd-4b6f-8a96-deb1c06e5675) | San Francisco | $175,000 to $255,000 | 2027-01-02 | no visa sponsorship, US citizens/persons only |
+| True Talent Solutions Partners | [Software Engineer, RL Environments](https://jobs.ashbyhq.com/true-talent-solutions-partners/faeb3668-407e-47e7-aff5-2ef88e23a84c) | San Francisco | $260,000 to $290,000 | 2027-01-02 | visa sponsorship possible |
 | Dext Capital | [AO Credit Analyst I](https://ats.rippling.com/dext-capital-llc/jobs/d8042e75-16ee-43c0-b10d-fa2bf0586c0f) | Lake Oswego, OR | $55,000 to $65,000 | 2027-01-01 |  |
 | Lyntris | [C2 Infrastructure Engineer](https://ats.rippling.com/accelintjobboardtest/jobs/cfd6d54c-690d-41eb-8cee-7bcef0ef0ff5) | San Diego, CA |  | 2027-01-01 | US citizens/persons only |
 | Lyntris | [Microsoft Windows Infrastructure Engineer](https://ats.rippling.com/accelintjobboardtest/jobs/1c6c0d4c-360f-4a87-88c3-a592d1ba0d7f) | San Diego, CA |  | 2027-01-01 | US citizens/persons only |
@@ -15,7 +20,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Google | [Systems Architecture Engineer, Communication Theory, PhD, Early Career](https://www.google.com/about/careers/applications/jobs/results/115136473895707334) | Sunnyvale, CA, USA / San Jose, CA, USA | $138,000 to $197,000 | 2026-12-31 | FY2026 H-1B LCAs (8,870) |
 | MD Anderson | [Associate Cybersecurity Analyst](https://jobs.mdanderson.org/search/jobdetails/associate-cybersecurity-analyst/c9b8497c-048e-4ce7-804e-ed2d53d0eb88) | Houston, Texas, US | $102,500 | 2026-12-31 |  |
 | Bland | [Internal Platform Engineer](https://jobs.ashbyhq.com/bland/1dccae4d-33aa-48d4-af15-eb29829c11b9) | San Francisco |  | 2026-12-31 |  |
-| Cognizant | [QA and Tester](https://careers.cognizant.com/us-en/jobs/00071787581/qa-and-tester/) | Philadelphia, Pennsylvania, United States (hybrid) |  | 2026-12-31 |  |
+| Cognizant | [QA and Tester](https://cognizant-careers-lb.happydance.website/us-en/jobs/00071787581/qa-and-tester/) | Philadelphia, Pennsylvania, United States (hybrid) |  | 2026-12-31 |  |
 | mthree Recruiting Portal | [Junior Developer](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4739248006) | Chicago, Illinois, United States | $62,000 to $67,000 | 2026-12-31 | no visa sponsorship |
 | True Talent Solutions Partners | [Forward Deployed Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/5759aade-b30d-4752-8260-84f295970458) | New York | $120,000 to $200,000 | 2026-12-31 | no visa sponsorship |
 | City of New York | [Computer Associate (Software), Level I](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017662126-computer-associate-software-level-i) | New York, NY, us |  | 2026-12-30 |  |
@@ -32,8 +37,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Clera | [Product Engineer](https://jobs.ashbyhq.com/Clera/3bc3dbfd-9409-40c5-8b0d-c04f4e9dc2c9) | San Francisco | $200,000 to $350,000 | 2026-12-29 | no visa sponsorship |
 | Meow | [Software Engineer - December 2026 Graduates](https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8) | New York City | $140,000 to $150,000 | 2026-12-29 | no visa sponsorship, US citizens/persons only |
 | Prometheus Group | [Solutions Engineer](https://prometheusgroup.bamboohr.com/careers/104) | Raleigh, North Carolina, United States |  | 2026-12-29 |  |
-| True Talent Solutions Partners | [Product Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/ac0b3f07-48dc-4a06-a9e1-015259addfed) | San Francisco | $185,000 to $485,000 | 2026-12-29 | no visa sponsorship |
-| True Talent Solutions Partners | [Forward Deployed Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/78023d06-1546-4931-bb95-67685a3542bf) | New York | $170,000 to $220,000 | 2026-12-29 | no visa sponsorship |
 | True Talent Solutions Partners | [Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/56fe2022-997a-44c6-9ae3-58a27c95412a) | New York | $193,000 to $258,000 | 2026-12-29 | visa sponsorship possible |
 | Verkada | [Backend Engineer - Intercom](https://job-boards.greenhouse.io/verkada/jobs/5328023007) | San Mateo, CA United States | $125,000 to $160,000 | 2026-12-29 |  |
 | Smithsonian Institution | [IT Specialist, (IS-2210-11/12/13)](https://trustcareers.si.edu/en/postings/56b07480-716b-44ae-9d10-714b6fdb6e9d) | Cambridge, MA |  | 2026-12-29 | FY2026 H-1B LCAs (3) |
@@ -78,12 +81,10 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Verista, Inc. | [Automation Engineer](https://job-boards.greenhouse.io/veristainc/jobs/5513044008) | Fishers, IN | $90,000 to $120,000 | 2026-12-22 |  |
 | Everlaw | [Software Engineer I](https://job-boards.greenhouse.io/everlaw/jobs/4705236006) | Oakland, California, United States | $140,000 | 2026-12-22 | FY2026 H-1B LCAs (15) |
 | ION Group | [Software Developer, 2027 Leadership Development Program, Uniondale](https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98) · Winter 2026 | Uniondale, New York |  | 2026-12-21 |  |
-| Cognizant | [Full Stack Software Developer](https://careers.cognizant.com/us-en/jobs/00071257501/full-stack-software-developer/) | New Jersey, New Jersey, United States |  | 2026-12-21 |  |
 | Zero Homes | [Android Engineer](https://jobs.ashbyhq.com/zerohomes/3d98e999-a446-4872-ab22-95d830f4a4e7) | Denver (Hybrid) |  | 2026-12-21 |  |
 | Zero Homes | [iOS Engineer](https://jobs.ashbyhq.com/zerohomes/0ec74d62-7896-40ae-9156-8e6c1adf7065) | Denver (Hybrid) |  | 2026-12-21 |  |
 | Zero Homes | [Mobile Engineer](https://jobs.ashbyhq.com/zerohomes/1915f55d-f8e3-4604-ab82-060faa8408bb) | Denver (Hybrid) |  | 2026-12-21 |  |
-| Cognizant | [Solution Sales Executive – Software Engineering Group, RCG](https://careers.cognizant.com/us-en/jobs/00070003582/solution-sales-executive-software-engineering-group-rcg/) | Bridgewater, New Jersey, United States | $160,000 to $175,000 | 2026-12-21 |  |
-| Cognizant | [Quality Engineer (AI & Test Automation)](https://careers.cognizant.com/us-en/jobs/46858/quality-engineer-ai-test-automation/) | United States | $65,000 | 2026-12-21 |  |
+| Cognizant | [Solution Sales Executive – Software Engineering Group, RCG](https://cognizant-careers-lb.happydance.website/us-en/jobs/00070003582/solution-sales-executive-software-engineering-group-rcg/) | Bridgewater, New Jersey, United States | $160,000 to $175,000 | 2026-12-21 |  |
 | Bellwether Technology | [IT Support Specialist](https://belltec.bamboohr.com/careers/98) | New Orleans, Louisiana, United States |  | 2026-12-21 | no visa sponsorship |
 | Bellwether Technology | [IT Support Specialist - Bilingual](https://belltec.bamboohr.com/careers/105) | New Orleans, Louisiana, United States |  | 2026-12-21 | no visa sponsorship |
 | Bellwether Technology | [IT Support Specialist - Baton Rouge](https://belltec.bamboohr.com/careers/103) | Baton Rouge, Louisiana, United States |  | 2026-12-21 | no visa sponsorship |
@@ -755,4 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Integrated Resources INC | [QA Specialist I](https://jobs.smartrecruiters.com/IntegratedResourcesINC/743999654944723-qa-specialist-i) | Foster City, CA, us |  | 2026-11-05 | FY2026 H-1B LCAs (8) |
 | 360 IT Professionals | [Oregon_Jr. ASP.NET Developer_Javamail exp_w2](https://jobs.smartrecruiters.com/360ITProfessionals1/743999653424082-oregon-jr-asp-net-developer-javamail-exp-w2) | Salem, OR, us |  | 2026-11-05 |  |
 | 360 IT Professionals | [Local Only! Need Jr .NET Developer](https://jobs.smartrecruiters.com/360ITProfessionals1/743999651690835-local-only-need-jr-net-developer) | Raleigh, NC, us |  | 2026-11-05 |  |
-| 360 IT Professionals | [Jr. Network engineer_PBX, mobile device exp-Richmond VA](https://jobs.smartrecruiters.com/360ITProfessionals1/743999650682341-jr-network-engineer-pbx-mobile-device-exp-richmond-va) | Richmond, VA, us |  | 2026-11-05 |  |

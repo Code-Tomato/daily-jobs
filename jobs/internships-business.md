@@ -1,6 +1,6 @@
 # Internships and co-ops: Business, consulting and operations
 
-2,058 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+2,057 open, newest first (by the date the scraper first saw them), updated 2027-01-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
@@ -96,7 +96,6 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Aflatoun | [Europe and Central Asia (ECA) Regional Network Management Intern](https://aflatoun.bamboohr.com/careers/258) | Remote |  | 2026-12-22 |  |
 | BGE, Inc | [HOUSTON - Planning & Landscape Architecture, Internship](https://job-boards.greenhouse.io/bgeinc/jobs/5517272008) | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 |  | 2026-12-22 |  |
 | BGE Inc. Campus | [HOUSTON - Planning & Landscape Architecture, Internship](https://job-boards.greenhouse.io/bgeinccampus/jobs/5517271008) | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 |  | 2026-12-22 |  |
-| Clera | [Strategic Operations Intern](https://jobs.ashbyhq.com/Clera/c7034e21-ca7a-4df3-9c1c-7930849a8c1c) | San Francisco |  | 2026-12-22 |  |
 | Element Biosciences | [Sales Operations Intern](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293636004) · Summer 2027 | San Diego - Headquarters | $25 to $40/hour | 2026-12-22 | FY2026 H-1B LCAs (6) |
 | EquipmentShare | [Intern: IT Project Coordinator](https://www.equipmentshare.com/careers/openings/?gh_jid=8463380) | Columbia, MO (Headquarters) |  | 2026-12-22 |  |
 | EquipmentShare | [Intern: Warehouse Associate](https://www.equipmentshare.com/careers/openings/?gh_jid=8487853) | Columbia, MO (Headquarters) |  | 2026-12-22 |  |
@@ -113,8 +112,8 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | US Internships Public Careers Site | [Corporate Development Intern – MBA](https://job-boards.greenhouse.io/usinternshipspubliccareerssite/jobs/6301891004) | United States, San Mateo, CA | $43.75/hour | 2026-12-22 | no visa sponsorship |
 | US Internships Public Careers Site | [Corporate Strategy Intern – MBA](https://job-boards.greenhouse.io/usinternshipspubliccareerssite/jobs/6301881004) | United States, San Mateo, CA | $43.75/hour | 2026-12-22 | no visa sponsorship |
 | Middle East Institute | [Development Intern - Corporate Relations (Spring 2027)](https://ats.rippling.com/mei-employment/jobs/c2fcf43a-95ac-44bc-943c-6a6d384f01a5) · Spring 2027 | Washington, DC |  | 2026-12-22 |  |
-| Cognizant | [Fusion Internship Program](https://careers.cognizant.com/us-en/jobs/48053/fusion-internship-program/) | United States | $25/hour | 2026-12-21 | no visa sponsorship |
-| Cognizant | [Cognizant Workday Intern](https://careers.cognizant.com/us-en/jobs/47916/cognizant-workday-intern/) | United States | $25/hour | 2026-12-21 |  |
+| Cognizant | [Fusion Internship Program](https://cognizant-careers-lb.happydance.website/us-en/jobs/48053/fusion-internship-program/) | United States | $25/hour | 2026-12-21 | no visa sponsorship |
+| Cognizant | [Cognizant Workday Intern](https://cognizant-careers-lb.happydance.website/us-en/jobs/47916/cognizant-workday-intern/) | United States | $25/hour | 2026-12-21 |  |
 | DUIT | [Staffing Coordinator SkillBridge Internship](https://dstaffing.bamboohr.com/careers/231) | Baltimore, Maryland, United States |  | 2026-12-21 |  |
 | DUIT | [System Administrator SkillBridge Internship](https://dstaffing.bamboohr.com/careers/223) | Baltimore, Maryland, United States |  | 2026-12-21 |  |
 | HOLT Group | [Intern- College](https://holtgrp.pinpointhq.com/en/postings/820b838a-e37f-44a0-88fa-91093fae5c89) | San Antonio, Texas |  | 2026-12-21 |  |
@@ -756,3 +755,4 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | DeciBio Consulting | [Life Science Summer Analyst (2027)](https://www.decibio.com/careers/open-positions?gh_jid=8692893002) · Summer 2027 | Los Angeles | $1,500/week | 2026-11-09 | FY2026 H-1B LCAs (5) |
 | moomoo | [Unpaid - Integrated Marketing & Business Development Intern](https://apply.workable.com/j/6E0B16508F) | Jersey City, New Jersey, United States |  | 2026-11-08 |  |
 | Micron | [Intern - Corporate Development](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Corporate-Development_JR115817) · Fall 2027 | Boise, ID - Main Site | $46.51 to $55.82/hour | 2026-11-07 |  |
+| Toebe Construction | [2027 Equipment and Logistics Internship](https://toebeconstruction.bamboohr.com/careers/46) | Wixom, Michigan, United States |  | 2026-11-07 |  |

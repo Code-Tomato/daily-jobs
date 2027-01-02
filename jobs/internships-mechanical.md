@@ -1,11 +1,12 @@
 # Internships and co-ops: Mechanical, aerospace and manufacturing
 
-1,001 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,002 open, newest first (by the date the scraper first saw them), updated 2027-01-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Relling | [Manufacturing Engineering Intern](https://jobs.ashbyhq.com/Relling/a87ee9bf-1080-4793-afb9-052b54230e88) | San Francisco |  | 2027-01-02 | FY2026 H-1B LCAs (2) |
 | Boston Scientific | [Supplier Quality Engineer Intern](https://bostonscientific.eightfold.ai/careers/job/563602814109950) | Arden Hills, MN, US | $43,368 to $73,736 | 2027-01-01 | no visa sponsorship |
 | City of New York | [DESIGN ENGINEER INTERN](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017683046-design-engineer-intern) | Queens, NY, us |  | 2027-01-01 |  |
 | Texas Instruments | [Manufacturing Technician Intern (Lehi, UT)](https://careers.ti.com/en/sites/CX_1/job/25020931) | Lehi, UT, United States |  | 2027-01-01 | FY2026 H-1B LCAs (165), no visa sponsorship |
@@ -755,4 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | GM | [2027 Summer Intern - Research and Development - Magnetic Materials](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Magnetic-Materials_JR-202621629) · Summer 2027 | Warren, Michigan, United States of America |  | 2026-10-20 | no visa sponsorship, US citizens/persons only |
 | GM | [2027 Summer Intern - Research and Development - Physical Metallurgist (Steels)](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Physical-Metallurgist--Steels-_JR-202621636) · Summer 2027 | Warren, Michigan, United States of America |  | 2026-10-20 | no visa sponsorship, US citizens/persons only |
 | Insulet | [Co-op, R&D Mechanical Engineering: January - June 2027 (Hybrid)](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Acton-Massachusetts/Co-op--R-D-Mechanical-Engineering--January---June-2027--Hybrid-_REQ-2026-18007) | Acton, Massachusetts (hybrid) | $25 to $34/hour | 2026-10-20 | FY2026 H-1B LCAs (33), no visa sponsorship |
-| Emerson (NI) | [Mechanical Engineer Co-op July-December](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012073) | Mansfield, MA, United States | $24/hour | 2026-10-20 | no visa sponsorship |

@@ -1,11 +1,12 @@
 # New grad and entry level: Science and research
 
-772 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+773 open, newest first (by the date the scraper first saw them), updated 2027-01-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Cedars-Sinai | [Research Associate II - The Angeles Clinic & Research Institute](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23099) | Los Angeles, CA, United States |  | 2027-01-02 |  |
 | Integral Molecular | [Research Associate](https://job-boards.greenhouse.io/integralmolecular/jobs/5522373008) | Philadelphia, PA |  | 2027-01-01 |  |
 | Northwestern Memorial Healthcare | [Clinical Lab Assistant - Central Specimen Receiving, Full-Time, Evenings](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169550579-clinical-lab-assistant-central-specimen-receiving-full-time-evenings) | Chicago, IL, us |  | 2027-01-01 | FY2026 H-1B LCAs (69) |
 | City of Hope | [Clinical Technician Cytogenetics](https://www.cityofhopejobs.org/job/12940/clinical-technician-cytogenetics-pathology-clinical-laboratory-us-ca-duarte/) | Duarte, CA, US |  | 2027-01-01 |  |
@@ -88,7 +89,7 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | LGC Group | [Technician I/II, RUO Synthesis Chemistry - Swing Shift](https://jobs.smartrecruiters.com/LGCGroup/744000168159707-technician-i-ii-ruo-synthesis-chemistry-swing-shift) | Petaluma, CA, us | $20.90 to $38.46/hour | 2026-12-21 | no visa sponsorship |
 | QubicaAMF | [Repair Lab Technician](https://jobs.eu.lever.co/qubicaamf/bb53b9ab-7561-4f1e-affc-d6afb154e2f3) | Mechanicsville, VA |  | 2026-12-21 |  |
 | DocTrials | [Bilingual Clinical Research Coordinator (Spanish/English)](https://doctrials.bamboohr.com/careers/99) | Phoenix, Arizona, United States |  | 2026-12-21 |  |
-| Cognizant | [Entry-level Lab Informatics & Scientific Systems Associate](https://careers.cognizant.com/us-en/jobs/47210/entry-level-lab-informatics-scientific-systems-associate/) | United States | $65,000 | 2026-12-21 | no visa sponsorship |
+| Cognizant | [Entry-level Lab Informatics & Scientific Systems Associate](https://cognizant-careers-lb.happydance.website/us-en/jobs/47210/entry-level-lab-informatics-scientific-systems-associate/) | United States | $65,000 | 2026-12-21 | no visa sponsorship |
 | DocTrials | [Clinical Research Coordinator](https://doctrials.bamboohr.com/careers/75) | Phoenix, Arizona, United States |  | 2026-12-21 |  |
 | DocTrials | [Bilingual Clinical Research Coordinator](https://doctrials.bamboohr.com/careers/89) | Phoenix, Arizona, United States |  | 2026-12-21 |  |
 | Baylor Scott & White Health | [Lab Tech II](https://jobs.bswhealth.com/us/en/job/26022683) | Irving, Texas, United States |  | 2026-12-19 | FY2026 H-1B LCAs (13) |
@@ -755,4 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | UTRGV | [Graduate Research Assistant Physical Therapy 2026-2027](https://careers.utrgv.edu/postings/51693) | Rio Grande Valley, Texas |  | 2026-10-20 |  |
 | UTRGV | [Graduate Research Assistant for Occupational Therapy 2026-2027](https://careers.utrgv.edu/postings/51691) | Rio Grande Valley, Texas |  | 2026-10-20 |  |
 | Christus Health | [Histologist - Laboratory](https://careers.christushealth.org/opportunity/histologist-laboratory-360421) | Tyler, TX, US |  | 2026-10-20 | FY2026 H-1B LCAs (40) |
-| UTRGV | [Graduate Research Assistant](https://careers.utrgv.edu/postings/51474) | Edinburg, Texas |  | 2026-10-20 |  |

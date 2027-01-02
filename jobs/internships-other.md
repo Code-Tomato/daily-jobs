@@ -1,11 +1,12 @@
 # Internships and co-ops: Other
 
-1,457 open, newest first (by the date the scraper first saw them), updated 2027-01-01. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
+1,458 open, newest first (by the date the scraper first saw them), updated 2027-01-02. Showing the newest 750; the rest are in the dataset (see the [README](../README.md)).
 
 Flags use posting text and employer names. A defense link can apply to the employer as a whole. Confirm requirements before applying.
 
 | Company | Role | Location | Pay | First seen | Flags |
 |---|---|---|---|---|---|
+| Doji | [Intern](https://jobs.ashbyhq.com/doji/47917873-a6c5-420f-9798-7268858d90b9) | New York City |  | 2027-01-02 |  |
 | City of New York | [Correspondence Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682811-correspondence-intern) | New York City, NY, us |  | 2027-01-01 |  |
 | City of New York | [Adjudications Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017683076-adjudications-intern) | New York City, NY, us |  | 2027-01-01 |  |
 | City of New York | [Census Field Intern - PAR](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682836-census-field-intern-par) | New York, NY, us |  | 2027-01-01 |  |
@@ -755,4 +756,3 @@ Flags use posting text and employer names. A defense link can apply to the emplo
 | Shields Asphalt Paving | [Dispatch Intern](https://shieldsasphaltpaving.bamboohr.com/careers/38) | Bakerstown, Pennsylvania, United States |  | 2026-11-05 |  |
 | Zionsville Fellowship | [Pastoral Internship for M.Div Students](https://zionsvillefellowship.bamboohr.com/careers/33) | Zionsville, Indiana, United States | $20,000 | 2026-11-05 |  |
 | PATH Inc. | [Student Field Placement (Practicum/Internship)](https://pathcrisis.bamboohr.com/careers/67) | Bloomington, Illinois, United States |  | 2026-11-05 |  |
-| Chinburg | [General Internship Application](https://chinburg.bamboohr.com/careers/48) | Newmarket, New Hampshire, United States |  | 2026-11-05 |  |
